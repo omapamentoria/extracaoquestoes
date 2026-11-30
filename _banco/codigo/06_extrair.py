@@ -131,8 +131,10 @@ def cand_cabecalho(l):
     """[(estilo, numero)] que esta linha pode ser, como inicio de questao"""
     ws = l["ws"]; t = txt_puro(l).strip(); out = []
     if ws and ws[0]["text"] in ("•", "·", "▪") and len(ws) > 1: ws = ws[1:]   # "• Questão 5 •" (PUC-SP 2018)
+    t = re.sub(r"\\\(\\widehat\{(\d+)\}\\\)", r"\1", t); widehat = "widehat" in txt_puro(l)   # PUC-SP 2017 inverno: "Questão (01 com acento circunflexo)"
     m = RE_Q_ENEM.match(t)
-    if m and ws[0]["bold"] and (len(ws) < 2 or ws[1]["bold"]): out.append(("questao", int(m.group(1))))
+    if m and widehat: out.append(("questao", int(m.group(1))))
+    elif m and ws[0]["bold"] and (len(ws) < 2 or ws[1]["bold"]): out.append(("questao", int(m.group(1))))
     t_j = junta_dig(t)      # digitos do numero separados pelo espacamento da fonte ("Questao 9 2", "0 1")
     m = RE_Q_ENEM.match(t_j)
     # "QUESTAO 4" sem negrito (simulado UNESP): estilo proprio, que so vence se formar sequencia MAIOR que a dos outros
@@ -851,7 +853,7 @@ for pg in paginas:
         for l in agrupa_linhas(sub, CORPO):
             l["col"] = (r[0], r[1]); l["reg"] = ri; l["pg"] = pg["n"]; pg["linhas"].append(l)
             if os.environ.get("DEBUGLIN") and pg["n"] == int(os.environ["DEBUGLIN"]): print("DBGL", ri, round(l["top"]), l["size"], [w["text"] for w in l["ws"]][:8])
-RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$)")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
+RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú])")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
 def chave_rep(l):
     return (frozenset(re.sub(r"\d+", "", w["text"]) for w in l["ws"]) - {""}, round(l["top"] / 10))
 rep = collections.Counter()
