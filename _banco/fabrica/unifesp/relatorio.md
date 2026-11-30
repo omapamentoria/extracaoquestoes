@@ -1,6 +1,6 @@
 # Fábrica v2 — lote unifesp
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 15:41 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 15:45 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,9 +11,9 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 15:41 (sem IA)
 | P9852 | Prova 1 - linguagens e redação 2021.pdf | verde | 25 | 25 | 0 | 12 | 13 (0) | 0 | sim |
 | P9857 | Prova de Língua Portuguesa e Redação.pdf | verde | 25 | 25 | 0 | 13 | 12 (0) | 0 | sim |
 | P9862 | unifesp2023_1dia_prova.pdf | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
-| P9866 | pdf - 2024-01-12T124849.707.pdf | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
-| P9876 | prova objetiva | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
-| P9880 | prova objetiva | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
+| P9866 | Unifesp 2024 - prova objetiva.pdf | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
+| P9876 | Unifesp 2025 - prova objetiva.pdf | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
+| P9880 | Unifesp 2026 - prova objetiva.pdf | verde | 25 | 25 | 0 | 25 | 0 (0) | 0 | sim |
 
 **Total:** 310 prontas sem IA, 0 pendentes, 196 novas, 114 já no banco, 0 gabaritos corrigidos pelo oficial.
 
@@ -24,18 +24,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/unifesp/`
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 196; confiança baixa (para confirmar): 4
+- classificadas: 196; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 1.3 s
-- casa: 10.6 s
+- gabarito: 1.2 s
+- casa: 11.8 s
 - separa: 0.1 s
 - classifica: 21.1 s
 - publica: 7.4 s
-- verifica: 4.0 s
+- verifica: 4.1 s
 
 ## Verificação
 
