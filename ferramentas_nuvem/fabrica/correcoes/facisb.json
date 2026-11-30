@@ -161,13 +161,19 @@
   ]
  },
  "P6125-Q003": {
-  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): exaspe-rada → exasperada",
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): exaspe-rada → exasperada; cabeçalho do texto seguinte (\"Leia o início do capítulo II... questões 04 a 06\") estava colado na alternativa E; vira texto-base das questões 4 a 6",
   "texto_sub": [
    [
     "exaspe-rada",
     "exasperada"
    ]
-  ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Leia o início do capítulo II.*\\Z",
+    ""
+   ]
+  }
  },
  "P6125-Q021": {
   "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): Hipócra-tes → Hipócrates",
@@ -455,6 +461,1486 @@
     "(?s)\\A\\*“Na era do\\* Facebook\\*, é fácil se confundir sobre amizades\\*\\n\\n\\*”\\*\\.",
     "“Na era do *Facebook*, é fácil se confundir sobre amizades ________”."
    ]
+  ]
+ },
+ "P6127-Q010": {
+  "motivo": "cabeçalho do texto seguinte (\"Read the text to answer questions 11 to 20\") estava colado na alternativa E; vira texto-base das questões 11 a 20; alternativa E termina em 'barrocos.'; 'Read the text to answer questions 11 to 20.' é cabeçalho do texto seguinte, colado por engano",
+  "alt_sub": {
+   "E": [
+    "\\s*Read the text to answer.*$",
+    ""
+   ]
+  }
+ },
+ "P6107-Q028": {
+  "motivo": "conferido com o recorte: confere (figura do sistema urinário e legenda (http://pt.123rf.com) conferem com o recorte; enunciado e alternativas fiéis)"
+ },
+ "P6107-Q029": {
+  "motivo": "conferido com o recorte: confere (figura da raiz com nódulos e legenda (http://jpkc.nwu.edu.cn) conferem; texto fiel)"
+ },
+ "P6107-Q030": {
+  "motivo": "conferido com o recorte: confere (o recorte tem Figura 1 e Figura 2 com suas fontes dentro da imagem; a linha (www.oceanario.pt) é a fonte da figura 2; texto fiel)"
+ },
+ "P6107-Q031": {
+  "motivo": "conferido com o recorte: confere (figura dos esporângios e fonte (http://galeria.colband.com.br) conferem; texto fiel)"
+ },
+ "P6107-Q059": {
+  "motivo": "conferido com o recorte: confere (cone com 8 cm, 16 cm e 10 cm na figura; o rótulo '16 cm' solto no texto é o da figura (já na imagem), sem prejuízo; texto fiel)"
+ },
+ "P6111-Q027": {
+  "motivo": "conferido com o recorte: confere (tirinha do Laerte e fonte conferem; balões estão na imagem; texto fiel)"
+ },
+ "P6111-Q054": {
+  "motivo": "conferido com o recorte: confere (fórmulas de etilenoglicol e ácido oxálico na imagem, com os nomes embaixo na mesma ordem; texto e alternativas fiéis)"
+ },
+ "P6111-Q064": {
+  "motivo": "conferido com o recorte: confere (imagem 1 contém 'antes do choque' e imagem 2 é a figura 'após o choque'; o rótulo solto é a legenda correta da imagem 2; texto fiel)"
+ },
+ "P6115-Q025": {
+  "motivo": "conferido com o recorte: confere (dois anúncios e fonte (http://cpdoc.fgv.br) conferem; texto fiel)"
+ },
+ "P6115-Q027": {
+  "motivo": "conferido com o recorte: confere (gráfico de investimentos chineses com fonte conferem; texto fiel)"
+ },
+ "P6115-Q028": {
+  "motivo": "conferido com o recorte: confere (charge Etanol de Jean e fonte conferem; texto fiel)"
+ },
+ "P6115-Q039": {
+  "motivo": "conferido com o recorte: confere (foto da mariposa e fonte (en.wikipedia.org) conferem; texto fiel)"
+ },
+ "P6115-Q057": {
+  "motivo": "conferido com o recorte: confere (tabela de indicadores está na imagem (legível, com fonte Daniel C. Harris); enunciado fiel, inclusive 'vemelho' como impresso)"
+ },
+ "P6115-Q067": {
+  "motivo": "conferido com o recorte: confere (imagem da fibra óptica com rótulos (casca, núcleo, revestimento primário) e fonte conferem; texto fiel)"
+ },
+ "P6119-Q022": {
+  "motivo": "conferido com o recorte: confere (tabela de preços está na imagem, legível; texto fiel)"
+ },
+ "P6119-Q024": {
+  "motivo": "conferido com o recorte: confere (três fotos com legendas numeradas e fontes conferem com o recorte; texto fiel)"
+ },
+ "P6119-Q045": {
+  "motivo": "conferido com o recorte: confere (tirinha de Carlos Ruas e fonte conferem; texto fiel)"
+ },
+ "P6119-Q046": {
+  "motivo": "conferido com o recorte: confere (imagem traz Substância 1 e 2 e a fonte da 1; a linha (https://upload.wikimedia.org) é a fonte da substância 2; texto fiel)"
+ },
+ "P6121-Q059": {
+  "motivo": "conferido com o recorte: confere (estrutura do ácido linoleico na imagem com legenda 'ácido linoleico' abaixo; texto fiel)"
+ },
+ "P6125-Q030": {
+  "motivo": "conferido com o recorte: confere (mapa de biodiversidade com título 'Nível de biodiversidade' e legenda na imagem; texto fiel)"
+ },
+ "P6125-Q037": {
+  "motivo": "conferido com o recorte: confere (figura da máquina de diálise e fonte conferem; texto fiel)"
+ },
+ "P6125-Q052": {
+  "motivo": "conferido com o recorte: confere (tabela de entalpias de combustão está na imagem, legível; texto fiel)"
+ },
+ "P6127-Q053": {
+  "motivo": "conferido com o recorte: confere (estruturas de Lewis de amônia e água com legendas 'Amônia/Água' e 'Geometria...' na ordem do recorte; texto fiel)"
+ },
+ "P6127-Q054": {
+  "motivo": "conferido com o recorte: confere (estrutura do AAS com legenda; alternativas conferem (inclui 1,2 × 10³ em D, como impresso))"
+ },
+ "P6127-Q060": {
+  "motivo": "conferido com o recorte: confere (PLA e PET e monômeros I a V na imagens, com rótulos; alternativas fiéis)"
+ },
+ "P6111-Q045": {
+  "motivo": "recorte mostra que a alternativa E termina em 'unicelulares.'; o trecho seguinte ('O quadro traz informações... 46 a 51') é enunciado de outras questões e foi colado por engano",
+  "alt_sub": {
+   "E": [
+    "\\s*O quadro traz informações.*$",
+    ""
+   ]
+  }
+ },
+ "P6111-Q055": {
+  "motivo": "equilíbrios e alternativas A, B, D transcritos do recorte (A: w − y; B: y + w; D: y · w); imagens substituídas por texto",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) ⇌ H<sup>+</sup>(aq) + HC<sub>2</sub>O<sub>4</sub><sup>–</sup>(aq); K<sub>a1</sub> = y\nHC<sub>2</sub>O<sub>4</sub><sup>–</sup>(aq) ⇌ H<sup>+</sup>(aq) + C<sub>2</sub>O<sub>4</sub><sup>2–</sup>(aq); K<sub>a2</sub> = w"
+   ],
+   [
+    "\\{\\{img:2\\}\\}",
+    "H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) ⇌ 2 H<sup>+</sup>(aq) + C<sub>2</sub>O<sub>4</sub><sup>2–</sup>(aq); K<sub>a</sub> = ?"
+   ]
+  ],
+  "alternativas": {
+   "A": "w – y",
+   "B": "y + w",
+   "D": "y · w"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6111-Q080": {
+  "motivo": "recorte mostra só a figura geométrica após o enunciado; os marcadores {{fonte}} (Textos 1-3 da redação) e 'CLASSIFICAÇÃO PERIÓDICA REDAÇÃO' nas alternativas são de outras páginas, não desta questão",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:\\d+\\})+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*ClaSSifiCaçÃO.*$",
+    ""
+   ]
+  }
+ },
+ "P6127-Q031": {
+  "motivo": "recorte mostra três lacunas (linhas ______) no texto que a extração deixou em branco",
+  "statement_sub": [
+   [
+    "entre este\\n\\ne as algas microscópicas é denominada \\.",
+    "entre este ________ e as algas microscópicas é denominada ________."
+   ],
+   [
+    "tubo digestório\\s*\\n\\.",
+    "tubo digestório ________."
+   ]
+  ]
+ },
+ "_fora": {
+  "P9990-Q068": "a 'tabela' é só a malha vazia da figura (cuba com 3 meios e trajeto do feixe); não há imagem separada da figura nos arquivos, então a figura essencial está perdida e não dá para provar/reconstruir",
+  "P6139-Q067": "alternativas são diagramas p x V; as imagens extraídas estão fragmentadas (eixos soltos, A sem eixo p, C e E sem o diagrama completo), impossível montar com certeza"
+ },
+ "P6127-Q071": {
+  "motivo": "conferido com o recorte: confere; 'Situação 1' e 'Situação 2' são títulos acima das figuras, enunciado e alternativas fiéis"
+ },
+ "P6130-Q019": {
+  "motivo": "conferido com o recorte: confere; o gráfico e a legenda estão na imagem, '(www.buffer.com. Adapted.)' é a fonte; 'woks' está assim no original"
+ },
+ "P6130-Q020": {
+  "motivo": "conferido com o recorte: confere; a legenda 'BOB WORKS FROM HOME...' está dentro da imagem e '(www.pinterest.com)' é a fonte"
+ },
+ "P6130-Q040": {
+  "motivo": "conferido com o recorte: confere; '(https://en.wikipedia.org)' é a fonte da foto, texto fiel"
+ },
+ "P6130-Q069": {
+  "motivo": "conferido com o recorte: confere; 'Esse circuito' é o início do pedido após a figura, rótulos C1, C2, L1, L2, x, y e 127 V estão na imagem"
+ },
+ "P6132-Q018": {
+  "motivo": "conferido com o recorte: confere; o texto do anúncio está dentro da imagem, '(www.aaronbraver.com. Adapted.)' é a fonte"
+ },
+ "P6132-Q025": {
+  "motivo": "conferido com o recorte: confere; '(www.sopitas.com)' é a fonte, a legenda 'Tortura, nunca mais' está dentro do croqui"
+ },
+ "P6132-Q031": {
+  "motivo": "conferido com o recorte: confere; '(https://educa.ibge.gov.br)' é a fonte da anamorfose"
+ },
+ "P6132-Q032": {
+  "motivo": "conferido com o recorte: confere; título 'As rugas de um país' está na imagem e a fonte é o texto solto"
+ },
+ "P6132-Q034": {
+  "motivo": "conferido com o recorte: confere; '(http://profissionaldebiologia.blogspot.com)' é a fonte da foto"
+ },
+ "P6132-Q047": {
+  "motivo": "conferido com o recorte: confere; a tabela de frequências (X 0,2/0,8→0,4/0,6; Y 0,4/0,6→0,4/0,6; Z 0,3/0,7→0,5/0,5) está na imagem e o texto está fiel"
+ },
+ "P6132-Q052": {
+  "motivo": "conferido com o recorte: confere; a tabela de massas está inteira na imagem e o texto está fiel"
+ },
+ "P6135-Q018": {
+  "motivo": "conferido com o recorte: confere; o infográfico está na imagem e '(https://yourmobile.com. Adapted.)' é a fonte"
+ },
+ "P6135-Q020": {
+  "motivo": "conferido com o recorte: confere; '(www.artesvelata.it)' é a fonte do afresco"
+ },
+ "P6135-Q038": {
+  "motivo": "conferido com o recorte: confere; '(https://denstoredanske.lex.dk)' é a fonte da foto"
+ },
+ "P6135-Q048": {
+  "motivo": "conferido com o recorte: confere; a tabela (40,0 g; 10,0 mL, d = 0,89 g/mL; X) está inteira na imagem"
+ },
+ "P6135-Q062": {
+  "motivo": "conferido com o recorte: confere; o quadro de produtos e substâncias está inteiro na imagem"
+ },
+ "P6137-Q025": {
+  "motivo": "conferido com o recorte: confere; '(www.gov.br)' é a fonte da imagem"
+ },
+ "P6137-Q037": {
+  "motivo": "conferido com o recorte: confere; '(https://em-lab.berkeley.edu)' é a fonte da micrografia"
+ },
+ "P6137-Q048": {
+  "motivo": "conferido com o recorte: confere; o gráfico e a tabela de pontos de fusão e ebulição estão nas imagens 1 e 2, texto e alternativas fiéis"
+ },
+ "P6137-Q056": {
+  "motivo": "conferido com o recorte: confere; a tabela de entalpias está na imagem; a equação do enunciado está fiel (a seta de reação é omitida no texto extraído, mas o texto da questão confere)"
+ },
+ "P6137-Q062": {
+  "motivo": "conferido com o recorte: confere; o quadro e o pictograma estão nas imagens 1 e 2, '(https://ec.europa.eu)' é a fonte"
+ },
+ "P6137-Q063": {
+  "motivo": "conferido com o recorte: confere; '(www.jamesvernacotola.com)' é a fonte da foto"
+ },
+ "P6137-Q068": {
+  "motivo": "conferido com o recorte: confere; '(https://gallerix.org)' é a fonte do quadro"
+ },
+ "P6137-Q074": {
+  "motivo": "conferido com o recorte: confere; a imagem 1 traz o início do enunciado com as equações das retas, a imagem 2 o gráfico, 'fora de escala' é legenda do gráfico"
+ },
+ "P6130-Q080": {
+  "motivo": "recorte mostra o enunciado sem texto antes dele; os marcadores {{fonte:1}} e {{fonte:2}} do início são dos textos da redação (que vêm depois da questão) e a alternativa E tem '**redação**' colado, que é título da seção seguinte",
+  "statement_sub": [
+   [
+    "(?s)^\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P6137-Q080": {
+  "motivo": "recorte: enunciado 'Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função p(t) = 3,14·3^((t+1)/4), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição...'; o extrator embaralhou a ordem, deixou {{fonte}} dos textos da redação no meio e a fórmula como imagem (img1 lida: p(t) = 3,14 · 3^((t+1)/4), que fornece); alternativa E tem '**redação**' colado",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função \\(p(t) = 3{,}14 \\cdot 3^{\\frac{t+1}{4}}\\), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição. De acordo com esse modelo, o ano em que o valor dessa figurinha passou a valer 9 vezes o valor que esse colecionador pagou por ela foi"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P6132-Q053": {
+  "motivo": "recorte: Par 2 é texto, CH3 – CH2 – CH2 – CH3 (butano) e CH3 – CH2 – CH2 – CH2 – CH3 (pentano); o extrator quebrou as fórmulas em fragmentos soltos",
+  "statement_sub": [
+   [
+    "(?s)CH CH CH CH\\n\\n3 .*?pentano",
+    "CH<sub>3</sub> – CH<sub>2</sub> – CH<sub>2</sub> – CH<sub>3</sub>\n\nbutano\n\nCH<sub>3</sub> – CH<sub>2</sub> – CH<sub>2</sub> – CH<sub>2</sub> – CH<sub>3</sub>\n\npentano"
+   ]
+  ]
+ },
+ "P6137-Q064": {
+  "motivo": "recorte: o enunciado termina 'A intensidade da força N_Y (vetor) que a base Y aplica na prateleira é de'; o extrator perdeu a parte com o vetor e ficou só 'é de'",
+  "statement_sub": [
+   [
+    "(?s)\\n\\né de\\s*$",
+    "\n\nA intensidade da força N<sub>Y</sub> que a base Y aplica na prateleira é de"
+   ]
+  ]
+ },
+ "P6132-Q054": {
+  "motivo": "conferido com o recorte: confere; a tabela de sais (carga, raio, temperatura de fusão com t, q, r) está inteira na imagem e as alternativas estão fiéis"
+ },
+ "P6111-Q074": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas desenhadas (raízes quadradas); imagem 1 é a figura da circunferência (mantida)",
+  "alternativas": {
+   "A": "\\(\\sqrt{26}\\).",
+   "B": "\\(\\sqrt{14}\\).",
+   "C": "\\(3\\sqrt{2}\\).",
+   "D": "\\(2\\sqrt{5}\\).",
+   "E": "\\(2\\sqrt{3}\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6115-Q061": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações com π nas alternativas; imagem 1 é o velocímetro (figura, mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{\\pi}{30}\\)",
+   "B": "\\(\\frac{\\pi}{20}\\)",
+   "C": "\\(\\frac{\\pi}{3}\\)",
+   "D": "\\(\\frac{\\pi}{2}\\)",
+   "E": "\\(\\frac{\\pi}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6115-Q062": {
+  "motivo": "conferido no recorte: imagens 2, 3 e 4 são os vetores E, P e N (setas sobre as letras) que ficaram soltos no começo; voltam para os parênteses do enunciado; imagem 1 é a figura da xícara (mantida)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\n\\{\\{img:3\\}\\}\\n\\n\\{\\{img:4\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "peso \\(\\s*\\), empuxo \\(\\s*\\) e normal \\(\\s*\\)",
+    "peso (\\(\\vec{P}\\)), empuxo (\\(\\vec{E}\\)) e normal (\\(\\vec{N}\\))"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P6115-Q070": {
+  "motivo": "conferido no recorte: imagens 3, 4 e 5 são as alternativas A, C e E (2B√2, B√2, 2B); a alternativa D (B) estava vazia e foi lida no recorte; imagens 1 e 2 são figuras (mantidas)",
+  "alternativas": {
+   "A": "\\(2B\\sqrt{2}\\)",
+   "C": "\\(B\\sqrt{2}\\)",
+   "D": "\\(B\\)",
+   "E": "\\(2B\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5
+  ]
+ },
+ "P6119-Q064": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações com V0 e g nas alternativas; imagem 1 é a montanha-russa (figura, mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{V_0^2}{g}\\)",
+   "B": "\\(\\frac{2g}{V_0^2}\\)",
+   "C": "\\(\\frac{2V_0^2}{g}\\)",
+   "D": "\\(\\frac{g}{V_0^2}\\)",
+   "E": "\\(\\frac{V_0^2}{2g}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6119-Q068": {
+  "motivo": "conferido no recorte: imagem 2 é a fração d_A/d_B do enunciado; imagem 1 é a figura das cargas (mantida)",
+  "statement_sub": [
+   [
+    "a\\n\\n\\{\\{img:2\\}\\}\\n\\nrazão [^\\n]*? deve ser igual a",
+    "a razão \\(\\frac{d_A}{d_B}\\) deve ser igual a"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6119-Q078": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações (coeficiente angular) nas alternativas; imagem 1 é a malha com a reta (figura, mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{2}{3}\\)",
+   "E": "\\(\\frac{3}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6119-Q079": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são as alternativas com raízes",
+  "alternativas": {
+   "A": "\\(3+2\\sqrt{2}\\)",
+   "B": "\\(6+4\\sqrt{2}\\)",
+   "C": "\\(6+2\\sqrt{5}\\)",
+   "D": "\\(7+4\\sqrt{3}\\)",
+   "E": "\\(4+2\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6119-Q080": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações das alternativas A a E (1/5, 24/25, 7/25, 7/10, 2/5); a E estava misturada com o título da Redação. O enunciado do recorte tem, depois da figura, a frase com sen 36º, cos 36º e o arco ABC, que o extrator não trouxe; as 4 fontes e o texto depois das alternativas são da Redação da página, não da questão, e saem. Imagem 1 é a circunferência trigonométrica (mantida). Gabarito não alterado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na circunferência trigonométrica da figura, os arcos destacados em vermelho têm medidas iguais e o ângulo BÔC mede 36º.\n\n{{img:1}}\n\nConsiderando as aproximações \\(\\operatorname{sen} 36^\\circ = \\frac{3}{5}\\) e \\(\\cos 36^\\circ = \\frac{4}{5}\\) e sendo \\(\\alpha\\) a medida do arco \\(\\overset{\\frown}{ABC}\\), o valor de \\(\\operatorname{sen}\\,\\alpha\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\)",
+   "B": "\\(\\frac{24}{25}\\)",
+   "C": "\\(\\frac{7}{25}\\)",
+   "D": "\\(\\frac{7}{10}\\)",
+   "E": "\\(\\frac{2}{5}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6121-Q069": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações com Ω nas alternativas (a B é mesmo 3/3 Ω no recorte); imagem 1 é o gráfico (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{5}\\) \\(\\Omega\\)",
+   "B": "\\(\\frac{3}{3}\\) \\(\\Omega\\)",
+   "C": "\\(\\frac{3}{5}\\) \\(\\Omega\\)",
+   "D": "\\(\\frac{1}{3}\\) \\(\\Omega\\)",
+   "E": "\\(\\frac{1}{6}\\) \\(\\Omega\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6121-Q075": {
+  "motivo": "conferido no recorte: imagens 1 (segmento QS) e 3 (arco QR) são símbolos do enunciado; imagens 4 e 5 são alternativas; B, D e E estavam vazias e foram lidas no recorte; imagem 2 é a figura (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, o arco de circunferência \\(\\overset{\\frown}{QR}\\) está centrado em P e possui o mesmo comprimento que o segmento de reta \\(\\overline{QS}\\), cuja reta suporte é tangente, em Q, à circunferência que contém o referido arco.\n\n{{img:2}}\n\nSendo A<sub>QR</sub> a área do setor circular de centro P e arco \\(\\overset{\\frown}{QR}\\), e sendo A<sub>PQS</sub> a área do triângulo PQS, é correto afirmar que a diferença A<sub>QR</sub> – A<sub>PQS</sub>, na unidade de medida de comprimento dos dados, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{\\pi}{2}\\)",
+   "B": "\\(-\\pi\\)",
+   "C": "\\(-\\frac{\\pi}{2}\\)",
+   "D": "\\(\\pi\\)",
+   "E": "\\(0\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6121-Q077": {
+  "motivo": "conferido no recorte: imagem 1 é a fórmula A = -log(I/I0) e imagem 2 é I/I0 = 0,32, ambas soltas no começo; voltam para o lugar delas no enunciado (que também tinha hifens de quebra de linha)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em espectrometria, define-se absorbância (A) como sendo a capacidade intrínseca de um material de absorver radiação em determinada frequência. A fórmula de cálculo de A é dada por \\(A = -\\log\\left(\\frac{I}{I_0}\\right)\\), sendo I a intensidade da luz de determinado comprimento de onda, e I<sub>0</sub> a intensidade da luz incidente antes que ela entre na amostra do material. Se determinado material possui \\(\\frac{I}{I_0} = 0{,}32\\), e considerando log 2 = 0,30 nos cálculos finais, o valor numérico de A desse material é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6121-Q078": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são frações nas alternativas",
+  "alternativas": {
+   "A": "\\(\\frac{1}{84}\\)",
+   "B": "\\(\\frac{1}{54}\\)",
+   "C": "\\(\\frac{5}{72}\\)",
+   "D": "\\(\\frac{1}{24}\\)",
+   "E": "\\(\\frac{1}{36}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6121-Q079": {
+  "motivo": "conferido no recorte: imagem 2 é o símbolo do segmento AB (solto no começo; volta para o enunciado); imagens 3 a 7 são as alternativas com 'cm'; imagem 1 é a figura dos quadrados (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica três quadrados, sendo conhecidas as áreas de dois deles. Cada quadrado possui um vértice sobre a reta r e dois sobre a reta s.\n\n{{img:1}}\n\nSendo A e B vértices do quadrado maior e do quadrado menor, respectivamente, a medida do segmento \\(\\overline{AB}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "17 cm",
+   "B": "\\(\\frac{52}{3}\\) cm",
+   "C": "\\(\\frac{49}{3}\\) cm",
+   "D": "16 cm",
+   "E": "\\(\\frac{46}{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6121-Q080": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas com raiz/fração e 'cm' (a E estava misturada com o título da Redação); as 3 fontes e o texto depois das alternativas são da Redação da página, não da questão, e saem; imagem 1 é a seringa (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe as medidas indicadas em uma seringa cilíndrica.\n\n{{img:1}}\n\nO raio interno do cilindro reto que compõe essa seringa é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{\\frac{5}{\\pi}}\\) cm",
+   "B": "\\(\\frac{5}{\\pi}\\) cm",
+   "C": "\\(\\sqrt{\\frac{\\pi}{5}}\\) cm",
+   "D": "\\(\\sqrt{\\frac{10}{\\pi}}\\) cm",
+   "E": "\\(\\frac{10}{\\pi}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6125-Q061": {
+  "motivo": "conferido no recorte: imagem 2 é a fração x/y do enunciado (estava solta no meio); imagens 3 a 7 são frações das alternativas; imagem 1 é o sistema de polias (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O bloco A, homogêneo e com a forma de um paralelepípedo reto-retângulo, é mantido em equilíbrio pelo bloco B por meio de um sistema formado por duas polias e dois fios ideais. Os fios são verticais e estão presos ao bloco A em dois pontos convenientes de modo que sua base se mantenha paralela ao solo horizontal, sem apresentar movimento de rotação ou de translação.\n\n{{img:1}}\n\nSabendo que as distâncias entre as retas verticais que passam pelos fios distam x e y do centro de massa (CM) do bloco A, a razão \\(\\frac{x}{y}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3}{4}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{1}{2}\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6125-Q063": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas com raiz; imagem 1 é a semiesfera (mantida)",
+  "alternativas": {
+   "A": "\\(\\sqrt{3 \\cdot g \\cdot R}\\)",
+   "B": "\\(2 \\cdot \\sqrt{g \\cdot R}\\)",
+   "C": "\\(\\sqrt{g \\cdot R}\\)",
+   "D": "\\(3 \\cdot \\sqrt{g \\cdot R}\\)",
+   "E": "\\(\\sqrt{2 \\cdot g \\cdot R}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q066": {
+  "motivo": "conferido no recorte: a imagem 2 trazia o fim do enunciado (n_A/n_B é igual a) junto com a alternativa A (x/y); as alternativas B a E (imagens 3 a 6) estavam soltas entre os rótulos; n_A ficou sem o índice no texto; imagem 1 é o corpo esférico (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas semiesferas transparentes, A e B, feitas de materiais diferentes, são perfeitamente justapostas, constituindo um único corpo de formato esférico. Esse corpo apresenta um eixo de simetria (E), que passa pelo centro C e é perpendicular às bases das duas semiesferas.\n\n{{img:1}}\n\nUm raio de luz monocromático incide perpendicularmente na semiesfera A em um ponto que dista x do eixo E, atravessa todo o corpo e emerge perpendicularmente à semiesfera B, em um ponto que dista y de E. Sabendo-se que o raio incidente, o raio emergente e o eixo E são coplanares, e que \\(n_A\\) e \\(n_B\\) são os índices de refração absolutos de A e B, a razão \\(\\frac{n_A}{n_B}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{x}{y}\\)",
+   "B": "\\(\\frac{x+y}{y}\\)",
+   "C": "\\(\\sqrt{\\frac{y}{x}}\\)",
+   "D": "\\(\\frac{x+y}{x}\\)",
+   "E": "\\(\\frac{y}{x}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q075": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são as alternativas com raiz e fração (tangente em função de x = cos 10º)",
+  "alternativas": {
+   "A": "\\(\\sqrt{\\frac{1+x^2}{x}}\\)",
+   "B": "\\(\\frac{\\sqrt{1+x^2}}{x}\\)",
+   "C": "\\(\\frac{1-x^2}{x}\\)",
+   "D": "\\(\\frac{\\sqrt{1-x^2}}{x}\\)",
+   "E": "\\(\\sqrt{\\frac{1-x^2}{x}}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6125-Q076": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas com raiz; imagem 1 é o gráfico com o retângulo (mantida)",
+  "alternativas": {
+   "A": "\\(3\\sqrt{3}\\)",
+   "B": "\\(2\\sqrt{10}\\)",
+   "C": "\\(4\\sqrt{3}\\)",
+   "D": "\\(2\\sqrt{5}\\)",
+   "E": "\\(5\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q077": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações das alternativas; o enunciado perdeu 'que AB, CF, CS e BI são quatro de suas diagonais' (segmentos com traço em cima), lido no recorte; imagem 1 é o hexágono (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, FACISB é um hexágono regular de lado 3 cm, sendo que \\(\\overline{AB}\\), \\(\\overline{CF}\\), \\(\\overline{CS}\\) e \\(\\overline{BI}\\) são quatro de suas diagonais.\n\n{{img:1}}\n\nSorteando-se ao acaso um ponto da região poligonal FACISB, a probabilidade de que ele esteja na região poligonal BPCQ é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{7}{12}\\)",
+   "B": "\\(\\frac{5}{9}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(\\frac{9}{20}\\)",
+   "E": "\\(\\frac{4}{9}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q078": {
+  "motivo": "conferido no recorte: imagem 1 é o arco BD (símbolo solto no começo); o enunciado perdeu 'um arco de circunferência de centro A e raio AD', lido no recorte; imagem 2 é o bloco de concreto (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa de arquitetura planeja erguer um bloco maciço de concreto, de bases congruentes, sobre parte de um quadrado ABCD, marcado sobre o chão. O lado do quadrado mede 6 m, a altura do bloco de concreto medirá 3 m (BF = DG = CE) e \\(\\overset{\\frown}{BD}\\) é um arco de circunferência de centro A e raio \\(\\overline{AD}\\).\n\n{{img:2}}\n\nAdotando π = 3,1, o volume desse bloco de concreto será igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6127-Q063": {
+  "motivo": "conferido no recorte: imagens 2 a 5 são as alternativas A a D; a E (v0/2) estava vazia por corte no fim do recorte e foi lida na página do PDF; imagem 1 é a figura do garoto (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{v_0}{3}\\)",
+   "B": "\\(\\frac{v_0}{4}\\)",
+   "C": "\\(\\frac{2v_0}{3}\\)",
+   "D": "\\(\\frac{v_0}{6}\\)",
+   "E": "\\(\\frac{v_0}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6127-Q064": {
+  "motivo": "conferido no recorte: imagem 1 é o vetor R_Ar (solto no começo; volta para o parêntese do enunciado); imagem 2 é o veículo (mantida)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "do ar \\(\\s*\\)?\\s*, calculada|do ar , calculada",
+    "do ar (\\(\\vec{R}_{Ar}\\)), calculada"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6127-Q073": {
+  "motivo": "conferido no recorte: imagem 1 era os segmentos PQ e QR; imagem 2 era o arco RP e o ângulo PQR com 'de medida igual a'; ambas eram símbolos do enunciado e voltam para o lugar; imagem 3 é o percurso na malha (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica o percurso do treino de corrida de um atleta de longa distância. A corrida começa no ponto P, depois o atleta segue, em linha reta, até Q e, de lá, também em linha reta, vai até R. Os trechos \\(\\overline{PQ}\\) e \\(\\overline{QR}\\) têm o mesmo comprimento. No trecho de volta, o atleta corre sobre um arco \\(\\overset{\\frown}{RP}\\) de circunferência de centro Q e ângulo central \\(P\\hat{Q}R\\) de medida igual a 120º, chegando novamente ao ponto P e, de lá, segue em linha reta até o ponto C, local onde conclui seu treino.\n\n{{img:3}}\n\nConsiderando a medida indicada na malha quadriculada e adotando no cálculo final π = 3, o percurso total de treino desse atleta tem"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6127-Q074": {
+  "motivo": "conferido no recorte: imagens 2 e 3 são 1/4 e -1/4 (alternativas C e E); as alternativas A (1/2), B (1), D (0) estavam vazias e foram lidas no recorte; imagem 1 é o gráfico (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "1",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "0",
+   "E": "\\(-\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6127-Q075": {
+  "motivo": "conferido no recorte: alternativas A (2) e D (3) estavam como imagem de página inteira, B, C e E eram √3, 2√3/3 e 3√3/2; todas lidas no recorte. A imagem 1 (figura com a tabela de seno/cosseno/tangente e a frase final 'Admitindo que AB = 3 cm e BC = 3√3 cm... PQ') é mantida como está",
+  "alternativas": {
+   "A": "2",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(\\frac{2\\sqrt{3}}{3}\\)",
+   "D": "3",
+   "E": "\\(\\frac{3\\sqrt{3}}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6127-Q077": {
+  "motivo": "conferido no recorte: imagens 2 a 5 são frações das alternativas A a D; a E (1/3) estava vazia por corte no recorte e foi lida na página do PDF; imagem 1 são as cartas (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{3}\\)",
+   "B": "\\(\\frac{1}{6}\\)",
+   "C": "\\(\\frac{3}{4}\\)",
+   "D": "\\(\\frac{1}{4}\\)",
+   "E": "\\(\\frac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6130-Q068": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são as alternativas com λ1 e λ6",
+  "alternativas": {
+   "A": "\\(\\lambda_1 = \\frac{1}{2}\\lambda_6\\)",
+   "B": "\\(\\lambda_1 = \\frac{1}{4}\\lambda_6\\)",
+   "C": "\\(\\lambda_1 = 2\\lambda_6\\)",
+   "D": "\\(\\lambda_1 = 4\\lambda_6\\)",
+   "E": "\\(\\lambda_1 = 8\\lambda_6\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6130-Q073": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são frações das alternativas",
+  "alternativas": {
+   "A": "\\(\\frac{1}{40}\\)",
+   "B": "\\(\\frac{1}{85}\\)",
+   "C": "\\(\\frac{1}{18}\\)",
+   "D": "\\(\\frac{1}{190}\\)",
+   "E": "\\(\\frac{1}{9}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6139-Q024": {
+  "motivo": "conferido com o recorte: confere; o texto solto é só o crédito da fonte do cartaz, que está no recorte."
+ },
+ "P6139-Q034": {
+  "motivo": "No recorte, as pirâmides I e II ficam na imagem 1 (com o título 'Pirâmide etária II' dentro dela) e a pirâmide III é a imagem 2, que fica abaixo do rótulo 'Pirâmide etária III'; no texto a imagem 2 estava no começo, antes do enunciado. Reordenado sem alterar texto.",
+  "statement_sub": [
+   [
+    "^\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "Pirâmide etária III\\s*\\{\\{fonte:1\\}\\}",
+    "Pirâmide etária III\n\n{{img:2}}\n\n{{fonte:1}}"
+   ]
+  ]
+ },
+ "P6139-Q059": {
+  "motivo": "A imagem 1 mostra só a linha do Zn2+ (cortada); Hg2+ (7 – 14) e Pb2+ (9 – 11) ficaram como texto solto. Tabela completa do recorte reconstruída em texto (Zn 7–9, Hg 7–14, Pb 9–11) e alternativas com marcação de negrito/sobrescrito quebrada normalizadas.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*7 – 14\\s*Hg<sup>2\\+</sup>\\s*9 – 11\\s*Pb<sup>2\\+</sup>",
+    "| Íon metálico | pH ótimo |\n|---|---|\n| Zn<sup>2+</sup> | 7 – 9 |\n| Hg<sup>2+</sup> | 7 – 14 |\n| Pb<sup>2+</sup> | 9 – 11 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "10<sup>–7</sup> mol/L.",
+   "B": "10<sup>–9</sup> mol/L.",
+   "C": "10<sup>–10</sup> mol/L.",
+   "D": "10<sup>–11</sup> mol/L.",
+   "E": "10<sup>–14</sup> mol/L."
+  }
+ },
+ "P6139-Q080": {
+  "motivo": "Recorte: tg α = 10/9 e tg β = 1/2 (frações perdidas no texto); os 3 {{fonte}} são as fontes dos textos da Redação (Forbes, Infomoney, IAB), que vazaram para o enunciado; alternativa E trazia 'redação' (cabeçalho da página); o texto depois da E é a Redação (não há questão 81), apagado.",
+  "statement_sub": [
+   [
+    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
+    ""
+   ],
+   [
+    "tg α = e tg β = ,",
+    "tg \\(\\alpha\\) = \\(\\frac{10}{9}\\) e tg \\(\\beta\\) = \\(\\frac{1}{2}\\),"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P9990-Q032": {
+  "motivo": "conferido com o recorte: confere; '(https://br.freepik.com)' é o crédito da foto."
+ },
+ "P9990-Q038": {
+  "motivo": "conferido com o recorte: confere; '(https://easttroy.org)' é o crédito da foto."
+ },
+ "P9990-Q046": {
+  "motivo": "conferido com o recorte: confere; a tabela de Mohs está na imagem e o enunciado e as alternativas batem com o recorte."
+ },
+ "P9990-Q063": {
+  "motivo": "conferido com o recorte: confere; '(https://tinyurl.com)' é o crédito da foto."
+ },
+ "P6111-Q067": {
+  "motivo": "Recorte: período T = 2π√(M_A/k_A) (raiz e π perdidos e frase embaralhada); alternativas A, C, E eram imagens: T, 4·T, 2·T.",
+  "statement_sub": [
+   [
+    "(?s)movimento\\s*T = 2\\..*?\\(cid:31\\)",
+    "movimento harmônico simples (MHS) de período \\(T = 2\\pi\\sqrt{\\frac{M_{A}}{k_{A}}}\\)."
+   ],
+   [
+    "e a mola\\s*por outra",
+    "e a mola por outra"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(T\\)",
+   "C": "\\(4 \\cdot T\\)",
+   "E": "\\(2 \\cdot T\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P6119-Q052": {
+  "motivo": "Recorte: a seta de reação (→) entre os reagentes e os produtos não saiu no texto; expoente do íon na alternativa A é –1 (negrito quebrado); 'grupo —NH2' com travessão.",
+  "statement_sub": [
+   [
+    "7CO\\(NH<sub>2</sub>\\)<sub>2</sub> 3CeO<sub>2</sub>",
+    "7CO(NH<sub>2</sub>)<sub>2</sub> \\(\\longrightarrow\\) 3CeO<sub>2</sub>"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "\\(NO<sub>3</sub>\\)<sub>3</sub>\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "(NO<sub>3</sub>)<sub>3</sub><sup>–1</sup>"
+   ],
+   "D": [
+    "grupo –– NH",
+    "grupo — NH"
+   ]
+  }
+ },
+ "P6119-Q062": {
+  "motivo": "Recorte: a força é o vetor F (seta sobre F) nas três ocorrências, que sumiram do texto; 'mó-/dulo' separado por quebra.",
+  "statement_sub": [
+   [
+    "uma força , paralela",
+    "uma força \\(\\vec{F}\\), paralela"
+   ],
+   [
+    "intensidade da força , a partir",
+    "intensidade da força \\(\\vec{F}\\), a partir"
+   ],
+   [
+    "mó-\\s*dulo da força no intervalo",
+    "módulo da força \\(\\vec{F}\\) no intervalo"
+   ]
+  ]
+ },
+ "P6119-Q063": {
+  "motivo": "Recorte: força média \\(\\vec{F}_m\\) (vetor com índice m) estava incompleta no texto.",
+  "statement_sub": [
+   [
+    "\\(\\s*<sub>m</sub>\\)",
+    "(\\(\\vec{F}_{m}\\))"
+   ]
+  ]
+ },
+ "P6119-Q070": {
+  "motivo": "Recorte: campo magnético é o vetor B (seta sobre B) nas duas ocorrências, que sumiram do texto.",
+  "statement_sub": [
+   [
+    "uniforme , com direção",
+    "uniforme \\(\\vec{B}\\), com direção"
+   ],
+   [
+    "no campo , para manter",
+    "no campo \\(\\vec{B}\\), para manter"
+   ]
+  ]
+ },
+ "P6125-Q070": {
+  "motivo": "Recorte: campo magnético é o vetor B; alternativas A–E eram imagens (fórmulas de k) e foram transcritas do recorte.",
+  "statement_sub": [
+   [
+    "uni-\\s*forme perpendicular",
+    "uniforme \\(\\vec{B}\\) perpendicular"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(k = \\frac{B \\cdot E \\cdot L}{R \\cdot \\Delta h}\\)",
+   "B": "\\(k = \\frac{R \\cdot L}{B \\cdot E \\cdot \\Delta h}\\)",
+   "C": "\\(k = \\frac{B \\cdot E \\cdot \\Delta h}{R \\cdot L}\\)",
+   "D": "\\(k = \\frac{B \\cdot E}{R \\cdot L}\\)",
+   "E": "\\(k = \\frac{R \\cdot L}{B \\cdot E}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6127-Q058": {
+  "motivo": "Recorte: seta de reação (→) entre os reagentes e C6H12O6 não saiu no texto.",
+  "statement_sub": [
+   [
+    "6H<sub>2</sub>O \\(\\*g\\*\\) C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+    "6H<sub>2</sub>O (*g*) \\(\\longrightarrow\\) C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>"
+   ]
+  ]
+ },
+ "P6130-Q070": {
+  "motivo": "Recorte: velocidade é o vetor v e o campo é o vetor B; a imagem 1 (pequeno 'B' com seta) estava solta no começo do enunciado e é o símbolo do campo na frase; símbolos de v e B transcritos.",
+  "statement_sub": [
+   [
+    "^\\{\\{img:1\\}\\}\\s*",
+    ""
+   ],
+   [
+    "com\\s*velocidade horizontal , em",
+    "com velocidade horizontal \\(\\vec{v}\\), em"
+   ],
+   [
+    "campo magnético , uniforme",
+    "campo magnético \\(\\vec{B}\\), uniforme"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6132-Q080": {
+  "motivo": "Recorte: a sequência de 8 comandos do texto confere com o recorte; a alternativa E é o desenho (imagem 7) e a palavra 'redação' é cabeçalho da página seguinte; o texto depois da E é a Redação (não é questão do banco), apagado. Os 3 {{fonte}} do enunciado são fontes dos textos da Redação e foram removidos.",
+  "alternativas": {
+   "E": "{{img:7}}"
+  },
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P6137-Q075": {
+  "motivo": "Recorte: tg α = 3/4 (fração perdida no texto).",
+  "statement_sub": [
+   [
+    "tg α = , a área",
+    "tg \\(\\alpha\\) = \\(\\frac{3}{4}\\), a área"
+   ]
+  ]
+ },
+ "P6107-Q060": {
+  "motivo": "Recorte: enunciado e alternativas conferem; os {{fonte:1}} e {{fonte:2}} do começo são as fontes dos textos da Redação (Praxedes, Perrone-Moysés) e o texto depois da E é a Tabela Periódica da página e a Redação (não é questão do banco): removidos.",
+  "statement_sub": [
+   [
+    "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6115-Q080": {
+  "motivo": "Recorte: enunciado, gráficos e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e 'REdaçÃO' é cabeçalho da página seguinte na alternativa E; o texto depois da E é a Redação (não há questão 81): removidos.",
+  "statement_sub": [
+   [
+    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?i)\\s*\\*\\*redaçã?o\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6125-Q080": {
+  "motivo": "Recorte: enunciado e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e '**redação**' é cabeçalho da página seguinte na alternativa E; texto depois da E é a Redação (não há questão 81): removidos.",
+  "statement_sub": [
+   [
+    "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6127-Q080": {
+  "motivo": "Recorte: enunciado e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e '**redação**' é cabeçalho da página seguinte na alternativa E; texto depois da E é a Redação (não há questão 81): removidos.",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P9990-Q080": {
+  "motivo": "Recorte: a média é X̄ (X com barra), que saiu como 'X'; frase cortada por quebra ('per-' / 'maneceu') com 4 {{fonte}} no meio, que são fontes dos textos da Redação; '**redação**' na alternativa E é cabeçalho da página seguinte; texto depois da E é a Redação (não há questão 81): corrigidos/removidos.",
+  "statement_sub": [
+   [
+    "pessoas,\\s*em cm, é igual a X\\. Em certo",
+    "pessoas, em cm, é igual a \\(\\bar{X}\\). Em certo"
+   ],
+   [
+    "restantes per-\\s*(?:\\{\\{fonte:\\d\\}\\}\\s*)+maneceu, em cm, igual a X\\.",
+    "restantes permaneceu, em cm, igual a \\(\\bar{X}\\)."
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6107-Q002": {
+  "motivo": "enunciado e alternativas conferem; o texto depois da E é o texto-base 'A última crônica' (Fernando Sabino) das questões 03 a 05, não desta questão."
+ },
+ "P6107-Q005": {
+  "motivo": "enunciado e alternativas conferem; o texto depois da E é o texto-base 'Os jornais' (Rubem Braga) das questões 06 a 08."
+ },
+ "P6107-Q008": {
+  "motivo": "enunciado e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho 'Considere o trecho publicado no Diário da Saúde...' (removido); o texto depois da E é o texto-base das questões 09 e 10.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6111-Q004": {
+  "motivo": "trecho 'ti- nham' (hífen de quebra de linha) corrigido para 'tinham'; a alternativa E trazia colado o cabeçalho do poema (removido); o texto depois da E é o poema 'Mãos dadas' das questões 05 a 07.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "ti- nham",
+    "tinham"
+   ]
+  ]
+ },
+ "P6111-Q007": {
+  "motivo": "enunciado e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho do texto de Antonio Candido (removido); o texto depois da E é o texto-base das questões 08 a 10.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6111-Q010": {
+  "motivo": "enunciado e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho em inglês (removido); o texto depois da E é o texto-base das questões 11 a 16.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6111-Q016": {
+  "motivo": "enunciado e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho em inglês (removido); o texto depois da E é o texto-base das questões 17 a 20.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6111-Q052": {
+  "motivo": "expoente 'mol^–1' (negrito quebrado) e sinal '×' corrigidos no enunciado; a alternativa E trazia colado o cabeçalho 'Analise as informações...' (removido); o texto depois da E (com a imagem 1) é o texto-base das questões 53 a 55.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "6,0 x 10<sup>23</sup> mol\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "6,0 × 10<sup>23</sup> mol<sup>–1</sup>"
+   ]
+  ]
+ },
+ "P6111-Q058": {
+  "motivo": "enunciado, figura e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho 'Leia o texto para responder às questões 59 e 60' (removido); o texto depois da E é o texto-base dessas questões.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6115-Q002": {
+  "motivo": "enunciado e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho do romance (removido); o texto depois da E é o texto-base das questões 03 a 05.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6127-Q001": {
+  "motivo": "enunciado, imagem (cartum com legenda) e alternativas conferem; o texto depois da E é o texto-base 'Marcha fúnebre' das questões 02 a 09."
+ },
+ "P6130-Q003": {
+  "motivo": "enunciado e alternativas A-D conferem; a alternativa E trazia colado o cabeçalho do texto de Bernardo Carvalho (removido); o texto depois da E é o texto-base das questões 04 a 07.",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s+(?:Leia|Read|Analise|Considere) .*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6132-Q001": {
+  "motivo": "enunciado, imagem (tira com nota 'row: discussão') e alternativas conferem; o texto depois da E é o texto-base 'A opinião em palácio' das questões 02 a 05."
+ },
+ "P6132-Q005": {
+  "motivo": "enunciado e alternativas conferem; o texto depois da E é o soneto de Camões das questões 06 a 08."
+ },
+ "P6132-Q008": {
+  "motivo": "enunciado e alternativas conferem; o texto depois da E é o comentário crítico de João Pacheco das questões 09 e 10."
+ },
+ "P6132-Q010": {
+  "motivo": "enunciado e alternativas conferem; o texto depois da E é o texto em inglês das questões 11 a 17."
+ },
+ "_texto_base_seguinte": {
+  "P6107-Q002": "apos_alternativas inteiro, começando em 'Leia o fragmento do texto *A última crônica*, de Fernando Sabino, para responder às questões de números **03** a **05**.' e terminando em '...que fosse pura como esse sorriso.', é o texto-base das questões 03, 04 e 05 (a {{fonte:1}} do início desta questão deve ser a fonte desse texto: '(A companheira de viagem, 1965.)'; a tira das questões 01-02 não aparece nesta questão).",
+  "P6107-Q005": "apos_alternativas inteiro, começando em 'Leia o trecho de *Os jornais*, de Rubem Braga, para responder às questões de números **06** a **08**.' e terminando em '...a vida...*', é o texto-base das questões 06, 07 e 08 ({{fonte:1}} do início desta questão provavelmente é a fonte desse texto: '(A borboleta amarela, 1980. Adaptado.)').",
+  "P6107-Q008": "Cabeçalho tirado da alternativa E: 'Considere o trecho publicado no *Diário da Saúde*, em 22.07.2011, para responder às questões de números **09** e **10**.'; apos_alternativas inteiro, começando em '*A celebrada chegada da rede social* Google+ *abriu um debate...' e terminando em '...a multiplicidade das relações humanas”.*', é o texto-base das questões 09 e 10 ({{fonte:1}} do início desta questão é a fonte desse texto: '(Tom de Castella. www.diariodasaude.com.br. Adaptado.)').",
+  "P6111-Q004": "Cabeçalho tirado da alternativa E: 'Leia o poema de Carlos Drummond de Andrade para responder às questões de números **05** a **07**.'; apos_alternativas inteiro, começando em 'Mãos dadas  Não serei o poeta de um mundo caduco.' e terminando em '...a vida presente.', é o poema-base das questões 05, 06 e 07 ({{fonte:1}} do enunciado é a fonte '(Reunião, 1976.)' desse poema; a linha '( Carta Capital , 07.07.2014. Adaptado.)' da pág. 3, que não entrou em questão nenhuma, é a fonte do texto desta Q004).",
+  "P6111-Q007": "Cabeçalho tirado da alternativa E: 'Leia o texto de Antonio Candido para responder às questões de números **08** a **10**.'; apos_alternativas inteiro, começando em 'O ponto de vista preponderante nos estudos filosóficos e sociais...' e terminando em '...princípio de contradição.', é o texto-base das questões 08, 09 e 10 ({{fonte:1}} do enunciado é a fonte '(Literatura e sociedade, 2008. Adaptado.)' desse texto).",
+  "P6111-Q010": "Cabeçalho tirado da alternativa E: 'Read the following text to answer questions **11** through **16**.'; apos_alternativas inteiro, começando em 'MERS may be airborne, scientists say  By Felix Gussone' e terminando em '(www.cnn.com. Adapted.)', é o texto-base das questões 11 a 16 (a fonte '(www.cnn.com. Adapted.)' já está no fim do apos; {{fonte:1}} do enunciado é a fonte da Q010 em si, não do texto seguinte).",
+  "P6111-Q016": "Cabeçalho tirado da alternativa E: 'Read the following text to answer questions **17** through **20**.'; apos_alternativas inteiro, começando em 'Why Ebola is so dangerous' e terminando em '...most succumb.  (www.bbc.com. Adapted.)', é o texto-base das questões 17 a 20.",
+  "P6111-Q052": "Cabeçalho tirado da alternativa E: 'Analise as informações para responder às questões de números **53** a **55**.'; apos_alternativas inteiro, começando em 'Ao analisar a urina em microscópios...' e terminando em '{{img:1}}  (http://mundobiomedicosp.files.wordpress.com)' (inclui a imagem 1 dos cristais), é o texto-base das questões 53, 54 e 55 ({{fonte:1}} do enunciado é a fonte '(www.crf-mt.org.br. Adaptado.)' desse texto).",
+  "P6111-Q058": "Cabeçalho tirado da alternativa E: 'Leia o texto para responder às questões de números **59** e **60**.'; apos_alternativas inteiro, começando em 'Rochas ornamentais brasileiras emitem radônio?' e terminando em '...para evitar o acúmulo.', é o texto-base das questões 59 e 60 ({{fonte:1}} do enunciado é a fonte '(www.inovacaotecnologica.com.br. Adaptado.)' desse texto).",
+  "P6115-Q002": "Cabeçalho tirado da alternativa E: 'Leia o trecho do romance *Memórias póstumas de Brás* *Cubas*, de Machado de Assis, para responder às questões de **03** a **05**.'; apos_alternativas inteiro, começando em 'Começo a arrepender-me deste livro.' e terminando em '...Heis de cair.', é o texto-base das questões 03, 04 e 05 (a fonte '(Memórias póstumas de Brás Cubas, 2008. Adaptado.)' pode estar em {{fonte:1}}; o poema de Camões das questões 01-02 também não está nesta questão).",
+  "P6127-Q001": "apos_alternativas inteiro, começando em 'Leia o trecho do conto “Marcha fúnebre”, de Machado de Assis, para responder às questões de **02** a **09**.' e terminando em '...por inesperada e rápida.', é o texto-base das questões 02 a 09 ({{fonte:1}} do enunciado é a fonte desse texto: '(Machado de Assis. *Contos: uma antologia*, vol. 2, 1998.)').",
+  "P6130-Q003": "Cabeçalho tirado da alternativa E: 'Leia o texto de Bernardo Carvalho para responder às questões de **04** a **07**.'; apos_alternativas inteiro, começando em 'No audiovisual (sobretudo nas séries de TV), hoje se fala...' e terminando em '...consumidores infantilizados que nos tornamos.', é o texto-base das questões 04 a 07 (a fonte '(www.folha.uol.com.br, 13.05.2018. Adaptado.)' provavelmente é {{fonte:2}}; {{fonte:1}} provavelmente é '(Camilo Castelo Branco. *A queda dum anjo*, 1866. Adaptado.)', do texto desta questão).",
+  "P6132-Q001": "apos_alternativas inteiro, começando em 'Leia o conto “A opinião em palácio”, de Carlos Drummond de Andrade, para responder às questões de **02** a **05**.' e terminando em '...decorar bem as apostilas.', é o texto-base das questões 02 a 05 ({{fonte:1}} do enunciado é a fonte desse texto: '(Carlos Drummond de Andrade. *Contos plausíveis*, 2012.)').",
+  "P6132-Q005": "apos_alternativas inteiro, começando em 'Leia o soneto de Luís de Camões para responder às questões de **06** a **08**.' e terminando em '...Donde fugi tão perto de perder-me.' (inclui as notas de rodapé 1-4 se estiverem no texto), é o texto-base das questões 06, 07 e 08 ({{fonte:1}} do enunciado é a fonte '(20 Sonetos, 2020. Adaptado.)' desse texto).",
+  "P6132-Q008": "apos_alternativas inteiro, começando em 'Leia o comentário crítico de João Pacheco, para responder às questões **09** e **10**.' e terminando em '...exauria-se na imitação.', é o texto-base das questões 09 e 10 ({{fonte:1}} do enunciado é a fonte '(João Pacheco. *A literatura brasileira*, vol. III, 1963. Adaptado.)' desse texto).",
+  "P6132-Q010": "apos_alternativas inteiro, começando em 'Read the text to answer questions from **11** to **17**.' e terminando em '...rooted in discrimination from the start.', é o texto-base das questões 11 a 17 ({{fonte:1}} do enunciado é a fonte '(Monika Schmid, Amanda Cole and Ella Jeffries. www.theconversation.com, 26.10.2020. Adapted.)' desse texto)."
+ },
+ "P6130-Q075": {
+  "motivo": "recorte: alternativas A-E são raízes desenhadas (2√5, 3√5, 2√6, 5√3, √6); imagem 1 é a figura das circunferências (mantida)",
+  "alternativas": {
+   "A": "\\(2\\sqrt{5}\\)",
+   "B": "\\(3\\sqrt{5}\\)",
+   "C": "\\(2\\sqrt{6}\\)",
+   "D": "\\(5\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6135-Q065": {
+  "motivo": "recorte: alternativas são relações de energia desenhadas (E2=1/4 E1, 1/2 E1, 1/3 E1, 4 E1, 2 E1)",
+  "alternativas": {
+   "A": "\\(E_2 = \\frac{1}{4}E_1\\)",
+   "B": "\\(E_2 = \\frac{1}{2}E_1\\)",
+   "C": "\\(E_2 = \\frac{1}{3}E_1\\)",
+   "D": "\\(E_2 = 4E_1\\)",
+   "E": "\\(E_2 = 2E_1\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6135-Q073": {
+  "motivo": "recorte: alternativas são frações desenhadas (1/3, 1/2, 4/7, 3/5, 2/3); A e D estavam vazias no texto",
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{4}{7}\\)",
+   "D": "\\(\\frac{3}{5}\\)",
+   "E": "\\(\\frac{2}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6135-Q075": {
+  "motivo": "recorte: imagens 2-6 são o símbolo ℝ de cada alternativa (a 2 estava solta no enunciado); gráfico (img 1) mantido; alternativas reescritas conforme o recorte",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\{x \\in \\mathbb{R} : x < -1 \\text{ ou } x > 3\\}\\)",
+   "B": "\\(\\{x \\in \\mathbb{R} : x < -1 \\text{ ou } x > 2\\}\\)",
+   "C": "\\(\\{x \\in \\mathbb{R} : -1 < x < 3\\}\\)",
+   "D": "\\(\\{x \\in \\mathbb{R} : -1 < x < 2 \\text{ ou } x > 3\\}\\)",
+   "E": "\\(\\{x \\in \\mathbb{R} : -1 < x < 1 \\text{ ou } x > 3\\}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6135-Q077": {
+  "motivo": "recorte: imagem 1 é o segmento CD com barra (\\overline{CD}), que estava no começo do enunciado e deve ficar após 'dividido por'; figuras 1 e 2 (img 2) mantidas",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "dividido por ,",
+    "dividido por \\\\(\\\\overline{CD}\\\\),"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6135-Q080": {
+  "motivo": "recorte: imagem 1 é a fração 3/11 (após 'é'); os {{fonte}} são textos/figura da redação que não fazem parte da questão e foram removidos; lixo '**redação** T 2 exTo' tirado da alternativa E",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "é \\. Entre os medalhis-\\n\\n(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+tas,",
+    "é \\\\(\\\\frac{3}{11}\\\\). Entre os medalhistas,"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*redação\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6137-Q072": {
+  "motivo": "recorte: alternativas são frações desenhadas (1/7, 5/7, 13/21, 15/41, 1/5)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{7}\\)",
+   "B": "\\(\\frac{5}{7}\\)",
+   "C": "\\(\\frac{13}{21}\\)",
+   "D": "\\(\\frac{15}{41}\\)",
+   "E": "\\(\\frac{1}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6139-Q073": {
+  "motivo": "recorte: alternativas são raízes desenhadas com cm (4√3, 3√2, 2√6, 5√2, 5√3); figura (img 1) mantida",
+  "alternativas": {
+   "A": "\\(4\\sqrt{3}\\) cm",
+   "B": "\\(3\\sqrt{2}\\) cm",
+   "C": "\\(2\\sqrt{6}\\) cm",
+   "D": "\\(5\\sqrt{2}\\) cm",
+   "E": "\\(5\\sqrt{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6139-Q074": {
+  "motivo": "recorte: alternativas são frações desenhadas (2/25, 1/27, 1/15, 2/87, 1/14)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{25}\\)",
+   "B": "\\(\\frac{1}{27}\\)",
+   "C": "\\(\\frac{1}{15}\\)",
+   "D": "\\(\\frac{2}{87}\\)",
+   "E": "\\(\\frac{1}{14}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9990-Q070": {
+  "motivo": "recorte: alternativas desenhadas (i e U; i/2 e U/2; i/2 e U; i e U/2; i/2 e 2U); na E o denominador do i está cortado na borda do recorte, só se vê a ponta do 2; figura do circuito (img 1) mantida",
+  "alternativas": {
+   "A": "\\(i\\) e \\(U\\).",
+   "B": "\\(\\frac{i}{2}\\) e \\(\\frac{U}{2}\\).",
+   "C": "\\(\\frac{i}{2}\\) e \\(U\\).",
+   "D": "\\(i\\) e \\(\\frac{U}{2}\\).",
+   "E": "\\(\\frac{i}{2}\\) e \\(2U\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9990-Q078": {
+  "motivo": "recorte: alternativas são 15+√65, 14+√66, 16+√63, 17+√61, 13+√67 (cm); figura (img 1) mantida",
+  "alternativas": {
+   "A": "\\(15+\\sqrt{65}\\) cm",
+   "B": "\\(14+\\sqrt{66}\\) cm",
+   "C": "\\(16+\\sqrt{63}\\) cm",
+   "D": "\\(17+\\sqrt{61}\\) cm",
+   "E": "\\(13+\\sqrt{67}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6139-Q035": {
+  "motivo": "conferido: tabela de 4 tubos idêntica ao recorte (4 linhas, células e itálicos corretos), enunciado e alternativas conferem"
+ },
+ "P6115-Q075": {
+  "motivo": "recorte: faltava no enunciado 'Se o raio da circunferência mede 2√3, então a sua equação' antes de 'reduzida é'; alternativas são equações desenhadas; figura (img 1) mantida",
+  "statement_sub": [
+   [
+    "reduzida é",
+    "Se o raio da circunferência mede \\\\(2\\\\sqrt{3}\\\\), então a sua equação reduzida é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\((x-\\sqrt{3})^2+(y-2\\sqrt{3})^2=12\\)",
+   "B": "\\((x-2)^2+(y-2\\sqrt{3})^2=6\\)",
+   "C": "\\((x-2)^2+(y-2\\sqrt{3})^2=12\\)",
+   "D": "\\((x-\\sqrt{3})^2+(y-2\\sqrt{3})^2=6\\)",
+   "E": "\\((x-\\sqrt{3})^2+(y-\\sqrt{3})^2=12\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6121-Q068": {
+  "motivo": "recorte: alternativas desenhadas com subscritos romanos (V_I, λ, f); figura das ondas (img 1) mantida",
+  "alternativas": {
+   "A": "\\(v_I = v_{II} < v_{III}\\) e \\(\\lambda_I = \\lambda_{II} = 2\\lambda_{III}\\)",
+   "B": "\\(v_I = v_{II} < v_{III}\\) e \\(f_I = f_{II} = \\frac{f_{III}}{2}\\)",
+   "C": "\\(v_I = v_{II} = v_{III}\\) e \\(f_I = f_{II} = \\frac{f_{III}}{2}\\)",
+   "D": "\\(v_I = v_{II} = v_{III}\\) e \\(\\lambda_I = \\lambda_{II} = \\frac{\\lambda_{III}}{2}\\)",
+   "E": "\\(v_I = v_{II} = v_{III}\\) e \\(f_I = f_{II} = 2f_{III}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
   ]
  }
 }

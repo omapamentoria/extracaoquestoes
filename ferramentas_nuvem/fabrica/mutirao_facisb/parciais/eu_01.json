@@ -1,0 +1,20 @@
+{
+ "P6125-Q003": {
+  "motivo": "cabeçalho do texto seguinte (\"Leia o início do capítulo II... questões 04 a 06\") estava colado na alternativa E; vira texto-base das questões 4 a 6",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Leia o início do capítulo II.*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6127-Q010": {
+  "motivo": "cabeçalho do texto seguinte (\"Read the text to answer questions 11 to 20\") estava colado na alternativa E; vira texto-base das questões 11 a 20",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Read the text to answer questions.*\\Z",
+    ""
+   ]
+  }
+ }
+}
