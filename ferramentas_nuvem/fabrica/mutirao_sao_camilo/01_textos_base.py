@@ -44,7 +44,7 @@ for pid,specs in NOV.items():
             if any(norm(ap)[:25]==norm(s['corpo'])[:25] or norm(ap)[:25] in cabs or any(norm(ap).startswith(c) for c in cabs) or norm(s['corpo'])[:25] in norm(ap)[:200] for s in specs.values()):
                 r.setdefault('_rm',set()).update(int(x) for x in re.findall(r'\{\{img:(\d+)\}\}',ap)); r['apos_alternativas']=''; mot(o,'texto que o extrator deixou depois da alternativa E era texto-base de outras questões (refeito na coluna do PDF e posto no começo delas)')
     # 3) texto-base novo no começo das questões
-    for a,s in specs.items():
+    for a,s in reversed(list(specs.items())):
         bloco=s['header']+'\n\n'+s['corpo']+('\n\n{{fonte:1}}' if s['fonte'] else '')
         for n in s['faixa']:
             o=f'{pid}-Q{n:03d}'

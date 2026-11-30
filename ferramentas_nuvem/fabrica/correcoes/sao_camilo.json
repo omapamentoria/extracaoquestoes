@@ -98,95 +98,102 @@
    "E": "\\(|Y-Z|\\) e \\(|X-Y|\\)."
   }
  },
- "P7108-Q001": {
+ "P7108-Q034": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Considere o texto do crítico Antonio Candido para responder às questões de números **01** a **04**.\n\nA literatura do Brasil faz parte das literaturas do Ocidente da Europa. No tempo da nossa independência, proclamada em 1822, formou-se uma teoria nacionalista que parecia incomodada por este dado evidente e procurou minimizá-lo, acentuando o que haveria de original, de diferente, a ponto de rejeitar o parentesco, como se quisesse descobrir um estado ideal de começo absoluto. Trata-se de atitude compreensível como afirmação política, exprimindo a ânsia por vezes patética de identidade por parte de uma nação recente, que desconfiava do próprio ser e aspirava ao reconhecimento dos outros. Com o passar do tempo foi ficando cada vez mais visível que a nossa literatura é modificada pelas condições do Novo Mundo, mas faz parte orgânica do conjunto das literaturas ocidentais.\n\nPor isso, o conceito de “começo” é nela bastante relativo, e diferente do mesmo fato nas literaturas matrizes. A literatura portuguesa, a francesa ou a italiana foram se constituindo lentamente, ao mesmo tempo em que se formavam os respectivos idiomas. Língua, sociedade e literatura parecem nesses casos configurar um processo contínuo, afinando-se mutuamente e alcançando aos poucos a maturidade. Não é o caso das literaturas ocidentais do Novo Mundo.\n\nCom efeito, no momento da descoberta e durante o processo de conquista e colonização, houve o transplante de línguas e literaturas já maduras para um meio físico diferente, povoado por povos de outras raças, caracterizados por modelos culturais completamente diferentes, incompatíveis com as formas de expressão do colonizador. No caso do Brasil, os povos autóctones eram primitivos vivendo em culturas rudimentares. Havia, portanto, afastamento máximo entre a cultura do conquistador e a do conquistado, que por isso sofreu um processo brutal de imposição. Este, além de genocida, foi destruidor de formas culturais superiores no caso do México, da América Central e das grandes civilizações andinas.\n\n{{fonte:1}}\n\nEm um período posterior a 1822, ainda no século XIX, alguns autores procuraram forjar, além de um fundamento nacionalista para sua literatura, um mito fundador para a nação então independente. Ao misturar a cultura europeia à população autóctone, tal preocupação é expressa no livro:"
+    "Leia o texto para responder às questões de números **34** e **35**.\n\nPrincipal doença metabólica óssea, a osteoporose é considerada problema de saúde pública – tanto que o período de 2000 a 2010 foi eleito pela Organização Mundial da Saúde como a Década do Osso e da Articulação. Além do trio exercícios físicos, alimentação rica em cálcio e exposição moderada ao sol, o tratamento é feito à base de remédios que agem diminuindo a reabsorção do osso ou formando mais massa óssea. Um dos medicamentos utilizados tem o princípio ativo ibandronato de sódio, cuja fórmula química está representada na figura.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nNa estrutura do ibandronato de sódio, o átomo de nitrogênio faz parte do grupo funcional característico da função orgânica"
    ]
   ],
   "fontes": [
-   "(Iniciação à Literatura Brasileira, 2007. Adaptado.)"
+   "(www.folha.uol.com.br. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_34.png"
   ]
  },
- "P7108-Q002": {
+ "P7108-Q035": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Considere o texto do crítico Antonio Candido para responder às questões de números **01** a **04**.\n\nA literatura do Brasil faz parte das literaturas do Ocidente da Europa. No tempo da nossa independência, proclamada em 1822, formou-se uma teoria nacionalista que parecia incomodada por este dado evidente e procurou minimizá-lo, acentuando o que haveria de original, de diferente, a ponto de rejeitar o parentesco, como se quisesse descobrir um estado ideal de começo absoluto. Trata-se de atitude compreensível como afirmação política, exprimindo a ânsia por vezes patética de identidade por parte de uma nação recente, que desconfiava do próprio ser e aspirava ao reconhecimento dos outros. Com o passar do tempo foi ficando cada vez mais visível que a nossa literatura é modificada pelas condições do Novo Mundo, mas faz parte orgânica do conjunto das literaturas ocidentais.\n\nPor isso, o conceito de “começo” é nela bastante relativo, e diferente do mesmo fato nas literaturas matrizes. A literatura portuguesa, a francesa ou a italiana foram se constituindo lentamente, ao mesmo tempo em que se formavam os respectivos idiomas. Língua, sociedade e literatura parecem nesses casos configurar um processo contínuo, afinando-se mutuamente e alcançando aos poucos a maturidade. Não é o caso das literaturas ocidentais do Novo Mundo.\n\nCom efeito, no momento da descoberta e durante o processo de conquista e colonização, houve o transplante de línguas e literaturas já maduras para um meio físico diferente, povoado por povos de outras raças, caracterizados por modelos culturais completamente diferentes, incompatíveis com as formas de expressão do colonizador. No caso do Brasil, os povos autóctones eram primitivos vivendo em culturas rudimentares. Havia, portanto, afastamento máximo entre a cultura do conquistador e a do conquistado, que por isso sofreu um processo brutal de imposição. Este, além de genocida, foi destruidor de formas culturais superiores no caso do México, da América Central e das grandes civilizações andinas.\n\n{{fonte:1}}\n\nDe acordo com Antonio Candido, a literatura do Brasil"
+    "Leia o texto para responder às questões de números **34** e **35**.\n\nPrincipal doença metabólica óssea, a osteoporose é considerada problema de saúde pública – tanto que o período de 2000 a 2010 foi eleito pela Organização Mundial da Saúde como a Década do Osso e da Articulação. Além do trio exercícios físicos, alimentação rica em cálcio e exposição moderada ao sol, o tratamento é feito à base de remédios que agem diminuindo a reabsorção do osso ou formando mais massa óssea. Um dos medicamentos utilizados tem o princípio ativo ibandronato de sódio, cuja fórmula química está representada na figura.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nNa estrutura do ibandronato de sódio, o número de átomos de hidrogênio para cada átomo de oxigênio é igual a"
    ]
   ],
   "fontes": [
-   "(Iniciação à Literatura Brasileira, 2007. Adaptado.)"
+   "(www.folha.uol.com.br. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_34.png"
   ]
  },
- "P7108-Q003": {
+ "P7108-Q031": {
   "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado; lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Considere o texto do crítico Antonio Candido para responder às questões de números **01** a **04**.\n\nA literatura do Brasil faz parte das literaturas do Ocidente da Europa. No tempo da nossa independência, proclamada em 1822, formou-se uma teoria nacionalista que parecia incomodada por este dado evidente e procurou minimizá-lo, acentuando o que haveria de original, de diferente, a ponto de rejeitar o parentesco, como se quisesse descobrir um estado ideal de começo absoluto. Trata-se de atitude compreensível como afirmação política, exprimindo a ânsia por vezes patética de identidade por parte de uma nação recente, que desconfiava do próprio ser e aspirava ao reconhecimento dos outros. Com o passar do tempo foi ficando cada vez mais visível que a nossa literatura é modificada pelas condições do Novo Mundo, mas faz parte orgânica do conjunto das literaturas ocidentais.\n\nPor isso, o conceito de “começo” é nela bastante relativo, e diferente do mesmo fato nas literaturas matrizes. A literatura portuguesa, a francesa ou a italiana foram se constituindo lentamente, ao mesmo tempo em que se formavam os respectivos idiomas. Língua, sociedade e literatura parecem nesses casos configurar um processo contínuo, afinando-se mutuamente e alcançando aos poucos a maturidade. Não é o caso das literaturas ocidentais do Novo Mundo.\n\nCom efeito, no momento da descoberta e durante o processo de conquista e colonização, houve o transplante de línguas e literaturas já maduras para um meio físico diferente, povoado por povos de outras raças, caracterizados por modelos culturais completamente diferentes, incompatíveis com as formas de expressão do colonizador. No caso do Brasil, os povos autóctones eram primitivos vivendo em culturas rudimentares. Havia, portanto, afastamento máximo entre a cultura do conquistador e a do conquistado, que por isso sofreu um processo brutal de imposição. Este, além de genocida, foi destruidor de formas culturais superiores no caso do México, da América Central e das grandes civilizações andinas.\n\n{{fonte:1}}\n\nConsidere o trecho do primeiro parágrafo:\n\n[…] *a nossa literatura é modificada pelas condições do* *Novo Mundo* […].\n\nSe a oração for reescrita na voz ativa, a forma verbal resultante será:"
+    "Leia o texto para responder às questões de números **31** e **32**.\n\nUm frasco de 150 mL de um medicamento para tratamento de azia contém suspensão oral de hidróxido de alumínio Al(OH)<sub>3</sub>. Cada 10 mL dessa suspensão contêm 0,624 g de Al(OH)<sub>3</sub>. O hidróxido de alumínio apresenta uma ação antiácida reagindo com o ácido clorídrico do estômago, resultando em cloreto de alumínio e água.\n\n{{fonte:1}}\n\nUm frasco fechado desse medicamento contém\n\nmol de hidróxido de alumínio. O hidróxido de alumínio é uma substância  \nem água destilada.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do texto."
+   ],
+   [
+    "contém\\s+mol",
+    "contém ______________ mol"
+   ],
+   [
+    "substância\\s+em água",
+    "substância ______________ em água"
    ]
   ],
   "fontes": [
-   "(Iniciação à Literatura Brasileira, 2007. Adaptado.)"
+   "(www.bulas.med.br. Adaptado. www.anvisa.gov.br. Adaptado.)"
   ]
  },
- "P7108-Q005": {
+ "P7108-Q032": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **05** a **07**.\n\nDevia ser proibido debochar de quem se aventura em língua estrangeira. Certa manhã, ao deixar o metrô por engano numa estação azul igual à dela, com um nome semelhante à estação da casa dela, telefonei da rua e disse: aí estou chegando quase. Desconfiei na mesma hora que tinha falado besteira, porque a professora me pediu para repetir a sentença. Aí estou chegando quase… havia provavelmente algum problema com a palavra quase. Só que, em vez de apontar o erro, ela me fez repeti-lo, repeti-lo, repeti-lo, depois caiu numa gargalhada que me levou a bater o fone. Ao me ver à sua porta teve novo acesso, e quanto mais prendia o riso na boca, mais se sacudia de rir com o corpo inteiro. Disse enfim ter entendido que eu chegaria pouco a pouco, primeiro o nariz, depois uma orelha, depois um joelho, e a piada nem tinha essa graça toda.\n\n{{fonte:1}}\n\nA cena narrada se passa na Hungria e descreve uma dificuldade de comunicação entre um brasileiro e sua professora de húngaro. A alternativa que, em acordo com o texto, melhor explica o desentendimento entre os dois é:"
+    "Leia o texto para responder às questões de números **31** e **32**.\n\nUm frasco de 150 mL de um medicamento para tratamento de azia contém suspensão oral de hidróxido de alumínio Al(OH)<sub>3</sub>. Cada 10 mL dessa suspensão contêm 0,624 g de Al(OH)<sub>3</sub>. O hidróxido de alumínio apresenta uma ação antiácida reagindo com o ácido clorídrico do estômago, resultando em cloreto de alumínio e água.\n\n{{fonte:1}}\n\nA soma dos menores valores inteiros dos coeficientes estequiométricos da equação balanceada para reação química descrita no texto é"
    ]
   ],
   "fontes": [
-   "(Chico Buarque. Budapeste, 2004.)"
+   "(www.bulas.med.br. Adaptado. www.anvisa.gov.br. Adaptado.)"
   ]
  },
- "P7108-Q006": {
+ "P7108-Q027": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **05** a **07**.\n\nDevia ser proibido debochar de quem se aventura em língua estrangeira. Certa manhã, ao deixar o metrô por engano numa estação azul igual à dela, com um nome semelhante à estação da casa dela, telefonei da rua e disse: aí estou chegando quase. Desconfiei na mesma hora que tinha falado besteira, porque a professora me pediu para repetir a sentença. Aí estou chegando quase… havia provavelmente algum problema com a palavra quase. Só que, em vez de apontar o erro, ela me fez repeti-lo, repeti-lo, repeti-lo, depois caiu numa gargalhada que me levou a bater o fone. Ao me ver à sua porta teve novo acesso, e quanto mais prendia o riso na boca, mais se sacudia de rir com o corpo inteiro. Disse enfim ter entendido que eu chegaria pouco a pouco, primeiro o nariz, depois uma orelha, depois um joelho, e a piada nem tinha essa graça toda.\n\n{{fonte:1}}\n\nRespeitando a norma-padrão da língua portuguesa e mantendo o sentido original do texto, o trecho ‒ *Só que, em vez de apontar o* *erro, ela me fez repeti-lo* ‒ está corretamente reescrito em:"
+    "Leia o texto para responder às questões de números **27** e **28**.\n\nO selênio (Se) é um micronutriente que tem sido associado à redução de risco de alguns tipos de câncer. No entanto, o excesso desse mineral pode causar selenose. A figura apresenta um dos alimentos mais ricos em selênio e o teor de Se encontrado na análise de uma amostra oriunda da região Amazônica.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA classificação do selênio quanto às propriedades metálicas e a sua configuração eletrônica da camada de valência no estado fundamental são, respectivamente,"
    ]
   ],
   "fontes": [
-   "(Chico Buarque. Budapeste, 2004.)"
+   "(www.agencia.cnptia.embrapa.br. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_27.png"
   ]
  },
- "P7108-Q008": {
+ "P7108-Q028": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **08** a **10**.\n\nVamos aos poucos nos esquecendo deles, dos nossos mortos, enquanto afundam na terra ou são queimados, ou mesmo atirados com pesos ao mar. Somem da nossa vista e transferimos às ogivas de concreto, aos mármores de suas lápides, aos emblemas de pedra ou dispostos na grama – crucifixos de madeira, hexágonos orientais, olhos de peixe, asas de falcão, dedos em figa – o que seria puro desespero. Construímos marcos e monumentos, pequenos oratórios à beira das estradas, cidadelas em miniatura para tentar esquecê-los. Fico pensando se cada casebre não será no fundo uma lápide antecipada, e se jamais um único tijolo foi assentado com propósito diferente deste – se tudo o que pareceria uso prático, abrigo contra as intempéries, interioridade aconchegante, não seria já a pedra da morte futura, que rugia de perto. Túmulos pavimentam o esquecimento, permitindo à vida que faça o que tem de fazer, seguir sem os mortos (o que nos incluirá a todos).\n\n{{fonte:1}}\n\nA frase que expressa o ponto de vista do texto a respeito da morte e dos mortos é:"
+    "Leia o texto para responder às questões de números **27** e **28**.\n\nO selênio (Se) é um micronutriente que tem sido associado à redução de risco de alguns tipos de câncer. No entanto, o excesso desse mineral pode causar selenose. A figura apresenta um dos alimentos mais ricos em selênio e o teor de Se encontrado na análise de uma amostra oriunda da região Amazônica.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nUm homem adulto ingeriu 7,2 × 10<sup>17</sup> átomos de selênio, ao consumir castanhas-do-brasil com as características indicadas na figura. Dado que a constante de Avogadro é 6,0 × 10<sup>23</sup> mol**<sup>–</sup>**<sup>1</sup> e 1µg = 10**<sup>–</sup>**<sup>6</sup>g, é correto afirmar que o número de castanhas-do brasil consumidas por esse adulto foi"
    ]
   ],
   "fontes": [
-   "(Nuno Ramos. Ó, 2008.)"
-  ]
- },
- "P7108-Q009": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **08** a **10**.\n\nVamos aos poucos nos esquecendo deles, dos nossos mortos, enquanto afundam na terra ou são queimados, ou mesmo atirados com pesos ao mar. Somem da nossa vista e transferimos às ogivas de concreto, aos mármores de suas lápides, aos emblemas de pedra ou dispostos na grama – crucifixos de madeira, hexágonos orientais, olhos de peixe, asas de falcão, dedos em figa – o que seria puro desespero. Construímos marcos e monumentos, pequenos oratórios à beira das estradas, cidadelas em miniatura para tentar esquecê-los. Fico pensando se cada casebre não será no fundo uma lápide antecipada, e se jamais um único tijolo foi assentado com propósito diferente deste – se tudo o que pareceria uso prático, abrigo contra as intempéries, interioridade aconchegante, não seria já a pedra da morte futura, que rugia de perto. Túmulos pavimentam o esquecimento, permitindo à vida que faça o que tem de fazer, seguir sem os mortos (o que nos incluirá a todos).\n\n{{fonte:1}}\n\nO autor utiliza a palavra *desespero* quando fala das construções tumulares. Segundo ele,"
-   ]
+   "(www.agencia.cnptia.embrapa.br. Adaptado.)"
   ],
-  "fontes": [
-   "(Nuno Ramos. Ó, 2008.)"
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_27.png"
   ]
  },
  "P7108-Q011": {
@@ -241,102 +248,95 @@
    "(www.doctorswithoutborders.org. Adaptado.)"
   ]
  },
- "P7108-Q027": {
+ "P7108-Q008": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **27** e **28**.\n\nO selênio (Se) é um micronutriente que tem sido associado à redução de risco de alguns tipos de câncer. No entanto, o excesso desse mineral pode causar selenose. A figura apresenta um dos alimentos mais ricos em selênio e o teor de Se encontrado na análise de uma amostra oriunda da região Amazônica.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA classificação do selênio quanto às propriedades metálicas e a sua configuração eletrônica da camada de valência no estado fundamental são, respectivamente,"
+    "Leia o texto para responder às questões de números **08** a **10**.\n\nVamos aos poucos nos esquecendo deles, dos nossos mortos, enquanto afundam na terra ou são queimados, ou mesmo atirados com pesos ao mar. Somem da nossa vista e transferimos às ogivas de concreto, aos mármores de suas lápides, aos emblemas de pedra ou dispostos na grama – crucifixos de madeira, hexágonos orientais, olhos de peixe, asas de falcão, dedos em figa – o que seria puro desespero. Construímos marcos e monumentos, pequenos oratórios à beira das estradas, cidadelas em miniatura para tentar esquecê-los. Fico pensando se cada casebre não será no fundo uma lápide antecipada, e se jamais um único tijolo foi assentado com propósito diferente deste – se tudo o que pareceria uso prático, abrigo contra as intempéries, interioridade aconchegante, não seria já a pedra da morte futura, que rugia de perto. Túmulos pavimentam o esquecimento, permitindo à vida que faça o que tem de fazer, seguir sem os mortos (o que nos incluirá a todos).\n\n{{fonte:1}}\n\nA frase que expressa o ponto de vista do texto a respeito da morte e dos mortos é:"
    ]
   ],
   "fontes": [
-   "(www.agencia.cnptia.embrapa.br. Adaptado.)"
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_27.png"
+   "(Nuno Ramos. Ó, 2008.)"
   ]
  },
- "P7108-Q028": {
+ "P7108-Q009": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **27** e **28**.\n\nO selênio (Se) é um micronutriente que tem sido associado à redução de risco de alguns tipos de câncer. No entanto, o excesso desse mineral pode causar selenose. A figura apresenta um dos alimentos mais ricos em selênio e o teor de Se encontrado na análise de uma amostra oriunda da região Amazônica.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nUm homem adulto ingeriu 7,2 × 10<sup>17</sup> átomos de selênio, ao consumir castanhas-do-brasil com as características indicadas na figura. Dado que a constante de Avogadro é 6,0 × 10<sup>23</sup> mol**<sup>–</sup>**<sup>1</sup> e 1µg = 10**<sup>–</sup>**<sup>6</sup>g, é correto afirmar que o número de castanhas-do brasil consumidas por esse adulto foi"
+    "Leia o texto para responder às questões de números **08** a **10**.\n\nVamos aos poucos nos esquecendo deles, dos nossos mortos, enquanto afundam na terra ou são queimados, ou mesmo atirados com pesos ao mar. Somem da nossa vista e transferimos às ogivas de concreto, aos mármores de suas lápides, aos emblemas de pedra ou dispostos na grama – crucifixos de madeira, hexágonos orientais, olhos de peixe, asas de falcão, dedos em figa – o que seria puro desespero. Construímos marcos e monumentos, pequenos oratórios à beira das estradas, cidadelas em miniatura para tentar esquecê-los. Fico pensando se cada casebre não será no fundo uma lápide antecipada, e se jamais um único tijolo foi assentado com propósito diferente deste – se tudo o que pareceria uso prático, abrigo contra as intempéries, interioridade aconchegante, não seria já a pedra da morte futura, que rugia de perto. Túmulos pavimentam o esquecimento, permitindo à vida que faça o que tem de fazer, seguir sem os mortos (o que nos incluirá a todos).\n\n{{fonte:1}}\n\nO autor utiliza a palavra *desespero* quando fala das construções tumulares. Segundo ele,"
    ]
   ],
   "fontes": [
-   "(www.agencia.cnptia.embrapa.br. Adaptado.)"
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_27.png"
+   "(Nuno Ramos. Ó, 2008.)"
   ]
  },
- "P7108-Q031": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado; lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **31** e **32**.\n\nUm frasco de 150 mL de um medicamento para tratamento de azia contém suspensão oral de hidróxido de alumínio Al(OH)<sub>3</sub>. Cada 10 mL dessa suspensão contêm 0,624 g de Al(OH)<sub>3</sub>. O hidróxido de alumínio apresenta uma ação antiácida reagindo com o ácido clorídrico do estômago, resultando em cloreto de alumínio e água.\n\n{{fonte:1}}\n\nUm frasco fechado desse medicamento contém\n\nmol de hidróxido de alumínio. O hidróxido de alumínio é uma substância  \nem água destilada.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do texto."
-   ],
-   [
-    "contém\\s+mol",
-    "contém ______________ mol"
-   ],
-   [
-    "substância\\s+em água",
-    "substância ______________ em água"
-   ]
-  ],
-  "fontes": [
-   "(www.bulas.med.br. Adaptado. www.anvisa.gov.br. Adaptado.)"
-  ]
- },
- "P7108-Q032": {
+ "P7108-Q005": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **31** e **32**.\n\nUm frasco de 150 mL de um medicamento para tratamento de azia contém suspensão oral de hidróxido de alumínio Al(OH)<sub>3</sub>. Cada 10 mL dessa suspensão contêm 0,624 g de Al(OH)<sub>3</sub>. O hidróxido de alumínio apresenta uma ação antiácida reagindo com o ácido clorídrico do estômago, resultando em cloreto de alumínio e água.\n\n{{fonte:1}}\n\nA soma dos menores valores inteiros dos coeficientes estequiométricos da equação balanceada para reação química descrita no texto é"
+    "Leia o texto para responder às questões de números **05** a **07**.\n\nDevia ser proibido debochar de quem se aventura em língua estrangeira. Certa manhã, ao deixar o metrô por engano numa estação azul igual à dela, com um nome semelhante à estação da casa dela, telefonei da rua e disse: aí estou chegando quase. Desconfiei na mesma hora que tinha falado besteira, porque a professora me pediu para repetir a sentença. Aí estou chegando quase… havia provavelmente algum problema com a palavra quase. Só que, em vez de apontar o erro, ela me fez repeti-lo, repeti-lo, repeti-lo, depois caiu numa gargalhada que me levou a bater o fone. Ao me ver à sua porta teve novo acesso, e quanto mais prendia o riso na boca, mais se sacudia de rir com o corpo inteiro. Disse enfim ter entendido que eu chegaria pouco a pouco, primeiro o nariz, depois uma orelha, depois um joelho, e a piada nem tinha essa graça toda.\n\n{{fonte:1}}\n\nA cena narrada se passa na Hungria e descreve uma dificuldade de comunicação entre um brasileiro e sua professora de húngaro. A alternativa que, em acordo com o texto, melhor explica o desentendimento entre os dois é:"
    ]
   ],
   "fontes": [
-   "(www.bulas.med.br. Adaptado. www.anvisa.gov.br. Adaptado.)"
+   "(Chico Buarque. Budapeste, 2004.)"
   ]
  },
- "P7108-Q034": {
+ "P7108-Q006": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **34** e **35**.\n\nPrincipal doença metabólica óssea, a osteoporose é considerada problema de saúde pública – tanto que o período de 2000 a 2010 foi eleito pela Organização Mundial da Saúde como a Década do Osso e da Articulação. Além do trio exercícios físicos, alimentação rica em cálcio e exposição moderada ao sol, o tratamento é feito à base de remédios que agem diminuindo a reabsorção do osso ou formando mais massa óssea. Um dos medicamentos utilizados tem o princípio ativo ibandronato de sódio, cuja fórmula química está representada na figura.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nNa estrutura do ibandronato de sódio, o átomo de nitrogênio faz parte do grupo funcional característico da função orgânica"
+    "Leia o texto para responder às questões de números **05** a **07**.\n\nDevia ser proibido debochar de quem se aventura em língua estrangeira. Certa manhã, ao deixar o metrô por engano numa estação azul igual à dela, com um nome semelhante à estação da casa dela, telefonei da rua e disse: aí estou chegando quase. Desconfiei na mesma hora que tinha falado besteira, porque a professora me pediu para repetir a sentença. Aí estou chegando quase… havia provavelmente algum problema com a palavra quase. Só que, em vez de apontar o erro, ela me fez repeti-lo, repeti-lo, repeti-lo, depois caiu numa gargalhada que me levou a bater o fone. Ao me ver à sua porta teve novo acesso, e quanto mais prendia o riso na boca, mais se sacudia de rir com o corpo inteiro. Disse enfim ter entendido que eu chegaria pouco a pouco, primeiro o nariz, depois uma orelha, depois um joelho, e a piada nem tinha essa graça toda.\n\n{{fonte:1}}\n\nRespeitando a norma-padrão da língua portuguesa e mantendo o sentido original do texto, o trecho ‒ *Só que, em vez de apontar o* *erro, ela me fez repeti-lo* ‒ está corretamente reescrito em:"
    ]
   ],
   "fontes": [
-   "(www.folha.uol.com.br. Adaptado.)"
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_34.png"
+   "(Chico Buarque. Budapeste, 2004.)"
   ]
  },
- "P7108-Q035": {
+ "P7108-Q001": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **34** e **35**.\n\nPrincipal doença metabólica óssea, a osteoporose é considerada problema de saúde pública – tanto que o período de 2000 a 2010 foi eleito pela Organização Mundial da Saúde como a Década do Osso e da Articulação. Além do trio exercícios físicos, alimentação rica em cálcio e exposição moderada ao sol, o tratamento é feito à base de remédios que agem diminuindo a reabsorção do osso ou formando mais massa óssea. Um dos medicamentos utilizados tem o princípio ativo ibandronato de sódio, cuja fórmula química está representada na figura.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nNa estrutura do ibandronato de sódio, o número de átomos de hidrogênio para cada átomo de oxigênio é igual a"
+    "Considere o texto do crítico Antonio Candido para responder às questões de números **01** a **04**.\n\nA literatura do Brasil faz parte das literaturas do Ocidente da Europa. No tempo da nossa independência, proclamada em 1822, formou-se uma teoria nacionalista que parecia incomodada por este dado evidente e procurou minimizá-lo, acentuando o que haveria de original, de diferente, a ponto de rejeitar o parentesco, como se quisesse descobrir um estado ideal de começo absoluto. Trata-se de atitude compreensível como afirmação política, exprimindo a ânsia por vezes patética de identidade por parte de uma nação recente, que desconfiava do próprio ser e aspirava ao reconhecimento dos outros. Com o passar do tempo foi ficando cada vez mais visível que a nossa literatura é modificada pelas condições do Novo Mundo, mas faz parte orgânica do conjunto das literaturas ocidentais.\n\nPor isso, o conceito de “começo” é nela bastante relativo, e diferente do mesmo fato nas literaturas matrizes. A literatura portuguesa, a francesa ou a italiana foram se constituindo lentamente, ao mesmo tempo em que se formavam os respectivos idiomas. Língua, sociedade e literatura parecem nesses casos configurar um processo contínuo, afinando-se mutuamente e alcançando aos poucos a maturidade. Não é o caso das literaturas ocidentais do Novo Mundo.\n\nCom efeito, no momento da descoberta e durante o processo de conquista e colonização, houve o transplante de línguas e literaturas já maduras para um meio físico diferente, povoado por povos de outras raças, caracterizados por modelos culturais completamente diferentes, incompatíveis com as formas de expressão do colonizador. No caso do Brasil, os povos autóctones eram primitivos vivendo em culturas rudimentares. Havia, portanto, afastamento máximo entre a cultura do conquistador e a do conquistado, que por isso sofreu um processo brutal de imposição. Este, além de genocida, foi destruidor de formas culturais superiores no caso do México, da América Central e das grandes civilizações andinas.\n\n{{fonte:1}}\n\nEm um período posterior a 1822, ainda no século XIX, alguns autores procuraram forjar, além de um fundamento nacionalista para sua literatura, um mito fundador para a nação então independente. Ao misturar a cultura europeia à população autóctone, tal preocupação é expressa no livro:"
    ]
   ],
   "fontes": [
-   "(www.folha.uol.com.br. Adaptado.)"
+   "(Iniciação à Literatura Brasileira, 2007. Adaptado.)"
+  ]
+ },
+ "P7108-Q002": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o texto do crítico Antonio Candido para responder às questões de números **01** a **04**.\n\nA literatura do Brasil faz parte das literaturas do Ocidente da Europa. No tempo da nossa independência, proclamada em 1822, formou-se uma teoria nacionalista que parecia incomodada por este dado evidente e procurou minimizá-lo, acentuando o que haveria de original, de diferente, a ponto de rejeitar o parentesco, como se quisesse descobrir um estado ideal de começo absoluto. Trata-se de atitude compreensível como afirmação política, exprimindo a ânsia por vezes patética de identidade por parte de uma nação recente, que desconfiava do próprio ser e aspirava ao reconhecimento dos outros. Com o passar do tempo foi ficando cada vez mais visível que a nossa literatura é modificada pelas condições do Novo Mundo, mas faz parte orgânica do conjunto das literaturas ocidentais.\n\nPor isso, o conceito de “começo” é nela bastante relativo, e diferente do mesmo fato nas literaturas matrizes. A literatura portuguesa, a francesa ou a italiana foram se constituindo lentamente, ao mesmo tempo em que se formavam os respectivos idiomas. Língua, sociedade e literatura parecem nesses casos configurar um processo contínuo, afinando-se mutuamente e alcançando aos poucos a maturidade. Não é o caso das literaturas ocidentais do Novo Mundo.\n\nCom efeito, no momento da descoberta e durante o processo de conquista e colonização, houve o transplante de línguas e literaturas já maduras para um meio físico diferente, povoado por povos de outras raças, caracterizados por modelos culturais completamente diferentes, incompatíveis com as formas de expressão do colonizador. No caso do Brasil, os povos autóctones eram primitivos vivendo em culturas rudimentares. Havia, portanto, afastamento máximo entre a cultura do conquistador e a do conquistado, que por isso sofreu um processo brutal de imposição. Este, além de genocida, foi destruidor de formas culturais superiores no caso do México, da América Central e das grandes civilizações andinas.\n\n{{fonte:1}}\n\nDe acordo com Antonio Candido, a literatura do Brasil"
+   ]
   ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7108_34.png"
+  "fontes": [
+   "(Iniciação à Literatura Brasileira, 2007. Adaptado.)"
+  ]
+ },
+ "P7108-Q003": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o texto do crítico Antonio Candido para responder às questões de números **01** a **04**.\n\nA literatura do Brasil faz parte das literaturas do Ocidente da Europa. No tempo da nossa independência, proclamada em 1822, formou-se uma teoria nacionalista que parecia incomodada por este dado evidente e procurou minimizá-lo, acentuando o que haveria de original, de diferente, a ponto de rejeitar o parentesco, como se quisesse descobrir um estado ideal de começo absoluto. Trata-se de atitude compreensível como afirmação política, exprimindo a ânsia por vezes patética de identidade por parte de uma nação recente, que desconfiava do próprio ser e aspirava ao reconhecimento dos outros. Com o passar do tempo foi ficando cada vez mais visível que a nossa literatura é modificada pelas condições do Novo Mundo, mas faz parte orgânica do conjunto das literaturas ocidentais.\n\nPor isso, o conceito de “começo” é nela bastante relativo, e diferente do mesmo fato nas literaturas matrizes. A literatura portuguesa, a francesa ou a italiana foram se constituindo lentamente, ao mesmo tempo em que se formavam os respectivos idiomas. Língua, sociedade e literatura parecem nesses casos configurar um processo contínuo, afinando-se mutuamente e alcançando aos poucos a maturidade. Não é o caso das literaturas ocidentais do Novo Mundo.\n\nCom efeito, no momento da descoberta e durante o processo de conquista e colonização, houve o transplante de línguas e literaturas já maduras para um meio físico diferente, povoado por povos de outras raças, caracterizados por modelos culturais completamente diferentes, incompatíveis com as formas de expressão do colonizador. No caso do Brasil, os povos autóctones eram primitivos vivendo em culturas rudimentares. Havia, portanto, afastamento máximo entre a cultura do conquistador e a do conquistado, que por isso sofreu um processo brutal de imposição. Este, além de genocida, foi destruidor de formas culturais superiores no caso do México, da América Central e das grandes civilizações andinas.\n\n{{fonte:1}}\n\nConsidere o trecho do primeiro parágrafo:\n\n[…] *a nossa literatura é modificada pelas condições do* *Novo Mundo* […].\n\nSe a oração for reescrita na voz ativa, a forma verbal resultante será:"
+   ]
+  ],
+  "fontes": [
+   "(Iniciação à Literatura Brasileira, 2007. Adaptado.)"
   ]
  },
  "P7111-Q002": {
@@ -478,59 +478,62 @@
    2
   ]
  },
- "P7111-Q001": {
+ "P7111-Q032": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **01** e **02**.\n\nLer autores clássicos, como Shakespeare, William Wordsworth e T.S. Eliot, estimula a mente, segundo estudo da Universidade de Liverpool. Especialistas em ciência, psicologia e literatura inglesa da Universidade monitoraram a atividade cerebral de 30 voluntários, que leram os primeiros trechos de textos clássicos e depois essas passagens adaptadas para a “linguagem coloquial”.\n\nOs resultados mostram que a atividade do cérebro “dispara” quando o leitor encontra palavras incomuns ou frases com uma estrutura semântica complexa, mas não reage quando esse mesmo conteúdo se expressa com fórmulas de uso corriqueiro. Esses estímulos se mantêm durante um tempo, potencializando a atenção do indivíduo.\n\nOs especialistas descobriram, também, que a poesia “é mais útil que os livros de autoajuda”, já que afeta o lado direito do cérebro, onde são armazenadas as lembranças autobiográficas. “A poesia não é só uma questão de estilo. A descrição profunda de experiências acrescenta elementos emocionais e biográficos ao conhecimento cognitivo que já possuímos de nossas lembranças”, explica o professor David, encarregado de apresentar o estudo.\n\n{{fonte:1}}\n\nAssinale a alternativa que apresenta uma afirmação condizente com as informações do texto."
+    "Leia o texto para responder às questões de números **32** e **33**.\n\nA vitamina C, ou ácido L-ascórbico (C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>), é necessária para a formação de colágeno, reparação de tecidos corporais, na conservação da integridade dos vasos sanguíneos e é benéfica no tratamento de anemia nutricional por carência de ferro. A presença dos grupos OH na molécula de vitamina C garante que ela se dissolva em meio aquoso e qualquer excesso é excretado pela urina. Ela é encontrada em frutas, especialmente as cítricas, tomates, espinafre, batatas e brócolis.\n\n{{fonte:1}}\n\nNum suco de laranja industrializado, o teor de vitamina C encontrado foi de 15 mg em 100 mL de suco. A concentração aproximada de vitamina C, em mol/L, nesse suco é"
    ]
   ],
   "fontes": [
-   "(http://noticias.uol.com.br. Adaptado.)"
+   "(www.eduquim.ufpr.br. Adaptado.)"
   ]
  },
- "P7111-Q003": {
+ "P7111-Q033": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia a tira do cartunista Angeli para responder às questões de números **03** e **04**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nÉ possível afirmar que a tira apresenta uma linguagem predominantemente"
+    "Leia o texto para responder às questões de números **32** e **33**.\n\nA vitamina C, ou ácido L-ascórbico (C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>), é necessária para a formação de colágeno, reparação de tecidos corporais, na conservação da integridade dos vasos sanguíneos e é benéfica no tratamento de anemia nutricional por carência de ferro. A presença dos grupos OH na molécula de vitamina C garante que ela se dissolva em meio aquoso e qualquer excesso é excretado pela urina. Ela é encontrada em frutas, especialmente as cítricas, tomates, espinafre, batatas e brócolis.\n\n{{fonte:1}}\n\nA interação entre as moléculas de vitamina C com as moléculas de água é do tipo"
    ]
   ],
   "fontes": [
-   "(www.folha.uol.com.br)"
+   "(www.eduquim.ufpr.br. Adaptado.)"
+  ]
+ },
+ "P7111-Q028": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto para responder às questões de números **28** e **29**.\n\nO DEET, composto químico N,N-dimetil-meta-toluamida, é um repelente de largo espectro, sendo efetivo contra mosquitos, moscas, pulgas e carrapatos. Os produtos à base de DEET, cuja massa molar é 191,17 g/mol, têm um histórico de segurança, mas devem ser manuseados com cuidado, pois se forem ingeridos podem ocasionar hipotensão, crises convulsivas e coma na primeira hora da exposição.\n\n{{imgx:1}}\n\nN,N-dimetil-meta-toluamida\n\n{{fonte:1}}\n\nA fórmula molecular do DEET é"
+   ]
+  ],
+  "fontes": [
+   "(www.chemistry.about.com. Adaptado.)"
   ],
   "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7111_3.png"
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7111_28.png"
   ]
  },
- "P7111-Q005": {
+ "P7111-Q029": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Para responder às questões de números **05** e **06**, leia o trecho da entrevista de Moacyr Scliar ao Jornal da Unicamp.\n\nJornal da Unicamp – O senhor pertence à linhagem dos escritores médicos, como Cronin, Pedro Nava, Guimarães Rosa e alguns outros. As duas atividades se interpenetram e dialogam entre si?\n\nMoacyr Scliar – Acho que a prática da medicina representa um verdadeiro mergulho na natureza humana, que é afinal o terreno fértil de inspiração para os escritores. Médicos e escritores partilham esse interesse pelo ser humano. De outra parte, a literatura ajuda também a prática da medicina. Não só escrever, como ler. Muitos escritores souberam traduzir, nos seus textos ficcionais ou não-ficcionais, o fenômeno da doença e a relação médico-paciente, de uma forma que resulta em aprendizado muito útil tanto para o estudante de medicina como para os médicos. Aliás, não é por outra razão que muitas faculdades de medicina desenvolvem uma disciplina chamada “Humanidades médicas”, que busca alargar o horizonte intelectual dos profissionais. E, nessa disciplina, a leitura de textos ficcionais, como é o caso de A morte de Ivan Ilitch, de Tolstoi, é usada como uma forma de aumentar a compreensão do profissional em relação à aproximação com o paciente.\n\n{{fonte:1}}\n\nDe acordo com Moacyr Scliar, o que aproxima a literatura de um modo geral e a prática da medicina é o"
+    "Leia o texto para responder às questões de números **28** e **29**.\n\nO DEET, composto químico N,N-dimetil-meta-toluamida, é um repelente de largo espectro, sendo efetivo contra mosquitos, moscas, pulgas e carrapatos. Os produtos à base de DEET, cuja massa molar é 191,17 g/mol, têm um histórico de segurança, mas devem ser manuseados com cuidado, pois se forem ingeridos podem ocasionar hipotensão, crises convulsivas e coma na primeira hora da exposição.\n\n{{imgx:1}}\n\nN,N-dimetil-meta-toluamida\n\n{{fonte:1}}\n\nConsiderando que a constante de Avogadro é 6,0 x 10<sup>23</sup> mol**<sup>–</sup>**<sup>1</sup>, o valor da massa, em gramas, de uma molécula de DEET é próximo de"
    ]
   ],
   "fontes": [
-   "(Jornal da Unicamp, 24 a 30 de maio de 2004. Adaptado.)"
-  ]
- },
- "P7111-Q008": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o trecho de A hora da estrela, de Clarice Lispector, para responder às questões de números **08** e **09**.\n\n— Você faz regime para emagrecer, menina?\n\nMacabéa não soube responder.\n\n— O que é que você come?\n\n— Cachorro-quente.\n\n— Só?\n\n— Às vezes como sanduíche de mortadela.\n\n— Que é que você bebe? Leite?\n\n— Só café e refrigerante.\n\n— Que refrigerante?, perguntou ele sem saber o que falar. À toa indagou:\n\n— Você às vezes tem crise de vômito?\n\n— Ah, nunca!, exclamou muito espantada, pois não era doida de desperdiçar comida, como eu disse.\n\nO médico olhou-a e bem sabia que ela não fazia regime para emagrecer. Mas era-lhe mais cômodo insistir em dizer que não fizesse dieta de emagrecimento. Sabia que era assim mesmo e que ele era médico de pobres. Foi o que disse enquanto lhe receitava um tônico que ela depois nem comprou, achava que ir ao médico por si só já curava.\n\n(A hora da estrela, 1998.)\n\nLeia o poema de Manuel Bandeira para responder às questões de números **07** e **08**.\n\nPneumotórax  \nFebre, hemoptise, dispneia e suores noturnos.  \nA vida inteira que podia ter sido e que não foi.  \nTosse, tosse, tosse.  \nMandou chamar o médico:  \n— Diga trinta e três.  \n— Trinta e três… trinta e três… trinta e três…  \n— Respire.  \n..........................................................................................  \n— \u0007O senhor tem uma escavação no pulmão esquerdo e  \n[o pulmão direito infiltrado.  \n— Então, doutor, não é possível tentar o pneumotórax?  \n— Não. A única coisa a fazer é tocar um tango argentino.\n\n{{fonte:1}}\n\nOs médicos caracterizados em “Pneumotórax” e em *A hora* *da estrela* apresentam em comum"
-   ]
+   "(www.chemistry.about.com. Adaptado.)"
   ],
-  "fontes": [
-   "(Estrela da vida inteira, 1993.)"
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7111_28.png"
   ]
  },
  "P7111-Q011": {
@@ -598,62 +601,59 @@
    "(www.smithsonianmag.com. Adaptado.)"
   ]
  },
- "P7111-Q028": {
+ "P7111-Q008": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **28** e **29**.\n\nO DEET, composto químico N,N-dimetil-meta-toluamida, é um repelente de largo espectro, sendo efetivo contra mosquitos, moscas, pulgas e carrapatos. Os produtos à base de DEET, cuja massa molar é 191,17 g/mol, têm um histórico de segurança, mas devem ser manuseados com cuidado, pois se forem ingeridos podem ocasionar hipotensão, crises convulsivas e coma na primeira hora da exposição.\n\n{{imgx:1}}\n\nN,N-dimetil-meta-toluamida\n\n{{fonte:1}}\n\nA fórmula molecular do DEET é"
+    "Leia o poema de Manuel Bandeira para responder às questões de números **07** e **08**.\n\nPneumotórax  \nFebre, hemoptise, dispneia e suores noturnos.  \nA vida inteira que podia ter sido e que não foi.  \nTosse, tosse, tosse.  \nMandou chamar o médico:  \n— Diga trinta e três.  \n— Trinta e três… trinta e três… trinta e três…  \n— Respire.  \n..........................................................................................  \n— \u0007O senhor tem uma escavação no pulmão esquerdo e  \n[o pulmão direito infiltrado.  \n— Então, doutor, não é possível tentar o pneumotórax?  \n— Não. A única coisa a fazer é tocar um tango argentino.\n\n{{fonte:1}}\n\nLeia o trecho de A hora da estrela, de Clarice Lispector, para responder às questões de números **08** e **09**.\n\n— Você faz regime para emagrecer, menina?\n\nMacabéa não soube responder.\n\n— O que é que você come?\n\n— Cachorro-quente.\n\n— Só?\n\n— Às vezes como sanduíche de mortadela.\n\n— Que é que você bebe? Leite?\n\n— Só café e refrigerante.\n\n— Que refrigerante?, perguntou ele sem saber o que falar. À toa indagou:\n\n— Você às vezes tem crise de vômito?\n\n— Ah, nunca!, exclamou muito espantada, pois não era doida de desperdiçar comida, como eu disse.\n\nO médico olhou-a e bem sabia que ela não fazia regime para emagrecer. Mas era-lhe mais cômodo insistir em dizer que não fizesse dieta de emagrecimento. Sabia que era assim mesmo e que ele era médico de pobres. Foi o que disse enquanto lhe receitava um tônico que ela depois nem comprou, achava que ir ao médico por si só já curava.\n\n(A hora da estrela, 1998.)\n\nOs médicos caracterizados em “Pneumotórax” e em *A hora* *da estrela* apresentam em comum"
    ]
   ],
   "fontes": [
-   "(www.chemistry.about.com. Adaptado.)"
+   "(Estrela da vida inteira, 1993.)"
+  ]
+ },
+ "P7111-Q005": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder às questões de números **05** e **06**, leia o trecho da entrevista de Moacyr Scliar ao Jornal da Unicamp.\n\nJornal da Unicamp – O senhor pertence à linhagem dos escritores médicos, como Cronin, Pedro Nava, Guimarães Rosa e alguns outros. As duas atividades se interpenetram e dialogam entre si?\n\nMoacyr Scliar – Acho que a prática da medicina representa um verdadeiro mergulho na natureza humana, que é afinal o terreno fértil de inspiração para os escritores. Médicos e escritores partilham esse interesse pelo ser humano. De outra parte, a literatura ajuda também a prática da medicina. Não só escrever, como ler. Muitos escritores souberam traduzir, nos seus textos ficcionais ou não-ficcionais, o fenômeno da doença e a relação médico-paciente, de uma forma que resulta em aprendizado muito útil tanto para o estudante de medicina como para os médicos. Aliás, não é por outra razão que muitas faculdades de medicina desenvolvem uma disciplina chamada “Humanidades médicas”, que busca alargar o horizonte intelectual dos profissionais. E, nessa disciplina, a leitura de textos ficcionais, como é o caso de A morte de Ivan Ilitch, de Tolstoi, é usada como uma forma de aumentar a compreensão do profissional em relação à aproximação com o paciente.\n\n{{fonte:1}}\n\nDe acordo com Moacyr Scliar, o que aproxima a literatura de um modo geral e a prática da medicina é o"
+   ]
+  ],
+  "fontes": [
+   "(Jornal da Unicamp, 24 a 30 de maio de 2004. Adaptado.)"
+  ]
+ },
+ "P7111-Q003": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a tira do cartunista Angeli para responder às questões de números **03** e **04**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nÉ possível afirmar que a tira apresenta uma linguagem predominantemente"
+   ]
+  ],
+  "fontes": [
+   "(www.folha.uol.com.br)"
   ],
   "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7111_28.png"
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7111_3.png"
   ]
  },
- "P7111-Q029": {
+ "P7111-Q001": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **28** e **29**.\n\nO DEET, composto químico N,N-dimetil-meta-toluamida, é um repelente de largo espectro, sendo efetivo contra mosquitos, moscas, pulgas e carrapatos. Os produtos à base de DEET, cuja massa molar é 191,17 g/mol, têm um histórico de segurança, mas devem ser manuseados com cuidado, pois se forem ingeridos podem ocasionar hipotensão, crises convulsivas e coma na primeira hora da exposição.\n\n{{imgx:1}}\n\nN,N-dimetil-meta-toluamida\n\n{{fonte:1}}\n\nConsiderando que a constante de Avogadro é 6,0 x 10<sup>23</sup> mol**<sup>–</sup>**<sup>1</sup>, o valor da massa, em gramas, de uma molécula de DEET é próximo de"
+    "Leia o texto para responder às questões de números **01** e **02**.\n\nLer autores clássicos, como Shakespeare, William Wordsworth e T.S. Eliot, estimula a mente, segundo estudo da Universidade de Liverpool. Especialistas em ciência, psicologia e literatura inglesa da Universidade monitoraram a atividade cerebral de 30 voluntários, que leram os primeiros trechos de textos clássicos e depois essas passagens adaptadas para a “linguagem coloquial”.\n\nOs resultados mostram que a atividade do cérebro “dispara” quando o leitor encontra palavras incomuns ou frases com uma estrutura semântica complexa, mas não reage quando esse mesmo conteúdo se expressa com fórmulas de uso corriqueiro. Esses estímulos se mantêm durante um tempo, potencializando a atenção do indivíduo.\n\nOs especialistas descobriram, também, que a poesia “é mais útil que os livros de autoajuda”, já que afeta o lado direito do cérebro, onde são armazenadas as lembranças autobiográficas. “A poesia não é só uma questão de estilo. A descrição profunda de experiências acrescenta elementos emocionais e biográficos ao conhecimento cognitivo que já possuímos de nossas lembranças”, explica o professor David, encarregado de apresentar o estudo.\n\n{{fonte:1}}\n\nAssinale a alternativa que apresenta uma afirmação condizente com as informações do texto."
    ]
   ],
   "fontes": [
-   "(www.chemistry.about.com. Adaptado.)"
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7111_28.png"
-  ]
- },
- "P7111-Q032": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **32** e **33**.\n\nA vitamina C, ou ácido L-ascórbico (C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>), é necessária para a formação de colágeno, reparação de tecidos corporais, na conservação da integridade dos vasos sanguíneos e é benéfica no tratamento de anemia nutricional por carência de ferro. A presença dos grupos OH na molécula de vitamina C garante que ela se dissolva em meio aquoso e qualquer excesso é excretado pela urina. Ela é encontrada em frutas, especialmente as cítricas, tomates, espinafre, batatas e brócolis.\n\n{{fonte:1}}\n\nNum suco de laranja industrializado, o teor de vitamina C encontrado foi de 15 mg em 100 mL de suco. A concentração aproximada de vitamina C, em mol/L, nesse suco é"
-   ]
-  ],
-  "fontes": [
-   "(www.eduquim.ufpr.br. Adaptado.)"
-  ]
- },
- "P7111-Q033": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o texto para responder às questões de números **32** e **33**.\n\nA vitamina C, ou ácido L-ascórbico (C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>), é necessária para a formação de colágeno, reparação de tecidos corporais, na conservação da integridade dos vasos sanguíneos e é benéfica no tratamento de anemia nutricional por carência de ferro. A presença dos grupos OH na molécula de vitamina C garante que ela se dissolva em meio aquoso e qualquer excesso é excretado pela urina. Ela é encontrada em frutas, especialmente as cítricas, tomates, espinafre, batatas e brócolis.\n\n{{fonte:1}}\n\nA interação entre as moléculas de vitamina C com as moléculas de água é do tipo"
-   ]
-  ],
-  "fontes": [
-   "(www.eduquim.ufpr.br. Adaptado.)"
+   "(http://noticias.uol.com.br. Adaptado.)"
   ]
  },
  "P7115-Q001": {
@@ -708,6 +708,58 @@
   "apos_alternativas": "",
   "fontes": []
  },
+ "P7130-Q009": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema “O poeta futuro”, de Murilo Mendes, para responder às questões **09** e **10**.\n\nO poeta futuro já se encontra no meio de vós.  \nEle nasceu da terra  \nPreparada por gerações de sensuais e de místicos:  \nSurgiu do universo em crise, do massacre entre irmãos,  \nEncerrando no espírito épocas superpostas.  \nO homem sereno, a síntese de todas as raças, o portador  \n[da vida  \nSai de tanta luta e negação, e do sangue espremido.  \nO poeta futuro já vive no meio de vós  \nE não o pressentis.  \nEle manifesta o equilíbrio de múltiplas direções  \nE não permitirá que algo se perca,  \nNão acabara de apagar o pavio que ainda fumega,  \nTransformando o aço da sua espada  \nEm penas que escreverão poemas consoladores.  \nO poeta futuro apontará o inferno  \nAos geradores de guerra,  \nAos que asfixiam órfãos e operários.\n\n{{fonte:1}}\n\nSão traços estilísticos de Murilo Mendes, observáveis nesse poema:"
+   ]
+  ],
+  "fontes": [
+   "(Poesias, 1959.)"
+  ]
+ },
+ "P7130-Q010": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema “O poeta futuro”, de Murilo Mendes, para responder às questões **09** e **10**.\n\nO poeta futuro já se encontra no meio de vós.  \nEle nasceu da terra  \nPreparada por gerações de sensuais e de místicos:  \nSurgiu do universo em crise, do massacre entre irmãos,  \nEncerrando no espírito épocas superpostas.  \nO homem sereno, a síntese de todas as raças, o portador  \n[da vida  \nSai de tanta luta e negação, e do sangue espremido.  \nO poeta futuro já vive no meio de vós  \nE não o pressentis.  \nEle manifesta o equilíbrio de múltiplas direções  \nE não permitirá que algo se perca,  \nNão acabara de apagar o pavio que ainda fumega,  \nTransformando o aço da sua espada  \nEm penas que escreverão poemas consoladores.  \nO poeta futuro apontará o inferno  \nAos geradores de guerra,  \nAos que asfixiam órfãos e operários.\n\n{{fonte:1}}\n\nDe acordo com o eu poético, o poeta futuro"
+   ]
+  ],
+  "fontes": [
+   "(Poesias, 1959.)"
+  ]
+ },
+ "P7130-Q005": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema “Conselho”, de Fernando Pessoa, para responder às questões **05** e **06**.\n\nCerca de grandes muros quem te sonhas.  \nDepois, onde é visível o jardim  \nAtravés do portão de grade dada,  \nPõe quantas flores são as mais risonhas,  \nPara que te conheçam só assim.  \nOnde ninguém o vir não ponhas nada.  \nFaze canteiros como os que outros têm,  \nOnde os olhares possam entrever  \nO teu jardim como lho vais mostrar.  \nMas onde és teu, e nunca o vê ninguém,  \nDeixa as flores que vêm do chão crescer  \nE deixa as ervas naturais medrar.  \nFaze de ti um duplo ser guardado;  \nE que ninguém, que veja e fite, possa  \nSaber mais que um jardim de quem tu és –  \nUm jardim ostensivo e reservado,  \nPor trás do qual a flor nativa roça  \nA erva tão pobre que nem tu a vês...\n\n{{fonte:1}}\n\nO conselho dado pelo eu poético"
+   ]
+  ],
+  "fontes": [
+   "(Obra poética, 1998.)"
+  ]
+ },
+ "P7130-Q006": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema “Conselho”, de Fernando Pessoa, para responder às questões **05** e **06**.\n\nCerca de grandes muros quem te sonhas.  \nDepois, onde é visível o jardim  \nAtravés do portão de grade dada,  \nPõe quantas flores são as mais risonhas,  \nPara que te conheçam só assim.  \nOnde ninguém o vir não ponhas nada.  \nFaze canteiros como os que outros têm,  \nOnde os olhares possam entrever  \nO teu jardim como lho vais mostrar.  \nMas onde és teu, e nunca o vê ninguém,  \nDeixa as flores que vêm do chão crescer  \nE deixa as ervas naturais medrar.  \nFaze de ti um duplo ser guardado;  \nE que ninguém, que veja e fite, possa  \nSaber mais que um jardim de quem tu és –  \nUm jardim ostensivo e reservado,  \nPor trás do qual a flor nativa roça  \nA erva tão pobre que nem tu a vês...\n\n{{fonte:1}}\n\nAssinale a alternativa que contém o verso no qual ocorre o uso da prosopopeia."
+   ]
+  ],
+  "fontes": [
+   "(Obra poética, 1998.)"
+  ]
+ },
  "P7130-Q001": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
@@ -745,58 +797,6 @@
   ],
   "fontes": [
    "(O caráter nacional brasileiro, 1983. Adaptado.)"
-  ]
- },
- "P7130-Q005": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o poema “Conselho”, de Fernando Pessoa, para responder às questões **05** e **06**.\n\nCerca de grandes muros quem te sonhas.  \nDepois, onde é visível o jardim  \nAtravés do portão de grade dada,  \nPõe quantas flores são as mais risonhas,  \nPara que te conheçam só assim.  \nOnde ninguém o vir não ponhas nada.  \nFaze canteiros como os que outros têm,  \nOnde os olhares possam entrever  \nO teu jardim como lho vais mostrar.  \nMas onde és teu, e nunca o vê ninguém,  \nDeixa as flores que vêm do chão crescer  \nE deixa as ervas naturais medrar.  \nFaze de ti um duplo ser guardado;  \nE que ninguém, que veja e fite, possa  \nSaber mais que um jardim de quem tu és –  \nUm jardim ostensivo e reservado,  \nPor trás do qual a flor nativa roça  \nA erva tão pobre que nem tu a vês...\n\n{{fonte:1}}\n\nO conselho dado pelo eu poético"
-   ]
-  ],
-  "fontes": [
-   "(Obra poética, 1998.)"
-  ]
- },
- "P7130-Q006": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o poema “Conselho”, de Fernando Pessoa, para responder às questões **05** e **06**.\n\nCerca de grandes muros quem te sonhas.  \nDepois, onde é visível o jardim  \nAtravés do portão de grade dada,  \nPõe quantas flores são as mais risonhas,  \nPara que te conheçam só assim.  \nOnde ninguém o vir não ponhas nada.  \nFaze canteiros como os que outros têm,  \nOnde os olhares possam entrever  \nO teu jardim como lho vais mostrar.  \nMas onde és teu, e nunca o vê ninguém,  \nDeixa as flores que vêm do chão crescer  \nE deixa as ervas naturais medrar.  \nFaze de ti um duplo ser guardado;  \nE que ninguém, que veja e fite, possa  \nSaber mais que um jardim de quem tu és –  \nUm jardim ostensivo e reservado,  \nPor trás do qual a flor nativa roça  \nA erva tão pobre que nem tu a vês...\n\n{{fonte:1}}\n\nAssinale a alternativa que contém o verso no qual ocorre o uso da prosopopeia."
-   ]
-  ],
-  "fontes": [
-   "(Obra poética, 1998.)"
-  ]
- },
- "P7130-Q009": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o poema “O poeta futuro”, de Murilo Mendes, para responder às questões **09** e **10**.\n\nO poeta futuro já se encontra no meio de vós.  \nEle nasceu da terra  \nPreparada por gerações de sensuais e de místicos:  \nSurgiu do universo em crise, do massacre entre irmãos,  \nEncerrando no espírito épocas superpostas.  \nO homem sereno, a síntese de todas as raças, o portador  \n[da vida  \nSai de tanta luta e negação, e do sangue espremido.  \nO poeta futuro já vive no meio de vós  \nE não o pressentis.  \nEle manifesta o equilíbrio de múltiplas direções  \nE não permitirá que algo se perca,  \nNão acabara de apagar o pavio que ainda fumega,  \nTransformando o aço da sua espada  \nEm penas que escreverão poemas consoladores.  \nO poeta futuro apontará o inferno  \nAos geradores de guerra,  \nAos que asfixiam órfãos e operários.\n\n{{fonte:1}}\n\nSão traços estilísticos de Murilo Mendes, observáveis nesse poema:"
-   ]
-  ],
-  "fontes": [
-   "(Poesias, 1959.)"
-  ]
- },
- "P7130-Q010": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Leia o poema “O poeta futuro”, de Murilo Mendes, para responder às questões **09** e **10**.\n\nO poeta futuro já se encontra no meio de vós.  \nEle nasceu da terra  \nPreparada por gerações de sensuais e de místicos:  \nSurgiu do universo em crise, do massacre entre irmãos,  \nEncerrando no espírito épocas superpostas.  \nO homem sereno, a síntese de todas as raças, o portador  \n[da vida  \nSai de tanta luta e negação, e do sangue espremido.  \nO poeta futuro já vive no meio de vós  \nE não o pressentis.  \nEle manifesta o equilíbrio de múltiplas direções  \nE não permitirá que algo se perca,  \nNão acabara de apagar o pavio que ainda fumega,  \nTransformando o aço da sua espada  \nEm penas que escreverão poemas consoladores.  \nO poeta futuro apontará o inferno  \nAos geradores de guerra,  \nAos que asfixiam órfãos e operários.\n\n{{fonte:1}}\n\nDe acordo com o eu poético, o poeta futuro"
-   ]
-  ],
-  "fontes": [
-   "(Poesias, 1959.)"
   ]
  },
  "P7139-Q001": {
@@ -852,6 +852,64 @@
    "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_6.png"
   ]
  },
+ "P7139-Q009": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Read the text to answer questions **09** and **10**.\n\nAnimal-research data shows effects of EU’s tough regulations\n\n{{imgx:1}}\n\nThe use of animals in scientific research seems to be declining in the European Union, according to statistics gathered by the European Commission. The figures come from the first report on the state of animal research in the bloc since the introduction of tougher regulations 7 years ago.\n\nThe report — published on 6 February — reviews the impact of an animal-research directive, legislation that was designed to reduce the use of animals in research and minimize their suffering. The directive, which came into effect in 2013, is widely considered to be one of the world’s toughest on animal research.\n\nIn 2017, more than two-thirds of animals were used in basic or applied research (45% and 23%, respectively), and around one-quarter (23%) were involved in the testing of drugs and other chemicals to meet regulatory requirements. Other uses included the routine production of biological agents such as vaccines, teaching and forensic investigations. More than 60% of the animals used in 2017 were mice, 12% were rats, 13% were fish and 6% were birds. Dogs, cats and non-human primates made up just 0.3% of the total.\n\nThe legislation sets out high standards for the housing and care of animals, and promotes testing methods that cause the least pain and use a minimal number of animals. It requires member states to submit detailed data on experimental animals.\n\n(Alison Abbott. www.nature.com, 12.02.2020. Adapted.)\n\nAccording to the text, the animal-research directive in the European Union"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_9.png"
+  ]
+ },
+ "P7139-Q010": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Read the text to answer questions **09** and **10**.\n\nAnimal-research data shows effects of EU’s tough regulations\n\n{{imgx:1}}\n\nThe use of animals in scientific research seems to be declining in the European Union, according to statistics gathered by the European Commission. The figures come from the first report on the state of animal research in the bloc since the introduction of tougher regulations 7 years ago.\n\nThe report — published on 6 February — reviews the impact of an animal-research directive, legislation that was designed to reduce the use of animals in research and minimize their suffering. The directive, which came into effect in 2013, is widely considered to be one of the world’s toughest on animal research.\n\nIn 2017, more than two-thirds of animals were used in basic or applied research (45% and 23%, respectively), and around one-quarter (23%) were involved in the testing of drugs and other chemicals to meet regulatory requirements. Other uses included the routine production of biological agents such as vaccines, teaching and forensic investigations. More than 60% of the animals used in 2017 were mice, 12% were rats, 13% were fish and 6% were birds. Dogs, cats and non-human primates made up just 0.3% of the total.\n\nThe legislation sets out high standards for the housing and care of animals, and promotes testing methods that cause the least pain and use a minimal number of animals. It requires member states to submit detailed data on experimental animals.\n\n(Alison Abbott. www.nature.com, 12.02.2020. Adapted.)\n\nAccording to the text, one of the less used animals in science in 2017 were"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_9.png"
+  ]
+ },
+ "P7139-Q006": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Read the text to answer questions **06** to **08**.\n\nHuman body temperature has declined steadily over the past 160 years\n\n{{imgx:1}}\n\nIt’s a number everybody knows by heart — our bodies are supposed to be an average 37 ºC. But that number may be outdated, according to a new analysis of body temperature records going back to 1860. The study suggests the body temperature of the average U.S. man has dropped by 0.6 ºC since the Civil War, KQED reports. (A similar drop was found in women.) Other studies had already established these newer, lower baselines, blaming faulty thermometers for the discrepancy. But the new research suggests the original number — established in the 1850s — was correct, and that body temperature has declined gradually ever since. That drop may be a product of lower overall levels of inflammation, thanks to antibiotics, vaccines, and improved water quality, the authors report this week in eLife. Modern technologies, such as central heating and air conditioning, could also help explain the trend.\n\n{{fonte:1}}\n\nThe text suggests that"
+   ]
+  ],
+  "fontes": [
+   "(Rodrigo Pérez Ortega. www.sciencemag.org, 10.01.2020.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_6.png"
+  ]
+ },
+ "P7139-Q007": {
+  "_script": "01_textos_base",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Read the text to answer questions **06** to **08**.\n\nHuman body temperature has declined steadily over the past 160 years\n\n{{imgx:1}}\n\nIt’s a number everybody knows by heart — our bodies are supposed to be an average 37 ºC. But that number may be outdated, according to a new analysis of body temperature records going back to 1860. The study suggests the body temperature of the average U.S. man has dropped by 0.6 ºC since the Civil War, KQED reports. (A similar drop was found in women.) Other studies had already established these newer, lower baselines, blaming faulty thermometers for the discrepancy. But the new research suggests the original number — established in the 1850s — was correct, and that body temperature has declined gradually ever since. That drop may be a product of lower overall levels of inflammation, thanks to antibiotics, vaccines, and improved water quality, the authors report this week in eLife. Modern technologies, such as central heating and air conditioning, could also help explain the trend.\n\n{{fonte:1}}\n\nAccording to the text, an average higher body temperature may be produced by"
+   ]
+  ],
+  "fontes": [
+   "(Rodrigo Pérez Ortega. www.sciencemag.org, 10.01.2020.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_6.png"
+  ]
+ },
  "P7139-Q002": {
   "_script": "01_textos_base",
   "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
@@ -889,64 +947,6 @@
   ],
   "fontes": [
    "(Humberto Werneck (org.). Boa companhia, 2005.)"
-  ]
- },
- "P7139-Q006": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Read the text to answer questions **06** to **08**.\n\nHuman body temperature has declined steadily over the past 160 years\n\n{{imgx:1}}\n\nIt’s a number everybody knows by heart — our bodies are supposed to be an average 37 ºC. But that number may be outdated, according to a new analysis of body temperature records going back to 1860. The study suggests the body temperature of the average U.S. man has dropped by 0.6 ºC since the Civil War, KQED reports. (A similar drop was found in women.) Other studies had already established these newer, lower baselines, blaming faulty thermometers for the discrepancy. But the new research suggests the original number — established in the 1850s — was correct, and that body temperature has declined gradually ever since. That drop may be a product of lower overall levels of inflammation, thanks to antibiotics, vaccines, and improved water quality, the authors report this week in eLife. Modern technologies, such as central heating and air conditioning, could also help explain the trend.\n\n{{fonte:1}}\n\nThe text suggests that"
-   ]
-  ],
-  "fontes": [
-   "(Rodrigo Pérez Ortega. www.sciencemag.org, 10.01.2020.)"
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_6.png"
-  ]
- },
- "P7139-Q007": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Read the text to answer questions **06** to **08**.\n\nHuman body temperature has declined steadily over the past 160 years\n\n{{imgx:1}}\n\nIt’s a number everybody knows by heart — our bodies are supposed to be an average 37 ºC. But that number may be outdated, according to a new analysis of body temperature records going back to 1860. The study suggests the body temperature of the average U.S. man has dropped by 0.6 ºC since the Civil War, KQED reports. (A similar drop was found in women.) Other studies had already established these newer, lower baselines, blaming faulty thermometers for the discrepancy. But the new research suggests the original number — established in the 1850s — was correct, and that body temperature has declined gradually ever since. That drop may be a product of lower overall levels of inflammation, thanks to antibiotics, vaccines, and improved water quality, the authors report this week in eLife. Modern technologies, such as central heating and air conditioning, could also help explain the trend.\n\n{{fonte:1}}\n\nAccording to the text, an average higher body temperature may be produced by"
-   ]
-  ],
-  "fontes": [
-   "(Rodrigo Pérez Ortega. www.sciencemag.org, 10.01.2020.)"
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_6.png"
-  ]
- },
- "P7139-Q009": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Read the text to answer questions **09** and **10**.\n\nAnimal-research data shows effects of EU’s tough regulations\n\n{{imgx:1}}\n\nThe use of animals in scientific research seems to be declining in the European Union, according to statistics gathered by the European Commission. The figures come from the first report on the state of animal research in the bloc since the introduction of tougher regulations 7 years ago.\n\nThe report — published on 6 February — reviews the impact of an animal-research directive, legislation that was designed to reduce the use of animals in research and minimize their suffering. The directive, which came into effect in 2013, is widely considered to be one of the world’s toughest on animal research.\n\nIn 2017, more than two-thirds of animals were used in basic or applied research (45% and 23%, respectively), and around one-quarter (23%) were involved in the testing of drugs and other chemicals to meet regulatory requirements. Other uses included the routine production of biological agents such as vaccines, teaching and forensic investigations. More than 60% of the animals used in 2017 were mice, 12% were rats, 13% were fish and 6% were birds. Dogs, cats and non-human primates made up just 0.3% of the total.\n\nThe legislation sets out high standards for the housing and care of animals, and promotes testing methods that cause the least pain and use a minimal number of animals. It requires member states to submit detailed data on experimental animals.\n\n(Alison Abbott. www.nature.com, 12.02.2020. Adapted.)\n\nAccording to the text, the animal-research directive in the European Union"
-   ]
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_9.png"
-  ]
- },
- "P7139-Q010": {
-  "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Read the text to answer questions **09** and **10**.\n\nAnimal-research data shows effects of EU’s tough regulations\n\n{{imgx:1}}\n\nThe use of animals in scientific research seems to be declining in the European Union, according to statistics gathered by the European Commission. The figures come from the first report on the state of animal research in the bloc since the introduction of tougher regulations 7 years ago.\n\nThe report — published on 6 February — reviews the impact of an animal-research directive, legislation that was designed to reduce the use of animals in research and minimize their suffering. The directive, which came into effect in 2013, is widely considered to be one of the world’s toughest on animal research.\n\nIn 2017, more than two-thirds of animals were used in basic or applied research (45% and 23%, respectively), and around one-quarter (23%) were involved in the testing of drugs and other chemicals to meet regulatory requirements. Other uses included the routine production of biological agents such as vaccines, teaching and forensic investigations. More than 60% of the animals used in 2017 were mice, 12% were rats, 13% were fish and 6% were birds. Dogs, cats and non-human primates made up just 0.3% of the total.\n\nThe legislation sets out high standards for the housing and care of animals, and promotes testing methods that cause the least pain and use a minimal number of animals. It requires member states to submit detailed data on experimental animals.\n\n(Alison Abbott. www.nature.com, 12.02.2020. Adapted.)\n\nAccording to the text, one of the less used animals in science in 2017 were"
-   ]
-  ],
-  "imagens_extra": [
-   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/sao_camilo_img/tb_P7139_9.png"
   ]
  },
  "P7115-Q003": {
