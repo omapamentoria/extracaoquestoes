@@ -239,11 +239,21 @@
   ]
  },
  "P6127-Q057": {
-  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): ter-penoides → terpenoides",
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): ter-penoides → terpenoides; lacunas recolocadas conforme a página 16 do PDF",
   "texto_sub": [
    [
     "ter-penoides",
     "terpenoides"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "funções orgânicas  \\n,  \\ne\\n\\n\\. A reação",
+    "funções orgânicas ________, ________ e ________. A reação"
+   ],
+   [
+    "reação de  \\n\\.",
+    "reação de ________."
    ]
   ]
  },
@@ -532,6 +542,81 @@
    "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt5.png"
   ]
  },
+ "P6130-Q080": {
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte mostra o enunciado sem texto antes dele; os marcadores {{fonte:1}} e {{fonte:2}} do início são dos textos da redação (que vêm depois da questão) e a alternativa E tem '**redação**' colado, que é título da seção seguinte",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)^\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P6135-Q080": {
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte: imagem 1 é a fração 3/11 (após 'é'); os {{fonte}} são textos/figura da redação que não fazem parte da questão e foram removidos; lixo '**redação** T 2 exTo' tirado da alternativa E",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "é \\. Entre os medalhis-\\n\\n(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+tas,",
+    "é \\\\(\\\\frac{3}{11}\\\\). Entre os medalhistas,"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*redação\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6137-Q080": {
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte: enunciado 'Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função p(t) = 3,14·3^((t+1)/4), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição...'; o extrator embaralhou a ordem, deixou {{fonte}} dos textos da redação no meio e a fórmula como imagem (img1 lida: p(t) = 3,14 · 3^((t+1)/4), que fornece); alternativa E tem '**redação**' colado",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função \\(p(t) = 3{,}14 \\cdot 3^{\\frac{t+1}{4}}\\), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição. De acordo com esse modelo, o ano em que o valor dessa figurinha passou a valer 9 vezes o valor que esse colecionador pagou por ela foi"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P6111-Q080": {
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte mostra só a figura geométrica após o enunciado; os marcadores {{fonte}} (Textos 1-3 da redação) e 'CLASSIFICAÇÃO PERIÓDICA REDAÇÃO' nas alternativas são de outras páginas, não desta questão",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:\\d+\\}\\})+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*ClaSSifiCaçÃO.*$",
+    ""
+   ]
+  },
+  "fontes": []
+ },
  "P6107-Q028": {
   "motivo": "conferido com o recorte: confere (figura do sistema urinário e legenda (http://pt.123rf.com) conferem com o recorte; enunciado e alternativas fiéis)"
  },
@@ -641,22 +726,6 @@
    6
   ]
  },
- "P6111-Q080": {
-  "motivo": "recorte mostra só a figura geométrica após o enunciado; os marcadores {{fonte}} (Textos 1-3 da redação) e 'CLASSIFICAÇÃO PERIÓDICA REDAÇÃO' nas alternativas são de outras páginas, não desta questão",
-  "statement_sub": [
-   [
-    "(\\n\\n\\{\\{fonte:\\d+\\}\\})+",
-    ""
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*ClaSSifiCaçÃO.*$",
-    ""
-   ]
-  },
-  "fontes": []
- },
  "P6127-Q031": {
   "motivo": "recorte mostra três lacunas (linhas ______) no texto que a extração deixou em branco",
   "statement_sub": [
@@ -744,39 +813,6 @@
  },
  "P6137-Q074": {
   "motivo": "conferido com o recorte: confere; a imagem 1 traz o início do enunciado com as equações das retas, a imagem 2 o gráfico, 'fora de escala' é legenda do gráfico"
- },
- "P6130-Q080": {
-  "motivo": "recorte mostra o enunciado sem texto antes dele; os marcadores {{fonte:1}} e {{fonte:2}} do início são dos textos da redação (que vêm depois da questão) e a alternativa E tem '**redação**' colado, que é título da seção seguinte",
-  "statement_sub": [
-   [
-    "(?s)^\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
-    ""
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*redação\\*\\*",
-    ""
-   ]
-  }
- },
- "P6137-Q080": {
-  "motivo": "recorte: enunciado 'Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função p(t) = 3,14·3^((t+1)/4), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição...'; o extrator embaralhou a ordem, deixou {{fonte}} dos textos da redação no meio e a fórmula como imagem (img1 lida: p(t) = 3,14 · 3^((t+1)/4), que fornece); alternativa E tem '**redação**' colado",
-  "statement_sub": [
-   [
-    "(?s)^.*$",
-    "Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função \\(p(t) = 3{,}14 \\cdot 3^{\\frac{t+1}{4}}\\), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição. De acordo com esse modelo, o ano em que o valor dessa figurinha passou a valer 9 vezes o valor que esse colecionador pagou por ela foi"
-   ]
-  ],
-  "remove_imagens": [
-   1
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*redação\\*\\*",
-    ""
-   ]
-  }
  },
  "P6132-Q053": {
   "motivo": "recorte: Par 2 é texto, CH3 – CH2 – CH2 – CH3 (butano) e CH3 – CH2 – CH2 – CH2 – CH3 (pentano); o extrator quebrou as fórmulas em fragmentos soltos",
@@ -1330,6 +1366,232 @@
    5
   ]
  },
+ "P6111-Q050": {
+  "motivo": "lacunas recolocadas conforme a página 17 do PDF",
+  "statement_sub": [
+   [
+    "por ser\\n\\n, forma ligações\\n\\ncom a água e, por isso, é denominada\\n\\n; a outra",
+    "por ser ________, forma ligações ________ com a água e, por isso, é denominada ________; a outra"
+   ],
+   [
+    "denominada  \\n, por ser\\n\\n, forma ligações  \\ncom óleos",
+    "denominada ________, por ser ________, forma ligações ________ com óleos"
+   ]
+  ]
+ },
+ "P6115-Q060": {
+  "motivo": "lacunas recolocadas conforme a página 20 do PDF",
+  "statement_sub": [
+   [
+    "processo\\n\\nutilizado",
+    "processo ________ utilizado"
+   ],
+   [
+    "fermentação  \\n\\.",
+    "fermentação ________."
+   ]
+  ]
+ },
+ "P6119-Q042": {
+  "motivo": "lacunas recolocadas conforme a página 15 do PDF",
+  "statement_sub": [
+   [
+    "O hormônio  \\né produzido\\n\\ne atua durante o ciclo reprodutivo  \\n\\.",
+    "O hormônio ________ é produzido ________ e atua durante o ciclo reprodutivo ________."
+   ]
+  ]
+ },
+ "P6121-Q007": {
+  "motivo": "lacunas recolocadas conforme a página 4 do PDF",
+  "statement_sub": [
+   [
+    "“vida matável”\\.\\n\\numa zona incerta  \\nnão se reduz\\n\\nfronteiras",
+    "“vida matável”. ________ uma zona incerta ________ não se reduz ________ fronteiras"
+   ],
+   [
+    "“periferia”,\\n\\npassa",
+    "“periferia”, ________ passa"
+   ]
+  ]
+ },
+ "P6121-Q056": {
+  "motivo": "lacunas recolocadas conforme a página 20 do PDF",
+  "statement_sub": [
+   [
+    "variação de\\n\\nunidades de pOH",
+    "variação de ________ unidades de pOH"
+   ],
+   [
+    "OH<sup>–</sup> de  \\nvezes",
+    "OH<sup>–</sup> de ________ vezes"
+   ]
+  ]
+ },
+ "P6125-Q051": {
+  "motivo": "lacunas recolocadas conforme a página 16 do PDF",
+  "statement_sub": [
+   [
+    "por meio da\\n\\nda água",
+    "por meio da ________ da água"
+   ],
+   [
+    "ligação\\n\\n, também",
+    "ligação ________, também"
+   ],
+   [
+    "ligação  \\n\\.",
+    "ligação ________."
+   ]
+  ]
+ },
+ "P6130-Q058": {
+  "motivo": "lacunas recolocadas conforme a página 16 do PDF",
+  "statement_sub": [
+   [
+    "chamados de\\n\\nsão compostos",
+    "chamados de ________ são compostos"
+   ],
+   [
+    "a partir de um\\n\\nde cadeia longa, também chamado de , e do  \\n, que",
+    "a partir de um ________ de cadeia longa, também chamado de ________, e do ________, que"
+   ]
+  ]
+ },
+ "P6135-Q009": {
+  "motivo": "lacunas recolocadas conforme a página 5 do PDF",
+  "statement_sub": [
+   [
+    "entre o\\n\\nagonizante e incipiente",
+    "entre o ________ agonizante e o ________ incipiente"
+   ]
+  ]
+ },
+ "P6135-Q040": {
+  "motivo": "lacunas recolocadas conforme a página 16 do PDF",
+  "statement_sub": [
+   [
+    "duodeno\\n\\na secreção do suco gástrico,\\n\\na motilidade intestinal e  \\na\\n\\nda bile",
+    "duodeno ________ a secreção do suco gástrico, ________ a motilidade intestinal e ________ a ________ da bile"
+   ]
+  ]
+ },
+ "P6135-Q049": {
+  "motivo": "lacunas recolocadas conforme a página 19 do PDF",
+  "statement_sub": [
+   [
+    "três\\n\\ne, dentre eles, o é o que",
+    "três ________ e, dentre eles, o ________ é o que"
+   ]
+  ]
+ },
+ "P6135-Q052": {
+  "motivo": "lacunas recolocadas conforme a página 20 do PDF",
+  "statement_sub": [
+   [
+    "como\\n\\n, e o nome",
+    "como ________, e o nome"
+   ],
+   [
+    "água é  \\n\\.\\n\\nAs",
+    "água é ________.\n\nAs"
+   ]
+  ]
+ },
+ "P6137-Q033": {
+  "motivo": "lacunas recolocadas conforme a página 11 do PDF",
+  "statement_sub": [
+   [
+    "grupo de\\n\\nque, nas",
+    "grupo de ________ que, nas"
+   ],
+   [
+    "esgoto\\n\\n\\. Uma",
+    "esgoto ________. Uma"
+   ],
+   [
+    "a  \\n\\.\\n\\nAs",
+    "a ________.\n\nAs"
+   ]
+  ]
+ },
+ "P6137-Q060": {
+  "motivo": "lacunas recolocadas conforme a página 18 do PDF",
+  "statement_sub": [
+   [
+    "apresenta\\n\\nátomos",
+    "apresenta ________ átomos"
+   ],
+   [
+    "assimétrico e\\n\\nátomos",
+    "assimétrico e ________ átomos"
+   ]
+  ]
+ },
+ "P6139-Q045": {
+  "motivo": "lacunas recolocadas conforme a página 15 do PDF",
+  "statement_sub": [
+   [
+    "grupo sanguíneo\\n\\ne Bruna",
+    "grupo sanguíneo ________ e Bruna"
+   ],
+   [
+    "grupo sanguíneo \\. A",
+    "grupo sanguíneo ________. A"
+   ],
+   [
+    "O é  \\n\\.",
+    "O é ________."
+   ]
+  ]
+ },
+ "P6139-Q049": {
+  "motivo": "lacunas recolocadas conforme a página 16 do PDF",
+  "statement_sub": [
+   [
+    "átomos de\\n\\nsão misturados",
+    "átomos de ________ são misturados"
+   ]
+  ]
+ },
+ "P6139-Q061": {
+  "motivo": "lacunas recolocadas conforme a página 19 do PDF",
+  "statement_sub": [
+   [
+    "como\\n\\ne pertence à função orgânica  \\n\\.",
+    "como ________ e pertence à função orgânica ________."
+   ]
+  ]
+ },
+ "P9990-Q048": {
+  "motivo": "lacunas recolocadas conforme a página 14 do PDF",
+  "statement_sub": [
+   [
+    "igual a\\n\\n\\. Para",
+    "igual a ________. Para"
+   ],
+   [
+    "oxidação é\\n\\n, esse",
+    "oxidação é ________, esse"
+   ],
+   [
+    "deve sofrer  \\n\\.",
+    "deve sofrer ________."
+   ]
+  ]
+ },
+ "P6121-Q050": {
+  "motivo": "lacunas recolocadas conforme a página 18 do PDF",
+  "statement_sub": [
+   [
+    "\\(\\*g\\*\\)\\n\\n__UO",
+    "(*g*) ⟶ __UO"
+   ]
+  ]
+ },
+ "P6125-Q050": {
+  "motivo": "conferido: sem lacuna perdida",
+  "statement_sub": []
+ },
  "P6139-Q024": {
   "motivo": "conferido com o recorte: confere; o texto solto é só o crédito da fonte do cartaz, que está no recorte."
  },
@@ -1836,28 +2098,6 @@
     "dividido por \\\\(\\\\overline{CD}\\\\),"
    ]
   ],
-  "remove_imagens": [
-   1
-  ]
- },
- "P6135-Q080": {
-  "motivo": "recorte: imagem 1 é a fração 3/11 (após 'é'); os {{fonte}} são textos/figura da redação que não fazem parte da questão e foram removidos; lixo '**redação** T 2 exTo' tirado da alternativa E",
-  "statement_sub": [
-   [
-    "\\A\\{\\{img:1\\}\\}\\n\\n",
-    ""
-   ],
-   [
-    "é \\. Entre os medalhis-\\n\\n(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+tas,",
-    "é \\\\(\\\\frac{3}{11}\\\\). Entre os medalhistas,"
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "(?s)\\s*\\*\\*redação\\*\\*.*\\Z",
-    ""
-   ]
-  },
   "remove_imagens": [
    1
   ]
