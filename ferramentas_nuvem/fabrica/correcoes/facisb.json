@@ -446,7 +446,8 @@
  },
  "_gab_oficial": {
   "P6115-Q032": "anulada",
-  "P6127-Q055": "anulada"
+  "P6127-Q055": "anulada",
+  "P6107-Q004": "E"
  },
  "P6115-Q032": {
   "motivo": "gabarito oficial é \"N\" (anulada), lido da tabela do PDF; a questão fica publicada como anulada"
@@ -463,6 +464,7 @@
    ]
   ]
  },
+ "_fora": {},
  "P6127-Q010": {
   "motivo": "cabeçalho do texto seguinte (\"Read the text to answer questions 11 to 20\") estava colado na alternativa E; vira texto-base das questões 11 a 20; alternativa E termina em 'barrocos.'; 'Read the text to answer questions 11 to 20.' é cabeçalho do texto seguinte, colado por engano",
   "alt_sub": {
@@ -471,6 +473,64 @@
     ""
    ]
   }
+ },
+ "P6107-Q060": {
+  "motivo": "a imagem 1 é a Classificação Periódica da última página (não faz parte desta questão; o texto da questão não a cita); Recorte: enunciado e alternativas conferem; os {{fonte:1}} e {{fonte:2}} do começo são as fontes dos textos da Redação (Praxedes, Perrone-Moysés) e o texto depois da E é a Tabela Periódica da página e a Redação (não é questão do banco): removidos.",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6107-Q004": {
+  "motivo": "questão transcrita lendo a página 4 do PDF; gabarito oficial E (tabela do gabarito, 4-E)"
+ },
+ "P6111-Q002": {
+  "motivo": "o texto-base das questões 01 a 04 (Renan Truffi, página 3) foi ligado às 4 questões como texto-base; as linhas \"não entraram em nenhuma questão\" estão agora no texto-base"
+ },
+ "P6111-Q003": {
+  "motivo": "idem Q002: texto-base das questões 01 a 04 ligado"
+ },
+ "P9990-Q068": {
+  "motivo": "a \"tabela\" era só a malha da figura; a figura (cuba com os 3 meios e o feixe) foi recortada da página 18 do PDF",
+  "statement_sub": [
+   [
+    "(\\|[^\\n]*\\|\\n)+",
+    "{{imgx:1}}\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P9990_Q068_cuba.png"
+  ]
+ },
+ "P6139-Q067": {
+  "motivo": "diagramas p x V das alternativas recortados da página 21 do PDF (as imagens extraídas estavam fragmentadas)",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt4.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt5.png"
+  ]
  },
  "P6107-Q028": {
   "motivo": "conferido com o recorte: confere (figura do sistema urinário e legenda (http://pt.123rf.com) conferem com o recorte; enunciado e alternativas fiéis)"
@@ -557,14 +617,14 @@
   }
  },
  "P6111-Q055": {
-  "motivo": "equilíbrios e alternativas A, B, D transcritos do recorte (A: w − y; B: y + w; D: y · w); imagens substituídas por texto",
+  "motivo": "equilíbrios e alternativas A, B, D transcritos do recorte (A: w − y; B: y + w; D: y · w); imagens substituídas por texto; a imagem 1 (cristais, do texto-base) fica",
   "statement_sub": [
    [
-    "\\{\\{img:1\\}\\}",
+    "\\{\\{img:2\\}\\}",
     "H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) ⇌ H<sup>+</sup>(aq) + HC<sub>2</sub>O<sub>4</sub><sup>–</sup>(aq); K<sub>a1</sub> = y\nHC<sub>2</sub>O<sub>4</sub><sup>–</sup>(aq) ⇌ H<sup>+</sup>(aq) + C<sub>2</sub>O<sub>4</sub><sup>2–</sup>(aq); K<sub>a2</sub> = w"
    ],
    [
-    "\\{\\{img:2\\}\\}",
+    "\\{\\{img:3\\}\\}",
     "H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) ⇌ 2 H<sup>+</sup>(aq) + C<sub>2</sub>O<sub>4</sub><sup>2–</sup>(aq); K<sub>a</sub> = ?"
    ]
   ],
@@ -574,11 +634,11 @@
    "D": "y · w"
   },
   "remove_imagens": [
-   1,
    2,
    3,
    4,
-   5
+   5,
+   6
   ]
  },
  "P6111-Q080": {
@@ -609,10 +669,6 @@
     "tubo digestório ________."
    ]
   ]
- },
- "_fora": {
-  "P9990-Q068": "a 'tabela' é só a malha vazia da figura (cuba com 3 meios e trajeto do feixe); não há imagem separada da figura nos arquivos, então a figura essencial está perdida e não dá para provar/reconstruir",
-  "P6139-Q067": "alternativas são diagramas p x V; as imagens extraídas estão fragmentadas (eixos soltos, A sem eixo p, C e E sem o diagrama completo), impossível montar com certeza"
  },
  "P6127-Q071": {
   "motivo": "conferido com o recorte: confere; 'Situação 1' e 'Situação 2' são títulos acima das figuras, enunciado e alternativas fiéis"
@@ -1495,16 +1551,6 @@
     "tg \\(\\alpha\\) = \\(\\frac{3}{4}\\), a área"
    ]
   ]
- },
- "P6107-Q060": {
-  "motivo": "Recorte: enunciado e alternativas conferem; os {{fonte:1}} e {{fonte:2}} do começo são as fontes dos textos da Redação (Praxedes, Perrone-Moysés) e o texto depois da E é a Tabela Periódica da página e a Redação (não é questão do banco): removidos.",
-  "statement_sub": [
-   [
-    "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
-    ""
-   ]
-  ],
-  "apos_alternativas": ""
  },
  "P6115-Q080": {
   "motivo": "Recorte: enunciado, gráficos e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e 'REdaçÃO' é cabeçalho da página seguinte na alternativa E; o texto depois da E é a Redação (não há questão 81): removidos.",

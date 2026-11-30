@@ -84,14 +84,14 @@
   }
  },
  "P6111-Q055": {
-  "motivo": "equilíbrios e alternativas A, B, D transcritos do recorte (A: w − y; B: y + w; D: y · w); imagens substituídas por texto",
+  "motivo": "equilíbrios e alternativas A, B, D transcritos do recorte (A: w − y; B: y + w; D: y · w); imagens substituídas por texto; a imagem 1 (cristais, do texto-base) fica",
   "statement_sub": [
    [
-    "\\{\\{img:1\\}\\}",
+    "\\{\\{img:2\\}\\}",
     "H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) ⇌ H<sup>+</sup>(aq) + HC<sub>2</sub>O<sub>4</sub><sup>–</sup>(aq); K<sub>a1</sub> = y\nHC<sub>2</sub>O<sub>4</sub><sup>–</sup>(aq) ⇌ H<sup>+</sup>(aq) + C<sub>2</sub>O<sub>4</sub><sup>2–</sup>(aq); K<sub>a2</sub> = w"
    ],
    [
-    "\\{\\{img:2\\}\\}",
+    "\\{\\{img:3\\}\\}",
     "H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) ⇌ 2 H<sup>+</sup>(aq) + C<sub>2</sub>O<sub>4</sub><sup>2–</sup>(aq); K<sub>a</sub> = ?"
    ]
   ],
@@ -101,11 +101,11 @@
    "D": "y · w"
   },
   "remove_imagens": [
-   1,
    2,
    3,
    4,
-   5
+   5,
+   6
   ]
  },
  "P6111-Q080": {

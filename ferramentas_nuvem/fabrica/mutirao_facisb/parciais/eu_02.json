@@ -1,0 +1,53 @@
+{
+ "P6107-Q060": {
+  "motivo": "a imagem 1 é a Classificação Periódica da última página (não faz parte desta questão; o texto da questão não a cita)",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6107-Q004": {
+  "motivo": "questão transcrita lendo a página 4 do PDF; gabarito oficial E (tabela do gabarito, 4-E)"
+ },
+ "P6111-Q002": {
+  "motivo": "o texto-base das questões 01 a 04 (Renan Truffi, página 3) foi ligado às 4 questões como texto-base; as linhas \"não entraram em nenhuma questão\" estão agora no texto-base"
+ },
+ "P6111-Q003": {
+  "motivo": "idem Q002: texto-base das questões 01 a 04 ligado"
+ },
+ "P9990-Q068": {
+  "motivo": "a \"tabela\" era só a malha da figura; a figura (cuba com os 3 meios e o feixe) foi recortada da página 18 do PDF",
+  "statement_sub": [
+   [
+    "(\\|[^\\n]*\\|\\n)+",
+    "{{imgx:1}}\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P9990_Q068_cuba.png"
+  ]
+ },
+ "P6139-Q067": {
+  "motivo": "diagramas p x V das alternativas recortados da página 21 do PDF (as imagens extraídas estavam fragmentadas)",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt4.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/facisb_img/P6139_Q067_alt5.png"
+  ]
+ }
+}
