@@ -12,8 +12,8 @@ FORA=set()
 for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/ferramentas_nuvem/fabrica/correcoes/*.json"):
     FORA|=set(json.load(open(cf)).get("_fora",{}))
 def oficial(pid,nums):
-    c=CAT[pid]; g=R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"]; melhor={}
-    for le in ((lambda p,c_:gab_unicamp.le(p,gab_unicamp.VERSAO[pid]),) if pid in gab_unicamp.VERSAO else ())+(gab_enem.le,gab_generico.le):
+    c=CAT[pid]; g=R+"/"+CAT[(c["gabarito_ids"] or "P9572").split()[0]]["caminho"]; melhor={}
+    for le in ((lambda p,c_:gab_unicamp.le_pid(pid,p),) if pid in gab_unicamp.VERSAO else ())+(gab_enem.le,gab_generico.le):
         try: gg=le(g,c.get("caderno") or None)
         except (SystemExit,Exception): continue
         if sum(k in gg or (k[0],None) in gg for k in nums)>sum(k in melhor or (k[0],None) in melhor for k in nums): melhor=gg

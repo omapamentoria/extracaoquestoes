@@ -87,18 +87,19 @@ def gabarito():
     for pid in PIDS:
         if P[pid]["estado"]!="verde": continue
         qs=json.load(open(pasta(pid)+"/questoes.json")); g=gab_id(pid); cor=CAT[pid].get("caderno") or None
+        if not g and pid in ("P9578","P9600"): g="P9572"   # UNICAMP 2018/2027: gabarito vem do site da Comvest (gab_unicamp.EXTRA/IMAGEM)
         if not g: P[pid].update(estado="vermelha",motivo="sem gabarito ligado no catálogo"); continue
         melhor=None
         import gab_unicamp
         if pid in gab_unicamp.VERSAO:   # UNICAMP: tabela do caderno da prova (a leitura do extrator pega a primeira tabela do PDF)
-            gu=gab_unicamp.le(R+"/"+CAT[g]["caminho"],gab_unicamp.VERSAO[pid])
+            gu=gab_unicamp.le_pid(pid,R+"/"+CAT[g]["caminho"])
             for x in qs:
                 o=gu.get((x["numero"],None))
                 if o is not None:
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
-        for nome,le in ((("gab_unicamp",lambda p,c:gab_unicamp.le(p,gab_unicamp.VERSAO[pid])),) if pid in gab_unicamp.VERSAO else ())+(("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
+        for nome,le in ((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+(("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
             try: gg=le(R+"/"+CAT[g]["caminho"],cor)
             except (SystemExit,Exception) as e: continue
             dif=[]

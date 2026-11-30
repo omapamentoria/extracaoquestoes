@@ -4,7 +4,7 @@
 # Uso: gab_unicamp.py <gabarito.pdf> <par, ex.: RZ>   -> imprime numero:letra
 import re,subprocess,sys
 VERSAO={"P9573":"RZ","P9575":"SX","P9577":"QY","P9581":"QX","P9582":"QX","P9585":"EG","P9587":"QX","P9589":"QZ","P9591":"QY",
-        "P9592":"QZ","P9599":"QX","P9600":"QY"}   # par de cadernos da prova (capa do PDF ou nome do arquivo)
+        "P9592":"QZ","P9599":"QX","P9600":"QY","P9578":"RZ"}   # par de cadernos da prova (capa do PDF ou nome do arquivo)
 def _v(x): return "anulada" if x.strip()=="*" else x[0]   # "*" sozinho = anulada; "D*" (2016, sem nota no PDF) = a letra D
 def le(pdf,par):
     par="".join(sorted(par.upper())) if par else ""
@@ -31,3 +31,12 @@ def le(pdf,par):
     return g
 if __name__=="__main__":
     g=le(sys.argv[1],sys.argv[2]); print(len(g),"questoes:"," ".join(f"{k[0]}{v[0] if v!='anulada' else '*'}" for k,v in sorted(g.items())))
+
+# PDFs oficiais que nao estao ligados no catalogo (baixados do site da Comvest) e gabarito so em imagem (lido a olho, caderno R e Z)
+EXTRA={"P9600":"/home/user/extracaoquestoes/_banco/gabaritos_unicamp/gabarito_2027_QY.pdf"}   # comvest.unicamp.br/wp-content/uploads/2026/10/gabarito_2027_QY.pdf
+IMAGEM={"P9578":"BDDCCCBCAABBCBCADCACBADBDBCACABCDBDDBDABDCBDCBCABCAADBBABCCDCDDCBBBACBDBABDDBDABCCBCDAADCB"}   # 2018, R e Z (gabarito2018.pdf e so imagem)
+assert all(len(v)==90 for v in IMAGEM.values())
+def le_pid(pid,pdf):
+    """gabarito oficial do caderno da prova <pid> (pdf = o PDF do catalogo; EXTRA/IMAGEM tem precedencia)"""
+    if pid in IMAGEM: return {(i+1,None):c for i,c in enumerate(IMAGEM[pid])}
+    return le(EXTRA.get(pid,pdf),VERSAO[pid])
