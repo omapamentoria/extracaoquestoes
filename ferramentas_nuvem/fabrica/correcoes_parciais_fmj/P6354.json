@@ -1,1 +1,137 @@
-{}
+{
+ "P6354-Q001": {
+  "motivo": "tirinha-base (cabeçalho 'Observe a tirinha de André Dahmer… questões 01 e 02' e a tira) que o extrator não trouxe: recortada da página 3 e posta no começo da questão",
+  "statement_sub": [
+   [
+    "\\ADepreende-se",
+    "Observe a tirinha de André Dahmer, publicada em sua conta no Instagram em 27.10.2023, para responder às questões **01** e **02**.\n\n{{imgx:1}}\n\nDepreende-se"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6354_img/tira-03.png"
+  ]
+ },
+ "P6354-Q002": {
+  "motivo": "tirinha-base (cabeçalho 'Observe a tirinha de André Dahmer… questões 01 e 02' e a tira) que o extrator não trouxe: recortada da página 3 e posta no começo da questão",
+  "statement_sub": [
+   [
+    "\\A“Se <u>",
+    "Observe a tirinha de André Dahmer, publicada em sua conta no Instagram em 27.10.2023, para responder às questões **01** e **02**.\n\n{{imgx:1}}\n\n“Se <u>"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6354_img/tira-03.png"
+  ]
+ },
+ "P6354-Q011": {
+  "motivo": "alternativas eram frações desenhadas; lidas no recorte e transcritas em KaTeX (gráfico mantido)",
+  "alternativas": {
+   "A": "\\(\\frac{27}{20}\\)",
+   "B": "\\(\\frac{9}{8}\\)",
+   "C": "\\(\\frac{3}{4}\\)",
+   "D": "\\(\\frac{9}{10}\\)",
+   "E": "\\(\\frac{27}{16}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6354-Q013": {
+  "motivo": "enunciado remontado lendo o recorte: segmentos \\(\\overline{PQ}\\), \\(\\overline{OQ}\\), \\(\\overline{OP}\\) eram imagens pequenas/perdidos e a frase estava cortada; alternativas com raízes transcritas em KaTeX (figura mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, JUND é um retângulo, com vértices J e U sobre o segmento de reta \\(\\overline{PQ}\\). Os vértices N e D do retângulo JUND deslocam-se livremente sobre os segmentos de reta perpendiculares \\(\\overline{OQ}\\) e \\(\\overline{OP}\\), respectivamente.\n\n{{img:2}}\n\nSendo d a distância, em cm, entre os pontos O e N, uma expressão algébrica que dá o perímetro do retângulo JUND em função de d é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\((10\\sqrt{2} + d\\sqrt{2})\\) cm",
+   "B": "\\((5\\sqrt{2} + d)\\) cm",
+   "C": "\\((5\\sqrt{2} + d\\sqrt{2})\\) cm",
+   "D": "\\((2\\sqrt{2} + 2d)\\) cm",
+   "E": "\\((10\\sqrt{2} + d)\\) cm"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6354-Q015": {
+  "motivo": "conferido no recorte: '*fora de escala*' é a legenda da figura; nada a mudar"
+ },
+ "P6354-Q016": {
+  "motivo": "enunciado fora de ordem: a imagem pequena '6√5 cm³, então h é' (img 2) estava no topo; remontado lendo o recorte, com o volume em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pirâmide de vértice V e base MED possui um triedro trirretângulo de vértice D, como indica a figura. Sabe-se que DM = 4 cm, ME = 6 cm e VD = h cm.\n\n{{img:1}}\n\nSe o volume dessa pirâmide é igual a \\(6\\sqrt{5}\\) cm<sup>3</sup>, então h é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6354-Q018": {
+  "motivo": "expoente com negrito solto (10**<sup>–</sup>**<sup>6</sup>) arrumado para 10<sup>–6</sup>",
+  "statement_sub": [
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>6</sup>",
+    "10<sup>–6</sup>"
+   ]
+  ]
+ },
+ "P6354-Q020": {
+  "motivo": "equação da reta r (y = -2x/5 + 3/5) e o trecho ', como mostra a figura' não foram extraídos; alternativas eram frações desenhadas: tudo lido no recorte e transcrito em KaTeX (figura mantida)",
+  "statement_sub": [
+   [
+    "cuja equação reduzida é\\n\\n\\{\\{img:1\\}\\}",
+    "cuja equação reduzida é \\(y = -\\frac{2}{5}x + \\frac{3}{5}\\), como mostra a figura.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = -\\frac{5}{2}x - 2\\)",
+   "B": "\\(y = \\frac{5}{2}x + 2\\)",
+   "C": "\\(y = -\\frac{2}{5}x - 2\\)",
+   "D": "\\(y = \\frac{2}{5}x - 2\\)",
+   "E": "\\(y = -x - 2\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6354-Q036": {
+  "motivo": "conferido no recorte: '(https://informa.seade.gov.br)' é a fonte do mapa; nada a mudar"
+ },
+ "P6354-Q037": {
+  "motivo": "alternativas eram expressões desenhadas; lidas no recorte e transcritas em KaTeX (figura mantida)",
+  "alternativas": {
+   "A": "\\(k \\cdot L^{2}\\)",
+   "B": "\\(2k \\cdot L^{2}\\)",
+   "C": "\\(\\frac{1}{4}k \\cdot L^{2}\\)",
+   "D": "\\(\\frac{3}{2}k \\cdot L^{2}\\)",
+   "E": "\\(\\frac{1}{2}k \\cdot L^{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6354-Q038": {
+  "motivo": "conferido no recorte: '(www2.montes.upm.es)' é a fonte da figura; nada a mudar"
+ }
+}
