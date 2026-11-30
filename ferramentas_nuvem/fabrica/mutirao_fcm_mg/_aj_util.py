@@ -52,3 +52,16 @@ class Prova:
         for x in s.q:
             x["enunciado"]=j(x["enunciado"])
         for t in s.t: t["texto"]=j(t["texto"])
+
+def quita_imgs(P,n,arquivos,novo_enunciado=None,novas_alts=None):
+    """tira imagens (por nome de arquivo) da questão n, renumerando as demais; se dado, antes põe o texto novo (com a numeração antiga). Idempotente."""
+    x=P.por[n]
+    if not any(i["arquivo"] in arquivos for i in x["imagens"]): return False
+    if novo_enunciado is not None: x["enunciado"]=novo_enunciado
+    for L,t in (novas_alts or {}).items(): P.alt(n,L)["texto"]=t
+    fica=[i for i in x["imagens"] if i["arquivo"] not in arquivos]; mp={}
+    for k,i in enumerate(fica,1): mp[str(i["id"])]=str(k); i["id"]=k
+    ren=lambda t:re.sub(r"\{\{img:(\d+)\}\}",lambda m:"{{img:%s}}"%mp.get(m.group(1),m.group(1)) if m.group(1) in mp else "",t or "")
+    x["imagens"]=fica; x["enunciado"]=ren(x["enunciado"]); x["apos_alternativas"]=ren(x.get("apos_alternativas"))
+    for a in x["alternativas"]: a["texto"]=ren(a["texto"])
+    return True

@@ -166,8 +166,9 @@ sub(49,'Considerando- -se','Considerando-se')
 # ---------- Inglês: texto-base ligado às Q51-55, legenda e frase final recompostas
 t=tb['P6259-T12']
 x=t['texto']
-for a,b in [('**INGLÊS** - QUESTÕES DE 51 A 55\n\n',''),('bugs in\n\nFloripa. Centers','bugs in Floripa. Centers'),('mosquitoes in\n\nThe overall project','mosquitoes in the two states.\n\nThe overall project'),('genetically-\n\nmodified','genetically-modified')]:
-    assert a in x,a; x=x.replace(a,b)
+for a,b in [('**INGLÊS** - QUESTÕES DE 51 A 55\n\n',''),('bugs in\n\nFloripa. Centers','bugs in Floripa. Centers'),('genetically-\n\nmodified','genetically-modified')]:
+    x=x.replace(a,b)
+assert 'in Floripa. Centers' in x and 'in the two states.' in x
 t['texto']=x; t['questoes']=[f'{PID}-Q0{i}' for i in range(51,56)]; t['faixa_questoes']=[51,55]
 for i in range(52,56): por[i]['texto_base_id']='P6259-T12'; por[i]['textos_base_ids']=['P6259-T12']
 
@@ -176,6 +177,8 @@ for q in qs:
     if q.get('_fcm_refeito') or q['numero'] in (11,13,14,15,24,28,33,43): continue
     q['enunciado']=junta(q['enunciado']); q['apos_alternativas']=junta(q['apos_alternativas'])
     for a in q['alternativas']: a['texto']=junta(a['texto'])
+por[5]['enunciado']=por[5]['enunciado'].replace('no\n\nBrasil','no Brasil')
+por[8]['alternativas'][2]['texto']=por[8]['alternativas'][2]['texto'].replace('**as fundações.”**','**as fundações**.”')
 por[8]['_fcm_refeito']=True
 for q in qs:
     if q['numero']<=8 and q['id'].startswith(PID): q['_fcm_refeito']=True
