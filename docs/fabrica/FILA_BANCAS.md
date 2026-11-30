@@ -1,0 +1,31 @@
+# Fila de bancas do banco MAPA (autorização permanente do Matheus, 30/11/2026)
+
+## Regra permanente
+- Quando uma banca (instituição) fica **100% completa**, o Claude-coordenador **faz o merge** do PR dela no `Banco-de-questoes`, confere que o GitHub ficou certo e **abre a próxima banca da fila** no lugar dela (sessão nova), até acabar o banco.
+- **Só vale para banca 100% completa.** Se não fechou 100%, **não** faz merge e **não** troca: pergunta ao Matheus no chat de coordenação e fica perguntando até resolver.
+- Os PRs de avisos dos alunos (#15, #16, #17) **nunca** entram nessa regra (o Matheus decidiu deixar para depois).
+- O SSA UPE (#44) o Matheus resolve sozinho.
+- O Matheus quer manter o chat de coordenação aberto para perguntar o que quiser, quando quiser.
+
+## O que é "100% completa" (o coordenador confere no banco, não só no resumo da sessão)
+1. A sessão disse "pronta" (todas as provas objetivas resolvíveis da banca completas; discursivas/Prova II/redação ficam fora por decisão do Matheus).
+2. No ramo do PR: cada prova com todas as questões (ordem 1..N sem repetir nem faltar; repetição só em língua estrangeira com `idioma` inglês/espanhol), `prova_completa` no padrão `EXAME ANO edição - dia N`, todas com classificação, gabarito válido (A–E ou `anulada`), **nenhum id repetido no banco**.
+3. **Nenhuma decisão em aberto** (ex.: gabarito com duas letras, prova que ficou 59/60, gabarito de fonte não oficial a confirmar) e nenhuma questão fora "por incerteza" sem explicação.
+4. O PR junta com o banco atual (se der conflito, junta por id com `ferramentas_nuvem/enem/junta_json.py`; conflito real = pergunta ao Matheus).
+Se qualquer item falhar: **não é 100%** → perguntar ao Matheus.
+
+## Como abrir a próxima banca
+Sessão nova (tag "BANCO DE QUESTÕES", título `BANCO DE QUESTÕES · <banca>`), com o mesmo roteiro das anteriores (FAMERP/UEA/Unesp/Einstein/SSA UPE são o modelo), **parte e faixa de ids próprias, sem repetir**. No máximo 8 sessões de banca ao mesmo tempo.
+Próximo livre (atualizar a cada sessão aberta): **PARTE=56, ID_BASE=550000**; cada banca recebe uma parte e 20.000 ids (banca grande: duas partes e 40.000 ids). Já usados: partes 38–55 (FAMERP 38, UEA 39, Unesp 40, Unifesp 41, UNICAMP 42, Einstein 43, Santa Casa 44, Santa Marcelina 45, São Camilo 46, SSA UPE 47, FACISB 48, FMJ 49, Fameca 50, Humanitas 51, FMABC 52, PUC-SP 53, PUC-Campinas 54, UECE 55).
+
+## Sessões em andamento (8) — atualizado em 30/11 19h56
+FACISB (48/390000), FMJ (49/410000), Fameca (50/430000), Humanitas (51/450000), FMABC (52/470000), PUC-SP (53/490000), PUC-Campinas (54/510000), UECE (55/530000).
+
+## Já no banco (PRs aprovados): ENEM 2000–2025 (com pendências do ENEM abaixo), FAMERP, UEA, Unesp, Unifesp, UNICAMP, Einstein, Santa Casa, São Camilo, Santa Marcelina.
+
+## Fila (na ordem; PDFs no catálogo entre parênteses)
+**A. Medicina/saúde:** FAMEMA (54) · FCM-MG (33) · UNIMES (36) · UNISA Santo Amaro (38) · USCS (42) · Sírio-Libanês (15) · Moinhos de Vento (9) · UNIFIMES (58) · Beneficência Portuguesa (5) · UNIP Medicina (6) · FEMA (10) · FAMINAS (6) · FASEH (9) · UNIFUNEC (19) · UNILUS (16) · UNICID (12) · UNIFACEF (9) · UNICEUB (10) · UNIFAE (3).
+**B. Públicas grandes (só provas verdes primeiro):** FUVEST (70) · UFJF (60) · UFU (149) · UNEMAT (59) · UEL (150) · UFRGS (174) · UERJ (104) · UFG (12) · UFAM (22) · UFPEL (22) · UFMS (19) · UFGD (9) · UFLA (16) · UFSM (14) · UFT (16) · UNIOESTE (28) · UNIMONTES (16) · UEMG (47) · UEMA (12) · UEG (15) · UEMS (7) · UERR (10) · UESB (11) · UNEB (10) · URCA (28) · UNITINS (18) · UFAL/UNIFAL (4) · UNIFEV (7) · UNIVAS (6) · UNICERRADO (20) · UNISUL (18) · UNITAU (1).
+**C. Privadas e outras:** PUC-RS (170) · PUC-MG (30) · PUC-PR (31) · PUC-RJ (30) · PUC-GO (8) · Anhembi Morumbi (32) · Insper (13) · Clarentiano (14) · UNAERP (9) · Casper (2) · Barro Branco (3) · ESPCEX (4) · UNIVESP (4) · UNP (3) · UNIUBE (9) · Faculdade Bela Vista (4) · FAI (4) · UNIFADRA (10) · Regional/São Judas (6) · UNIVAG (4) · Coletânea de redações (fora).
+**D. Pendências do ENEM:** PPL 2019, 2021 e 2022; espanhol do ENEM 2020 digital (questões 1–5 do dia 1 sem a outra língua e sem `idioma`); 2010 regular (gabarito oficial).
+**E. Por último (vermelhas):** gabarito de somatória (UEM 207, UFSC 121, UEPG 43), certo/errado (UnB 30), UFPR sem gabarito (144), escaneadas e sem gabarito, e todas as discursivas.
