@@ -1001,41 +1001,65 @@
  },
  "P7146-Q001": {
   "_script": "01_textos_base",
-  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\")",
+  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\"); frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
     "Leia a crônica “A pobre Bel”, de Luis Fernando Verissimo, para responder às questões de **01** a **04**.\n\n— Me aconteceu uma coisa estranha, hoje — disse Bel\n\npara o marido quando ele chegou em casa de noite.\n\n— Estranho é o aumento que eles vão nos dar — disse\n\no marido. — Um absurdo. Tá pronto o jantar? Vou comer e deitar. Tô morto.\n\nA filha mais velha também reclamou do atraso do jantar. Precisava sair para o curso. O filho do meio veio mostrar que a casca da ferida estava caindo. O bebê chorava. Devia ser o ouvido de novo. Bel não contou o que tinha lhe acontecido. Não era muito importante, mesmo.\n\nNaquela tarde tinham batido na porta. Bel estava no tanque lavando roupa, lamentando a falta da secadora que pifara e eles não tinham dinheiro para consertar. Foi abrir a porta xingando quem batia e a vida em geral. Quando abriu a porta viu uma velhinha encurvada, com um cesto de maçãs pendurado no braço. A velhinha lhe oferecia uma maçã. Era uma maçã bonita, reluzente, quase irresistível. Bel resistiu. Disse que não queria comprar maçãs. A velhinha disse que a maçã era um presente. Bel não aceitou. Agradeceu e fechou a porta. Pensando: esse negócio de velhinha oferecendo maçã na porta não me é estranho.\n\nNo dia seguinte o marido de Bel acordou brigando. E suas camisas? Bel gritou que sem secadora, com este clima, não dava e ele gritou mais alto ainda que ela se virasse. O filho do meio começou a jogar bola no corredor. A filha mais velha declarou que estava sem dinheiro para a condução e o pai gritou que ela se virasse também e o bebê acordou e começou a chorar. Não era o ouvido, era para ser ouvido. Quando a bruxa bateu na porta de novo, àquela tarde, Bel aceitou a maçã.\n\nO marido a encontrou estirada no meio da sala. O filho do meio estava jogando bola na rua e não tinha visto nada. O bebê berrava. A filha mais velha ainda não chegara do trabalho. Bel não respirava. Ao seu lado, no chão havia uma maçã bonita, reluzente, irresistível. Com uma mordida só.\n\nA família de Bel não se conformou com a tese do mal súbito e pediu exame de vísceras. Encontraram traços de uma substância mortífera. Um veneno desconhecido. Ou muito novo ou então muito antigo. Estava na maçã. Abriram inquérito. Houve quem culpasse os agrotóxicos. Houve quem suspei-tasse do marido. Como o corpo ficara vários dias no Instituto Médico Legal, não houve velório. O caixão foi fechado, direto para o cemitério. Entre familiares, repórteres e curiosos, havia uma multidão no enterro. O príncipe nem pôde chegar perto da Bel para beijar seus lábios, acordá-la da morte e carregá-la para longe.\n\nPobre Bel.\n\n{{fonte:1}}\n\nMostra-se fundamental para a construção do sentido da crônica o recurso"
    ]
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
   ]
  },
  "P7146-Q002": {
   "_script": "01_textos_base",
-  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\")",
+  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\"); frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
     "Leia a crônica “A pobre Bel”, de Luis Fernando Verissimo, para responder às questões de **01** a **04**.\n\n— Me aconteceu uma coisa estranha, hoje — disse Bel\n\npara o marido quando ele chegou em casa de noite.\n\n— Estranho é o aumento que eles vão nos dar — disse\n\no marido. — Um absurdo. Tá pronto o jantar? Vou comer e deitar. Tô morto.\n\nA filha mais velha também reclamou do atraso do jantar. Precisava sair para o curso. O filho do meio veio mostrar que a casca da ferida estava caindo. O bebê chorava. Devia ser o ouvido de novo. Bel não contou o que tinha lhe acontecido. Não era muito importante, mesmo.\n\nNaquela tarde tinham batido na porta. Bel estava no tanque lavando roupa, lamentando a falta da secadora que pifara e eles não tinham dinheiro para consertar. Foi abrir a porta xingando quem batia e a vida em geral. Quando abriu a porta viu uma velhinha encurvada, com um cesto de maçãs pendurado no braço. A velhinha lhe oferecia uma maçã. Era uma maçã bonita, reluzente, quase irresistível. Bel resistiu. Disse que não queria comprar maçãs. A velhinha disse que a maçã era um presente. Bel não aceitou. Agradeceu e fechou a porta. Pensando: esse negócio de velhinha oferecendo maçã na porta não me é estranho.\n\nNo dia seguinte o marido de Bel acordou brigando. E suas camisas? Bel gritou que sem secadora, com este clima, não dava e ele gritou mais alto ainda que ela se virasse. O filho do meio começou a jogar bola no corredor. A filha mais velha declarou que estava sem dinheiro para a condução e o pai gritou que ela se virasse também e o bebê acordou e começou a chorar. Não era o ouvido, era para ser ouvido. Quando a bruxa bateu na porta de novo, àquela tarde, Bel aceitou a maçã.\n\nO marido a encontrou estirada no meio da sala. O filho do meio estava jogando bola na rua e não tinha visto nada. O bebê berrava. A filha mais velha ainda não chegara do trabalho. Bel não respirava. Ao seu lado, no chão havia uma maçã bonita, reluzente, irresistível. Com uma mordida só.\n\nA família de Bel não se conformou com a tese do mal súbito e pediu exame de vísceras. Encontraram traços de uma substância mortífera. Um veneno desconhecido. Ou muito novo ou então muito antigo. Estava na maçã. Abriram inquérito. Houve quem culpasse os agrotóxicos. Houve quem suspei-tasse do marido. Como o corpo ficara vários dias no Instituto Médico Legal, não houve velório. O caixão foi fechado, direto para o cemitério. Entre familiares, repórteres e curiosos, havia uma multidão no enterro. O príncipe nem pôde chegar perto da Bel para beijar seus lábios, acordá-la da morte e carregá-la para longe.\n\nPobre Bel.\n\n{{fonte:1}}\n\nDepreende-se da crônica que"
    ]
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
   ]
  },
  "P7146-Q003": {
   "_script": "01_textos_base",
-  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\")",
+  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\"); frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
     "Leia a crônica “A pobre Bel”, de Luis Fernando Verissimo, para responder às questões de **01** a **04**.\n\n— Me aconteceu uma coisa estranha, hoje — disse Bel\n\npara o marido quando ele chegou em casa de noite.\n\n— Estranho é o aumento que eles vão nos dar — disse\n\no marido. — Um absurdo. Tá pronto o jantar? Vou comer e deitar. Tô morto.\n\nA filha mais velha também reclamou do atraso do jantar. Precisava sair para o curso. O filho do meio veio mostrar que a casca da ferida estava caindo. O bebê chorava. Devia ser o ouvido de novo. Bel não contou o que tinha lhe acontecido. Não era muito importante, mesmo.\n\nNaquela tarde tinham batido na porta. Bel estava no tanque lavando roupa, lamentando a falta da secadora que pifara e eles não tinham dinheiro para consertar. Foi abrir a porta xingando quem batia e a vida em geral. Quando abriu a porta viu uma velhinha encurvada, com um cesto de maçãs pendurado no braço. A velhinha lhe oferecia uma maçã. Era uma maçã bonita, reluzente, quase irresistível. Bel resistiu. Disse que não queria comprar maçãs. A velhinha disse que a maçã era um presente. Bel não aceitou. Agradeceu e fechou a porta. Pensando: esse negócio de velhinha oferecendo maçã na porta não me é estranho.\n\nNo dia seguinte o marido de Bel acordou brigando. E suas camisas? Bel gritou que sem secadora, com este clima, não dava e ele gritou mais alto ainda que ela se virasse. O filho do meio começou a jogar bola no corredor. A filha mais velha declarou que estava sem dinheiro para a condução e o pai gritou que ela se virasse também e o bebê acordou e começou a chorar. Não era o ouvido, era para ser ouvido. Quando a bruxa bateu na porta de novo, àquela tarde, Bel aceitou a maçã.\n\nO marido a encontrou estirada no meio da sala. O filho do meio estava jogando bola na rua e não tinha visto nada. O bebê berrava. A filha mais velha ainda não chegara do trabalho. Bel não respirava. Ao seu lado, no chão havia uma maçã bonita, reluzente, irresistível. Com uma mordida só.\n\nA família de Bel não se conformou com a tese do mal súbito e pediu exame de vísceras. Encontraram traços de uma substância mortífera. Um veneno desconhecido. Ou muito novo ou então muito antigo. Estava na maçã. Abriram inquérito. Houve quem culpasse os agrotóxicos. Houve quem suspei-tasse do marido. Como o corpo ficara vários dias no Instituto Médico Legal, não houve velório. O caixão foi fechado, direto para o cemitério. Entre familiares, repórteres e curiosos, havia uma multidão no enterro. O príncipe nem pôde chegar perto da Bel para beijar seus lábios, acordá-la da morte e carregá-la para longe.\n\nPobre Bel.\n\n{{fonte:1}}\n\n<u>“Como o corpo ficara vários dias no Instituto Médico Legal,</u> não houve velório.” (7<u><sup>o</sup></u> parágrafo)\n\nEm relação à oração que a sucede, a oração sublinhada expressa ideia de"
    ]
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
   ]
  },
  "P7146-Q004": {
   "_script": "01_textos_base",
-  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\")",
+  "motivo": "cabeçalho do texto-base completado (o extrator tinha cortado o começo: \"Leia a crônica “A pobre Bel”, de Luis Fe\"); frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
     "Leia a crônica “A pobre Bel”, de Luis Fernando Verissimo, para responder às questões de **01** a **04**.\n\n— Me aconteceu uma coisa estranha, hoje — disse Bel\n\npara o marido quando ele chegou em casa de noite.\n\n— Estranho é o aumento que eles vão nos dar — disse\n\no marido. — Um absurdo. Tá pronto o jantar? Vou comer e deitar. Tô morto.\n\nA filha mais velha também reclamou do atraso do jantar. Precisava sair para o curso. O filho do meio veio mostrar que a casca da ferida estava caindo. O bebê chorava. Devia ser o ouvido de novo. Bel não contou o que tinha lhe acontecido. Não era muito importante, mesmo.\n\nNaquela tarde tinham batido na porta. Bel estava no tanque lavando roupa, lamentando a falta da secadora que pifara e eles não tinham dinheiro para consertar. Foi abrir a porta xingando quem batia e a vida em geral. Quando abriu a porta viu uma velhinha encurvada, com um cesto de maçãs pendurado no braço. A velhinha lhe oferecia uma maçã. Era uma maçã bonita, reluzente, quase irresistível. Bel resistiu. Disse que não queria comprar maçãs. A velhinha disse que a maçã era um presente. Bel não aceitou. Agradeceu e fechou a porta. Pensando: esse negócio de velhinha oferecendo maçã na porta não me é estranho.\n\nNo dia seguinte o marido de Bel acordou brigando. E suas camisas? Bel gritou que sem secadora, com este clima, não dava e ele gritou mais alto ainda que ela se virasse. O filho do meio começou a jogar bola no corredor. A filha mais velha declarou que estava sem dinheiro para a condução e o pai gritou que ela se virasse também e o bebê acordou e começou a chorar. Não era o ouvido, era para ser ouvido. Quando a bruxa bateu na porta de novo, àquela tarde, Bel aceitou a maçã.\n\nO marido a encontrou estirada no meio da sala. O filho do meio estava jogando bola na rua e não tinha visto nada. O bebê berrava. A filha mais velha ainda não chegara do trabalho. Bel não respirava. Ao seu lado, no chão havia uma maçã bonita, reluzente, irresistível. Com uma mordida só.\n\nA família de Bel não se conformou com a tese do mal súbito e pediu exame de vísceras. Encontraram traços de uma substância mortífera. Um veneno desconhecido. Ou muito novo ou então muito antigo. Estava na maçã. Abriram inquérito. Houve quem culpasse os agrotóxicos. Houve quem suspei-tasse do marido. Como o corpo ficara vários dias no Instituto Médico Legal, não houve velório. O caixão foi fechado, direto para o cemitério. Entre familiares, repórteres e curiosos, havia uma multidão no enterro. O príncipe nem pôde chegar perto da Bel para beijar seus lábios, acordá-la da morte e carregá-la para longe.\n\nPobre Bel.\n\n{{fonte:1}}\n\nVerifica-se o emprego de palavra formada com prefixo que exprime ideia de negação em:"
+   ]
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
   ]
  },
@@ -1243,9 +1267,13 @@
    [
     "(?<![\\wÀ-ÿ-])formu\\-lava(?![\\wÀ-ÿ-])",
     "formulava"
+   ],
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
   ],
-  "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: formulava)"
+  "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: formulava); frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
  },
  "P7151-Q004": {
   "_script2": true,
@@ -1253,9 +1281,13 @@
    [
     "(?<![\\wÀ-ÿ-])pré\\-dicas(?![\\wÀ-ÿ-])",
     "prédicas"
+   ],
+   [
+    "con-\\n\\ntra",
+    "contra"
    ]
   ],
-  "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: prédicas)"
+  "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: prédicas); hífen de quebra de linha desfeito (con-tra)"
  },
  "P7151-Q015": {
   "_script2": true,
@@ -1346,11 +1378,17 @@
   "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: antibotrópico)"
  },
  "P7144-Q029": {
-  "motivo": "conferido no recorte da página: figura inteira (pilha de Edison); o \"X\" é a célula da tabela de potenciais; lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página",
+  "motivo": "conferido no recorte da página: figura inteira (pilha de Edison); o \"X\" é a célula da tabela de potenciais; lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página; frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida",
   "statement_sub": [
    [
     "eletrodo de\\s+e o potencial-padrão de redução da semirreação II é\\s*\\.",
     "eletrodo de ______________ e o potencial-padrão de redução da semirreação II é ______________."
+   ]
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
   ]
  },
@@ -2144,5 +2182,188 @@
    "E": "15,8 anos."
   },
   "motivo": "título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado"
+ },
+ "P7111-Q023": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7125-Q007": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7125-Q008": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7125-Q009": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7125-Q010": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7125-Q050": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7144-Q002": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7144-Q003": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7144-Q004": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7154-Q016": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7165-Q037": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú,;])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos pelo extrator (quebra de coluna/página): reunida"
+ },
+ "P7151-Q001": {
+  "texto_sub": [
+   [
+    "con-\\n\\ntra",
+    "contra"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha desfeito (con-tra)"
+ },
+ "P7151-Q002": {
+  "texto_sub": [
+   [
+    "con-\\n\\ntra",
+    "contra"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha desfeito (con-tra)"
+ },
+ "P7151-Q003": {
+  "texto_sub": [
+   [
+    "con-\\n\\ntra",
+    "contra"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha desfeito (con-tra)"
+ },
+ "P7165-Q032": {
+  "texto_sub": [
+   [
+    "es-\\n\\npecífico",
+    "específico"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha desfeito (es-pecífico)"
+ },
+ "P7151-Q032": {
+  "statement_sub": [
+   [
+    "(?s)simul-\\s*tâneas e de mesma intensidade,.*?exatamente nas\\s*x y\\s*regiões",
+    "simultâneas e de mesma intensidade, \\(\\vec{F}_x\\) e \\(\\vec{F}_y\\), exatamente nas regiões"
+   ]
+  ],
+  "motivo": "vetores Fx e Fy (desenhados) lidos no recorte; quebra de linha reunida"
+ },
+ "P7156-Q035": {
+  "statement_sub": [
+   [
+    "(?s)potência P<sub>1</sub>\\s*e, com a chave C fechada, o circuito dissipa uma potência P<sub>2</sub>,\\s*o valor da relação \\\\\\(\\\\overrightarrow\\{→\\}\\\\\\) é",
+    "potência P<sub>1</sub> e, com a chave C fechada, o circuito dissipa uma potência P<sub>2</sub>, o valor da relação \\(\\frac{P_2}{P_1}\\) é"
+   ]
+  ],
+  "motivo": "fração P2/P1 (desenhada) lida no recorte"
+ },
+ "P7165-Q034": {
+  "statement_sub": [
+   [
+    "é dada pela\\s*expressão\\s*\\. A figura",
+    "é dada pela expressão \\(v=\\sqrt{\\dfrac{T}{\\mu}}\\). A figura"
+   ]
+  ],
+  "motivo": "fórmula v = √(T/µ) (desenhada) lida no recorte",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7160-Q008": {
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{while\\}\\{work\\}\\\\\\) they’re not using it much now, at least some of their\\s+can be done",
+    "<u>while</u> they’re not using it much now, at least some of their work can be done"
+   ]
+  ],
+  "motivo": "\"while\" sublinhado e a palavra \"work\" (que o extrator tinha lido como fração) conferidos no recorte"
+ },
+ "P7146-Q016": {
+  "statement_sub": [
+   [
+    "(?m)^A\\s+tem se tornado",
+    "A ______________ tem se tornado"
+   ]
+  ],
+  "motivo": "lacuna (traço) perdida, restaurada lendo o recorte"
  }
 }
