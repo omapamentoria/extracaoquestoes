@@ -1,1 +1,648 @@
-{}
+{
+ "P6305-Q001": {
+  "motivo": "fração \\(\\frac{1}{2}\\) (desenhada) transcrita em KaTeX e linha partida no meio da frase juntada; 'R A S C U N H O' da página é só o título do rascunho, não é da questão",
+  "statement_sub": [
+   [
+    "subtraindo\\-se\\\n\\\n1\\ do\\ seu\\ denominador\\ obtém\\-se\\ outra\\ fração\\ igual\\ a\\ \\.",
+    "subtraindo-se 1 do seu denominador obtém-se outra fração igual a \\(\\frac{1}{2}\\)."
+   ]
+  ]
+ },
+ "P6305-Q004": {
+  "motivo": "frações 1/6 e 1/4 (imagem pequena que estava no topo) lidas no recorte e postas no lugar certo em KaTeX",
+  "statement_sub": [
+   [
+    "a\\ e\\ das\\ respectivas\\\n\\\nmedidas\\ do\\ recipiente",
+    "a \\(\\frac{1}{6}\\) e \\(\\frac{1}{4}\\) das respectivas medidas do recipiente"
+   ],
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nEm\\ uma\\ unidade",
+    "Em uma unidade"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6305-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma área comunitária foi decorada com bandeirinhas verdes e amarelas para os jogos da Copa do Mundo. Para confeccioná-las, foram recortadas regiões triangulares AED de folhas retangulares congruentes ABCD, conforme mostra a figura.\n\n{{img:1}}\n\nSe a medida da altura, em centímetros, do triângulo AED, indicada por h na figura, é \\(8\\sqrt{3}\\), a área, em centímetros quadrados, da região triangular recortada é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(24\\sqrt{6}\\)",
+   "B": "\\(32\\sqrt{3}\\)",
+   "C": "\\(16\\sqrt{3}\\)",
+   "D": "\\(64\\sqrt{3}\\)",
+   "E": "\\(64\\sqrt{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "enunciado remontado lendo o recorte (frase 'Se a medida da altura... é 8√3, a área...' estava cortada e 'confeccioná-las' com hífen de quebra de linha); alternativas com raízes desenhadas transcritas em KaTeX; 'R A S C U N H O' tirado da alternativa E (figura mantida)"
+ },
+ "P6305-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um posto de enfermagem foram misturados, em uma caixa, vários pares de luvas de procedimento de três cores distintas, dos quais apenas 2 pares são de cor rosa. Se uma enfermeira retirar ao acaso um par de luvas dessa caixa, a probabilidade de ela tirar um par da cor natural é \\(\\frac{5}{8}\\), e a probabilidade de tirar um par de luvas azuis é o dobro da probabilidade de tirar um par rosa. Desse modo, se uma enfermeira retirar aleatoriamente 2 pares de luvas dessa caixa, a probabilidade de que ambos sejam azuis é de"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{4}\\)",
+   "B": "\\(\\frac{1}{8}\\)",
+   "C": "\\(\\frac{3}{16}\\)",
+   "D": "\\(\\frac{1}{20}\\)",
+   "E": "\\(\\frac{9}{20}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "frações do enunciado (5/8) e alternativas desenhadas lidas no recorte e transcritas em KaTeX; linhas partidas juntadas"
+ },
+ "P6305-Q010": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Conforme recomendam ortopedistas, quanto menor for o comprimento do pé, menor deve ser a altura do salto. A figura mostra como a inclinação do ângulo muda para se obter a mesma altura de salto em pés de tamanhos diferentes.\n\n{{img:1}}\n\n{{fonte:1}}\n\nObserve a figura e suponha que os ângulos \\(\\hat{a}\\) e \\(\\hat{b}\\) meçam 15º e 20º, respectivamente, e que a hipotenusa indicada por y meça 20 cm. Nessas condições, e usando \\(\\sqrt{6} = 2{,}45\\), \\(\\sqrt{2} = 1{,}41\\) e sen 20º = 0,34, é correto afirmar que o número inteiro que mais se aproxima da medida da hipotenusa indicada por z, em centímetros, é"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "motivo": "enunciado remontado lendo o recorte: os ângulos (â, b̂) e os valores √6 = 2,45 e √2 = 1,41 eram imagens pequenas/ausentes e estavam no topo; agora em KaTeX no lugar certo (figura mantida)"
+ },
+ "P6305-Q011": {
+  "motivo": "fonte '(Ciência hoje...)' era do texto-base das questões 12 e 13, saiu daqui e foi com o texto; texto-base (Amazônia) e cabeçalho 'Leia o texto... 12 e 13' que vieram depois da alternativa E levados para as questões 12 e 13",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\\n\\\nLevantamento",
+    "Levantamento"
+   ]
+  ],
+  "alternativas": {
+   "E": "32%."
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6305-Q014": {
+  "motivo": "conferido no recorte: foto do opilião + endereço da foto logo abaixo (legenda) + gráfico; nada a mudar"
+ },
+ "P6305-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A acondroplasia é um tipo de nanismo em que os membros superiores e inferiores são muito curtos. Ela é determinada por um alelo autossômico dominante que em homozigose provoca grave deformidade dos ossos e leva à morte do indivíduo antes de nascer. Indivíduos heterozigotos possuem a anomalia, mas sobrevivem, e indivíduos recessivos são normais. A probabilidade de um casal com acondroplasia gerar um menino normal é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{1}{6}\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas) lidas no recorte e transcritas em KaTeX; enunciado igual ao original"
+ },
+ "P6305-Q024": {
+  "motivo": "título do mapa estava depois da figura; no PDF fica acima do mapa",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nEuropa:\\ movimentos\\ separatistas",
+    "Europa: movimentos separatistas\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6305-Q029": {
+  "motivo": "conferido no recorte: charge + endereço da charge logo abaixo (legenda); nada a mudar"
+ },
+ "P6305-Q030": {
+  "motivo": "título do mapa estava depois da figura; no PDF fica acima do mapa",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nPrincipais\\ correntes\\ marítimas",
+    "Principais correntes marítimas\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6305-Q034": {
+  "motivo": "hífen de quebra de linha tirado",
+  "statement_sub": [
+   [
+    "hemossedi\\-mentação",
+    "hemossedimentação"
+   ]
+  ]
+ },
+ "P6305-Q038": {
+  "motivo": "conferido no recorte: eletrocardiograma + endereço da figura abaixo (legenda) + tabela; nada a mudar"
+ },
+ "P6305-Q043": {
+  "motivo": "conferido no recorte: figura das lentes + endereço da figura abaixo (legenda); nada a mudar"
+ },
+ "P6305-Q054": {
+  "motivo": "conferido no recorte: ilustração + endereço da ilustração abaixo (legenda); nada a mudar"
+ },
+ "P6305-Q056": {
+  "motivo": "fonte '(Royston M. Roberts...)' era do texto-base das questões 57 a 60, saiu daqui e foi com o texto; texto-base (iodo/Courtois) e cabeçalho 'Leia o texto... 57 a 60' que vieram depois da alternativa E levados para as questões 57 a 60",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\\n\\\nA\\ grande\\ maioria",
+    "A grande maioria"
+   ]
+  ],
+  "alternativas": {
+   "E": "o vinagre de álcool e a gasolina."
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6305-Q060": {
+  "motivo": "texto-base (iodo) posto no começo; fórmulas dos 4 anestésicos e cabeçalho 'Para responder às questões 61 e 62' que vieram depois da alternativa E levados para as questões 61 e 62; cabeçalho tirado da alternativa E; texto-base (iodo/Courtois) que veio depois da alternativa E da questão 56 posto no começo da questão, com o cabeçalho e a fonte",
+  "alternativas": {
+   "E": "0,12."
+  },
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "statement_sub": [
+   [
+    "\\ADe\\ acordo\\ com\\ ",
+    "Leia o texto para responder às questões de números **57** a **60**.\n\nO iodo é um elemento quimicamente relacionado ao cloro. Quando em uma solução alcoólica (chamada de tintura), é desinfetante. Bernard Courtois descobriu-o acidentalmente.\n\nProcurando uma fonte mais barata de potássio, Courtois a encontrou nas algas que eram varridas na costa atlântica da França. De tempos em tempos, os tanques que eram usados na extração de potássio de cinzas de algas criavam uma borra que tinha de ser limpada com ácido. Um dia, em 1811, quando um ácido mais forte do que o normal foi usado para limpar os tanques, viu-se uma imagem surpreendente: fumaças violáceas subiam do tanque e, onde entravam em contato com superfícies frias, depositavam-se cristais escuros de aparência metálica. Courtois percebeu que algo incomum havia ocorrido, e coletou alguns desses estranhos cristais para exame posterior.\n\nPara entender a descoberta do iodo nas algas, é preciso saber que a água do mar contém outros sais além do cloreto de sódio – entre os quais, porém em menores quantidades, o iodeto de sódio e o iodeto de potássio. Os sais de iodo tornam-se concentrados nas algas através de processos bioquímicos; quando as algas queimam, os sais se tornam mais concentrados. O ácido que Courtois usou para limpar os tanques aparentemente transformou os sais de iodo em iodo elementar, que foi convertido em vapor violáceo pelo calor da reação com o ácido; o vapor se condensava diretamente em uma forma cristalina, quando encontrava superfícies frias.\n\n{{fonte:1}}\n\nDe acordo com "
+   ]
+  ],
+  "fontes": [
+   "(Royston M. Roberts. *Descobertas acidentais em ciências*, 1995. Adaptado.)"
+  ]
+ },
+ "P6305-Q066": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerando que o pH do suco de limão é 2,3 e que o pH do suco de tomate é 4,3, o valor do quociente \\(\\dfrac{[\\mathrm{H}^{+}]_{\\text{suco de limão}}}{[\\mathrm{H}^{+}]_{\\text{suco de tomate}}}\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "quociente de concentrações [H+] (imagem pequena, enunciado cortado) lido no recorte e transcrito em KaTeX; frase remontada; texto-base 'Cidades hostis' (com a fonte do Ruy Castro) e cabeçalho 'Leia o texto... 67 e 68' que vieram depois da alternativa E levados para as questões 67 e 68",
+  "alternativas": {
+   "E": "10."
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6305-Q062": {
+  "motivo": "texto-base do gesso (com a fração 1/2 em CaSO4 · ½H2O lida no recorte) e cabeçalho 'Leia o texto... 63 e 64' levados para as questões 63 e 64; fórmulas dos anestésicos e cabeçalho 61/62 postos no começo; fórmulas estruturais dos 4 anestésicos (que vieram depois da alternativa E da questão 60) postas no começo da questão, com o cabeçalho",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\AOs\\ dois\\ anesté",
+    "Para responder às questões de números **61** e **62**, analise as fórmulas estruturais, que representam substâncias empregadas em anestesia local.\n\nLidocaína\n\n{{imgx:1}}\n\nProcaína\n\n{{imgx:2}}\n\nBenzocaína\n\n{{imgx:3}}\n\nTetracaína\n\n{{imgx:4}}\n\nOs dois anesté"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img1.png",
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img2.png",
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img3.png",
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img4.png"
+  ]
+ },
+ "P6305-Q064": {
+  "motivo": "hífen de quebra de linha tirado; texto-base do gesso (com a fração 1/2 de CaSO4 · ½H2O, lida no recorte, e 'mine-ral' sem hífen) que veio depois da alternativa E da questão 62 posto no começo da questão, com o cabeçalho",
+  "statement_sub": [
+   [
+    "\\AConsidere\\ duas",
+    "Leia o texto para responder às questões de números **63** e **64**.\n\nO gesso, CaSO<sub>4</sub> . \\(\\frac{1}{2}\\)H<sub>2</sub>O, é obtido pelo aquecimento do mineral gipsita, CaSO<sub>4</sub> . 2H<sub>2</sub>O, que é parcialmente desidratado nesse processo. Por outro lado, a hidratação do gesso, que é responsável pelo seu endurecimento, ocorre com liberação de energia.\n\nA hidratação do gesso nos procedimentos médicos é feita pela mistura do gesso com água líquida. Porém, o gesso também endurece quando exposto ao ar ambiente, que contém vapor de água e, por isso, o gesso deve ser armazenado em embalagens hermeticamente fechadas.\n\nConsidere duas"
+   ],
+   [
+    "hidrata\\-ções",
+    "hidratações"
+   ]
+  ]
+ },
+ "P6305-Q068": {
+  "motivo": "texto-base da canção 'Lamento sertanejo' (e cabeçalho 'Leia a letra... 69 e 70') que veio depois da alternativa E levado para as questões 69 e 70; texto-base 'Cidades hostis' que veio depois da alternativa E da questão 66 posto no começo da questão, com o cabeçalho e a fonte",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\AConsidere\\ o\\ tr",
+    "Leia o texto para responder às questões de números **67** e **68**.\n\nCidades hostis\n\nOs espaços de convivência adulta e civilizada diminuem. Se podemos “baixar” discos, ver filmes no vídeo ou comprar livros pela internet, para que sair de casa, enfrentar o trânsito, lutar pelo estacionamento e roçar cotovelos com outros, ora veja, seres humanos?\n\nO avanço da tecnologia parece nos conduzir à independência, à liberdade e à autossuficiência. Dito assim é bonito. Já não o será tanto se convertermos a frase à sua verdadeira essência – a de que tal avanço está nos condenando ao individualismo, ao egoísmo e à solidão. E não sei também se esse comodismo não denotará uma certa dose de covardia em relação à vida.\n\nVocê dirá que as cidades ficaram hostis, inseguras, impróprias para uso humano, e que bom que a tecnologia nos permite certos confortos. Eu diria que exatamente por isto deveríamos lutar pelas cidades – pelas cidadelas de delicadeza que elas ainda comportem, não permitindo que desapareçam.\n\nUm cinema que fecha é uma calçada, um pipoqueiro e uma fila a menos numa cidade. É mais um quarteirão sem luzes, sem movimento noturno e sem possibilidade de encontros, amigáveis ou amorosos. É um lugar a menos para flanar, para fazer hora, até para paquerar. E é também um cenário a menos para que os jovens descubram e troquem ideias sobre cultura, história, comportamento.\n\nNão acho que os cinemas devam continuar abertos mesmo que às moscas. O que lamento é a perda dos ditos espaços de convivência nas cidades. Para cada cinema, loja de discos ou pequena livraria que sai de cena, um supermercado, banco ou farmácia toma o seu lugar, ocupa-o agressivamente e nos embrutece um pouco mais.\n\n{{fonte:1}}\n\nConsidere o tr"
+   ]
+  ],
+  "fontes": [
+   "(Ruy Castro. *Folha de S.Paulo*, 07.01.2011. Adaptado.)"
+  ]
+ },
+ "P6305-Q073": {
+  "motivo": "hífen de quebra de linha tirado; texto-base (conto 'Pomba Enamorada') que veio depois da alternativa E da questão 70 posto no começo da questão, com a fonte",
+  "alt_sub": {
+   "C": [
+    "atra\\-cado",
+    "atracado"
+   ]
+  },
+  "statement_sub": [
+   [
+    "\\ASobre\\ a\\ constr",
+    "Leia um trecho do conto “Pomba Enamorada ou uma história de amor”, de Lygia Fagundes Telles, para responder às questões de números **71** a **74**.\n\nEncontrou-o pela primeira vez quando foi coroada princesa no Baile da Primavera e assim que o coração deu aquele tranco e o olho ficou cheio d’água, pensou: acho que vou amar ele pra sempre. Ao ser tirada, teve uma tontura, enxugou depressa as mãos molhadas de suor no corpete do vestido (fingindo que alisava alguma prega) e de pernas bambas abriu-lhe os braços e o sorriso. Sorriso meio de lado, para esconder a falha do canino esquerdo que prometeu a si mesma arrumar no dentista do Rôni, o Doutor Élcio, isso se subisse de ajudante pra cabeleireira. Ele disse apenas meia dúzia de palavras, tais como, você é que devia ser a rainha porque a rainha é uma bela porcaria, com o perdão da palavra. Ao que ela respondeu que o namorado da rainha tinha comprado todos os votos, infelizmente não tinha namorado e mesmo que tivesse não ia adiantar nada porque só conseguia coisas a custo de muito sacrifício, era do signo de Capricórnio e os desse signo têm que lutar o dobro pra vencer. Não acredito nessas babaquices, ele disse e pediu licença pra fumar lá fora, já estavam dançando o bis da Valsa dos miosótis e estava quente pra danar. Ela deu a licença. Antes não desse. Isso porque depois dessa licença não conseguiu mais botar os olhos nele embora o procurasse por todo o salão e com tal empenho que o diretor do clube veio lhe perguntar o que tinha perdido. Meu namorado, ela disse rindo, quando ficava nervosa, ria sem motivo. Mas o Antenor é seu namorado? estranhou o diretor apertando-a com força enquanto dançavam Nosotros. É que ele saiu logo depois da valsa todo atracado com uma moreninha de frente única, informou com ar distraído. Um cara legal mas que não ficava em nenhum emprego, no começo do ano era motorista de ônibus, mês passado era borracheiro, mas agora estava numa loja de acessórios na rua Guaianazes, não sabia o número mas era fácil de achar. Não foi fácil assim, ela pensou quando o encontrou no fundo da oficina.\n\n{{fonte:1}}\n\nSobre a constr"
+   ]
+  ],
+  "fontes": [
+   "(*Oito contos de amor*, 1996. Adaptado.)"
+  ]
+ },
+ "P6305-Q075": {
+  "motivo": "hífens de quebra de linha tirados; texto-base (Soneto XIII) que veio depois da alternativa E da questão 74 posto no começo da questão, com o cabeçalho, versos em estrofes e a fonte",
+  "alt_sub": {
+   "A": [
+    "dissi\\-parem",
+    "dissiparem"
+   ],
+   "B": [
+    "angus\\-tiar",
+    "angustiar"
+   ]
+  },
+  "statement_sub": [
+   [
+    "\\AInterpretando\\ ",
+    "Leia o “Soneto XIII”, de Guilherme de Almeida, para responder às questões de números **75** e **76**.\n\nNoite. E eu só, sempre só. Descabeladas,  \nfora, gemem as árvores; o vento  \ntem um soluço de arrependimento;  \nfarfalham folhas murchas arrastadas...\n\nPesa em tudo um cansaço. Andam pasmadas  \nas nuvens, a vagar no firmamento;  \nouço um seco estalar de vigamento  \ne o fretenir<sup>1</sup> de um grilo nas calçadas.\n\nFalo ao silêncio e à noite. E ao que está junto  \nde mim, a tudo que me vê, pergunto  \npor ti: que fazes? onde estás? – Então,\n\ndo meu cigarro um rolo de fumaça  \nsolta-se, e sobe, e baila, e se adelgaça<sup>2</sup>,  \nformando um ponto de interrogação.\n\n{{fonte:1}}\n\nInterpretando "
+   ]
+  ],
+  "fontes": [
+   "(*Messidor*, 1919.) <sup>1</sup> fretenir: cantar. <sup>2</sup> adelgaçar: tornar fino, menos denso."
+  ]
+ },
+ "P6305-Q012": {
+  "motivo": "texto-base (Amazônia) que o extrator deixou depois da alternativa E da questão 11 posto no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\ASuponha\\ que\\ um",
+    "Leia o texto para responder às questões de números **12** e **13**.\n\nA biodiversidade da maior floresta equatorial do planeta não para de surpreender: 441 novas espécies foram descobertas na Amazônia entre 2010 e 2013. Entretanto, segundo anunciou o governo no final de 2013, houve aumento de 28% no desmatamento da região – resultado direto da impunidade fomentada pela reforma do Código Florestal.\n\n{{fonte:1}}\n\nSuponha que um"
+   ]
+  ],
+  "fontes": [
+   "(*Ciência hoje*, abril de 2014. Adaptado.)"
+  ]
+ },
+ "P6305-Q013": {
+  "motivo": "texto-base (Amazônia) que o extrator deixou depois da alternativa E da questão 11 posto no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\AO\\ problema\\ amb",
+    "Leia o texto para responder às questões de números **12** e **13**.\n\nA biodiversidade da maior floresta equatorial do planeta não para de surpreender: 441 novas espécies foram descobertas na Amazônia entre 2010 e 2013. Entretanto, segundo anunciou o governo no final de 2013, houve aumento de 28% no desmatamento da região – resultado direto da impunidade fomentada pela reforma do Código Florestal.\n\n{{fonte:1}}\n\nO problema amb"
+   ]
+  ],
+  "fontes": [
+   "(*Ciência hoje*, abril de 2014. Adaptado.)"
+  ]
+ },
+ "P6305-Q057": {
+  "motivo": "texto-base (iodo/Courtois) que veio depois da alternativa E da questão 56 posto no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\AO\\ reagente\\ uti",
+    "Leia o texto para responder às questões de números **57** a **60**.\n\nO iodo é um elemento quimicamente relacionado ao cloro. Quando em uma solução alcoólica (chamada de tintura), é desinfetante. Bernard Courtois descobriu-o acidentalmente.\n\nProcurando uma fonte mais barata de potássio, Courtois a encontrou nas algas que eram varridas na costa atlântica da França. De tempos em tempos, os tanques que eram usados na extração de potássio de cinzas de algas criavam uma borra que tinha de ser limpada com ácido. Um dia, em 1811, quando um ácido mais forte do que o normal foi usado para limpar os tanques, viu-se uma imagem surpreendente: fumaças violáceas subiam do tanque e, onde entravam em contato com superfícies frias, depositavam-se cristais escuros de aparência metálica. Courtois percebeu que algo incomum havia ocorrido, e coletou alguns desses estranhos cristais para exame posterior.\n\nPara entender a descoberta do iodo nas algas, é preciso saber que a água do mar contém outros sais além do cloreto de sódio – entre os quais, porém em menores quantidades, o iodeto de sódio e o iodeto de potássio. Os sais de iodo tornam-se concentrados nas algas através de processos bioquímicos; quando as algas queimam, os sais se tornam mais concentrados. O ácido que Courtois usou para limpar os tanques aparentemente transformou os sais de iodo em iodo elementar, que foi convertido em vapor violáceo pelo calor da reação com o ácido; o vapor se condensava diretamente em uma forma cristalina, quando encontrava superfícies frias.\n\n{{fonte:1}}\n\nO reagente uti"
+   ]
+  ],
+  "fontes": [
+   "(Royston M. Roberts. *Descobertas acidentais em ciências*, 1995. Adaptado.)"
+  ]
+ },
+ "P6305-Q058": {
+  "motivo": "texto-base (iodo/Courtois) que veio depois da alternativa E da questão 56 posto no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\AA\\ formação\\ de\\ ",
+    "Leia o texto para responder às questões de números **57** a **60**.\n\nO iodo é um elemento quimicamente relacionado ao cloro. Quando em uma solução alcoólica (chamada de tintura), é desinfetante. Bernard Courtois descobriu-o acidentalmente.\n\nProcurando uma fonte mais barata de potássio, Courtois a encontrou nas algas que eram varridas na costa atlântica da França. De tempos em tempos, os tanques que eram usados na extração de potássio de cinzas de algas criavam uma borra que tinha de ser limpada com ácido. Um dia, em 1811, quando um ácido mais forte do que o normal foi usado para limpar os tanques, viu-se uma imagem surpreendente: fumaças violáceas subiam do tanque e, onde entravam em contato com superfícies frias, depositavam-se cristais escuros de aparência metálica. Courtois percebeu que algo incomum havia ocorrido, e coletou alguns desses estranhos cristais para exame posterior.\n\nPara entender a descoberta do iodo nas algas, é preciso saber que a água do mar contém outros sais além do cloreto de sódio – entre os quais, porém em menores quantidades, o iodeto de sódio e o iodeto de potássio. Os sais de iodo tornam-se concentrados nas algas através de processos bioquímicos; quando as algas queimam, os sais se tornam mais concentrados. O ácido que Courtois usou para limpar os tanques aparentemente transformou os sais de iodo em iodo elementar, que foi convertido em vapor violáceo pelo calor da reação com o ácido; o vapor se condensava diretamente em uma forma cristalina, quando encontrava superfícies frias.\n\n{{fonte:1}}\n\nA formação de "
+   ]
+  ],
+  "fontes": [
+   "(Royston M. Roberts. *Descobertas acidentais em ciências*, 1995. Adaptado.)"
+  ]
+ },
+ "P6305-Q059": {
+  "motivo": "texto-base (iodo/Courtois) que veio depois da alternativa E da questão 56 posto no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\AO\\ elemento\\ pot",
+    "Leia o texto para responder às questões de números **57** a **60**.\n\nO iodo é um elemento quimicamente relacionado ao cloro. Quando em uma solução alcoólica (chamada de tintura), é desinfetante. Bernard Courtois descobriu-o acidentalmente.\n\nProcurando uma fonte mais barata de potássio, Courtois a encontrou nas algas que eram varridas na costa atlântica da França. De tempos em tempos, os tanques que eram usados na extração de potássio de cinzas de algas criavam uma borra que tinha de ser limpada com ácido. Um dia, em 1811, quando um ácido mais forte do que o normal foi usado para limpar os tanques, viu-se uma imagem surpreendente: fumaças violáceas subiam do tanque e, onde entravam em contato com superfícies frias, depositavam-se cristais escuros de aparência metálica. Courtois percebeu que algo incomum havia ocorrido, e coletou alguns desses estranhos cristais para exame posterior.\n\nPara entender a descoberta do iodo nas algas, é preciso saber que a água do mar contém outros sais além do cloreto de sódio – entre os quais, porém em menores quantidades, o iodeto de sódio e o iodeto de potássio. Os sais de iodo tornam-se concentrados nas algas através de processos bioquímicos; quando as algas queimam, os sais se tornam mais concentrados. O ácido que Courtois usou para limpar os tanques aparentemente transformou os sais de iodo em iodo elementar, que foi convertido em vapor violáceo pelo calor da reação com o ácido; o vapor se condensava diretamente em uma forma cristalina, quando encontrava superfícies frias.\n\n{{fonte:1}}\n\nO elemento pot"
+   ]
+  ],
+  "fontes": [
+   "(Royston M. Roberts. *Descobertas acidentais em ciências*, 1995. Adaptado.)"
+  ]
+ },
+ "P6305-Q061": {
+  "motivo": "fórmulas estruturais dos 4 anestésicos (que vieram depois da alternativa E da questão 60) postas no começo da questão, com o cabeçalho",
+  "statement_sub": [
+   [
+    "\\AUma\\ função\\ org",
+    "Para responder às questões de números **61** e **62**, analise as fórmulas estruturais, que representam substâncias empregadas em anestesia local.\n\nLidocaína\n\n{{imgx:1}}\n\nProcaína\n\n{{imgx:2}}\n\nBenzocaína\n\n{{imgx:3}}\n\nTetracaína\n\n{{imgx:4}}\n\nUma função org"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img1.png",
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img2.png",
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img3.png",
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q060_img4.png"
+  ]
+ },
+ "P6305-Q063": {
+  "motivo": "texto-base do gesso (com a fração 1/2 de CaSO4 · ½H2O, lida no recorte, e 'mine-ral' sem hífen) que veio depois da alternativa E da questão 62 posto no começo da questão, com o cabeçalho",
+  "statement_sub": [
+   [
+    "\\AA\\ massa,\\ em\\ gr",
+    "Leia o texto para responder às questões de números **63** e **64**.\n\nO gesso, CaSO<sub>4</sub> . \\(\\frac{1}{2}\\)H<sub>2</sub>O, é obtido pelo aquecimento do mineral gipsita, CaSO<sub>4</sub> . 2H<sub>2</sub>O, que é parcialmente desidratado nesse processo. Por outro lado, a hidratação do gesso, que é responsável pelo seu endurecimento, ocorre com liberação de energia.\n\nA hidratação do gesso nos procedimentos médicos é feita pela mistura do gesso com água líquida. Porém, o gesso também endurece quando exposto ao ar ambiente, que contém vapor de água e, por isso, o gesso deve ser armazenado em embalagens hermeticamente fechadas.\n\nA massa, em gr"
+   ]
+  ]
+ },
+ "P6305-Q067": {
+  "motivo": "texto-base 'Cidades hostis' que veio depois da alternativa E da questão 66 posto no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\ADe\\ acordo\\ com\\ ",
+    "Leia o texto para responder às questões de números **67** e **68**.\n\nCidades hostis\n\nOs espaços de convivência adulta e civilizada diminuem. Se podemos “baixar” discos, ver filmes no vídeo ou comprar livros pela internet, para que sair de casa, enfrentar o trânsito, lutar pelo estacionamento e roçar cotovelos com outros, ora veja, seres humanos?\n\nO avanço da tecnologia parece nos conduzir à independência, à liberdade e à autossuficiência. Dito assim é bonito. Já não o será tanto se convertermos a frase à sua verdadeira essência – a de que tal avanço está nos condenando ao individualismo, ao egoísmo e à solidão. E não sei também se esse comodismo não denotará uma certa dose de covardia em relação à vida.\n\nVocê dirá que as cidades ficaram hostis, inseguras, impróprias para uso humano, e que bom que a tecnologia nos permite certos confortos. Eu diria que exatamente por isto deveríamos lutar pelas cidades – pelas cidadelas de delicadeza que elas ainda comportem, não permitindo que desapareçam.\n\nUm cinema que fecha é uma calçada, um pipoqueiro e uma fila a menos numa cidade. É mais um quarteirão sem luzes, sem movimento noturno e sem possibilidade de encontros, amigáveis ou amorosos. É um lugar a menos para flanar, para fazer hora, até para paquerar. E é também um cenário a menos para que os jovens descubram e troquem ideias sobre cultura, história, comportamento.\n\nNão acho que os cinemas devam continuar abertos mesmo que às moscas. O que lamento é a perda dos ditos espaços de convivência nas cidades. Para cada cinema, loja de discos ou pequena livraria que sai de cena, um supermercado, banco ou farmácia toma o seu lugar, ocupa-o agressivamente e nos embrutece um pouco mais.\n\n{{fonte:1}}\n\nDe acordo com "
+   ]
+  ],
+  "fontes": [
+   "(Ruy Castro. *Folha de S.Paulo*, 07.01.2011. Adaptado.)"
+  ]
+ },
+ "P6305-Q069": {
+  "motivo": "letra da canção (que veio depois da alternativa E da questão 68) posta no começo da questão, com o cabeçalho, versos em estrofes e a fonte",
+  "statement_sub": [
+   [
+    "\\AAssinale\\ a\\ alt",
+    "Leia a letra da canção “Lamento sertanejo”, de Dominguinhos e Gilberto Gil, para responder às questões de números **69** e **70**.\n\nPor ser de lá  \nDo sertão, lá do cerrado  \nLá do interior do mato  \nDa caatinga e do roçado  \nEu quase não saio  \nEu quase não tenho amigo  \nEu quase que não consigo  \nFicar na cidade sem viver contrariado\n\nPor ser de lá  \nNa certa, por isso mesmo  \nNão gosto de cama mole  \nNão sei comer sem torresmo  \nEu quase não falo  \nEu quase não sei de nada  \nSou como rês desgarrada  \nNessa multidão, boiada caminhando a esmo\n\n{{fonte:1}}\n\nAssinale a alt"
+   ]
+  ],
+  "fontes": [
+   "(http://letras.mus.br)"
+  ]
+ },
+ "P6305-Q070": {
+  "motivo": "letra da canção (que veio depois da alternativa E da questão 68) posta no começo da questão; a fonte do enunciado (era a do conto das questões 71 a 74) passou a ser a da canção, no fim do texto-base; texto-base do conto, que veio depois da alternativa E, levado para as questões 71 a 74",
+  "apos_alternativas": "",
+  "fontes": [
+   "(http://letras.mus.br)"
+  ],
+  "statement_sub": [
+   [
+    "\\A\\{\\{fonte:1\\}\\}\\\n\\\nP",
+    "Leia a letra da canção “Lamento sertanejo”, de Dominguinhos e Gilberto Gil, para responder às questões de números **69** e **70**.\n\nPor ser de lá  \nDo sertão, lá do cerrado  \nLá do interior do mato  \nDa caatinga e do roçado  \nEu quase não saio  \nEu quase não tenho amigo  \nEu quase que não consigo  \nFicar na cidade sem viver contrariado\n\nPor ser de lá  \nNa certa, por isso mesmo  \nNão gosto de cama mole  \nNão sei comer sem torresmo  \nEu quase não falo  \nEu quase não sei de nada  \nSou como rês desgarrada  \nNessa multidão, boiada caminhando a esmo\n\n{{fonte:1}}\n\nP"
+   ]
+  ]
+ },
+ "P6305-Q071": {
+  "motivo": "texto-base (conto 'Pomba Enamorada') que veio depois da alternativa E da questão 70 posto no começo da questão, com a fonte",
+  "statement_sub": [
+   [
+    "\\AConsiderando\\ a",
+    "Leia um trecho do conto “Pomba Enamorada ou uma história de amor”, de Lygia Fagundes Telles, para responder às questões de números **71** a **74**.\n\nEncontrou-o pela primeira vez quando foi coroada princesa no Baile da Primavera e assim que o coração deu aquele tranco e o olho ficou cheio d’água, pensou: acho que vou amar ele pra sempre. Ao ser tirada, teve uma tontura, enxugou depressa as mãos molhadas de suor no corpete do vestido (fingindo que alisava alguma prega) e de pernas bambas abriu-lhe os braços e o sorriso. Sorriso meio de lado, para esconder a falha do canino esquerdo que prometeu a si mesma arrumar no dentista do Rôni, o Doutor Élcio, isso se subisse de ajudante pra cabeleireira. Ele disse apenas meia dúzia de palavras, tais como, você é que devia ser a rainha porque a rainha é uma bela porcaria, com o perdão da palavra. Ao que ela respondeu que o namorado da rainha tinha comprado todos os votos, infelizmente não tinha namorado e mesmo que tivesse não ia adiantar nada porque só conseguia coisas a custo de muito sacrifício, era do signo de Capricórnio e os desse signo têm que lutar o dobro pra vencer. Não acredito nessas babaquices, ele disse e pediu licença pra fumar lá fora, já estavam dançando o bis da Valsa dos miosótis e estava quente pra danar. Ela deu a licença. Antes não desse. Isso porque depois dessa licença não conseguiu mais botar os olhos nele embora o procurasse por todo o salão e com tal empenho que o diretor do clube veio lhe perguntar o que tinha perdido. Meu namorado, ela disse rindo, quando ficava nervosa, ria sem motivo. Mas o Antenor é seu namorado? estranhou o diretor apertando-a com força enquanto dançavam Nosotros. É que ele saiu logo depois da valsa todo atracado com uma moreninha de frente única, informou com ar distraído. Um cara legal mas que não ficava em nenhum emprego, no começo do ano era motorista de ônibus, mês passado era borracheiro, mas agora estava numa loja de acessórios na rua Guaianazes, não sabia o número mas era fácil de achar. Não foi fácil assim, ela pensou quando o encontrou no fundo da oficina.\n\n{{fonte:1}}\n\nConsiderando a"
+   ]
+  ],
+  "fontes": [
+   "(*Oito contos de amor*, 1996. Adaptado.)"
+  ]
+ },
+ "P6305-Q072": {
+  "motivo": "texto-base (conto 'Pomba Enamorada') que veio depois da alternativa E da questão 70 posto no começo da questão, com a fonte",
+  "statement_sub": [
+   [
+    "\\AO\\ conto\\ aprese",
+    "Leia um trecho do conto “Pomba Enamorada ou uma história de amor”, de Lygia Fagundes Telles, para responder às questões de números **71** a **74**.\n\nEncontrou-o pela primeira vez quando foi coroada princesa no Baile da Primavera e assim que o coração deu aquele tranco e o olho ficou cheio d’água, pensou: acho que vou amar ele pra sempre. Ao ser tirada, teve uma tontura, enxugou depressa as mãos molhadas de suor no corpete do vestido (fingindo que alisava alguma prega) e de pernas bambas abriu-lhe os braços e o sorriso. Sorriso meio de lado, para esconder a falha do canino esquerdo que prometeu a si mesma arrumar no dentista do Rôni, o Doutor Élcio, isso se subisse de ajudante pra cabeleireira. Ele disse apenas meia dúzia de palavras, tais como, você é que devia ser a rainha porque a rainha é uma bela porcaria, com o perdão da palavra. Ao que ela respondeu que o namorado da rainha tinha comprado todos os votos, infelizmente não tinha namorado e mesmo que tivesse não ia adiantar nada porque só conseguia coisas a custo de muito sacrifício, era do signo de Capricórnio e os desse signo têm que lutar o dobro pra vencer. Não acredito nessas babaquices, ele disse e pediu licença pra fumar lá fora, já estavam dançando o bis da Valsa dos miosótis e estava quente pra danar. Ela deu a licença. Antes não desse. Isso porque depois dessa licença não conseguiu mais botar os olhos nele embora o procurasse por todo o salão e com tal empenho que o diretor do clube veio lhe perguntar o que tinha perdido. Meu namorado, ela disse rindo, quando ficava nervosa, ria sem motivo. Mas o Antenor é seu namorado? estranhou o diretor apertando-a com força enquanto dançavam Nosotros. É que ele saiu logo depois da valsa todo atracado com uma moreninha de frente única, informou com ar distraído. Um cara legal mas que não ficava em nenhum emprego, no começo do ano era motorista de ônibus, mês passado era borracheiro, mas agora estava numa loja de acessórios na rua Guaianazes, não sabia o número mas era fácil de achar. Não foi fácil assim, ela pensou quando o encontrou no fundo da oficina.\n\n{{fonte:1}}\n\nO conto aprese"
+   ]
+  ],
+  "fontes": [
+   "(*Oito contos de amor*, 1996. Adaptado.)"
+  ]
+ },
+ "P6305-Q074": {
+  "motivo": "texto-base (conto 'Pomba Enamorada') que veio depois da alternativa E da questão 70 posto no começo da questão; a fonte do enunciado (era a do soneto) passa a ser a do conto; texto-base do soneto (cabeçalho 'Leia o “Soneto XIII”... 75 e 76') que veio depois da alternativa E levado para as questões 75 e 76",
+  "statement_sub": [
+   [
+    "\\A\\{\\{fonte:1\\}\\}\\\n\\\nA",
+    "Leia um trecho do conto “Pomba Enamorada ou uma história de amor”, de Lygia Fagundes Telles, para responder às questões de números **71** a **74**.\n\nEncontrou-o pela primeira vez quando foi coroada princesa no Baile da Primavera e assim que o coração deu aquele tranco e o olho ficou cheio d’água, pensou: acho que vou amar ele pra sempre. Ao ser tirada, teve uma tontura, enxugou depressa as mãos molhadas de suor no corpete do vestido (fingindo que alisava alguma prega) e de pernas bambas abriu-lhe os braços e o sorriso. Sorriso meio de lado, para esconder a falha do canino esquerdo que prometeu a si mesma arrumar no dentista do Rôni, o Doutor Élcio, isso se subisse de ajudante pra cabeleireira. Ele disse apenas meia dúzia de palavras, tais como, você é que devia ser a rainha porque a rainha é uma bela porcaria, com o perdão da palavra. Ao que ela respondeu que o namorado da rainha tinha comprado todos os votos, infelizmente não tinha namorado e mesmo que tivesse não ia adiantar nada porque só conseguia coisas a custo de muito sacrifício, era do signo de Capricórnio e os desse signo têm que lutar o dobro pra vencer. Não acredito nessas babaquices, ele disse e pediu licença pra fumar lá fora, já estavam dançando o bis da Valsa dos miosótis e estava quente pra danar. Ela deu a licença. Antes não desse. Isso porque depois dessa licença não conseguiu mais botar os olhos nele embora o procurasse por todo o salão e com tal empenho que o diretor do clube veio lhe perguntar o que tinha perdido. Meu namorado, ela disse rindo, quando ficava nervosa, ria sem motivo. Mas o Antenor é seu namorado? estranhou o diretor apertando-a com força enquanto dançavam Nosotros. É que ele saiu logo depois da valsa todo atracado com uma moreninha de frente única, informou com ar distraído. Um cara legal mas que não ficava em nenhum emprego, no começo do ano era motorista de ônibus, mês passado era borracheiro, mas agora estava numa loja de acessórios na rua Guaianazes, não sabia o número mas era fácil de achar. Não foi fácil assim, ela pensou quando o encontrou no fundo da oficina.\n\n{{fonte:1}}\n\nA"
+   ]
+  ],
+  "fontes": [
+   "(*Oito contos de amor*, 1996. Adaptado.)"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6305-Q076": {
+  "motivo": "texto-base (Soneto XIII) posto no começo da questão; lacunas da frase (______), que o extrator tinha perdido, refeitas lendo a página 24",
+  "fontes": [
+   "(*Messidor*, 1919.) <sup>1</sup> fretenir: cantar. <sup>2</sup> adelgaçar: tornar fino, menos denso."
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o “Soneto XIII”, de Guilherme de Almeida, para responder às questões de números **75** e **76**.\n\nNoite. E eu só, sempre só. Descabeladas,  \nfora, gemem as árvores; o vento  \ntem um soluço de arrependimento;  \nfarfalham folhas murchas arrastadas...\n\nPesa em tudo um cansaço. Andam pasmadas  \nas nuvens, a vagar no firmamento;  \nouço um seco estalar de vigamento  \ne o fretenir<sup>1</sup> de um grilo nas calçadas.\n\nFalo ao silêncio e à noite. E ao que está junto  \nde mim, a tudo que me vê, pergunto  \npor ti: que fazes? onde estás? – Então,\n\ndo meu cigarro um rolo de fumaça  \nsolta-se, e sobe, e baila, e se adelgaça<sup>2</sup>,  \nformando um ponto de interrogação.\n\n{{fonte:1}}\n\nAs duas primeiras estrofes do soneto são predominantemente ______________ e, para compor o cenário noturno, o poeta serviu-se da figura de linguagem ______________, a exemplo do trecho ____________________.\n\nAssinale a alternativa cujas informações preenchem corretamente a frase."
+   ]
+  ]
+ },
+ "P6305-Q077": {
+  "motivo": "fontes 2 e 3 ('19 April 2013' e '(www.bbc.co.uk...)') eram do texto em inglês das questões 78 a 84 e saíram daqui; texto-base em inglês e cabeçalho que vieram depois da alternativa E levados para as questões 78 a 84; cabeçalho tirado da alternativa E; a foto do bebê (pág. 25, decorativa) não foi usada",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\\n\\\n\\{\\{fonte:2\\}\\}\\\n\\\n\\{\\{fonte:3\\}\\}\\\n\\\nConsiderando",
+    "{{fonte:1}}\n\nConsiderando"
+   ]
+  ],
+  "alternativas": {
+   "E": "a maioria do público leitor não tem se interessado por obras que apresentem qualidades literárias."
+  },
+  "apos_alternativas": "",
+  "fontes": [
+   "(André Dahmer. *Cândido*, fevereiro de 2014.)"
+  ]
+ },
+ "P6305-Q078": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada)",
+  "statement_sub": [
+   [
+    "\\AAccording\\ to\\ t",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nAccording to t"
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ]
+ },
+ "P6305-Q079": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada)",
+  "statement_sub": [
+   [
+    "\\ANo\\ segundo\\ par",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nNo segundo par"
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ]
+ },
+ "P6305-Q080": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada)",
+  "statement_sub": [
+   [
+    "\\ADe\\ acordo\\ com\\ ",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nDe acordo com "
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ]
+ },
+ "P6305-Q081": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada)",
+  "statement_sub": [
+   [
+    "\\ANo\\ quinto\\ pará",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nNo quinto pará"
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ]
+ },
+ "P6305-Q082": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada)",
+  "statement_sub": [
+   [
+    "\\AAmong\\ the\\ effe",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nAmong the effe"
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ]
+ },
+ "P6305-Q083": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada)",
+  "statement_sub": [
+   [
+    "\\ANo\\ trecho\\ do\\ s",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nNo trecho do s"
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ]
+ },
+ "P6305-Q084": {
+  "motivo": "texto-base em inglês (Healthy living) que veio depois da alternativa E da questão 77 posto no começo da questão, com o cabeçalho, a data e a fonte (foto do bebê, decorativa, não usada); cabeçalho 'Examine a charge... 85 e 86' e a charge (que vieram colados na alternativa E) tirados daqui e levados para as questões 85 e 86",
+  "statement_sub": [
+   [
+    "\\ADe\\ acordo\\ com\\ ",
+    "Leia o texto para responder às questões de números **78** a **84**.\n\nHealthy living: how to live longer\n\n19 April 2013\n\nSome aspects of our health and vitality are governed by our genes and how our mother behaves during pregnancy, but many lifestyle factors, including fitness, diet and weight all impact on our ability to live a long and healthy life.\n\nEven before we are born, our health can be affected by the lifestyle choices our mother makes. Studies have shown that if an expectant mother is highly stressed this may impact on their baby, leaving them less able to handle stress later in life.\n\nHeavy drinking during pregnancy can lead to foetal alcohol syndrome in babies – which can cause a life-long learning disability as well as physical problems. Smoking can also affect their development. Research also suggests a pregnant woman’s diet can increase her child’s risk of obesity by changing the unborn baby’s DNA. Having a happy childhood may boost longevity, as a study suggests those who are unhappy in their youth have a greater risk of heart disease as adults.\n\nGetting outdoors is also key, as sunlight is an important source of vitamin D. At present one in four children are deficient in this vitamin, which is needed for building strong and healthy bones. Vitamin D helps our bodies to absorb calcium and phosphorus from our diets.\n\nThe pressures of home and family life can make it feel like there’s little time to exercise. Aside from weight loss, there is a lot to gain from exercise and it can make a huge difference to staying healthy:\n\n• Exercise means a healthier heart because it reduces several cardiovascular risks, including high blood pressure and heart disease.\n\n• Being physically active can bolster good mental health and help you manage stress, anxiety and even depression.\n\n• Regular exercise can help you achieve and maintain an ideal weight and reduce the risk of diabetes.\n\n• Weight bearing exercise, such as running is especially good in promoting bone density and protecting against osteoporosis – which is when bones become thin, weak and break easily.\n\nAlthough there are measures we can take to help us live a long and healthy life, there may be an element of luck involved – depending on our DNA. Much research into ageing has been focused on the role of telomeres. These are the protective tips found at the end of chromosomes, sometimes likened to the tips of shoelaces. Their role is to safeguard the end of the chromosome and to prevent the loss of genetic information during cell division.\n\nEach time our cells divide, the tips of our telomeres become shorter. Eventually they become so short, they stop our cells dividing which means the cells die, which is how we age. Studies have revealed that longer telomeres have been linked to a longer lifespan, while shorter telomeres have been linked to diseases such as heart disease and dementia. Longer telomeres can also be inherited by the next generation. Maybe one day in the future, we will be able to predict how long we will live for.\n\n{{fonte:1}}\n\nDe acordo com "
+   ]
+  ],
+  "fontes": [
+   "(www.bbc.co.uk. Adaptado.)"
+  ],
+  "alternativas": {
+   "E": "o tamanho dos telômeros de cada ser humano poderá ser previsto no futuro."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6305-Q085": {
+  "motivo": "charge (CDC / Ebola) que veio colada na alternativa E da questão 84 posta no começo da questão, com o cabeçalho e a fonte",
+  "statement_sub": [
+   [
+    "\\AO\\ efeito\\ de\\ hu",
+    "Examine a charge para responder às questões de números **85** e **86**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nO efeito de hu"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q084_img1.png"
+  ],
+  "fontes": [
+   "(www.usnews.com)"
+  ]
+ },
+ "P6305-Q086": {
+  "motivo": "charge (CDC / Ebola) que veio colada na alternativa E da questão 84 posta no começo da questão, com o cabeçalho e a fonte; 'Classificação Periódica' (título da página seguinte) tirado da alternativa E; a figura da pág. 27 é a tabela periódica, fora da questão (confirmado)",
+  "statement_sub": [
+   [
+    "\\ANo\\ trecho\\ “\\*\\*t",
+    "Examine a charge para responder às questões de números **85** e **86**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nNo trecho “**t"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/FMJ/2015/P6305/img/Q084_img1.png"
+  ],
+  "fontes": [
+   "(www.usnews.com)"
+  ],
+  "alternativas": {
+   "E": "it is unnecessary."
+  }
+ },
+ "P6305-Q003": {
+  "motivo": "'R A S C U N H O' (título da área de rascunho da página) tirado da alternativa E",
+  "alternativas": {
+   "E": "38."
+  }
+ },
+ "P6305-Q007": {
+  "motivo": "'R A S C U N H O' (título da área de rascunho da página) tirado da alternativa E",
+  "alternativas": {
+   "E": "9π."
+  }
+ },
+ "P6305-Q002": {
+  "motivo": "expoente 3·r da função, que estava picado em várias partes, juntado conforme o PDF",
+  "statement_sub": [
+   [
+    "2<sup>3</sup><sup>·</sup><sup>r</sup>",
+    "2<sup>3·r</sup>"
+   ]
+  ]
+ },
+ "P6305-Q040": {
+  "motivo": "asteriscos soltos no expoente tirados (8,5 × 10⁻⁶ ºC⁻¹)",
+  "statement_sub": [
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>6</sup>\\ ºC\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "10<sup>–6</sup> ºC<sup>–1</sup>"
+   ]
+  ]
+ },
+ "P6305-Q044": {
+  "motivo": "asteriscos soltos no expoente tirados (1,6 × 10⁻¹⁹ C)",
+  "statement_sub": [
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>19</sup>",
+    "10<sup>–19</sup>"
+   ]
+  ]
+ }
+}
