@@ -1,6 +1,6 @@
 # Fábrica v2 — lote fmabc
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:15 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:17 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -28,12 +28,12 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/fmabc/`. 
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 1.6 s
-- casa: 4.9 s
-- separa: 0.1 s
-- classifica: 35.0 s
-- publica: 20.1 s
-- verifica: 4.4 s
+- gabarito: 1.9 s
+- casa: 5.5 s
+- separa: 0.2 s
+- classifica: 39.9 s
+- publica: 20.7 s
+- verifica: 5.1 s
 
 ## Verificação
 

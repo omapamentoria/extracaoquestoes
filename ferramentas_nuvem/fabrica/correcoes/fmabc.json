@@ -262,7 +262,7 @@
   ]
  },
  "P6290-Q066": {
-  "motivo": "palavra dividida pelo fim da linha (hífen de quebra) unida; conferido no texto do recorte | hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
+  "motivo": "palavra dividida pelo fim da linha (hífen de quebra) unida; conferido no texto do recorte | hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: 'catalisada por ____ e forma como subprodutos um ____ e ____.' (3 lacunas).",
   "texto_sub": [
    [
     "glicorafani\\-na",
@@ -271,6 +271,10 @@
    [
     "catalisada\\ por\\\n\\\ne\\ forma\\ como\\ s",
     "catalisada por e forma como s"
+   ],
+   [
+    "catalisada por\\s+e forma como subprodutos um\\s+e\\s+\\.\\s+Os termos",
+    "catalisada por ________ e forma como subprodutos um ________ e ________.\n\nOs termos"
    ]
   ]
  },
@@ -284,11 +288,15 @@
   ]
  },
  "P6293-Q045": {
-  "motivo": "palavra dividida pelo fim da linha (hífen de quebra) unida; conferido no texto do recorte | hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
+  "motivo": "palavra dividida pelo fim da linha (hífen de quebra) unida; conferido no texto do recorte | hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: 'geotropismo ____, fenomeno associado a ____ concentracao de ____ na regiao' (3 lacunas).",
   "texto_sub": [
    [
     "en\\-curvado\\.",
     "encurvado."
+   ],
+   [
+    "geotropismo\\s+, fenômeno associado à\\s+concentração de\\s+na região",
+    "geotropismo ________, fenômeno associado à ________ concentração de ________ na região"
    ]
   ]
  },
@@ -1522,7 +1530,7 @@
  },
  "P6280-Q062": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: tres lacunas em branco (mistura ___ de oleo; mistura ___ do oleo com o hexano; solvente ___).",
   "texto_sub": [
    [
     "te\\ uma\\ mistura\\\n\\\nde\\ óleo\\ com\\ re",
@@ -1531,6 +1539,14 @@
    [
     "ma\\ uma\\ mistura\\\n\\\ndo\\ óleo\\ com\\ o\\ ",
     "ma uma mistura do óleo com o "
+   ],
+   [
+    "uma mistura\\s+de óleo",
+    "uma mistura ________ de óleo"
+   ],
+   [
+    "uma mistura\\s+do óleo com o hexano, que é um solvente\\s*\\.",
+    "uma mistura ________ do óleo com o hexano, que é um solvente ________."
    ]
   ]
  },
@@ -1765,21 +1781,61 @@
  },
  "P6283-Q061": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: equacao NH4NO3(s) -> H2O(g)+N2(g)+O2(g)+energia termica (seta perdida); 'A dissolucao ... apresenta ΔH ____ 0, sendo portanto ____. ... aproximadamente ____.' (3 lacunas; o simbolo entre ΔH e 0 e a propria lacuna, alternativas <,>). Quebras de paragrafo no meio de frases unidas.",
   "texto_sub": [
    [
     "ia\\ química\\ que\\\n\\\npossui\\ diversa",
     "ia química que possui diversa"
+   ],
+   [
+    "NH<sub>4</sub>NO<sub>3</sub> \\(\\*s\\*\\)\\s+H<sub>2</sub>O \\(\\*g\\*\\)",
+    "NH<sub>4</sub>NO<sub>3</sub> (*s*) \\( \\longrightarrow \\) H<sub>2</sub>O (*g*)"
+   ],
+   [
+    "é uma substância química que\\s+possui",
+    "é uma substância química que possui"
+   ],
+   [
+    "utilizadas por atletas para\\s+alívio",
+    "utilizadas por atletas para alívio"
+   ],
+   [
+    "grande volume\\s+de gases",
+    "grande volume de gases"
+   ],
+   [
+    "(?<=H)\\s+0, sendo portanto\\s+\\. O emprego",
+    " ________ 0, sendo portanto ________. O emprego"
+   ],
+   [
+    "aproximadamente\\s+\\.\\s+As lacunas",
+    "aproximadamente ________.\n\nAs lacunas"
    ]
   ]
  },
  "P6283-Q062": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: equacao NH4NO3(s) -> H2O(g)+N2(g)+O2(g)+energia termica; seta perdida no texto publicado.",
   "texto_sub": [
    [
     "ia\\ química\\ que\\\n\\\npossui\\ diversa",
     "ia química que possui diversa"
+   ],
+   [
+    "NH<sub>4</sub>NO<sub>3</sub> \\(\\*s\\*\\)\\s+H<sub>2</sub>O \\(\\*g\\*\\)",
+    "NH<sub>4</sub>NO<sub>3</sub> (*s*) \\( \\longrightarrow \\) H<sub>2</sub>O (*g*)"
+   ],
+   [
+    "é uma substância química que\\s+possui",
+    "é uma substância química que possui"
+   ],
+   [
+    "utilizadas por atletas para\\s+alívio",
+    "utilizadas por atletas para alívio"
+   ],
+   [
+    "grande volume\\s+de gases",
+    "grande volume de gases"
    ]
   ]
  },
@@ -1809,7 +1865,21 @@
   "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
  },
  "P6283-Q069": {
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | linha partida no meio da frase reunida (parágrafo sem pontuação seguido de minúscula)"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | linha partida no meio da frase reunida (parágrafo sem pontuação seguido de minúscula) | Pagina: 'apresenta ____ atomos de carbono ... gas nobre ____.' (2 lacunas); 'betaciani-nas' era hifenizacao de fim de linha.",
+  "texto_sub": [
+   [
+    "apresenta\\s+átomos de carbono",
+    "apresenta ________ átomos de carbono"
+   ],
+   [
+    "gás nobre\\s+\\.\\s+As lacunas",
+    "gás nobre ________.\n\nAs lacunas"
+   ],
+   [
+    "betaciani-nas",
+    "betacianinas"
+   ]
+  ]
  },
  "P6283-Q070": {
   "junta_paragrafos": true,
@@ -1995,7 +2065,13 @@
  },
  "P6286-Q068": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: Cu (s) + 2AgNO3 (aq) -> Cu(NO3)2 (aq) + 2Ag (s). No publicado faltava a seta e os lados estavam trocados (Cu(NO3)2 + 2Ag antes de Cu + 2AgNO3), o que inverte o sentido da reacao. Gabarito (B) nao alterado; e coerente com a reacao da pagina (Cu + 2Ag+ espontanea).",
+  "texto_sub": [
+   [
+    "Cu\\(NO<sub>3</sub>\\)<sub>2</sub> \\(\\*aq\\*\\) \\+ 2Ag \\(\\*s\\*\\)\\s+Cu \\(\\*s\\*\\) \\+ 2AgNO<sub>3</sub> \\(\\*aq\\*\\)",
+    "Cu (*s*) + 2AgNO<sub>3</sub> (*aq*) \\( \\longrightarrow \\) Cu(NO<sub>3</sub>)<sub>2</sub> (*aq*) + 2Ag (*s*)"
+   ]
+  ]
  },
  "P6286-Q071": {
   "texto_sub": [
@@ -2195,9 +2271,33 @@
    [
     "da\\ reação\\ do\\\n\\\nóxido\\ de\\ cál",
     "da reação do óxido de cál"
+   ],
+   [
+    "CaC<sub>2</sub> \\(\\*s\\*\\) \\+ 2H<sub>2</sub>O \\(l\\)\\s+C<sub>2</sub>H<sub>2</sub> \\(\\*g\\*\\)",
+    "CaC<sub>2</sub> (*s*) + 2H<sub>2</sub>O (ℓ) \\( \\longrightarrow \\) C<sub>2</sub>H<sub>2</sub> (*g*)"
+   ],
+   [
+    "reação do\\s+óxido",
+    "reação do óxido"
+   ],
+   [
+    "Esse processo resulta em um\\s+carbureto",
+    "Esse processo resulta em um carbureto"
+   ],
+   [
+    "substân-\\s+cia",
+    "substância"
+   ],
+   [
+    "\\(C<sub>2</sub>H<sub>2</sub>\\)\\s+gerado",
+    "(C<sub>2</sub>H<sub>2</sub>) gerado"
+   ],
+   [
+    "conforme\\s+mostra",
+    "conforme mostra"
    ]
   ],
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: CaC2 (s) + 2H2O (ℓ) -> C2H2 (g) + Ca(OH)2 (s); seta perdida. Quebras de paragrafo no meio de frase (e 'substân-cia') unidas."
  },
  "P6288-Q067": {
   "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
@@ -2249,7 +2349,13 @@
  },
  "P6290-Q024": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: 'Hynd said far more needed to be done' com 'far more needed to be done' sublinhado, 'the underlined expression is used to say that'. O publicado trazia uma fracao KaTeX inventada (far more / used to) e perdeu 'used to'.",
+  "texto_sub": [
+   [
+    "Hynd said \\\\\\(\\\\frac\\{far\\\\,more\\}\\{used\\\\,to\\}\\\\\\) needed to be done”, the underlined expression is\\s+say that",
+    "Hynd said <u>far more needed to be done</u>”, the underlined expression is used to say that"
+   ]
+  ]
  },
  "P6290-Q025": {
   "junta_paragrafos": true,
@@ -2491,7 +2597,13 @@
  },
  "P6293-Q069": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: A (g) + 2B (g) -> D (g) + 2E (g); seta perdida.",
+  "texto_sub": [
+   [
+    "A \\(\\*g\\*\\) \\+ 2B \\(\\*g\\*\\)\\s+D \\(\\*g\\*\\) \\+ 2E \\(\\*g\\*\\)",
+    "A (*g*) + 2B (*g*) \\( \\longrightarrow \\) D (*g*) + 2E (*g*)"
+   ]
+  ]
  },
  "P6293-Q070": {
   "junta_paragrafos": true,
@@ -2709,7 +2821,17 @@
  },
  "P6295-Q070": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: H2O (ℓ) -> 1/2 O2 (g) + 2H+ (aq) + 2e-  e  2H2O (ℓ) + 2e- -> H2 (g) + 2OH- (aq). No publicado faltavam as setas e o coeficiente 1/2 do O2.",
+  "texto_sub": [
+   [
+    "H<sub>2</sub>O \\(ℓ\\)\\s+O<sub>2</sub> \\(g\\) \\+ 2H<sup>\\+</sup> \\(aq\\) \\+ 2e<sup>–</sup>",
+    "H<sub>2</sub>O (ℓ) \\( \\longrightarrow \\) \\( \\frac{1}{2} \\)O<sub>2</sub> (g) + 2H<sup>+</sup> (aq) + 2e<sup>–</sup>"
+   ],
+   [
+    "2H<sub>2</sub>O \\(ℓ\\) \\+ 2e<sup>−</sup>\\s+H<sub>2</sub> \\(g\\)",
+    "2H<sub>2</sub>O (ℓ) + 2e<sup>−</sup> \\( \\longrightarrow \\) H<sub>2</sub> (g)"
+   ]
+  ]
  },
  "P6297-Q001": {
   "junta_paragrafos": true,
@@ -2819,7 +2941,17 @@
   "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
  },
  "P6297-Q046": {
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | linha partida no meio da frase reunida (parágrafo sem pontuação seguido de minúscula)"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | linha partida no meio da frase reunida (parágrafo sem pontuação seguido de minúscula) | Pagina: 4 lacunas (ocorre a ____ da secrecao do hormonio ____, ... processo ____. Esse hormonio promove ____ reabsorcao).",
+  "texto_sub": [
+   [
+    "ocorre a\\s+da secreção do hormônio\\s+, que altera",
+    "ocorre a ________ da secreção do hormônio ________, que altera"
+   ],
+   [
+    "no processo\\s+\\. Esse hormônio promove\\s+reabsorção",
+    "no processo ________. Esse hormônio promove ________ reabsorção"
+   ]
+  ]
  },
  "P6297-Q047": {
   "junta_paragrafos": true,
@@ -2827,7 +2959,7 @@
  },
  "P6297-Q049": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida",
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: 3 lacunas (apresentarem ____ relacao area/volume; perdem calor mais ____ e; necessitam de ____ consumo).",
   "texto_sub": [
    [
     "\\ grande\\ porte,\\\n\\\nrelação\\ área/v",
@@ -2836,6 +2968,10 @@
    [
     "dem\\ calor\\ mais\\\n\\\ne,\\ por\\ isso,\\ n",
     "dem calor mais e, por isso, n"
+   ],
+   [
+    "grande porte,\\s+relação área/volume\\. Além disso, os mamíferos de pequeno porte perdem calor mais\\s+e, por isso, necessitam de\\s+consumo",
+    "grande porte, ________ relação área/volume. Além disso, os mamíferos de pequeno porte perdem calor mais ________ e, por isso, necessitam de ________ consumo"
    ]
   ]
  },
@@ -2845,7 +2981,17 @@
  },
  "P6297-Q056": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: 'o ciclo e realizado no sentido ____, e o trabalho ... e dado pela area ____.' (2 lacunas).",
+  "texto_sub": [
+   [
+    "no sentido\\s+, e o trabalho",
+    "no sentido ________, e o trabalho"
+   ],
+   [
+    "dado pela área\\s+\\.\\s+As lacunas",
+    "dado pela área ________.\n\nAs lacunas"
+   ]
+  ]
  },
  "P6297-Q058": {
   "junta_paragrafos": true,
@@ -2857,11 +3003,27 @@
  },
  "P6297-Q062": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: 4 lacunas (fase X composta por ____; fase Y mistura de ____ e ____; fase Z composta por ____).",
+  "texto_sub": [
+   [
+    "composta por\\s+, a fase Y é composta pela mistura de\\s+e\\s+, e a fase Z é composta por\\s+\\.",
+    "composta por ________, a fase Y é composta pela mistura de ________ e ________, e a fase Z é composta por ________."
+   ]
+  ]
  },
  "P6297-Q064": {
   "junta_paragrafos": true,
-  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida"
+  "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | Pagina: H2 (g) + 1/2 O2 (g) -> H2O (g) (seta perdida); 4 lacunas (reacao de ____ descrita e ____; gas ____ e o comburente; gas ____ e o combustivel).",
+  "texto_sub": [
+   [
+    "H<sub>2</sub> \\(g\\) \\+ \\\\\\(\\\\frac\\{1\\}\\{2\\}\\\\\\) O<sub>2</sub> \\(g\\)\\s+H<sub>2</sub>O \\(g\\)",
+    "H<sub>2</sub> (g) + \\( \\frac{1}{2} \\) O<sub>2</sub> (g) \\( \\longrightarrow \\) H<sub>2</sub>O (g)"
+   ],
+   [
+    "a reação de\\s+descrita é\\s+\\. Nessa reação o gás\\s+é o comburente e o gás\\s+é o combustível\\.",
+    "a reação de ________ descrita é ________. Nessa reação o gás ________ é o comburente e o gás ________ é o combustível."
+   ]
+  ]
  },
  "P6297-Q065": {
   "junta_paragrafos": true,
@@ -2883,5 +3045,49 @@
  },
  "P6297-Q074": {
   "motivo": "hífen de quebra de parágrafo unido / linha partida no meio da frase reunida | linha partida no meio da frase reunida (parágrafo sem pontuação seguido de minúscula)"
+ },
+ "P6283-Q067": {
+  "motivo": "Pagina: 6Li + 1n -> X + 3H  e  3H -> Y + β-. No publicado faltavam as setas e a segunda equacao estava com os lados invertidos (Y + β- antes de 3H).",
+  "texto_sub": [
+   [
+    "<sup>6</sup>Li \\+ <sup>1</sup>n\\s+X \\+ <sup>3</sup>H\\s+Y \\+ β\\*\\*<sup>–</sup>\\*\\*\\s+<sup>3</sup>H",
+    "<sup>6</sup>Li + <sup>1</sup>n \\( \\longrightarrow \\) X + <sup>3</sup>H\n\n<sup>3</sup>H \\( \\longrightarrow \\) Y + β**<sup>–</sup>**"
+   ]
+  ]
+ },
+ "P6286-Q007": {
+  "motivo": "Pagina: 'O ____ tende para uma visao social do homem: o ____ encaminha-se ...' (2 lacunas).",
+  "texto_sub": [
+   [
+    "^O\\s+tende para uma visão social do homem: o\\s+encaminha-se",
+    "O ________ tende para uma visão social do homem: o ________ encaminha-se"
+   ]
+  ]
+ },
+ "P6286-Q058": {
+  "motivo": "Pagina: 'U = ε − r·i, em que ε e a f.e.m.'; no publicado os dois ε estavam soltos antes da frase e sumiram da formula.",
+  "texto_sub": [
+   [
+    "produz\\s+ε\\s+ε\\s+é dada por U = \\S+ r \\S+ i, em que é a f\\.e\\.m\\.",
+    "produz é dada por \\( U = \\varepsilon - r \\cdot i \\), em que \\( \\varepsilon \\) é a f.e.m."
+   ]
+  ]
+ },
+ "P6290-Q063": {
+  "motivo": "Pagina: 2H2O -> 2H2 + O2. No publicado faltava a seta e os lados estavam trocados (2H2 + O2 antes de 2H2O).",
+  "texto_sub": [
+   [
+    "2H<sub>2</sub> \\+ O<sub>2</sub>\\s+2H<sub>2</sub>O",
+    "2H<sub>2</sub>O \\( \\longrightarrow \\) 2H<sub>2</sub> + O<sub>2</sub>"
+   ]
+  ]
+ },
+ "_notas": {
+  "P6280-Q065/Q066": "'e  \\nII. iodacao' e hard-break de lista (I./II. em linhas separadas na pagina); texto fiel, nada a trocar.",
+  "P6286-Q069": "'geranial  \\ngeraniol' sao as duas legendas lado a lado sob as estruturas; texto fiel, sem alteracao.",
+  "aplicacao": "Texto de substituicao e literal (contem barras invertidas de KaTeX); aplicar com funcao/lambda em re.sub, nao como string de template."
+ },
+ "P6280-Q065": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
  }
 }
