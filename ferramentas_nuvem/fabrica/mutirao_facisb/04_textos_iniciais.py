@@ -111,4 +111,4 @@ def amplia(pid,tid,lo,hi):
     json.dump(qs,open(D+'/questoes.json','w'),ensure_ascii=False,indent=1); json.dump(tbs,open(D+'/textos_base.json','w'),ensure_ascii=False,indent=1)
 amplia('P6119','P6119-T5',11,20); amplia('P6121','P6121-T6',11,20)
 # P6115 (2016): o poema de Camões (questões 01 e 02) fica no alto da página 3 e o extrator o perdeu
-novo('P6115','poema','Leia o poema de Luís de Camões para responder às questões de números **01** e **02**.',1,2,3,(34,58,291,342),modo='verso',fonte='(*Sonetos de Camões*, 2007.)')
+novo('P6115','poema','Leia o poema de Luís de Camões para responder às questões de números **01** e **02**.',1,2,3,(34,58,291,286),modo='verso',fonte='(*Sonetos de Camões*, 2007.)')
