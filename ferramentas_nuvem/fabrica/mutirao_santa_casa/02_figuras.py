@@ -38,3 +38,8 @@ add('P7086-Q058',motivo='figura do peptídeo cortada na imagem (faltavam os áto
     imagens_extra=[pasta('P7086')+'/img/X_Q058_1.png'],statement_sub=[[r"\{\{img:1\}\}\n\nH H O\n\nH\n\nH H O\n\n","{{imgx:1}}\n\n"]])
 add('P7075-Q070',motivo='diagrama de níveis de energia dividido em duas imagens (faltava o nível n = 1 completo); figura recortada inteira da página',remove_imagens=[1,2],
     imagens_extra=[pasta('P7075')+'/img/X_Q070_1.png'],statement_sub=[[r"\{\{img:1\}\}\n\n\{\{img:2\}\}\n\n\(https://fap.if.usp.br.\)","{{imgx:1}}\n\n(https://fap.if.usp.br.)"]])
+# duas imagens com título: o extrator pôs a imagem 2 antes do texto (pela posição na página, imagem 1 = de cima)
+add('P7039-Q039',motivo='mapas: imagem 1 (de cima) = "até 2011", imagem 2 = "de 2011 a 2015" pela posição na página; título acima de cada mapa, imagem 2 estava solta no início; reposicionados',
+    statement_sub=[[r"\A\{\{img:2\}\}\n\nExamine os mapas\.\n\nPoluição do ar, até 2011\n\n\{\{img:1\}\}\n\nPoluição do ar, de 2011 a 2015\n\n","Examine os mapas.\n\nPoluição do ar, até 2011\n\n{{img:1}}\n\nPoluição do ar, de 2011 a 2015\n\n{{img:2}}\n\n"]])
+add('P7048-Q039',motivo='gráficos: imagem 1 (de cima) = Gráfico 1, imagem 2 = Gráfico 2 pela posição na página; imagem 2 estava solta no início; reposicionados',
+    statement_sub=[[r"\A\{\{img:2\}\}\n\nOs gráficos apresentam valores válidos para o Brasil em 2017\.\n\nGráfico 1\n\n\{\{img:1\}\}\n\nGráfico 2\n\n","Os gráficos apresentam valores válidos para o Brasil em 2017.\n\nGráfico 1\n\n{{img:1}}\n\nGráfico 2\n\n{{img:2}}\n\n"]])

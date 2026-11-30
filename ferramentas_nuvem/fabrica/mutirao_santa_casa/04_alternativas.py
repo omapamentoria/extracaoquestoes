@@ -10,7 +10,8 @@ add('P7053-Q060',motivo='alternativas são fórmulas estruturais desenhadas; cad
 bx=dict(A=(36,196,252,410),B=(36,412,252,600),C=(258,16,480,205),D=(258,208,480,418),E=(258,420,480,556))
 fs=[croppg('P7067',5,b,f'X_Q010_{l}.png') for l,b in bx.items()]
 add('P7067-Q010',motivo='as cinco obras (A René Magritte, B August Schenck, C Andy Warhol, D Norman Rockwell, E Pablo Picasso) recortadas da página 5 com a legenda; o texto-base das questões 11–17 que estava dentro da alternativa B foi para as questões 11–17',
-    remove_imagens=[1,2],imagens_extra=fs,alternativas={l:'{{imgx:%d}}'%(i+1) for i,l in enumerate('ABCDE')})
+    remove_imagens=[1,2],imagens_extra=fs,alternativas={l:'{{imgx:%d}}'%(i+1) for i,l in enumerate('ABCDE')},fontes=['(Chris Baldick. *The Concise Oxford Dictionary of Literary Terms*, 2001. Adaptado.)'],
+    statement_sub=[[r'\n\n\{\{fonte:2\}\}','']])
 add('P7057-Q073',motivo='alternativas (áreas com raiz e π) desenhadas; lidas no recorte: 13 200+1700π; 9 300√2+1600π; 13 200+2 200π; 9 300√2+1700π; 13 200+1600π',remove_imagens=[2,3,4,5],
     alternativas={'A':r'\(13\,200+1700\pi\)','B':r'\(9\,300\sqrt{2}+1600\pi\)','C':r'\(13\,200+2\,200\pi\)','D':r'\(9\,300\sqrt{2}+1700\pi\)','E':r'\(13\,200+1600\pi\)'})
 add('P7075-Q080',motivo='alternativas (áreas com raiz) desenhadas; lidas no recorte: 1560√13, 1540√11, 1520√19, 1580√15, 1600√17 cm²',remove_imagens=[2,3,4,5,6],

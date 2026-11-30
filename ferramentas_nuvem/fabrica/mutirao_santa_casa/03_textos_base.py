@@ -19,7 +19,7 @@ q3=[x for x in json.load(open(pasta('P7039')+'/questoes.json')) if x['id']=='P70
 GAB=q3['apos_alternativas'].replace('tetraidroca-nabinol','tetraidrocanabinol')+"\n\n(*A maconha*, 2000. Adaptado.)\n\n<sup>1</sup> THC: substância encontrada nas plantas do gênero *Cannabis*, que inclui o cânhamo e a maconha."
 base('P7039',[4,5,6],GAB,'texto-base (Fernando Gabeira, "A maconha") que ficou no fim da questão 3 (apos_alternativas) e foi posto no começo das questões 4–6; fonte e nota de rodapé (THC) que estavam na questão 3 foram junto',
      {})
-addst('P7039-Q003','texto-base das questões 4–6 tirado do fim desta questão; fonte/nota (THC) da questão 3 pertencem ao texto das questões 4–6',[r'\A\{\{fonte:1\}\}\n\n',''],apos_alternativas='',fontes=[])
+addst('P7039-Q003','texto-base das questões 4–6 tirado do fim desta questão; fonte/nota (THC) da questão 3 pertencem ao texto das questões 4–6',[r'\{\{fonte:1\}\}\n\n',''],apos_alternativas='',fontes=[])
 q7=[x for x in json.load(open(pasta('P7062')+'/questoes.json')) if x['id']=='P7062-Q007'][0]
 SON=("Leia o soneto de Luís de Camões para responder às questões de **08** a **10**.\n\n"
 "Qual tem a borboleta por costume,  \nque, enlevada<sup>1</sup> na luz da acesa vela,  \ndando vai voltas mil, até que nela  \nse queima agora, agora se consome,\n\n"
@@ -40,4 +40,5 @@ base('P7086',[1,2,3,4,5],LAB,'texto-base (soneto de Camões) que o extrator perd
 q10=[x for x in json.load(open(pasta('P7067')+'/questoes.json')) if x['id']=='P7067-Q010'][0]
 EN=[a for a in q10['alternativas'] if a['letra']=='B'][0]['texto']
 assert EN.startswith('Leia o texto para responder às questões de **11** a **17**.')
-base('P7067',range(11,18),EN.strip(),'texto-base em inglês (Anthony Cuthbertson, 2023) que o extrator pôs dentro da alternativa B da questão 10; posto no começo das questões 11–17')
+EN=EN.strip().replace('{{img:2}}','').strip()+'\n\n'+q10['fontes'][1]
+base('P7067',range(11,18),EN,'texto-base em inglês (Anthony Cuthbertson, 2023) que o extrator pôs dentro da alternativa B da questão 10; posto no começo das questões 11–17')

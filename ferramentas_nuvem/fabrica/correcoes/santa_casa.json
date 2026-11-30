@@ -440,6 +440,24 @@
    ]
   ]
  },
+ "P7039-Q039": {
+  "motivo": "mapas: imagem 1 (de cima) = \"até 2011\", imagem 2 = \"de 2011 a 2015\" pela posição na página; título acima de cada mapa, imagem 2 estava solta no início; reposicionados",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\nExamine os mapas\\.\\n\\nPoluição do ar, até 2011\\n\\n\\{\\{img:1\\}\\}\\n\\nPoluição do ar, de 2011 a 2015\\n\\n",
+    "Examine os mapas.\n\nPoluição do ar, até 2011\n\n{{img:1}}\n\nPoluição do ar, de 2011 a 2015\n\n{{img:2}}\n\n"
+   ]
+  ]
+ },
+ "P7048-Q039": {
+  "motivo": "gráficos: imagem 1 (de cima) = Gráfico 1, imagem 2 = Gráfico 2 pela posição na página; imagem 2 estava solta no início; reposicionados",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\nOs gráficos apresentam valores válidos para o Brasil em 2017\\.\\n\\nGráfico 1\\n\\n\\{\\{img:1\\}\\}\\n\\nGráfico 2\\n\\n",
+    "Os gráficos apresentam valores válidos para o Brasil em 2017.\n\nGráfico 1\n\n{{img:1}}\n\nGráfico 2\n\n{{img:2}}\n\n"
+   ]
+  ]
+ },
  "P7039-Q001": {
   "motivo": "texto-base (poema \"O muro\", de Alberto de Oliveira) que o extrator perdeu, copiado da camada de texto do PDF e posto no começo da questão",
   "statement_sub": [
@@ -466,7 +484,7 @@
     "Leia o poema de Alberto de Oliveira para responder às questões de **01** a **03**.\n\n**O muro**\n\nÉ um velho paredão, todo gretado<sup>1</sup>,  \nRoto<sup>2</sup> e negro, a que o tempo uma oferenda  \nDeixou num cacto em flor ensanguentado  \nE num pouco de musgo em cada fenda.\n\nServe há muito de encerro a uma vivenda<sup>3</sup>;  \nProtegê-la e guardá-la é seu cuidado;  \nTalvez consigo esta missão compreenda,  \nSempre em seu posto, firme e alevantado.\n\nHoras mortas, a lua o véu desata,  \nE em cheio brilha; a solidão se estrela  \nToda de um vago cintilar de prata;\n\nE o velho muro, alta a parede nua,  \nOlha em redor, espreita a sombra, e vela,  \nEntre os beijos e lágrimas da lua.\n\n(*Parnasianismo*, 2006.)\n\n<sup>1</sup> gretado: rachado.  \n<sup>2</sup> roto: danificado.  \n<sup>3</sup> vivenda: pequena casa de campo.\n\n"
    ],
    [
-    "\\A\\{\\{fonte:1\\}\\}\\n\\n",
+    "\\{\\{fonte:1\\}\\}\\n\\n",
     ""
    ]
   ],
@@ -577,7 +595,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -586,7 +604,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -595,7 +613,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -604,7 +622,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -613,7 +631,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -622,7 +640,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -631,7 +649,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n{{img:2}}\n\n"
+    "Leia o texto para responder às questões de **11** a **17**.\n\nSome of the world’s leading artificial intelligence (AI) researchers are calling for a pause on research into AI, claiming that safety issues must first be urgently addressed. If not, the outcomes could be devastating for humanity. Others say any pause in development would not only be impractical to enforce on a global scale, but could also stand in the way of advances that could both improve and save lives. The AI that is currently available already has the power to radically alter society, in new ways that we are seeing every day. So how might it progress over the coming years? Are we on the brink of an artificial intelligence-powered utopia or dystopia? Firstly, technology has been automating jobs since the Industrial Revolution, though never before has it happened on this scale. Everyone from truck drivers to voice over artists are at risk of being replaced by AI. A recent study found that just over 30 jobs are considered safe from automation in the near future. They range from mechanics to athletes, though they represent just a sliver of the current labour market. While new jobs will be created, there is a significant chance that the majority of the population will be left jobless. This could either lead to: **Utopia:** A new leisure class emerges, living off a universal basic income funded by taxes on robots and the companies that operate them. **Dystopia:** Mass unemployment results in social unrest, similar to the way laid off factory workers trashed the machines that replaced them. With so many jobs at risk and the potential for huge wealth inequality, some fear it could ultimately result in societal collapse. Secondly, artificial intelligence is already contributing to major scientific advances, dramatically accelerating the time it takes to make discoveries. It has been used to invent millions of materials that did not previously exist, find potential drug molecules 1,000 times faster than previous methods, and improve our understanding of the universe. This could either lead to: **Utopia:** Cancer and all other life-threatening diseases are cured, leading to a new age of health and prosperity. Scientists are already using AI tools to make breakthroughs in longevity medicine, which aims to end or even reverse ageing. **Dystopia:** The same AI-enabled technology could be used for malevolent purposes, creating entirely new diseases and viruses. These could be used as bioweapons, capable of devastating populations that don’t have access to cures or the tech needed to develop them.\n\n(Anthony Cuthbertson. www.independent.co.uk, 03.05.2023. Adaptado.)\n\n"
    ]
   ]
  },
@@ -678,7 +696,16 @@
    "C": "{{imgx:3}}",
    "D": "{{imgx:4}}",
    "E": "{{imgx:5}}"
-  }
+  },
+  "fontes": [
+   "(Chris Baldick. *The Concise Oxford Dictionary of Literary Terms*, 2001. Adaptado.)"
+  ],
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ]
  },
  "P7057-Q073": {
   "motivo": "alternativas (áreas com raiz e π) desenhadas; lidas no recorte: 13 200+1700π; 9 300√2+1600π; 13 200+2 200π; 9 300√2+1700π; 13 200+1600π",
@@ -747,5 +774,1464 @@
  },
  "P7048-Q073": {
   "motivo": "gabarito oficial \"73 - N\" = anulada (PDF oficial, versão 3); questão e figura conferidas com o recorte"
+ },
+ "P7039-Q062": {
+  "motivo": "vetores F e F_AB lidos no recorte (F_AB era a imagem 2, pequena)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas caixas, A e B, estão apoiadas, em repouso, sobre uma superfície plana e horizontal. Sobre a caixa A é aplicada uma força \\(\\overrightarrow{F}\\), horizontal e de intensidade constante, conforme a figura.\n\n{{img:1}}\n\nO gráfico representa a variação da intensidade da força \\(\\overrightarrow{F_{AB}}\\), transmitida de A para B, em função da massa de A, m<sub>A</sub>, mantendo a massa de B, m<sub>B</sub>, constante.\n\n{{img:3}}\n\nDesprezando o atrito e a resistência do ar, a aceleração do sistema quando m<sub>A</sub> = 2 kg será"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7039-Q063": {
+  "motivo": "alternativas transcritas do recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{(A_2)^{2}}{(t_2)^{3}} = \\dfrac{(A_1)^{2}}{(t_1)^{3}}\\)",
+   "B": "\\(A_2 \\cdot t_2 = A_1 \\cdot t_1\\)",
+   "C": "\\(\\dfrac{A_2}{t_2} > \\dfrac{A_1}{t_1}\\)",
+   "D": "\\(\\dfrac{A_2}{t_2} < \\dfrac{A_1}{t_1}\\)",
+   "E": "\\(A_2 \\cdot t_2 > A_1 \\cdot t_1\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7039-Q064": {
+  "motivo": "alternativas transcritas do recorte",
+  "alternativas": {
+   "A": "\\(v' = \\sqrt{5} \\cdot v\\)",
+   "B": "\\(v' = \\sqrt{\\dfrac{5}{2}} \\cdot v\\)",
+   "C": "\\(v' = \\dfrac{3 \\cdot v}{2}\\)",
+   "D": "\\(v' = \\dfrac{\\sqrt{5} \\cdot v}{2}\\)",
+   "E": "\\(v' = \\dfrac{\\sqrt{3} \\cdot v}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7039-Q068": {
+  "motivo": "fração 1/7 e expressão v = raiz(g.d) lidas no recorte (imagens 1 e 2)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No mar, quando a amplitude das ondas aumenta, elas perdem seu formato senoidal, suas cristas tornam-se pontudas e seus vales adquirem forma de calha. Quando a amplitude cresce muito, as ondas quebram. Avalia-se, empiricamente, que a onda se quebra quando sua altura (h) atinge \\(\\dfrac{1}{7}\\) do comprimento de onda (λ).\n\n{{fonte:1}}\n\nA velocidade de propagação de uma onda no mar pode, com boa aproximação, ser calculada pela expressão \\(v = \\sqrt{g \\cdot d}\\), em que g é a aceleração da gravidade e d é a profundidade do mar no local da propagação.\n\nConsidere que, em uma região onde a profundidade do mar é de 4,9 m, as ondas se quebrem quando sua altura atinge 2 m, conforme a figura.\n\n{{img:3}}\n\nAdotando g = 10 m/s<sup>2</sup>, a frequência com que as ondas estão oscilando, nessa região, é de"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7039-Q070": {
+  "motivo": "vetores v e B lidos no recorte (imagem 1 era o vetor B)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma espira metálica quadrada de lado L move-se com velocidade constante \\(\\overrightarrow{v}\\) e atravessa uma região de comprimento 3L onde atua um campo magnético constante \\(\\overrightarrow{B}\\), perpendicular ao plano da figura e com sentido para dentro dela.\n\n{{img:2}}\n\nConsiderando o sentido positivo para a corrente e o eixo x indicados na figura, o gráfico que representa a intensidade da corrente elétrica induzida na espira em função da posição (x) de seu lado vermelho é o indicado em"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7043-Q052": {
+  "motivo": "símbolo ℓ do cloro lido no recorte (CCℓ4); alternativas são figuras de moléculas e ficam como imagens",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tetracloreto de carbono (CCℓ<sub>4</sub>), a amônia (NH<sub>3</sub>) e o sulfeto de hidrogênio (H<sub>2</sub>S) são substâncias moleculares que apresentam, respectivamente, as seguintes formas geométricas:"
+   ]
+  ]
+ },
+ "P7043-Q064": {
+  "motivo": "alternativas transcritas do recorte",
+  "alternativas": {
+   "A": "\\(m \\cdot (v_1 - v_2)^{2}\\)",
+   "B": "\\(\\dfrac{m}{2} \\cdot (v_1 - v_2)^{2}\\)",
+   "C": "\\(\\dfrac{m}{2} \\cdot (v_1^{2} - v_2^{2})\\)",
+   "D": "\\(m \\cdot (v_1^{2} - v_2^{2})\\)",
+   "E": "\\(2 \\cdot m \\cdot (v_1^{2} - v_2^{2})\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7043-Q069": {
+  "motivo": "razão mA/mB e alternativas (1/2, 1/4, 1/8, 2, 4) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dois aquecedores elétricos, A e B, que contêm massas diferentes de água, m<sub>A</sub> e m<sub>B</sub>, à mesma temperatura inicial, foram montados com quatro resistores idênticos. No aquecedor A, dois desses resistores estão ligados em série. No aquecedor B, os outros dois resistores estão ligados em paralelo. Nos dois casos, os aparelhos são ligados à mesma diferença de potencial, U, constante.\n\n{{img:1}}\n\nConsiderando que toda energia térmica dissipada pelos resistores é integralmente absorvida pelas massas de água e sabendo que, uma vez acionados os aquecedores, as respectivas massas de água sofrem a mesma variação de temperatura no mesmo intervalo de tempo, pode-se afirmar que a razão \\(\\dfrac{m_A}{m_B}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{2}\\)",
+   "B": "\\(\\dfrac{1}{4}\\)",
+   "C": "\\(\\dfrac{1}{8}\\)",
+   "D": "2",
+   "E": "4"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7048-Q068": {
+  "motivo": "fórmula do nível de intensidade (β = 10 log I/I0) lida no recorte; expoentes das alternativas limpos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico mostra o nível mínimo de intensidade sonora (limiar auditivo) que uma onda sonora deve ter para sensibilizar o sistema auditivo de uma pessoa de 90 anos ao atingi-lo, em função da frequência da onda sonora. Note que os valores no eixo das ordenadas são decrescentes.\n\n{{img:1}}\n\n{{fonte:1}}\n\nO nível de intensidade sonora, quando medido em decibéis, é dado por \\(\\beta = 10 \\, \\log \\dfrac{I}{I_0}\\), sendo β o nível de intensidade sonora, I a intensidade da onda sonora e I<sub>0</sub> um valor constante e igual a 1,0 × 10<sup>–12</sup> W/m<sup>2</sup>. Sabendo que as ondas sonoras se propagam no ar com velocidade de 330 m/s, a intensidade mínima que uma onda sonora de comprimento 0,10 m deve ter para sensibilizar o sistema auditivo de uma pessoa de 90 anos ao atingi-lo é, aproximadamente,"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,0 × 10<sup>–5</sup> W/m<sup>2</sup>.",
+   "B": "3,8 × 10<sup>–3</sup> W/m<sup>2</sup>.",
+   "C": "3,8 × 10<sup>–9</sup> W/m<sup>2</sup>.",
+   "D": "3,0 × 10<sup>–5</sup> W/m<sup>2</sup>.",
+   "E": "1,0 × 10<sup>–9</sup> W/m<sup>2</sup>."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7048-Q074": {
+  "motivo": "segmentos PQ e QM e velocidade raiz de 3 lidos no recorte (imagens 2 e 3)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Partindo do ponto P, no solo, Renato sobe um aclive retilíneo com inclinação constante de 30º até atingir a altitude de 900 metros em relação ao solo, no ponto Q. A partir desse ponto, o aclive, ainda retilíneo, passa a ter inclinação constante de 60º até o ponto M, onde localiza-se um mirante com altitude de 1 260 metros em relação ao solo.\n\n{{img:1}}\n\nSabendo que Renato subiu o trecho \\(\\overline{PQ}\\) com velocidade constante de 2 metros por segundo e o trecho \\(\\overline{QM}\\) com velocidade constante de \\(\\sqrt{3}\\) metro por segundo, seu tempo total de caminhada de P até M foi igual a"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P7048-Q077": {
+  "motivo": "ℝ, segmento PQ e alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o gráfico de duas funções trigonométricas, de \\(\\mathbb{R}\\) em \\(\\mathbb{R}\\), cujas duas primeiras intersecções positivas estão indicadas pelos pontos P e Q.\n\n{{img:1}}\n\nA medida de \\(\\overline{PQ}\\), na unidade dos eixos do plano cartesiano, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2\\pi\\)",
+   "B": "\\(\\dfrac{4\\pi}{3}\\)",
+   "C": "\\(\\dfrac{5\\pi}{3}\\)",
+   "D": "\\(\\dfrac{5\\pi}{6}\\)",
+   "E": "\\(\\dfrac{2\\pi}{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7048-Q080": {
+  "motivo": "equações e alternativas (3/4, 7/8, 2/3, 4/5, 5/6) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reta r, de equação \\(4y + 21 = 0\\), será rotacionada em sentido anti-horário por P, que é o seu intersecto com o eixo y, até que r intersecte a circunferência λ, de equação \\(x^{2} + (y - 1)^{2} = 25\\), pela primeira vez. Esse ponto de intersecção está indicado na figura por Q.\n\n{{img:1}}\n\nSendo α o ângulo de giro de r em torno de P até atingir λ em Q, tg α é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{7}{8}\\)",
+   "C": "\\(\\dfrac{2}{3}\\)",
+   "D": "\\(\\dfrac{4}{5}\\)",
+   "E": "\\(\\dfrac{5}{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7053-Q055": {
+  "motivo": "símbolo ℓ do alumínio (Aℓ) lido no recorte, na fórmula e na equação",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O carbeto de alumínio (Aℓ<sub>4</sub>C<sub>3</sub>) pode ser preparado empregando-se o carbono na forma de grafeno e o alumínio em pó. A reação ocorre de acordo com a equação:\n\n4Aℓ (*s*) + 3C (*s*) → Aℓ<sub>4</sub>C<sub>3</sub> (*s*)\n\nEm um processo de produção de carbeto de alumínio, foram misturados, em condições adequadas, 9 mol de alumínio e 9 mol de carbono.\n\nO reagente limitante e a quantidade máxima de carbeto de alumínio que pode ser formada nesse processo de produção são:"
+   ]
+  ]
+ },
+ "P7053-Q071": {
+  "motivo": "alternativas A e E refeitas conforme o recorte (E era \"A + C\" com símbolo perdido)",
+  "alternativas": {
+   "A": "\\(\\dfrac{C}{1000 \\cdot A \\cdot B}\\) %",
+   "B": "\\(\\dfrac{B \\cdot C}{1000 \\cdot A}\\) %",
+   "C": "\\(\\dfrac{A \\cdot B \\cdot C}{100000}\\) %",
+   "D": "\\(\\dfrac{A \\cdot B \\cdot C}{1000}\\) %",
+   "E": "\\(\\dfrac{A + C}{1000 \\cdot A \\cdot B}\\) %"
+  }
+ },
+ "P7053-Q076": {
+  "motivo": "Símbolos ℕ, ℤ lidos do recorte (imagens 1 e 2 eram só pedaços do texto).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O símbolo ⊂ denota inclusão entre conjuntos. Por exemplo, \\(\\mathbb{N} \\subset \\mathbb{Z}\\) quer dizer que o conjunto dos números naturais está contido no conjunto dos números inteiros. Dizemos, ainda, que todo conjunto está contido em si mesmo, por exemplo, \\(\\mathbb{N} \\subset \\mathbb{N}\\). Sendo X um conjunto, serão listadas todas as possibilidades de X em que \\(\\{1, 2\\} \\subset X \\subset \\{1, 2, 3, 4, 5\\}\\). Sorteando-se aleatoriamente uma dessas possibilidades, a probabilidade de que ela represente um conjunto que possui o número 3 como um dos seus elementos é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7053-Q078": {
+  "motivo": "Alternativas com raízes e frações lidas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um sistema de eixos ortogonais, a reta r intersecta o eixo das abscissas no ponto de coordenadas (–3, 0) e forma com o eixo um ângulo de 30º. Essa reta intersecta o eixo das ordenadas no ponto T, que também é ponto de tangência de r com a circunferência λ, de centro sobre o eixo das abscissas. Sabe-se, ainda, que P é um dos pontos de intersecção de λ com o eixo das abscissas, como mostra a figura.\n\n{{img:1}}\n\nNessas condições, a medida de \\(\\overline{PT}\\), na unidade de medida do plano cartesiano, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{9\\sqrt{3}}{4}\\)",
+   "B": "\\(2\\sqrt{3}\\)",
+   "C": "\\(3\\sqrt{3}\\)",
+   "D": "\\(\\dfrac{5\\sqrt{3}}{2}\\)",
+   "E": "\\(\\dfrac{3\\sqrt{3}}{2}\\)"
+  }
+ },
+ "P7053-Q080": {
+  "motivo": "Matrizes B e Q transcritas do recorte; alternativas com expoentes.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determinada região da Mata Atlântica foi subdividida em quadrados de 1 m<sup>2</sup> de área. Cada um desses quadrados é chamado de quadrante da região. Contando-se o número de bromélias por quadrante da região, pesquisadores organizaram os dados obtidos em duas matrizes colunas, denotadas por B e Q. A matriz B indica o número de bromélias por quadrante e a matriz Q indica o número de quadrantes com a quantidade de bromélias do campo correspondente na matriz B, por quadrante. Observe as duas matrizes com os dados obtidos e um exemplo explicativo da notação:\n\n\\[B = \\begin{bmatrix} 0 \\\\ 1 \\\\ 2 \\\\ 3 \\\\ 4 \\\\ 5 \\end{bmatrix} \\quad \\text{e} \\quad Q = \\begin{bmatrix} 17 \\\\ 12 \\\\ 8 \\\\ 5 \\\\ 5 \\\\ 3 \\end{bmatrix}\\]\n\nExemplo: 8 quadrantes contêm 2 bromélias cada um.\n\nUma operação com matrizes e escalar que indicará como resultado a média de bromélias por m<sup>2</sup> nesse estudo é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(50 \\cdot B \\cdot Q^{-1}\\)",
+   "B": "\\(0{,}3 \\cdot B \\cdot Q^{t}\\)",
+   "C": "\\(0{,}02 \\cdot B^{t} \\cdot Q\\)",
+   "D": "\\(0{,}02 \\cdot B \\cdot Q^{t}\\)",
+   "E": "\\(50 \\cdot B^{-1} \\cdot Q\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7057-Q074": {
+  "motivo": "Alternativas com raízes lidas do recorte; figura mantida após o texto.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica o projeto de construção de uma arena de esportes, sendo \\(\\overline{AB}\\) a representação de uma luminária cujo ponto mais próximo do chão está a 5,5 m.\n\n{{img:1}}\n\nO comprimento de \\(\\overline{AB}\\), em metros, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(21{,}5 - 2\\sqrt{37}\\)",
+   "B": "\\(2{,}5\\sqrt{37}\\)",
+   "C": "\\(2\\sqrt{37}\\)",
+   "D": "\\(21{,}5 - \\sqrt{37}\\)",
+   "E": "\\(3\\sqrt{37}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7057-Q075": {
+  "motivo": "Alternativas com fatoriais lidas do recorte; letra marcada no baralho descrita como A (símbolo estilizado nas figuras).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Marca-se com caneta a letra A em um baralho de 52 cartas, conforme indicam as figuras.\n\n{{img:1}}\n\n{{img:2}}\n\nNa posição em que está o baralho, as 52 cartas são embaralhadas aleatoriamente, de forma que as marcas de caneta nas cartas fiquem sempre na mesma face do bloco do baralho. Nesse embaralhamento, a probabilidade de que a face marcada com caneta passe a indicar novamente uma letra A é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{44! \\cdot 8! \\cdot 4!}{52!}\\)",
+   "B": "\\(\\dfrac{22! \\cdot 22! \\cdot 4! \\cdot 4!}{52!}\\)",
+   "C": "\\(\\dfrac{44! \\cdot 4!}{52!}\\)",
+   "D": "\\(\\dfrac{44! \\cdot 4! \\cdot 4!}{52!}\\)",
+   "E": "\\(\\dfrac{44! \\cdot 8!}{52!}\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7057-Q079": {
+  "motivo": "Ângulos com chapéu e ℝ transcritos; imagem 2 era só pedaço do texto.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação ao quadrilátero ABCD indicado a seguir, sabe-se que CB = 0,5, CD = 0,3, AD = cos α e os ângulos \\(A\\hat{B}D\\) e \\(B\\hat{D}C\\) são retos.\n\n{{img:1}}\n\nUsando informações do gráfico da função definida por y = sen (2x), de \\(\\mathbb{R}\\) em \\(\\mathbb{R}\\), é correto dizer que a medida de α, em radianos, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "s",
+   "B": "q",
+   "C": "r",
+   "D": "t",
+   "E": "p"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7057-Q080": {
+  "motivo": "Funções f e g (log e raízes) e alternativas transcritas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções \\(f(x) = \\log_{3}\\sqrt{-x^{2} + 8x - 7}\\) e \\(g(x) = \\sqrt{\\log_{3}\\left(-x^{2} + 8x - 7\\right)}\\), delimitadas a valores reais de x tal que \\(2 \\leq x \\leq 6\\). A diferença entre os valores máximos de g(x) e f(x), nessa ordem, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{9}\\)",
+   "B": "\\(\\dfrac{1}{3}\\)",
+   "C": "\\(\\sqrt{2} - 1\\)",
+   "D": "\\(\\sqrt{3} - 1\\)",
+   "E": "\\(\\dfrac{9}{41}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7062-Q074": {
+  "motivo": "Alternativas em fração lidas do recorte.",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{14\\,950}\\)",
+   "B": "\\(\\dfrac{2}{7\\,475}\\)",
+   "C": "\\(\\dfrac{6}{7\\,475}\\)",
+   "D": "\\(\\dfrac{1}{7\\,475}\\)",
+   "E": "\\(\\dfrac{3}{1\\,495}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7062-Q075": {
+  "motivo": "Equação da elipse e alternativas transcritas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico indica a representação da elipse de equação \\(\\dfrac{x^{2}}{16} + \\dfrac{y^{2}}{25} = 81\\) e de duas circunferências, de centros com coordenadas (-20,0) e (20,0), que tangenciam a elipse nos pontos em que ela intersecta o eixo das abscissas. As retas r e s passam pela origem do sistema cartesiano de eixos ortogonais e tangenciam as circunferências nos pontos A, C, B e D, como mostra a figura.\n\n{{img:2}}\n\nNa situação descrita, a área do retângulo ABCD, em unidades de área do plano cartesiano, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{13\\,829}{50}\\)",
+   "B": "\\(\\dfrac{1\\,728}{25}\\)",
+   "C": "\\(\\dfrac{13\\,949}{50}\\)",
+   "D": "\\(\\dfrac{6\\,912}{25}\\)",
+   "E": "\\(\\dfrac{3\\,456}{25}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7062-Q076": {
+  "motivo": "Ângulos, soma CB+BD e alternativas transcritos do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica triângulos retângulos CBA e MBD. Os pontos A, M e B são colineares, assim como também são colineares os pontos C, B e D. Os ângulos \\(C\\hat{A}B\\) e \\(M\\hat{D}B\\) são congruentes. Sabe-se ainda que \\(AM = BM = 1\\ \\text{cm}\\) e que \\(CB + BD = \\dfrac{5\\sqrt{3}}{3}\\ \\text{cm}\\), com \\(CB < BD\\).\n\n{{img:3}}\n\nNas condições descritas, a mediana \\(\\overline{CM}\\) do triângulo ABC é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{16\\sqrt{3}}{25}\\ \\text{cm}\\)",
+   "B": "\\(\\sqrt{\\dfrac{7}{3}}\\ \\text{cm}\\)",
+   "C": "\\(\\sqrt{\\dfrac{8}{3}}\\ \\text{cm}\\)",
+   "D": "\\(\\dfrac{\\sqrt{6}}{2}\\ \\text{cm}\\)",
+   "E": "\\(\\dfrac{\\sqrt{5}}{2}\\ \\text{cm}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P7062-Q077": {
+  "motivo": "Matrizes M e M^-1, sistema linear e alternativas transcritos do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a matriz quadrada M e sua inversa M<sup>–1</sup>.\n\n\\[M = \\begin{bmatrix} -0{,}5 & 1 & -6 \\\\ 2 & 2 & 4 \\\\ 3 & -2 & 3 \\end{bmatrix} \\quad \\text{e} \\quad M^{-1} = \\begin{bmatrix} \\dfrac{14}{59} & \\dfrac{9}{59} & \\dfrac{16}{59} \\\\ \\dfrac{6}{59} & \\dfrac{33}{59} & \\dfrac{-10}{59} \\\\ \\dfrac{-10}{59} & \\dfrac{2}{59} & \\dfrac{-3}{59} \\end{bmatrix}\\]\n\nA soma dos valores de x, y e z que resolvem o sistema linear\n\n\\[\\begin{cases} -\\dfrac{x}{2} + y - 6z = 0 \\\\ 2x + 2y + 4z = 1 \\\\ 3x - 2y + 3z = 2 \\end{cases}\\]\n\né igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{52}{59}\\)",
+   "B": "\\(\\dfrac{51}{59}\\)",
+   "C": "\\(\\dfrac{49}{59}\\)",
+   "D": "\\(\\dfrac{48}{59}\\)",
+   "E": "\\(\\dfrac{50}{59}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7062-Q079": {
+  "motivo": "Fórmula com expoente negativo e alternativas em fração lidas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O decaimento radioativo de uma substância se dá de acordo com a fórmula \\(r(t) = C \\cdot 3^{-6t}\\), com C sendo uma constante diferente de zero e r(t) a quantidade de radioatividade presente na substância após t segundos desde o início do decaimento. O valor de t, em segundos, para que a substância fique com a terça parte da radioatividade que tinha incialmente é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{5}\\)",
+   "B": "\\(\\dfrac{2}{5}\\)",
+   "C": "\\(\\dfrac{1}{6}\\)",
+   "D": "\\(\\dfrac{1}{4}\\)",
+   "E": "\\(\\dfrac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7062-Q080": {
+  "motivo": "Definição da função (ℝ→ℝ) e alternativas com π lidas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica o gráfico da função \\(f : \\mathbb{R} \\to \\mathbb{R}\\), definida por \\(f(x) = x \\cdot \\text{sen}(x)\\), e a abscissa de dois dos seus pontos, cujas ordenadas são P e Q.\n\n{{img:2}}\n\nNas condições descritas, P + Q é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\dfrac{\\pi}{6}\\)",
+   "B": "\\(-\\dfrac{\\pi}{18}\\)",
+   "C": "\\(\\dfrac{\\pi}{18}\\)",
+   "D": "\\(-\\dfrac{\\pi}{12}\\)",
+   "E": "\\(-\\dfrac{\\pi}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7067-Q052": {
+  "motivo": "Símbolos da partícula beta e radiação gama transcritos do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A radioembolização é um tipo de radioterapia em que a fonte radioativa é inserida no interior do organismo do paciente próxima ao tecido ou órgão que apresenta crescimento tumoral. Para o caso de tumores de fígado, a radioembolização com o radioisótopo hólmio-166, <sup>166</sup>Ho, tem sido uma estratégia empregada. O radioisótopo <sup>166</sup>Ho emite partícula beta, \\({}^{\\,0}_{-1}\\beta\\), e radiação gama, \\({}^{0}_{0}\\gamma\\), com energias adequadas para esse emprego.\n\nO isótopo resultante do decaimento radioativo do <sup>166</sup>Ho é o"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7067-Q058": {
+  "motivo": "Setas de reação perdidas; transcrito do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O nitreto de magnésio, Mg<sub>3</sub>N<sub>2</sub>, é um composto empregado na fabricação de cerâmicas tecnológicas e semicondutores. Sua síntese pode ser feita, em condições específicas, por meio da reação do magnésio metálico e nitrogênio gasoso, segundo a reação representada pela equação:\n\n3Mg (*s*) + N<sub>2</sub> (*g*) → Mg<sub>3</sub>N<sub>2</sub> (*s*)\n\nO nitreto de magnésio também pode ser obtido a partir da reação entre o magnésio e amônia gasosa, segundo a reação representada pela equação:\n\n3Mg (*s*) + 2NH<sub>3</sub> (*g*) → Mg<sub>3</sub>N<sub>2</sub> (*s*) + 3H<sub>2</sub> (*g*)  ΔH°<sub>reação</sub> = –371 kJ\n\nCom base nas informações fornecidas a respeito dos dois caminhos diferentes de obtenção do Mg<sub>3</sub>N<sub>2</sub>, e sabendo-se que a entalpia padrão de formação da amônia gasosa é ΔH°<sub>formação</sub> NH<sub>3</sub> (*g*) = – 46 kJ/mol, o valor da entalpia padrão de formação do nitreto de magnésio é igual a"
+   ]
+  ]
+ },
+ "P7067-Q071": {
+  "motivo": "Termos a1=7/3 e a2=25/12 e alternativas em fração transcritos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os dois primeiros termos de uma progressão aritmética são \\(a_{1} = \\dfrac{7}{3}\\) e \\(a_{2} = \\dfrac{25}{12}\\). A soma dos 20 primeiros termos dessa progressão aritmética é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\dfrac{5}{6}\\)",
+   "B": "\\(-\\dfrac{9}{10}\\)",
+   "C": "\\(-\\dfrac{7}{8}\\)",
+   "D": "\\(-\\dfrac{6}{7}\\)",
+   "E": "\\(-\\dfrac{8}{9}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7067-Q073": {
+  "motivo": "Alternativas em fração transcritas.",
+  "alternativas": {
+   "A": "\\(\\dfrac{7}{20}\\)",
+   "B": "\\(\\dfrac{3}{8}\\)",
+   "C": "\\(\\dfrac{9}{16}\\)",
+   "D": "\\(\\dfrac{2}{5}\\)",
+   "E": "\\(\\dfrac{17}{40}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7067-Q074": {
+  "motivo": "Faltava o coeficiente 1/4 da parábola.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, a parábola de equação \\(y = \\dfrac{1}{4}x^{2} + 3\\) e a reta r de equação \\(y = x + 3\\) se intersectam no ponto Q de coordenadas (0, 3), e no ponto P, como na figura.\n\n{{img:1}}\n\nO triângulo delimitado pela reta r, pela reta horizontal que passa por Q e pela reta vertical que passa por P tem área"
+   ]
+  ]
+ },
+ "P7067-Q076": {
+  "motivo": "Segmentos com barra, ângulo DÊF e alternativas com raízes transcritos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, o perímetro do polígono ABCDE é 15 cm, os segmentos de reta \\(\\overline{AF}\\) e \\(\\overline{BC}\\) são paralelos e os pontos A, E e F são colineares.\n\n{{img:1}}\n\n*fora de escala*\n\nConsiderando os dados contidos na figura e que AB = 1 cm, BC = 2 cm, CD = 3 cm e AE = 4 cm, o seno do ângulo \\(D\\hat{E}F\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2\\sqrt{2} + 3\\sqrt{3}}{10}\\)",
+   "B": "\\(\\dfrac{\\sqrt{2} + 2\\sqrt{3}}{10}\\)",
+   "C": "\\(\\dfrac{3\\sqrt{2} + \\sqrt{3}}{10}\\)",
+   "D": "\\(\\dfrac{\\sqrt{2} + 3\\sqrt{3}}{10}\\)",
+   "E": "\\(\\dfrac{2\\sqrt{2} + \\sqrt{3}}{10}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7067-Q077": {
+  "motivo": "Razão AP/PC=9/5, lado AC e AB com barra transcritos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No triângulo ABC, o ponto P foi tomado sobre o lado \\(\\overline{AC}\\), como na figura, de modo que \\(\\dfrac{AP}{PC} = \\dfrac{9}{5}\\).\n\n{{img:1}}\n\n*fora de escala*\n\nSabendo que a área do triângulo ABC é 7 cm² e que AB = 6 cm, a altura do triângulo ABP em relação ao lado \\(\\overline{AB}\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7067-Q078": {
+  "motivo": "Alternativas com raiz/2 transcritas.",
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{33}}{2}\\) cm",
+   "B": "\\(\\dfrac{\\sqrt{34}}{2}\\) cm",
+   "C": "\\(\\dfrac{\\sqrt{31}}{2}\\) cm",
+   "D": "\\(\\dfrac{\\sqrt{35}}{2}\\) cm",
+   "E": "\\(\\dfrac{\\sqrt{30}}{2}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7067-Q079": {
+  "motivo": "Ângulo VÂP e alternativas em fração transcritos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A pirâmide da figura tem vértice V e base quadrada ABCD de lado medindo 6 cm. O ponto P é obtido pela projeção ortogonal do vértice V sobre o plano que contém a base ABCD.\n\n{{img:1}}\n\n*fora de escala*\n\nSabendo que a pirâmide tem volume 120 cm³ e que a distância entre os pontos A e P é de 12 cm, a tangente do ângulo \\(V\\hat{A}P\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{6}\\)",
+   "B": "\\(\\dfrac{9}{10}\\)",
+   "C": "\\(\\dfrac{8}{9}\\)",
+   "D": "\\(\\dfrac{6}{7}\\)",
+   "E": "\\(\\dfrac{7}{8}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7075-Q044": {
+  "motivo": "Alternativas (2X, X, X/2) transcritas.",
+  "alternativas": {
+   "A": "2X, 2X e X",
+   "B": "X, 2X e \\(\\dfrac{X}{2}\\)",
+   "C": "2X, X e X",
+   "D": "X, X e \\(\\dfrac{X}{2}\\)",
+   "E": "X, X e 2X"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7075-Q055": {
+  "motivo": "Equações termoquímicas reescritas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O disprósio (Dy) é um elemento do grupo dos lantanídeos, e seus compostos são empregados na fabricação de sondas para laser e ímãs. As informações a seguir referem-se ao estudo termoquímico de algumas reações envolvendo um dos compostos desse elemento:\n\nDy (*s*) + 3HCl (*aq*) → DyCl<sub>3</sub> (*aq*) + <sup>3</sup>⁄<sub>2</sub> H<sub>2</sub> (*g*)  ΔH°<sub>reação</sub> = –700 kJ/mol\n\n<sup>1</sup>⁄<sub>2</sub> H<sub>2</sub> (*g*) + <sup>1</sup>⁄<sub>2</sub> Cl<sub>2</sub> (*g*) → HCl (*aq*)  ΔH°<sub>reação</sub> = –160 kJ/mol\n\nDyCl<sub>3</sub> (*s*) → DyCl<sub>3</sub> (*aq*)  ΔH°<sub>solução</sub> = –180 kJ/mol\n\nDe acordo com os dados apresentados, a entalpia de formação (ΔH°<sub>formação</sub>) do DyCl<sub>3</sub> sólido é igual a"
+   ]
+  ]
+ },
+ "P7075-Q062": {
+  "motivo": "Alternativas com frações F/m transcritas; alternativa E recuperada; vetores da figura mantidos na imagem.",
+  "alternativas": {
+   "A": "\\(\\dfrac{F_{X}}{m_{X}} < \\dfrac{F_{Y}}{m_{Y}}\\)",
+   "B": "\\(\\dfrac{F_{X}}{m_{X}} = \\dfrac{F_{Y}}{m_{Y}}\\)",
+   "C": "\\(F_{X} \\cdot m_{X} < F_{Y} \\cdot m_{Y}\\)",
+   "D": "\\(F_{X} < F_{Y}\\)",
+   "E": "\\(F_{X} > F_{Y}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7075-Q073": {
+  "motivo": "Probabilidade 3/8 e alternativas em fração transcritas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pesquisa envolvendo estudantes que concluíram o ensino médio em certo colégio revelou que 20% deles haviam sido aprovados em algum vestibular e 40% deles haviam feito cursinho. A pesquisa também revelou que a probabilidade de que um estudante que fez cursinho tenha sido aprovado em algum vestibular foi de \\(\\dfrac{3}{8}\\). A probabilidade de que um estudante que foi aprovado em algum vestibular tenha feito cursinho é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{2}{3}\\)",
+   "C": "\\(\\dfrac{5}{6}\\)",
+   "D": "\\(\\dfrac{2}{5}\\)",
+   "E": "\\(\\dfrac{4}{7}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7075-Q075": {
+  "motivo": "Alternativas em fração transcritas; C vazia recuperada.",
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{2}\\)",
+   "B": "\\(\\dfrac{7}{2}\\)",
+   "C": "2",
+   "D": "3",
+   "E": "\\(\\dfrac{3}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7080-Q061": {
+  "motivo": "Velocidade angular pi/30 transcrita; ordem das figuras corrigida (img2 era a fração).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra o velocímetro de um veículo, em que os valores de velocidade estão indicados em km/h. Considere que, em determinado percurso, esse veículo partiu do repouso e atingiu a velocidade de 90 km/h.\n\n{{img:1}}\n\nSabendo que, nesse movimento do veículo, o ponteiro do velocímetro girou com velocidade angular constante de \\(\\dfrac{\\pi}{30}\\) rad/s, a aceleração escalar média desse veículo foi de"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7080-Q064": {
+  "motivo": "Razao T_B/T_C e alternativas (fracoes) transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determinada massa constante de gás ideal sofre a transformação ABC mostrada no diagrama pressão × volume, em que a transformação AB é isotérmica e a transformação BC é isobárica.\n\n{{img:1}}\n\nSendo T<sub>B</sub> e T<sub>C</sub> as temperaturas, medidas na escala kelvin, dos estados B e C, a razão \\(\\dfrac{T_{B}}{T_{C}}\\) é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{2}\\)",
+   "B": "\\(3\\)",
+   "C": "\\(\\dfrac{3}{2}\\)",
+   "D": "\\(\\dfrac{4}{3}\\)",
+   "E": "\\(2\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7080-Q067": {
+  "motivo": "Alternativas com raizes transcritas do recorte",
+  "alternativas": {
+   "A": "\\(\\sqrt{2}\\ \\text{m/s}\\)",
+   "B": "\\(2\\sqrt{5}\\ \\text{m/s}\\)",
+   "C": "\\(2\\sqrt{2}\\ \\text{m/s}\\)",
+   "D": "\\(\\sqrt{3}\\ \\text{m/s}\\)",
+   "E": "\\(\\sqrt{5}\\ \\text{m/s}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7080-Q068": {
+  "motivo": "Equacao de Taylor v=sqrt(T/mu) e alternativas transcritas; figura da onda mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra uma onda estacionária estabelecida em uma corda de massa m e comprimento L, submetida a uma tração de intensidade constante T. De acordo com a equação de Taylor, a velocidade de propagação de uma onda por uma corda tracionada pode ser calculada por \\(v = \\sqrt{\\dfrac{T}{\\mu}}\\), em que µ representa a densidade linear de massa dessa corda.\n\n{{img:2}}\n\nSendo f a frequência dessa onda, a intensidade da tração T à qual a corda está submetida é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3 \\cdot m \\cdot L \\cdot f^{2}}{2}\\)",
+   "B": "\\(\\dfrac{2 \\cdot m \\cdot L \\cdot f^{2}}{3}\\)",
+   "C": "\\(\\dfrac{m \\cdot L \\cdot f^{2}}{3}\\)",
+   "D": "\\(\\dfrac{4 \\cdot m \\cdot L \\cdot f^{2}}{9}\\)",
+   "E": "\\(\\dfrac{9 \\cdot m \\cdot L \\cdot f^{2}}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7080-Q070": {
+  "motivo": "Alternativas (B, 4B, B/2, 2B, B/4) transcritas; figura do solenoide mantida",
+  "alternativas": {
+   "A": "\\(B\\)",
+   "B": "\\(4B\\)",
+   "C": "\\(\\dfrac{B}{2}\\)",
+   "D": "\\(2B\\)",
+   "E": "\\(\\dfrac{B}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7080-Q071": {
+  "motivo": "Fracao 3/8 perdida no enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em certo sábado, um salão de cabeleireiro fez o corte de cabelo de 47 crianças e 144 adultos. No dia seguinte, o salão fez mais 128 cortes de cabelo, entre cortes em crianças e cortes em adultos. Se, nesses dois dias, a razão entre o número de cortes feitos em crianças e o número de cortes feitos em adultos foi igual a \\(\\dfrac{3}{8}\\), o número de crianças que tiveram o cabelo cortado no domingo foi"
+   ]
+  ]
+ },
+ "P7080-Q075": {
+  "motivo": "Alternativas (fracoes) e tg alfa transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano, o ponto D pertence ao lado CE do triângulo BCE e o lado BE desse triângulo intersecta o retângulo ABCD no ponto F, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que a área do trapézio BCDF é 38,4 cm<sup>2</sup>, o valor da tg α é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{6}{7}\\)",
+   "C": "\\(\\dfrac{2}{3}\\)",
+   "D": "\\(\\dfrac{7}{8}\\)",
+   "E": "\\(\\dfrac{5}{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7080-Q077": {
+  "motivo": "Alternativas (probabilidades) transcritas",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{31}\\)",
+   "B": "\\(\\dfrac{1}{21}\\)",
+   "C": "\\(\\dfrac{1}{63}\\)",
+   "D": "\\(\\dfrac{1}{119}\\)",
+   "E": "\\(\\dfrac{1}{215}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7080-Q079": {
+  "motivo": "Relacao trigonometrica e equacoes das retas transcritas; figura do triangulo mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o plano coordenado representado pela figura, em que são dadas as medidas dos lados do triângulo ABC, tal que A = (8, 5).\n\n{{img:1}}\n\nSabendo que, para \\(\\cos\\alpha \\neq 0\\), vale a relação \\(\\dfrac{1}{\\cos^{2}\\alpha} = 1 + \\operatorname{tg}^{2}\\alpha\\) e considerando que a inclinação da reta AC é positiva e que o lado AB do triângulo é paralelo ao eixo x, a equação da reta AC é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = x - 3\\)",
+   "B": "\\(y = 2x - 11\\)",
+   "C": "\\(y = \\dfrac{2x - 1}{3}\\)",
+   "D": "\\(y = \\dfrac{x + 2}{2}\\)",
+   "E": "\\(y = \\dfrac{x + 7}{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7080-Q080": {
+  "motivo": "Trechos de codigo (imagens de uma linha) transcritos em texto; bloco de codigo (img 5) mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um código de programação escrito em linguagem natural, uma lista é uma sequência de valores numéricos entre colchetes; por exemplo, [5 –1 3 10] é uma lista contendo 4 valores: 5, –1, 3 e 10.\n\nO comando <code>map [? * m3] varlista</code> recebe uma variável *varlista* que contém uma lista e modifica cada elemento da lista que não é múltiplo de 3 para o múltiplo de 3 mais próximo, guardando o resultado na mesma variável *varlista*. Por exemplo, suponha que *varlista* contenha [5 –1 3 10]; ao executar o comando <code>map [? * m3] varlista</code>, a variável *varlista* passa a conter [6 0 3 9]. O comando <code>map [? + n] varlista</code> recebe uma variável *varlista* e uma variável *n* e soma o valor da variável *n* a cada elemento da lista, guardando o resultado na mesma variável *varlista*. Por exemplo, suponha que *varlista* contenha [5 –1 3 10] e que a variável *n* contenha o valor 9; ao executar o comando <code>map [? + n] varlista</code>, a variável *varlista* passa a conter [14 8 12 19]. O comando <code>x = menor varlista</code> atribui à variável *x* o menor elemento da lista *varlista*. Por exemplo, suponha que *varlista* contenha [5 –1 3 10]; ao executar o comando <code>x = menor varlista</code>, a variável *x* passa a armazenar o valor –1.\n\nConsidere o seguinte código de programação, escrito em linguagem natural:\n\n{{img:5}}\n\nApós a execução desse código, o valor armazenado na variável n é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7086-Q059": {
+  "motivo": "Equacoes quimicas com setas e Cl (ℓ) transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O processo Leblanc, desenvolvido no século 17, foi a primeira rota industrial para a fabricação de barrilha (Na<sub>2</sub>CO<sub>3</sub>), insumo indispensável para a fabricação de vidro, sabão, detergente, papel e para o tratamento de água. A partir de cloreto de sódio (NaCℓ), ácido sulfúrico (H<sub>2</sub>SO<sub>4</sub>), carbono (C) e carbonato de cálcio (CaCO<sub>3</sub>), a síntese da barrilha se consolidava por meio da seguinte sequência de reações representadas nas equações não balanceadas:\n\nNaCℓ (s) + H<sub>2</sub>SO<sub>4</sub> (ℓ) → Na<sub>2</sub>SO<sub>4</sub> (s) + HCℓ (g)\n\nNa<sub>2</sub>SO<sub>4</sub> (s) + CaCO<sub>3</sub> (s) + C (s) → Na<sub>2</sub>CO<sub>3</sub> (s) + CaS (s) + CO<sub>2</sub> (g)\n\nPara a produção de 50 mol de barrilha, a quantidade mínima, em mol, de H<sub>2</sub>SO<sub>4</sub> que reage e a massa, em quilogramas, de CO<sub>2</sub> formada são, respectivamente,"
+   ]
+  ]
+ },
+ "P7086-Q068": {
+  "motivo": "Vetor v0 e campo E transcritos; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma partícula eletrizada com carga elétrica q < 0 é lançada com velocidade \\(\\overrightarrow{v_{0}}\\) na região entre duas placas metálicas, A e B, paralelas entre si. Nessa região, atua um campo elétrico uniforme \\(\\overrightarrow{E}\\), representado por suas linhas de força, como mostra a figura.\n\n{{img:2}}\n\nConsiderando os vetores numerados de 1 a 5, a força elétrica devida à interação entre a partícula e o campo elétrico, na região entre as placas, é indicada pelo vetor de número"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7086-Q077": {
+  "motivo": "Simbolos R, funcao e conjuntos das alternativas transcritos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dada a constante real k, considere a função quadrática \\(f: \\mathbb{R} \\to \\mathbb{R}\\) definida por \\(f(x) = (3 - k) \\cdot x^{2} + (3k - 5) \\cdot x + 11\\).\n\nSabendo que o menor valor assumido por essa função ocorre para x = 1,3, a imagem de f é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\{y \\in \\mathbb{R} \\mid y \\leq 5{,}5\\}\\).",
+   "B": "\\(\\{y \\in \\mathbb{R} \\mid y \\geq -4{,}3\\}\\).",
+   "C": "\\(\\{y \\in \\mathbb{R} \\mid y \\geq -5{,}1\\}\\).",
+   "D": "\\(\\{y \\in \\mathbb{R} \\mid y \\leq 4{,}7\\}\\).",
+   "E": "\\(\\{y \\in \\mathbb{R} \\mid y \\geq -5{,}9\\}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7039-Q007": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "de\\-\\*\\ \\*senvolvimento",
+    "desenvolvimento"
+   ]
+  ]
+ },
+ "P7039-Q008": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "de\\-\\*\\ \\*senvolvimento",
+    "desenvolvimento"
+   ]
+  ]
+ },
+ "P7039-Q009": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "de\\-\\*\\ \\*senvolvimento",
+    "desenvolvimento"
+   ]
+  ]
+ },
+ "P7039-Q010": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "de\\-\\*\\ \\*senvolvimento",
+    "desenvolvimento"
+   ]
+  ]
+ },
+ "P7039-Q067": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "se\\-\\\n\\\nparação",
+    "separação"
+   ],
+   [
+    "justa\\-\\\n\\\npostos",
+    "justapostos"
+   ]
+  ]
+ },
+ "P7039-Q074": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "bebi\\-\\\n\\\nda",
+    "bebida"
+   ],
+   [
+    "au\\-\\\n\\\nmentada",
+    "aumentada"
+   ]
+  ]
+ },
+ "P7039-Q075": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "bebi\\-\\\n\\\nda",
+    "bebida"
+   ],
+   [
+    "au\\-\\\n\\\nmentada",
+    "aumentada"
+   ]
+  ]
+ },
+ "P7048-Q003": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "cida\\-\\\n\\\ndãos",
+    "cidadãos"
+   ],
+   [
+    "resi\\-\\\n\\\ndentes",
+    "residentes"
+   ]
+  ]
+ },
+ "P7048-Q004": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "cida\\-\\\n\\\ndãos",
+    "cidadãos"
+   ],
+   [
+    "resi\\-\\\n\\\ndentes",
+    "residentes"
+   ]
+  ]
+ },
+ "P7048-Q005": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "cida\\-\\\n\\\ndãos",
+    "cidadãos"
+   ],
+   [
+    "resi\\-\\\n\\\ndentes",
+    "residentes"
+   ]
+  ]
+ },
+ "P7048-Q006": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "cida\\-\\\n\\\ndãos",
+    "cidadãos"
+   ],
+   [
+    "resi\\-\\\n\\\ndentes",
+    "residentes"
+   ]
+  ]
+ },
+ "P7053-Q077": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "tangen\\-\\\n\\\nciando",
+    "tangenciando"
+   ],
+   [
+    "manten\\-\\\n\\\ndo\\-se",
+    "mantendo-se"
+   ]
+  ]
+ },
+ "P7062-Q028": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "revo\\-\\*\\ \\*lução",
+    "revolução"
+   ]
+  ]
+ },
+ "P7075-Q007": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: apa-nhasse → apanhasse",
+  "texto_sub": [
+   [
+    "enfure\\-\\\n\\\ncido",
+    "enfurecido"
+   ],
+   [
+    "ameri\\-\\\n\\\ncano",
+    "americano"
+   ],
+   [
+    "apa-nhasse",
+    "apanhasse"
+   ]
+  ]
+ },
+ "P7075-Q008": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: apa-nhasse → apanhasse",
+  "texto_sub": [
+   [
+    "enfure\\-\\\n\\\ncido",
+    "enfurecido"
+   ],
+   [
+    "ameri\\-\\\n\\\ncano",
+    "americano"
+   ],
+   [
+    "apa-nhasse",
+    "apanhasse"
+   ]
+  ]
+ },
+ "P7075-Q009": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: apa-nhasse → apanhasse",
+  "texto_sub": [
+   [
+    "enfure\\-\\\n\\\ncido",
+    "enfurecido"
+   ],
+   [
+    "ameri\\-\\\n\\\ncano",
+    "americano"
+   ],
+   [
+    "apa-nhasse",
+    "apanhasse"
+   ]
+  ]
+ },
+ "P7075-Q010": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: apa-nhasse → apanhasse",
+  "texto_sub": [
+   [
+    "enfure\\-\\\n\\\ncido",
+    "enfurecido"
+   ],
+   [
+    "ameri\\-\\\n\\\ncano",
+    "americano"
+   ],
+   [
+    "apa-nhasse",
+    "apanhasse"
+   ]
+  ]
+ },
+ "P7080-Q001": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: sa-cudisse → sacudisse",
+  "texto_sub": [
+   [
+    "póstu\\-\\*\\ \\*mas",
+    "póstumas"
+   ],
+   [
+    "sa-cudisse",
+    "sacudisse"
+   ]
+  ]
+ },
+ "P7080-Q002": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: sa-cudisse → sacudisse",
+  "texto_sub": [
+   [
+    "póstu\\-\\*\\ \\*mas",
+    "póstumas"
+   ],
+   [
+    "sa-cudisse",
+    "sacudisse"
+   ]
+  ]
+ },
+ "P7080-Q003": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: sa-cudisse → sacudisse",
+  "texto_sub": [
+   [
+    "póstu\\-\\*\\ \\*mas",
+    "póstumas"
+   ],
+   [
+    "sa-cudisse",
+    "sacudisse"
+   ]
+  ]
+ },
+ "P7080-Q004": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: sa-cudisse → sacudisse",
+  "texto_sub": [
+   [
+    "póstu\\-\\*\\ \\*mas",
+    "póstumas"
+   ],
+   [
+    "sa-cudisse",
+    "sacudisse"
+   ]
+  ]
+ },
+ "P7080-Q005": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: sa-cudisse → sacudisse",
+  "texto_sub": [
+   [
+    "póstu\\-\\*\\ \\*mas",
+    "póstumas"
+   ],
+   [
+    "sa-cudisse",
+    "sacudisse"
+   ]
+  ]
+ },
+ "P7080-Q006": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado; hífen de quebra de linha desfeito: sa-cudisse → sacudisse",
+  "texto_sub": [
+   [
+    "póstu\\-\\*\\ \\*mas",
+    "póstumas"
+   ],
+   [
+    "sa-cudisse",
+    "sacudisse"
+   ]
+  ]
+ },
+ "P7080-Q054": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "matéria\\-\\\n\\\n\\-prima",
+    "matéria-prima"
+   ],
+   [
+    "com\\-\\\n\\\nposto",
+    "composto"
+   ],
+   [
+    "repre\\-\\\n\\\nsentado",
+    "representado"
+   ]
+  ]
+ },
+ "P7086-Q007": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "jor\\-\\\n\\\nnais",
+    "jornais"
+   ]
+  ]
+ },
+ "P7086-Q008": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "jor\\-\\\n\\\nnais",
+    "jornais"
+   ]
+  ]
+ },
+ "P7086-Q009": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "jor\\-\\\n\\\nnais",
+    "jornais"
+   ]
+  ]
+ },
+ "P7086-Q010": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "jor\\-\\\n\\\nnais",
+    "jornais"
+   ]
+  ]
+ },
+ "P7086-Q062": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "mes\\-\\\n\\\nma",
+    "mesma"
+   ]
+  ]
+ },
+ "P7086-Q076": {
+  "motivo": "palavra/itálico partido pela quebra de linha (-\\n\\n ou -* *) juntado",
+  "texto_sub": [
+   [
+    "inter\\-\\\n\\\nsecta",
+    "intersecta"
+   ]
+  ]
+ },
+ "P7048-Q056": {
+  "motivo": "hífen de quebra de linha desfeito: leucoín-digo → leucoíndigo",
+  "texto_sub": [
+   [
+    "leucoín-digo",
+    "leucoíndigo"
+   ]
+  ]
+ },
+ "P7048-Q057": {
+  "motivo": "hífen de quebra de linha desfeito: leucoín-digo → leucoíndigo",
+  "texto_sub": [
+   [
+    "leucoín-digo",
+    "leucoíndigo"
+   ]
+  ]
+ },
+ "P7053-Q002": {
+  "motivo": "hífen de quebra de linha desfeito: estu-pefatos → estupefatos, pulu-lante → pululante, pre-existem → preexistem",
+  "texto_sub": [
+   [
+    "estu-pefatos",
+    "estupefatos"
+   ],
+   [
+    "pulu-lante",
+    "pululante"
+   ],
+   [
+    "pre-existem",
+    "preexistem"
+   ]
+  ]
+ },
+ "P7053-Q003": {
+  "motivo": "hífen de quebra de linha desfeito: estu-pefatos → estupefatos, pulu-lante → pululante, pre-existem → preexistem",
+  "texto_sub": [
+   [
+    "estu-pefatos",
+    "estupefatos"
+   ],
+   [
+    "pulu-lante",
+    "pululante"
+   ],
+   [
+    "pre-existem",
+    "preexistem"
+   ]
+  ]
+ },
+ "P7053-Q004": {
+  "motivo": "hífen de quebra de linha desfeito: estu-pefatos → estupefatos, pulu-lante → pululante, pre-existem → preexistem",
+  "texto_sub": [
+   [
+    "estu-pefatos",
+    "estupefatos"
+   ],
+   [
+    "pulu-lante",
+    "pululante"
+   ],
+   [
+    "pre-existem",
+    "preexistem"
+   ]
+  ]
+ },
+ "P7053-Q005": {
+  "motivo": "hífen de quebra de linha desfeito: estu-pefatos → estupefatos, pulu-lante → pululante, pre-existem → preexistem",
+  "texto_sub": [
+   [
+    "estu-pefatos",
+    "estupefatos"
+   ],
+   [
+    "pulu-lante",
+    "pululante"
+   ],
+   [
+    "pre-existem",
+    "preexistem"
+   ]
+  ]
+ },
+ "P7057-Q007": {
+  "motivo": "hífen de quebra de linha desfeito: planetarie-dade → planetariedade",
+  "texto_sub": [
+   [
+    "planetarie-dade",
+    "planetariedade"
+   ]
+  ]
+ },
+ "P7057-Q008": {
+  "motivo": "hífen de quebra de linha desfeito: planetarie-dade → planetariedade",
+  "texto_sub": [
+   [
+    "planetarie-dade",
+    "planetariedade"
+   ]
+  ]
+ },
+ "P7057-Q009": {
+  "motivo": "hífen de quebra de linha desfeito: planetarie-dade → planetariedade",
+  "texto_sub": [
+   [
+    "planetarie-dade",
+    "planetariedade"
+   ]
+  ]
+ },
+ "P7062-Q002": {
+  "motivo": "hífen de quebra de linha desfeito: de-duzem → deduzem",
+  "texto_sub": [
+   [
+    "de-duzem",
+    "deduzem"
+   ]
+  ]
+ },
+ "P7062-Q005": {
+  "motivo": "hífen de quebra de linha desfeito: de-duzem → deduzem",
+  "texto_sub": [
+   [
+    "de-duzem",
+    "deduzem"
+   ]
+  ]
+ },
+ "P7062-Q006": {
+  "motivo": "hífen de quebra de linha desfeito: de-duzem → deduzem",
+  "texto_sub": [
+   [
+    "de-duzem",
+    "deduzem"
+   ]
+  ]
+ },
+ "P7075-Q021": {
+  "motivo": "hífen de quebra de linha desfeito: kosmo-polites → kosmopolites",
+  "texto_sub": [
+   [
+    "kosmo-polites",
+    "kosmopolites"
+   ]
+  ]
  }
 }
