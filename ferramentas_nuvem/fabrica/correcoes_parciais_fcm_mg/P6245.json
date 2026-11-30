@@ -1,0 +1,156 @@
+{
+ "P6245-Q008": {
+  "motivo": "conferido no recorte: \"entender-me\" é hífen de ênclise (não é quebra de linha); nada a mudar"
+ },
+ "P6245-Q028": {
+  "motivo": "imagem era só o quadro do jornal; transcrito como texto (conferido no recorte) e a imagem removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“ENZIMAS EM SACHÊ: Projeto torna leite bom para intolerantes.\n\nA estudante paranaense Maria Vitória Volato, 16, desenvolveu um sachê que torna o leite comum bom para o consumo de intolerantes à lactose. Com o projeto, ela tornou-se a finalista da feira de ciências do Google, com premiação final marcada para setembro, na sede da empresa, na California”.\n\n(*O Tempo*, 02 de agosto de 2016, p. 15.)\n\nA cápsula do sachê desenvolvido pela estudante possui uma enzima ausente nas pessoas com intolerância ao leite e seus derivados. O nome dessa enzima é:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6245-Q027": {
+  "motivo": "anagrama: a grade estava sem os números 1-9 e as dicas ficaram desordenadas; grade recortada da página com os números e dicas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Resolva o Anagrama abaixo:\n\n{{imgx:1}}\n\n1. Doença causada pelo *Tripanosoma cruzi*.\n\n2. Doença transmitida pela fêmea do *Anopheles*. Causa febre.\n\n3. Verme conhecido como lombriga, comum em crianças de lugares onde não há saneamento básico.\n\n4. Forma de resistência das Amebas encontradas nas fezes.\n\n5. Nome comum do molusco hospedeiro do verme causador da “Xistose”.\n\n6. Anemia típica das pessoas com Nematelmintos parasitas intestinais que se alimentam de sangue.\n\n7. Doença virótica associada à microcefalia fetal.\n\n8. Substância usada na prevenção de determinadas doenças, atuando através da produção de anticorpos.\n\n9. Sigla de uma doença virótica que interfere na capacidade imunológica do indivíduo.\n\nCom relação à palavra destacada, podemos afirmar que:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/FCM-MG/2017/P6245/img/X_Q027_grade.png"
+  ]
+ },
+ "P6245-Q024": {
+  "motivo": "enunciado: negrito quebrado em \"NÃO\"; texto movido para antes da figura, como na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**NÃO** é uma característica em comum aos dois microorganismos abaixo representados.\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6245-Q003": {
+  "motivo": "linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "e\\ o\\\n\\\noutono",
+    "e o outono"
+   ]
+  ]
+ },
+ "P6245-Q004": {
+  "motivo": "itálico partido no meio da frase refeito",
+  "texto_sub": [
+   [
+    "proteger\\*\\ \\*de",
+    "proteger de"
+   ],
+   [
+    "sejamos\\*\\ \\*contaminados",
+    "sejamos contaminados"
+   ]
+  ]
+ },
+ "P6245-Q019": {
+  "motivo": "hífen de quebra de linha: \"Recém-Nascido\"",
+  "texto_sub": [
+   [
+    "Recém\\-\\ Nascido",
+    "Recém-Nascido"
+   ]
+  ]
+ },
+ "P6245-Q023": {
+  "motivo": "linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "ocorridas\\ no\\\n\\\ninterir",
+    "ocorridas no interir"
+   ]
+  ]
+ },
+ "P6245-Q025": {
+  "motivo": "linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "um\\ fungo\\\n\\\ndenominado",
+    "um fungo denominado"
+   ]
+  ]
+ },
+ "P6245-Q034": {
+  "motivo": "linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "aquela\\ que\\\n\\\nestá",
+    "aquela que está"
+   ]
+  ]
+ },
+ "P6245-Q032": {
+  "motivo": "título em inglês estava colado: \"Technology and Society\"",
+  "texto_sub": [
+   [
+    "\\*\\*TechnologyandSociety\\*\\*",
+    "**Technology and Society**"
+   ]
+  ]
+ },
+ "P6245-Q040": {
+  "motivo": "espaço faltando: \"Estupro. A palavra\"",
+  "texto_sub": [
+   [
+    "Estupro\\.Apalavra",
+    "Estupro. A palavra"
+   ]
+  ]
+ },
+ "P6245-Q020": {
+  "motivo": "figura conferida; movida para depois do enunciado, como na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O desenho abaixo refere-se a um tipo de mutação cromossômica conhecida como:\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6245-Q022": {
+  "motivo": "figura conferida; movida para depois do enunciado, como na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O esquema abaixo representa:\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6245-Q016": {
+  "motivo": "proposta de redação saiu do texto-base; figura conferida e movida para depois do enunciado, como na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O esquema abaixo representa:\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6245-Q031": {
+  "motivo": "cabeçalho de seção \"CONHECIMENTOS GERAIS\" saiu do texto-base"
+ },
+ "P6245-Q001": {
+  "motivo": "texto 1: linhas partidas no meio das frases juntadas (parágrafos 1º, 3º, 4º e 5º)"
+ },
+ "P6245-Q009": {
+  "motivo": "poema com os versos restaurados"
+ },
+ "P6245-Q012": {
+  "motivo": "poema com os versos restaurados"
+ }
+}
