@@ -458,7 +458,7 @@
   "motivo": "lacuna (linha em branco) entre \"amizades\" e \"”.\" lida na página 5 do PDF; aspas e itálico refeitos",
   "statement_sub": [
    [
-    "(?s)\\A\\*“Na era do\\* Facebook\\*, é fácil se confundir sobre amizades\\*\\n\\n\\*”\\*\\.",
+    "(?s)\\*“Na era do\\* Facebook\\*, é fácil se confundir sobre amizades\\*\\n\\n\\*”\\*\\.",
     "“Na era do *Facebook*, é fácil se confundir sobre amizades ________”."
    ]
   ]
@@ -585,7 +585,7 @@
   "motivo": "recorte mostra só a figura geométrica após o enunciado; os marcadores {{fonte}} (Textos 1-3 da redação) e 'CLASSIFICAÇÃO PERIÓDICA REDAÇÃO' nas alternativas são de outras páginas, não desta questão",
   "statement_sub": [
    [
-    "(\\n\\n\\{\\{fonte:\\d+\\})+",
+    "(\\n\\n\\{\\{fonte:\\d+\\}\\})+",
     ""
    ]
   ],
@@ -594,7 +594,8 @@
     "\\s*\\*\\*ClaSSifiCaçÃO.*$",
     ""
    ]
-  }
+  },
+  "fontes": []
  },
  "P6127-Q031": {
   "motivo": "recorte mostra três lacunas (linhas ______) no texto que a extração deixou em branco",
