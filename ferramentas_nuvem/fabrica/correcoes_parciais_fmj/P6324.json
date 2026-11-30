@@ -311,7 +311,27 @@
    ]
   ]
  },
- "_fora": {
-  "P6324-Q051": "alternativa C (seta horizontal para a direita) não veio como imagem: as 5 alternativas são só desenhos de setas e a C está vazia; o Matheus decide (recorte manual da pág. 17)"
+ "P6324-Q051": {
+  "motivo": "alternativas só em desenho (setas): as 5 foram recortadas à mão da pág. 17 (a C, seta horizontal, não tinha vindo); gabarito A (seta para cima e para a direita) bate com o conteúdo",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6324_img/q051_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6324_img/q051_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6324_img/q051_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6324_img/q051_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_fmj/P6324_img/q051_E.png"
+  ]
  }
 }

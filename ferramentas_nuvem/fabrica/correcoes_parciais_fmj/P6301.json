@@ -51,6 +51,9 @@
  },
  "P6301-Q060": {
   "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ],
   "motivo": "texto-base do brometo de ipratrópio (questões 61 a 64) estava depois das alternativas da questão 60, que não faz parte da faixa: removido daqui e levado para as questões 61–64",
   "atualiza_texto": true
  },
@@ -375,24 +378,26 @@
   "motivo": "texto em inglês posto no começo da questão, com a fonte; a instrução das questões 84 e 85 que estava depois das alternativas foi levada para elas"
  },
  "P6301-Q084": {
-  "statement_sub": [
+  "texto_sub": [
    [
-    "(?s)\\A.*\\Z",
+    "\\A\\s*\\Z",
     "Leia o texto para responder às questões de números **78** a **86**.\n\n*Neuron growth in children ‘leaves no room for memories’*\n\n25 May 2013\n\n*The reason we struggle to recall memories from our early* *childhood is down to high levels of neuron production during* *the first years of life, say Canadian researchers. The formation* *of new brain cells increases the capacity for learning but also* *clears the mind of old memories. This could be behind the* *absence of long-term memory events from early childhood,* *known as infantile amnesia. The findings were presented to the* *Canadian Association of Neuroscience.*\n\n*Neurogenesis, or the formation of new neurons in the* *hippocampus - a region of the brain known to be important for* *learning and remembering, reaches its peak before and after* *birth. It then declines steadily during childhood and adulthood.* *Dr Paul Frankland and Dr Sheena Josselyn, from the Hospital* *for Sick Children in Toronto and the University of Toronto,* *wanted to find out how the process of new neuron generation* *impacted on memory storage. They carried out their research on* *younger and older mice in the lab.*\n\n*Early amnesia*\n\n*In adult mice, they found that increasing neurogenesis after* *memory formation was enough to bring about forgetting. In* *infant mice, they discovered that decreasing neurogenesis after* *memory formation meant that the normal forgetting observed* *at this age did not occur. Their research suggests a direct link* *between a reduction in neuron growth and increased memory* *recall. They found the opposite to be true also - a decreased* *ability to remember when neurogenesis is increased (as happens* *during infancy).*\n\n*The researchers said this provided an explanation for the* *absence of long-term memory events from early childhood,* *known as infantile amnesia. Previous studies have shown that* *although young children can remember events in the short term,* *these memories do not persist.*\n\n*Dr Frankland, senior scientist in neuroscience and mental* *health, at the hospital, said: “Why infantile amnesia exists has* *long* ________ **84** ________ *a mystery. We think our new studies begin to* *explain* ________ **85** ________ *we have no memories from our earliest* *years. Before the ages of four or five, we have a highly dynamic* *hippocampus which can’t stably store information. As new* *neurons are generated, memory may be compromised by that* *process.”*\n\n{{fonte:1}}\n\nPara responder às questões de números **84** e **85**, assinale a alternativa que preenche, correta e respectivamente, as lacunas numeradas no texto."
    ]
   ],
+  "apos_alternativas": "",
   "fontes": [
    "(www.bbc.co.uk. Adaptado.)"
   ],
   "motivo": "enunciado vazio: o texto em inglês com as lacunas numeradas 84 e 85 (conferidas no recorte da página 22) e a instrução da página 23 foram postos como enunciado; alternativas conferidas no recorte"
  },
  "P6301-Q085": {
-  "statement_sub": [
+  "texto_sub": [
    [
-    "(?s)\\A.*\\Z",
+    "\\A\\s*\\Z",
     "Leia o texto para responder às questões de números **78** a **86**.\n\n*Neuron growth in children ‘leaves no room for memories’*\n\n25 May 2013\n\n*The reason we struggle to recall memories from our early* *childhood is down to high levels of neuron production during* *the first years of life, say Canadian researchers. The formation* *of new brain cells increases the capacity for learning but also* *clears the mind of old memories. This could be behind the* *absence of long-term memory events from early childhood,* *known as infantile amnesia. The findings were presented to the* *Canadian Association of Neuroscience.*\n\n*Neurogenesis, or the formation of new neurons in the* *hippocampus - a region of the brain known to be important for* *learning and remembering, reaches its peak before and after* *birth. It then declines steadily during childhood and adulthood.* *Dr Paul Frankland and Dr Sheena Josselyn, from the Hospital* *for Sick Children in Toronto and the University of Toronto,* *wanted to find out how the process of new neuron generation* *impacted on memory storage. They carried out their research on* *younger and older mice in the lab.*\n\n*Early amnesia*\n\n*In adult mice, they found that increasing neurogenesis after* *memory formation was enough to bring about forgetting. In* *infant mice, they discovered that decreasing neurogenesis after* *memory formation meant that the normal forgetting observed* *at this age did not occur. Their research suggests a direct link* *between a reduction in neuron growth and increased memory* *recall. They found the opposite to be true also - a decreased* *ability to remember when neurogenesis is increased (as happens* *during infancy).*\n\n*The researchers said this provided an explanation for the* *absence of long-term memory events from early childhood,* *known as infantile amnesia. Previous studies have shown that* *although young children can remember events in the short term,* *these memories do not persist.*\n\n*Dr Frankland, senior scientist in neuroscience and mental* *health, at the hospital, said: “Why infantile amnesia exists has* *long* ________ **84** ________ *a mystery. We think our new studies begin to* *explain* ________ **85** ________ *we have no memories from our earliest* *years. Before the ages of four or five, we have a highly dynamic* *hippocampus which can’t stably store information. As new* *neurons are generated, memory may be compromised by that* *process.”*\n\n{{fonte:1}}\n\nPara responder às questões de números **84** e **85**, assinale a alternativa que preenche, correta e respectivamente, as lacunas numeradas no texto."
    ]
   ],
+  "apos_alternativas": "",
   "fontes": [
    "(www.bbc.co.uk. Adaptado.)"
   ],
@@ -445,6 +450,10 @@
    [
     "A\\ matriz\\\n\\\né\\ chamada",
     "A matriz\n\n{{img:1}}\n\né chamada"
+   ],
+   [
+    "pois,\\\n\\\nquando",
+    "pois, quando"
    ]
   ],
   "motivo": "a figura (matriz R de rotação, conferida na página 4) estava no começo do enunciado: posta no lugar certo, depois de 'A matriz'",
