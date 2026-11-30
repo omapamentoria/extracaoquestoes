@@ -20,7 +20,7 @@ A figura abaixo mostra essa esteira vista de cima. Ela desliza para a direita co
 {{img:2}}
 
 O garoto liga o carrinho e coloca-o na esteira já em movimento, em frente ao ponto P, e deseja que ele atinja o ponto Q. Para que essa situação ocorra, é necessário que a velocidade do carrinho tenha a direção do vetor:""",
- imgs=[(33,190,185,620,285),(33,270,585,430,230)],
+ imgs=[(33,190,185,620,285),(33,265,585,570,230)],
  alts=["V<sub>1</sub> e sua velocidade deve ser igual à da esteira.","V<sub>2</sub> e sua velocidade deve ser igual à da esteira.","V<sub>2</sub> e sua velocidade deve ser maior que a da esteira.","V<sub>1</sub> e sua velocidade deve ser maior que a da esteira."])
 Q[(54,None)]=dict(tb=[],en="""54. A figura mostra um tubo de ensaio com água, tendo no fundo pedaços de gelo envoltos por palha de aço. A chama de uma vela está posicionada na parte superior do tubo e aquece a água até a fervura.
 

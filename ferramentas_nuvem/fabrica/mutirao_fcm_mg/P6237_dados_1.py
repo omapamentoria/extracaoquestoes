@@ -277,7 +277,7 @@ Q[(20,None)]=dict(tb=[],gab="anulada",en="""20. Esta curva ilustra a variação 
 {{img:1}}
 
 No caso de formação de molécula de **nitrogênio**, a alteração na distância interatômica e na energia de ligação, no gráfico, seriam, respectivamente:""",
- imgs=[(15,175,175,640,365)],
+ imgs=[(15,148,175,672,365)],
  alts=["Maior/menor.","Maior/maior.","Menor/menor.","Menor/maior."])
 Q[(21,None)]=dict(tb=[],gab="C",en="""21. Esta tabela informa a concentração de eletrólitos nos fluidos corporais extra e intracelulares, em mmol/L.
 

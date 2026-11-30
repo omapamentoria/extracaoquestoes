@@ -1,0 +1,134 @@
+{
+ "P6249-Q003": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q006": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q015": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q016": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q021": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q033": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q035": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q045": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q047": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q048": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado"
+ },
+ "P6249-Q042": {
+  "junta_paragrafos": true,
+  "motivo": "linha partida no meio da frase (parágrafo cortado pelo extrator): juntado; expoentes (sobrescritos) tinham sumido do texto: conferido na página 24",
+  "statement_sub": [
+   [
+    "\\(3\\ x\\ 108\\ m/s\\)",
+    "(3 x 10<sup>8</sup> m/s)"
+   ]
+  ],
+  "alternativas": {
+   "A": "3 x 10<sup>19</sup>",
+   "B": "5 x 10<sup>11</sup>",
+   "C": "12 x 10<sup>11</sup>",
+   "D": "16 x 10<sup>19</sup>"
+  }
+ },
+ "P6249-Q004": {
+  "alternativas": {
+   "A": "“... <u>**se**</u> acompanham a moda das mais jovens são ridículas, sem noção.”",
+   "B": "“... <u>**se**</u> deixam os cabelos embranquecer são rotuladas de velhas...”",
+   "C": "“... <u>**se**</u> decidem pintá-los de preto ficam com cara de senhoras...”",
+   "D": "“... <u>**se**</u> dão o direito de mutilar os genitais de suas filhas...”"
+  },
+  "motivo": "o termo destacado (“se”, sublinhado e em negrito no PDF) saiu como fórmula/sumiu nas alternativas: refeito"
+ },
+ "P6249-Q020": {
+  "statement_sub": [
+   [
+    "\\(oC\\)",
+    "(°C)"
+   ]
+  ],
+  "motivo": "conferido no recorte: tabela correta; só “oC” (o sobrescrito) virou “°C”"
+ },
+ "P6249-Q023": {
+  "statement_sub": [
+   [
+    "\\(aq\\)\\*\\*\\ \"\\ \\*\\*Cu",
+    "(aq)** → **Cu"
+   ],
+   [
+    "H<sub>2</sub>O\\(\\*\\*l\\*\\*\\)\\*\\*",
+    "H<sub>2</sub>O(ℓ)**"
+   ]
+  ],
+  "motivo": "seta da equação saiu como aspas; ℓ do líquido estava em negrito solto (conferido no PDF)"
+ },
+ "P6249-Q027": {
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "**MERGULHOS DE ALTA PROFUNDIDADE**\n\nAo contrário do que ocorre no alto das montanhas, onde as pressões são mais baixas, nas profundezas de rios, lagos e oceanos, devido ao peso de grandes volumes de água, as pressões tornam-se elevadas. No caso dos mergulhos de profundidade, a pressão acaba por exercer no corpo humano algumas alterações importantes. Dentre elas, a mais facilmente percebida diz respeito à diminuição do volume interno dos pulmões. Além disso, em ambientes hiperbáricos, o estado físico de alguns gases, como o nitrogênio, por exemplo, se altera de gasoso para líquido, fazendo com que o seu comportamento dentro do organismo também mude. (...)\n\nOutro problema apresentado nos mergulhos em alta profundidade diz respeito à descompressão rápida. Dependendo do tempo de mergulho e da profundidade, parte do nitrogênio presente no sangue do mergulhador passa a ficar em estado líquido. Caso o mergulhador suba rápido demais à superfície, esse nitrogênio muda de forma súbita novamente para o gasoso, formando bolhas (...)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "quadro de texto (imagem) transcrito como texto, conferido palavra por palavra com o PDF; a fonte (URL) continua como fonte"
+ },
+ "P6249-Q028": {
+  "statement_sub": [
+   [
+    "Com\\ relação\\ ao\\ conjunto\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\ncromossômico\\ desses\\ insetos,\\ é\\ \\*\\*INCORRETO\\*\\*\\ afirmar:",
+    "Com relação ao conjunto cromossômico desses insetos, é **INCORRETO** afirmar:\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "a figura dos cariótipos tinha caído no meio da frase: frase refeita e figura logo depois dela"
+ },
+ "P6249-Q031": {
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "**“Tétis entrega as novas armas a seu filho Aquiles e cuida do corpo de Pátroclo”...**\n\n“Mãe, estas armas que Hefesto me enviou, dizem bem com os trabalhos  \ndos imortais; nenhum homem seria capaz de forjá-las.  \nVou para a luta aprontar-me, envergando-as; mas tenho receio  \nde que entrementes as moscas penetrem nas chagas abertas  \npelo cruel bronze no corpo do filho do claro Menécio (Pátroclo)  \ne criem larvas, afeando, dessa arte, o cadáver do amigo -  \nah, sem mais vida nenhuma - e estragando-lhe a bela aparência”.\n\n**ILÍADA** - Homero, Canto XIX, v. 21-7."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "quadro de texto (imagem) transcrito como texto, conferido com o PDF e com a imagem"
+ },
+ "P6249-Q043": {
+  "motivo": "conferido no recorte: figura (imagem 1) e as quatro setas (imagens 2 a 5, na ordem A–D) corretas; nada a mudar"
+ },
+ "P6249-Q044": {
+  "statement_sub": [
+   [
+    "Aágua",
+    "A água"
+   ]
+  ],
+  "motivo": "“Aágua” era “A água” (letra capitular colada); questão anulada no oficial, texto completo"
+ }
+}

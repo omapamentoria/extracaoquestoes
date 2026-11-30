@@ -55,12 +55,15 @@ Q[(69,I)]=dict(tb=["T11"],en="69. In the sentence “However, they have not hear
  alts=["condition","contrast","solution","addition"])
 Q[(70,I)]=dict(tb=[],en="""70. Match the following verbs to their definitions and then choose the alternative that shows the correct order:
 
-| | |
-|---|---|
-| (1) Put away | (a) to remove something, especially a piece of clothing |
-| (2) Get along | (b) to like and be friendly to another person |
-| (3) Take off | (c) to put something in the place where it was before it was moved |
-| (4) Make up | (d) to invent a story |""",
+(1) Put away  
+(2) Get along  
+(3) Take off  
+(4) Make up
+
+(a) to remove something, especially a piece of clothing  
+(b) to like and be friendly to another person  
+(c) to put something in the place where it was before it was moved  
+(d) to invent a story""",
  alts=["1 - a; 2 - c; 3 - d; 4 - b","1 - b; 2 - c; 3 - a; 4 - d","1 - c; 2 - b; 3 - a; 4 - d","1 - d; 2 - a; 3 - b; 4 - c"])
 # ---------------- Espanhol
 TB["T12"]=dict(paginas=[42],texto="""**INSTRUCCIÓN: Lea los textos atentamente y a continuación seleccione la alternativa adecuada para cada una de las cuestiones que siguen**
