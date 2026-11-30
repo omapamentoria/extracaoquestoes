@@ -4,9 +4,9 @@ import json,glob,re,sys,os,copy;sys.path.insert(0,os.path.dirname(os.path.abspat
 import sc
 R=sc.R; CF=R+'/ferramentas_nuvem/fabrica/correcoes/sao_camilo.json'
 C=json.load(open(CF)); LOG=[]
-alvos=[json.load(open(f))['origem'] for f in sorted(glob.glob(R+'/_banco/pendentes/sao_camilo/*.json')) if any('hífen' in m['texto'] for m in json.load(open(f))['motivos'])]
+alvos=[json.load(open(f))['origem'] for f in sorted(glob.glob(R+'/_banco/pendentes/sao_camilo_base/*.json')) if any('hífen' in m['texto'] for m in json.load(open(f))['motivos'])]
 for o in alvos:
-    pid=o.split('-Q')[0]; p=json.load(open(f'{R}/_banco/pendentes/sao_camilo/{o}.json')); raw=sc.cru(pid)
+    pid=o.split('-Q')[0]; p=json.load(open(f'{R}/_banco/pendentes/sao_camilo_base/{o}.json')); raw=sc.cru(pid)
     textos=[p['statement'],p.get('apos_alternativas','')]+[a['texto'] for a in p['alternativas']]
     subs=[]; vistos=set()
     for t in textos:

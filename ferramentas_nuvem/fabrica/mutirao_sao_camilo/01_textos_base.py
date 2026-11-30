@@ -68,7 +68,7 @@ for o,r in W.items():
     if r['apos_alternativas'].strip() and re.match(r'\*\*(T 1|TexTo 1|T\s*1)',r['apos_alternativas'].strip()) or (r['apos_alternativas'].strip().startswith('**TexTo 1**')):
         r.setdefault('_rm',set()).update(int(x) for x in re.findall(r'\{\{img:(\d+)\}\}',r['apos_alternativas'])); r['apos_alternativas']=''; mot(o,'o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado')
 # ---------------------------------------------------------------- grava
-C=json.load(open(CF)) if os.path.exists(CF) else {}
+C={}   # todas as correções do São Camilo vêm destes scripts (01 a 04, rodar nessa ordem): recomeça do zero
 for o in list(C):
     if isinstance(C[o],dict) and C[o].get('_script')=='01_textos_base': del C[o]
 for o,motivos in MOT.items():
