@@ -24,7 +24,7 @@ OUTD=f"{R}/_banco/fabrica/{LOTE}"; PEND=f"{R}/_banco/pendentes/{LOTE}"; TMP=f"{R
 for d in (OUTD,PEND,TMP+"/logs"): os.makedirs(d,exist_ok=True)
 CORRF=f"{FA}/correcoes/{LOTE}.json"
 if not os.path.exists(CORRF): os.makedirs(os.path.dirname(CORRF),exist_ok=True); json.dump({},open(CORRF,"w"))
-CORR=_corr.carrega(CORRF)
+CORR=_corr.carrega(CORRF); DECISAO=json.load(open(CORRF)).get("_gabarito_decisao",{})
 TEMPO={}; REL={"lote":LOTE,"provas":{}}
 def etapa(nome):
     def dec(f):
@@ -106,7 +106,7 @@ def gabarito():
             for x in qs:
                 k=(x["numero"],x.get("idioma")) if (x["numero"],x.get("idioma")) in gg else (x["numero"],None)
                 o=gg.get(k); b="anulada" if x.get("anulada") else x.get("gabarito")
-                if o is None or o!=b: dif.append((x["id"],o,b))
+                if (o is None or o!=b) and not (DECISAO.get(x["id"]) is not None and DECISAO.get(x["id"])==b): dif.append((x["id"],o,b))   # DECISAO: gabarito escolhido pelo Matheus entre respostas oficiais (correcoes/<lote>.json, "_gabarito_decisao")
             if melhor is None or len(dif)<len(melhor[1]): melhor=(nome,dif,len(gg),sorted({k[0] for k in gg}))
             if not dif: break
         if not melhor: P[pid].update(estado="vermelha",motivo="gabarito oficial não lido"); continue

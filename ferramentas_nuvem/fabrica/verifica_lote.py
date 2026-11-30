@@ -8,9 +8,9 @@ from catalogo import CAT
 import gab_enem,gab_generico,gab_unicamp
 DEST,TMP=sys.argv[1:3]; ok=True
 Q=[q for f in glob.glob(DEST+"/final/partes/*.json") for q in json.load(open(f))]
-FORA=set()
+FORA=set(); DECISAO={}
 for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/ferramentas_nuvem/fabrica/correcoes/*.json"):
-    FORA|=set(json.load(open(cf)).get("_fora",{}))
+    _j=json.load(open(cf)); FORA|=set(_j.get("_fora",{})); DECISAO.update(_j.get("_gabarito_decisao",{}))
 def oficial(pid,nums):
     c=CAT[pid]; g=R+"/"+CAT[(c["gabarito_ids"] or "P9572").split()[0]]["caminho"]; melhor={}
     for le in ((lambda p,c_:gab_unicamp.le_pid(pid,p),) if pid in gab_unicamp.VERSAO else ())+(gab_enem.le,gab_generico.le):
@@ -28,7 +28,7 @@ for pid in sys.argv[3:]:
     g=oficial(pid,[chave(r) for r in todas.values()])
     def ofi(o): r=todas.get(o); return None if r is None else g.get(chave(r),g.get((r["numero"],None)))
     falta=sorted(esperado-pub); sobra=sorted(pub-esperado); rep=[o for o,n in cont.items() if n>1]
-    gab=[(q["id"],q["gabarito"],ofi(q["origem_texto"])) for q in qs if q["gabarito"]!=ofi(q["origem_texto"])]
+    gab=[(q["id"],q["gabarito"],ofi(q["origem_texto"])) for q in qs if q["gabarito"]!=ofi(q["origem_texto"]) and not (DECISAO.get(q["origem_texto"]) is not None and DECISAO.get(q["origem_texto"])==q["gabarito"])]
     sem5=[q["id"] for q in qs if [a["letra"] for a in q["alternativas"]] not in (list("ABCDE"),list("ABCD"))]
     vaz=[q["id"] for q in qs if (not q["statement"].strip() and not q.get("imagens")) or any(not a["texto"].strip() for a in q["alternativas"])]
     sub=[q["id"] for q in qs if not q.get("subassunto_codigo")]

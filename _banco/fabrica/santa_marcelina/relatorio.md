@@ -1,6 +1,6 @@
 # Fábrica v2 — lote santa_marcelina
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:03 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:31 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:03 (sem IA)
 | P6168 | FASM_2014_V2.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
 | P6170 | FASM_2015.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
 | P6173 | FASM_2015_V2_P2.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
-| P6176 | Prova II 2016.pdf | verde | 60 | 59 | 1 | 60 | 0 (0) | 0 | não |
+| P6176 | Prova II 2016.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
 | P6179 | FASM_2016_V2_P2-OBJ.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
 | P6183 | Prova II 2017.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
 | P6187 | Prova II 2018.pdf | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
@@ -28,28 +28,27 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:03 (sem IA)
 | P6231 | prova II - objetiva | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
 | P6234 | fasm 2027 - prova objetiva | verde | 40 | 40 | 0 | 40 | 0 (0) | 0 | sim |
 
-**Total:** 1359 prontas sem IA, 1 pendentes, 1360 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
+**Total:** 1360 prontas sem IA, 0 pendentes, 1360 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
-- fora de propósito: 1
 
 Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/santa_marcelina/`. Mutirão: `ferramentas_nuvem/fabrica/mutirao.py santa_marcelina`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 1359; confiança baixa (para confirmar): 0
+- classificadas: 1360; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.2 s
 - extrai: 0.0 s
-- gabarito: 3.2 s
-- casa: 9.3 s
-- separa: 0.2 s
-- classifica: 49.8 s
-- publica: 27.5 s
-- verifica: 7.2 s
+- gabarito: 3.1 s
+- casa: 9.2 s
+- separa: 0.1 s
+- classifica: 41.6 s
+- publica: 25.1 s
+- verifica: 5.5 s
 
 ## Verificação
 
@@ -61,7 +60,7 @@ OK P6165 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam []
 OK P6168 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P6170 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P6173 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-OK P6176 publicadas 59/59 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P6176 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P6179 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P6183 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P6187 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []

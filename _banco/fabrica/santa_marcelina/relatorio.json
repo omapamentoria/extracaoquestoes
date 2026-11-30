@@ -584,21 +584,11 @@
     "leitor": "gab_generico",
     "chaves": 60,
     "conferidas": 60,
-    "divergencias": [
-     [
-      "P6176-Q026",
-      "B",
-      null
-     ]
-    ]
+    "divergencias": []
    },
    "nao_extraidas": [],
-   "sem_letra": [
-    "P6176-Q026"
-   ],
-   "sem_letra_oficial": {
-    "P6176-Q026": "B"
-   },
+   "sem_letra": [],
+   "sem_letra_oficial": {},
    "prontas": [
     "P6176-Q001",
     "P6176-Q002",
@@ -625,6 +615,7 @@
     "P6176-Q023",
     "P6176-Q024",
     "P6176-Q025",
+    "P6176-Q026",
     "P6176-Q027",
     "P6176-Q028",
     "P6176-Q029",
@@ -664,13 +655,7 @@
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P6176-Q026": [
-     "fora de propósito",
-     "gabarito",
-     "gabarito"
-    ]
-   }
+   "pendentes": {}
   },
   "P6179": {
    "estado": "verde",
@@ -5426,6 +5411,14 @@
    "confianca": 0.92,
    "sim1": 0.15,
    "vizinho": 200045,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6176-Q026": {
+   "subassunto": "A061-04",
+   "confianca": 0.24,
+   "sim1": 0.11,
+   "vizinho": 120308,
    "baixa": false,
    "conferida": true
   },
@@ -12742,30 +12735,28 @@
    "conferida": true
   }
  },
- "classif_corrigidas": 616,
- "publica": "P6176 fora da prova completa (ver motivo em _fora): ['P6176-Q026']\nreextraídas: []\nver à mão: []\n{'título de área retirado': 0, 'novas': 1359, 'fora da prova completa (incertas)': 1, 'pendentes (não publicadas)': 1} ids novos [330000] … [331358]\n",
- "grava_classif": "classificadas 1359 de 1359 | sem: [] | área diferente da prova: []",
- "verifica": "OK P6160 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6162 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6164 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6165 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6168 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6170 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6173 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6176 publicadas 59/59 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6179 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6183 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6187 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6191 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6195 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6196 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6200 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6203 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6208 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6213 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6218 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6222 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6226 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6231 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6234 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
+ "classif_corrigidas": 617,
+ "publica": "reextraídas: []\nver à mão: []\n{'título de área retirado': 0, 'novas': 1360} ids novos [330000] … [331359]\n",
+ "grava_classif": "classificadas 1360 de 1360 | sem: [] | área diferente da prova: []",
+ "verifica": "OK P6160 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6162 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6164 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6165 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6168 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6170 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6173 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6176 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6179 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6183 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6187 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6191 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6195 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6196 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6200 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6203 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6208 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6213 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6218 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6222 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6226 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6231 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6234 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
  "verifica_ok": true,
  "tempo_s": {
   "baixa": 0.2,
   "extrai": 0.0,
-  "gabarito": 3.2,
-  "casa": 9.3,
-  "separa": 0.2,
-  "classifica": 49.8,
-  "publica": 27.5,
-  "verifica": 7.2
+  "gabarito": 3.1,
+  "casa": 9.2,
+  "separa": 0.1,
+  "classifica": 41.6,
+  "publica": 25.1,
+  "verifica": 5.5
  },
  "totais": {
-  "prontas": 1359,
-  "pendentes": 1,
+  "prontas": 1360,
+  "pendentes": 0,
   "novas": 1360,
   "casadas": 0,
   "do_banco_antigo": 0,
   "gab_corrigido": 0
  },
- "pendentes_por_tipo": {
-  "fora de propósito": 1
- }
+ "pendentes_por_tipo": {}
 }
