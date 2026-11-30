@@ -39,10 +39,12 @@ def _estado(lote,o):
     return d,c,e
 CL={"se","me","te","lhe","lhes","nos","vos","o","a","os","as","lo","la","los","las","no","na","nas"}
 def limpa_base(t):
-    """hífen de quebra de linha que ficou no texto-base solto: 'ampla\xad mente' -> 'amplamente'; ênclise mantém o hífen ('agadanha\xadse' -> 'agadanha-se')"""
+    """hífen suave (U+00AD) do PDF: COM espaço depois é quebra de linha ('osmó\xad tica' -> 'osmótica'; ênclise mantém o hífen: 'pode\xad se' -> 'pode-se');
+    SEM espaço é hífen de verdade da palavra ('potenciais\xadpadrão' -> 'potenciais-padrão'). Hífen+quebra de parágrafo: 'pou-\n\ncos' -> 'poucos'"""
     def j(m):
         a,b=m.group(1),m.group(2); return a+"-"+b if b.lower() in CL else a+b
-    t=re.sub(r"([A-Za-zÀ-ÿ]+)\xad\s*([A-Za-zÀ-ÿ]+)",j,t)
+    t=re.sub(r"([A-Za-zÀ-ÿ]+)\xad\s+([A-Za-zÀ-ÿ]+)",j,t)
+    t=re.sub(r"([A-Za-zÀ-ÿ]+)\xad([A-Za-zÀ-ÿ]+)",lambda m:m.group(1)+"-"+m.group(2),t)
     t=re.sub(r"([a-zà-ÿ]{2,})-\n+([a-zà-ÿ]+)",j,t)
     return t.replace("\xad","")
 def move_base(lote,o,alvos=None,cab=None,manual_E=None):
@@ -77,3 +79,23 @@ def move_base(lote,o,alvos=None,cab=None,manual_E=None):
     _grava(lote,c); return fx,alvos,cab
 def descarta_apos(lote,o,motivo):
     d,c,e=_estado(lote,o); e["apos_alternativas"]=""; e["motivo"]=(e.get("motivo","")+"; " if e.get("motivo") else "")+motivo; c[o]=e; _grava(lote,c)
+
+def full(lote,o,statement,alts=None,remove=None,motivo="",extra=None,keep_alts=False):
+    """refaz a questão lida no recorte: enunciado inteiro (KaTeX entre \\( \\)), alternativas e imagens a tirar (lista de N de {{img:N}})"""
+    c=_carrega(lote); e=c.get(o,{})
+    e["statement_sub"]=[[r"(?s)\A.*\Z",statement]]
+    if alts: e["alternativas"]=dict(zip("ABCDE",alts))
+    if remove: e["remove_imagens"]=remove
+    if extra: e["imagens_extra"]=extra
+    e["motivo"]=motivo or "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+    c[o]=e; _grava(lote,c)
+
+def ed(lote,o,pares=(),remove=None,alts=None,motivo="",extra=None):
+    """trocas de texto literais (cada 'antigo' uma vez só) + alternativas novas (lista de 5, None = não mexe) + imagens a tirar"""
+    c=_carrega(lote); e=c.get(o,{}); _grava(lote,c)
+    if pares: subs(lote,o,list(pares),motivo or "fórmula/símbolo lido no recorte"); c=_carrega(lote); e=c.get(o,{})
+    if alts: e["alternativas"]={**e.get("alternativas",{}),**{L:t for L,t in zip("ABCDE",alts) if t is not None}}
+    if remove: e["remove_imagens"]=remove
+    if extra: e["imagens_extra"]=extra
+    e["motivo"]=(e.get("motivo","") if pares else "")+("" if pares and e.get("motivo") else motivo or "fórmulas lidas no recorte da página e transcritas em KaTeX")
+    c[o]=e; _grava(lote,c)

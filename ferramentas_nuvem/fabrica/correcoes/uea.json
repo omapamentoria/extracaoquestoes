@@ -1492,5 +1492,1186 @@
  },
  "P7893-Q043": {
   "motivo": "gabarito oficial \"N\" (questão nula, anulada): o enunciado diz que o gráfico passa por (–1, 0), mas a curva passa por (0, –1); texto e figura conferidos no recorte"
+ },
+ "P7863-Q016": {
+  "motivo": "tabela nutricional: a figura trazia só o cabeçalho e a 1ª linha, o resto estava solto no texto; transcrita inteira do recorte da página (Valor energético 48 kcal; Carboidratos 12 g; Açúcares 12 g; Sódio 92 mg; Potássio 24 mg; Cloreto 84 mg)",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}.*?84 mg",
+    "**Informação nutricional – Quantidade por porção (200 mL)**\n\n| Componente | Quantidade |\n|---|---|\n| Valor energético | 48 kcal |\n| Carboidratos | 12 g |\n| Açúcares | 12 g |\n| Sódio | 92 mg |\n| Potássio | 24 mg |\n| Cloreto | 84 mg |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7858-Q001": {
+  "motivo": "tabela de 8 linhas: a figura trazia só o cabeçalho e a 1ª linha (Jararaca / Bothrops jararaca), as outras estavam soltas no texto; transcrita inteira do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}.*?palpebrosus\\*",
+    "| Nomes populares | Nomes científicos |\n|---|---|\n| Jararaca | *Bothrops jararaca* |\n| Jararaca | *Bothrops fonsecai* |\n| Jararaca | *Bothrops insularis* |\n| Jabuti | *Chelonoidis carbonaria* |\n| Jabuti | *Chelonoidis denticulata* |\n| Jacaré | *Caiman latirostris* |\n| Jacaré | *Caiman yacare* |\n| Jacaré | *Paleosuchus palpebrosus* |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7876-Q014": {
+  "motivo": "tabela (imagem com texto) transcrita do PDF: 5 substâncias, massa molar e calor de combustão",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Substância | Massa molar | Calor de combustão |\n|---|---|---|\n| CH<sub>4</sub> | 16 g/mol | –890 kJ/mol |\n| C<sub>2</sub>H<sub>2</sub> | 26 g/mol | –1300 kJ/mol |\n| C<sub>2</sub>H<sub>6</sub> | 30 g/mol | –1560 kJ/mol |\n| C<sub>3</sub>H<sub>8</sub> | 44 g/mol | –2220 kJ/mol |\n| C<sub>4</sub>H<sub>10</sub> | 58 g/mol | –2878 kJ/mol |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7892-Q076": {
+  "motivo": "quadro (imagem com texto) transcrito do recorte: metal, aplicação, quantidade do metal no equipamento e valor econômico relativo",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Metal | Aplicação | Quantidade do metal no equipamento eletrônico | Valor econômico relativo |\n|---|---|---|---|\n| Alumínio | dissipação de calor | alta | baixo |\n| Chumbo | soldas | baixa | baixo |\n| Ouro | contato elétrico | baixa | alto |\n| Ferro | estrutura | alta | baixo |\n| Cobre | circuitos eletrônicos | média | alto |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7905-Q023": {
+  "motivo": "gráfico de barras (vetor) vinha em pedaços (2 recortes minúsculos): recortado inteiro da página 9, com a legenda; confere com o recorte (38,2/57,7/4,0; 34,7/60,4/4,8; 29,6/64,5/5,9; 24,1/68,5/7,4; 19,8/69,3/10,9)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*\\{\\{img:2\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7905/img/Q023_grafico.png"
+  ]
+ },
+ "P7852-Q022": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7852-Q028": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7852-Q034": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7853-Q001": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7853-Q003": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7853-Q010": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q026": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q030": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q036": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q041": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q046": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q063": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q070": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q076": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7857-Q084": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q014": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q039": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q042": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q043": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q047": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q057": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q068": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7862-Q069": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7863-Q009": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7863-Q019": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7863-Q020": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7866-Q001": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7866-Q013": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7866-Q037": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7866-Q041": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7868-Q003": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7868-Q005": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7868-Q012": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q001": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q019": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q021": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q033": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q037": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q040": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q043": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q045": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q061": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7871-Q069": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7873-Q001": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7873-Q010": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7873-Q023": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7876-Q001": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7876-Q007": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7876-Q012": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7876-Q015": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7878-Q014": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7878-Q038": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7878-Q042": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7878-Q074": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7880-Q002": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7880-Q007": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7883-Q001": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7883-Q004": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7883-Q009": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7883-Q019": {
+  "motivo": "figura conferida no recorte da página: inteira, no lugar certo e legível (o texto dentro dela é parte da figura)"
+ },
+ "P7883-Q024": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q017": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q022": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q029": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q041": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q046": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q062": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q069": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q070": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7884-Q084": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7889-Q002": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q018": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q043": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q056": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q057": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q058": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q059": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7892-Q063": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7895-Q037": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7898-Q031": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7904-Q014": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7904-Q017": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7904-Q019": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7904-Q049": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7904-Q056": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7905-Q013": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7905-Q045": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7905-Q057": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7906-Q012": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7906-Q018": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7906-Q026": {
+  "motivo": "figura conferida: imagem inteira no lugar certo; o texto solto junto dela é o crédito/título da figura"
+ },
+ "P7852-Q049": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um projeto de preservação ambiental está sendo analisado pela Secretaria de Meio Ambiente e, para ser implantado, deve ser aprovado pelos setores técnico e financeiro dessa secretaria. Ecologistas estimam em \\(\\dfrac{3}{4}\\) a probabilidade de o projeto ser aprovado pelo setor técnico. Caso isso aconteça, a probabilidade de ser aprovado pelo setor financeiro é \\(\\dfrac{5}{6}\\). Nessas condições, a probabilidade de que o projeto seja implantado é de"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{8}\\)",
+   "B": "\\(\\dfrac{1}{12}\\)",
+   "C": "\\(\\dfrac{7}{12}\\)",
+   "D": "\\(\\dfrac{1}{5}\\)",
+   "E": "\\(\\dfrac{4}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+ },
+ "P7852-Q050": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um programa de reabilitação pós-cirurgia, um paciente fez caminhadas diárias durante 10 dias seguidos. Sabe-se que a cada dia ele caminhava 160 metros a mais que no dia imediatamente anterior, e que no primeiro dia ele percorreu \\(\\dfrac{1}{7}\\) da distância percorrida no décimo dia. Desse modo, no sétimo dia esse paciente percorreu"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+ },
+ "P7852-Q051": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dadas as matrizes \\(A=\\begin{pmatrix} n & -n \\\\ 1 & n \\end{pmatrix}\\) e \\(B=\\begin{pmatrix} 3n & 2 \\\\ 1 & 1 \\end{pmatrix}\\), a equação obtida pelo det(A + B) = 0 tem, como soma de suas raízes,"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{2}\\)",
+   "B": "\\(-\\dfrac{2}{3}\\)",
+   "C": "\\(\\dfrac{3}{4}\\)",
+   "D": "\\(-\\dfrac{3}{2}\\)",
+   "E": "\\(-\\dfrac{5}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+ },
+ "P7852-Q056": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela mostra as extensões aproximadas, em quilômetros, de alguns rios brasileiros.\n\n| Rios | Extensão (em km) |\n|---|---|\n| Araguaia | 2600 |\n| Iguaçu | 1300 |\n| São Francisco | 3200 |\n| Tapajós | 1800 |\n| Tocantins | 2700 |\n| Xingu | 1900 |\n\nA razão entre a média aritmética e a mediana das extensões dadas é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{9}{10}\\)",
+   "C": "\\(\\dfrac{2}{3}\\)",
+   "D": "\\(\\dfrac{4}{5}\\)",
+   "E": "1"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+ },
+ "P7852-Q058": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabe-se que a, b e c representam as raízes da equação x<sup>3</sup> – 4x<sup>2</sup> + x + 6 = 0. Sendo a = 3, o valor da operação \\(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "6",
+   "B": "\\(\\dfrac{1}{5}\\)",
+   "C": "\\(-\\dfrac{1}{5}\\)",
+   "D": "5",
+   "E": "\\(-\\dfrac{1}{6}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+ },
+ "P7852-Q060": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, a reta r intercepta o plano α em P e forma com ele um ângulo de 30º.\n\n{{img:1}}\n\nSe \\(\\overline{AP}\\) = 30 cm, então a menor distância de A ao plano α é"
+   ]
+  ],
+  "alternativas": {
+   "A": "15 cm",
+   "B": "30 cm",
+   "C": "\\(15\\sqrt{3}\\) cm",
+   "D": "\\(15\\sqrt{2}\\) cm",
+   "E": "\\(30\\sqrt{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "fórmulas/símbolos lidos no recorte da página e transcritos em KaTeX"
+ },
+ "P7852-Q066": {
+  "alternativas": {
+   "A": "\\(\\dfrac{P_A}{T_A}=\\dfrac{P_C}{T_C}\\)",
+   "B": "\\(P_C\\cdot V_C=P_A\\cdot V_A\\)",
+   "C": "\\(P_B\\cdot V_B=P_C\\cdot V_C\\)",
+   "D": "\\(\\dfrac{V_B}{T_B}=\\dfrac{V_C}{T_C}\\)",
+   "E": "\\(\\dfrac{V_A}{T_A}=\\dfrac{V_C}{T_C}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (relações entre P, V e T) eram imagens pequenas; transcritas do recorte; o diagrama (figura 1) fica como imagem"
+ },
+ "P7852-Q070": {
+  "motivo": "razão F2/F1 estava como imagem pequena e uma seta solta: lida no recorte e escrita em KaTeX; as duas figuras das esferas ficam",
+  "statement_sub": [
+   [
+    "\\{\\{img:3\\}\\}\\\n\\\nNessas\\ condições,\\ a\\ razão\\ →\\ é\\ igual\\ a",
+    "Nessas condições, a razão \\(\\dfrac{F_2}{F_1}\\) é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P7852-Q076": {
+  "motivo": "conferido no recorte: as 5 alternativas são fórmulas estruturais desenhadas (ficam como imagem); no texto-base a seta da equação tinha se perdido (→ posta, no texto-base)"
+ },
+ "P7857-Q051": {
+  "motivo": "fração −3/2 estava como imagem pequena no começo do texto: lida no recorte, posta no lugar",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nSabe\\-se",
+    "Sabe-se"
+   ],
+   [
+    "\\(x’\\ ·\\ x”\\)\\ =\\ \\.\\ O\\ valor",
+    "(x’ · x”) = \\(-\\dfrac{3}{2}\\). O valor"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7857-Q052": {
+  "motivo": "fração 1/2 estava como imagem pequena: lida no recorte, posta no lugar; a figura do triângulo fica",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\\n\\\nSe\\ senα\\ =\\ e\\ OA",
+    "Se sen α = \\(\\dfrac{1}{2}\\) e OA"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7857-Q057": {
+  "motivo": "fração 1/5 estava como imagem pequena no começo do texto: lida no recorte, posta no lugar; a figura do bloco fica",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\\n\\\nUm\\ bloco",
+    "Um bloco"
+   ],
+   [
+    "corresponde\\ a\\ do\\ volume",
+    "corresponde a \\(\\dfrac{1}{5}\\) do volume"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7857-Q061": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura representa a órbita elíptica de determinado planeta em torno de sua estrela. O período de translação desse planeta é T e o intervalo de tempo necessário para que ele percorra o arco AB é \\(\\dfrac{T}{5}\\).\n\n{{img:1}}\n\nConsiderando que as áreas A<sub>1</sub> e A<sub>2</sub> sejam iguais, o intervalo de tempo necessário para que o planeta percorra o arco CA é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2\\cdot T}{3}\\)",
+   "B": "\\(\\dfrac{3\\cdot T}{4}\\)",
+   "C": "\\(\\dfrac{T}{5}\\)",
+   "D": "\\(\\dfrac{3\\cdot T}{5}\\)",
+   "E": "\\(\\dfrac{2\\cdot T}{5}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "enunciado cortado (faltava o final da frase \"percorra o arco AB é T/5\") e alternativas em imagens pequenas: lidos no recorte"
+ },
+ "P7857-Q068": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um barco está atracado em uma das margens de um rio e de dentro dele um garoto bate com uma haste na água, produzindo ondas planas que se propagam na superfície do rio. O leito desse rio apresenta duas regiões com profundidades diferentes, h<sub>1</sub> e h<sub>2</sub>, e, quando uma onda refrata de uma região para outra, seu comprimento de onda se altera de λ<sub>1</sub> para λ<sub>2</sub>.\n\n{{img:1}}\n\nConsiderando que a velocidade de propagação de uma onda na superfície de um líquido de profundidade h pode ser calculada com a expressão \\(v=\\sqrt{g\\cdot h}\\), onde g é a aceleração da gravidade local, a razão \\(\\dfrac{\\lambda_1}{\\lambda_2}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{h_2}{h_1}\\)",
+   "B": "\\(\\sqrt{\\dfrac{h_1}{h_2}}\\)",
+   "C": "\\(\\dfrac{\\sqrt{h_1\\cdot h_2}}{h_1}\\)",
+   "D": "\\(\\dfrac{h_1}{h_2}\\)",
+   "E": "\\(\\sqrt{\\dfrac{h_2}{h_1}}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "motivo": "linhas do enunciado fora de ordem e fórmulas em imagens pequenas: texto refeito lendo o recorte; a figura do rio fica"
+ },
+ "P7857-Q071": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico mostra como varia a intensidade da força eletrostática (F) entre duas partículas eletrizadas em função da distância (d) entre elas.\n\n{{img:1}}\n\nBaseando-se nas informações do gráfico, pode-se afirmar que a razão \\(\\dfrac{F_2}{F_1}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{9}{4}\\)",
+   "B": "\\(\\dfrac{3}{2}\\)",
+   "C": "36",
+   "D": "6",
+   "E": "18"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "trecho final do enunciado e alternativas eram imagens pequenas (as alternativas C e D vinham vazias): lidos no recorte; o gráfico fica"
+ },
+ "P7858-Q022": {
+  "motivo": "equações de redução: as setas (⟶) e a fração 1/2 do O2 (imagem pequena) se perderam; refeitas lendo o recorte",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)Zn<sup>2\\+</sup>.*?Eº = \\+0,40 V",
+    "Zn<sup>2+</sup> + 2e<sup>–</sup> ⟶ Znº  Eº = –0,76 V\n\nFe<sup>2+</sup> + 2e<sup>–</sup> ⟶ Feº  Eº = –0,44 V\n\nH<sub>2</sub>O + \\(\\dfrac{1}{2}\\)O<sub>2</sub> + 2e<sup>–</sup> ⟶ 2OH<sup>–</sup>  Eº = +0,40 V"
+   ]
+  ]
+ },
+ "P7862-Q052": {
+  "alternativas": {
+   "A": "\\(6\\pi\\) cm<sup>2</sup>",
+   "B": "\\(\\dfrac{9}{4}\\pi\\) cm<sup>2</sup>",
+   "C": "\\(9\\pi\\) cm<sup>2</sup>",
+   "D": "\\(\\dfrac{9}{2}\\pi\\) cm<sup>2</sup>",
+   "E": "\\(\\dfrac{3}{2}\\pi\\) cm<sup>2</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (áreas com π e frações) eram imagens pequenas: lidas no recorte; a figura fica"
+ },
+ "P7862-Q054": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na frente de um estabelecimento comercial estão posicionados um jardim ABE, com a forma de um triângulo retângulo, e uma região retangular BCDE, reservada para estacionamento, conforme mostra a figura, com dimensões em metros.\n\n{{img:1}}\n\nSabendo-se que \\(\\dfrac{BC}{AB}=\\dfrac{4}{3}\\), a área da região retangular BCDE é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(32\\sqrt{3}\\) m<sup>2</sup>",
+   "B": "\\(36\\sqrt{3}\\) m<sup>2</sup>",
+   "C": "\\(18\\sqrt{3}\\) m<sup>2</sup>",
+   "D": "\\(12\\sqrt{3}\\) m<sup>2</sup>",
+   "E": "\\(16\\sqrt{3}\\) m<sup>2</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "fim do enunciado (razão BC/AB = 4/3) e alternativas eram imagens pequenas: lidos no recorte; a figura fica"
+ },
+ "P7862-Q062": {
+  "motivo": "denominador r_F da razão estava como imagem pequena e o numerador como seta solta: lido no recorte; a foto (com \"fora de escala\") fica",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\\n\\\nSabendo\\ que\\ T<sub>D</sub>\\ =\\ 4\\ ·\\ T<sub>F</sub>,\\ a\\ razão\\ →\\ vale",
+    "Sabendo que T<sub>D</sub> = 4 · T<sub>F</sub>, a razão \\(\\dfrac{r_D}{r_F}\\) vale"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7862-Q067": {
+  "alternativas": {
+   "A": "\\(f=\\dfrac{2v}{L}\\)",
+   "B": "\\(f=\\dfrac{4v}{L}\\)",
+   "C": "\\(f=\\dfrac{v}{4L}\\)",
+   "D": "\\(f=\\dfrac{v}{L}\\)",
+   "E": "\\(f=\\dfrac{v}{2L}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (f = ...) eram imagens pequenas e a E vinha vazia: lidas no recorte; a figura fica"
+ },
+ "P7863-Q018": {
+  "motivo": "equação global (fração 3/2 do O2 era imagem pequena, seta perdida) e tabela de semirreações (imagem) transcritas do recorte",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\s*2Fe \\(\\*s\\*\\).*?Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O \\(\\*s\\*\\)",
+    "2Fe (*s*) + \\(\\dfrac{3}{2}\\)O<sub>2</sub> (*g*) + nH<sub>2</sub>O (ℓ) ⟶ Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O (*s*)"
+   ],
+   [
+    "\\{\\{img:2\\}\\}",
+    "| Semirreações | Eº (V) |\n|---|---|\n| Fe<sup>+3</sup> + 3e<sup>–</sup> ⟶ Fe | –0,04 |\n| O<sub>2</sub> + 2H<sub>2</sub>O + 4e<sup>–</sup> ⟶ 4OH<sup>–</sup> | +0,40 |\n| Mg<sup>+2</sup> + 2e<sup>–</sup> ⟶ Mg | –2,36 |"
+   ]
+  ]
+ },
+ "P7863-Q022": {
+  "motivo": "coeficiente 1/2 do O2 era imagem pequena fora do lugar: posto na equação, lido no recorte",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nSO<sub>2</sub>\\ \\(\\*g\\*\\)\\ \\+\\ O<sub>2</sub>\\ \\(\\*g\\*\\)\\ ⇌",
+    "SO<sub>2</sub> (*g*) + \\(\\dfrac{1}{2}\\)O<sub>2</sub> (*g*) ⇌"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7866-Q044": {
+  "motivo": "genótipo A_B_ tinha perdido os traços: conferido no recorte; foto e crédito ficam",
+  "statement_sub": [
+   [
+    "genótipo\\ \\*A\\ B\\*\\ e",
+    "genótipo \\(A\\_B\\_\\) e"
+   ]
+  ]
+ },
+ "P7866-Q052": {
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{4}\\)",
+   "B": "\\(\\dfrac{1}{3}\\)",
+   "C": "\\(\\dfrac{1}{12}\\)",
+   "D": "\\(\\dfrac{1}{6}\\)",
+   "E": "\\(\\dfrac{3}{8}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações) eram imagens pequenas: lidas no recorte"
+ },
+ "P7866-Q074": {
+  "motivo": "equações: setas (⟶) perdidas e o coeficiente 1/2 do O2 era imagem pequena fora do lugar: refeitas lendo o recorte",
+  "statement_sub": [
+   [
+    "1\\.\\ S\\ \\+\\ O<sub>2</sub>\\ \\ \\\nSO<sub>2</sub>\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n2\\.\\ SO<sub>2</sub>\\ \\+\\ O<sub>2</sub>\\ \\ \\\nSO<sub>3</sub>\\\n\\\n3\\.\\ SO<sub>3</sub>\\ \\+\\ H<sub>2</sub>O\\ \\ \\\nH<sub>2</sub>SO<sub>4</sub>",
+    "1. S + O<sub>2</sub> ⟶ SO<sub>2</sub>\n\n2. SO<sub>2</sub> + \\(\\dfrac{1}{2}\\)O<sub>2</sub> ⟶ SO<sub>3</sub>\n\n3. SO<sub>3</sub> + H<sub>2</sub>O ⟶ H<sub>2</sub>SO<sub>4</sub>"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7871-Q053": {
+  "motivo": "o enunciado estava cortado (faltava a frase \"lado AB e o ponto F ... congruentes\", que a figura trazia dentro do recorte) e a razão 9/4 era imagem: texto refeito lendo o recorte; figura recortada sem as linhas de texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No retângulo ABCD, na figura, o ponto E foi tomado sobre o lado \\(\\overline{AB}\\) e o ponto F foi tomado sobre o lado \\(\\overline{CD}\\) de modo que o segmento \\(\\overline{EF}\\) seja paralelo ao lado \\(\\overline{BC}\\) e os ângulos \\(E\\hat{D}F\\) e \\(B\\hat{F}E\\) sejam congruentes.\n\n{{imgx:1}}\n\nSabendo que BC = 12 cm e que a razão entre as áreas dos triângulos EDF e BFE é \\(\\dfrac{9}{4}\\), o perímetro do retângulo ABCD é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2023/P7871/img/Q053_fig.png"
+  ]
+ },
+ "P7871-Q062": {
+  "motivo": "enunciado cortado e vetor F em imagem pequena: refeito lendo o recorte; figura recortada sem as linhas de texto que vinham dentro dela",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa pressiona com a mão o centro de um livro que está apoiado sobre uma mesa, aplicando sobre o livro uma força \\(\\vec{F}\\), vertical e que aponta para baixo, como indica a figura.\n\n{{imgx:1}}\n\nA força de reação correspondente à força \\(\\vec{F}\\), aplicada sobre o livro aponta"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2023/P7871/img/Q062_fig.png"
+  ]
+ },
+ "P7878-Q049": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma faculdade oferece dois cursos de especialização, um no período da manhã e o outro no período da noite. O número de alunos inscritos nesses dois cursos juntos totaliza 84 alunos, sendo que a razão entre o número de alunos inscritos no curso do período da manhã e o número de alunos inscritos no curso do período da noite é \\(\\dfrac{2}{5}\\). A diferença entre o número de alunos inscritos nesses dois cursos é"
+   ]
+  ],
+  "motivo": "frase quebrada em linhas soltas e a fração 2/5 tinha se perdido: texto refeito lendo o recorte"
+ },
+ "P7878-Q052": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma urna foram colocadas 30 bolas do mesmo tipo, cada uma delas com listras de duas cores. Dessas 30 bolas, 12 possuem listras azuis e amarelas; 10 possuem listras azuis e vermelhas; e as demais possuem listras vermelhas e amarelas. Retirando-se aleatoriamente uma bola dessa urna, a probabilidade de que uma das suas listras seja vermelha é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{5}\\)",
+   "B": "\\(\\dfrac{2}{5}\\)",
+   "C": "\\(\\dfrac{4}{5}\\)",
+   "D": "\\(\\dfrac{2}{3}\\)",
+   "E": "\\(\\dfrac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações) eram imagens pequenas: lidas no recorte"
+ },
+ "P7878-Q053": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções \\(f(x)=\\dfrac{x}{3}-b\\) e \\(g(x)=x^{2}+bx+c\\), em que b e c são números reais. Sabendo que \\(f(3)=-1\\) e que \\(f(-3)=g(-2)\\), o valor de \\(f(9)+g(2)\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "5.",
+   "B": "3.",
+   "C": "4.",
+   "D": "6.",
+   "E": "2."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "enunciado e alternativas A–B estavam em imagem; refeito lendo o recorte"
+ },
+ "P7878-Q083": {
+  "motivo": "as 5 fórmulas estruturais (A–E) eram texto embaralhado: recortadas uma a uma da página 23 (conferido: A cloreto de vinila, B estireno, C eteno, D propeno, E tetrafluoroeteno)",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2025/P7878/img/Q083_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2025/P7878/img/Q083_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2025/P7878/img/Q083_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2025/P7878/img/Q083_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2025/P7878/img/Q083_altE.png"
+  ]
+ },
+ "P7883-Q013": {
+  "motivo": "equação nuclear sem a seta e com índices soltos, e os dois traços das lacunas se perderam: refeitos lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)<sup>12</sup><sub>6</sub>C \\+ .*?emissão radioativa",
+    "\\(^{12}_{\\ 6}\\mathrm{C} + {}^{4}_{2}\\mathrm{He} \\longrightarrow {}^{16}_{\\ 8}\\mathrm{O}\\) + emissão radioativa"
+   ],
+   [
+    "(?s)o elemento oxigênio resulta de uma reação de\\s+nuclear que tem como produto, além do oxigênio,\\s+, que não tem massa\\.",
+    "o elemento oxigênio resulta de uma reação de ______ nuclear que tem como produto, além do oxigênio, ______, que não tem massa."
+   ]
+  ]
+ },
+ "P7883-Q021": {
+  "motivo": "as duas semirreações (ânodo e cátodo) estavam embaralhadas e sem seta: refeitas lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)O<sup>2–</sup> \\\\\\(\\\\frac\\{1\\}\\{2\\}\\\\\\)O<sub>2</sub> \\+ 2e<sup>–</sup>.*?H<sub>2</sub> \\+ O<sup>2–</sup>",
+    "Ânodo: O<sup>2–</sup> ⟶ \\(\\dfrac{1}{2}\\)O<sub>2</sub> + 2e<sup>–</sup>\n\nCátodo: H<sub>2</sub>O + 2e<sup>–</sup> ⟶ H<sub>2</sub> + O<sup>2–</sup>"
+   ]
+  ]
+ },
+ "P7884-Q055": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um grupo de jovens, 6 deles estão usando camisas xadrez. Sorteando-se um jovem desse grupo, a probabilidade de que ele não esteja usando uma camisa xadrez é \\(\\dfrac{2}{3}\\).\n\nO número de jovens desse grupo que não estão usando camisas xadrez é"
+   ]
+  ],
+  "motivo": "frase quebrada em linhas soltas e a fração 2/3 tinha se perdido: refeito lendo o recorte"
+ },
+ "P7884-Q057": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABC, reto em A, com AB = 18 cm, BC = 30 cm e o ângulo \\(A\\hat{C}B=\\alpha\\). Sejam E e D pontos sobre os lados \\(\\overline{AC}\\) e \\(\\overline{BC}\\), respectivamente, tais que o triângulo CDE é retângulo em D, com ED = 9 cm, conforme mostra a figura.\n\n{{img:2}}\n\nSabendo que \\(\\operatorname{sen}\\alpha=\\dfrac{3}{5}\\), a medida do segmento \\(\\overline{AE}\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "símbolo do ângulo ACB (imagem pequena no começo) e fração 3/5 se perderam: refeito lendo o recorte; a figura fica"
+ },
+ "P7884-Q058": {
+  "motivo": "tabela 4×4 conferida no recorte (3 5 3 4 / 4 2 4 3 / 5 5 3 5 / 3 3 5 3); média 3,75, moda 3, mediana 3,5"
+ },
+ "P7884-Q060": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma reunião, foram consumidos copos com água e copos com café, no total de 20 copos, de modo que a razão do número de copos com água para o número de copos com café foi \\(\\dfrac{2}{3}\\). Se 1 copo a mais de água tivesse sido consumido, a razão do número de copos com água para o número de copos com café seria:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{3}\\)",
+   "B": "\\(\\dfrac{1}{2}\\)",
+   "C": "1",
+   "D": "\\(\\dfrac{3}{2}\\)",
+   "E": "\\(\\dfrac{3}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "frase quebrada, fração 2/3 perdida e alternativas em imagens pequenas (duas vazias): refeito lendo o recorte"
+ },
+ "P7889-Q021": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A obtenção do ferro metálico (Fe) pode ser feita a partir da reação de seu óxido (FeO) com o monóxido de carbono (CO), formando dióxido de carbono (CO<sub>2</sub>), de acordo com a equação:\n\nFeO (s) + CO (g) ⟶ Fe (s) + CO<sub>2</sub> (g)\n\nA seguir, são apresentadas as equações termoquímicas 1, 2 e 3, que envolvem óxidos de ferro.\n\nEquação 1:\n\n6FeO (s) + 2CO<sub>2</sub> (s) ⟶ 2Fe<sub>3</sub>O<sub>4</sub> (s) + 2CO (g)  ΔH<sup>0</sup> = – 76 kJ\n\nEquação 2:\n\n3Fe<sub>2</sub>O<sub>3</sub> (s) + 9CO (g) ⟶ 6Fe (s) + 9CO<sub>2</sub> (g)  ΔH<sup>0</sup> = – 84 kJ\n\nEquação 3:\n\n2Fe<sub>3</sub>O<sub>4</sub> (s) + CO<sub>2</sub> (g) ⟶ 3Fe<sub>2</sub>O<sub>3</sub> (s) + CO (g)  ΔH<sup>0</sup> = + 58 kJ\n\nA variação de entalpia relacionada à reação entre o FeO e o CO para a formação de 1 mol de Fe e a classificação termoquímica dessa reação são"
+   ]
+  ],
+  "motivo": "equações químicas sem setas e a equação 2 com reagentes e produtos fora de ordem: refeitas lendo o recorte"
+ },
+ "P7891-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a função \\(f(x)=2\\cdot\\operatorname{sen}\\left(\\dfrac{b\\cdot x}{3}\\right)\\), em que b é uma constante real, com \\(0\\le x\\le 2\\pi\\). Sabendo que \\(f\\left(\\dfrac{3\\pi}{4}\\right)=2\\), o valor de b é"
+   ]
+  ],
+  "motivo": "funções com frações e parênteses grandes tinham virado código solto: refeito lendo o recorte"
+ },
+ "P7891-Q007": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para calcular a massa corporal ideal do corpo humano, em função da altura e do sexo biológico, alguns pesquisadores utilizam a função linear \\(M(H)=(H-100)-\\left(\\dfrac{H-150}{k}\\right)\\), em que M(H) é a massa corporal ideal, em quilogramas (kg), H é altura em centímetros, com 60 < H < 190, e k é uma constante, sendo k = 2 para o sexo feminino e k = 4 para o sexo masculino. Uma pessoa do sexo feminino, que apresenta 60 kg de massa corporal, utilizou essa função e constatou que estava 4 kg acima do valor de massa corporal ideal. A altura dessa pessoa, em metros, é"
+   ]
+  ],
+  "motivo": "função com fração e parênteses grandes tinha virado código solto: refeita lendo o recorte"
+ },
+ "P7893-Q048": {
+  "motivo": "conferido no recorte: as 5 alternativas são desenhos (esfera de aço em 5 situações) e ficam como imagem, na ordem A–E"
+ },
+ "P7895-Q019": {
+  "motivo": "gabarito oficial \"N\" (questão nula, anulada); tabela (imagem) e texto conferidos no recorte"
+ },
+ "P7895-Q041": {
+  "alternativas": {
+   "A": "\\(\\dfrac{14}{33}\\)",
+   "B": "\\(\\dfrac{16}{33}\\)",
+   "C": "\\(\\dfrac{17}{33}\\)",
+   "D": "\\(\\dfrac{19}{33}\\)",
+   "E": "\\(\\dfrac{20}{33}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações) eram imagens pequenas: lidas no recorte"
+ },
+ "P7895-Q042": {
+  "motivo": "a malha quadriculada (figura com os pontos G, E, F e o trajeto) tinha virado uma tabela vazia: tabela tirada e figura recortada da página 13",
+  "statement_sub": [
+   [
+    "\\|[ |\\-]*\\|(?:\\n\\|[ |\\-]*\\|)*",
+    "{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2018/P7895/img/Q042_malha.png"
+  ]
+ },
+ "P7895-Q043": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere dois planos paralelos α e β. Sejam P e Q dois pontos distintos tais que:\n\n\\(\\overleftrightarrow{PQ}\\cap\\alpha=\\varnothing\\)\n\n\\(Q\\in\\beta\\)\n\nDesse modo, pode-se afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "a reta PQ é paralela ao plano α.",
+   "B": "o ponto P pertence ao plano α.",
+   "C": "a reta PQ não está contida no plano β.",
+   "D": "\\(P\\notin\\beta\\).",
+   "E": "\\(\\overleftrightarrow{PQ}\\cap\\beta=Q\\)."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "condições sobre a reta PQ e os planos estavam em imagens pequenas (e o símbolo da reta PQ perdido na alternativa E): lidos no recorte"
+ },
+ "P7895-Q044": {
+  "motivo": "as 5 alternativas são quadros desenhados (projeções no plano α); A e C vinham vazias: recortadas uma a uma da página 13; a figura do paralelepípedo fica",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2018/P7895/img/Q044_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2018/P7895/img/Q044_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2018/P7895/img/Q044_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2018/P7895/img/Q044_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2018/P7895/img/Q044_altE.png"
+  ]
+ },
+ "P7895-Q051": {
+  "alternativas": {
+   "A": "\\(\\dfrac{T}{4}\\)",
+   "B": "\\(\\dfrac{T}{2}\\)",
+   "C": "T",
+   "D": "2 × T",
+   "E": "4 × T"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (T/4, T/2, T, 2×T, 4×T) eram imagens pequenas: lidas no recorte"
+ },
+ "P7898-Q037": {
+  "alternativas": {
+   "A": "\\(\\sqrt{50}\\)",
+   "B": "\\(\\sqrt{52}\\)",
+   "C": "\\(\\sqrt{54}\\)",
+   "D": "\\(\\sqrt{56}\\)",
+   "E": "\\(\\sqrt{58}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (raízes) eram imagens pequenas: lidas no recorte; a figura do dodecágono fica"
+ },
+ "P7898-Q040": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o número complexo \\(z=\\dfrac{3i-\\alpha}{2i+5}\\), em que i é a unidade imaginária e α um número real. Dado que a parte real de z é igual a (–1), a parte imaginária de z é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "a fração do número complexo estava em imagem pequena no começo e uma seta no lugar: refeito lendo o recorte"
+ },
+ "P7898-Q051": {
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{3}\\cdot C\\)",
+   "B": "\\(\\dfrac{4}{3}\\cdot C\\)",
+   "C": "\\(\\dfrac{3}{4}\\cdot C\\)",
+   "D": "\\(3\\cdot C\\)",
+   "E": "\\(12\\cdot C\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (frações de C) eram imagens pequenas: lidas no recorte; a figura dos capacitores fica"
+ },
+ "P7898-Q059": {
+  "motivo": "conferido no recorte: as 5 alternativas são fórmulas estruturais desenhadas (acetona, ácido acético, etanal, eteno, etanol), em imagem, na ordem A–E"
+ },
+ "P7904-Q045": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dois pequenos asteroides, R e S, estão em uma região do espaço em que não há ação de campos gravitacionais. Suponha que o asteroide S está em repouso em relação a um referencial inercial e que o asteroide R se movimenta em direção a S, conforme indica o vetor quantidade de movimento \\(\\overrightarrow{Q_R}\\), representado na malha quadriculada da figura 1.\n\n**Figura 1**\n\n{{imgx:1}}\n\nApós uma colisão lateral e perfeitamente elástica, o vetor quantidade de movimento do asteroide R passou a ser \\(\\overrightarrow{Q'_R}\\), representado na figura 2.\n\n**Figura 2**\n\n{{imgx:2}}\n\nDe acordo com o princípio da conservação da quantidade de movimento, o vetor quantidade de movimento do asteroide S, \\(\\overrightarrow{Q'_S}\\), após a colisão com R, está representado em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:3}}",
+   "B": "{{imgx:4}}",
+   "C": "{{imgx:5}}",
+   "D": "{{imgx:6}}",
+   "E": "{{imgx:7}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_f1.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_f2.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q045_altE.png"
+  ],
+  "motivo": "as malhas quadriculadas (figuras 1 e 2 e as 5 alternativas A–E) tinham virado tabelas vazias e as letras das alternativas se misturaram ao texto: refeito lendo o recorte; 7 recortes da página 16"
+ },
+ "P7904-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere uma função \\(f:\\mathbb{R}\\to\\mathbb{R}\\) definida por f(x) = 2x – 3, e seja k um número real tal que f(k) = 8. O valor de 8k é igual a"
+   ]
+  ],
+  "motivo": "os símbolos ℝ → ℝ tinham se perdido: refeito lendo o recorte"
+ },
+ "P7904-Q042": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa comercializa determinado composto líquido. O valor V(ℓ), em reais, que essa empresa cobra por ℓ litros desse produto é calculado a partir da seguinte função V definida por partes:\n\n\\(V(\\ell)=\\begin{cases} 3\\ell & \\text{se } 0\\le \\ell\\le 3 \\\\ 2\\ell+3 & \\text{se } 3<\\ell\\le 7 \\\\ 0{,}5\\ell+13{,}5 & \\text{se } \\ell>7 \\end{cases}\\)\n\nNa manhã de determinado dia, um funcionário dessa empresa efetuou a venda desse produto para três clientes, sendo que um dos clientes comprou 10 litros do produto, outro cliente comprou 6 litros, e o terceiro cliente comprou 2,5 litros. O total que foi cobrado desses clientes com essas três vendas foi"
+   ]
+  ],
+  "motivo": "função definida por partes tinha ficado embaralhada: refeita lendo o recorte"
+ },
+ "P7904-Q048": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A águia-pescadora é uma ave de rapina do Amazonas que captura peixes em voos rasantes. Capturado um peixe, leva-o direto ao ninho a fim de alimentar seus filhotes. Para que o corpo do peixe não atrapalhe seu voo, ela posiciona a cabeça do peixe para frente, tornando mínima a resistência do ar.\n\n{{img:1}}\n\n{{fonte:1}}\n\nSuponha que, em uma dessas capturas, o peixe tenha escapado das garras de uma águia-pescadora, enquanto ela realizava um voo horizontal. Desconsiderando a resistência do ar, a trajetória da queda do peixe até sua chegada ao chão, após se soltar das garras da águia-pescadora, está representada em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q048_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q048_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q048_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q048_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEA/2027/P7904/img/Q048_altE.png"
+  ],
+  "motivo": "as 5 alternativas são quadros com a trajetória: C, D e E (coluna da direita) tinham se perdido e as letras se misturaram ao texto; recortadas as 5 da página 18; a foto da águia fica"
+ },
+ "P7905-Q042": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a representação de uma matriz A de ordem 2.\n\n\\(A=\\begin{pmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{pmatrix}\\)\n\nCada elemento dessa matriz está em determinada linha i e em determinada coluna j, de maneira que a lei de formação dos elementos de A é dada por \\(a_{ij}=3i-j^{2}\\).\n\nNessas condições, representando o maior elemento de A por x e o menor elemento de A por y, o valor de x – y é igual a"
+   ]
+  ],
+  "motivo": "a matriz (colchetes e índices) tinha se desmontado: refeita lendo o recorte"
  }
 }
