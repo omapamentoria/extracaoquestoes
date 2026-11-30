@@ -2,7 +2,7 @@
 
 PR no `Banco-de-questoes`: ramo `claude/fabrica-ssa-upe` (sem merge, espera o Matheus). Faixa: parte 47, ids 370000–370942.
 
-- 55 de 57 provas objetivas completas (SSA 1, 2 e 3, dia 1 e 2) = 2.676 questões publicadas; 943 novas e 1.733 que já estavam no banco (casadas pelo texto, mantêm id, comentário e classificação).
+- 57 de 57 provas objetivas completas (SSA 1, 2 e 3, dia 1 e 2) = 2.676 questões publicadas; 943 novas e 1.733 que já estavam no banco (casadas pelo texto, mantêm id, comentário e classificação).
 - Pendentes que sobraram (2 questões): 2022 SSA 3 dia 2, Q58 (a figura não existe no PDF) e 2021 SSA 3 dia 1, Q16 (o próprio PDF tem trechos em branco; gabarito "anulada"). A 2025 SSA 2 dia 2 foi fechada à mão (páginas escaneadas).
 - Tabela por prova: `_banco/fabrica/ssa_upe/tabela_final.md`.
 - Gabarito: leitura independente do PDF oficial (`gab_upe.py`, NULA = anulada). **Atenção:** os gabaritos do Drive novo (2021–2024) são "PRELIMINAR"; não achei os definitivos na internet. Os do Drive antigo (2015–2020, 2025) são definitivos.

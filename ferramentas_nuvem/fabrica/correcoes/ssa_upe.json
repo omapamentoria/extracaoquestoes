@@ -1354,10 +1354,7 @@
   ],
   "apos_alternativas": ""
  },
- "_fora": {
-  "P9690-Q058": "a imagem da escultura 'A fome e o brado' não existe no PDF (página 29 tem espaço em branco, sem imagem embutida; pág. 31 é só rascunho); sem a figura a questão não é respondível",
-  "P4231-Q016": "as definições de f(x) e g(x) estão em branco no próprio PDF (sinais '=', 'x²−', '+' e os nomes das funções não aparecem, nem renderizando a página): impossível copiar; questão consta como anulada (gabarito 'anulada')"
- },
+ "_fora": {},
  "P4222-Q017": {
   "motivo": "recorte: alternativas a)-e) em linha, texto fiel",
   "alternativas_lista": [
@@ -7529,5 +7526,32 @@
  "P4078-Q008": {
   "motivo": "conferido: registro antigo 116593 tinha o enunciado de outra questão (Texto da Q36/37); alternativas e gabarito iguais; texto passa a ser o do PDF",
   "atualiza_texto": true
+ },
+ "P9690-Q058": {
+  "motivo": "figura da escultura (Abelardo da Hora) enviada pelo Matheus em 30/11 (o PDF tem a página em branco); texto conferido no recorte",
+  "statement_sub": [
+   [
+    "Observe a imagem a seguir:",
+    "Observe a imagem a seguir:\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2022/P9690/img/Q058_abelardo.png"
+  ]
+ },
+ "P4231-Q016": {
+  "motivo": "as definições de f e g estão em branco no PDF; texto completo fornecido pelo Matheus em 30/11: f(x)=x²-7x+12 e g(x)=f(x)+k. Gabarito oficial: anulada (não alterado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sendo *k* um número real, as funções quadráticas \\(f\\) e \\(g\\) são definidas, respectivamente, por \\(f(x) = x^2 - 7x + 12\\) e \\(g(x) = f(x) + k\\).\n\nQual é o menor valor de *k* para o qual a função \\(g\\) é não-negativa em todo o seu domínio?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
  }
 }
