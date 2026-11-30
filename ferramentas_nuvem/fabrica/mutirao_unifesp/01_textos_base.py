@@ -113,6 +113,7 @@ for o,motivos in MOT.items():
     if o in REM: e['remove_imagens']=REM[o]
     if o in EXTRA: e['imagens_extra']=EXTRA[o]
     C[o]=e
+    if o in CAS: e['atualiza_texto']=True   # questão já publicada (id >= 10000): o texto corrigido substitui o publicado
     if o in CAS and r['statement']!=r0['statement']: C['_casa'][o]=[CAS[o],'mesma questão; o texto-base (que o extrator tinha deixado em outra questão) foi posto no começo do enunciado']
 json.dump(C,open(CF,'w'),ensure_ascii=False,indent=1)
 print('origens corrigidas:',len(MOT),'| com _casa:',sum(1 for o in C['_casa']))

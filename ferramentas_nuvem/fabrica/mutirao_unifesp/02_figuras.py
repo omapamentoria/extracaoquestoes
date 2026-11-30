@@ -23,6 +23,7 @@ SNAP=json.load(open(R+'/_fabrica_tmp/unifesp_snap/int_P9837.json')); CAS={x['ori
 for n in (31,32,33):
     o=f'P9837-Q{n:03d}'
     C[o]={'_script':'02_figuras','motivo':'quadrinho-base (cabeçalho "Leia os quadrinhos… questões 31 a 33", tira e endereço) que o extrator deixou na alternativa B da questão 30, posto no começo da questão','statement_sub':[['\\A','Leia os quadrinhos para responder às questões de **31** a **33**.\n\n{{imgx:1}}\n\n(http://etxerox.blogspot.com.br)\n\n']],'imagens_extra':[IMG+'/P9837_quadrinhos_Q031-33.png']}
+    if o in CAS: C[o]['atualiza_texto']=True
     if o in CAS: C['_casa'][o]=[CAS[o],'mesma questão; o quadrinho-base (que o extrator tinha deixado na questão 30) foi posto no começo do enunciado']
 C['P9842-Q036']={'_script':'02_figuras','motivo':'conferido no recorte: "(www.pinterest.co.uk)" é a fonte da tirinha, que fica abaixo da figura; nada a mudar'}
 json.dump(C,open(CF,'w'),ensure_ascii=False,indent=1); print('ok')

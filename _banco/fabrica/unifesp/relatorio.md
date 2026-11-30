@@ -1,6 +1,6 @@
 # Fábrica v2 — lote unifesp
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 15:38 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 15:41 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -24,17 +24,17 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/unifesp/`
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 196; confiança baixa (para confirmar): 8
+- classificadas: 196; confiança baixa (para confirmar): 4
 
 ## Tempo de cada etapa
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 1.2 s
-- casa: 10.3 s
+- gabarito: 1.3 s
+- casa: 10.6 s
 - separa: 0.1 s
-- classifica: 23.3 s
-- publica: 8.1 s
+- classifica: 21.1 s
+- publica: 7.4 s
 - verifica: 4.0 s
 
 ## Verificação
