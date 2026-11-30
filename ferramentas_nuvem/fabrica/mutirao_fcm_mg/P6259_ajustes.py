@@ -178,6 +178,7 @@ for q in qs:
     q['enunciado']=junta(q['enunciado']); q['apos_alternativas']=junta(q['apos_alternativas'])
     for a in q['alternativas']: a['texto']=junta(a['texto'])
 por[5]['enunciado']=por[5]['enunciado'].replace('no\n\nBrasil','no Brasil')
+por[31]['enunciado']=por[31]['enunciado'].replace('no tubo I,\n\n10,0','no tubo I, 10,0')
 por[8]['alternativas'][2]['texto']=por[8]['alternativas'][2]['texto'].replace('**as fundações.”**','**as fundações**.”')
 por[8]['_fcm_refeito']=True
 for q in qs:
