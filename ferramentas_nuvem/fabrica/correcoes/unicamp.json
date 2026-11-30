@@ -373,7 +373,13 @@
    "C": "14.",
    "D": "0,5."
   },
-  "motivo": "alternativas A–D lidas no recorte da página e conferidas com o texto"
+  "motivo": "alternativas A–D lidas no recorte da página e conferidas com o texto; texto-base que o extrator deixou depois das alternativas da questão 56 posto aqui",
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 57 E 58.**\n\nEm 2018, a NASA lançou a sonda *Solar Parker* com o objetivo de estudar o Sol. Para isso, ao longo de suas órbitas, a sonda se aproximará gradativamente da estrela, coletando dados a cada passagem. Em abril de 2021, a *Solar Parker* fez sua oitava aproximação, atingindo dois novos recordes de artefatos realizados pelo homem: maior velocidade e máxima aproximação do Sol.\n\n"
+   ]
+  ]
  },
  "P9587-Q061": {
   "alternativas": {
@@ -982,6 +988,18 @@
   "P9592-Q036": [
    120998,
    "mesma questão do banco (mesmo caderno, mesmo número): o banco tinha o texto-base de outras questões colado no começo; a extração corrigida o retira"
+  ],
+  "P9587-Q007": [
+   120882,
+   "mesma questão do banco (mesmo caderno, mesmo número); só ganhou o texto-base que estava na questão vizinha"
+  ],
+  "P9587-Q008": [
+   120883,
+   "mesma questão do banco (mesmo caderno, mesmo número); só ganhou o texto-base que estava na questão vizinha"
+  ],
+  "P9587-Q036": [
+   120897,
+   "mesma questão do banco (mesmo caderno, mesmo número); só ganhou o texto-base que estava na questão vizinha"
   ]
  },
  "P9573-Q001": {
@@ -1977,10 +1995,11 @@
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "A força gravitacional exercida pelo Sol sobre a sonda *Solar Parker* tem módulo dado por \\(F_{\\mathrm{Sol}} = GMm/r^2\\), sendo \\(G \\simeq 6{,}7\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}\\) a constante gravitacional universal, \\(M = 2{,}0\\times10^{30}\\) kg a massa do Sol, \\(m\\) a massa da sonda, e \\(r\\) a distância entre a sonda e o centro do Sol. Sendo \\(r = 1{,}0\\times10^{7}\\) km (aproximadamente a distância atingida pela sonda em abril de 2021), qual é o módulo da aceleração gravitacional do Sol na referida posição?"
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 57 E 58.**\n\nEm 2018, a NASA lançou a sonda *Solar Parker* com o objetivo de estudar o Sol. Para isso, ao longo de suas órbitas, a sonda se aproximará gradativamente da estrela, coletando dados a cada passagem. Em abril de 2021, a *Solar Parker* fez sua oitava aproximação, atingindo dois novos recordes de artefatos realizados pelo homem: maior velocidade e máxima aproximação do Sol.\n\nA força gravitacional exercida pelo Sol sobre a sonda *Solar Parker* tem módulo dado por \\(F_{\\mathrm{Sol}} = GMm/r^2\\), sendo \\(G \\simeq 6{,}7\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}\\) a constante gravitacional universal, \\(M = 2{,}0\\times10^{30}\\) kg a massa do Sol, \\(m\\) a massa da sonda, e \\(r\\) a distância entre a sonda e o centro do Sol. Sendo \\(r = 1{,}0\\times10^{7}\\) km (aproximadamente a distância atingida pela sonda em abril de 2021), qual é o módulo da aceleração gravitacional do Sol na referida posição?"
    ]
   ],
-  "motivo": "recorte: G ≃ 6,7×10⁻¹¹ (sinal ≃ sem tradução) e F_Sol = GMm/r² lidos; alternativas conferidas (iguais)"
+  "motivo": "recorte: G ≃ 6,7×10⁻¹¹ (sinal ≃ sem tradução) e F_Sol = GMm/r² lidos; alternativas conferidas (iguais); texto-base que o extrator deixou depois das alternativas da questão 56 posto aqui; texto-base das duas questões seguintes (estava depois das alternativas) levado para elas",
+  "apos_alternativas": ""
  },
  "P9587-Q059": {
   "statement_sub": [
@@ -1989,16 +2008,16 @@
     "A órbita do Columbia era aproximadamente circular, e o módulo da aceleração gravitacional na órbita era \\(g_{\\mathrm{orb}} = 1{,}4\\ \\mathrm{m/s^2}\\). A força resultante centrípeta é desempenhada pela força gravitacional exercida pela Lua, ou seja, \\(\\vec{F}_{\\mathrm{cp}} = m_{\\mathrm{Columbia}}\\,\\vec{g}_{\\mathrm{orb}}\\). Sendo o módulo da velocidade do Columbia \\(v = 1600\\ \\mathrm{m/s}\\), qual foi aproximadamente o período \\(T\\) da órbita?"
    ]
   ],
-  "motivo": "recorte: vetores F_cp e g_orb com seta (F_cp = m_Columbia g_orb, vetorial) lidos; alternativas conferidas (iguais)"
+  "motivo": "recorte: vetores F_cp e g_orb com seta (F_cp = m_Columbia g_orb, vetorial) lidos; alternativas conferidas (iguais); texto-base que o extrator deixou depois das alternativas da questão 58 posto aqui"
  },
  "P9587-Q060": {
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "A viagem desde o Columbia até a superfície da Lua foi realizada no Módulo Lunar Eagle, formado por dois estágios: um usado na descida e outro, na subida. A massa seca do estágio de subida, ou seja, sem contar a massa do combustível (quase totalmente consumido na viagem de volta), era \\(m \\simeq 2500\\) kg. Considere que o módulo da aceleração gravitacional seja aproximadamente constante e dado por \\(g \\simeq g_{\\mathrm{orb}} = 1{,}4\\ \\mathrm{m/s^2}\\) desde a superfície lunar até a órbita do Columbia, que se situava a uma altitude \\(h = 110\\) km. Qual é a variação da energia potencial gravitacional do estágio de subida (massa seca que reencontra o Columbia) na viagem de volta?"
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 59 E 60.**\n\nEm abril de 2021 faleceu o astronauta norte-americano Michael Collins, integrante da missão Apolo 11, que levou o primeiro homem à Lua. Enquanto os dois outros astronautas da missão, Neil Armstrong e Buzz Aldrin, desceram até a superfície lunar, Collins permaneceu em órbita lunar pilotando o Módulo de Comando Columbia.\n\nA viagem desde o Columbia até a superfície da Lua foi realizada no Módulo Lunar Eagle, formado por dois estágios: um usado na descida e outro, na subida. A massa seca do estágio de subida, ou seja, sem contar a massa do combustível (quase totalmente consumido na viagem de volta), era \\(m \\simeq 2500\\) kg. Considere que o módulo da aceleração gravitacional seja aproximadamente constante e dado por \\(g \\simeq g_{\\mathrm{orb}} = 1{,}4\\ \\mathrm{m/s^2}\\) desde a superfície lunar até a órbita do Columbia, que se situava a uma altitude \\(h = 110\\) km. Qual é a variação da energia potencial gravitacional do estágio de subida (massa seca que reencontra o Columbia) na viagem de volta?"
    ]
   ],
-  "motivo": "recorte (ampliado): m ≃ 2500 kg e g ≃ g_orb = 1,4 m/s² (sinal ≃ sem tradução); alternativas conferidas (iguais)"
+  "motivo": "recorte (ampliado): m ≃ 2500 kg e g ≃ g_orb = 1,4 m/s² (sinal ≃ sem tradução); alternativas conferidas (iguais); texto-base que o extrator deixou depois das alternativas da questão 58 posto aqui"
  },
  "P9589-Q033": {
   "statement_sub": [
@@ -2943,7 +2962,13 @@
   "motivo": "a nota 'Massas molares (g mol-1): Fe = 56, H = 1, O = 16 e S = 32.' fica logo abaixo das alternativas desta questão no recorte: pertence a ela; enunciado, equação e alternativas conferem"
  },
  "P9587-Q037": {
-  "motivo": "a nota 'Massas molares em g.mol-1: H = 1, C = 12, O = 16.' fica logo abaixo das alternativas desta questão no recorte: pertence a ela; enunciado e alternativas conferem"
+  "motivo": "a nota 'Massas molares em g.mol-1: H = 1, C = 12, O = 16.' fica logo abaixo das alternativas desta questão no recorte: pertence a ela; enunciado e alternativas conferem; texto-base que o extrator deixou depois das alternativas da questão 35 posto aqui",
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 36 E 37.**\n\nResíduos de papel contribuem para que o clima mude mais do que a maioria das pessoas pensam. A Blue Planet Ink anunciou que sua tinta de impressora autoapagável Paper Saver® agora está disponível em cartuchos remanufaturados para uso em impressoras de uma determinada marca. A tinta autoapagável (economizadora de papel) é uma tinta roxa de base aquosa, que pode ser impressa em papel sulfite normal. Um cartucho rende a impressão de até 4000 folhas. Com a exposição ao ar, ao absorver dióxido de carbono e vapor de água, o componente ativo (corante) da tinta perde sua cor, a impressão torna-se não visível e o papel fica branco, tornando possível sua reutilização.\n\n"
+   ]
+  ]
  },
  "P9575-Q004": {
   "statement_sub": [
@@ -3441,6 +3466,102 @@
  },
  "P9573-Q067": {
   "motivo": "texto da prova deste caderno (a numeração das questões citadas no texto-base estava a do outro caderno)",
+  "atualiza_texto": true
+ },
+ "P9587-Q007": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE OS TEXTOS I e II PARA RESPONDER ÀS QUESTÕES 7 E 8.**\n\n**Texto I**\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n**Texto II**\n\nPara que as memórias e tradições permaneçam vivas, o Museu da Pessoa, a Rádio Yandê e Ailton Krenak vão realizar uma formação virtual em memória e mídias para que jovens das comunidades originárias registrem as histórias de vida de seus anciãos e anciãs.\n\nO ditado “Cada ancião que morre é uma biblioteca que se queima” é válido para os povos indígenas, portanto nosso lema é “Cada ancião que se preserva é uma biblioteca que se salva”. Na tradição dos povos indígenas, todo conhecimento de plantas, de cura, de mitos e narrativas é produzido de maneira oral. “A gente não sabe até quando que vão ter esse conhecimento completo. A gente vai morrendo e vai se apagando tudo. A gente não é igual vocês, que fica tudo guardado em algum lugar (...)” (Awapataku Waura, ancião e pajé do povo Waura).\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Denilson Baniwa, *Repovoamento da memória de uma cidade-floresta*, 2021, Mural Lambe-lambe, 3,80m x 12m. Disponível em https://www.premiopipa.com/wp-content/uploads/2019/03/23-Denilson-Baniwa.jpeg .Acessado em 05/07/2021.)",
+   "(Adaptado de “Projeto Vidas Indígenas”, vídeo institucional do Museu da Pessoa, sobre registro de narrativas orais indígenas. Disponível em: https://benfeitoria.com/vidasindigenas. Acessado em 04/04/2021.)"
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UNICAMP/2022/P9587/img/Q006_img1.png"
+  ],
+  "atualiza_texto": true,
+  "motivo": "texto-base (Textos I e II, questões 7 e 8) que o extrator deixou depois das alternativas da questão 6 foi posto aqui"
+ },
+ "P9587-Q008": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE OS TEXTOS I e II PARA RESPONDER ÀS QUESTÕES 7 E 8.**\n\n**Texto I**\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n**Texto II**\n\nPara que as memórias e tradições permaneçam vivas, o Museu da Pessoa, a Rádio Yandê e Ailton Krenak vão realizar uma formação virtual em memória e mídias para que jovens das comunidades originárias registrem as histórias de vida de seus anciãos e anciãs.\n\nO ditado “Cada ancião que morre é uma biblioteca que se queima” é válido para os povos indígenas, portanto nosso lema é “Cada ancião que se preserva é uma biblioteca que se salva”. Na tradição dos povos indígenas, todo conhecimento de plantas, de cura, de mitos e narrativas é produzido de maneira oral. “A gente não sabe até quando que vão ter esse conhecimento completo. A gente vai morrendo e vai se apagando tudo. A gente não é igual vocês, que fica tudo guardado em algum lugar (...)” (Awapataku Waura, ancião e pajé do povo Waura).\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Denilson Baniwa, *Repovoamento da memória de uma cidade-floresta*, 2021, Mural Lambe-lambe, 3,80m x 12m. Disponível em https://www.premiopipa.com/wp-content/uploads/2019/03/23-Denilson-Baniwa.jpeg .Acessado em 05/07/2021.)",
+   "(Adaptado de “Projeto Vidas Indígenas”, vídeo institucional do Museu da Pessoa, sobre registro de narrativas orais indígenas. Disponível em: https://benfeitoria.com/vidasindigenas. Acessado em 04/04/2021.)"
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UNICAMP/2022/P9587/img/Q006_img1.png"
+  ],
+  "atualiza_texto": true,
+  "motivo": "texto-base (Textos I e II, questões 7 e 8) que o extrator deixou depois das alternativas da questão 6 foi posto aqui"
+ },
+ "P9587-Q006": {
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(Raul Pompeia, *O Ateneu*. 7ª. ed. São Paulo: Ática, 1980, p. 98.)"
+  ],
+  "motivo": "texto-base das questões 7 e 8 (que estava depois das alternativas, com a imagem e as fontes) levado para as questões 7 e 8",
+  "atualiza_texto": true
+ },
+ "P9587-Q036": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 36 E 37.**\n\nResíduos de papel contribuem para que o clima mude mais do que a maioria das pessoas pensam. A Blue Planet Ink anunciou que sua tinta de impressora autoapagável Paper Saver® agora está disponível em cartuchos remanufaturados para uso em impressoras de uma determinada marca. A tinta autoapagável (economizadora de papel) é uma tinta roxa de base aquosa, que pode ser impressa em papel sulfite normal. Um cartucho rende a impressão de até 4000 folhas. Com a exposição ao ar, ao absorver dióxido de carbono e vapor de água, o componente ativo (corante) da tinta perde sua cor, a impressão torna-se não visível e o papel fica branco, tornando possível sua reutilização.\n\n"
+   ]
+  ],
+  "atualiza_texto": true,
+  "motivo": "texto-base que o extrator deixou depois das alternativas da questão 35 posto aqui"
+ },
+ "P9587-Q035": {
+  "apos_alternativas": "",
+  "motivo": "texto-base das duas questões seguintes (estava depois das alternativas) levado para elas",
+  "atualiza_texto": true
+ },
+ "P9587-Q056": {
+  "apos_alternativas": "",
+  "motivo": "texto-base das duas questões seguintes (estava depois das alternativas) levado para elas",
+  "atualiza_texto": true
+ },
+ "P9578-Q039": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**O texto a seguir é comum às questões 39 e 40.**\n\nA calda bordalesa é uma das formulações mais antigas e mais eficazes que se conhece. Ela foi descoberta na França no final do século XIX, quase por acaso, por um agricultor que aplicava água de cal nos cachos de uva para evitar que fossem roubados; a cal promovia uma mudança na aparência e no sabor das uvas. O agricultor logo percebeu que as plantas assim tratadas estavam livres de antracnose. Estudando-se o caso, descobriu-se que o efeito estava associado ao fato de a água de cal ter sido preparada em tachos de cobre. Atualmente, para preparar a calda bordalesa, coloca-se o sulfato de cobre em um pano de algodão que é mergulhado em um vasilhame plástico com água morna. Paralelamente, coloca-se cal em um balde e adiciona-se água aos poucos. Após quatro horas, adiciona-se aos poucos, e mexendo sempre, a solução de sulfato de cobre à água de cal.\n\n"
+   ]
+  ],
+  "motivo": "texto-base comum às questões 39 e 40 (estava depois das alternativas da 38) posto aqui"
+ },
+ "P9578-Q040": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**O texto a seguir é comum às questões 39 e 40.**\n\nA calda bordalesa é uma das formulações mais antigas e mais eficazes que se conhece. Ela foi descoberta na França no final do século XIX, quase por acaso, por um agricultor que aplicava água de cal nos cachos de uva para evitar que fossem roubados; a cal promovia uma mudança na aparência e no sabor das uvas. O agricultor logo percebeu que as plantas assim tratadas estavam livres de antracnose. Estudando-se o caso, descobriu-se que o efeito estava associado ao fato de a água de cal ter sido preparada em tachos de cobre. Atualmente, para preparar a calda bordalesa, coloca-se o sulfato de cobre em um pano de algodão que é mergulhado em um vasilhame plástico com água morna. Paralelamente, coloca-se cal em um balde e adiciona-se água aos poucos. Após quatro horas, adiciona-se aos poucos, e mexendo sempre, a solução de sulfato de cobre à água de cal.\n\n"
+   ]
+  ],
+  "motivo": "texto-base comum às questões 39 e 40 (estava depois das alternativas da 38) posto aqui"
+ },
+ "P9578-Q038": {
+  "apos_alternativas": "Dados de massas atômicas em Dalton: C = 12 e H = 1.",
+  "motivo": "texto-base das questões 39 e 40 levado para elas; fica só o \"Dados\" desta questão"
+ },
+ "P9573-Q033": {
   "atualiza_texto": true
  }
 }
