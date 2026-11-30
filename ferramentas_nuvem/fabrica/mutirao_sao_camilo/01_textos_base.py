@@ -42,7 +42,7 @@ for pid,specs in NOV.items():
         ap=r['apos_alternativas'].strip()
         if ap:
             if any(norm(ap)[:25]==norm(s['corpo'])[:25] or norm(ap)[:25] in cabs or any(norm(ap).startswith(c) for c in cabs) or norm(s['corpo'])[:25] in norm(ap)[:200] for s in specs.values()):
-                r['apos_alternativas']=''; mot(o,'texto que o extrator deixou depois da alternativa E era texto-base de outras questões (refeito na coluna do PDF e posto no começo delas)')
+                r.setdefault('_rm',set()).update(int(x) for x in re.findall(r'\{\{img:(\d+)\}\}',ap)); r['apos_alternativas']=''; mot(o,'texto que o extrator deixou depois da alternativa E era texto-base de outras questões (refeito na coluna do PDF e posto no começo delas)')
     # 3) texto-base novo no começo das questões
     for a,s in specs.items():
         bloco=s['header']+'\n\n'+s['corpo']+('\n\n{{fonte:1}}' if s['fonte'] else '')
@@ -66,7 +66,7 @@ for pid in ('P7115','P7130','P7146','P7154'):
 # 5) proposta de redação grudada na última questão
 for o,r in W.items():
     if r['apos_alternativas'].strip() and re.match(r'\*\*(T 1|TexTo 1|T\s*1)',r['apos_alternativas'].strip()) or (r['apos_alternativas'].strip().startswith('**TexTo 1**')):
-        r['apos_alternativas']=''; mot(o,'o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado')
+        r.setdefault('_rm',set()).update(int(x) for x in re.findall(r'\{\{img:(\d+)\}\}',r['apos_alternativas'])); r['apos_alternativas']=''; mot(o,'o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado')
 # ---------------------------------------------------------------- grava
 C=json.load(open(CF)) if os.path.exists(CF) else {}
 for o in list(C):
@@ -78,6 +78,7 @@ for o,motivos in MOT.items():
     if alts: e['alternativas']=alts
     if r['apos_alternativas']!=r0['apos_alternativas']: e['apos_alternativas']=r['apos_alternativas']
     if r['fontes']!=r0['fontes']: e['fontes']=r['fontes']
+    if r.get('_rm'): e['remove_imagens']=sorted(r['_rm'])
     if o in EXTRA: e['imagens_extra']=EXTRA[o]
     C.setdefault(o,{}).update(e) if o not in C else C[o].update(e)
 json.dump(C,open(CF,'w'),ensure_ascii=False,indent=1)
