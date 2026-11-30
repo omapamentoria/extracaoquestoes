@@ -81,7 +81,9 @@ for ij in INTS:
             q[campo],n=re.subn(r"\bteXto\b","TEXTO",q[campo]); k+=n     # versalete lido errado
         for a in q["alternativas"]: a["texto"],n=ESP.corrige(a["texto"]); k+=n
         return k
-    nome=f"ENEM {c['ano']} {c['edicao']} - dia {c['dia']} - caderno {c['caderno']}" if str(c.get("dia") or "") else f"ENEM {c['ano']} {c['edicao']} - caderno {c['caderno']}"
+    # padrao da plataforma: "EXAME ANO edicao - dia N - caderno cor" (cor em minusculo, masculino); prova de dia unico = dia 1
+    COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_)
+    nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
     def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"prova_completa":nome,
                            "prova_completa_cor":c["caderno"],"prova_completa_ordem":r["numero"]} if COMPLETA else {})}

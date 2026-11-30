@@ -20,7 +20,8 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## A fazer (trabalho do Claude)
 
-- ENEM 2000–2008: 567 de 567 publicadas (PR #30 + PR #32 com as 13 que faltavam). Falta o Matheus aprovar o PR #33 (campos `prova_completa*` das 6 provas que ficaram inteiras).
+- ENEM 2000–2008: 567 de 567 publicadas (PR #30 + PR #32 com as 13 que faltavam). Falta o Matheus aprovar o PR #33 (campos `prova_completa*` das 9 provas de 2000–2008, já no padrão da plataforma: `ENEM 2000 regular - dia 1 - caderno amarelo`, 567 questões).
+- ENEM 2020 digital, dia 1: as questões 1 a 5 vieram numa versão só e sem idioma. Falta a outra língua e marcar as cinco como `inglês` ou `espanhol` (minúsculo, com acento). Hoje o simulado abre sem a escolha de idioma. Precisa do caderno com a versão que falta (ver também as 4 de espanhol acima).
 - Regra nova de gabarito de fonte não oficial (duas fontes concordando): o Matheus aprovou em 28/11, mas ainda não está no `CLAUDE.md`; ele precisa confirmar para eu gravar lá.
 - Questão 1042: resolvida (gabarito D, de volta à prova completa, PR #31).
 - Questões 2261 e 2477 (ENEM 2014, banco antigo): não são das provas do Drive novo (outra aplicação ou dia).
