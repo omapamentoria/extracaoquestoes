@@ -122,6 +122,13 @@ for ij in INTS:
             q.update({"statement":r["statement"],"alternativas":r["alternativas"],"apos_alternativas":r["apos_alternativas"],"fontes":r["fontes"],
                       "imagens":imgs,"tem_imagem":"sim" if imgs else "nao",**fixos(r)})
             rel["banco antigo: texto do PDF oficial"]+=1
+        elif corr.get(r["origem_texto"],{}).get("atualiza_texto"):
+            # correcao feita a mao que muda o texto de questao ja publicada (ex.: texto-base que estava colado na questao
+            # vizinha): texto, fontes e imagens da extracao corrigida; id, gabarito, comentario e classificacao ficam
+            imgs=[webp(s_,f"{q['id']}_n{k}.webp") for k,s_ in enumerate(r["imagens_src"],1)]
+            q.update({"statement":r["statement"],"alternativas":r["alternativas"],"apos_alternativas":r["apos_alternativas"],"fontes":r["fontes"],
+                      "imagens":imgs,"tem_imagem":"sim" if imgs else "nao"})
+            rel["antigas com texto corrigido à mão"]+=1
         elif dv and not dn:
             # questao antiga extraida com erro: texto e imagens da extracao nova (mesmo id, gabarito, comentario e classificacao)
             imgs=[webp(s_,f"{q['id']}_n{k}.webp") for k,s_ in enumerate(r["imagens_src"],1)]
