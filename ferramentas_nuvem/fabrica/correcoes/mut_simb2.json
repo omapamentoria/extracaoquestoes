@@ -1,1 +1,413 @@
-{}
+{
+ "P9582-Q074": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As escadas flutuantes em cascata feitas em concreto armado são um elemento arquitetônico arrojado, que confere leveza a uma estrutura intrinsecamente massiva. Essas escadas são apoiadas somente na extremidade superior (normalmente em uma parede) e no chão. O esquema abaixo mostra as forças aplicadas na escada pela parede (\\(\\vec{F}_{\\mathrm{P}}\\)) e pelo chão (\\(\\vec{F}_{\\mathrm{C}}\\)), além da força peso (\\(m\\vec{g}\\)) aplicada pela Terra, todas pertencentes a um plano vertical.\n\n{{img:1}}\n\nCom base nesse esquema, é correto afirmar que"
+   ]
+  ],
+  "motivo": "recorte: vetores (setas sobre F_P, F_C e mg) que o PDF não traduzia; enunciado refeito com \\vec; figura e alternativas conferidas (a-d iguais ao texto extraído)"
+ },
+ "P9585-Q021": {
+  "alternativas": {
+   "A": "9!.",
+   "B": "9!/2!.",
+   "C": "9!/(2! 2!).",
+   "D": "9!/(2! 2! 2!)."
+  },
+  "motivo": "recorte: 4 alternativas a) 9!. b) 9!/2!. c) 9!/(2! 2!). d) 9!/(2! 2! 2!). (extrator tinha só 2, em duas colunas); enunciado conferido"
+ },
+ "P9585-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A soma dos valores de \\(x\\) que resolvem a equação\n\n\\(\\dfrac{\\dfrac{1}{2}+\\dfrac{1}{3}}{\\dfrac{x}{4}+\\dfrac{1}{x}}=\\dfrac{1}{2}\\)\n\né igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "14/3.",
+   "B": "16/3.",
+   "C": "18/3.",
+   "D": "20/3."
+  },
+  "motivo": "recorte: equação (1/2+1/3)/(x/4+1/x)=1/2 lida na imagem (o extrator a tinha desmontada); alternativas a) 14/3. b) 16/3. c) 18/3. d) 20/3."
+ },
+ "P9585-Q023": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{fonte:1}}\n\nSejam \\(p(x)\\) e \\(q(x)\\) polinômios de grau 2 tais que \\(p(0) < q(0)\\). Sabendo que \\(p(1) = q(1)\\) e \\(p(-1) = q(-1)\\), o gráfico de \\(f(x) = p(x) - q(x)\\) pode ser representado por"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}",
+   "B": "{{img:2}}",
+   "C": "{{img:3}}",
+   "D": "{{img:4}}"
+  },
+  "motivo": "recorte: sinais < e − (símbolos sem tradução) lidos: p(0) < q(0), p(−1)=q(−1), f(x)=p(x)−q(x); alternativas a-d são os 4 gráficos (imagens 1-4); o cabeçalho 'O texto abaixo será utilizado nas questões 24 e 25' que estava grudado na alternativa D foi retirado (pertence às questões 24-25); texto depois das alternativas (texto-base PRODES das questões 24 e 25, coluna da direita da página) retirado desta questão e levado para a Q024",
+  "apos_alternativas": ""
+ },
+ "P9585-Q024": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**O texto abaixo será utilizado nas questões 24 e 25.**\n\nO projeto PRODES – Monitoramento do desmatamento das formações florestais na Amazônia Legal -, do INPE (Instituto Nacional de Pesquisas Espaciais), monitora as áreas desmatadas da Amazônia legal e mantém um registro da área desmatada por ano. Um levantamento sobre esses dados a partir de 2016 mostrou que em 2019 houve um acréscimo de 35% da área desmatada em relação a 2018, de 45% em relação a 2017 e de 28% em relação a 2016.\n\n(Fonte: http://terrabrasilis.dpi.inpe.br. Acessado em 12/12/2020.)\n\nSabendo que a soma das áreas desmatadas nos anos de 2017, 2018 e 2019 foi de 24.600 km<sup>2</sup>, a área desmatada no ano de 2019 está entre"
+   ]
+  ],
+  "motivo": "recorte da página: enunciado e alternativas conferidos (iguais); acrescentado o texto-base PRODES (coluna da direita: 'O texto abaixo será utilizado nas questões 24 e 25', vindo do fim da Q023), com a fonte; a Q025 também precisa desse texto-base"
+ },
+ "P9585-Q026": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se \\(f(x) = \\log_{10}(x)\\) e \\(x > 0\\), então \\(f(1/x) + f(100x)\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "2.",
+   "C": "3.",
+   "D": "4."
+  },
+  "motivo": "recorte: f(x)=log_10(x) e x>0 (símbolo > sem tradução); alternativas a) 1. b) 2. c) 3. d) 4."
+ },
+ "P9585-Q027": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere que os ângulos internos de um triângulo formam uma progressão aritmética. Dado que \\(a, b, c\\) são as medidas dos lados do triângulo, sendo \\(a < b < c\\), é correto afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(b^2 + ac = a^2 + c^2\\).",
+   "B": "\\(a^2 + bc = b^2 + c^2\\).",
+   "C": "\\(a^2 - bc = b^2 + c^2\\).",
+   "D": "\\(b^2 - ac = a^2 + c^2\\)."
+  },
+  "motivo": "recorte: a<b<c e as 4 alternativas lidas: a) b²+ac=a²+c² b) a²+bc=b²+c² c) a²−bc=b²+c² d) b²−ac=a²+c² (extrator embaralhou a ordem e perdeu os sinais −)"
+ },
+ "P9585-Q028": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura abaixo exibe um quadrado \\(ABCD\\) em que \\(M\\) é o ponto médio do lado \\(CD\\).\n\n{{img:1}}\n\nCom base na figura, \\(\\operatorname{tg}(\\theta) + \\operatorname{tg}(\\alpha)\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "7.",
+   "B": "6.",
+   "C": "5.",
+   "D": "4."
+  },
+  "motivo": "recorte: enunciado com tg(θ)+tg(α); figura mantida; alternativas a) 7. b) 6. c) 5. d) 4."
+ },
+ "P9585-Q029": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere \\(a, b, c, d\\) termos consecutivos de uma progressão aritmética de números reais com razão \\(r \\neq 0\\). Denote por \\(D\\) o determinante da matriz\n\n\\(\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}\\).\n\nÉ correto afirmar que \\(\\dfrac{D}{r^2}\\) vale"
+   ]
+  ],
+  "alternativas": {
+   "A": "−1",
+   "B": "−2.",
+   "C": "−3.",
+   "D": "−4."
+  },
+  "motivo": "recorte: razão r≠0, matriz 2x2 (a b; c d), D/r²; alternativas a) −1 b) −2. c) −3. d) −4. (sinais − sem tradução no extrator)"
+ },
+ "P9585-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(x\\) um número real tal que os primeiros três termos de uma progressão geométrica infinita são \\(1,\\ 2x,\\ -3x + 1\\), nesta ordem. Sabendo que todos os termos da progressão são positivos, a soma de todos eles é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "3/2.",
+   "B": "2.",
+   "C": "5/2.",
+   "D": "3."
+  },
+  "motivo": "recorte: termos 1, 2x, −3x+1 (sinal − sem tradução); alternativas a) 3/2. b) 2. c) 5/2. d) 3."
+ },
+ "P9585-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, considere a reta de equação \\(x + 2y = 4\\), sendo \\(A, B\\) os pontos de interseção dessa reta com os eixos coordenados. A equação da reta mediatriz do segmento de reta \\(AB\\) é dada por"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2x - y = 3\\).",
+   "B": "\\(2x - y = 5\\).",
+   "C": "\\(2x + y = 3\\).",
+   "D": "\\(2x + y = 5\\)."
+  },
+  "motivo": "recorte: reta x+2y=4; alternativas a) 2x−y=3. b) 2x−y=5. c) 2x+y=3. d) 2x+y=5. (sinais − sem tradução no extrator)"
+ },
+ "P9585-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No início do expediente do dia 16 de março de 2020, uma farmácia colocou à disposição dos clientes um frasco cilíndrico de 500 ml (500 cm<sup>3</sup>) de álcool em gel para higienização das mãos. No final do expediente, a coluna de álcool havia baixado 5 cm. Sabendo que a base do cilindro tem diâmetro de 6 cm e admitindo o mesmo consumo de álcool em gel nos dias seguintes, calcula-se que o frasco ficou vazio no dia"
+   ]
+  ],
+  "motivo": "recorte: enunciado e alternativas conferidos (17, 18, 19 e 20 de março); texto corrido refeito sem a quebra de coluna e cm³ em sobrescrito; texto depois das alternativas ('Nas questões de 33 a 40, sempre que necessário, use π = 3 e g = 10 m/s²') é instrução geral das questões 33-40, não da Q032; retirado",
+  "apos_alternativas": ""
+ },
+ "P9585-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura abaixo mostra o braço de um toca-discos de vinil. Nela são indicadas, nos seus respectivos pontos de atuação, as seguintes forças: peso do braço (\\(\\vec{P}_B\\)), peso do contrapeso (\\(\\vec{P}_C\\)) e força normal aplicada pelo suporte do braço (\\(\\vec{N}\\)). Para que o braço fique em equilíbrio, é necessário que a soma dos torques seja igual a zero. No caso do braço da figura, o módulo do torque de cada força em relação ao ponto \\(O\\) (suporte do braço) é igual ao produto do módulo da força pela distância do ponto de aplicação da força até \\(O\\). Adote torque positivo para forças que tendem a acelerar o braço no sentido horário e torque negativo para o sentido anti-horário. Sendo \\(|\\vec{P}_C| = 1{,}5\\) N, \\(|\\vec{P}_B| = 0{,}3\\) N e \\(|\\vec{N}| = 1{,}8\\) N, qual deve ser a distância \\(D\\) do contrapeso ao ponto \\(O\\) para que o braço fique em equilíbrio?\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,0 cm.",
+   "B": "2,4 cm.",
+   "C": "3,6 cm.",
+   "D": "6,0 cm."
+  },
+  "motivo": "recorte: vetores P_B, P_C, N com seta e módulos |P_C|=1,5 N, |P_B|=0,3 N, |N|=1,8 N lidos; figura (braço, 12 cm, D) mantida depois do enunciado; alternativas a) 2,0 cm b) 2,4 cm c) 3,6 cm d) 6,0 cm"
+ },
+ "P9585-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A força de atrito cinético entre a agulha e um disco de vinil tem módulo \\(|\\vec{F}_{at}| = 8{,}0\\times10^{-3}\\) N. Sendo o módulo da força normal \\(|\\vec{N}| = 2{,}0\\times10^{-2}\\) N, o coeficiente de atrito cinético, \\(\\mu_c\\), entre a agulha e o disco é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,6 × 10<sup>−5</sup>.",
+   "B": "5,0 × 10<sup>−2</sup>.",
+   "C": "4,0 × 10<sup>−1</sup>.",
+   "D": "2,5 × 10<sup>0</sup>."
+  },
+  "motivo": "recorte: |F_at|=8,0×10⁻³ N e |N|=2,0×10⁻² N com vetores e barras de módulo; μ_c; alternativas a) 1,6×10⁻⁵ b) 5,0×10⁻² c) 4,0×10⁻¹ d) 2,5×10⁰"
+ },
+ "P9585-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A diferença de potencial elétrico, \\(U\\), é proporcional à corrente elétrica, \\(i\\), em um trecho de um circuito elétrico resistivo, com constante de proporcionalidade dada pela resistência equivalente, \\(R_{\\mathrm{eq}}\\), no trecho do circuito. Além disso, no caso de resistores dispostos em série, a resistência equivalente é dada pela soma das resistências (\\(R_{\\mathrm{eq}} = R_1 + R_2 + \\ldots\\)). A corrente elétrica, \\(i_B\\), no trecho \\(B\\) do circuito abaixo é três vezes maior que a corrente elétrica no trecho \\(A\\), ou seja, \\(i_B/i_A = 3\\). Quanto vale a resistência \\(R_{B2}\\)?\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,0 Ω.",
+   "B": "14 Ω.",
+   "C": "18 Ω.",
+   "D": "66 Ω."
+  },
+  "motivo": "recorte: R_eq=R1+R2+... entre parênteses e a razão i_B/i_A=3 (barra de fração sem tradução) lidos; figura do circuito mantida; alternativas a) 2,0 Ω b) 14 Ω c) 18 Ω d) 66 Ω"
+ },
+ "P9587-Q015": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As figuras abaixo ilustram, respectivamente, os gráficos\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "2.",
+   "C": "3.",
+   "D": "4."
+  },
+  "motivo": "recorte: a imagem 1 já traz o resto da frase ('das funções y=f(x) e y=g(x)'), os dois gráficos e 'Então f(g(−1)) − g(f(1)) vale:'; mantida como está depois da frase inicial; alternativas a) 1. b) 2. c) 3. d) 4."
+ },
+ "P9587-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A parábola \\(y = -x^2 + bx + c\\) intercepta o eixo \\(x\\) nos pontos \\((p, 0)\\) e \\((q, 0)\\). Sabe-se que ela intercepta uma única vez cada uma das retas dadas pelas equações \\(y = 2x + 1\\) e \\(y = 1 - \\dfrac{x}{2}\\). O valor de \\(p + q\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "2/3.",
+   "B": "3/4.",
+   "C": "4/3.",
+   "D": "3/2."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "recorte: enunciado era todo desenhado em 4 imagens de fórmula (parábola y=−x²+bx+c, pontos (p,0) e (q,0), retas y=2x+1 e y=1−x/2, valor de p+q) e as alternativas a) 2/3. b) 3/4. c) 4/3. d) 3/2.; transcrito em texto"
+ },
+ "P9587-Q023": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O polinômio \\(p(x) = 2x^3 + ax^2 + bx + c\\) é divisível por \\(2x^2 - x + 4\\). O valor de \\(c + 2b - a\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "9.",
+   "B": "15.",
+   "C": "21.",
+   "D": "25."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "recorte: enunciado era uma imagem; transcrito: p(x)=2x³+ax²+bx+c divisível por 2x²−x+4, valor de c+2b−a; alternativas a) 9. b) 15. c) 21. d) 25."
+ },
+ "P9587-Q024": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No dia 23 de março de 2021, um navio encalhou no canal de Suez, no Egito. A embarcação tinha 400 metros de comprimento e 60 metros de largura. No ponto onde aconteceu o acidente, o canal de Suez não tem mais do que 200 metros de largura. Abaixo apresentamos uma foto de satélite e uma figura representando a situação. O\n\n{{img:1}}\n\nDados:\n\n• \\(\\cos(2\\theta) = 2\\cos^2(\\theta) - 1\\)\n\n• \\(\\operatorname{sen}(2\\theta) = 2\\operatorname{sen}(\\theta)\\cos(\\theta)\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(400\\sqrt{2-\\sqrt{2}} - 60\\sqrt{2+\\sqrt{2}} \\approx 195{,}3\\)",
+   "B": "\\(200\\sqrt{2-\\sqrt{2}} - 15\\sqrt{2+\\sqrt{2}} \\approx 125{,}4\\)",
+   "C": "\\(200\\sqrt{2-\\sqrt{2}} + 15\\sqrt{2+\\sqrt{2}} \\approx 180{,}8\\)",
+   "D": "\\(200\\sqrt{3-\\sqrt{3}} - 15\\sqrt{3+\\sqrt{3}} \\approx 192{,}6\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "recorte: a imagem 1 continua a frase ('O ângulo α indicado na figura abaixo mede 67,5°.'), traz foto, figura e 'A largura do canal, ... é:'; mantida; Dados cos(2θ)=2cos²(θ)−1 (era imagem 2) e sen(2θ)=2sen(θ)cos(θ) transcritos; alternativas (imagens 3-6) transcritas: 400√(2−√2)−60√(2+√2)≈195,3; 200√(2−√2)−15√(2+√2)≈125,4; 200√(2−√2)+15√(2+√2)≈180,8; 200√(3−√3)−15√(3+√3)≈192,6 (conferidas numericamente)"
+ },
+ "P9587-Q058": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A força gravitacional exercida pelo Sol sobre a sonda *Solar Parker* tem módulo dado por \\(F_{\\mathrm{Sol}} = GMm/r^2\\), sendo \\(G \\simeq 6{,}7\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}\\) a constante gravitacional universal, \\(M = 2{,}0\\times10^{30}\\) kg a massa do Sol, \\(m\\) a massa da sonda, e \\(r\\) a distância entre a sonda e o centro do Sol. Sendo \\(r = 1{,}0\\times10^{7}\\) km (aproximadamente a distância atingida pela sonda em abril de 2021), qual é o módulo da aceleração gravitacional do Sol na referida posição?"
+   ]
+  ],
+  "motivo": "recorte: G ≃ 6,7×10⁻¹¹ (sinal ≃ sem tradução) e F_Sol = GMm/r² lidos; alternativas conferidas (iguais)"
+ },
+ "P9587-Q059": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A órbita do Columbia era aproximadamente circular, e o módulo da aceleração gravitacional na órbita era \\(g_{\\mathrm{orb}} = 1{,}4\\ \\mathrm{m/s^2}\\). A força resultante centrípeta é desempenhada pela força gravitacional exercida pela Lua, ou seja, \\(\\vec{F}_{\\mathrm{cp}} = m_{\\mathrm{Columbia}}\\,\\vec{g}_{\\mathrm{orb}}\\). Sendo o módulo da velocidade do Columbia \\(v = 1600\\ \\mathrm{m/s}\\), qual foi aproximadamente o período \\(T\\) da órbita?"
+   ]
+  ],
+  "motivo": "recorte: vetores F_cp e g_orb com seta (F_cp = m_Columbia g_orb, vetorial) lidos; alternativas conferidas (iguais)"
+ },
+ "P9587-Q060": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A viagem desde o Columbia até a superfície da Lua foi realizada no Módulo Lunar Eagle, formado por dois estágios: um usado na descida e outro, na subida. A massa seca do estágio de subida, ou seja, sem contar a massa do combustível (quase totalmente consumido na viagem de volta), era \\(m \\simeq 2500\\) kg. Considere que o módulo da aceleração gravitacional seja aproximadamente constante e dado por \\(g \\simeq g_{\\mathrm{orb}} = 1{,}4\\ \\mathrm{m/s^2}\\) desde a superfície lunar até a órbita do Columbia, que se situava a uma altitude \\(h = 110\\) km. Qual é a variação da energia potencial gravitacional do estágio de subida (massa seca que reencontra o Columbia) na viagem de volta?"
+   ]
+  ],
+  "motivo": "recorte (ampliado): m ≃ 2500 kg e g ≃ g_orb = 1,4 m/s² (sinal ≃ sem tradução); alternativas conferidas (iguais)"
+ },
+ "P9589-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A pele humana detecta simultaneamente, com uma sensibilidade que sistemas artificiais não conseguem reproduzir, vibrações, forças estáticas, textura e escorregamento de objetos sobre sua superfície. Sensores tácteis que apresentassem respostas análogas à pele humana seriam muito desejáveis. A figura a seguir ilustra um modelo simples, utilizado no estudo da resposta da pele humana. Na referida figura, estão representados o peso \\(\\vec{P}\\) do bloco, a força normal \\(\\vec{N}\\), a força de atrito \\(\\vec{f}_{at}\\) aplicada pela superfície da pele no bloco de massa \\(m\\) e uma força externa \\(\\vec{F}\\) aplicada na mola. A constante de mola é \\(k = 10\\) N/m, e a massa do bloco é \\(m = 4\\) g. Na iminência de movimento, a deformação da mola é \\(\\Delta x = 3\\) mm em relação ao seu comprimento de equilíbrio. Qual é o coeficiente de atrito estático entre o bloco e a pele?\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "8,8 × 10<sup>−7</sup>.",
+   "B": "1,1 × 10<sup>−6</sup>.",
+   "C": "7,5 × 10<sup>−1</sup>.",
+   "D": "1,3 × 10<sup>0</sup>."
+  },
+  "motivo": "recorte: vetores P, N, f_at e F com seta, k=10 N/m, m=4 g, Δx=3 mm lidos; figura do bloco mantida depois do enunciado; alternativa d) é 1,3 × 10⁰ (o extrator tinha '100'); a) 8,8×10⁻⁷ b) 1,1×10⁻⁶ c) 7,5×10⁻¹"
+ },
+ "P9589-Q046": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A seguir, são apresentadas quatro funções, definidas para \\(x \\in \\mathbb{R}\\); são também apresentados quatro esboços de gráficos.\n\n**Funções:**\n\n\\(f(x) = \\operatorname{sen}(x) + \\pi/4\\)\n\n\\(g(x) = \\cos\\left(x + \\dfrac{\\pi}{4}\\right) - \\operatorname{sen}\\left(x + \\dfrac{\\pi}{4}\\right)\\)\n\n\\(h(x) = \\operatorname{sen}(x - \\pi/4)\\)\n\n\\(p(x) = \\cos(x) + \\operatorname{sen}(x)\\)\n\n**Gráficos:**\n\n{{img:1}}\n\nA opção que descreve corretamente a correspondência entre as funções e seus gráficos é:"
+   ]
+  ],
+  "motivo": "recorte: x ∈ ℝ e as 4 funções lidas: f(x)=sen(x)+π/4; g(x)=cos(x+π/4)−sen(x+π/4) (parênteses grandes e frações π/4 desenhados); h(x)=sen(x−π/4); p(x)=cos(x)+sen(x); gráficos (i)-(iv) mantidos em uma imagem; alternativas conferidas (iguais)"
+ },
+ "P9589-Q051": {
+  "motivo": "recorte: o conjunto dos reais ℝ (símbolo desenhado) restaurado em 'x ∈ ℝ, x ≠ 1'; alternativas e pergunta conferidas (iguais) com o recorte (a pergunta; o texto-base fica fora do recorte)",
+  "statement_sub": [
+   [
+    "definida\\ para\\ \\*x\\*\\ ∈\\ ,\\ \\*x\\*\\ ≠\\ 1",
+    "definida para *x* ∈ ℝ, *x* ≠ 1"
+   ]
+  ]
+ },
+ "P9589-Q053": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para qual valor de \\(a\\) o sistema de equações lineares\n\n\\(\\begin{cases} ax - y = |a|, \\\\ (4 - 5a^2)x + ay = 1 \\end{cases}\\)\n\nadmite infinitas soluções?"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "2.",
+   "C": "−1.",
+   "D": "−2."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "recorte: sistema com chave: ax − y = |a| (módulo de a no segundo membro, que o extrator trazia como 'a') e (4−5a²)x + ay = 1; imagem 1 era só o cabeçalho 'QUESTÃO 53' (removida); alternativas a) 1. b) 2. c) −1. d) −2."
+ },
+ "P9591-Q034": {
+  "alternativas": {
+   "A": "1300 km.",
+   "B": "1400 km.",
+   "C": "1500 km.",
+   "D": "4900 km."
+  },
+  "motivo": "recorte: enunciado conferido (a=−5,0 m/s², v0=7000 m/s, t=200 s); alternativas a) 1300 km. b) 1400 km. c) 1500 km. d) 4900 km. (extrator só tinha 2, em duas colunas)"
+ },
+ "P9591-Q036": {
+  "motivo": "recorte (ampliado): R ≃ 8 J/mol.K (símbolo ≃ sem tradução); alternativas a) 1,38×10⁻³ b) 9,00×10¹ c) 7,20×10² d) 2,88×10³ (todas em m³)",
+  "statement_sub": [
+   [
+    "\\*R\\*\\ \\ 8\\ J/mol\\.K",
+    "*R* ≃ 8 J/mol.K"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,38 × 10<sup>−3</sup> m<sup>3</sup>.",
+   "B": "9,00 × 10<sup>1</sup> m<sup>3</sup>.",
+   "C": "7,20 × 10<sup>2</sup> m<sup>3</sup>.",
+   "D": "2,88 × 10<sup>3</sup> m<sup>3</sup>."
+  }
+ },
+ "P9591-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um corpo em queda nas proximidades da superfície terrestre sofre a ação da força gravitacional e da força de resistência do ar, \\(\\vec{F}_{\\mathrm{ar}}\\); essa última atua em sentido oposto à força gravitacional. Nos primeiros instantes, \\(\\vec{F}_{\\mathrm{ar}} \\simeq \\vec{0}\\) se o corpo parte do repouso. À medida que a velocidade aumenta, \\(\\vec{F}_{\\mathrm{ar}}\\) também aumenta. Com isso, a aceleração do corpo diminui gradativamente, tornando-se praticamente nula a partir de certo momento. Desse ponto em diante, o corpo passa a cair com velocidade constante, chamada de <u>velocidade terminal</u>. Um objeto de massa \\(m = 200\\) g é solto a partir de certa altura e atinge a velocidade terminal após determinado tempo. Qual é o módulo da força de resistência do ar depois que o objeto atinge a velocidade terminal?"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,20 N.",
+   "B": "2,0 N.",
+   "C": "200 N.",
+   "D": "2000 N."
+  },
+  "motivo": "recorte: vetores F_ar com seta, F_ar ≃ 0 (vetor nulo) e m = 200 g lidos; alternativas a) 0,20 N. b) 2,0 N. c) 200 N. d) 2000 N.; o cabeçalho e texto 'Texto comum às questões 39 e 40' que estava grudado na alternativa B foi retirado (é texto-base das Q39-40; levado para a Q040)"
+ },
+ "P9591-Q040": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto comum às questões 39 e 40.**\n\nA neurotransmissão no organismo humano pode ter origem química ou elétrica. O entendimento das sinapses elétricas ocorreu só mais recentemente, graças a estudos avançados das propriedades elétricas dos neurônios. As propriedades mecânicas dos neurônios – como a elasticidade – são, por seu turno, importantes para a compreensão do desenvolvimento deles.\n\nEm um experimento destinado a investigar propriedades elásticas, uma diminuta ponta aplica uma força \\(\\vec{F}\\) na superfície do neurônio, produzindo uma deformação \\(\\Delta L\\) de forma análoga a uma mola (ver figura). Foram estudados dois neurônios distintos, designados pelos índices 1 e 2, que foram submetidos à ação de forças idênticas (\\(\\vec{F}_1 = \\vec{F}_2\\)). As deformações observadas foram \\(\\Delta L_1 = 20\\) nm e \\(\\Delta L_2 = 30\\) nm. Se \\(k_1 = 9{,}0\\times10^{-6}\\) N/m é a constante elástica para o neurônio 1, pode-se deduzir que o valor de \\(k_2\\) é\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "4,0 × 10<sup>−6</sup> N/m.",
+   "B": "6,0 × 10<sup>−6</sup> N/m.",
+   "C": "13,5 × 10<sup>−6</sup> N/m.",
+   "D": "20,25 × 10<sup>−6</sup> N/m."
+  },
+  "motivo": "recorte: vetores F, F1=F2 e ΔL, ΔL1=20 nm, ΔL2=30 nm, k1=9,0×10⁻⁶ N/m lidos; figura (mola e neurônio) mantida; alternativas a) 4,0 b) 6,0 c) 13,5 d) 20,25 (×10⁻⁶ N/m); acrescentado o texto-base 'Texto comum às questões 39 e 40' (que veio grudado na alternativa B da Q038, texto lido no recorte da Q038); a Q039 do P9591 também precisa desse texto-base"
+ }
+}

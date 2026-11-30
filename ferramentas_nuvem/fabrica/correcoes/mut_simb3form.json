@@ -1,1 +1,175 @@
-{}
+{
+ "P9591-Q064": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções \\(f(x) = 2x + c\\) e \\(g(x) = 5 - 6x\\), com \\(c > 0\\). Sejam \\(P\\) e \\(Q\\) os pontos de interseção, com o eixo \\(y\\), dos gráficos de \\(y = f(g(x))\\) e \\(y = g(f(x))\\), respectivamente.\n\nPara que a origem seja o ponto médio do segmento \\(PQ\\), qual deverá ser o valor de \\(c\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "2.",
+   "C": "3.",
+   "D": "4."
+  },
+  "motivo": "Recorte lido: funções f(x)=2x+c e g(x)=5-6x (o f estava desenhado), gráficos y=f(g(x)) e y=g(f(x)); 4 alternativas a) 1, b) 2, c) 3, d) 4 (extrator tinha fundido em 2 linhas)."
+ },
+ "P9592-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Mudanças climáticas têm influenciado correntes de ar na alta atmosfera. Em particular, na região do Atlântico Norte, onde ventos fortes geralmente sopram de oeste para leste, os tempos de voos têm sofrido alterações. Em uma viagem de Baltimore (EUA) a Londres (Reino Unido), o tempo total de voo é igual a oito horas quando não há vento em toda a trajetória. Considere agora uma viagem subdividida em três trechos (A, B e C), conforme a figura a seguir. No trecho B, na direção de oeste para leste, há vento com velocidade constante de módulo \\(\\left|\\vec{v}_{\\text{vento,solo}}\\right| = 250\\) km/h, <u>em relação ao solo</u>.\n\n{{img:1}}\n\nSendo, nos três trechos, o módulo da velocidade média do avião <u>em relação ao vento</u> \\(\\left|\\vec{v}_{\\text{avião,vento}}\\right| = 750\\) km/h, podemos afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "o módulo da velocidade média do avião <u>em relação ao solo</u> no trecho B é \\(\\left|\\vec{v}_{\\text{avião,solo}}\\right| = 500\\) km/h, e o tempo de viagem no mesmo trecho é \\(\\Delta t = 4{,}0\\) h.",
+   "B": "o módulo da velocidade média do avião <u>em relação ao solo</u> no trecho B é \\(\\left|\\vec{v}_{\\text{avião,solo}}\\right| = 500\\) km/h, e o tempo de viagem no mesmo trecho é \\(\\Delta t = 2{,}0\\) h.",
+   "C": "o módulo da velocidade média do avião <u>em relação ao solo</u> no trecho B é \\(\\left|\\vec{v}_{\\text{avião,solo}}\\right| = 1000\\) km/h, e o tempo de viagem no mesmo trecho é \\(\\Delta t = 4{,}0\\) h.",
+   "D": "o módulo da velocidade média do avião <u>em relação ao solo</u> no trecho B é \\(\\left|\\vec{v}_{\\text{avião,solo}}\\right| = 1000\\) km/h, e o tempo de viagem no mesmo trecho é \\(\\Delta t = 2{,}0\\) h."
+  },
+  "motivo": "Recorte lido: os símbolos desenhados eram setas de vetor e barras de módulo |v⃗_vento,solo|=250 km/h, |v⃗_avião,vento|=750 km/h e |v⃗_avião,solo| nas 4 alternativas (500/4,0; 500/2,0; 1000/4,0; 1000/2,0); figura (trechos A, B, C; 2000 km) mantida."
+ },
+ "P9592-Q010": {
+  "motivo": "Recorte lido: setas de vetor sobre F_Terra, F_Lua e a (aceleração resultante) e o sinal ≈ em d ≈ 380 000 km; figuras A e B mantidas. (O texto 'Texto comum às questões 9 e 10' do começo não aparece no recorte; é texto-base compartilhado, não mexi.)",
+  "statement_sub": [
+   [
+    "gravitacionais\\\n\\\n\\ \\ \\\n\\ \\ \\\nda\\ Terra,\\ \\*F\\*<sub>Terra</sub>\\ ,\\ e\\ da\\ Lua,\\ \\*F\\*<sub>Lua</sub>\\ ,",
+    "gravitacionais da Terra, \\(\\vec{F}_{\\text{Terra}}\\), e da Lua, \\(\\vec{F}_{\\text{Lua}}\\),"
+   ],
+   [
+    "representa\\\n\\\na\\ componente\\ da\\ aceleração\\\n\\\n\\\n\\\nresultante\\ a\\ das\\ forças\\ \\*F\\*<sub>Terra</sub>\\ e\\ \\*F\\*<sub>Lua</sub>\\ ao\\ longo\\ da\\ referida\\ linha,\\ sendo\\ r\\ a\\ distância\\ ao\\ centro\\ da\\ Terra\\ e\\ d\\ \\ 380\\ 000\\ km",
+    "representa a componente da aceleração resultante \\(\\vec{a}\\) das forças \\(\\vec{F}_{\\text{Terra}}\\) e \\(\\vec{F}_{\\text{Lua}}\\) ao longo da referida linha, sendo \\(r\\) a distância ao centro da Terra e \\(d \\approx 380\\,000\\) km"
+   ]
+  ]
+ },
+ "P9592-Q017": {
+  "motivo": "Recorte lido: a legenda do gráfico 'Self-identification in US Bureau of Labor Statistics, 2021' traz um círculo cheio (●) e 'AI model output' traz um losango vazio (◇); legenda fica fora da imagem do gráfico, então foi acrescentada abaixo do subtítulo.",
+  "statement_sub": [
+   [
+    "\\ \\ \\\nand\\ how\\ a\\ generative\\ AI\\ model\\ tends\\ to\\ portray\\ them\\.",
+    "  \nand how a generative AI model tends to portray them.\n\n● Self-identification in US Bureau of Labor Statistics, 2021   ◇ AI model output"
+   ]
+  ]
+ },
+ "P9592-Q054": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(f(x) = x - 2\\) e \\(g(x) = x^2 - 4x\\) funções reais. A quantidade de números \\(x \\in \\mathbb{Z}\\) que satisfazem à inequação \\(g(f(x)) < 0\\) é:"
+   ]
+  ],
+  "motivo": "Recorte lido: o conjunto desenhado é ℤ (inteiros): x ∈ ℤ; f(x)=x−2, g(x)=x²−4x, inequação g(f(x))<0. Alternativas 2, 3, 4, 5 conferidas."
+ },
+ "P9592-Q056": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\((a_n)_{n \\in \\mathbb{N}} = (a_1, a_2, a_3, \\ldots)\\) uma progressão aritmética de razão \\(r\\) e seja \\((s_1, s_2, s_3, \\ldots)\\) a sequência definida por \\(s_n = a_1 + \\cdots + a_n\\), isto é, o seu \\(n\\)-ésimo termo é a soma dos \\(n\\) primeiros termos da sequência \\((a_n)_{n \\in \\mathbb{N}}\\). Sabendo que 168, 220 e 279 são termos consecutivos da sequência \\((s_n)_{n \\in \\mathbb{N}}\\), a razão da progressão aritmética \\((a_n)_{n \\in \\mathbb{N}}\\) é:"
+   ]
+  ],
+  "motivo": "Recorte lido: o símbolo desenhado nos índices é ℕ (n ∈ ℕ), 4 vezes; s_n = a_1 + ⋯ + a_n; alternativas 5, 7, 9, 11 conferidas."
+ },
+ "P9599-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Historicamente, a região do Oriente Médio vive uma série de conflitos envolvendo alianças e disputas por interesses econômicos, geopolíticos e religiosos. Por exemplo, o chamado eixo da resistência é formado por um conjunto de países e grupos rebeldes sob influência do Irã. Esse eixo se define por confrontar forças militares ocidentais, como no caso dos Estados Unidos e de Israel. O mapa a seguir mostra a localização dos países e grupos sob influência do Irã.\n\n{{fonte:1}}\n\n**Localização dos países e grupos sob influência do Irã**\n\n{{img:1}}\n\nA partir dessas informações, assinale a alternativa que apresenta corretamente as <u>disputas</u> e as <u>alianças</u> do Irã com grupos étnicos, militares e religiosos dentro dos países indicados no mapa."
+   ]
+  ],
+  "alternativas": {
+   "A": "**Disputas:** com a minoria sunita do islamismo (Iraque); com o Estado Islâmico (Síria). **Alianças:** com os Houthis (Iêmen); com o Hezbollah (Líbano).",
+   "B": "**Disputas:** com os Houthis (Iêmen); com o Estado Islâmico (Síria). **Alianças:** com a minoria sunita do islamismo (Iraque); com o Hezbollah (Líbano).",
+   "C": "**Disputas:** com a minoria sunita do islamismo (Iraque); com o Hezbollah (Líbano). **Alianças:** com os Houthis (Iêmen); com o Estado Islâmico (Síria).",
+   "D": "**Disputas:** com os Houthis (Iêmen); com o Hezbollah (Líbano). **Alianças:** com a minoria sunita do islamismo (Iraque); com o Estado Islâmico (Síria)."
+  },
+  "motivo": "Recorte lido: as alternativas são linhas de uma tabela de 2 colunas (Disputas | Alianças) que o extrator embaralhou; refeitas linha a linha (a, b, c, d) como 'Disputas: ... Alianças: ...'; lixo 'com a minoria sunita do / com os Houthis' do fim do enunciado removido; mapa mantido."
+ },
+ "P9599-Q051": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere\n\n\\(A = \\{\\, x \\in \\mathbb{N} : |x-5| \\geq 2 \\text{ e } |x-11| \\leq 9 \\,\\}\\).\n\nQuantos números primos pertencem ao conjunto \\(A\\)?"
+   ]
+  ],
+  "motivo": "Recorte lido: o símbolo desenhado é ℕ (x ∈ ℕ); A = { x ∈ ℕ : |x−5| ≥ 2 e |x−11| ≤ 9 }; o 'ℕ' que tinha caído dentro de 'Quantos números' foi removido; alternativas 5, 6, 7, 8 conferidas."
+ },
+ "P9600-Q017": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a matriz \\(A(x)\\) dada por\n\n\\(A(x) = \\begin{pmatrix} 2-x & 1 & -3 \\\\ -7 & -3-x & 9 \\\\ 0 & 3 & 1-x \\end{pmatrix}\\),\n\nem que \\(x\\) é um número real. Você que é fã do Vestibular Unicamp deve se lembrar dela: foi assunto da questão 7 da prova de matemática da segunda fase do Vestibular Unicamp de 1987. A opção que melhor representa o gráfico de \\(y = \\det(A(x))\\) é"
+   ]
+  ],
+  "motivo": "Recorte lido: matriz 3×3 com linhas (2−x, 1, −3), (−7, −3−x, 9), (0, 3, 1−x), entre parênteses grandes desenhados; alternativas a–d são 4 gráficos (imagens mantidas)."
+ },
+ "P9600-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tábua de marés consiste em uma tabela com informações sobre o horário e a altura das marés altas e baixas em algumas localidades litorâneas. Essa informação é muito utilizada no turismo, na visitação de piscinas naturais, atividade melhor aproveitada quando a maré está baixa.\n\nEm um determinado dia, a tábua de maré de uma praia é modelada pela função\n\n\\(A(t) = \\frac{7}{10}\\,\\mathrm{sen}\\left(\\frac{\\pi}{12}(2t+3)\\right) + \\frac{13}{10}\\),\n\ncom \\(0 \\leq t \\leq 24\\) em que \\(A(t)\\) é a altura da maré em metros no tempo \\(t\\) medido em horas. Considerando essas informações, a maré estava no ponto mais baixo às"
+   ]
+  ],
+  "alternativas": {
+   "A": "06h e 18h.",
+   "B": "06h30 e 18h30.",
+   "C": "07h e 19h.",
+   "D": "07h30 e 19h30."
+  },
+  "motivo": "Recorte lido: A(t) = (7/10)·sen[(π/12)(2t+3)] + 13/10, com 0 ≤ t ≤ 24 (parênteses e π desenhados); 4 alternativas a) 06h e 18h, b) 06h30 e 18h30, c) 07h e 19h, d) 07h30 e 19h30 (extrator tinha fundido em 2 linhas)."
+ },
+ "_fora": {
+  "P9600-Q020": "Texto e fórmulas lidos no recorte (A = {(x,y)∈ℝ²; x≥0, 0≤y≤f(x)}, f(x)=1/3^x; B com n∈ℤ, n≥0; alternativas 9/10, 3/9, 3/2, 40/27), mas a segunda figura (retângulos sob a curva) está com a imagem cortada: faltam o eixo x, os números 0–4, o 'x' e as reticências '...' que aparecem no recorte da prova. Precisa recortar de novo a figura 2 antes de publicar."
+ },
+ "P9600-Q021": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a matriz\n\n\\(M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}\\)\n\nem que as entradas \\(a, b, c, d\\) formam, nessa ordem, uma PA de razão negativa. Sabendo que o determinante de \\(M\\) é −8 e o traço de \\(M\\), ou seja, a soma dos elementos da diagonal principal de \\(M\\), vale −4, o valor de \\(a\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "−1.",
+   "C": "5.",
+   "D": "−5."
+  },
+  "motivo": "Recorte lido: matriz M 2×2 (a b / c d) entre parênteses desenhados; determinante −8, traço −4; alternativas a) 1, b) −1, c) 5, d) −5 (extrator tinha fundido em 2 linhas)."
+ },
+ "P9600-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a região sombreada da figura a seguir consistindo de um quadrado com vértices nos pontos (0,0), (1,1), (-1,1) (0,2).\n\n{{img:1}}\n\nO conjunto que descreve essa região é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\{(x,y) \\in \\mathbb{R}^2 : |x| \\geq y \\geq 2-|x|\\}\\).",
+   "B": "\\(\\{(x,y) \\in \\mathbb{R}^2 : |x| \\leq y \\leq 2-|x|\\}\\).",
+   "C": "\\(\\{(x,y) \\in \\mathbb{R}^2 : |x| \\geq y \\geq 2+|x|\\}\\).",
+   "D": "\\(\\{(x,y) \\in \\mathbb{R}^2 : |x| \\leq y \\leq 2+|x|\\}\\)."
+  },
+  "motivo": "Recorte lido: alternativas a) |x| ≥ y ≥ 2−|x|, b) |x| ≤ y ≤ 2−|x|, c) |x| ≥ y ≥ 2+|x|, d) |x| ≤ y ≤ 2+|x|, todas {(x,y) ∈ ℝ² : ...} (chaves, ℝ e barras de módulo desenhadas); figura do quadrado mantida."
+ },
+ "P9600-Q039": {
+  "motivo": "Recorte lido: o título do gráfico é 'Brasil, população residente por cor/raça, 1872-2022 (%).' (estava desenhado e saiu como (cid:N)); legenda pardos/brancos/pretos já faz parte da imagem. Obs.: o início do enunciado ('Textos para as questões 31 e 32...') é texto-base compartilhado, não aparece no recorte, não mexi.",
+  "statement_sub": [
+   [
+    "Brasil\\(cid:25\\)\\(cid:24\\)\\(cid:23\\)O\\(cid:23\\)\\(cid:21\\)la\\(cid:20\\)\\(cid:19\\)O\\(cid:24\\)r\\(cid:18\\)si\\(cid:17\\)\\(cid:18\\)\\(cid:16\\)\\(cid:15\\)\\(cid:18\\)\\(cid:24\\)\\(cid:23\\)Or\\(cid:24\\)\\(cid:14\\)Or\\(cid:13\\)ra\\(cid:20\\)a\\(cid:25\\)\\(cid:24\\)\\(cid:12\\)\\(cid:11\\)\\(cid:10\\)\\(cid:9\\)\\-\\(cid:9\\)\\(cid:7\\)\\(cid:9\\)\\(cid:9\\)\\(cid:24\\)\\(cid:6\\)\\(cid:5\\)\\(cid:4\\)•",
+    "Brasil, população residente por cor/raça, 1872-2022 (%)."
+   ]
+  ]
+ },
+ "P9600-Q056": {
+  "motivo": "Recorte lido: título do gráfico 'Americans' Views of Deportations' e a palavra 'some' em negrito em 'Among those who support some deportation'; as duas figuras (barras Total e barras de condições) estão completas e mantidas.",
+  "statement_sub": [
+   [
+    "\\(cid:27\\)\\(cid:29\\)\\(cid:28\\)r\\(cid:25\\)\\(cid:24\\)a\\(cid:22\\)s",
+    "**Americans' Views of Deportations**"
+   ],
+   [
+    "s\\(cid:30\\)\\(cid:29\\)\\(cid:28\\)",
+    "**some**"
+   ]
+  ]
+ }
+}
