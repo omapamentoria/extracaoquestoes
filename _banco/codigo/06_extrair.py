@@ -45,7 +45,7 @@ else:
 OUT = os.path.join(B, "questoes", P["vestibular"] or "outros", P["ano"] or "sem_ano", PID)
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True); os.makedirs(os.path.join(OUT, "revisao"), exist_ok=True)
 DPI_FIG = 300; DPI_DET = 100
-RE_Q_ENEM = re.compile(r"^(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s+0*(\d{1,3})\b" if not OCR else r"^(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
+RE_Q_ENEM = re.compile(r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s+0*(\d{1,3})\b" if not OCR else r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # PUC-SP 2018: "• Questão 5 •"   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
 RE_Q_NUM = re.compile(r"^0*(\d{1,3})\s*(?:[.)–-]+\s+\S|[.)]+(?=[A-Za-zÀ-ÿ“\"(])|[.]\s*$)")   # "43.Observe" (UPE: sem espaco depois do ponto)
 RE_IDIOMA = re.compile(r"(?i)(op[çc][ãa]o|opci[óo]n)\W*(de\W*)?(l[íi]ngua\W*)?(estrangeira\W*)?(ingl[êe]s|espanhol|español)")
 RE_AREA = re.compile(r"(?i)^(CI[ÊE]NCIAS|MATEM[ÁA]TICA|LINGUAGENS|QUEST[ÕO]ES DE)\b")
@@ -130,6 +130,7 @@ def junta_dig(t): return re.sub(r"(?<=\b\d) (?=\d\b)|(?<=\b\d\d) (?=\d\b)|(?<=\b
 def cand_cabecalho(l):
     """[(estilo, numero)] que esta linha pode ser, como inicio de questao"""
     ws = l["ws"]; t = txt_puro(l).strip(); out = []
+    if ws and ws[0]["text"] in ("•", "·", "▪") and len(ws) > 1: ws = ws[1:]   # "• Questão 5 •" (PUC-SP 2018)
     m = RE_Q_ENEM.match(t)
     if m and ws[0]["bold"] and (len(ws) < 2 or ws[1]["bold"]): out.append(("questao", int(m.group(1))))
     t_j = junta_dig(t)      # digitos do numero separados pelo espacamento da fonte ("Questao 9 2", "0 1")
@@ -850,7 +851,7 @@ for pg in paginas:
         for l in agrupa_linhas(sub, CORPO):
             l["col"] = (r[0], r[1]); l["reg"] = ri; l["pg"] = pg["n"]; pg["linhas"].append(l)
             if os.environ.get("DEBUGLIN") and pg["n"] == int(os.environ["DEBUGLIN"]): print("DBGL", ri, round(l["top"]), l["size"], [w["text"] for w in l["ws"]][:8])
-RE_CAB_Q = re.compile(r"^((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$)")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
+RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$)")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
 def chave_rep(l):
     return (frozenset(re.sub(r"\d+", "", w["text"]) for w in l["ws"]) - {""}, round(l["top"] / 10))
 rep = collections.Counter()
