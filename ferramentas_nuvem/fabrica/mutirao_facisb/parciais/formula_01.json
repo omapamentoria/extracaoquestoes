@@ -1,0 +1,535 @@
+{
+ "P6111-Q074": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas desenhadas (raízes quadradas); imagem 1 é a figura da circunferência (mantida)",
+  "alternativas": {
+   "A": "\\(\\sqrt{26}\\).",
+   "B": "\\(\\sqrt{14}\\).",
+   "C": "\\(3\\sqrt{2}\\).",
+   "D": "\\(2\\sqrt{5}\\).",
+   "E": "\\(2\\sqrt{3}\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6115-Q061": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações com π nas alternativas; imagem 1 é o velocímetro (figura, mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{\\pi}{30}\\)",
+   "B": "\\(\\frac{\\pi}{20}\\)",
+   "C": "\\(\\frac{\\pi}{3}\\)",
+   "D": "\\(\\frac{\\pi}{2}\\)",
+   "E": "\\(\\frac{\\pi}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6115-Q062": {
+  "motivo": "conferido no recorte: imagens 2, 3 e 4 são os vetores E, P e N (setas sobre as letras) que ficaram soltos no começo; voltam para os parênteses do enunciado; imagem 1 é a figura da xícara (mantida)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\n\\{\\{img:3\\}\\}\\n\\n\\{\\{img:4\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "peso \\(\\s*\\), empuxo \\(\\s*\\) e normal \\(\\s*\\)",
+    "peso (\\(\\vec{P}\\)), empuxo (\\(\\vec{E}\\)) e normal (\\(\\vec{N}\\))"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P6115-Q070": {
+  "motivo": "conferido no recorte: imagens 3, 4 e 5 são as alternativas A, C e E (2B√2, B√2, 2B); a alternativa D (B) estava vazia e foi lida no recorte; imagens 1 e 2 são figuras (mantidas)",
+  "alternativas": {
+   "A": "\\(2B\\sqrt{2}\\)",
+   "B": null,
+   "C": "\\(B\\sqrt{2}\\)",
+   "D": "\\(B\\)",
+   "E": "\\(2B\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5
+  ]
+ },
+ "P6119-Q064": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações com V0 e g nas alternativas; imagem 1 é a montanha-russa (figura, mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{V_0^2}{g}\\)",
+   "B": "\\(\\frac{2g}{V_0^2}\\)",
+   "C": "\\(\\frac{2V_0^2}{g}\\)",
+   "D": "\\(\\frac{g}{V_0^2}\\)",
+   "E": "\\(\\frac{V_0^2}{2g}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6119-Q068": {
+  "motivo": "conferido no recorte: imagem 2 é a fração d_A/d_B do enunciado; imagem 1 é a figura das cargas (mantida)",
+  "statement_sub": [
+   [
+    "a\\n\\n\\{\\{img:2\\}\\}\\n\\nrazão [^\\n]*? deve ser igual a",
+    "a razão \\(\\frac{d_A}{d_B}\\) deve ser igual a"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6119-Q078": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações (coeficiente angular) nas alternativas; imagem 1 é a malha com a reta (figura, mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{2}{3}\\)",
+   "E": "\\(\\frac{3}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6119-Q079": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são as alternativas com raízes",
+  "alternativas": {
+   "A": "\\(3+2\\sqrt{2}\\)",
+   "B": "\\(6+4\\sqrt{2}\\)",
+   "C": "\\(6+2\\sqrt{5}\\)",
+   "D": "\\(7+4\\sqrt{3}\\)",
+   "E": "\\(4+2\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6119-Q080": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações das alternativas A a E (1/5, 24/25, 7/25, 7/10, 2/5); a E estava misturada com o título da Redação. O enunciado do recorte tem, depois da figura, a frase com sen 36º, cos 36º e o arco ABC, que o extrator não trouxe; as 4 fontes e o texto depois das alternativas são da Redação da página, não da questão, e saem. Imagem 1 é a circunferência trigonométrica (mantida). Gabarito não alterado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na circunferência trigonométrica da figura, os arcos destacados em vermelho têm medidas iguais e o ângulo BÔC mede 36º.\n\n{{img:1}}\n\nConsiderando as aproximações \\(\\operatorname{sen} 36^\\circ = \\frac{3}{5}\\) e \\(\\cos 36^\\circ = \\frac{4}{5}\\) e sendo \\(\\alpha\\) a medida do arco \\(\\overset{\\frown}{ABC}\\), o valor de \\(\\operatorname{sen}\\,\\alpha\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\)",
+   "B": "\\(\\frac{24}{25}\\)",
+   "C": "\\(\\frac{7}{25}\\)",
+   "D": "\\(\\frac{7}{10}\\)",
+   "E": "\\(\\frac{2}{5}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6121-Q069": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações com Ω nas alternativas (a B é mesmo 3/3 Ω no recorte); imagem 1 é o gráfico (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{5}\\) \\(\\Omega\\)",
+   "B": "\\(\\frac{3}{3}\\) \\(\\Omega\\)",
+   "C": "\\(\\frac{3}{5}\\) \\(\\Omega\\)",
+   "D": "\\(\\frac{1}{3}\\) \\(\\Omega\\)",
+   "E": "\\(\\frac{1}{6}\\) \\(\\Omega\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6121-Q075": {
+  "motivo": "conferido no recorte: imagens 1 (segmento QS) e 3 (arco QR) são símbolos do enunciado; imagens 4 e 5 são alternativas; B, D e E estavam vazias e foram lidas no recorte; imagem 2 é a figura (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, o arco de circunferência \\(\\overset{\\frown}{QR}\\) está centrado em P e possui o mesmo comprimento que o segmento de reta \\(\\overline{QS}\\), cuja reta suporte é tangente, em Q, à circunferência que contém o referido arco.\n\n{{img:2}}\n\nSendo A<sub>QR</sub> a área do setor circular de centro P e arco \\(\\overset{\\frown}{QR}\\), e sendo A<sub>PQS</sub> a área do triângulo PQS, é correto afirmar que a diferença A<sub>QR</sub> – A<sub>PQS</sub>, na unidade de medida de comprimento dos dados, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{\\pi}{2}\\)",
+   "B": "\\(-\\pi\\)",
+   "C": "\\(-\\frac{\\pi}{2}\\)",
+   "D": "\\(\\pi\\)",
+   "E": "\\(0\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6121-Q077": {
+  "motivo": "conferido no recorte: imagem 1 é a fórmula A = -log(I/I0) e imagem 2 é I/I0 = 0,32, ambas soltas no começo; voltam para o lugar delas no enunciado (que também tinha hifens de quebra de linha)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em espectrometria, define-se absorbância (A) como sendo a capacidade intrínseca de um material de absorver radiação em determinada frequência. A fórmula de cálculo de A é dada por \\(A = -\\log\\left(\\frac{I}{I_0}\\right)\\), sendo I a intensidade da luz de determinado comprimento de onda, e I<sub>0</sub> a intensidade da luz incidente antes que ela entre na amostra do material. Se determinado material possui \\(\\frac{I}{I_0} = 0{,}32\\), e considerando log 2 = 0,30 nos cálculos finais, o valor numérico de A desse material é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6121-Q078": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são frações nas alternativas",
+  "alternativas": {
+   "A": "\\(\\frac{1}{84}\\)",
+   "B": "\\(\\frac{1}{54}\\)",
+   "C": "\\(\\frac{5}{72}\\)",
+   "D": "\\(\\frac{1}{24}\\)",
+   "E": "\\(\\frac{1}{36}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6121-Q079": {
+  "motivo": "conferido no recorte: imagem 2 é o símbolo do segmento AB (solto no começo; volta para o enunciado); imagens 3 a 7 são as alternativas com 'cm'; imagem 1 é a figura dos quadrados (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica três quadrados, sendo conhecidas as áreas de dois deles. Cada quadrado possui um vértice sobre a reta r e dois sobre a reta s.\n\n{{img:1}}\n\nSendo A e B vértices do quadrado maior e do quadrado menor, respectivamente, a medida do segmento \\(\\overline{AB}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "17 cm",
+   "B": "\\(\\frac{52}{3}\\) cm",
+   "C": "\\(\\frac{49}{3}\\) cm",
+   "D": "16 cm",
+   "E": "\\(\\frac{46}{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6121-Q080": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas com raiz/fração e 'cm' (a E estava misturada com o título da Redação); as 3 fontes e o texto depois das alternativas são da Redação da página, não da questão, e saem; imagem 1 é a seringa (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe as medidas indicadas em uma seringa cilíndrica.\n\n{{img:1}}\n\nO raio interno do cilindro reto que compõe essa seringa é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{\\frac{5}{\\pi}}\\) cm",
+   "B": "\\(\\frac{5}{\\pi}\\) cm",
+   "C": "\\(\\sqrt{\\frac{\\pi}{5}}\\) cm",
+   "D": "\\(\\sqrt{\\frac{10}{\\pi}}\\) cm",
+   "E": "\\(\\frac{10}{\\pi}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6125-Q061": {
+  "motivo": "conferido no recorte: imagem 2 é a fração x/y do enunciado (estava solta no meio); imagens 3 a 7 são frações das alternativas; imagem 1 é o sistema de polias (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O bloco A, homogêneo e com a forma de um paralelepípedo reto-retângulo, é mantido em equilíbrio pelo bloco B por meio de um sistema formado por duas polias e dois fios ideais. Os fios são verticais e estão presos ao bloco A em dois pontos convenientes de modo que sua base se mantenha paralela ao solo horizontal, sem apresentar movimento de rotação ou de translação.\n\n{{img:1}}\n\nSabendo que as distâncias entre as retas verticais que passam pelos fios distam x e y do centro de massa (CM) do bloco A, a razão \\(\\frac{x}{y}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3}{4}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{1}{2}\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6125-Q063": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas com raiz; imagem 1 é a semiesfera (mantida)",
+  "alternativas": {
+   "A": "\\(\\sqrt{3 \\cdot g \\cdot R}\\)",
+   "B": "\\(2 \\cdot \\sqrt{g \\cdot R}\\)",
+   "C": "\\(\\sqrt{g \\cdot R}\\)",
+   "D": "\\(3 \\cdot \\sqrt{g \\cdot R}\\)",
+   "E": "\\(\\sqrt{2 \\cdot g \\cdot R}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q066": {
+  "motivo": "conferido no recorte: a imagem 2 trazia o fim do enunciado (n_A/n_B é igual a) junto com a alternativa A (x/y); as alternativas B a E (imagens 3 a 6) estavam soltas entre os rótulos; n_A ficou sem o índice no texto; imagem 1 é o corpo esférico (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas semiesferas transparentes, A e B, feitas de materiais diferentes, são perfeitamente justapostas, constituindo um único corpo de formato esférico. Esse corpo apresenta um eixo de simetria (E), que passa pelo centro C e é perpendicular às bases das duas semiesferas.\n\n{{img:1}}\n\nUm raio de luz monocromático incide perpendicularmente na semiesfera A em um ponto que dista x do eixo E, atravessa todo o corpo e emerge perpendicularmente à semiesfera B, em um ponto que dista y de E. Sabendo-se que o raio incidente, o raio emergente e o eixo E são coplanares, e que \\(n_A\\) e \\(n_B\\) são os índices de refração absolutos de A e B, a razão \\(\\frac{n_A}{n_B}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{x}{y}\\)",
+   "B": "\\(\\frac{x+y}{y}\\)",
+   "C": "\\(\\sqrt{\\frac{y}{x}}\\)",
+   "D": "\\(\\frac{x+y}{x}\\)",
+   "E": "\\(\\frac{y}{x}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q075": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são as alternativas com raiz e fração (tangente em função de x = cos 10º)",
+  "alternativas": {
+   "A": "\\(\\sqrt{\\frac{1+x^2}{x}}\\)",
+   "B": "\\(\\frac{\\sqrt{1+x^2}}{x}\\)",
+   "C": "\\(\\frac{1-x^2}{x}\\)",
+   "D": "\\(\\frac{\\sqrt{1-x^2}}{x}\\)",
+   "E": "\\(\\sqrt{\\frac{1-x^2}{x}}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6125-Q076": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são as alternativas com raiz; imagem 1 é o gráfico com o retângulo (mantida)",
+  "alternativas": {
+   "A": "\\(3\\sqrt{3}\\)",
+   "B": "\\(2\\sqrt{10}\\)",
+   "C": "\\(4\\sqrt{3}\\)",
+   "D": "\\(2\\sqrt{5}\\)",
+   "E": "\\(5\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q077": {
+  "motivo": "conferido no recorte: imagens 2 a 6 são frações das alternativas; o enunciado perdeu 'que AB, CF, CS e BI são quatro de suas diagonais' (segmentos com traço em cima), lido no recorte; imagem 1 é o hexágono (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, FACISB é um hexágono regular de lado 3 cm, sendo que \\(\\overline{AB}\\), \\(\\overline{CF}\\), \\(\\overline{CS}\\) e \\(\\overline{BI}\\) são quatro de suas diagonais.\n\n{{img:1}}\n\nSorteando-se ao acaso um ponto da região poligonal FACISB, a probabilidade de que ele esteja na região poligonal BPCQ é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{7}{12}\\)",
+   "B": "\\(\\frac{5}{9}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(\\frac{9}{20}\\)",
+   "E": "\\(\\frac{4}{9}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6125-Q078": {
+  "motivo": "conferido no recorte: imagem 1 é o arco BD (símbolo solto no começo); o enunciado perdeu 'um arco de circunferência de centro A e raio AD', lido no recorte; imagem 2 é o bloco de concreto (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa de arquitetura planeja erguer um bloco maciço de concreto, de bases congruentes, sobre parte de um quadrado ABCD, marcado sobre o chão. O lado do quadrado mede 6 m, a altura do bloco de concreto medirá 3 m (BF = DG = CE) e \\(\\overset{\\frown}{BD}\\) é um arco de circunferência de centro A e raio \\(\\overline{AD}\\).\n\n{{img:2}}\n\nAdotando π = 3,1, o volume desse bloco de concreto será igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6127-Q063": {
+  "motivo": "conferido no recorte: imagens 2 a 5 são as alternativas A a D; a E (v0/2) estava vazia por corte no fim do recorte e foi lida na página do PDF; imagem 1 é a figura do garoto (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{v_0}{3}\\)",
+   "B": "\\(\\frac{v_0}{4}\\)",
+   "C": "\\(\\frac{2v_0}{3}\\)",
+   "D": "\\(\\frac{v_0}{6}\\)",
+   "E": "\\(\\frac{v_0}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6127-Q064": {
+  "motivo": "conferido no recorte: imagem 1 é o vetor R_Ar (solto no começo; volta para o parêntese do enunciado); imagem 2 é o veículo (mantida)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "do ar \\(\\s*\\)?\\s*, calculada|do ar , calculada",
+    "do ar (\\(\\vec{R}_{Ar}\\)), calculada"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6127-Q073": {
+  "motivo": "conferido no recorte: imagem 1 era os segmentos PQ e QR; imagem 2 era o arco RP e o ângulo PQR com 'de medida igual a'; ambas eram símbolos do enunciado e voltam para o lugar; imagem 3 é o percurso na malha (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica o percurso do treino de corrida de um atleta de longa distância. A corrida começa no ponto P, depois o atleta segue, em linha reta, até Q e, de lá, também em linha reta, vai até R. Os trechos \\(\\overline{PQ}\\) e \\(\\overline{QR}\\) têm o mesmo comprimento. No trecho de volta, o atleta corre sobre um arco \\(\\overset{\\frown}{RP}\\) de circunferência de centro Q e ângulo central \\(P\\hat{Q}R\\) de medida igual a 120º, chegando novamente ao ponto P e, de lá, segue em linha reta até o ponto C, local onde conclui seu treino.\n\n{{img:3}}\n\nConsiderando a medida indicada na malha quadriculada e adotando no cálculo final π = 3, o percurso total de treino desse atleta tem"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6127-Q074": {
+  "motivo": "conferido no recorte: imagens 2 e 3 são 1/4 e -1/4 (alternativas C e E); as alternativas A (1/2), B (1), D (0) estavam vazias e foram lidas no recorte; imagem 1 é o gráfico (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "1",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "0",
+   "E": "\\(-\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6127-Q075": {
+  "motivo": "conferido no recorte: alternativas A (2) e D (3) estavam como imagem de página inteira, B, C e E eram √3, 2√3/3 e 3√3/2; todas lidas no recorte. A imagem 1 (figura com a tabela de seno/cosseno/tangente e a frase final 'Admitindo que AB = 3 cm e BC = 3√3 cm... PQ') é mantida como está",
+  "alternativas": {
+   "A": "2",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(\\frac{2\\sqrt{3}}{3}\\)",
+   "D": "3",
+   "E": "\\(\\frac{3\\sqrt{3}}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6127-Q077": {
+  "motivo": "conferido no recorte: imagens 2 a 5 são frações das alternativas A a D; a E (1/3) estava vazia por corte no recorte e foi lida na página do PDF; imagem 1 são as cartas (mantida)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{3}\\)",
+   "B": "\\(\\frac{1}{6}\\)",
+   "C": "\\(\\frac{3}{4}\\)",
+   "D": "\\(\\frac{1}{4}\\)",
+   "E": "\\(\\frac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6130-Q068": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são as alternativas com λ1 e λ6",
+  "alternativas": {
+   "A": "\\(\\lambda_1 = \\frac{1}{2}\\lambda_6\\)",
+   "B": "\\(\\lambda_1 = \\frac{1}{4}\\lambda_6\\)",
+   "C": "\\(\\lambda_1 = 2\\lambda_6\\)",
+   "D": "\\(\\lambda_1 = 4\\lambda_6\\)",
+   "E": "\\(\\lambda_1 = 8\\lambda_6\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6130-Q073": {
+  "motivo": "conferido no recorte: imagens 1 a 5 são frações das alternativas",
+  "alternativas": {
+   "A": "\\(\\frac{1}{40}\\)",
+   "B": "\\(\\frac{1}{85}\\)",
+   "C": "\\(\\frac{1}{18}\\)",
+   "D": "\\(\\frac{1}{190}\\)",
+   "E": "\\(\\frac{1}{9}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "_fora": {}
+}
