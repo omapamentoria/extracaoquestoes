@@ -3216,7 +3216,7 @@ for q, r in _montadas:
         bases_q = citadas
     if not base and bases_q: base = bases_q[0]
     saida_q.append({
-        "id": f"{PID}-{q['cod']}", "prova_id": PID, "idioma": q.get("idioma"), "vestibular": P["vestibular"], "ano": P["ano"], "edicao": P["edicao"],
+        "id": f"{PID}-{q['cod']}", "prova_id": PID, "idioma": q.get("idioma"), "vestibular": P["vestibular"], "ano": P["ano"], "edicao": P.get("edicao",""),
         "fase_etapa": P["fase_etapa"], "dia": P["dia"], "caderno": P["caderno"], "numero": q["numero"], "area": q.get("area", ""),
         "texto_base_id": base, "textos_base_ids": bases_q, "enunciado": r["enunciado"], "fontes": r["fontes"], "alternativas": r["alternativas"],
         "apos_alternativas": r.get("apos_alternativas", ""),
