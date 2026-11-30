@@ -5,7 +5,7 @@
 import json,glob,sys,os,re,collections
 R="/home/user/extracaoquestoes"; sys.path[:0]=[R+"/ferramentas_nuvem/enem",R+"/ferramentas_nuvem/fabrica"]
 from catalogo import CAT
-import gab_enem,gab_generico
+import gab_enem,gab_generico,gab_unicamp
 DEST,TMP=sys.argv[1:3]; ok=True
 Q=[q for f in glob.glob(DEST+"/final/partes/*.json") for q in json.load(open(f))]
 FORA=set()
@@ -13,7 +13,7 @@ for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/
     FORA|=set(json.load(open(cf)).get("_fora",{}))
 def oficial(pid,nums):
     c=CAT[pid]; g=R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"]; melhor={}
-    for le in (gab_enem.le,gab_generico.le):
+    for le in ((lambda p,c_:gab_unicamp.le(p,gab_unicamp.VERSAO[pid]),) if pid in gab_unicamp.VERSAO else ())+(gab_enem.le,gab_generico.le):
         try: gg=le(g,c.get("caderno") or None)
         except (SystemExit,Exception): continue
         if sum(k in gg or (k[0],None) in gg for k in nums)>sum(k in melhor or (k[0],None) in melhor for k in nums): melhor=gg
@@ -29,7 +29,7 @@ for pid in sys.argv[3:]:
     def ofi(o): r=todas.get(o); return None if r is None else g.get(chave(r),g.get((r["numero"],None)))
     falta=sorted(esperado-pub); sobra=sorted(pub-esperado); rep=[o for o,n in cont.items() if n>1]
     gab=[(q["id"],q["gabarito"],ofi(q["origem_texto"])) for q in qs if q["gabarito"]!=ofi(q["origem_texto"])]
-    sem5=[q["id"] for q in qs if [a["letra"] for a in q["alternativas"]]!=list("ABCDE")]
+    sem5=[q["id"] for q in qs if [a["letra"] for a in q["alternativas"]] not in (list("ABCDE"),list("ABCD"))]
     vaz=[q["id"] for q in qs if (not q["statement"].strip() and not q.get("imagens")) or any(not a["texto"].strip() for a in q["alternativas"])]
     sub=[q["id"] for q in qs if not q.get("subassunto_codigo")]
     sim=[q["id"] for q in qs if re.search(r"\(cid:|PENDENTE|[-]",json.dumps([q["statement"],q["alternativas"],q.get("apos_alternativas","")],ensure_ascii=False))]

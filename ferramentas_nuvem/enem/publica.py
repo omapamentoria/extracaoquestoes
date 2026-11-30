@@ -36,7 +36,7 @@ def defeitos(q,imgs=None):
     if grudadas(t): d.append("palavras grudadas")
     if "teXto" in t: d.append("versalete")
     if re.search(r"E SUAS TECNOLOGIAS\s+Questões",t): d.append("título de área no texto")
-    if len(alts)!=5 or [a["letra"] for a in alts]!=list("ABCDE"): d.append("alternativas fora do padrão")
+    if [a["letra"] for a in alts] not in (list("ABCDE"),list("ABCD")): d.append("alternativas fora do padrão")
     if any(not a["texto"].strip() for a in alts): d.append("alternativa vazia")
     if not re.sub(r"\{\{[^}]+\}\}","",q["statement"]).strip() and not (imgs if imgs is not None else q.get("imagens")): d.append("enunciado vazio")
     if any(re.search(r"(^|\n)\s*\(?[A-E]\)\s+\S",a["texto"]) for a in alts): d.append("alternativa com outra alternativa dentro")

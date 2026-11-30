@@ -89,7 +89,16 @@ def gabarito():
         qs=json.load(open(pasta(pid)+"/questoes.json")); g=gab_id(pid); cor=CAT[pid].get("caderno") or None
         if not g: P[pid].update(estado="vermelha",motivo="sem gabarito ligado no catálogo"); continue
         melhor=None
-        for nome,le in (("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
+        import gab_unicamp
+        if pid in gab_unicamp.VERSAO:   # UNICAMP: tabela do caderno da prova (a leitura do extrator pega a primeira tabela do PDF)
+            gu=gab_unicamp.le(R+"/"+CAT[g]["caminho"],gab_unicamp.VERSAO[pid])
+            for x in qs:
+                o=gu.get((x["numero"],None))
+                if o is not None:
+                    x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
+                    x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+        for nome,le in ((("gab_unicamp",lambda p,c:gab_unicamp.le(p,gab_unicamp.VERSAO[pid])),) if pid in gab_unicamp.VERSAO else ())+(("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
             try: gg=le(R+"/"+CAT[g]["caminho"],cor)
             except (SystemExit,Exception) as e: continue
             dif=[]
@@ -159,7 +168,7 @@ def problemas(r):
     s=json.dumps([x["statement"],x["alternativas"],x.get("apos_alternativas","")],ensure_ascii=False)
     if "(cid:" in s or re.search(r"[-]",s): m.append(("símbolo","símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)"))
     al=x["alternativas"]
-    if [a["letra"] for a in al]!=list("ABCDE"): m.append(("alternativas","alternativas fora do padrão A–E"))
+    if [a["letra"] for a in al] not in (list("ABCDE"),list("ABCD")): m.append(("alternativas","alternativas fora do padrão A–E"))
     elif any(not a["texto"].strip() for a in al): m.append(("alternativas","alternativa vazia"))
     if not re.sub(r"\{\{[^}]+\}\}","",x["statement"]).strip() and not x["imagens_src"]: m.append(("enunciado","enunciado vazio"))
     if re.search(r"\n\s*\(?A\)\s.+\n\s*\(?B\)\s",x["statement"]): m.append(("alternativas","alternativas dentro do enunciado"))
