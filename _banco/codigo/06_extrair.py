@@ -1838,6 +1838,10 @@ if _cad[ESTILO_Q][0] < 3: ESTILO_Q = None
 # numero solto em negrito so e cabecalho se faz parte da sequencia (numero "1", "2" sob fotos nao e questao)
 CAB_OK = _cad[ESTILO_Q][2] if ESTILO_Q in ("solto", "grande", "lead") else None
 PRIMEIRA_Q, PAG_Q1 = _cad[ESTILO_Q][1] if ESTILO_Q else (1, 1)
+if P.get("vestibular") == "UECE":      # a pagina de instrucoes tem itens "1.", "2."...: a 1a questao de verdade e a 1a "01." depois delas
+    for _pg in paginas:
+        if any(re.match(r"^\s*0?1\s*[.)]\s*\S", txt_puro(_l)) and not re.search(r"(?i)candidato|prova|caderno", txt_puro(_l)[:60]) for _l in _pg["linhas"]):
+            PAG_Q1 = _pg["n"]; break
 _letras = collections.Counter(letra_alt(l) for *_, l in _ord_l)
 ULT_LETRA = "D" if _letras.get("D", 0) >= 5 and _letras.get("E", 0) < 0.3 * _letras.get("D", 0) else "E"
 N_ALT = "ABCDE".index(ULT_LETRA) + 1
@@ -2109,6 +2113,25 @@ for i_it, it in enumerate(itens):
         negrito = all(w["bold"] for w in l["ws"])
         if re.fullmatch(r"(?i)\W*(espa[çc]o\s+(reservado\s+)?(para|de)\s+)?rascunho\W*", t):
             l["uso"] = "rascunho"; continue          # area de rascunho do caderno: nao e conteudo
+        mu = re.fullmatch(r"(?i)\W*L[ÍI]NGUA\s+(espanhola|francesa|inglesa)\W*", t) if P.get("vestibular") == "UECE" and iniciou else None
+        if mu:      # UECE: a mesma faixa de questoes (ex.: 78-85) vem em 3 linguas, uma depois da outra
+            lg = {"e": "espanhol", "f": "francês", "i": "inglês"}[mu.group(1)[0].lower()]
+            if lg not in ordem_idioma:
+                if not ordem_idioma and lg != "espanhol":     # o titulo "LINGUA ESPANHOLA" nao virou linha: a espanhola veio antes
+                    _cv = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+                    m_ = re.search(r"(?is)l[íi]ngua\s+estrangeira\s*\(\s*\d+\s*quest\S*\s*:\s*(\d+)\s*[-–]\s*(\d+)", _cv)
+                    if m_:
+                        faixa_idioma = (int(m_.group(1)), int(m_.group(2)))
+                        for q_ in questoes:
+                            if faixa_idioma[0] <= q_["numero"] <= faixa_idioma[1] and q_.get("idioma") is None: q_["idioma"] = "espanhol"
+                        for tb_ in textos_base:
+                            if tb_.get("faixa") and faixa_idioma[0] <= tb_["faixa"][0] <= faixa_idioma[1] and tb_.get("idioma") is None: tb_["idioma"] = "espanhol"
+                        ordem_idioma.append("espanhol")
+                if ordem_idioma and esperado is not None:
+                    passagem += 1; esperado = faixa_idioma[0]
+                elif esperado is not None: faixa_idioma = (esperado, 999)
+                ordem_idioma.append(lg)
+            idioma = lg; l["uso"] = "titulo de idioma"; ult_linha, ult_it = l, it; continue
         # 2a linha de um titulo de area ("LINGUAGENS, CODIGOS E SUAS" / "TECNOLOGIAS"): continua sendo titulo
         if (negrito and ult_linha is not None and ult_linha.get("uso") == "titulo de area" and ult_it["pg"] == it["pg"]
                 and 0 <= l["top"] - ult_linha["bottom"] < 1.2 * CORPO and re.fullmatch(r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ ,]+", t) and len(t) < 50
@@ -2137,7 +2160,7 @@ for i_it, it in enumerate(itens):
             continue
         if PERFIL == "ssa":
             if not iniciou:
-                if re.match(r"(?i)^texto\s*0?1\b|^texto para", t) or eh_cabecalho(l) == PRIMEIRA_Q or (rotulo_de(i_it) or [0])[0] == PRIMEIRA_Q:
+                if re.match(r"(?i)^texto\s*(0?1|i)\b|^texto para", t) or eh_cabecalho(l) == PRIMEIRA_Q or (rotulo_de(i_it) or [0])[0] == PRIMEIRA_Q:
                     iniciou = True
                 elif negrito and RE_AREA.match(t):
                     # o 1o titulo de area ("LINGUAGENS...", "Questoes de 01 a 23") marca o inicio do conteudo:
@@ -2534,6 +2557,10 @@ def monta(bloco, prefixo, eh_questao):
 # ------------------------------------------------------------------ gabarito
 def le_gabarito(ids=None):
     gab = {}
+    if ids is None and P.get("vestibular") == "UECE" and (P.get("gabarito_ids") or "").split():   # UECE: leitor proprio (gabarito do caderno, 3 linguas)
+        sys.path.insert(0, os.path.join(RAIZ, "ferramentas_nuvem", "fabrica")); import gab_uece
+        _gid = (P.get("gabarito_ids") or "").split()[0]
+        return {(k[0] if k[1] is None else k): v for k, v in gab_uece.le(os.path.join(RAIZ, CAT[_gid]["caminho"]), P.get("gabarito_caderno") or "1").items()}, [_gid]
     # arquivos de gabarito primeiro; depois as resolucoes comentadas (simulados SAS/Bernoulli so tem resolucao)
     res_ids = (P.get("resolucao_ids") or "").split() if ids is None else []
     ids = ((P.get("gabarito_ids") or "").split() + res_ids) if ids is None else ids
@@ -2954,7 +2981,7 @@ for tb in textos_base:
     tb_out = {"id": tb["id"], "texto": r["enunciado"], "fontes": r["fontes"], "imagens": r["imagens"], "alertas": r["alertas"],
               "paginas": sorted(tb["caixas"].keys()), "caixas": {str(k): v for k, v in tb["caixas"].items()}, "faixa_questoes": tb.get("faixa")}
     saida_t.append(tb_out)
-SUF = {"inglês": "-ING", "espanhol": "-ESP", None: ""}
+SUF = {"inglês": "-ING", "espanhol": "-ESP", "francês": "-FRA", None: ""}
 # "Texto N" -> texto-base que contem esse texto (por idioma). Usado quando a questao cita um texto especifico.
 RE_CITA = re.compile(r"(?i)\btext(?:o|os|s)?\s+(0*\d{1,2}(?:\s*(?:,|e|and|y)\s*0*\d{1,2})*)\b")
 rotulo_base = {}   # (idioma, numero) -> [(pontos, id)]

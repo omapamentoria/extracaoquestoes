@@ -1,0 +1,315 @@
+{
+ "P8060-Q067": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8060-Q072": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8060-Q073": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8081-Q060": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8083-Q037": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8083-Q058": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8083-Q062": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8083-Q076": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8086-Q058": {
+  "motivo": "hífen conferido no texto do PDF (palavras compostas/ênclise mantêm o hífen; nenhuma quebra de linha a desfazer)"
+ },
+ "P8083-Q014": {
+  "motivo": "seta da função (desenhada) lida no recorte: f : R → R",
+  "statement_sub": [
+   [
+    "f : R R, f\\(x\\)",
+    "f : R → R, f(x)"
+   ]
+  ]
+ },
+ "P8083-Q017": {
+  "motivo": "fórmulas das alternativas lidas no recorte (−√3/2, −√3/3, −√2/3, −√2/2); resto de fórmula solta no fim do enunciado removido",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\\\\\(\\\\widehat\\{√3\\}\\\\\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\frac{\\sqrt{3}}{2}\\).",
+   "B": "\\(-\\frac{\\sqrt{3}}{3}\\).",
+   "C": "\\(-\\frac{\\sqrt{2}}{3}\\).",
+   "D": "\\(-\\frac{\\sqrt{2}}{2}\\)."
+  }
+ },
+ "P8083-Q021": {
+  "motivo": "matriz 3×3 e vetores lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\ASe \\(x, y, z\\).*\\Z",
+    "Se (x, y, z) é a solução da equação matricial \\(\\begin{bmatrix}1&1&1\\\\2&2&1\\\\1&2&1\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}6\\\\7\\\\8\\end{bmatrix}\\), então o produto x.y.z é igual a"
+   ]
+  ]
+ },
+ "P8086-Q016": {
+  "motivo": "alternativas (frações com raiz) lidas no recorte: 8√2/9, 9√2/8, 8√3/9, 9√3/8; fórmula solta no fim do enunciado removida",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\\\\\(\\\\frac\\{8√2\\}\\{9√29\\}\\\\\\)\\.\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{8\\sqrt{2}}{9}\\).",
+   "B": "\\(\\frac{9\\sqrt{2}}{8}\\).",
+   "C": "\\(\\frac{8\\sqrt{3}}{9}\\).",
+   "D": "\\(\\frac{9\\sqrt{3}}{8}\\)."
+  }
+ },
+ "P8086-Q022": {
+  "motivo": "o número real é a (desenhado) e a matriz 3×3 foi lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\AO valor do número real.*\\Z",
+    "O valor do número real \\(a\\) para que o determinante da matriz \\(\\begin{bmatrix}a&2&3\\\\4&5&6\\\\1&7&8\\end{bmatrix}\\) seja igual a –1 é"
+   ]
+  ]
+ },
+ "P8081-Q046": {
+  "motivo": "a imagem 1 é a tabela de dados da prova de Química (outra seção), que o extrator colou no fim da questão; removida",
+  "texto_sub": [
+   [
+    "\\n+\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8086-Q046": {
+  "motivo": "a imagem 1 é a tabela de dados da prova de Química (outra seção), que o extrator colou no fim da questão; removida",
+  "texto_sub": [
+   [
+    "\\n+\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8081-Q020": {
+  "motivo": "a Nota (caixa ao lado das alternativas) estava misturada às alternativas; lida no recorte e movida para o enunciado",
+  "statement_sub": [
+   [
+    "(?s)do segmento IP é igual a\\Z",
+    "do segmento IP é igual a\n\nNota: Considere os triângulos retângulos PO, IPM, . . . Use o teorema de Pitágoras. Se precisar, você pode usar OP = MP – r, onde r é o raio da circunferência."
+   ]
+  ],
+  "alternativas": {
+   "A": "3,5.",
+   "B": "3,0.",
+   "C": "4,0.",
+   "D": "4,5."
+  }
+ },
+ "P8081-Q019": {
+  "motivo": "a 3ª equação do sistema (x + y + z = 12) estava solta como texto-base; sistema reconstruído conforme o enunciado",
+  "statement_sub": [
+   [
+    "(?s)do sistema linear \\{2𝑥 − 𝑦 \\+ 𝑧 = 6\\s*\\n𝑥 \\+ 2𝑦 − 𝑧 = 4\\s*\\n",
+    "do sistema linear \\(\\begin{cases}2x-y+z=6\\\\x+2y-z=4\\\\x+y+z=12\\end{cases}\\) "
+   ]
+  ]
+ },
+ "P8083-Q020": {
+  "motivo": "Alternativa B tem texto sobrando da nota ('Veja que o segmento YP está contido'); a nota completa (na diagonal YW do quadrado) fica no enunciado, conforme recorte.",
+  "alt_sub": {
+   "B": [
+    "\\s*Veja que o segmento YP está contido\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "prolongamento do lado WX do quadrado, é igual a",
+    "prolongamento do lado WX do quadrado, é igual a\n\nNota: Veja que o segmento YP está contido na diagonal YW do quadrado."
+   ]
+  ]
+ },
+ "P8083-Q022": {
+  "motivo": "Alternativas com fração quebrada e '29' solto no enunciado; recorte: A) -29/12, B) -7/12, C) -5/12, D) -19/12.",
+  "statement_sub": [
+   [
+    "é igual a\\s*29\\s*",
+    "é igual a\n\n"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\frac{29}{12}\\).",
+   "B": "\\(-\\frac{7}{12}\\).",
+   "C": "\\(-\\frac{5}{12}\\).",
+   "D": "\\(-\\frac{19}{12}\\)."
+  }
+ },
+ "P8083-Q025": {
+  "motivo": "Itens III e IV colados na mesma linha; recorte mostra IV em linha própria.",
+  "statement_sub": [
+   [
+    "judiciário\\. IV\\.",
+    "judiciário.\n\nIV."
+   ]
+  ]
+ },
+ "P8086-Q004": {
+  "motivo": "Alternativa C: 'Quando' virou fração \\frac{Quando}{Tempo} e a classificação 'Tempo' saiu do texto; no recorte é “Quando” sublinhado/negrito e termina em '– Tempo'.",
+  "alternativas": {
+   "C": "“<u>**Enquanto**</u> a crença popular associa o dia 19 de março às chuvas [...]” (linha 30) e “<u>**Quando**</u> temos boas chuvas nesse período [...]” (linha 48) – Tempo"
+  }
+ },
+ "P8086-Q025": {
+  "motivo": "Alternativa A: ano inicial publicado 1989; o recorte mostra (1889-1930).",
+  "alt_sub": {
+   "A": [
+    "1989-1930",
+    "1889-1930"
+   ]
+  }
+ },
+ "P8081-Q012": {
+  "motivo": "Alternativa A tem fração KaTeX falsa; no recorte o trecho destacado é 'que ele atira de raiva contra um automóvel' seguido de '– Oração subordinada adjetiva restritiva'.",
+  "alternativas": {
+   "A": "“[...] de repente, ao meio do cigarro <u>**que ele atira de raiva contra um automóvel**</u> [...]” (linhas 49-50) – Oração subordinada adjetiva restritiva"
+  }
+ },
+ "P8081-Q018": {
+  "motivo": "Alternativas A-C misturadas com o quadro de Nota (n!, Por exemplo, 4!=24); no recorte as alternativas são só (4!).(7!), (5!).(6!), (5!).(11!).",
+  "alternativas": {
+   "A": "(4!).(7!)",
+   "B": "(5!).(6!)",
+   "C": "(5!).(11!)"
+  }
+ },
+ "P8081-Q015": {
+  "motivo": "Matriz M ficou ilegível (linhas soltas) e o item IV está desordenado ('são IV. todos positivos'); no recorte M é matriz 3x3 [1 2 3;2 0 2;3 2 -1] e o item é 'IV. Os elementos numéricos da matriz produto M²= M.M são todos positivos.'",
+  "statement_sub": [
+   [
+    "de\\s+1 2 3\\s+Matemática, sobre a matriz M = \\[2 0 2 \\], considere estas\\s+3 2 −1\\s+afirmativas\\.",
+    "de Matemática, sobre a matriz \\(M=\\begin{bmatrix}1&2&3\\\\2&0&2\\\\3&2&-1\\end{bmatrix}\\), considere estas afirmativas."
+   ],
+   [
+    "III\\. A matriz M é invertível\\.\\s+Os elementos numéricos da matriz produto M<sup>2</sup>= M\\.M são IV\\.\\s+todos positivos\\.",
+    "III. A matriz M é invertível.\n\nIV. Os elementos numéricos da matriz produto M<sup>2</sup>= M.M são todos positivos."
+   ]
+  ]
+ },
+ "P8081-Q036": {
+  "motivo": "Recorte mostra 'é predominante' (verbo) e o texto publicado traz 'e predominante' sem acento.",
+  "statement_sub": [
+   [
+    "vegetação e predominante",
+    "vegetação é predominante"
+   ]
+  ]
+ },
+ "P8060-Q014": {
+  "motivo": "Expressão embaralhada (fração/linhas soltas); recorte mostra 3log2(36/25)+3log2(6/27)-2log2(16/125)",
+  "statement_sub": [
+   [
+    "(?s)expressão\\s+36.*27\\s*$",
+    "expressão\n\n\\(3\\log_2 \\frac{36}{25} + 3\\log_2\\left(\\frac{6}{27}\\right) - 2\\log_2 \\frac{16}{125}\\) é igual a"
+   ]
+  ]
+ },
+ "P8060-Q016": {
+  "motivo": "Matriz A = [[1/2,0],[0,1/2]] embaralhada; recorte confere",
+  "statement_sub": [
+   [
+    "(?s)Considere as matrizes.*?(?=Se d)",
+    "Considere as matrizes\n\n\\(A = \\begin{bmatrix}\\frac{1}{2} & 0\\\\ 0 & \\frac{1}{2}\\end{bmatrix}\\), \\(A^2 = A \\cdot A\\), \\(A^3 = A^2 \\cdot A\\), ........, \\(A^n = A^{n-1} \\cdot A\\), ........\n\n"
+   ]
+  ]
+ },
+ "P8060-Q019": {
+  "motivo": "Alternativas com raízes corrompidas; recorte: A) raiz 2, B) raiz 6, C) raiz 3, D) raiz 5",
+  "alternativas": {
+   "A": "\\(\\sqrt{2}\\).",
+   "B": "\\(\\sqrt{6}\\).",
+   "C": "\\(\\sqrt{3}\\).",
+   "D": "\\(\\sqrt{5}\\)."
+  }
+ },
+ "P8060-Q021": {
+  "motivo": "Alternativas corrompidas e '2' solto no fim do enunciado; recorte: A) 2/raiz5, B) 8/raiz5, C) 4/raiz5, D) 6/raiz5",
+  "statement_sub": [
+   [
+    "(?s)losango é\\s+2\\s*$",
+    "losango é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{2}{\\sqrt{5}}\\).",
+   "B": "\\(\\frac{8}{\\sqrt{5}}\\).",
+   "C": "\\(\\frac{4}{\\sqrt{5}}\\).",
+   "D": "\\(\\frac{6}{\\sqrt{5}}\\)."
+  }
+ },
+ "P8060-Q039": {
+  "motivo": "Recorte mostra A) raiz de 80 e D) 4 raiz de 15; texto publicado tem simbolos quebrados (\\widehat{ξ80}, \\widehat{4ξ15.}).",
+  "alternativas": {
+   "A": "\\(\\sqrt{80}\\).",
+   "D": "\\(4\\sqrt{15}\\)."
+  }
+ },
+ "P8060-Q043": {
+  "motivo": "Recorte mostra C) raiz de Delta sobre 2A; publicado tem 'ξ∆/2A'.",
+  "alternativas": {
+   "C": "\\(\\sqrt{\\Delta}/2A\\)."
+  }
+ },
+ "P8083-Q015": {
+  "motivo": "raiz de 3 lida no recorte (\\(\\sqrt{3}\\)): 4/3, 8/3, 8/9, 4/9 vezes raiz de 3",
+  "alternativas": {
+   "A": "\\(\\frac{4\\sqrt{3}}{3}\\).",
+   "B": "\\(\\frac{8\\sqrt{3}}{3}\\).",
+   "C": "\\(\\frac{8\\sqrt{3}}{9}\\).",
+   "D": "\\(\\frac{4\\sqrt{3}}{9}\\)."
+  }
+ },
+ "P8083-Q038": {
+  "motivo": "Recorte p9 mostra item III em linha própria; no texto publicado 'III.' está colado ao fim do item II.",
+  "statement_sub": [
+   [
+    "\\(MTST\\)\\. III\\. A luta",
+    "(MTST).\n\nIII. A luta"
+   ]
+  ]
+ },
+ "P8083-Q043": {
+  "motivo": "Vetor AB no recorte é seta sobre AB; o texto tem símbolos combinantes soltos (A⃗⃗⃗⃗B⃗).",
+  "statement_sub": [
+   [
+    "A⃗+B⃗",
+    "\\(\\overrightarrow{AB}\\)"
+   ]
+  ]
+ },
+ "P8083-Q052": {
+  "motivo": "Recorte mostra o item 'Onde se encontram os elétrons...' em um único parágrafo; no texto há quebras de parágrafo no meio da frase.",
+  "statement_sub": [
+   [
+    "negativa e\\s+com massa muito menor do que a dos prótons e\\s+nêutrons\\.",
+    "negativa e com massa muito menor do que a dos prótons e nêutrons."
+   ]
+  ]
+ }
+}
