@@ -1,6 +1,6 @@
 # Fábrica v2 — lote uea
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 11:29 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 13:48 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -14,36 +14,55 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 11:29 (sem IA)
 | P7884 | prova de conhecimentos gerais | verde | 84 | 66 | 18 | 84 | 0 (0) | 0 | não |
 | P7889 | prova 002 | vermelha (gabarito: 1 divergência(s) entre o PDF oficial e a extração) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
 | P7892 | prova de conhecimentos gerais | verde | 84 | 73 | 11 | 84 | 0 (0) | 0 | não |
+| P7852 | UEA - Conhecimentos gerais - Prova I - 2017.pdf | verde | 84 | 66 | 18 | 84 | 0 (0) | 0 | não |
+| P7890 | prova 003 | verde | 36 | 32 | 4 | 36 | 0 (0) | 0 | não |
+| P7891 | prova 004 | vermelha (gabarito: 1 divergência(s) entre o PDF oficial e a extração) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
+| P7893 | SIS I 2017.pdf | vermelha (gabarito: 1 divergência(s) entre o PDF oficial e a extração) | 60 | 0 | 60 | 0 | 0 (0) | 0 | não |
+| P7895 | SIS II 2018.pdf | vermelha (gabarito: 1 divergência(s) entre o PDF oficial e a extração) | 60 | 0 | 60 | 0 | 0 (0) | 0 | não |
+| P7898 | SIS III 2019.pdf | verde | 60 | 49 | 11 | 60 | 0 (0) | 0 | não |
+| P7904 | prova do primeiro ano | verde | 6 | 0 | 6 | 0 | 0 (0) | 0 | não |
+| P7905 | prova do segundo ano | verde | 6 | 0 | 6 | 0 | 0 (0) | 0 | não |
+| P7906 | prova do terceiro ano | vermelha (gabarito: 3 divergência(s) entre o PDF oficial e a extração) | 3 | 0 | 3 | 0 | 0 (0) | 0 | não |
+| P7853 | UEA - Conhecimentos específicos e redação - Prova II - 2017.pdf | vermelha (sem gabarito ligado no catálogo) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
+| P7858 | UEA - Conhecimentos específicos e redação - Prova II - 2018.pdf | vermelha (sem gabarito ligado no catálogo) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
+| P7863 | UEA - Conhecimentos específicos e redação - Prova II - 2019.pdf | vermelha (sem gabarito ligado no catálogo) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
+| P7868 | Prova de Conhecimentos Específicos e Redação.pdf | vermelha (sem gabarito ligado no catálogo) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
+| P7907 | UEA.pdf | vermelha (sem gabarito ligado no catálogo) | 0 | 0 | 0 | 0 | 0 (0) | 0 | não |
+| P7877 | NjU3Mzc2Mg==.pdf | vermelha (sem gabarito ligado no catálogo) | 0 | 0 | 0 | 0 | 0 (0) | 0 | não |
+| P7878 | NjU3Mzc2NA==.pdf | vermelha (sem gabarito ligado no catálogo) | 84 | 0 | 84 | 0 | 0 (0) | 0 | não |
+| P7879 | NjU3Mzc4Mg==.pdf | vermelha (sem gabarito ligado no catálogo) | 0 | 0 | 0 | 0 | 0 (0) | 0 | não |
+| P7880 | NjU3Mzc4Nw==.pdf | vermelha (sem gabarito ligado no catálogo) | 36 | 0 | 36 | 0 | 0 (0) | 0 | não |
 
-**Total:** 491 prontas sem IA, 157 pendentes, 612 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
+**Total:** 638 prontas sem IA, 625 pendentes, 792 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
-- figura: 67
-- prova vermelha: 36
-- alternativas: 15
-- fórmula: 14
-- hífen: 13
+- prova vermelha: 459
+- figura: 72
+- fórmula: 27
+- alternativas: 20
+- hífen: 19
+- não extraída: 12
+- texto depois das alternativas: 9
 - símbolo: 6
-- texto depois das alternativas: 5
 - tabela: 1
 
 Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/uea/`. Mutirão: `ferramentas_nuvem/fabrica/mutirao.py uea`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 491; confiança baixa (para confirmar): 0
+- classificadas: 638; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
-- baixa: 0.1 s
-- extrai: 0.0 s
-- gabarito: 1.7 s
-- casa: 6.9 s
+- baixa: 0.2 s
+- extrai: 133.8 s
+- gabarito: 2.1 s
+- casa: 6.1 s
 - separa: 8.2 s
-- classifica: 29.4 s
-- publica: 11.4 s
-- verifica: 4.0 s
+- classifica: 24.6 s
+- publica: 10.7 s
+- verifica: 4.1 s
 
 ## Verificação
 
@@ -57,4 +76,9 @@ OK P7876 publicadas 26/26 (pendentes fora 10) | prova completa não ok | faltam 
 OK P7883 publicadas 26/26 (pendentes fora 10) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7884 publicadas 66/66 (pendentes fora 18) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7892 publicadas 73/73 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P7852 publicadas 66/66 (pendentes fora 18) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P7890 publicadas 32/32 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P7898 publicadas 49/49 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P7904 publicadas 0/0 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P7905 publicadas 0/0 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 ```
