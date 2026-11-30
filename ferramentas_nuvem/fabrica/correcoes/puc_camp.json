@@ -1,1 +1,885 @@
-{}
+{
+ "P6570-Q041": {
+  "motivo": "conferido com o recorte: estrutura da glicose e equação estão na imagem; 'Glicose' é a legenda da figura (fora da imagem), fica; removido o lixo depois da alternativa E (linha de traços e cabeçalho 'Instruções... 42 a 47' de outra questão)",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6577-Q032": {
+  "motivo": "conferido com o recorte: estrutura da tetraciclina na imagem; 'tetraciclina' é a legenda da figura e fica; enunciado, itens e alternativas conferem"
+ },
+ "P6581-Q011": {
+  "motivo": "conferido com o recorte: enunciado e alternativas conferem (a tabela periódica da página fica como imagem de apoio); tirado o cabeçalho de página 'PUCCAMP-10-Língua Portuguesa / QUÍMICA', desfeitas as quebras de hifenização (con-sidere, fa-velas) e restaurado o asterisco de itálico no início da pergunta",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=<u>Aten)",
+    ""
+   ],
+   [
+    "con-\\n\\nsidere",
+    "considere"
+   ],
+   [
+    "fa-velas",
+    "favelas"
+   ],
+   [
+    "(?<!\\*)Um saco de plástico biodegradável\\* pode",
+    "*Um saco de plástico biodegradável* pode"
+   ]
+  ]
+ },
+ "P6581-Q018": {
+  "motivo": "conferido com o recorte: as 4 estruturas (I a IV) estão inteiras nas imagens; I, II, III e IV são as legendas e ficam; enunciado e alternativas conferem"
+ },
+ "P6581-Q026": {
+  "motivo": "conferido com o recorte: figura da queratina inteira na imagem, sem rótulo solto; removida a linha de traços depois da alternativa E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6581-Q032": {
+  "motivo": "conferido com o recorte: equilíbrios I e II estão na imagem; o quadro 'Dados' (ao lado das alternativas) tinha entrado nas alternativas A e B: tirado de lá e posto depois das alternativas; removida a linha de traços; S2− corrigido",
+  "statement_sub": [
+   [
+    "pelos\\n\\nseguintes",
+    "pelos seguintes"
+   ],
+   [
+    "S<sup>2</sup><sup>−</sup>",
+    "S<sup>2−</sup>"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "\\s*Dados: Força de ácidos e bases: NH<sub>3</sub> = fraca",
+    ""
+   ],
+   "B": [
+    "\\s*HC = forte l",
+    ""
+   ],
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "Dados:\nForça de ácidos e bases:\nNH<sub>3</sub> = fraca\nHCl = forte"
+ },
+ "P6581-Q050": {
+  "motivo": "conferido com o recorte: estrutura do piruvato com a legenda 'Piruvato' dentro da imagem; enunciado, itens I a III e alternativas conferem; juntada a quebra de linha 'é o piruvato'",
+  "statement_sub": [
+   [
+    "é o\\n\\npiruvato",
+    "é o piruvato"
+   ]
+  ]
+ },
+ "P6585-Q029": {
+  "motivo": "conferido com o recorte: QUITINA está dentro da imagem 1 e QUITOSANA é a legenda da imagem 2 (fica como texto); corrigido o hífen quebrado na URL da fonte",
+  "statement_sub": [
+   [
+    "polimeros- biodegradaveis",
+    "polimeros-biodegradaveis"
+   ]
+  ]
+ },
+ "P6585-Q030": {
+  "motivo": "conferido com o recorte: o 'O' solto depois da imagem é parte do desenho do polímero (já está na imagem); removido; a linha dos reagentes ganhou as ligações do desenho (OCN—R—NCO + HO—R'—OH)",
+  "statement_sub": [
+   [
+    "(?<=\\{\\{img:1\\}\\}\\n\\n)O\\n\\n",
+    ""
+   ],
+   [
+    "OCN R NCO \\+ HO R' OH",
+    "OCN—R—NCO + HO—R'—OH"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6664-Q022": {
+  "motivo": "conferido com o recorte: gráfico H1 a H4 inteiro na imagem; a fonte '(Disponível: https://black-smoker.com)' fica como texto; alternativas conferem"
+ },
+ "P6664-Q023": {
+  "motivo": "conferido com o recorte: cladograma OT/VT inteiro na imagem; a figura descartada depois da alternativa E é a tabela periódica da página, que não faz parte da questão; correto"
+ },
+ "P6664-Q030": {
+  "motivo": "conferido com o recorte: as 5 alternativas eram imagens de equações; transcritas em texto; '>' de 'c > 1' estava solto no enunciado e foi recolocado",
+  "statement_sub": [
+   [
+    "com\\s+>\\s+c 1\\.",
+    "com c > 1."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(y = \\sqrt{3}x + \\sqrt{3}\\)"
+   ],
+   [
+    "B",
+    "\\(y = \\sqrt{3}x - \\sqrt{3}\\)"
+   ],
+   [
+    "C",
+    "\\(y = \\sqrt{2}x - \\sqrt{2}\\)"
+   ],
+   [
+    "D",
+    "\\(y = \\sqrt{2}x + \\sqrt{2}\\)"
+   ],
+   [
+    "E",
+    "\\(y = \\sqrt{3}x - \\sqrt{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6704E-Q005": {
+  "motivo": "conferido com o recorte: diagrama na imagem (rótulos 1, 2, 3 dentro dela); os números romanos I, II e III estavam soltos depois de cada afirmação: recolocados no começo de cada item, e expoente 10^-2 juntado",
+  "statement_sub": [
+   [
+    "\\. ressublima em pressões menores que 10<sup>−</sup><sup>2</sup> atm, na temperatura de −190 °C\\.\\s*\\nI\\n",
+    "I. ressublima em pressões menores que 10<sup>−2</sup> atm, na temperatura de −190 °C.\n"
+   ],
+   [
+    "\\. é um sólido em temperatura abaixo de −220 ºC, em qualquer pressão\\.\\s*\\nII\\n",
+    "II. é um sólido em temperatura abaixo de −220 ºC, em qualquer pressão.\n"
+   ],
+   [
+    "\\. se apresenta como líquido, ao nível do mar, na faixa de temperatura de −180 a −170 ºC\\.\\s*\\nIII\\n",
+    "III. se apresenta como líquido, ao nível do mar, na faixa de temperatura de −180 a −170 ºC.\n"
+   ]
+  ]
+ },
+ "P6570-Q018": {
+  "motivo": "o enunciado trazia a questão 21 inteira, os cabeçalhos das questões 18-21 e 22-25 e a imagem do macaco-prego; reescrito só com a questão 18 lida no recorte, precedida do texto-base das questões 18 a 21 (o texto do cabeçalho 22-25 e a imagem 1 pertencem às questões 22 a 25 e saem daqui); alternativas conferem, tirada a linha de traços depois da E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Instruções:</u> Para responder às questões de números 18 a 21 considere o texto abaixo.\n\n*Uma espécie de lagarto libera, de algumas glândulas, uma secreção que exala compostos (feromônios) atraentes para outros indivíduos da espécie.*\n\n(Adaptado de **Pesquisa Fapesp**. n. 135. Maio 2007. p. 37)\n\nEssa espécie de lagarto ocorre desde a América Central até o sul da América do Sul. As diferentes populações são consideradas como pertencentes à mesma espécie porque"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6698E-Q009": {
+  "motivo": "alternativas lidas no recorte (A condensação − C2H6; B adição − C2H6; C condensação − C2H4; D adição − C2H4; E adição − C2H2); no texto extraído a coluna do monômero estava desfeita e A/C repetiam a fórmula",
+  "alternativas_lista": [
+   [
+    "A",
+    "condensação − C<sub>2</sub>H<sub>6</sub>"
+   ],
+   [
+    "B",
+    "adição − C<sub>2</sub>H<sub>6</sub>"
+   ],
+   [
+    "C",
+    "condensação − C<sub>2</sub>H<sub>4</sub>"
+   ],
+   [
+    "D",
+    "adição − C<sub>2</sub>H<sub>4</sub>"
+   ],
+   [
+    "E",
+    "adição − C<sub>2</sub>H<sub>2</sub>"
+   ]
+  ]
+ },
+ "P6577-Q010": {
+  "motivo": "recorte: 'des-/cuidada' é quebra de linha (palavra descuidada); 'desa-/tino' já estava junto; 'encaminhá-los', 'removê-lo', 'acompanhar-lhe' têm hífen de verdade",
+  "alt_sub": {
+   "C": [
+    "des-cuidada",
+    "descuidada"
+   ]
+  }
+ },
+ "P6581-Q001": {
+  "motivo": "recorte: 'estaciona-/mento' (texto) e 'solucio-/nará' (E) são quebras de linha; 'pré-reconhecidas', 'fala-se', 'dispensando-o' têm hífen de verdade",
+  "statement_sub": [
+   [
+    "estaciona-\\*\\n\\n\\*mento",
+    "estacionamento"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "solucio-nará",
+    "solucionará"
+   ]
+  }
+ },
+ "P6581-Q005": {
+  "motivo": "recorte: 'aço-/rianos' é quebra de linha (açorianos); removido da alternativa E o cabeçalho da próxima questão ('Atenção: ... 6 a 8 ...') que o extrator colou, não faz parte da alternativa",
+  "alternativas": {
+   "E": "para ilustrar **Feito a mãos**, foram escolhidos artesãos açorianos que desenharam brinquedos portugueses nas sopeiras e travessas que fabricam."
+  }
+ },
+ "P6581-Q006": {
+  "motivo": "recorte: 'tratáva-/mos' (texto) e 'aglu-/tinadamente' (B) são quebras de linha; 'tem-se' tem hífen de verdade. Obs.: a numeração de linha '5' fica antes de 'os bichos' (início da linha 5 no PDF era 'mos')",
+  "statement_sub": [
+   [
+    "tratáva-\\*\\n\\n5 \\*mos ",
+    "tratávamos*\n\n5 *"
+   ]
+  ],
+  "alt_sub": {
+   "B": [
+    "agluti-nadamente",
+    "aglutinadamente"
+   ]
+  }
+ },
+ "P6585-Q011": {
+  "motivo": "conferido com o recorte: confere (injetá-la, recém-saídas, duplas-hélices têm hífen de verdade; sem hífen incerto)"
+ },
+ "P6585-Q036": {
+  "motivo": "recorte: 'isoa-/mílico' é quebra de linha (isoamílico)",
+  "statement_sub": [
+   [
+    "isoa-mílico",
+    "isoamílico"
+   ]
+  ]
+ },
+ "P6593-Q027": {
+  "motivo": "recorte: 'vome-/ronasal' é quebra de linha (vomeronasal)",
+  "alt_sub": {
+   "D": [
+    "vome-ronasal",
+    "vomeronasal"
+   ]
+  }
+ },
+ "P6593-Q032": {
+  "motivo": "recorte: 'euca-/riótico' é quebra de linha (eucariótico)",
+  "statement_sub": [
+   [
+    "euca-riótico",
+    "eucariótico"
+   ]
+  ]
+ },
+ "P6664-Q037": {
+  "motivo": "recorte: 'acome-/tiam' é quebra de linha (acometiam); demais alternativas conferem. Obs.: o rótulo 'História − Geografia' do enunciado não aparece no recorte (provável cabeçalho de seção)",
+  "alt_sub": {
+   "C": [
+    "acome-tiam",
+    "acometiam"
+   ]
+  }
+ },
+ "P6698E-Q013": {
+  "motivo": "recorte: 'eritro-/poiese' é quebra de linha (eritropoiese); 'sabe-se' tem hífen de verdade",
+  "statement_sub": [
+   [
+    "eritro-poiese",
+    "eritropoiese"
+   ]
+  ]
+ },
+ "P6570-Q021": {
+  "motivo": "questão visível no PDF PUC-CAMP_2008_1D_MEDICINA.pdf, página 4 do arquivo (impressa como página 6), coluna da direita, no topo, antes das 'Instruções: ... questões 22 a 25'; enunciado 'A parte da molécula cis-9-tricoseno mais indicada para ocorrer uma reação de adição é' (A) formada por ligações simples. (B) a que apresenta insaturação. (C) o grupo octila. (D) o grupo – (CH2)12 – (E) o grupo metila. Usa o texto-base das questões 20 e 21 (feromônio cis-9-tricoseno, coluna da esquerda)"
+ },
+ "P6585-Q031": {
+  "motivo": "conferido com o recorte: enunciado, figura e tabela (alternativas em imagem) conferem"
+ },
+ "P6698E-Q006": {
+  "motivo": "ℓ de LiCℓ lido no recorte (enunciado e alternativas); legenda da tabela corrigida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os dados a seguir de eletronegatividade de Pauling.\n\n{{img:1}}\n\n(Adaptado de: Escala de Pauling – Eletronegatividade – Química – InfoEscola)\n\nA ordem crescente de caráter iônico para os compostos LiCℓ, NaF, KI e MgO é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "NaF < MgO < LiCℓ < KI",
+   "B": "NaF < LiCℓ < MgO < KI",
+   "C": "KI < MgO < LiCℓ < NaF",
+   "D": "MgO < KI < LiCℓ < NaF",
+   "E": "KI < NaF < MgO < LiCℓ"
+  }
+ },
+ "P6701E-Q001": {
+  "motivo": "conferido com o recorte: confere (estrutura da nicotina na imagem; alternativas conferem)"
+ },
+ "P6701E-Q003": {
+  "motivo": "'(__**I__**)' normalizado; alternativas completadas com a última coluna (éter/éster) que o extrator havia jogado na Q004; travessões lidos no recorte",
+  "statement_sub": [
+   [
+    "\\(__\\*\\*I__\\*\\*\\)",
+    "(__**I**__)"
+   ]
+  ],
+  "alternativas": {
+   "A": "van der Waals – álcool – álcool – éter.",
+   "B": "van der Waals – fenol – álcool – éster.",
+   "C": "ligação de hidrogênio – álcool – fenol – éster.",
+   "D": "ligação de hidrogênio – fenol – álcool – éter.",
+   "E": "íon-dipolo – álcool – fenol – éter."
+  }
+ },
+ "P6701E-Q004": {
+  "motivo": "removidas as linhas 'éster/éter' soltas (pertencem às alternativas da Q003); alternativas conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=As doenças)",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "vírus – bactéria – vírus",
+   "B": "protozoário – vírus – vírus",
+   "C": "vírus – vírus – bactéria",
+   "D": "vírus – fungo – protozoário",
+   "E": "vírus – vírus – vírus"
+  }
+ },
+ "P6701E-Q006": {
+  "motivo": "(cid:34) é 'ℓ' (NaCℓ, H2O(ℓ), Cℓ2) lido no recorte",
+  "statement_sub": [
+   [
+    "NaC\\(cid:34\\)\\(aq\\)",
+    "NaCℓ(aq)"
+   ],
+   [
+    "O\\(\\(cid:34\\)\\)",
+    "O(ℓ)"
+   ],
+   [
+    "C\\(cid:34\\)<sub>2</sub>\\(g\\)",
+    "Cℓ<sub>2</sub>(g)"
+   ]
+  ]
+ },
+ "P6701E-Q007": {
+  "motivo": "quadro 'Dados' estava grudado nas alternativas A e B; movido para o enunciado; alternativas 0,6 e 0,2 conferem",
+  "statement_sub": [
+   [
+    "aproximadamente,\\Z",
+    "aproximadamente,\n\n**Dados:**\nMassa molar do ácido cítrico = 192 g/mol\nProporção da reação entre o ácido cítrico e o NaOH = 1:3"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,6",
+   "B": "0,2"
+  }
+ },
+ "P6701E-Q008": {
+  "motivo": "quadro 'Dado' (massa molar do etanol) estava grudado na alternativa A; movido para o enunciado; lacunas normalizadas; travessões lidos no recorte",
+  "statement_sub": [
+   [
+    "\\(__\\*\\*I__\\*\\*\\)",
+    "(__**I**__)"
+   ],
+   [
+    "\\(__\\*\\*II__\\*\\*\\)",
+    "(__**II**__)"
+   ],
+   [
+    "\\(__\\*\\*III__\\*\\*\\)",
+    "(__**III**__)"
+   ],
+   [
+    "respectivamente, por\\Z",
+    "respectivamente, por\n\n**Dado:** Massa molar do etanol = 46 g/mol."
+   ]
+  ],
+  "alternativas": {
+   "A": "etanol – 1,5 vezes – bio-óleo.",
+   "B": "etanol – 3 vezes – bio-óleo.",
+   "C": "etanol – 15 vezes – bio-óleo.",
+   "D": "bio-óleo – 3 vezes – etanol.",
+   "E": "bio-óleo – 30 vezes – etanol"
+  }
+ },
+ "P6701E-Q009": {
+  "motivo": "quadro 'Dado' (volume molar = 25 L/mol) estava grudado na alternativa A; movido para o enunciado",
+  "statement_sub": [
+   [
+    "\\*\\*Dado:\\*\\*\\Z",
+    "**Dado:** Volume molar de qualquer gás nas CATP = 25 L/mol"
+   ]
+  ],
+  "alternativas": {
+   "A": "1 × 10<sup>3</sup>"
+  }
+ },
+ "P6701E-Q010": {
+  "motivo": "conferido com o recorte: confere (diagramas em imagem; afirmações e alternativas conferem)"
+ },
+ "P6701E-Q012": {
+  "motivo": "(cid:34) é 'ℓ' (COCℓ2, Cℓ2) nas 5 alternativas; fórmulas de Kc copiadas como no recorte (no recorte, em A e D o '2' final aparece sem subscrito: normalizado para subscrito); lacuna I normalizada",
+  "statement_sub": [
+   [
+    "\\(__\\*\\*I__\\*\\*\\)",
+    "(__**I**__)"
+   ]
+  ],
+  "alternativas": {
+   "A": "COCℓ<sub>2</sub> e Kc = [CO][Cℓ<sub>2</sub>] / [COCℓ<sub>2</sub>]",
+   "B": "COCℓ<sub>2</sub> e Kc = [CO] / [COCℓ<sub>2</sub>][Cℓ<sub>2</sub>]",
+   "C": "COCℓ<sub>2</sub> e Kc = [COCℓ<sub>2</sub>] / [CO][Cℓ<sub>2</sub>]",
+   "D": "CO + Cℓ<sub>2</sub> e Kc = [CO][Cℓ<sub>2</sub>] / [COCℓ<sub>2</sub>]",
+   "E": "CO + Cℓ<sub>2</sub> e Kc = [CO] / [COCℓ<sub>2</sub>][Cℓ<sub>2</sub>]"
+  }
+ },
+ "P6701E-Q015": {
+  "motivo": "conferido com o recorte: confere (alternativas são figuras)"
+ },
+ "P6701E-Q019": {
+  "motivo": "(cid:14) é '+' (Entricitabina + fumarato de tenofovir desoproxila) lido no recorte",
+  "statement_sub": [
+   [
+    "\\* \\(cid:14\\)\\*",
+    " + "
+   ]
+  ]
+ },
+ "P6704E-Q006": {
+  "motivo": "BrCℓ (ℓ não traduzido) lido no recorte, no enunciado e nas alternativas A, D e E",
+  "statement_sub": [
+   [
+    "BrC,",
+    "BrCℓ,"
+   ],
+   [
+    "CO<sub>2</sub>,\\\n\\\nSO<sub>2</sub>\\ e",
+    "CO<sub>2</sub>, SO<sub>2</sub> e"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "BrC",
+    "BrCℓ"
+   ],
+   "D": [
+    "BrC",
+    "BrCℓ"
+   ],
+   "E": [
+    "BrC",
+    "BrCℓ"
+   ]
+  }
+ },
+ "P6577-Q031": {
+  "motivo": "conferido com o recorte: tabela de potenciais e alternativas conferem (cabeçalho de instruções fica fora do recorte)"
+ },
+ "P6581-Q012": {
+  "motivo": "tabela: fórmulas NO3− e NO2− lidas no recorte; removida linha de sublinhados após a alternativa E",
+  "statement_sub": [
+   [
+    "Nitrato\\ \\(NO\\ −\\)\\ 3",
+    "Nitrato (NO<sub>3</sub><sup>−</sup>)"
+   ],
+   [
+    "Nitrito\\ \\(NO\\ −\\)\\ 2",
+    "Nitrito (NO<sub>2</sub><sup>−</sup>)"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    " ?_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6664-Q026": {
+  "motivo": "tabela confere; H+ do cabeçalho com sobrescrito",
+  "statement_sub": [
+   [
+    "íons\\ H\\+\\ \\(mol/L\\)",
+    "íons H<sup>+</sup> (mol/L)"
+   ]
+  ]
+ },
+ "P6664-Q029": {
+  "motivo": "tabela (Ana 7, Bruno 5, Carla 4, Daniel 0) estava colada na alternativa E; posta no enunciado como no recorte; removido cabeçalho de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um torneio de xadrez, Ana, Bruno, Carla e Daniel se enfrentaram uma vez, ou seja, cada um deles participou de três jogos. Uma vitória vale 3 pontos, um empate vale 1 ponto, e uma derrota vale 0 ponto. Ao final do torneio os jogadores acabaram com a seguinte pontuação:\n\n| **Jogador** | **Pontuação Final** |\n|---|---|\n| Ana | 7 |\n| Bruno | 5 |\n| Carla | 4 |\n| Daniel | 0 |\n\nO número de empates nesse torneio foi:"
+   ]
+  ],
+  "alternativas": {
+   "E": "2"
+  }
+ },
+ "P6698E-Q008": {
+  "motivo": "tabela: cargas (Cu²⁺, Pb²⁺, Fe²⁺, Zn²⁺, Aℓ³⁺) e Aℓ lidos no recorte; alternativas D e E com Aℓ(s)",
+  "statement_sub": [
+   [
+    "Cu2<sup>\\+</sup>\\ \\+",
+    "Cu<sup>2+</sup> +"
+   ],
+   [
+    "Pb<sup>2</sup><sup>\\+</sup>\\ \\+",
+    "Pb<sup>2+</sup> +"
+   ],
+   [
+    "Fe2<sup>\\+</sup>\\ \\+",
+    "Fe<sup>2+</sup> +"
+   ],
+   [
+    "Zn2<sup>\\+</sup>\\ \\+",
+    "Zn<sup>2+</sup> +"
+   ],
+   [
+    "\\|\\ A\\ 3<sup>\\+</sup>\\ \\+\\ 3\\ e<sup>−</sup>\\ →\\ A\\ \\(s\\)\\ \\|",
+    "| Aℓ<sup>3+</sup> + 3 e<sup>−</sup> → Aℓ(s) |"
+   ]
+  ],
+  "alternativas": {
+   "D": "Zn(s) e Aℓ(s).",
+   "E": "Pb(s), Zn(s) e Aℓ(s)."
+  }
+ },
+ "P6570-Q004": {
+  "motivo": "conferido com o recorte; na alternativa D os travessos e o itálico de \"chão, casa, quarto\" corrigidos",
+  "alternativas": {
+   "D": "narrador em primeira pessoa ocupa-se prioritariamente com a caracterização do espaço – como se nota pela ocorrência de palavras como *alpendre*, *chão, casa, quarto* –, entendendo-o como determinante do estado psicológico da personagem."
+  }
+ },
+ "P6570-Q013": {
+  "motivo": "o \"Dado: Número de Avogadro\" estava grudado na alternativa A e o sublinhado da E sobrava; (cid:16) do texto-base lido como travessão",
+  "statement_sub": [
+   [
+    "\\n\\nDado:$",
+    ""
+   ],
+   [
+    "estreitos\\* \\(cid:16\\) \\*e principalmente",
+    "estreitos* – *e principalmente"
+   ],
+   [
+    "\\(A\\)\\* \\(cid:16\\)\\*combinado",
+    "(A)* – *combinado"
+   ],
+   [
+    "\\(B\\)\\* \\(cid:16\\) \\*passível",
+    "(B)* – *passível"
+   ],
+   [
+    "\\(C\\)\\* \\(cid:16\\)\\*cálcio",
+    "(C)* – *cálcio"
+   ]
+  ],
+  "alternativas": {
+   "A": "7,2 × 10<sup>20</sup>",
+   "E": "2,4 × 10<sup>25</sup>"
+  },
+  "apos_alternativas": "Dado:\nNúmero de Avogadro = 6,0 × 10<sup>23</sup>"
+ },
+ "P6570-Q014": {
+  "motivo": "recorte lido: Ca2+ com expoente corrigido; alternativas conferem",
+  "statement_sub": [
+   [
+    "Ca<sup>2</sup><sup>\\+</sup>",
+    "Ca<sup>2+</sup>"
+   ]
+  ]
+ },
+ "P6570-Q016": {
+  "motivo": "(cid:16) do texto-base lido como sinal de menos (−15 °C); numerais romanos e alternativas conferem com o recorte",
+  "statement_sub": [
+   [
+    "\\(cid:16\\)\\*15 <sup>o</sup>C",
+    "*−15 °C"
+   ]
+  ]
+ },
+ "P6570-Q022": {
+  "motivo": "equação lida do recorte: FeCO3(s) + 2H+(aq) ⇌ Fe2+(aq) + H2CO3(aq) ⇌ Fe2+(aq) + H2O(ℓ) + CO2(g)",
+  "statement_sub": [
+   [
+    "(?s)FeCO \\(s\\).*?(?=\\n\\nNesse sistema)",
+    "\\(\\mathrm{FeCO_3(s) + 2H^+(aq) \\rightleftharpoons Fe^{2+}(aq) + H_2CO_3(aq) \\rightleftharpoons Fe^{2+}(aq) + H_2O(\\ell) + CO_2(g)}\\)"
+   ]
+  ],
+  "alternativas": {
+   "E": "os íons H<sup>+</sup> são neutralizados."
+  }
+ },
+ "P6570-Q027": {
+  "motivo": "o \"Dado: Massa molar do CO\" estava grudado na alternativa A; conferido com o recorte",
+  "statement_sub": [
+   [
+    "CO<sub>2</sub>\\n\\nformado",
+    "CO<sub>2</sub> formado"
+   ]
+  ],
+  "alternativas": {
+   "A": "10 e 20"
+  },
+  "apos_alternativas": "Dado:\nMassa molar do CO = 28 g/mol"
+ },
+ "P6570-Q031": {
+  "motivo": "nuclídeo 14C (A=14, Z=6) e partículas β− lidos do recorte; legenda Z/A estava grudada na alternativa A",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "\\({}^{14}_{6}\\mathrm{C}\\) é um emissor de partículas \\(\\beta^{-}\\). Após a emissão de uma partícula \\(\\beta^{-}\\), o nuclídeo resultante terá"
+   ]
+  ],
+  "alternativas": {
+   "A": "Z = 5 e A = 14"
+  },
+  "apos_alternativas": "Z = número atômico\nA = número de massa"
+ },
+ "P6570-Q032": {
+  "motivo": "ℓ de HCℓ e KCℓ lido do recorte; (cid:16) do texto-base lido como travessão",
+  "statement_sub": [
+   [
+    "receptor\\* \\(cid:16\\) \\*sistema",
+    "receptor* – *sistema"
+   ],
+   [
+    "radar\\* \\(cid:16\\) \\*para",
+    "radar* – *para"
+   ]
+  ],
+  "alternativas": {
+   "C": "covalentes apolares, como HCℓ.",
+   "D": "iônicas, como KCℓ."
+  }
+ },
+ "P6570-Q033": {
+  "motivo": "Dados (potenciais) e alternativas com E° lidos do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\n\\nDados:.*$",
+    "\n\nDados:\nPotenciais padrão de eletrodo, E° (Volt):\n\n\\(\\mathrm{NiO_2(s) + 2H_2O + 2e^- \\rightarrow Ni(OH)_2(s) + 2\\,OH^-}\\)  +0,49\n\n\\(\\mathrm{Cd(OH)_2(s) + 2e^- \\rightarrow Cd(s) + 2OH^-(aq)}\\)  −0,76"
+   ]
+  ],
+  "alternativas": {
+   "A": "NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s) → Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s); E° = −1,25 V",
+   "B": "NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s) → Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s); E° = +1,25 V",
+   "C": "NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s) → Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s); E° = +2,50 V",
+   "D": "Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s) → NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s); E° = +1,25 V",
+   "E": "Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s) → NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s); E° = −2,50 V"
+  }
+ },
+ "P6570-Q042": {
+  "motivo": "o \"Dado: Massa molar da glicose\" estava grudado na alternativa A; conferido com o recorte",
+  "statement_sub": [
+   [
+    "\\n\\nDado:$",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "570 kJ",
+   "E": "5,7 kJ"
+  },
+  "apos_alternativas": "Dado:\nMassa molar da glicose = 180 g/mol"
+ },
+ "P6570-Q043": {
+  "motivo": "lacunas I, II, III lidas do recorte; alternativa D estava quebrada",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A fotossíntese compreende uma etapa fotoquímica (reações de claro), com liberação de <u>&nbsp;&nbsp;I&nbsp;&nbsp;</u>, e uma etapa química (reações de escuro) em que ocorre liberação de <u>&nbsp;&nbsp;II&nbsp;&nbsp;</u>. Estas etapas ocorrem <u>&nbsp;&nbsp;III&nbsp;&nbsp;</u>.\n\nPara completar corretamente o texto I, II e III devem ser substituídos, respectivamente, por"
+   ]
+  ],
+  "alternativas": {
+   "D": "glicose - O<sub>2</sub> - nas membranas e nos tilacóides."
+  }
+ },
+ "P6585-Q040": {
+  "motivo": "equação lida do recorte (Ca2+ + 2HCO3− ⇌ CaCO3 + H2O + CO2); Dados estavam espalhados pelas alternativas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O calcário pode se formar por reações químicas, como na equação representada a seguir:\n\n\\(\\mathrm{Ca^{2+}(aq) + 2\\,HCO_3^-(aq) \\rightleftharpoons CaCO_3(s) + H_2O(\\ell) + CO_2(g)}\\)\n\nAssim, para cada 1,0 g de CaCO<sub>3</sub> que se forma deve reagir uma quantidade, em mol, de íons bicarbonato, \\(\\mathrm{HCO_3^-}\\), correspondente a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,01"
+   ],
+   [
+    "B",
+    "0,02"
+   ],
+   [
+    "C",
+    "0,03"
+   ],
+   [
+    "D",
+    "0,04"
+   ],
+   [
+    "E",
+    "0,05"
+   ]
+  ],
+  "apos_alternativas": "Dados: Massas molares (g mol<sup>−1</sup>)\n\\(\\mathrm{HCO_3^-} = 61\\)\n\\(\\mathrm{CaCO_3} = 100\\)"
+ },
+ "P6664-Q019": {
+  "motivo": "ℓ de NaCℓ lido do recorte",
+  "alternativas": {
+   "A": "em água do mar, absorvem NaCℓ ativamente pelas brânquias e produzem urina hipotônica.",
+   "B": "em água do mar, secretam NaCℓ ativamente pelas brânquias e produzem urina abundante.",
+   "D": "em água doce, secretam NaCℓ ativamente pelas brânquias e produzem urina hipertônica.",
+   "E": "em água doce, absorvem NaCℓ ativamente pelas brânquias e produzem urina hipotônica."
+  }
+ },
+ "P6664-Q024": {
+  "motivo": "lacunas I a IV lidas do recorte; ℓ de CaCℓ lido do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A formação de íons cálcio ocorre por **I** de elétrons do átomo de cálcio no estado fundamental. Nesse processo forma-se um **II** de carga **III**. Esses íons, quando se unem a íons cloreto, formam o composto de **IV**.\n\nAs lacunas são preenchidas correta e respectivamente por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "ganho − cátion − 2+ − CaCℓ<sub>2</sub>",
+   "B": "perda − ânion − 2+ − CaCℓ<sub>2</sub>",
+   "C": "perda − cátion − 2+ − CaCℓ<sub>2</sub>",
+   "D": "ganho − ânion − + − CaCℓ",
+   "E": "ganho − cátion − + − CaCℓ"
+  }
+ },
+ "P6664-Q027": {
+  "motivo": "equação lida do recorte: Au + 3NO3− + 4Cℓ− + 6H+ → AuCℓ4− + 3NO2 + 3H2O",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n− \\+  \\n.*?\\n\\n3  \\n4(?=\\n\\nAs variações)",
+    "\n\n\\(\\mathrm{Au(s) + 3NO_3^-(aq) + 4C\\ell^-(aq) + 6H^+(aq) \\rightarrow AuC\\ell_4^-(aq) + 3NO_2(g) + 3\\,H_2O(\\ell)}\\)"
+   ]
+  ]
+ },
+ "P6664-Q036": {
+  "motivo": "resistência 0,50 Ω lida do recorte",
+  "statement_sub": [
+   [
+    "\\(cid:525\\)",
+    "Ω"
+   ]
+  ]
+ },
+ "P6577-Q049": {
+  "motivo": "tabela desenhada lida no recorte: alternativas A-E com Carpa/Sapo/Jacaré",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A alternativa que contém dados corretos sobre o revestimento dos animais citados na tabela é"
+   ]
+  ],
+  "alternativas": {
+   "A": "Carpa: com escamas dérmicas; Sapo: sem escamas; Jacaré: com escamas epidérmicas",
+   "B": "Carpa: com escamas epidérmicas; Sapo: sem escamas; Jacaré: com escamas dérmicas",
+   "C": "Carpa: sem escamas; Sapo: com escamas dérmicas; Jacaré: com escamas epidérmicas",
+   "D": "Carpa: com escamas dérmicas; Sapo: com escamas epidérmicas; Jacaré: com escamas dérmicas",
+   "E": "Carpa: com escamas epidérmicas; Sapo: com escamas dérmicas; Jacaré: sem escamas"
+  }
+ },
+ "P6581-Q039": {
+  "motivo": "frase com lacunas I, II, III e tabela A-E transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)As fibras musculares estriadas.*$",
+    "As fibras musculares estriadas das patas de trás dos sapos necessitam de energia para que eles possam pular.\n\nAs células musculares armazenam grande quantidade de um (I), denominado de (II), formado por inúmeras moléculas de (III).\n\nAssinale a alternativa que completa corretamente a frase acima."
+   ]
+  ],
+  "alternativas": {
+   "A": "I: polissacarídio; II: amido; III: sacarose",
+   "B": "I: polipeptídio; II: glicogênio; III: sacarose",
+   "C": "I: polissacarídio; II: glicogênio; III: glicose",
+   "D": "I: polipeptídio; II: miosina; III: aminoácidos",
+   "E": "I: polinucleotídio; II: miosina; III: glicose"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6581-Q042": {
+  "motivo": "tabela desenhada lida no recorte (Ovos, Segmentação, Destino do blastóporo, Anexos embrionários)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Assinale a alternativa que contém características do desenvolvimento embrionário de sapos, rãs e pererecas."
+   ]
+  ],
+  "alternativas": {
+   "A": "Ovos: isolécitos; Segmentação: total igual; Destino do blastóporo: boca; Anexos embrionários: ausentes",
+   "B": "Ovos: alécitos; Segmentação: total desigual; Destino do blastóporo: ânus; Anexos embrionários: presentes",
+   "C": "Ovos: centrolécitos; Segmentação: superficial; Destino do blastóporo: boca; Anexos embrionários: presentes",
+   "D": "Ovos: telolécitos; Segmentação: discoidal; Destino do blastóporo: ânus; Anexos embrionários: presentes",
+   "E": "Ovos: heterolécitos; Segmentação: total desigual; Destino do blastóporo: ânus; Anexos embrionários: ausentes"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6585-Q021": {
+  "motivo": "equilíbrio químico desenhado transcrito em KaTeX; sublinhado de rodapé removido da alternativa E",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O pH determina a dureza total – quantidade de sais de cálcio e magnésio dissolvidos – num aquário. Considerando o equilíbrio químico a seguir, em pH = 6,8,\n\n\\(\\mathrm{Ca^{2+}(aq) + 2\\,HCO_3^{-}(aq) \\rightleftharpoons CaCO_3(s) + H_2O(\\ell) + CO_2(g)}\\)\n\ne a adequação do pH para 7,2 para abrigar um peixe betta, conclui-se que ocorrerá"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6704E-Q008": {
+  "motivo": "alternativas com núcleo e tempo lidas do recorte",
+  "alternativas": {
+   "A": "\\(^{69}_{31}\\mathrm{Ga}\\) e 5,7",
+   "B": "\\(^{68}_{30}\\mathrm{Zn}\\) e 5,7",
+   "C": "\\(^{68}_{30}\\mathrm{Zn}\\) e 6,8",
+   "D": "\\(^{68}_{29}\\mathrm{Cu}\\) e 5,7",
+   "E": "\\(^{68}_{29}\\mathrm{Cu}\\) e 6,8"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "_fora": {
+  "P6570-Q019": "o enunciado traz, colado depois da pergunta, o cabeçalho das questões 20 e 21 com a estrutura do cis-9-tricoseno desenhada (texto desfeito: faltam as ligações e o trecho entre CH e (CH2)); precisa de recorte novo da figura para ser movida para as questões 20/21; a tabela da questão está em 6 imagens (cabeçalho + 5 linhas)",
+  "P6577-Q039": "o esquema taxonômico está partido: a imagem traz só Hydroida/Campanulariidae/Aequoreidae e o resto (Cnidaria, Hydrozoa, Obelia, Aequorea, nomes das espécies) ficou como texto solto, com Aequorea/Obelia em ordem trocada em relação ao desenho; precisa de recorte novo do esquema inteiro",
+  "P6581-Q036": "o enunciado perdeu o fim do cabeçalho 'Atenção: Para responder às questões de números 36 a 38, con-' (a linha seguinte e o texto-base não aparecem no recorte, que só tem a questão 36); a tabela de alternativas (peixes/homem, I e II) está em imagem sem alternativas em texto; precisa de recorte novo da página para conferir o texto-base",
+  "P6577-Q040": "alternativas são desenhos: a alternativa C (esteroide) não tem imagem nenhuma, a imagem 1 (B) vem com um 'O' solto embaixo e a imagem 2 junta D e E num recorte só; só A é texto simples; precisa de recortes novos de B, C, D e E",
+  "P6593-Q011": "figuras partidas: a vitamina C (imagem 1) perdeu o 'CH2OH' e o 'H' (ficaram como texto solto), a glicose (imagem 3) perdeu a legenda, e o etanol IV não tem imagem (só texto desfeito 'H H / H C C O H / H H'); precisa de recorte novo das 4 estruturas"
+ }
+}

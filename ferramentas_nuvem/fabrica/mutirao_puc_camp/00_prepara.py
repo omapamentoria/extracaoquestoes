@@ -4,7 +4,7 @@
 # Uso: 00_prepara.py   (idempotente; precisa dos PDFs baixados em "DRIVE NOVO/...")
 import json,os,subprocess,sys
 R="/home/user/extracaoquestoes"; sys.path.insert(0,R+"/ferramentas_nuvem/enem")
-from catalogo import CAT
+CAT={d["id"]:d for d in json.load(open(R+"/_banco/catalogo_drive2/drive2_puc_camp.json"))}   # catalogo ORIGINAL (o de ajustes aponta para os cortes)
 def corta(src,dst,paginas):
     os.makedirs(os.path.dirname(dst),exist_ok=True); tmp=dst+".tmp"; os.makedirs(tmp,exist_ok=True)
     for p in paginas: subprocess.run(["pdfseparate","-f",str(p),"-l",str(p),src,f"{tmp}/p{p:04d}.pdf"],check=True)

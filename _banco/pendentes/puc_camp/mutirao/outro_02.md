@@ -1,4 +1,4 @@
-# Mutirão puc_camp — outro (20 questões)
+# Mutirão puc_camp — outro (16 questões)
 
 Confira com o recorte e corrija o que estiver diferente.
 
@@ -10,151 +10,6 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
-
-## P6686-Q020
-- recorte: `_banco/pendentes/puc_camp/P6686-Q020.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-ões de números 20 e 21, considere o texto abaixo.
-
-No período de 1930 a 1945, a sociedade brasileira passou de uma economia agroexportadora para uma economia urbano-
-
-industrial, ao mesmo tempo em que se assiste à mudança de uma política de imigração e colonização com populações estrangeiras —
-
-europeias não-portuguesas e japones—apsara uma política de orientação das correntes migratórias internas. Essas migrações
-
-dirigem-se para as cidades do litoral, em todas as regiões, simultaneamente ao início de uma política de colonização de novas terras
-
-com populações nacionais. [...]
-
-Esta política de colonização, no quadro da estratégia da “Marcha para o Oeste”, configurou-se por uma orientação das
-
-correntes migratórias das populações de pobres rurais, potencialmente protagonistas de situações de tensão social, para dois alvos
-
-bem demarcados. O primeiro destino das correntes migratórias foi definido como sendo as cidades do Sudeste, onde se iniciava a
-
-industrialização brasileira; o segundo destino consistiu nas terras públicas do Oeste e da Amazônia, nas quais o Estado organizou
-
-programas de assentamento, sob a responsabilidade de órgãos oficiais e de empresas de colonização.
-
-(Adaptado de: SANTOS, José Vicente Tavares dos. Efeitos sociais da modernização da agricultura. In: SZMRECSÁNYL, Tamás e SUZIGAN,
-
-Wilson (orgs). **História econômica** do **Brasil contemporâneo.** São Paulo: Hucitec, 1997)
-
-No Brasil, o processo de substituição da mão de obra escrava pelo trabalho livre
-  (A) antecedeu a chamada Era Vargas, e se concentrou majoritariamente em São Paulo, de forma equilibrada em áreas urbanas e rurais, visto que o processo de industrialização, em curso, reteve uma parcela significativa dessa mão de obra especializada.
-  (B) acompanhou o movimento de auge e o decréscimo da produção cafeeira no Sudeste, sofrendo o impacto da quebra da bolsa de 1929, que estancou essa cultura, provocando a falência em massa dos produtores e a demissão dos trabalhadores rurais.
-  (C) foi surpreendentemente eficaz no caso de São Paulo, cujos fazendeiros, em sua maioria progressistas e republicanos, patrocinaram a vinda de trabalhadores europeus, promovendo um crescimento exponencial da cidade, cuja população ultrapassou a da capital da República, em 1930.
-  (D) ocorreu concomitantemente ao desenvolvimento da economia cafeeira paulista, marcando a expansão dessa cultura no Oeste paulista, com predomínio de mão de obra de imigrantes italianos, dentre os trabalhadores europeus.
-  (E) deu-se de forma acelerada nas primeiras décadas do século XX; contudo, o contingente imigratório não foi capaz de suprir as demandas, predominando a mão de obra de libertos durante a Era Vargas, em todo o Estado de São Paulo, uma vez que os europeus eram beneficiados pela Lei de Terras.
-```
-
-## P6686-Q029
-- recorte: `_banco/pendentes/puc_camp/P6686-Q029.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-A figura mostra duas lentes esféricas, delgadas, convergentes e de distâncias focais iguais a 12 cm, cujos eixos principais são coincidentes, e um objeto luminoso P colocado sobre o eixo principal das lentes. Sabe-se que o objeto se encontra a 20 cm da lente L,, a qual está a 40 cm da lente L,.
-
-{{img:1}}
-
-A imagem do objeto P conjugada pela lente L, encontra-se entre as duas lentes e se comporta como objeto P' para a lente L,.
-
-Assim, a imagem de P* conjugada pela lente L, está localizada
-  (A) à esquerda do objeto P.
-  (B) na mesma posição em que se encontra o objeto P.
-  (C) entreoobjetoPealente L,.
-  (D) entreaslentes Le L,.
-  (E) à direita da lente L,.
-```
-
-## P6686-Q032
-- recorte: `_banco/pendentes/puc_camp/P6686-Q032.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-A figura abaixo apresenta a projeção, ao longo dos anos, de parâmetros de um sistema de reflorestamento, desde o início de seu plantio. Pp — produção primária bruta; P, — produção primária líquida; R — respiração; B — biomassa.
-
-{{img:1}}
-
-Considerando o sequestro de carbono, a maior eficiência desse sistema ocorre
-  (A) nos primeiros 30 anos.
-  (B) entre 30 e 40 anos.
-  (C) a partir de 30 anos.
-  (D) entre 50 e 60 anos.
-  (E) depois dos 60 anos.
-```
-
-## P6686-Q033
-- recorte: `_banco/pendentes/puc_camp/P6686-Q033.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; texto curto solto junto da imagem (“(Adaptado de: **https://depositphotos.co”): pode ser rótulo da figura — conferir
-
-```
-Afigura abaixo apresenta o esquema de uma célula vegetal colocada em soluções com concentrações salinas distintas.
-
-{{img:1}}
-
-(Adaptado de: **https://depositphotos.com)**
-
-De acordo com a figura, é correto concluir que, em relação ao meio celular, a solução
-  (A) apresenta menor concentração de sais.
-  (B) II apresenta menor concentração de sais.
-  (C) III apresenta maior concentração de sais.
-  (D) 1 é hipertônica.
-  (E) III éisotônica.
-```
-
-## P6686-Q034
-- recorte: `_banco/pendentes/puc_camp/P6686-Q034.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Lamarck propôs, para explicar o processo evolutivo, a “ei do uso e do desuso” e a “herança dos caracteres adquiridos”; Darwin propôs um outro mecanismo, a “seleção natural”. Tanto Lamarck como Darwin buscavam explicar de que modo
-  (A) a deriva genética atua nas populações.
-  (B) ocorre extinção ao longo do tempo geológico.
-  (C) os organismos se adaptam aos seus ambientes.
-  (D) a prole é semelhante aos seus genitores.
-  (E) as mutações promovem a evolução nas linhagens.
-```
-
-## P6686-Q035
-- recorte: `_banco/pendentes/puc_camp/P6686-Q035.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Atenção: Para responder às questões de números 35 a 37, considere o texto abaixo.
-
-**Experimento** reaviva **parcialmente órgãos**
-
-A equipe do neurocientista Nenad Sestan conseguiu reavivar
-
-hora após o coração dos animais parar de bater. Para isso, um
-
-bombeado de maneira compassada com o uso de um dispositivo de
-
-função de coração e pulmão em certas cirurgias. Após 6 horas, foram  
-parcialmente as células em diferentes órgãos de porcos, uma
-
-fluido rico em oxigênio, anticoagulantes e outros compostos foi
-
-perfusão — semelhante aos equipamentos que desempenham a
-
-detectados sinais de atividade elétrica e contrações no coração
-
-e de atividades metabólicas em órgãos vitais. Os pesquisadores vislumbram algumas aplicações: prolongar a vida de órgãos para
-
-transplante e recuperar tecidos lesados no infarto ou no acidente vascular encefálico.
-
-(Adaptado de: **Revista Pesquisa Fapesp,** setembro de 2022, p. 11 e Disponível em: **https://www.nature.com.** Adaptado)
-
-Neste experimento, um indício de atividade em células do fígado seria a
-  (A) produção de leucócitos.
-  (B) síntese de albumina.
-  (C) divisão celular no córtex.
-  (D) secreção de dopamina.
-  (E) liberação de insulina.
-```
 
 ## P6686-Q037
 - recorte: `_banco/pendentes/puc_camp/P6686-Q037.png`
@@ -195,23 +50,37 @@ Comparando-se a reação de combustão desse combustível com a do gás natural,
   (E) 5,8 vezes mais energia.
 ```
 
-## P6695-Q003
-- recorte: `_banco/pendentes/puc_camp/P6695-Q003.png`
-- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; alternativas dentro do enunciado
+## P6695-Q001
+- recorte: `_banco/pendentes/puc_camp/P6695-Q001.png`
+- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
 
 ```
-2. Expõe-se no segundo parágrafo do texto a ideia de que
+Com base no primeiro parágrafo do texto, deve-se concluir que
+  (A) os dualistas não reconhecem o poder relativo de um Deus bom.
+  (B) o monoteísmo enxerga o mal como proveniente de uma entidade maligna.
+  (C) os dualistas creem que a existência do mal ocorre a partir de um poder autônomo.
+  (D) o monoteísmo derivou sua crença em Deus diretamente das teses dualistas.
+  (E) o monoteísmo e o dualismo divergem quanto à existência mesma do mal.
+```
 
-(A) livre-arbítrio justificaria, para os dualistas, a existência do mal entre os homens.
+## P6695-Q002
+- recorte: `_banco/pendentes/puc_camp/P6695-Q002.png`
+- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
 
-(B) os monoteístas creem que Deus não tem qualquer participação na existência do mal.
+```
+Expõe-se no segundo parágrafo do texto a ideia de que
+  (A) livre-arbítrio justificaria, para os dualistas, a existência do mal entre os homens.
+  (B) os monoteístas creem que Deus não tem qualquer participação na existência do mal.
+  (C) a existência do livre-arbítrio incentiva a propagação mesma do mal entre os homens.
+  (D) a escolha possível entre o bem e o mal constitui o livre-arbítrio concedido por Deus.
+  (E) Deus não poderia se provar onipotente para com os homens sem a existência do mal.
+```
 
-(C) a existência do livre-arbítrio incentiva a propagação mesma do mal entre os homens.
+## P6695-Q003
+- recorte: `_banco/pendentes/puc_camp/P6695-Q003.png`
+- motivos: texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
 
-(D) a escolha possível entre o bem e o mal constitui o livre-arbítrio concedido por Deus.
-
-(E) Deus não poderia se provar onipotente para com os homens sem a existência do mal.
-
+```
 Para os dualistas, a distinção entre corpo e alma, entre matéria e espírito
   (A) coincide, apenas aqui, com a distinção também estabelecida entre os monoteístas.
   (B) está relacionada à independência de atuação do bem, de um lado, e do mal, do outro.

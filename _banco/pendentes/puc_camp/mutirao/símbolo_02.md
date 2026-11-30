@@ -1,4 +1,4 @@
-# Mutirão puc_camp — símbolo (20 questões)
+# Mutirão puc_camp — símbolo (16 questões)
 
 Há símbolo desenhado ou sem tradução no texto. Leia o recorte e escreva o símbolo certo (fórmula em KaTeX entre \( \)).
 
@@ -10,206 +10,6 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
-
-## P6686-Q013
-- recorte: `_banco/pendentes/puc_camp/P6686-Q013.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “observação” e “crítica:” na linha “observação crítica:” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Dentro de uma tendência gasta, como o regionalismo, conseguiu fazer um livro de valor universal, em que os elementos
-
-pitorescos são meros condutores de um senso profundo dos grandes problemas do homem.
-
-O trecho crítico acima refere-se ao romance **Grande** sertão: **veredas,** de Guimarães Rosa, e pode ser acrescentado desta outra observação crítica:
-  (A) a linguagem, de feitio clássico, remonta a obras marcantes do século XVIII.
-  (B) genuíno exemplo de literatura épica, numa extraordinária retomada da época colonial.
-  (C) o estilo confidencial e solene advém de influências da estética romântica.
-  (D) um viés jornalístico e documental dá o tom a esse conjunto de narrativas.
-  (E) expressões locais mesclam-se genialmente com achados linguísticos dos mais inventivos.
-```
-
-## P6686-Q014
-- recorte: `_banco/pendentes/puc_camp/P6686-Q014.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “reports” na linha “(A) reports” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “reported” na linha “(B) reported” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-baixo.
-
-**What do we know** about **the outbreak of monkeypox** in several **countries** in **2022?**
-
-Many countries where monkeypox is not typically found have
-
-are seeing most (but not all) cases among men, particularly men who
-
-a new partner or partners. Other recent cases have been confirmed
-
-symptoms | 1 than what has typically been seen in the past.
-
-We understand that this outbreak is concerning for many,  
-reported cases of monkeypox in 2022. In this current outbreak, we
-
-have sex with men and who have had recent sexual contact with
-
-among women and children. In many cases, fewer or different
-
-especially people whose loved ones or community have been
-
-affected. What is most important right now is that we raise awareness about monkeypox among people who are most at risk and
-
-provide advice on how to limit further spread between people. It
-
-diagnose and care for patients. This will help us to end this outbreak
-
-It is essential that no one stigmatize anyone who is affected by  
-is also important that public health workers be able to identify,
-
-and protect people's health.
-
-this event because anyone can get monkeypox.
-
-Studies are underway in affected countries to best determine how people are being exposed to monkeypox. WHO (World Health
-
-Organization) is taking actions to offer medical care to those affected and establish public health interventions to limit further
-
-spread.
-
-(Adaptado de: **https://lwww.who.int)**
-
-A alternativa que preenche corretamente a lacuna I é:
-  (A) reports
-  (B) reported
-  (C) have reported
-  (D) are being reported
-  (E) are going to report
-```
-
-## P6686-Q015
-- recorte: `_banco/pendentes/puc_camp/P6686-Q015.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “relating.” na linha “(A) relating.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “worrying.” na linha “(B) worrying.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “regarding.” na linha “(C) regarding.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “interesting.” na linha “(D) interesting.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “neglecting.” na linha “(E) neglecting.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Um sinônimo para concerning, conforme empregado no texto, é:
-  (A) relating.
-  (B) worrying.
-  (C) regarding.
-  (D) interesting.
-  (E) neglecting.
-```
-
-## P6686-Q021
-- recorte: `_banco/pendentes/puc_camp/P6686-Q021.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “economia” e “brasileira.” na linha “economia brasileira.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-A economia urbano-industrial que se desenvolveu a partir da segunda metade do século XX
-  (A) evoluiu para um novo patamar metropolitano-financeiro, tendo como base a fase técnico-científica informacional, sem eliminar os momentos econômicos anteriores.
-  (B) manteve-se até os dias atuais, sendo o caminho mais viável para promover as mudanças no mundo do trabalho, evitando as crises econômicas.
-  (C) tem sido abalada pela globalização desigual que afeta as regiões que negligenciaram a economia agroexportadora, importante para reduzir as diferenças regionais.
-  (D) ampliou sua importância por inúmeros fatores, dentre os quais o rápido processo de urbanização brasileiro que promoveu a desconcentração industrial.
-  (E) sofreu profundas transformações à medida que foi recomposta a fase agroexportadora como base de sustentação da atual economia brasileira.
-```
-
-## P6686-Q023
-- recorte: `_banco/pendentes/puc_camp/P6686-Q023.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “a” na linha “(A) a” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; sem gabarito (resposta esperada); alternativas fora do padrão A–E; imagens desencontradas do texto
-
-```
-**Matemática e Raciocínio** Lógico — **Física**
-
-Considere a região R do plano cartesiano formada pelos pontos de coordenadas (x,y) satisfazendo x+y <1; O<x< Ê :y20.
-
-A área da região R é:
-
-```
-
-## P6686-Q024
-- recorte: `_banco/pendentes/puc_camp/P6686-Q024.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “0,1” na linha “(A) 0,1” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “0,2” na linha “(B) 0,2” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “0,9” na linha “(C) 0,9” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “0,5” na linha “(D) 0,5” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “0,4” na linha “(E) 0,4” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Um exame de laboratório tem eficiência de 90% para detectar uma doença quando essa doença existe de fato. Entretanto, o teste aponta um resultado “falso positivo” para 10% das pessoas sadias testadas. Se 10% da população tem a doença, a probabilidade de que uma pessoa tenha a doença dado que seu exame foi positivo é
-  (A) 0,1
-  (B) 0,2
-  (C) 0,9
-  (D) 0,5
-  (E) 0,4
-```
-
-## P6686-Q025
-- recorte: `_banco/pendentes/puc_camp/P6686-Q025.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “90” na linha “(A) 90” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “41” na linha “(B) 41” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “45” na linha “(C) 45” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “50” na linha “(D) 50” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “70” na linha “(E) 70” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Ovalor de ntal que (2)-(12")+(52)-("5º) =86 é:
-  (A) 90
-  (B) 41
-  (C) 45
-  (D) 50
-  (E) 70
-```
-
-## P6686-Q027
-- recorte: `_banco/pendentes/puc_camp/P6686-Q027.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “1785” na linha “(B) 1785” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “110s” na linha “(C) 110s” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “1765” na linha “(D) 1765” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “11005” na linha “(E) 11005” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Considerando que as ondas sísmicas se propagam pela superfície da Terra com velocidade média de 4.000 m/s, o intervalo de tempo entre a geração das ondas no epicentro e a chegada dessas ondas à Cidade do México foi de
-  (A) 11,05
-  (B) 1785
-  (C) 110s
-  (D) 1765
-  (E) 11005
-```
-
-## P6686-Q028
-- recorte: `_banco/pendentes/puc_camp/P6686-Q028.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “S-—-V” na linha “(B) S-—-V” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “U-R” na linha “(D) U-R” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “U-X” na linha “(E) U-X” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-Em 1609, Kepler publicou sua obra Astronomia nova ... de motibus stellae Martis (Nova Astronomia... Sobre o Movimento da
-
-Estrela Marte), na qual, a partir das medidas precisas que possuía dos movimentos de Marte, enunciou duas leis do movimento
-
-planetário que hoje levam seu nome. A primeira afirma que as órbitas dos planetas são elípticas e a segunda que o raio vetor que
-
-une o Sol a um determinado planeta varre áreas iguais em iguais intervalos de tempo. Embora Kepler tenha enunciado suas leis
-
-para os planetas, elas são válidas também para os corpos menores do Sistema Solar, que na época de Kepler não eram conhe-
-
-cidos.
-
-Considere um asteroide que descreve a órbita representada na figura, na qual o ponto S representa o foco e o ponto U representa o centro da elipse.
-
-{{img:1}}
-
-De acordo com as leis de Kepler, o Sol está localizado no ponto I eo asteroide apresenta maior velocidade escalar em
-
-{{img:2}}
-
-As lacunas I e II da frase acima são preenchidas, correta e respectivamente, por:
-  (A) S-—- R
-  (B) S-—-V
-  (C) T—- X
-  (D) U-R
-  (E) U-X
-```
-
-## P6686-Q030
-- recorte: `_banco/pendentes/puc_camp/P6686-Q030.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “0,20Ne0,40N.” na linha “(C) 0,20Ne0,40N.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “0,20Ne0,20N.” na linha “(D) 0,20Ne0,20N.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-A figura mostra uma espira quadrada de lados iguais a 20 cm e vértices R, S, Te U, que é percorrida por uma corrente elétrica de intensidade igual a 0,50 A e que está imersa em um campo magnético uniforme, de intensidade 2,0 T e de direção paralela ao plano da espira.
-
-{{img:1}}
-
-Nessa situação, as intensidades das forças magnéticas que atuam sobre os lados RS e ST da espira são, respectivamente,
-  (A) zeroe 0,40 N.
-  (B) 0,40 Ne zero.
-  (C) 0,20Ne0,40N.
-  (D) 0,20Ne0,20N.
-  (E) 0,20 Ne zero.
-```
 
 ## P6686-Q031
 - recorte: `_banco/pendentes/puc_camp/P6686-Q031.png`
@@ -448,4 +248,165 @@ senx+cosx=1
 (E) lo, ES om 22
 
 {{img:1}}
+```
+
+## P6695-Q029
+- recorte: `_banco/pendentes/puc_camp/P6695-Q029.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “3x” na linha “(B) 3x” — transcrever lendo a imagem; imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “4x” na linha “(D) 4x” — transcrever lendo a imagem; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; 4 alternativas encontradas (esperado 5)
+
+```
+Uma progressão aritmética (PA) possui todos os termos diferentes. Nessa PA, a razão entre o 3º e 19º termos, nessa ordem, é igual à razão entre o 17º e o 39º termos, nessa ordem. Se o primeiro termo dessa PA é igual a x, então seu 107º termo é igual a:
+
+A  
+Ss
+  (A) À5x
+  (B) 3x
+  (C) oO
+
+{{img:1}}
+  (D) 4x
+
+Física — Química — **Biologia**
+
+{{img:2}}
+```
+
+## P6695-Q032
+- recorte: `_banco/pendentes/puc_camp/P6695-Q032.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “tem” e “valor:” na linha “tem valor:” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “3,2x108A” na linha “(E) 3,2x108A” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
+
+```
+JEAN ANIME
+
+Atenção: Para responder às questões de números 32 a 34, considere o texto a seguir.
+
+A figura a seguir mostra a ocorrência da despolarização, inversão e repolarização, ao longo da membrana excitável de um neu-
+
+rônio. Logo que um canal voltagem-dependente é aberto, além de permitir o movimento de seu íon, é gerada uma pequena corrente
+
+que se propaga para as regiões adjacentes, promovendo nessas
+
+o potencial de ação vai se propagando ao longo da membrana.
+
+sáveis pela condução nervosa.
+
+regiões a abertura de mais canais voltagem-dependentes, e, assim,
+
+Pode-se dizer que os canais voltagem-dependentes são os respon-
+
+{{img:1}}
+
+(Disponível em: http://portal.virtual.ufpb.br)
+
+Considere que uma corrente elétrica seja produzida pelo deslocamento de 5,0 x 10º íons através da membrana excitável de um neurônio, em um intervalo de tempo de 1,0 x 102 s, e que a carga elétrica de cada íon seja 1,6 x 10-19 C. Essa corrente elétrica tem valor:
+  (A) 8,0 x 10-13A
+  (B) 32x 107A
+  (C) 80x 107A
+  (D) 1,25 x 108 A
+  (E) 3,2x108A
+```
+
+## P6695-Q034
+- recorte: `_banco/pendentes/puc_camp/P6695-Q034.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “I,IIev.” na linha “(A) I,IIev.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “I,IIlev.” na linha “(D) I,IIlev.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
+
+```
+A propagação do impulso nervoso relaciona-se com a movimentação de íons de sódio e potássio na célula. A abertura dos canais de sódio após o estímulo e a entrada rápida desse íon fazem com que ocorra uma mudança na diferença de potencial do neurônio. Na porção terminal do axônio, o impulso nervoso proporciona a liberação de vesículas que contêm mediadores químicos, os neurotransmissores que caem na fenda sináptica e dão origem ao impulso na célula seguinte.
+
+Considere as afirmações complementares a seguir relacionadas aos neurônios e ao transporte do impulso nervoso:
+
+I. Os impulsos nervosos são alterações na diferença de potencial elétrico pela membrana plasmática de um neurônio.
+
+II. Em condições de **repouso,** observa-se maior concentração de sódio (Nat) no meio intracelular dos neurônios; no meio extracelular, há maior concentração de potássio (K*).
+
+III. Os anestésicos impedem a propagação do impulso nervoso, impossibilitando a sensação de dor.
+
+IV. As fibras nervosas podem ser mielínicas, conduzindo o impulso nervoso com menor velocidade, ou amielínicas, que conduzem o impulso mais rapidamente.
+
+V. A acetilcolina, noradrenalina, serotonina e a dopamina são neurotransmissores comuns do sistema nervoso humano.
+
+Está correto o que se afirma APENAS em
+  (A) I,IIev.
+  (B) III, IVev.
+  (C) II, III, IVev.
+  (D) I,IIlev.
+  (E) I,IIe IV.
+```
+
+## P6695-Q035
+- recorte: `_banco/pendentes/puc_camp/P6695-Q035.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre ““92” e “U” na linha ““92 U” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
+
+```
+A usina nuclear de Zaporizhzhia, localizada na Ucrânia, é a maior usina nuclear da Europa. Seu reator é do tipo PWR, como o  
+das usinas de Angra dos Reis, no Brasil. Os combustíveis usados nesse tipo de reator podem ser o urânio e o plutônio. A produção de plutônio pode ser feita pela transmutação do urânio-238, conforme as reações a seguir:
+
+238
+
+1 92 U+ 0">  
+239  
+“92 U
+
+239
+
+0
+
+x  
+92 U> 4B+g93NP
+
+0  
+95 Np > 4B + og Pu
+
+O número de nêutrons que os elementos Np (neptúnio) e Pu (plutônio) possuem nas reações apresentadas são, respectivamente:
+  (A) 239 e 239
+  (B) 93 e 94
+  (C) 146 e 145
+  (D) 92 e 93
+  (E) 147 e 146
+```
+
+## P6695-Q038
+- recorte: `_banco/pendentes/puc_camp/P6695-Q038.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “1I,II,IIIIeV.” na linha “(A) 1I,II,IIIIeV.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “I,IIeIII,apenas.” na linha “(B) I,IIeIII,apenas.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “IlIIeIV,apenas.” na linha “(C) IlIIeIV,apenas.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “IIeIV,apenas.” na linha “(D) IIeIV,apenas.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “IeTIII,apenas.” na linha “(E) IeTIII,apenas.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
+
+```
+JJMAIA
+
+As células-tronco são células com capacidade de autorrenovação e de diferenciação em diversas categorias funcionais de
+
+células, pois têm capacidade de se dividir e se transformar em outros tipos de células. Elas podem ser programadas para
+
+desenvolver funções específicas, uma vez que se encontram em um estágio em que ainda não estão totalmente especializadas.
+
+(Disponível em: **http://www.rntc.org.br)**
+
+Considere as afirmativas em relação às células-tronco.
+
+I. A terapia celular, que consiste na substituição de células doentes por células saudáveis, é um dos potenciais usos das células-tronco no combate a certas doenças em que haja degeneração de tecidos.
+
+II. As células-tronco totipotentes são derivadas do zigoto e possuem potencial para originar um organismo completo.
+
+III. As células-tronco pluripotentes, também chamadas embrionárias, são originadas da massa interna do blastocisto, de quatro a cinco semanas após a fecundação. Tais células têm a capacidade de se transformar em qualquer tipo de célula adulta.
+
+IV. As células-tronco multipotentes ou adultas são capazes de se dividir e gerar uma nova célula com o mesmo potencial, diferenciando-se em apenas alguns tipos celulares. Elas são mais versáteis que as células-tronco embrionárias e são encontradas na medula óssea, fígado, polpa dentária, vasos sanguíneos, pâncreas, córnea, retina e cérebro.
+
+Sobre as células-tronco, está correto o que se afirma em
+  (A) 1I,II,IIIIeV.
+  (B) I,IIeIII,apenas.
+  (C) IlIIeIV,apenas.
+  (D) IIeIV,apenas.
+  (E) IeTIII,apenas.
+```
+
+## P6701-Q005
+- recorte: `_banco/pendentes/puc_camp/P6701-Q005.png`
+- motivos: símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página
+
+```
+Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em:
+  (A) *terceirizando para a máquina todas as tarefas* (2<u><sup>o</sup></u> parágrafo) = transferindo para o computador os encargos todos.
+  (B) *A IA generativa torna provável* (2<u><sup>o</sup></u> parágrafo) = Genericamente, a IA torna possível.
+  (C) *pedágios a serem pagos* (3<u><sup>o</sup></u> parágrafo) = etapas a serem ressarcidas.
+  (D) *Um desses aborrecimentos é a insatisfação perpétua* (4<u><sup>o</sup></u> parágrafo) = tais como malogros que ocorrem aleatoriamente.
+  (E) *a lentidão inerente ao processo* (4<u><sup>o</sup></u> parágrafo) = a morosidade gradualmente processada.
 ```

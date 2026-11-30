@@ -1,4 +1,4 @@
-# Mutirão puc_camp — fórmula (8 questões)
+# Mutirão puc_camp — fórmula (5 questões)
 
 Uma imagem pequena no meio do texto pode ser fórmula ou símbolo. Se for, troque {{img:N}} pela fórmula em KaTeX e liste N em remove_imagens.
 
@@ -10,29 +10,6 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
-
-## P6585-Q021
-- recorte: `_banco/pendentes/puc_camp/P6585-Q021.png`
-- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
-
-```
-O pH determina a dureza total − quantidade de sais de cálcio e magnésio dissolvidos − num aquário. Considerando o equilíbrio químico a seguir, em pH = 6,8,
-
-+ +  
-+  
-+
-
-{{img:1}}
-
-Ca<sup>2</sup> (aq) 2 HCO<sub>3</sub><sup>_</sup> (aq) CaCO<sub>3</sub> (s) H<sub>2</sub>O (l) CO<sub>2</sub> (g)
-
-e a adequação do pH para 7,2 para abrigar um peixe betta, conclui-se que ocorrerá
-  (A) aumento da dureza.
-  (B) aumento de íons H<sup>+</sup> na solução.
-  (C) diminuição da formação de CaCO<sub>3</sub>.
-  (D) diminuição dos íons OH<sup>−</sup> na solução.
-  (E) diminuição da dureza. ________________________________________________________________
-```
 
 ## P6686-Q022
 - recorte: `_banco/pendentes/puc_camp/P6686-Q022.png`
@@ -111,53 +88,6 @@ com um de 8,6 graus, na escala Richter, podemos corretamente afirmar que as ampl
   (E) 50 vezes maiores do que as amplitudes das ondas do terremoto de 7,6 graus.
 ```
 
-## P6695-Q002
-- recorte: `_banco/pendentes/puc_camp/P6695-Q002.png`
-- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; texto curto solto junto da imagem (“JH  
-UMA”): pode ser rótulo da figura — conferir
-
-```
-essa é a
-
-maneira que Deus encontrou de dotar os humanos de livre-arbítrio. Se não houvesse mal, os humanos não poderiam escolher entre o
-
-bem e o mal; por conseguinte, não haveria livre-arbítrio.
-
-Com efeito, muitos escolhem o mal, e, de acordo com o relato monoteísta padrão, essa escolha deve ter como consequência a
-
-punição divina. Se Deus escolhesse de antemão que determinada pessoa usaria seu livre-arbítrio para escolher o mal, e que, em
-
-consequência, ela seria punida por isso, por que Deus a criaria? Os teólogos escreveram inúmeros livros para responder a tais
-
-perguntas. Alguns consideram as respostas convincentes. Outros
-
-com o problema do mal.
-
-Para os dualistas, é fácil explicar o mal. Coisas ruins
-
-governado tão somente por um Deus bom. Há um poder maligno  
-não. O que é inegável é que os monoteístas têm dificuldade de lidar
-
-acontecem até mesmo para pessoas boas porque o mundo não é
-
-independente à solta no mundo. O poder maligno faz coisas ruins.
-
-Outro conceito dualista essencial era a nítida distinção entre corpo e alma, entre matéria e espírito. Afirma-se que o Deus bom
-
-criou o espírito e a alma, ao passo que a matéria e o corpo foram criação do Deus mau. O homem, de acordo com essa visão, serve
-
-como um campo de batalha entre a alma boa e o corpo mau.
-
-(Adaptado de: HARARI, Yuval Noah. Sapiens. Uma breve história da humanidade. Trad. Janaína Marcoantonio. Porto Alegre, L&PM, 2018, p. 228-229)
-
-1. Com base no primeiro parágrafo do texto, deve-se concluir que
-  (A) os dualistas não reconhecem o poder relativo de um Deus bom.
-  (B) o monoteísmo enxerga o mal como proveniente de uma entidade maligna.
-  (C) os dualistas creem que a existência do mal ocorre a partir de um poder autônomo.
-  (D) o monoteísmo derivou sua crença em Deus diretamente das teses dualistas.
-  (E) o monoteísmo e o dualismo divergem quanto à existência mesma do mal.
-```
-
 ## P6695-Q025
 - recorte: `_banco/pendentes/puc_camp/P6695-Q025.png`
 - motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “5” na linha “(B) 5” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “D)” e “——” na linha “D) ——” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; 2 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
@@ -210,16 +140,4 @@ A abscissa do ponto P, indicado no gráfico, é
   (C) {{img:3}}
   (D) 4π 9
   (E) π
-```
-
-## P6704E-Q008
-- recorte: `_banco/pendentes/puc_camp/P6704E-Q008.png`
-- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; 2 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-O gálio-68 é um isótopo emissor de pósitrons, tipicamente usado em exames PET (tomografia por Emissão de Pósitrons) devido à sua meia-vida curta de 68 minutos. O átomo formado na desintegração do gálio-68 e o tempo mínimo necessário, em horas, para que o isótopo Ga-68 chegue a, aproximadamente, 3% de sua atividade são, respectivamente,
-  (A) {{img:1}}
-  (B) (E) Cu e 6,8
-
-{{img:2}}
 ```

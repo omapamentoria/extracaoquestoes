@@ -1,4 +1,4 @@
-# Mutirão puc_camp — transcrição (20 questões)
+# Mutirão puc_camp — transcrição (2 questões)
 
 Um trecho só existe como desenho no PDF. Transcreva-o lendo o recorte, palavra por palavra.
 
@@ -11,255 +11,65 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
 
-## P6577-Q049
-- recorte: `_banco/pendentes/puc_camp/P6577-Q049.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
+## P6686-Q005
+- recorte: `_banco/pendentes/puc_camp/P6686-Q005.png`
+- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
 
 ```
-A alternativa que contém dados corretos sobre o revestimento dos animais citados na tabela é
+momento, algo deu errado?
 
-**Carpa**  
-**Sapo**  
-**Jacaré**
+No fundo, a pergunta é: os seres humanos são inerentemente bons ou inerentemente maus? Mas, pensando bem, um
 
-Com escamas
+questionamento nesses termos faz pouquíssimo sentido. “Bem” e “mal” são conceitos que dizem respeito apenas aos seres humanos.
 
-Com escamas A  
-Sem escamas  
-dérmicas  
-epidérmicas Com escamas
+Jamais passaria pela cabeça de alguém discutir se um peixe ou uma
 
-Com escamas B  
-Sem escamas  
-epidérmicas  
-dérmicas
+humanos que criamos para nos comparar uns aos outros. Por isso,
 
-Com escamas Com escamas C Sem escamas  
-dérmicas  
-epidérmicas Com escamas Com escamas Com escamas D  
-dérmicas  
-epidérmicas  
-dérmicas Com escamas Com escamas  
-E
+sentido quanto discutir se os seres humanos são naturalmente gordos
 
-Sem escamas epidérmicas  
-dérmicas ________________________________________________________________
+(Adaptado de: GRAEBER, David, e WENGROW, David. **O despertar**  
+árvore são bons ou maus, porque “bom” e “mau” são conceitos
 
-```
+discutir se no princípio éramos bons em nossa essência faz tanto
 
-## P6581-Q039
-- recorte: `_banco/pendentes/puc_camp/P6581-Q039.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); texto curto solto junto da imagem (“________________________________________”): pode ser rótulo da figura — conferir; alternativas fora do padrão A–E
+ou magros.
 
-```
-<u>Atenção:</u> Para responder às questões de números 39 a 45,
-
-considere o texto abaixo.
-
-*Os sapos Pleurodema diplolistris passam 10 ou 11 meses* *anuais de seca enterrados na areia, de onde os machos já* *emergem cantando em uníssono, como uma enorme sirene, e logo* *saltam para a lagoa mais próxima. Atraídas pela cantoria, as* *fêmeas escolhem seus pares e liberam dezenas de óvulos que,* *depois de fecundados, são envoltos num muco semelhante à clara* *de ovo que o macho bate em neve. Em um ou no máximo dois* *meses, quando as chuvas cessam e os rios desaparecem como por* *um passe de mágica, os sapinhos recém-nascidos precisam estar* *completamente formados e prontos para enterrarem-se na areia.* *(...) Durante a seca, o metabolismo de fato fica reduzido no fígado e* *nos músculos das patas de trás. Uma baixa concentração de* *proteínas no coração, sugere que esse órgão fica menos ativo. As* *patas, ao contrário, mantêm teores proteicos normais.*
-
-(Adaptado: Na enxurrada seca. **Revista Pesquisa FAPESP**, março de 2010, p. 49)
-
-As fibras musculares estriadas das patas de trás dos sapos necessitam de energia para que eles possam pular.
-
-As células musculares armazenam grande quantidade de um I  
-II  
-denominado de
-
-formado por inúmeras moléculas KK  
-KK
-
-III  
-de .  
-KK
-
-Assinale a alternativa que completa corretamente a frase acima.
+**de tudo. Uma nova história** da **humanidade.** Trad. Denise Bottmann e Claudio Marcondes. São Paulo: Companhia das Letras, 2022, pp. 16-17)
 
 {{img:1}}
 
-________________________________________________________________
+Segundo entende o autor do texto, quando se pensa nas desconhecidas origens e no percurso da nossa história, pretende-se saber
+
+como foi que os caminhos primitivos da humanidade resultaram na magnitude da nossa contemporaneidade.
+
+quais exatamente os fatores que nos impuseram a condição caótica, violenta e injusta de nossa caminhada.
+
+(C) em que momento perdemos as contingências de uma vida paradisíaca e entramos num tempo tormentoso.
+
+) por que decidimos substituir a segurança feliz das antigas comunidades pela meta de algum progresso a qualquer preço.
+
+{{img:2}}
+
+se a nossa maldade foi sempre a mesma ou se foi se desdobrando e se intensificando até os nossos dias.
 
 ```
 
-## P6581-Q042
-- recorte: `_banco/pendentes/puc_camp/P6581-Q042.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); texto curto solto junto da imagem (“________________________________________”): pode ser rótulo da figura — conferir; alternativas fora do padrão A–E
+## P6695-Q033
+- recorte: `_banco/pendentes/puc_camp/P6695-Q033.png`
+- motivos: alternativas D são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
 
 ```
-Assinale a alternativa que contém características do desenvolvimento embrionário de sapos, rãs e pererecas.
+Os íons que se movimentam pertencem ao grupo dos metais I e possuem, em relação aos seus números atômicos, **II**
+
+elétron(s) a III, cada um.
+
+As lacunas I, II e **III** são preenchidas, correta e respectivamente, por:
+  (A) 1 alcalinos mais
+  (B) 1 menos alcalinos
 
 {{img:1}}
-
-________________________________________________________________
-
-```
-
-## P6589-Q002
-- recorte: `_banco/pendentes/puc_camp/P6589-Q002.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Dê as RESPOSTAS às QUESTÕES OBJETIVAS no FORMULÁRIO DE RESPOSTAS, nos campos ópticos
-
-```
-
-## P6589-Q003
-- recorte: `_banco/pendentes/puc_camp/P6589-Q003.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Assine o Formulário de Respostas.
-
-```
-
-## P6589-Q004
-- recorte: `_banco/pendentes/puc_camp/P6589-Q004.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Para eventuais rascunhos, utilize-se dos espaços em branco constantes deste livrete.
-
-```
-
-## P6589-Q005
-- recorte: `_banco/pendentes/puc_camp/P6589-Q005.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-As instruções para resolução das questões constam da prova. NENHUM COORDENADOR
-
-C
-
-M
-
-```
-
-## P6589-Q006
-- recorte: `_banco/pendentes/puc_camp/P6589-Q006.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Somente poderá retirar-se da sala após 1 hora e 30 minutos do início da prova, ocasião  
-Y
-
-MY
-
-CY
-
-```
-
-## P6597-Q002
-- recorte: `_banco/pendentes/puc_camp/P6597-Q002.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Dê as RESPOSTAS às QUESTÕES OBJETIVAS no FORMULÁRIO DE RESPOSTAS, nos campos ópticos
-
-```
-
-## P6597-Q003
-- recorte: `_banco/pendentes/puc_camp/P6597-Q003.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Assine o Formulário de Respostas.
-
-C
-
-```
-
-## P6597-Q004
-- recorte: `_banco/pendentes/puc_camp/P6597-Q004.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Para eventuais rascunhos, utilize-se dos espaços em branco constantes deste livrete.
-
-M
-
-Y
-
-```
-
-## P6597-Q005
-- recorte: `_banco/pendentes/puc_camp/P6597-Q005.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-As instruções para resolução das questões constam da prova. NENHUM COORDENADOR
-
-CY
-
-```
-
-## P6602-Q002
-- recorte: `_banco/pendentes/puc_camp/P6602-Q002.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Dê as RESPOSTAS às QUESTÕES OBJETIVAS no FORMULÁRIO
-
-```
-
-## P6602-Q003
-- recorte: `_banco/pendentes/puc_camp/P6602-Q003.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Assine o Formulário de Respostas.
-
-```
-
-## P6602-Q004
-- recorte: `_banco/pendentes/puc_camp/P6602-Q004.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Para eventuais rascunhos, utilize-se dos espaços em
-
-```
-
-## P6602-Q005
-- recorte: `_banco/pendentes/puc_camp/P6602-Q005.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-As instruções para resolução das questões constam da
-
-```
-
-## P6602-Q006
-- recorte: `_banco/pendentes/puc_camp/P6602-Q006.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Somente poderá retirar-se da sala após 1 hora e 30
-
-```
-
-## P6657-Q002
-- recorte: `_banco/pendentes/puc_camp/P6657-Q002.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-AProva Geral e a Prova Específica terão duração total de 5 horas.
-
-```
-
-## P6657-Q003
-- recorte: `_banco/pendentes/puc_camp/P6657-Q003.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-Dê as RESPOSTAS às QUESTÕES OBJETIVAS no FORMULÁRIO DE RESPOSTAS, nos campos ópticos próprios. Para
-
-```
-
-## P6657-Q005
-- recorte: `_banco/pendentes/puc_camp/P6657-Q005.png`
-- motivos: PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-AREDAÇÃO deve ser escrita em letra legível e feita no FORMULÁRIO ESPECIAL, utilizando <u>caneta esferográfica de tinta</u>
-
+  (C) {{img:2}}
+  (D) {{img:3}}
+  (E) alcalinos terrosos mais
 ```

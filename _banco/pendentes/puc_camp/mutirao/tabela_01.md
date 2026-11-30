@@ -1,4 +1,4 @@
-# Mutirão puc_camp — tabela (9 questões)
+# Mutirão puc_camp — tabela (4 questões)
 
 O extrator montou uma tabela sozinho. Compare com o recorte: corrija célula por célula (statement_sub) ou confirme que está certa.
 
@@ -10,81 +10,6 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
-
-## P6577-Q031
-- recorte: `_banco/pendentes/puc_camp/P6577-Q031.png`
-- motivos: tabela transcrita automaticamente — conferir
-
-```
-s de números 31 a 35
-
-considere o texto abaixo.
-
-*Jeremy Nicholson, ao estudar a absorção do cádmio, um*
-
-*metal que provoca câncer, pelas células vermelhas do sangue,*
-
-*observou os metabólitos – assinaturas de todas as reações*
-
-*químicas que ocorrem no organismo. Descobriu, também, que os*
-
-*microorganismos do intestino representam um papel crucial na*
-
-*saúde e nas doenças humanas.*
-
-*Em suas pesquisas, ele combina os metabólitos com bactérias*
-
-*específicas. Isso, porém, só foi possível recentemente, pois as*
-
-*bactérias só sobrevivem em ambientes altamente ácidos e livres de*
-
-*oxigênio. As novas tecnologias de seqüenciamento de DNA*
-
-*possibilitam a identificação das cerca de mil espécies de bactérias*
-
-*do intestino, permitindo o lançamento de um projeto com a meta de*
-
-*descrever completamente a flora intestinal humana.*
-
-(Adaptado de Jeremy Nicholson. **Scientific American**. Brasil. Agosto, 2007)
-
-Considere a seguinte tabela de potenciais padrão de redução:
-
-| **Semi-reações** | **E° (V)** |
-|---|---|
-| Al<sup>3</sup><sup>+</sup> + 3e<sup>−</sup> → Al | −1,67 |
-| Fe<sup>2</sup><sup>+</sup> + 2e<sup>−</sup> → Fe | −0,44 |
-| Cd<sup>2</sup><sup>+</sup> + 2e<sup>−</sup> → Cd | −0,40 |
-| Co<sup>2</sup><sup>+</sup> + 2e<sup>−</sup> → Co | −0,28 |
-| H<sup>+</sup> + e<sup>−</sup> → ½ H<sub>2</sub> | 0,0 |
-
-O metal cádmio, apesar de ser cancerígeno, é utilizado como revestimento de certos parafusos. Das espécies químicas da tabela, promoverá a oxidação desse metal, SOMENTE,
-  (A) Al<sup>3</sup><sup>+</sup> e Fe<sup>2</sup><sup>+</sup>
-  (B) Fe<sup>2</sup><sup>+</sup> e Co<sup>2</sup><sup>+</sup>
-  (C) Fe<sup>2</sup><sup>+</sup> e H<sup>+</sup>
-  (D) Co<sup>2</sup><sup>+</sup> e Al<sup>3</sup><sup>+</sup>
-  (E) Co<sup>2</sup><sup>+</sup> e H<sup>+</sup>
-```
-
-## P6581-Q012
-- recorte: `_banco/pendentes/puc_camp/P6581-Q012.png`
-- motivos: tabela transcrita automaticamente — conferir
-
-```
-A *água potável*, segundo a Portaria n<sup>o</sup> 518/2004 do Ministério da Saúde, deve conter nitrato e nitrito, nas seguintes concentrações máximas:
-
-| **Parâmetro** | **Valor máximo permitido (mg . L**<sup>−</sup>**<sup>1</sup>)** |
-|---|---|
-| Nitrato (NO −) 3 | 10 |
-| Nitrito (NO −) 2 | 1 |
-
-De acordo com esses dados, a concentração máxima permitida para nitrato, em mol . L<sup>−</sup><sup>1</sup>, é, aproximadamente,
-  (A) 2,7 × 10<sup>−</sup><sup>6</sup>
-  (B) 1,6 × 10<sup>−</sup><sup>5</sup>
-  (C) 2,8 × 10<sup>−</sup><sup>5</sup>
-  (D) 1,6 × 10<sup>−</sup><sup>4</sup>
-  (E) 8,0 × 10<sup>−</sup><sup>4</sup> ________________________________________________________________
-```
 
 ## P6597-Q011
 - recorte: `_banco/pendentes/puc_camp/P6597-Q011.png`
@@ -170,53 +95,6 @@ O número de bolos grandes produzidos nesse dia foi:
   (E) 8
 ```
 
-## P6664-Q026
-- recorte: `_banco/pendentes/puc_camp/P6664-Q026.png`
-- motivos: tabela transcrita automaticamente — conferir
-
-```
-A curcumina, substância presente no açafrão, pode ser utilizada como um indicador de pH, pois apresenta uma coloração amarela em solução ácida (pH < 7,4) e uma coloração vermelha em solução básica (pH > 8,6). Considere o quadro abaixo:
-
-| **Material** | **Concentração de íons H+ (mol/L)** |
-|---|---|
-| limão | 10<sup>−</sup><sup>2</sup> |
-| tomate | 10<sup>−</sup><sup>4</sup> |
-| água de torneira | 10<sup>−</sup><sup>7</sup> |
-| sabonete líquido | 10<sup>−</sup><sup>10</sup> |
-| água de cal | 10<sup>−</sup><sup>12</sup> |
-
-Apresentarão cor vermelha com esse indicador, dentre os materiais do quadro, APENAS
-  (A) limão e tomate.
-  (B) água de torneira e água de cal.
-  (C) sabonete líquido e água de cal.
-  (D) limão, tomate e água de torneira.
-  (E) água de torneira, sabonete líquido e água de cal.
-```
-
-## P6664-Q029
-- recorte: `_banco/pendentes/puc_camp/P6664-Q029.png`
-- motivos: tabela transcrita automaticamente — conferir
-
-```
-**Matemática e Raciocínio Lógico** − **Física**
-
-Em um torneio de xadrez, Ana, Bruno, Carla e Daniel se enfrentaram uma vez, ou seja, cada um deles participou de três jogos. Uma vitória vale 3 pontos, um empate vale 1 ponto, e uma derrota vale 0 ponto. Ao final do torneio os jogadores acabaram com a seguinte pontuação:
-
-O número de empates nesse torneio foi:
-  (A) 4
-  (B) 1
-  (C) 0
-  (D) 3
-  (E) 2
-
-| **Jogador** | **Pontuação Final** |
-|---|---|
-| Ana | 7 |
-| Bruno | 5 |
-| Carla | 4 |
-| Daniel | 0 |
-```
-
 ## P6698-Q026
 - recorte: `_banco/pendentes/puc_camp/P6698-Q026.png`
 - motivos: tabela transcrita automaticamente — conferir
@@ -236,33 +114,4 @@ O número máximo de grades de trabalho distintas que o hospital pode fazer para
   (C) \(\frac{*\,∙\,\#*!\,∙\,!"!}{*!\,∙\,"!}\)
   (D) \(\frac{"\,∙\,\#*!\,∙\,!"!}{*!\,∙\,"!}\)
   (E) \(\frac{\#*!\,∙\,!"!}{*!\,∙\,"!}\)
-```
-
-## P6698E-Q008
-- recorte: `_banco/pendentes/puc_camp/P6698E-Q008.png`
-- motivos: tabela transcrita automaticamente — conferir
-
-```
-Para proteger tubulações de ferro usa-se um metal de sacrifício como representado a seguir.
-
-{{img:1}}
-
-(Adaptado de: Metais de sacrifício » Oito Metais (8metais.com.br))
-
-Dos metais apresentados no quadro a seguir.
-
-| **Semirreação de redução** | **E**° **(V)** |
-|---|---|
-| Cu2<sup>+</sup> + 2 e<sup>−</sup> → Cu(s) | +0,34 |
-| Pb<sup>2</sup><sup>+</sup> + 2 e<sup>−</sup> → Pb(s) | −0,13 |
-| Fe2<sup>+</sup> + 2 e<sup>−</sup> → Fe(s) | −0,44 |
-| Zn2<sup>+</sup> + 2 e<sup>−</sup> → Zn(s) | −0,76 |
-| A 3<sup>+</sup> + 3 e<sup>−</sup> → A (s) | −1,66 |
-
-Pode(m) ser usado(s) como metal de sacrifício, APENAS
-  (A) Cu(s).
-  (B) Pb(s).
-  (C) Cu(s) e Pb(s).
-  (D) Zn(s) e A (s).
-  (E) Pb(s), Zn(s) e A (s).
 ```

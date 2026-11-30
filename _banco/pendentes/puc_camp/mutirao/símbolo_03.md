@@ -1,4 +1,4 @@
-# Mutirão puc_camp — símbolo (20 questões)
+# Mutirão puc_camp — símbolo (11 questões)
 
 Há símbolo desenhado ou sem tradução no texto. Leia o recorte e escreva o símbolo certo (fórmula em KaTeX entre \( \)).
 
@@ -10,196 +10,6 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
-
-## P6695-Q029
-- recorte: `_banco/pendentes/puc_camp/P6695-Q029.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “3x” na linha “(B) 3x” — transcrever lendo a imagem; imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “4x” na linha “(D) 4x” — transcrever lendo a imagem; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página; 4 alternativas encontradas (esperado 5)
-
-```
-Uma progressão aritmética (PA) possui todos os termos diferentes. Nessa PA, a razão entre o 3º e 19º termos, nessa ordem, é igual à razão entre o 17º e o 39º termos, nessa ordem. Se o primeiro termo dessa PA é igual a x, então seu 107º termo é igual a:
-
-A  
-Ss
-  (A) À5x
-  (B) 3x
-  (C) oO
-
-{{img:1}}
-  (D) 4x
-
-Física — Química — **Biologia**
-
-{{img:2}}
-```
-
-## P6695-Q032
-- recorte: `_banco/pendentes/puc_camp/P6695-Q032.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “tem” e “valor:” na linha “tem valor:” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “3,2x108A” na linha “(E) 3,2x108A” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-JEAN ANIME
-
-Atenção: Para responder às questões de números 32 a 34, considere o texto a seguir.
-
-A figura a seguir mostra a ocorrência da despolarização, inversão e repolarização, ao longo da membrana excitável de um neu-
-
-rônio. Logo que um canal voltagem-dependente é aberto, além de permitir o movimento de seu íon, é gerada uma pequena corrente
-
-que se propaga para as regiões adjacentes, promovendo nessas
-
-o potencial de ação vai se propagando ao longo da membrana.
-
-sáveis pela condução nervosa.
-
-regiões a abertura de mais canais voltagem-dependentes, e, assim,
-
-Pode-se dizer que os canais voltagem-dependentes são os respon-
-
-{{img:1}}
-
-(Disponível em: http://portal.virtual.ufpb.br)
-
-Considere que uma corrente elétrica seja produzida pelo deslocamento de 5,0 x 10º íons através da membrana excitável de um neurônio, em um intervalo de tempo de 1,0 x 102 s, e que a carga elétrica de cada íon seja 1,6 x 10-19 C. Essa corrente elétrica tem valor:
-  (A) 8,0 x 10-13A
-  (B) 32x 107A
-  (C) 80x 107A
-  (D) 1,25 x 108 A
-  (E) 3,2x108A
-```
-
-## P6695-Q034
-- recorte: `_banco/pendentes/puc_camp/P6695-Q034.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “I,IIev.” na linha “(A) I,IIev.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “I,IIlev.” na linha “(D) I,IIlev.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-A propagação do impulso nervoso relaciona-se com a movimentação de íons de sódio e potássio na célula. A abertura dos canais de sódio após o estímulo e a entrada rápida desse íon fazem com que ocorra uma mudança na diferença de potencial do neurônio. Na porção terminal do axônio, o impulso nervoso proporciona a liberação de vesículas que contêm mediadores químicos, os neurotransmissores que caem na fenda sináptica e dão origem ao impulso na célula seguinte.
-
-Considere as afirmações complementares a seguir relacionadas aos neurônios e ao transporte do impulso nervoso:
-
-I. Os impulsos nervosos são alterações na diferença de potencial elétrico pela membrana plasmática de um neurônio.
-
-II. Em condições de **repouso,** observa-se maior concentração de sódio (Nat) no meio intracelular dos neurônios; no meio extracelular, há maior concentração de potássio (K*).
-
-III. Os anestésicos impedem a propagação do impulso nervoso, impossibilitando a sensação de dor.
-
-IV. As fibras nervosas podem ser mielínicas, conduzindo o impulso nervoso com menor velocidade, ou amielínicas, que conduzem o impulso mais rapidamente.
-
-V. A acetilcolina, noradrenalina, serotonina e a dopamina são neurotransmissores comuns do sistema nervoso humano.
-
-Está correto o que se afirma APENAS em
-  (A) I,IIev.
-  (B) III, IVev.
-  (C) II, III, IVev.
-  (D) I,IIlev.
-  (E) I,IIe IV.
-```
-
-## P6695-Q035
-- recorte: `_banco/pendentes/puc_camp/P6695-Q035.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre ““92” e “U” na linha ““92 U” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-A usina nuclear de Zaporizhzhia, localizada na Ucrânia, é a maior usina nuclear da Europa. Seu reator é do tipo PWR, como o  
-das usinas de Angra dos Reis, no Brasil. Os combustíveis usados nesse tipo de reator podem ser o urânio e o plutônio. A produção de plutônio pode ser feita pela transmutação do urânio-238, conforme as reações a seguir:
-
-238
-
-1 92 U+ 0">  
-239  
-“92 U
-
-239
-
-0
-
-x  
-92 U> 4B+g93NP
-
-0  
-95 Np > 4B + og Pu
-
-O número de nêutrons que os elementos Np (neptúnio) e Pu (plutônio) possuem nas reações apresentadas são, respectivamente:
-  (A) 239 e 239
-  (B) 93 e 94
-  (C) 146 e 145
-  (D) 92 e 93
-  (E) 147 e 146
-```
-
-## P6695-Q038
-- recorte: `_banco/pendentes/puc_camp/P6695-Q038.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(A)” e “1I,II,IIIIeV.” na linha “(A) 1I,II,IIIIeV.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(B)” e “I,IIeIII,apenas.” na linha “(B) I,IIeIII,apenas.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(C)” e “IlIIeIV,apenas.” na linha “(C) IlIIeIV,apenas.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(D)” e “IIeIV,apenas.” na linha “(D) IIeIV,apenas.” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(E)” e “IeTIII,apenas.” na linha “(E) IeTIII,apenas.” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
-
-```
-JJMAIA
-
-As células-tronco são células com capacidade de autorrenovação e de diferenciação em diversas categorias funcionais de
-
-células, pois têm capacidade de se dividir e se transformar em outros tipos de células. Elas podem ser programadas para
-
-desenvolver funções específicas, uma vez que se encontram em um estágio em que ainda não estão totalmente especializadas.
-
-(Disponível em: **http://www.rntc.org.br)**
-
-Considere as afirmativas em relação às células-tronco.
-
-I. A terapia celular, que consiste na substituição de células doentes por células saudáveis, é um dos potenciais usos das células-tronco no combate a certas doenças em que haja degeneração de tecidos.
-
-II. As células-tronco totipotentes são derivadas do zigoto e possuem potencial para originar um organismo completo.
-
-III. As células-tronco pluripotentes, também chamadas embrionárias, são originadas da massa interna do blastocisto, de quatro a cinco semanas após a fecundação. Tais células têm a capacidade de se transformar em qualquer tipo de célula adulta.
-
-IV. As células-tronco multipotentes ou adultas são capazes de se dividir e gerar uma nova célula com o mesmo potencial, diferenciando-se em apenas alguns tipos celulares. Elas são mais versáteis que as células-tronco embrionárias e são encontradas na medula óssea, fígado, polpa dentária, vasos sanguíneos, pâncreas, córnea, retina e cérebro.
-
-Sobre as células-tronco, está correto o que se afirma em
-  (A) 1I,II,IIIIeV.
-  (B) I,IIeIII,apenas.
-  (C) IlIIeIV,apenas.
-  (D) IIeIV,apenas.
-  (E) IeTIII,apenas.
-```
-
-## P6698E-Q006
-- recorte: `_banco/pendentes/puc_camp/P6698E-Q006.png`
-- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “LiC” e “<” na linha “(A) NaF < MgO < LiC < KI” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “LiC” e “<” na linha “(B) NaF < LiC < MgO < KI” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “LiC” e “<” na linha “(C) KI < MgO < LiC < NaF” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “LiC” e “<” na linha “(D) MgO < KI < LiC < NaF” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
-
-```
-Considere os dados a seguir de eletronegatividade de Pauling.
-
-{{img:1}}
-
-(Adaptado de: Escala de Pauling − Eletronegatividade −  
-−  
-Química InfoEscola)
-
-A ordem crescente de caráter iônico para os compostos LiC , NaF, KI e MgO é:
-  (A) NaF < MgO < LiC < KI
-  (B) NaF < LiC < MgO < KI
-  (C) KI < MgO < LiC < NaF
-  (D) MgO < KI < LiC < NaF
-  (E) KI < NaF < MgO < LiC
-```
-
-## P6701-Q010
-- recorte: `_banco/pendentes/puc_camp/P6701-Q010.png`
-- motivos: símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página; PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “oportunidades criado pela inteligência artificial, o texto artesanal p” — transcrever ; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
-
-```
-os do ato de escrever que até então a* *maioria de nós via como contratempos, pedágios a serem pagos (que remédio?) por quem quisesse chegar a um resultado textual de-* *cente.*
-
-*Um desses aborrecimentos é a insatisfação perpétua que parece estar no miolo do ofício de escrever criativamente, a julgar* *por depoimentos de escritores e escritoras de épocas e estilos variados. A essa sensação de insuficiência e incompletude podemos* *acrescentar a lentidão inerente ao processo de enfileirar palavras e a propensão ao arrependimento, à briga consigo mesmo. Robôs* *não sofrem de nada disso: são completos, rapidíssimos, seguros, íntegros. E aí mora a sua fraqueza.*
-
-*A escritora inglesa Zadie Smith deu certa vez o seguinte conselho a escritores iniciantes: “Tente ler seu próprio trabalho como* *um estranho o leria, ou melhor ainda, como um inimigo o leria”. Ótima dica, mas qual seria o sentido de exercitar de tal forma a cruel-* *dade consigo mesmo? O sentido é apenas o de crescer, escrever cada vez melhor. A erosão que a história da literatura provocou e* *provoca em seus relevos, prédios e monumentos deve ser incorporada pelo olhar crítico do autor que lê seu próprio trabalho. É por* *isso que existe o fenômeno desagradavelmente habitual da mudança drástica de opinião entre a noite eufórica em que se escreveu* *algo (“sou um gênio!”) e a manhã desencantada da sua leitura ("sou uma besta!").*
-
-(Adaptado de: RODRIGUES, Sérgio. **Folha de S. Paulo**)
-
-1. O que se afirma no parágrafo
-  (A) primeiro é a impossibilidade de os escritores continuarem a produzir sem o concurso da IA.
-  (B) segundo é a hipótese otimista de que os recursos da IA superem os dotes humanos.
-  (C) terceiro nos lembra que os desafios da IA poderão valorizar a nossa criatividade.
-  (D) quarto contradiz inteiramente a crença de que haveria futuro para as criações humanas.
-  (E) quinto levanta a convicção de uma escritora inglesa que abdicou de sua profissão.
-```
 
 ## P6701-Q016
 - recorte: `_banco/pendentes/puc_camp/P6701-Q016.png`
@@ -417,78 +227,29 @@ Constitui uma característica que marca a passagem do pensamento mítico ao filo
   (E) Visão divina - ambos veem o mundo regido por deuses, e o assombro é reverência.
 ```
 
-## P6701E-Q001
-- recorte: `_banco/pendentes/puc_camp/P6701E-Q001.png`
-- motivos: símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página
+## P6704-Q022
+- recorte: `_banco/pendentes/puc_camp/P6704-Q022.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “de” e “.” na linha “o lado do triângulo PUC mede 2 km e que C é ponto médio de .” — transcrever lendo; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “2 − � 5 − 2 \(\widehat{√2}\)” — transcr; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “1 − � \(\overrightarrow{3\,−\,2√2}\)” —; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “2 − � \(\overrightarrow{3\,−\,√2}\)” — ; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “2 − � \(\overrightarrow{4\,−\,2√2}\)” —; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); caractere estranho no texto; alternativas fora do padrão A–E
 
 ```
-Considere a imagem abaixo.
+A figura representa uma pista plana de corrida com largada em H e chegada em J. Da largada até a chegada, existem dois caminhos possíveis da pista, sendo que um deles está indicado por uma sequência de setas simples e o outro por uma sequência de setas duplas. Na figura, PADRINHO, PALEST e PUC são polígonos regulares de 8, 6 e 3 lados, respectivamente. Sabe-se que o lado do triângulo PUC mede 2 km e que C é ponto médio de .
 
 {{img:1}}
 
-A concentração, em mol • L<sup>−</sup><sup>1</sup>, da nicotina considerada alarmante pelos especialistas corresponde a
-  (A) 1,5 × 10<sup>−</sup><sup>5</sup>
-  (B) 1,5 × 10<sup>−</sup><sup>8</sup>
-  (C) 2,5 × 10<sup>−</sup><sup>3</sup>
-  (D) 2,5 × 10<sup>−</sup><sup>5</sup>
-  (E) 2,5 × 10<sup>−</sup><sup>8</sup>
-```
+2 − �5 − 2\(\widehat{√2}\)
 
-## P6701E-Q003
-- recorte: `_banco/pendentes/puc_camp/P6701E-Q003.png`
-- motivos: símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página
+(B)
 
-```
-ter o mosquito* Aedes aegypti*, transmissor da dengue, zika e* *chikungunya: o óleo essencial de tomilho (*Thymus vulgaris*), também conhecido por seu efeito larvicida.*
+1 − �\(\overrightarrow{3\,−\,2√2}\)
 
-*Muitos óleos essenciais não são eficazes na prática por serem pouco solúveis em água e conterem moléculas de baixa massa* *molecular, o que lhes confere alta volatilidade. A saída encontrada foi criar um invólucro para o óleo de tomilho com partículas biode-* *gradáveis de amido de milho.*
+(C)
 
-*A partícula foi projetada para afundar na água e liberar lentamente o óleo, de forma que, após três dias, a concentração seja* *suficiente para matar as larvas. Com isso, não é preciso usar grande quantidade do ativo, o timol, pois sua liberação é otimizada.*
+2 − �\(\overrightarrow{3\,−\,√2}\)
 
-*Uma vez colocado no recipiente, o larvicida libera apenas uma parte do óleo encapsulado, principalmente em razão do limite* *de solubilidade do composto em água. Depois que a água evaporar, é possível reutilizar a mesma partícula até cinco vezes, pois ela* *resiste a ciclos de chuva e seca. A liberação do ativo sempre dependerá do volume de água no recipiente.*
+(D)
 
-{{img:1}}
+2 − �\(\overrightarrow{4\,−\,2√2}\)
 
-(Disponível em: **https://revistapesquisa.fapesp.br.** Adaptado)
+(E)
 
-Considere a estrutura do amido.
-
-{{img:2}}
-
-A interação intermolecular mais intensa que ocorre entre o timol e o amido é do tipo (__**I__**). A função orgânica presente no timol é (__**II**__). Já no amido, as funções oxigenadas são (__**III**__) e (__**IV**__).
-
-As lacunas de **I** a **IV** são preenchidas, respectivamente, por:
-  (A) van der Waals  
-- álcool - álcool -
-  (B) van der Waals  
-- fenol - álcool -
-  (C) ligação de hidrogênio - álcool - fenol -
-  (D) ligação de hidrogênio - fenol - álcool -
-  (E) íon-dipolo  
-- álcool - fenol -éter.
-```
-
-## P6701E-Q004
-- recorte: `_banco/pendentes/puc_camp/P6701E-Q004.png`
-- motivos: símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página
-
-```
-éster.
-
-éster.
-
-éter.
-
-éter.
-
-As doenças dengue, zika e chikungunya que podem ser evitadas pelo potencial larvicida do óleo de tomilho, são causadas, respectivamente, por:
-  (A) vírus  
-- bactéria - vírus
-  (B) protozoário - vírus - vírus
-  (C) vírus  
-- vírus - bactéria
-  (D) vírus  
-- fungo - protozoário
-  (E) vírus  
-- vírus - vírus
 ```

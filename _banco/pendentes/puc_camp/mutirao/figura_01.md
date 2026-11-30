@@ -1,4 +1,4 @@
-# Mutirão puc_camp — figura (20 questões)
+# Mutirão puc_camp — figura (11 questões)
 
 A figura pode estar cortada, ter texto dentro ou rótulo solto. Confira com o recorte; se o texto da figura já está no enunciado, nada a fazer.
 
@@ -10,359 +10,6 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
-
-## P6570-Q019
-- recorte: `_banco/pendentes/puc_camp/P6570-Q019.png`
-- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “CH” e “(CH” na linha “CH 3 (CH 2 ) 7” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “\(\overline{C}\)” e “\(\overline{C}\)” na linha “\(\overline{C}\) \(\overline{C}\)” — transcrever len; alternativas são figuras (gráficos/esquemas) numa imagem só: recortadas uma por alternativa — conferir o recorte; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
-
-```
-{{img:1}}
-
-Na tabela abaixo, a alternativa que compara corretamente o coração de um lagarto com o de um sapo e o de um jacaré é
-
-________________________________________________________________
-
-<u>Atenção:</u> Para responder às questões de números 20 e 21 utilize
-
-as informações abaixo.
-
-Os feromônios são compostos liberados por um animal para, por exemplo, atrair outro da mesma espécie. O cis-9-tricoseno, representado abaixo, é uma dessas estruturas, sendo secretado pelas fêmeas das moscas domésticas como atrativo sexual.
-
-CH<sub>3</sub> (CH<sub>2</sub>)<sub>7</sub>  
-(CH<sub>2</sub>)<sub>12</sub> CH<sub>3</sub>
-
-\(\overline{C}\) \(\overline{C}\)
-
-\(\overline{H}\)  
-H
-
-cis-9-tricoseno
-  (A) {{img:2}}
-  (B) {{img:3}}
-  (C) {{img:4}}
-  (D) {{img:5}}
-  (E) {{img:6}}
-```
-
-## P6570-Q041
-- recorte: `_banco/pendentes/puc_camp/P6570-Q041.png`
-- motivos: texto curto solto junto da imagem (“Glicose”): pode ser rótulo da figura — conferir
-
-```
-Um dos testes para identificação de glicose em amostras diversas é o teste de Benedict, conforme indicado na equação:
-
-{{img:1}}
-
-Glicose
-
-Nessa reação, cada íon de cobre
-  (A) se reduz, perdendo 1 elétron.
-  (B) se reduz, ganhando 1 elétron.
-  (C) se oxida, perdendo 1 elétron.
-  (D) se oxida, ganhando 1 elétron.
-  (E) permanece com estado de oxidação inalterado. ________________________________________________________________ <u>Instruções:</u> Para responder às questões de números 42 a 47
-```
-
-## P6577-Q032
-- recorte: `_banco/pendentes/puc_camp/P6577-Q032.png`
-- motivos: texto curto solto junto da imagem (“tetraciclina”): pode ser rótulo da figura — conferir
-
-```
-Tetraciclina é um antibiótico inibidor do desenvolvimento das bactérias porque interfere na síntese das proteínas nos microorganismos.
-
-{{img:1}}
-
-tetraciclina
-
-Sobre esse antibiótico, pode-se afirmar que:
-
-I. possui um grupo fenol.
-
-II. faz ligações de hidrogênio com a água.
-
-III. é um ácido carboxílico.
-
-Está correto o que se afirma SOMENTE em
-  (A) I.
-  (B) II.
-  (C) III.
-  (D) I e II.
-  (E) II e III. ________________________________________________________________
-```
-
-## P6577-Q039
-- recorte: `_banco/pendentes/puc_camp/P6577-Q039.png`
-- motivos: texto curto solto junto da imagem (“Hydrozoa”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“*Aequorea*  
-*Obelia*”): pode ser rótulo da figura — conferir
-
-```
-Observe o esquema abaixo, referente à classificação de duas espécies de cnidários.
-
-Cnidaria
-
-Hydrozoa
-
-{{img:1}}
-
-*Aequorea*  
-*Obelia*
-
-*Aequorea victoria*  
-*Obelia comissuralis*
-
-A classificação dessas duas espécies começa a divergir a partir da categoria taxonômica de
-  (A) filo.
-  (B) classe.
-  (C) ordem.
-  (D) família.
-  (E) gênero. ________________________________________________________________
-```
-
-## P6581-Q011
-- recorte: `_banco/pendentes/puc_camp/P6581-Q011.png`
-- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto
-
-```
-PUCCAMP-10-Língua Portuguesa
-
-**QUÍMICA**
-
-<u>Atenção:</u> Para responder às questões de números 11 a 15, con-
-
-sidere o texto abaixo.
-
-*Um empresário sueco está tentando comercializar um saco* *de plástico biodegradável que funciona como um banheiro de uso* *único, para favelas urbanas no mundo em desenvolvimento. Depois* *de usado, o saco pode ser amarrado e enterrado, e uma camada de* *cristais de ureia decompõe os dejetos em fertilizante, matando os* *micro-organismos que produzem doenças encontradas nas fezes.*
-
-*Segundo a ONU, no mundo em desenvolvimento, cerca de* *2,6 bilhões de pessoas não têm acesso a banheiros. É uma crise de* *saúde pública: a defecação a céu aberto pode contaminar a água* *potável, e cerca de 1,5 milhão de crianças em todo o mundo* *morrem anualmente de diarreia, principalmente por causa das más* *condições sanitárias e de higiene.*
-
-(Adaptado: Sindya N. Bhanoo. Sueco cria banheiro para fa-velas. **Folha** − **The New York Times** − 2<sup>a</sup> feira, 29 de março de 2010)
-
-Um saco de plástico biodegradável* pode ser obtido a partir de reações de adição ou condensação, conforme o tipo dos monômeros utilizados. Para obter um polímero de adição, o monômero deve ter
-  (A) o anel benzênico.
-  (B) grupos hidroxila.
-  (C) insaturação entre átomos de carbono.
-  (D) duplas ligações de hidrogênio.
-  (E) um haleto ligado à cadeia carbônica saturada.
-
-{{img:1}}
-```
-
-## P6581-Q018
-- recorte: `_banco/pendentes/puc_camp/P6581-Q018.png`
-- motivos: imagem 4 pode estar cortada (o desenho continua fora do recorte) — conferir; texto curto solto junto da imagem (“I”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“II”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“III”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“IV”): pode ser rótulo da figura — conferir
-
-```
-Considere as seguintes estruturas de substâncias utilizadas como agrotóxicos:
-
-{{img:1}}
-
-I
-
-{{img:2}}
-
-II
-
-{{img:3}}
-
-III
-
-{{img:4}}
-
-IV
-
-Os agrotóxicos que devem ser *solúveis em gorduras* são:
-  (A) I e II, somente.
-  (B) III e IV, somente.
-  (C) I, II e III, somente.
-  (D) II, III e IV, somente.
-  (E) I, II, III e IV.
-```
-
-## P6581-Q026
-- recorte: `_banco/pendentes/puc_camp/P6581-Q026.png`
-- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto
-
-```
-As *escamas dorsais* dos répteis são formadas de queratina. Parte de sua estrutura está representada a seguir:
-
-{{img:1}}
-
-Essa estrutura caracteriza:
-  (A) uma proteína.
-  (B) um polissacarídeo.
-  (C) um óleo mineral.
-  (D) uma gordura animal.
-  (E) um carboidrato. ________________________________________________________________
-```
-
-## P6581-Q032
-- recorte: `_banco/pendentes/puc_camp/P6581-Q032.png`
-- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto
-
-```
-A dissociação do *H<sub>2</sub>S* em água pode ser representada pelos
-
-seguintes equilíbrios químicos:
-
-{{img:1}}
-
-Para aumentar a concentração dos íons S<sup>2</sup><sup>−</sup> (aq), pode-se:
-  (A) aumentar o pH. Dados: Força de ácidos e bases: NH<sub>3</sub> = fraca
-  (B) aquecer a solução. HC = forte l
-  (C) diminuir a pressão do sistema.
-  (D) adicionar uma solução de HCl.
-  (E) adicionar solução de NH<sub>4</sub>Cl. ________________________________________________________________
-```
-
-## P6581-Q036
-- recorte: `_banco/pendentes/puc_camp/P6581-Q036.png`
-- motivos: imagem 2 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 0 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
-
-```
-<u>Atenção:</u> Para responder às questões de números 36 a 38, con-
-
-*Os benefícios da atividade física para ajudar a conter a*
-
-*epilepsia podem ser ampliados por meio de uma segunda terapia*
-
-*complementar: o consumo de combinações de ácidos graxos*
-
-*poliinsaturados do tipo ômega-3, encontrados em nozes e peixes e*
-
-*adotado como suplemento alimentar para fortalecer o coração. (...)*
-
-*doses diárias de um a três gramas de ômega-3 podem proteger ou*
-
-*mesmo estimular a formação de neurônios do hipocampo, uma área*
-
-*do córtex cerebral associada ao aprendizado e à aquisição da*
-
-*memória, danificada em alguns tipos de epilepsia.*
-
-(Adaptado: Tremores sob controle. **Revista Pesquisa FAPESP**, março de 2010, p. 43)
-
-Pelo texto, verifica-se que o ômega-3 é importante para o sistema circulatório. Considere o esquema abaixo que se aplica tanto aos peixes como ao homem.
-
-{{img:1}}
-
-{{img:2}}
-
-A alternativa que indica corretamente o significado de I e II para peixes e para o homem é
-
-```
-
-## P6581-Q050
-- recorte: `_banco/pendentes/puc_camp/P6581-Q050.png`
-- motivos: texto curto solto junto da imagem (“O piruvato”): pode ser rótulo da figura — conferir
-
-```
-Uma das espécies produzidas no *metabolismo glicídico* é o
-
-piruvato:
-
-{{img:1}}
-
-O piruvato
-
-I. é derivado de ácido carboxílico;  
-II. apresenta o grupo carbonila;  
-III. possui carbono primário.
-
-É correto o que se afirma em
-  (A) I, somente.
-  (B) III, somente.
-  (C) I e II, somente.
-  (D) II e III, somente.
-  (E) I, II e III.
-```
-
-## P6585-Q029
-- recorte: `_banco/pendentes/puc_camp/P6585-Q029.png`
-- motivos: texto curto solto junto da imagem (“QUITOSANA”): pode ser rótulo da figura — conferir
-
-```
-Compare as estruturas abaixo.
-
-{{img:1}}
-
-{{img:2}}
-
-QUITOSANA
-
-(**http://cvnaturplas.dnsalias.com/materiais-naturais/polimeros- biodegradaveis-de-origem-natural**. Acesso em 10/11/2009)
-
-Estruturalmente, a quitosana se diferencia da quitina porque possui
-  (A) aminas primárias.
-  (B) grupos carbonila.
-  (C) grupos OH.
-  (D) cadeia fechada.
-  (E) estrutura polimérica.
-```
-
-## P6585-Q030
-- recorte: `_banco/pendentes/puc_camp/P6585-Q030.png`
-- motivos: texto curto solto junto da imagem (“O”): pode ser rótulo da figura — conferir
-
-```
-Abaixo está representado o esquema de formação de um tipo de poliuretano.
-
-OCN R NCO + HO R' OH
-
-{{img:1}}
-
-O
-
-Sobre esse tipo de poliuretano, pode-se afirmar que
-
-I. se forma pela insaturação da cadeia carbônica dos monômeros;
-
-II. é um polímero de condensação;
-
-III. durante a polimerização há eliminação de água.
-
-Está correto o que se afirma SOMENTE em
-  (A) I.
-  (B) II.
-  (C) III.
-  (D) I e II.
-  (E) II e III. ________________________________________________________________
-```
-
-## P6589-Q007
-- recorte: `_banco/pendentes/puc_camp/P6589-Q007.png`
-- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto; texto curto solto junto da imagem (“K”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“**LÍNGUA PORTUGUESA**”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“www.finep.gov.br”): pode ser rótulo da figura — conferir
-
-```
-Aconselha-se atenção ao transcrever as respostas deste Livrete de Questões para
-
-K
-
-{{img:1}}
-
-**LÍNGUA PORTUGUESA**
-
-<u>Atenção:</u> Para responder às questões de números 1 e 2, considere o texto publicitário abaixo.
-
-{{img:2}}
-
-www.finep.gov.br
-
-Se a sua empresa tem um projeto inovador que precisa de investimento,  
-a FINEP pode ajudar. Afinal, o que a gente faz é selecionar  
-e investir em ideias inovadores de empresas de todos os setores.
-
-FINEP  
-Agência Brasileira de Inovação
-
-{{img:3}}
-
-1. Observada a organização do texto, é correto afirmar:
-  (A) na metade esquerda da página, a fruta que a personagem segura é metáfora de *um problema,* que a propaganda apresenta como insolúvel, como o comprova o semblante do rapaz.
-  (B) a imagem exibe duas situações antagônicas, e a linguagem verbal evidencia o modo como a entidade patrocinadora da publicidade se apresenta ao público: afirma que assume total responsabilidade pela situação positiva apresentada à direita da página.
-  (C) a mensagem verbal, na parte superior direita da página, expressa a consequência da resposta que a propaganda subentende à pergunta reproduzida na parte superior esquerda.
-  (D) o jogo entre as imagens explora o antagonismo entre a ideia expressa pelo texto publicitário e conhecido dito popular − *Se lhe* *derem um limão, faça com ele uma limonada.*
-  (E) a relação de proximidade entre as duas imagens evidencia que elas formam uma sequência inevitável − na primeira, vê-se a personagem que não é ainda um empresário; na segunda, como evidencia o semblante tranquilo, ela já se tornou um empresário de sucesso.
-```
 
 ## P6589-Q012
 - recorte: `_banco/pendentes/puc_camp/P6589-Q012.png`
@@ -506,47 +153,226 @@ Os plásticos obtidos por mecanismo de adição são SOMENTE
   (E) acrílico, nylon 66 e PVC.
 ```
 
-## P6593-Q011
-- recorte: `_banco/pendentes/puc_camp/P6593-Q011.png`
-- motivos: texto curto solto junto da imagem (“CH<sub>2</sub>OH”): pode ser rótulo da figura — conferir; texto curto solto junto da imagem (“H H”): pode ser rótulo da figura — conferir
+## P6602-Q011
+- recorte: `_banco/pendentes/puc_camp/P6602-Q011.png`
+- motivos: figura na pág. 7 depois da alternativa E foi descartada (não faz parte da questão) — conferir
 
 ```
-PUCCAMP-11-Língua Portuguesa
-
-**ESPECÍFICAS**
-
-<u>Atenção:</u> Para responder às questões de números 11 a 15, con-
-
-sidere o texto apresentado abaixo.
-
-*A pelagem das preguiças parece ser realmente um bom* *meio de cultura de algas. Tem estrias e fissuras e, ao contrário do* *pelo de outros mamíferos, absorve água. Além de fornecer um* *despiste cromático para os mamíferos, as algas talvez sejam uma* *pequena fonte extra de nutrientes que seriam absorvidos por* *difusão pela pele das preguiças. Outras hipóteses ainda não* *testadas têm sido propostas para explicar essa estreita ligação* *entre algas e preguiças. As algas poderiam, por exemplo, produzir* *substâncias que deixariam os pelos com a textura mais apropriada* *para o crescimento de bactérias benéficas. Ou ainda produzir certos* *tipos de aminoácidos que absorveriam raios ultravioleta, ou seja,* *atuariam como protetores solares para as preguiças.*
-
-(Adaptado: **Revista Pesquisa Fapesp**, junho de 2010, p. 61)
-
-Os seguintes materiais foram misturados à *água*.
-
-CH<sub>2</sub>OH
+**CLASSIFICAÇÃO PERIÓDICA**
 
 {{img:1}}
 
-**I** - vitamina C
+Com massas atômicas referidas
+
+**3 4 5 6 7**  
+**8 9**  
+**Na**<sup>11</sup> **Mg**<sup>12</sup>  
+IIIB IVB VB VIB VIIB VIIIB VIII 23,0 24,3
+
+19
+
+20
+
+21
+
+22 **K Ca Sc Ti** 39,1 40,1 45,0 47,9
+
+37
+
+38
+
+39
+
+40 **Rb Sr Y Zr**  
+23  
+24
+
+25
+
+26  
+27 **V Cr Mn Fe Co** 50,9 52,0 54,9 55,8 58,9
+
+41  
+42
+
+43
+
+44  
+45 **Nb Mo Tc Ru Rh**
 
 {{img:2}}
 
+_________________________________________________________
+
+**ESPECÍFICAS**
+
+<u>Atenção:</u> Para responder às questões de números 11 a 15,
+
+considere o texto abaixo.
+
+*Uma nova espécie de líquen* −*resultante da simbiose de*
+
+*um fungo e algas verdes* −*foi encontrado no litoral paulista. (...)*
+
+*O fungo* <u>*Pyxine jolyana*</u> *foi descrito na revista Mycotaxon. (...)*
+
+*uma das principais características desse fungo é a presença de*
+
+*ácido norstíctico no talo do líquen. Tal ácido é uma substância*
+
+*rara em espécies desse gênero na América do Sul.*
+
+(**Revista Quanta**, nov/dez 2011. p. 15)
+
 {{img:3}}
 
-H H
+Ácido norstíctico
 
-H C C O H  
-H H
+A função aldeído está representada pelo grupo
+  (A) I.
+  (B) II.
+  (C) III.
+  (D) IV.
+  (E) V.
+```
 
-**IV** - etanol  
-**III** - glicose
+## P6602-Q032
+- recorte: `_banco/pendentes/puc_camp/P6602-Q032.png`
+- motivos: texto curto solto junto da imagem (“glicose-6-fosfato  
+glicose”): pode ser rótulo da figura — conferir
 
-Ocorre a dissolução das substâncias
-  (A) I e II, somente.
-  (B) III e IV, somente.
-  (C) I, II e III, somente.
-  (D) I, III e IV, somente.
-  (E) I, II, III e IV. ________________________________________________________________ _ _
+```
+Na *privação de oxigênio*, também chamada hipóxia, ocorre produção glicolítica de energia (glicogenólise) em várias etapas. Na última etapa desse processo, a glicose-6-fosfato é transformada em glicose e fosfato (Pi):
+
+{{img:1}}
+
+glicose-6-fosfato  
+glicose
+
+Nessa transformação, para cada 1 mg de glicose formada,  
+é produzida uma massa de Pi, em mg, por volta de
+  (A) 0,5.
+  (B) 1,0.
+  (C) 1,5.
+  (D) 2,0.
+  (E) 2,5. _________________________________________________________
+```
+
+## P6602-Q047
+- recorte: `_banco/pendentes/puc_camp/P6602-Q047.png`
+- motivos: texto curto solto junto da imagem (“Lactose”): pode ser rótulo da figura — conferir
+
+```
+O carboidrato presente no *leite* é a lactose, cuja fórmula estrutural está representada a seguir.
+
+Lactose
+
+{{img:1}}
+
+Esse carboidrato possui:
+
+I. grupos de álcool primário.
+
+II. anéis benzênicos.
+
+III. ligação glicosídica.
+
+Está correto o que consta APENAS em
+  (A) I.
+  (B) II.
+  (C) III.
+  (D) I e II.
+  (E) I e III. _________________________________________________________
+```
+
+## P6686-Q018
+- recorte: `_banco/pendentes/puc_camp/P6686-Q018.png`
+- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto; alternativas estão desenhadas no PDF (sem texto): recortadas como imagem, uma por alternativa — conferir; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; texto lido por OCR (o PDF não tem texto confiável): conferir palavra por palavra com a imagem da página
+
+```
+h are involved in the
+
+development of type 2 diabetes.
+
+. Coffee could support brain health
+
+Although studies have turned up mixed results, some research suggests that coffee may help protect against certain
+
+neurodegenerative disorders, including Alzheimer's disease and Parkinson's disease.
+
+According to one review of 13 studies, people who regularly consumed caffeine had a significantly lower risk of developing
+
+Parkinson's disease. What's more, caffeine consumption also slowed the progression of Parkinson's disease over time.
+
+Another review of 11 observational studies in more than 29,000 people also found that the more coffee people consumed, the
+
+lower their risk of Alzheimer's disease.
+
+Additionally, several studies have demonstrated that moderate coffee consumption could be associated with a lower risk
+
+of dementia and cognitive decline.
+
+(Adapted from **https://www.healthline.com)**
+
+De acordo com o texto,
+
+trinta estudos publicados em revista especializada revelaram que o consumo diário de café pode diminuir em 6% a pos-
+
+os antioxidantes contidos no café podem afetar as células beta do pâncreas aumentando a produção de insulina.
+
+alguns estudos comprovaram que o café pode retardar a progressão do mal de Parkinson no longo prazo.
+
+quanto mais café a pessoa consumir, menor o risco de desenvolver doenças neurodegenerativas.
+
+estudos empíricos com mais de 29.000 sujeitos atestaram que o café é um poderoso estimulante para combater a fadiga.
+
+**História** — **Geografia**
+  (A) {{img:1}}
+  (B) {{img:2}}
+  (C) {{img:3}}
+  (D) {{img:4}}
+  (E) {{img:5}}
+```
+
+## P6698-Q049
+- recorte: `_banco/pendentes/puc_camp/P6698-Q049.png`
+- motivos: texto curto solto junto da imagem (“**2**”): pode ser rótulo da figura — conferir
+
+```
+ista do país e ressaltam a deterioração de direitos com a Reforma Trabalhista de*
+
+*2017, apontada como uma das mais drásticas da história.*
+
+*Na avaliação da socióloga Maria Aparecida Bridi, pesquisadora da Rede de Estudos e Monitoramento da Reforma Trabalhista*
+
+*(Remir), a modernização é “falsa”. “Retiraram-se direitos, fragilizaram-se direitos, buscou-se enfraquecer. A legislação traba-*
+
+*lhista, a CLT, tem esse papel contra a exploração, colocando limites na exploração do trabalho. E houve uma fragilização dessa*
+
+*legislação. Você retoma uma situação de exploração sem limite, reduzindo conquistas que foram arduamente conquistadas pela*
+
+*classe trabalhadora ao longo de todo esse tempo”, avalia.*
+
+*No contexto das políticas de privatização e abertura de mercados, as alterações incluíram a demissão sem justa causa, eli-*
+
+*minando mecanismos de inibição de demissão imotivada; uma legislação para favorecer cooperativas profissionais ou de pres-*
+
+*tação de serviços que permitiu trabalhadores desempenharem funções sem vínculo empregatício; introdução do banco de horas*
+
+*como alternativa ao pagamento de horas extras; e a remuneração com a participação nos lucros e resultados.*
+
+(AGÊNCIA BRASIL. CLT 80 anos: modernização como justificativa para redução de direitos. Disponível em: **https://agen- ciabrasil.ebc.com.br**)
+
+**2**
+
+{{img:1}}
+
+(Disponível em: **https://www.fundobrasil.org.br.** p. 32)
+
+A partir da análise das informações **1** e **2** sobre a reforma trabalhista:
+  (A) Nas últimas décadas, a legislação trabalhista tem enfraquecido os direitos garantidos pela CLT, promovendo a informalidade e afetando especialmente os trabalhadores mais instruídos.
+  (B) Indicam uma melhoria nas condições de trabalho no país, especialmente para os menos instruídos, com a garantia de mais direitos pela legislação trabalhista atual.
+  (C) A reforma trabalhista de 2017 melhorou as condições de trabalho e contratação dos trabalhadores ao modernizar a CLT, criada em 1943 por Getúlio Vargas.
+  (D) Nas últimas décadas, a legislação trabalhista tem fragilizado a garantia dos direitos dos trabalhadores previsto na CLT, aumentando a informalidade e afetando especialmente os menos instruídos.
+  (E) A legislação trabalhista atual permite a remuneração com o programa de participação nos lucros e resultados, oferecendo ganho adicional para o trabalhador em situação de informalidade.
 ```

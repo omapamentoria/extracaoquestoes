@@ -1,4 +1,4 @@
-# Mutirão puc_camp — outro (15 questões)
+# Mutirão puc_camp — outro (13 questões)
 
 Confira com o recorte e corrija o que estiver diferente.
 
@@ -275,22 +275,4 @@ As organelas citoplasmáticas relacionadas diretamente ao processo que caracteri
   (C) Os centríolos, que originam as fibras mitóticas.
   (D) Os lisossomos, responsáveis pela digestão intracelular.
   (E) Os cílios, que promovem o deslocamento das células.
-```
-
-## P6704-Q002
-- recorte: `_banco/pendentes/puc_camp/P6704-Q002.png`
-- motivos: gabarito discursivo: expoente/índice pode ter se perdido — conferir; alternativas fora do padrão A–E
-
-```
-Capa deste Livrete de Questões: escreva o seu NOME COMPLETO, o NÚMERO DE SUAINSCRIÇÃO eASSINE.
-
-```
-
-## P6704-Q003
-- recorte: `_banco/pendentes/puc_camp/P6704-Q003.png`
-- motivos: gabarito discursivo: expoente/índice pode ter se perdido — conferir; alternativas fora do padrão A–E
-
-```
-Formulários de Respostas: escreva o seu NOME COMPLETO e ASSINE.
-
 ```
