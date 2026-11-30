@@ -10,16 +10,29 @@ from catalogo import CAT
 def run(pid):
     tp=f"{R}/_banco/transcricoes/{pid}.json"
     if not os.path.exists(tp): return 0
-    T=json.load(open(tp)).get("_novas") or {}
-    if not T: return 0
+    J=json.load(open(tp)); T=J.get("_novas") or {}; ID_=J.get("_idioma") or {}
+    if not T and not ID_: return 0
     c=CAT[pid]; pasta=f"{R}/_banco/questoes/{c['vestibular']}/{c['ano']}/{pid}"; qs=json.load(open(pasta+"/questoes.json"))
+    # "_idioma": {"18-23": {"None": "inglês", "inglês": "espanhol"}}: o extrator marcou o idioma trocado/ausente nessas questoes (conferido a mao)
+    for faixa,mp in ID_.items():
+        a_,b_=map(int,faixa.split("-"))
+        for q in qs:
+            if a_<=q["numero"]<=b_ and str(q.get("idioma")) in mp and not q.get("_idioma_ok"):
+                novo=mp[str(q.get("idioma"))]; q["idioma"]=novo; q["_idioma_ok"]=True
+                q["id"]=re.sub(r"-(ING|ESP)$","",q["id"])+{"inglês":"-ING","espanhol":"-ESP"}[novo]
     import gab_upe
     g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     n=0
     for num,t in T.items():
         num=int(num); idi=t.get("idioma")
         mod=[q for q in qs if q["numero"]==t.get("modelo") and q.get("idioma")==idi] or [q for q in qs if q["numero"]==t.get("modelo")]
-        q=copy.deepcopy(mod[0]); suf={"inglês":"-ING","espanhol":"-ESP",None:""}[idi]
+        if mod: q=copy.deepcopy(mod[0])
+        else:   # prova inteira em imagem (sem nenhuma questao extraida): registro base da propria prova
+            q={"id":"","prova_id":pid,"idioma":idi,"vestibular":c["vestibular"],"ano":str(c["ano"]),"edicao":c.get("edicao") or "","fase_etapa":c.get("fase_etapa") or "","dia":str(c.get("dia") or ""),
+               "caderno":"","numero":num,"area":t.get("area") or "","texto_base_id":None,"textos_base_ids":[],"enunciado":"","fontes":[],"alternativas":[],"apos_alternativas":"",
+               "formato":"objetiva","itens":[],"gabarito_discursivo":None,"imagens":[],"gabarito":None,"anulada":False,"paginas":[],"caixas":{},"arquivo_origem":c["caminho"],
+               "gabarito_origem":[CAT[pid]["gabarito_ids"].split()[0]],"alertas":[],"status_revisao":"transcrita à mão","recortes":[]}
+        suf={"inglês":"-ING","espanhol":"-ESP",None:""}[idi]
         o=g.get((num,idi)) or g.get((num,None))
         q.update(id=f"{pid}-Q{num:03d}"+suf,numero=num,idioma=idi,enunciado=t["enunciado"],fontes=t.get("fontes",[]),
                  alternativas=[{"letra":k,"texto":v} for k,v in sorted(t["alternativas"].items())],apos_alternativas=t.get("apos_alternativas",""),

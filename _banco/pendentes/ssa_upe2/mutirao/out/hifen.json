@@ -1,0 +1,32 @@
+{
+ "P9910-Q043": {
+  "motivo": "recorte conferido: 'seco-úmido' (quebra de linha em 'seco-') é hífen da palavra, já está correto; demais quebras já juntadas; texto fiel"
+ },
+ "P9928-Q006": {
+  "motivo": "recorte conferido: 'declaro-lhe', 'ter-se-ia', 'amar-me' etc. são hífens de próclise/ênclise, corretos; texto fiel"
+ },
+ "P9928-Q044": {
+  "motivo": "recorte conferido: 'empenha-te' (quebra em 'empenha-') é hífen da palavra, correto; 'proto-mercantil', 'ético-filosóficos' conferidos; texto fiel"
+ },
+ "P9918-Q007": {
+  "motivo": "recorte conferido: tabela com 10 dias e horários idênticos ao PDF (7h50,7h35,7h40,7h30,7h50,7h30,7h15,7h50,7h40,7h20); texto fiel"
+ },
+ "P9938-Q017": {
+  "motivo": "recorte conferido: tabela Lava Bem 180, Limpa Mais 120, Ambos 50 idêntica ao PDF; texto fiel"
+ },
+ "P9942-Q005": {
+  "motivo": "recorte conferido: tabela igual ao PDF; única correção: a barra vertical '|' dentro de {x ∈ R | x ≠ ...} quebrava a coluna da tabela markdown, escrita como entidade &#124;",
+  "statement_sub": [
+   [
+    "x ∈ R \\| x ≠",
+    "x ∈ R &#124; x ≠"
+   ]
+  ]
+ },
+ "_casa": {
+  "P9914-Q043": [
+   10183,
+   "mesma questão (SSA 2023, nº 43, Sociologia): enunciado, fonte (scielo, acesso 17/06/2022) e alternativas A-E idênticos ao recorte"
+  ]
+ }
+}

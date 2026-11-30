@@ -1,0 +1,41 @@
+{
+ "origem": "P9942-Q005",
+ "prova": "P9942",
+ "arquivo": "_fabrica_tmp/ssa_pdfs/P9942.pdf",
+ "paginas": [
+  4
+ ],
+ "motivos": [
+  {
+   "tipo": "tabela",
+   "texto": "tabela transcrita automaticamente — conferir"
+  }
+ ],
+ "recorte": "P9942-Q005.png",
+ "statement": "Um engenheiro está calibrando um equipamento que capta três tipos de ondas de referência, modeladas por meio das funções matemáticas w(x), y(x) e z(x). O manual de calibração do equipamento detalha as características de domínio e contradomínio dessas funções, definidas no conjunto dos números reais ℝ, conforme a tabela a seguir.\n\n| Função | Domínio | Contradomínio |\n|---|---|---|\n| w = sen(x) | ℝ | ℝ |\n| y = cos (x) | ℝ | ℝ |\n| z = tg(x) | {x ∈ R | x ≠ π/2 + kπ, k ∈ Z} | ℝ |\n\nCom base no comportamento e nas propriedades das referidas funções,",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "a função z é decrescente em todos os intervalos de seu domínio nos quais as funções w e y assumem sinais contrários."
+  },
+  {
+   "letra": "B",
+   "texto": "as funções w e y são, ambas, crescentes no intervalo {0 ≤ x < π/2}."
+  },
+  {
+   "letra": "C",
+   "texto": "a função w é crescente, e a função z é decrescente no intervalo {π ≤ x < 3π/2}."
+  },
+  {
+   "letra": "D",
+   "texto": "as funções w, y e z são periódicas e de mesmo período, que é π."
+  },
+  {
+   "letra": "E",
+   "texto": "a função z é uma função periódica cujo período é π."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [],
+ "gabarito": "E"
+}
