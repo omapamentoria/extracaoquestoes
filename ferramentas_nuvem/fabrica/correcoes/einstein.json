@@ -1,0 +1,896 @@
+{
+ "P6060-Q031": {
+  "motivo": "tabela conferida com o recorte: confere"
+ },
+ "P6064-Q038": {
+  "motivo": "tabela de sen α estava vazia no extrator; transcrita do recorte (a figura já tem os raios); n_Ar solto no fim da frase",
+  "statement_sub": [
+   [
+    "\\|  \\|  \\|\\n\\|---\\|---\\|\\n(?:\\|  \\|  \\|\\n)+\\n?Considerando",
+    "| α | sen α |\n|---|---|\n| 25º | 0,43 |\n| 30º | 0,50 |\n| 35º | 0,57 |\n| 40º | 0,64 |\n| 45º | 0,70 |\n| 60º | 0,87 |\n| 90º | 1,00 |\n\nConsiderando"
+   ],
+   [
+    "n = 1, a medida do ângulo α indicado na figura é, aproximadamente,<sup>Ar</sup>",
+    "n<sub>Ar</sub> = 1, a medida do ângulo α indicado na figura é, aproximadamente,"
+   ]
+  ]
+ },
+ "P6073-Q047": {
+  "motivo": "alternativas são frações desenhadas (A 6/5, B 2/3, C 8/15, D 1/2, E 2/5), lidas no recorte; tabela confere",
+  "alternativas": {
+   "A": "\\(\\dfrac{6}{5}\\)",
+   "B": "\\(\\dfrac{2}{3}\\)",
+   "C": "\\(\\dfrac{8}{15}\\)",
+   "D": "\\(\\dfrac{1}{2}\\)",
+   "E": "\\(\\dfrac{2}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6078-Q031": {
+  "motivo": "tabela confere com o recorte; quebras de linha no meio das afirmações Y e Z",
+  "statement_sub": [
+   [
+    "(?s)(?<=homogênea e seus componentes não podem)\\s*\\n\\s*(?=ser separados)",
+    " "
+   ],
+   [
+    "(?s)(?<=heterogênea e seus componentes não podem)\\s*\\n\\s*(?=ser separados)",
+    " "
+   ]
+  ]
+ },
+ "P6078-Q032": {
+  "motivo": "cabeçalho da tabela: fórmula K2Cr2O7 estava desmontada; transcrito do recorte",
+  "statement_sub": [
+   [
+    "\\| Tubo de Ensaio \\| Volume de água adicionado a 20 oC \\(mL\\) \\| Massa de K Cr O 2 2 7 adicionada\\(g\\) \\|",
+    "| Tubo de Ensaio | Volume de água adicionado a 20 <sup>o</sup>C (mL) | Massa de K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> adicionada (g) |"
+   ]
+  ]
+ },
+ "P6101-Q039": {
+  "motivo": "as duas ondas viraram tabelas vazias no extrator; figura recortada da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Por uma mesma corda elástica homogênea mantida sob tração constante, propagam-se, em situações distintas, uma onda 1, de frequência f<sub>1</sub>, e uma onda 2, de frequência f<sub>2</sub>, como mostra a figura.\n\n{{imgx:1}}\n\nMantidas as condições descritas, o valor da relação \\(\\dfrac{f_{1}}{f_{2}}\\) é:"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2027/P6101/img/X_Q039_1.png"
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{4}\\)",
+   "B": "4",
+   "C": "\\(\\dfrac{1}{3}\\)",
+   "D": "2",
+   "E": "\\(\\dfrac{1}{2}\\)"
+  }
+ },
+ "P6064-Q040": {
+  "motivo": "vetor B (campo magnético) era desenho sem texto; lido no recorte; quebra de linha no meio da frase",
+  "statement_sub": [
+   [
+    "Nessa\\n\\nregião atua um campo magnético uniforme , perpendicular",
+    "Nessa região atua um campo magnético uniforme \\(\\vec{B}\\), perpendicular"
+   ]
+  ]
+ },
+ "P6096-Q041": {
+  "motivo": "fração 2/5 era desenho sem texto; lida no recorte",
+  "statement_sub": [
+   [
+    "números de litros\\n\\nde sorvete de chocolate e de baunilha vendidos foi igual a \\.",
+    "números de litros de sorvete de chocolate e de baunilha vendidos foi igual a \\(\\dfrac{2}{5}\\)."
+   ]
+  ]
+ },
+ "P6096-Q042": {
+  "motivo": "fração 1/4 do enunciado e frações das alternativas (3/4, 8/9, 4/5, 5/8, 7/8) lidas no recorte",
+  "statement_sub": [
+   [
+    "ser\\n\\nsorteado é igual a \\. Para sortear um número de 1 a 8,\\n\\nPatrícia",
+    "ser sorteado é igual a \\(\\dfrac{1}{4}\\). Para sortear um número de 1 a 8, Patrícia"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{8}{9}\\)",
+   "C": "\\(\\dfrac{4}{5}\\)",
+   "D": "\\(\\dfrac{5}{8}\\)",
+   "E": "\\(\\dfrac{7}{8}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6101-Q043": {
+  "motivo": "símbolo ℝ (conjunto dos reais) sem tradução no PDF; lido no recorte",
+  "statement_sub": [
+   [
+    "A = \\{x ∈  : \\| x – 1\\| < 4 \\+ x\\}",
+    "\\(A = \\{x \\in \\mathbb{R} : |x-1| < 4+x\\}\\)"
+   ],
+   [
+    "B = \\{x ∈  : x \\+ \\| x \\| < 5\\}",
+    "\\(B = \\{x \\in \\mathbb{R} : x+|x| < 5\\}\\)"
+   ]
+  ]
+ },
+ "P6101-Q046": {
+  "motivo": "sistema linear (chave grande) e frações das alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja α um número real para o qual o sistema linear \\(\\begin{cases}(\\operatorname{sen}\\alpha)\\cdot x - y = 0,\\\\ (\\cos\\alpha)\\cdot x + (\\operatorname{sen}\\alpha)\\cdot y = 0,\\end{cases}\\) nas variáveis x e y, possui infinitas soluções.\n\nNestas condições o valor de cos α é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{2}}{2}\\)",
+   "B": "\\(\\dfrac{1+\\sqrt{5}}{2}\\)",
+   "C": "\\(\\dfrac{-1+\\sqrt{5}}{2}\\)",
+   "D": "\\(\\dfrac{1-\\sqrt{5}}{2}\\)",
+   "E": "\\(\\dfrac{\\sqrt{3}}{2}\\)"
+  }
+ },
+ "P6069-Q034": {
+  "motivo": "lacunas (traços) e fórmulas Kc das alternativas lidas no recorte; imagem 2 era só o recorte das fórmulas das alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As figuras 1 e 2 representam o equilíbrio ________ entre carbonato de cálcio (CaCO<sub>3</sub>), óxido de cálcio (CaO) e dióxido de carbono (CO<sub>2</sub>). Nesse equilíbrio, verifica-se que a pressão parcial do gás ________ da quantidade de sólidos presente no sistema e que a constante de equilíbrio para a decomposição do CaCO<sub>3</sub> é expressa por ________.\n\n{{img:1}}\n\n{{fonte:1}}\n\nAs lacunas do texto são preenchidas, respectivamente, por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "heterogêneo; independe; \\(K_c=[\\mathrm{CO_2}]\\)",
+   "B": "heterogêneo; independe; \\(K_c=\\dfrac{[\\mathrm{CaO}]\\cdot[\\mathrm{CO_2}]}{[\\mathrm{CaCO_3}]}\\)",
+   "C": "homogêneo; independe; \\(K_c=[\\mathrm{CO_2}]\\)",
+   "D": "heterogêneo; depende; \\(K_c=[\\mathrm{CO_2}]\\)",
+   "E": "homogêneo; depende; \\(K_c=\\dfrac{[\\mathrm{CaO}]\\cdot[\\mathrm{CO_2}]}{[\\mathrm{CaCO_3}]}\\)"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6088-Q024": {
+  "motivo": "enunciado e alternativas misturados pelo extrator; infográfico e os 5 climogramas recortados da página; fonte de cada climograma é a mesma (climate-data.org)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Examine a imagem que apresenta o funcionamento das monções.\n\n{{imgx:1}}\n\nO climograma que representa as características das monções no Sul asiático é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2025/P6088/img/X_Q024_info.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2025/P6088/img/X_Q024_A.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2025/P6088/img/X_Q024_B.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2025/P6088/img/X_Q024_C.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2025/P6088/img/X_Q024_D.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2025/P6088/img/X_Q024_E.png"
+  ],
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6055-Q043": {
+  "motivo": "alternativas eram frações em imagem, lidas no recorte (A 3/50, B 3/20, C 1/3, D 3/5, E 3/7)",
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{50}\\)",
+   "B": "\\(\\dfrac{3}{20}\\)",
+   "C": "\\(\\dfrac{1}{3}\\)",
+   "D": "\\(\\dfrac{3}{5}\\)",
+   "E": "\\(\\dfrac{3}{7}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6060-Q050": {
+  "motivo": "alternativas eram frações em imagem, lidas no recorte (9/4, 5/2, 21/10, 12/5, 11/5); figura mantida",
+  "alternativas": {
+   "A": "\\(\\dfrac{9}{4}\\)",
+   "B": "\\(\\dfrac{5}{2}\\)",
+   "C": "\\(\\dfrac{21}{10}\\)",
+   "D": "\\(\\dfrac{12}{5}\\)",
+   "E": "\\(\\dfrac{11}{5}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6064-Q044": {
+  "motivo": "alternativas (logaritmos) e ℝ lidos no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(\\log_{2} 5\\)",
+   "B": "\\(\\log 4\\)",
+   "C": "\\(\\log_{5} 2\\)",
+   "D": "\\(\\log \\sqrt{8}\\)",
+   "E": "\\(\\log 2\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "de em , definida por y = 5 ⋅ 2<sup>3x</sup>",
+    "de \\(\\mathbb{R}\\) em \\(\\mathbb{R}\\), definida por \\(y = 5 \\cdot 2^{3x}\\)"
+   ],
+   [
+    "log<sub>10</sub> y, em função de x",
+    "\\(\\log_{10} y\\), em função de x"
+   ]
+  ]
+ },
+ "P6060-Q047": {
+  "motivo": "figura montada de 4 pedaços: recortada inteira da página; ângulos, segmentos e alternativas lidos no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{n \\cdot m}{\\ell \\cdot (m+n)}\\)",
+   "B": "\\(\\dfrac{\\ell + n + m}{m \\cdot n}\\)",
+   "C": "\\(\\dfrac{m+n}{\\ell \\cdot m \\cdot n}\\)",
+   "D": "\\(\\dfrac{\\ell \\cdot n \\cdot m}{m+n}\\)",
+   "E": "\\(\\dfrac{\\ell \\cdot (m+n)}{m \\cdot n}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A imagem, obtida por tomografia computadorizada, revela a presença de um tumor cerebral no ponto A. O método de triangulação sobre essa imagem indica que as medidas dos ângulos \\(A\\hat{B}C\\) e \\(A\\hat{C}B\\) são, respectivamente, 80° e 60°.\n\n{{imgx:1}}\n\n(https://drbraindrop.wordpress.com)\n\nAdotando-se tg 60º = m, tg 80º = n e utilizando-se a medida de \\(\\overline{BC}\\) igual a \\(\\ell\\), a distância do ponto A ao segmento de reta \\(\\overline{BC}\\), indicada na figura por \\(\\overline{AD}\\), será igual a"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2020/P6060/img/X_Q047_1.png"
+  ],
+  "fontes": []
+ },
+ "P6064-Q046": {
+  "motivo": "alternativas lidas no recorte (√15, 3√5/2, 4, 7/2, 5√3/2); figura mantida",
+  "alternativas": {
+   "A": "\\(\\sqrt{15}\\)",
+   "B": "\\(\\dfrac{3\\sqrt{5}}{2}\\)",
+   "C": "\\(4\\)",
+   "D": "\\(\\dfrac{7}{2}\\)",
+   "E": "\\(\\dfrac{5\\sqrt{3}}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6064-Q047": {
+  "motivo": "função c = 20t/(t²+4) e intervalos das alternativas lidos no recorte; imagens 1 e 2 eram pedaços da fórmula",
+  "alternativas": {
+   "A": "\\(1<t<\\dfrac{7}{2}\\)",
+   "B": "\\(\\dfrac{3}{2}<t<\\dfrac{7}{2}\\)",
+   "C": "\\(\\dfrac{3}{2}<t<4\\)",
+   "D": "\\(\\dfrac{\\sqrt{15}}{3}<t<\\sqrt{15}\\)",
+   "E": "\\(1<t<4\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para que uma medicação faça efeito, sua concentração no sangue precisa exceder certo valor, que é chamado de nível mínimo terapêutico. Admita que a concentração c de uma medicação no sangue, em mg/L, t horas após sua ingestão oral, seja dada pela função \\(c = \\dfrac{20t}{t^{2}+4}\\). Se o nível mínimo terapêutico dessa medicação é de 4 mg/L, o exato intervalo real de tempo previsto pela função para que esse nível seja excedido é dado por"
+   ]
+  ]
+ },
+ "P6064-Q048": {
+  "motivo": "figura em dois pedaços recortada inteira da página; ângulo 12π/5 lido no recorte",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Einstein/2021/P6064/img/X_Q048_1.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A imagem descreve o içamento de uma caixa por meio de uma corda fixada a ela e a uma roda circular de raio r = 30 cm.\n\n{{imgx:1}}\n\nConsiderando desprezível a espessura da corda durante todo o içamento, que foi concluído após um giro de \\(\\dfrac{12\\pi}{5}\\) radianos da roda, o deslocamento vertical da caixa foi de, aproximadamente,"
+   ]
+  ]
+ },
+ "P6069-Q036": {
+  "motivo": "alternativas lidas no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(2 \\cdot m \\cdot g \\cdot R \\cdot \\sqrt{2}\\)",
+   "B": "\\(4 \\cdot m \\cdot g \\cdot R \\cdot \\sqrt{2}\\)",
+   "C": "\\(m \\cdot g \\cdot R \\cdot \\sqrt{2}\\)",
+   "D": "\\(\\dfrac{m \\cdot g \\cdot R \\cdot \\sqrt{2}}{4}\\)",
+   "E": "\\(\\dfrac{m \\cdot g \\cdot R \\cdot \\sqrt{2}}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6069-Q039": {
+  "motivo": "relação f2/f1 lida no recorte; imagem 3 era só o pedaço da fração",
+  "alternativas": {
+   "A": "\\(2{,}0\\)",
+   "B": "\\(3{,}5\\)",
+   "C": "\\(1{,}5\\)",
+   "D": "\\(3{,}0\\)",
+   "E": "\\(2{,}5\\)"
+  },
+  "remove_imagens": [
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra uma mesma corda fixa em suas duas extremidades, submetida a uma força de tração de intensidade constante e vibrando de dois modos diferentes, representados pela situação 1 e pela situação 2.\n\n{{img:1}}\n\n{{img:2}}\n\nSendo f<sub>1</sub> a frequência de vibração dessa corda na situação 1 e f<sub>2</sub> a frequência de vibração na situação 2, a relação \\(\\dfrac{f_{2}}{f_{1}}\\) é igual a"
+   ]
+  ]
+ },
+ "P6069-Q042": {
+  "motivo": "ordenada 4/3, texto \"Estando DC...\" e alternativas lidos no recorte (a alternativa E estava vazia; lida no rodapé da página)",
+  "alternativas": {
+   "A": "\\(\\dfrac{4x_{P}}{3}\\)",
+   "B": "\\(\\dfrac{3x_{P}}{2}\\)",
+   "C": "\\(\\dfrac{5x_{P}}{6}\\)",
+   "D": "\\(\\dfrac{5x_{P}}{9}\\)",
+   "E": "\\(\\dfrac{2x_{P}}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reta r passa pela origem (0, 0) do sistema cartesiano de eixos ortogonais e pelos pontos A e B, de ordenadas \\(\\dfrac{4}{3}\\) e 2, respectivamente. P é um ponto de coordenadas \\((x_{P}, 2)\\) e também é colinear aos pontos A e D, como mostra a figura.\n\n{{img:2}}\n\nEstando \\(\\overline{DC}\\) contido no eixo das abscissas, a área do trapézio retângulo ABCD, em função de \\(x_{P}\\), é igual a"
+   ]
+  ]
+ },
+ "P6069-Q044": {
+  "motivo": "tg(2x) e alternativas lidos no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\((8+\\sqrt{10})\\ \\text{cm}\\)",
+   "B": "\\(4(2+\\sqrt{10})\\ \\text{cm}\\)",
+   "C": "\\(8(2+\\sqrt{10})\\ \\text{cm}\\)",
+   "D": "\\(2(8+\\sqrt{10})\\ \\text{cm}\\)",
+   "E": "\\(2(4+3\\sqrt{10})\\ \\text{cm}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nABD é um triângulo retângulo com ângulo de medida α no vértice B, e ABC é um triângulo retângulo com ângulo de medida 2α no vértice C, como indica a figura.\n\nSabendo que \\(\\operatorname{tg}(2x)=\\dfrac{2\\,\\operatorname{tg}\\,x}{1-\\operatorname{tg}^{2}x}\\) e que AB = CD = 6 cm, o perímetro do triângulo BCD é igual a"
+   ]
+  ]
+ },
+ "P6069-Q045": {
+  "motivo": "símbolo ℂ (complexos) era imagem; lido no recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se a, b e c são as três raízes da equação algébrica \\(x^{3} - 3x + 7 = 0\\) em \\(\\mathbb{C}\\), então o valor de \\((a + 1)(b + 1)(c + 1)\\) é igual a"
+   ]
+  ]
+ },
+ "P6069-Q049": {
+  "motivo": "texto \"Sabe-se que AE...\" faltava; alternativas lidas no recorte; hífen \"reto- -regular\" corrigido; figuras mantidas",
+  "alternativas": {
+   "A": "\\(512\\sqrt{2}\\ \\text{cm}^{3}\\)",
+   "B": "\\(1024\\sqrt{2}\\ \\text{cm}^{3}\\)",
+   "C": "\\(758\\sqrt{2}\\ \\text{cm}^{3}\\)",
+   "D": "\\(1536\\sqrt{2}\\ \\text{cm}^{3}\\)",
+   "E": "\\(2048\\sqrt{2}\\ \\text{cm}^{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma embalagem de pizza tem a forma de um prisma reto-regular de base octogonal, conforme mostram as figuras. Sabe-se que \\(\\overline{AE}\\) é a maior diagonal da parte superior da tampa, medindo 32 cm, e que \\(\\overline{HI}\\) é a aresta lateral da embalagem, medindo 4 cm.\n\n{{img:1}}\n\nDesconsiderando os encaixes e a espessura do material de que é feita a embalagem e utilizando, se necessário, a fórmula sen(2x) = 2 sen(x) cos(x), o volume dessa embalagem é igual a"
+   ]
+  ]
+ },
+ "P6073-Q043": {
+  "motivo": "imagem 1 era só o acento do ângulo FÂE; lido no recorte; figura mantida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "FAE é um triângulo, de área 370 cm<sup>2</sup>, que está inscrito em uma circunferência, com FE = 20 cm e ângulo \\(F\\hat{A}E\\) de medida igual a 30º, como mostra a figura.\n\n{{img:1}}\n\nConsiderando π = 3,14, a área da região hachurada da figura é igual a"
+   ]
+  ]
+ },
+ "P6073-Q044": {
+  "motivo": "frações 1/5, 1/12 e 1/6 eram imagens; lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Catarina viveu \\(\\dfrac{1}{5}\\) da sua vida na infância, mais \\(\\dfrac{1}{12}\\) na adolescência. Passados mais \\(\\dfrac{1}{6}\\) da sua vida ela se casou e, depois de 6 anos de casada, nasceu seu único filho. Depois da morte de seu filho, Catarina viveu mais 9 anos antes de morrer. Sabendo-se que o filho de Catarina viveu apenas 30% do tempo de vida dela, ele viveu um total de"
+   ]
+  ]
+ },
+ "P6073-Q046": {
+  "motivo": "fração n/10 e inequação eram imagens; lidas no recorte",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número de soluções racionais do tipo \\(\\dfrac{n}{10}\\), sendo n um número natural menor do que 10 e diferente de zero, da inequação \\(\\dfrac{(5x-1)(-x+2)}{1-2x} \\le 0\\) é igual a"
+   ]
+  ]
+ },
+ "P6073-Q050": {
+  "motivo": "sistema de equações e alternativas lidos no recorte",
+  "alternativas": {
+   "A": "\\(-\\dfrac{1}{2}\\)",
+   "B": "\\(-\\dfrac{2}{5}\\)",
+   "C": "\\(-\\dfrac{3}{5}\\)",
+   "D": "\\(-\\dfrac{1}{5}\\)",
+   "E": "\\(-\\dfrac{4}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sistema de equações \\(\\begin{cases}(m-1)x - 3y = 2\\\\ 2x + 5y = -1\\end{cases}\\), com m sendo um número real, tem um par de retas paralelas distintas como representação gráfica no sistema cartesiano de eixos ortogonais OXY quando m é igual a"
+   ]
+  ]
+ },
+ "P6078-Q045": {
+  "motivo": "sistema linear e alternativas lidos no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{12}\\)",
+   "B": "\\(\\dfrac{12}{5}\\)",
+   "C": "\\(-\\dfrac{12}{5}\\)",
+   "D": "\\(-\\dfrac{5}{12}\\)",
+   "E": "\\(\\dfrac{28}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para um certo número real k, o sistema de equações lineares \\(\\begin{cases}kx - 3y = 4\\\\ 4x - 5y = 7\\end{cases}\\), nas incógnitas x e y, possui como representação gráfica um par de retas paralelas distintas. O valor de k é"
+   ]
+  ]
+ },
+ "P6078-Q046": {
+  "motivo": "alternativas (frações) lidas no recorte; \"Sabe- -se\" corrigido",
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{13}\\)",
+   "B": "\\(\\dfrac{99}{487}\\)",
+   "C": "\\(\\dfrac{1}{13}\\)",
+   "D": "\\(\\dfrac{1}{400}\\)",
+   "E": "\\(\\dfrac{1}{26}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "statement_sub": [
+   [
+    "Sabe- -se que 1%",
+    "Sabe-se que 1%"
+   ]
+  ]
+ },
+ "P6078-Q037": {
+  "motivo": "razão mT/mL era imagem pequena (fração); lida no recorte; figura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "considerando as medidas indicadas na figura, a razão$",
+    "considerando as medidas indicadas na figura, a razão \\(\\dfrac{m_{T}}{m_{L}}\\) é"
+   ]
+  ]
+ },
+ "P6078-Q048": {
+  "motivo": "vetores QP e QR (texto desenhado) e alternativas lidos no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(\\dfrac{9\\sqrt{34}}{170}\\)",
+   "B": "\\(\\dfrac{9}{25}\\)",
+   "C": "\\(\\dfrac{5\\sqrt{34}}{85}\\)",
+   "D": "\\(\\dfrac{3\\sqrt{34}}{85}\\)",
+   "E": "\\(\\dfrac{7}{170}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "sendo(?=\\n\\n\\{\\{img:1\\}\\})",
+    "sendo α o ângulo de lados \\(\\overrightarrow{QP}\\) e \\(\\overrightarrow{QR}\\)."
+   ]
+  ]
+ },
+ "P6088-Q033": {
+  "motivo": "alternativas (relações entre m1 e m2) lidas no recorte; foto mantida",
+  "alternativas": {
+   "A": "\\(m_{2} = \\dfrac{1}{4}m_{1}\\)",
+   "B": "\\(m_{2} = 4m_{1}\\)",
+   "C": "\\(m_{2} = 2m_{1}\\)",
+   "D": "\\(m_{2} = 8m_{1}\\)",
+   "E": "\\(m_{2} = \\dfrac{1}{8}m_{1}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6088-Q040": {
+  "motivo": "alternativas lidas no recorte; figuras 1 e 2 mantidas",
+  "alternativas": {
+   "A": "\\(i_{2} = 3i_{1}\\)",
+   "B": "\\(i_{2} = 9i_{1}\\)",
+   "C": "\\(i_{2} = \\dfrac{i_{1}}{9}\\)",
+   "D": "\\(i_{2} = \\dfrac{i_{1}}{3}\\)",
+   "E": "\\(i_{2} = i_{1}\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6088-Q043": {
+  "motivo": "equação de r é y = −(5/2)x + 12 (fração era imagem); alternativas lidas no recorte; quebras de linha no meio da frase",
+  "alternativas": {
+   "A": "\\(\\dfrac{54}{5}\\)",
+   "B": "\\(\\dfrac{51}{5}\\)",
+   "C": "\\(\\dfrac{44}{5}\\)",
+   "D": "\\(\\dfrac{49}{5}\\)",
+   "E": "\\(\\dfrac{47}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, a reta r, de equação \\(y = -\\dfrac{5}{2}x + 12\\), intersecta a reta s, de equação \\(y = x + 5\\), no ponto P. A reta r intersecta o eixo x no ponto R, e a reta s intersecta o eixo y no ponto S, como na figura.\n\n{{img:2}}\n\nA área do triângulo de vértices PRS é"
+   ]
+  ]
+ },
+ "P6088-Q045": {
+  "motivo": "alternativas lidas no recorte",
+  "alternativas": {
+   "A": "\\(100\\left(1-\\dfrac{1}{K^{2}}\\right)\\)",
+   "B": "\\(100\\left(K^{2}-1\\right)\\)",
+   "C": "\\(100\\left(1-\\dfrac{1}{K}\\right)\\)",
+   "D": "\\(100\\left(K-1\\right)\\)",
+   "E": "\\(100\\left(K^{3}-1\\right)\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6088-Q047": {
+  "motivo": "alternativas lidas no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(11\\ \\text{cm}^{2}\\)",
+   "B": "\\(\\dfrac{9\\sqrt{6}}{2}\\ \\text{cm}^{2}\\)",
+   "C": "\\(\\dfrac{22\\sqrt{2}}{3}\\ \\text{cm}^{2}\\)",
+   "D": "\\(10\\ \\text{cm}^{2}\\)",
+   "E": "\\(6\\sqrt{3}\\ \\text{cm}^{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6088-Q048": {
+  "motivo": "frase \"na reta que contém a aresta CG...\", segmentos BL, FG, DL, GH e alternativas lidos no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(\\dfrac{25}{36}\\)",
+   "B": "\\(\\dfrac{64}{125}\\)",
+   "C": "\\(\\dfrac{16}{25}\\)",
+   "D": "\\(\\dfrac{125}{216}\\)",
+   "E": "\\(\\dfrac{3}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, estão representados o prisma retorretângulo ABCDEFGH e a pirâmide BCDL. O vértice L da pirâmide está na reta que contém a aresta \\(\\overline{CG}\\) do prisma. O prisma e a pirâmide BCDL têm o mesmo volume.\n\n{{img:1}}\n\nO ponto J está na interseção dos segmentos \\(\\overline{BL}\\) e \\(\\overline{FG}\\), e o ponto K está na interseção dos segmentos \\(\\overline{DL}\\) e \\(\\overline{GH}\\). O volume da pirâmide GJKL, em relação ao volume do prisma, corresponde a"
+   ]
+  ]
+ },
+ "P6060-Q043": {
+  "motivo": "alternativas (fórmulas de P em função de i) lidas no recorte da página",
+  "alternativas": {
+   "A": "\\(P = \\dfrac{70(i+12)}{i}\\)",
+   "B": "\\(P = \\dfrac{70i}{i+12}\\)",
+   "C": "\\(P = \\dfrac{-i^{2}+27i}{5}\\)",
+   "D": "\\(P = \\dfrac{12i}{70-i}\\)",
+   "E": "\\(P = \\dfrac{35i}{i+6}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6060-Q044": {
+  "motivo": "alternativas (intervalos do domínio) lidas no recorte da página",
+  "alternativas": {
+   "A": "\\(1 \\le i \\le 9\\)",
+   "B": "\\(1 \\le i \\le \\dfrac{17}{2}\\)",
+   "C": "\\(1 \\le i \\le 8\\)",
+   "D": "\\(1 \\le i \\le \\dfrac{19}{2}\\)",
+   "E": "\\(1 \\le i \\le \\dfrac{18}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6055-Q005": {
+  "motivo": "conferido: não há palavra quebrada; o cabeçalho do texto 6–8 foi para o texto-base"
+ },
+ "P6060-Q049": {
+  "motivo": "hífen de quebra de linha desfeito: vesicou-reteral → vesicoureteral",
+  "texto_sub": [
+   [
+    "vesicou-reteral",
+    "vesicoureteral"
+   ]
+  ]
+ },
+ "P6064-Q003": {
+  "motivo": "hífen de quebra de linha desfeito: desuni-do → desunido",
+  "texto_sub": [
+   [
+    "desuni-do",
+    "desunido"
+   ]
+  ]
+ },
+ "P6064-Q007": {
+  "motivo": "hífen de quebra de linha desfeito: au-toexpressão → autoexpressão",
+  "texto_sub": [
+   [
+    "au-toexpressão",
+    "autoexpressão"
+   ]
+  ]
+ },
+ "P6069-Q001": {
+  "motivo": "conferido: \"Depreende-se\" é palavra com hífen; sem quebra"
+ },
+ "P6069-Q018": {
+  "motivo": "hífen de quebra de linha desfeito: alusi-va → alusiva",
+  "texto_sub": [
+   [
+    "alusi-va",
+    "alusiva"
+   ]
+  ]
+ },
+ "P6069-Q030": {
+  "motivo": "hífen de quebra de linha desfeito: tubu-linas → tubulinas",
+  "texto_sub": [
+   [
+    "tubu-linas",
+    "tubulinas"
+   ]
+  ]
+ },
+ "P6073-Q017": {
+  "motivo": "hífen de quebra de linha desfeito: articula-vam → articulavam",
+  "texto_sub": [
+   [
+    "articula-vam",
+    "articulavam"
+   ]
+  ]
+ },
+ "P6073-Q022": {
+  "motivo": "hífen de quebra de linha desfeito: con-correnciais → concorrenciais",
+  "texto_sub": [
+   [
+    "con-correnciais",
+    "concorrenciais"
+   ]
+  ]
+ },
+ "P6078-Q033": {
+  "motivo": "hífen de quebra de linha desfeito: bioorto-gonal → bioortogonal, cicloa-dição → cicloadição",
+  "texto_sub": [
+   [
+    "bioorto-gonal",
+    "bioortogonal"
+   ],
+   [
+    "cicloa-dição",
+    "cicloadição"
+   ]
+  ]
+ },
+ "P6088-Q026": {
+  "motivo": "hífen de quebra de linha desfeito: erradi-cá-lo → erradicá-lo",
+  "texto_sub": [
+   [
+    "erradi-cá-lo",
+    "erradicá-lo"
+   ]
+  ]
+ },
+ "P6096-Q005": {
+  "motivo": "hífen de quebra de linha desfeito: fabri-quemos → fabriquemos",
+  "texto_sub": [
+   [
+    "fabri-quemos",
+    "fabriquemos"
+   ]
+  ]
+ },
+ "P6096-Q049": {
+  "motivo": "hífen de quebra de linha desfeito: emba-ralhada → embaralhada",
+  "texto_sub": [
+   [
+    "emba-ralhada",
+    "embaralhada"
+   ]
+  ]
+ },
+ "P6069-Q024": {
+  "motivo": "quadro de duas colunas embaralhado pelo extrator; transcrito do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Quadro Síntese – Conferências mundiais sobre o meio ambiente**\n\n| 1 | 2 |\n|---|---|\n| Revisão da Agenda 21, reforçando o “desenvolvimento sustentável” em escala global. | Focada em combater a poluição em suas diversas formas. |\n| Presença de Cuba e da China, que apresentaram um grande pavilhão com suas ações em prol da sustentabilidade. | Criação do PNUMA — Programa das Nações Unidas sobre o Meio Ambiente. |\n\n(Leandro Dias de Oliveira. *Revista Brasileira de Geografia Econômica*, 2014. Adaptado.)\n\nAs características apresentadas em 1 e em 2 fazem referência, respectivamente,"
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   1
+  ]
+ }
+}
