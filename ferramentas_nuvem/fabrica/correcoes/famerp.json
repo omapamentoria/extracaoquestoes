@@ -1,4 +1,503 @@
 {
+ "P7797-Q003": {
+  "motivo": "tabela (imagem do cabeçalho + linhas soltas com os cálculos) transcrita do recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um estudo controlado de uma nova medicação contra dor, pesquisadores acompanharam um grupo de pessoas submetidas à administração desse medicamento durante alguns dias. A cada novo dia de tratamento, as pessoas tinham que atribuir um número inteiro, de 1 a 10, para o nível de dor que sentiam (1 significando “dor desprezível” e 10 significando “dor insuportável”). A tabela indica a média dos resultados da pesquisa nos primeiros dias, já sugerindo uma modelagem matemática para o estudo.\n\n| dia de tratamento | nível médio de dor do grupo |\n|---|---|\n| 1.º | \\(\\dfrac{1}{80}\\cdot 1^{2}-\\dfrac{1}{2}\\cdot 1+9=8{,}5125\\) |\n| 2.º | \\(\\dfrac{1}{80}\\cdot 2^{2}-\\dfrac{1}{2}\\cdot 2+9=8{,}0500\\) |\n| 3.º | \\(\\dfrac{1}{80}\\cdot 3^{2}-\\dfrac{1}{2}\\cdot 3+9=7{,}6125\\) |\n| 4.º | \\(\\dfrac{1}{80}\\cdot 4^{2}-\\dfrac{1}{2}\\cdot 4+9=7{,}2000\\) |\n| ⋮ | ⋮ |\n\nSupondo que nenhum outro fator intervenha no estudo e utilizando a modelagem matemática sugerida, o menor nível médio de dor do grupo foi dado no"
+   ]
+  ]
+ },
+ "P7797-Q004": {
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{3}}{18}\\)",
+   "B": "\\(\\dfrac{\\sqrt{3}}{4}\\)",
+   "C": "\\(\\dfrac{\\sqrt{3}}{3}\\)",
+   "D": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+   "E": "\\(\\dfrac{\\sqrt{3}}{6}\\)"
+  },
+  "motivo": "alternativas (raízes) lidas no recorte; as duas figuras dos hexágonos ficam como imagem",
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7797-Q007": {
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{3}\\)",
+   "B": "\\(\\dfrac{2}{9}\\)",
+   "C": "\\(\\dfrac{1}{3}\\)",
+   "D": "\\(\\dfrac{5}{6}\\)",
+   "E": "\\(\\dfrac{1}{2}\\)"
+  },
+  "motivo": "alternativas (frações) lidas no recorte; as cartas ficam como imagem",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7797-Q017": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7797-Q020": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7797-Q027": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7797-Q036": {
+  "alternativas": {
+   "C": "\\(\\dfrac{r}{R}\\cdot\\Delta R\\)",
+   "E": "\\(\\dfrac{R}{r}\\cdot\\Delta R\\)"
+  },
+  "motivo": "alternativas C e E (frações r/R e R/r) lidas no recorte",
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P7797-Q037": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7797-Q040": {
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2015/P7797/img/Q040_altA.png",
+   "_banco/questoes/Famerp/2015/P7797/img/Q040_altB.png",
+   "_banco/questoes/Famerp/2015/P7797/img/Q040_altC.png",
+   "_banco/questoes/Famerp/2015/P7797/img/Q040_altD.png",
+   "_banco/questoes/Famerp/2015/P7797/img/Q040_altE.png"
+  ],
+  "motivo": "alternativas eram desenhos de ímãs (A e D estavam vazias): recortadas da página 15, uma por alternativa",
+  "remove_imagens": [
+   3,
+   4,
+   5
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra um solenoide colocado sobre uma superfície horizontal, ligado a uma bateria, e visto de cima para baixo.\n\n{{img:1}}\n\n{{img:2}}\n\nO campo magnético gerado por esse solenoide será semelhante ao de um ímã em forma de barra, também sobre uma superfície horizontal e visto de cima para baixo, corretamente representado por"
+   ]
+  ]
+ },
+ "P7797-Q052": {
+  "motivo": "símbolo ℓ (cloro e líquido), expoentes de R e fórmulas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gás carbônico é um dos produtos da reação de bicarbonato de sódio com solução de ácido clorídrico. Por sua ação antiácida, o bicarbonato de sódio está presente na formulação de alguns medicamentos para alívio de acidez estomacal. A reação descrita é representada na equação:\n\nNaHCO<sub>3</sub> (*s*) + HCℓ (*aq*) → NaCℓ (*aq*) + CO<sub>2</sub> (*g*) + H<sub>2</sub>O (ℓ)\n\nConsiderando R = 0,08 atm · L · K<sup>–1</sup> · mol<sup>–1</sup>, o volume de gás carbônico, em mL, que pode ser coletado a 300 K e 1,5 atm a partir de 0,01 mol de bicarbonato de sódio é"
+   ]
+  ]
+ },
+ "P7797-Q053": {
+  "alt_sub": {
+   "E": [
+    "(?s) Considere a tabela para responder.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [],
+  "motivo": "texto-base das questões 54 a 55 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ]
+  ]
+ },
+ "P7797-Q054": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(Daniel C. Harris. *Análise química quantitativa*, 2001. Adaptado.)",
+   "(http://qnint.sbq.org.br. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 54 a 55",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}",
+    "{{fonte:2}}"
+   ],
+   [
+    "\\A",
+    "Considere a tabela para responder às questões de números **54** e **55**.\n\n| substância | fórmula | produto de solubilidade (K<sub>PS</sub>) |\n|---|---|---|\n| I | BaCO<sub>3</sub> | 5,0 × 10<sup>–9</sup> |\n| II | CaCO<sub>3</sub> | 4,9 × 10<sup>–9</sup> |\n| III | CaSO<sub>4</sub> | 2,4 × 10<sup>–5</sup> |\n| IV | BaSO<sub>4</sub> | 1,1 × 10<sup>–10</sup> |\n| V | PbSO<sub>4</sub> | 6,3 × 10<sup>–7</sup> |\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q055": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(Daniel C. Harris. *Análise química quantitativa*, 2001. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 54 a 55",
+  "statement_sub": [
+   [
+    "\\A",
+    "Considere a tabela para responder às questões de números **54** e **55**.\n\n| substância | fórmula | produto de solubilidade (K<sub>PS</sub>) |\n|---|---|---|\n| I | BaCO<sub>3</sub> | 5,0 × 10<sup>–9</sup> |\n| II | CaCO<sub>3</sub> | 4,9 × 10<sup>–9</sup> |\n| III | CaSO<sub>4</sub> | 2,4 × 10<sup>–5</sup> |\n| IV | BaSO<sub>4</sub> | 1,1 × 10<sup>–10</sup> |\n| V | PbSO<sub>4</sub> | 6,3 × 10<sup>–7</sup> |\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q057": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7797-Q058": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7797-Q059": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "No\\ texto\\ são\\ citados\\ dois\\\n\\\ndo\\ elemento\\ carbono\\.\\ No\\ C<sub>60</sub>,\\ cada\\ átomo\\ de\\ carbono\\ faz\\\n\\\nligações\\ sigma\\.",
+    "No texto são citados dois ______ do elemento carbono. No C<sub>60</sub>, cada átomo de carbono faz ______ ligações sigma."
+   ]
+  ]
+ },
+ "P7797-Q060": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o poema de Fernando Pessoa.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [],
+  "motivo": "texto-base das questões 61 a 63 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ]
+  ]
+ },
+ "P7797-Q061": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Obra poética*, 1984.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 61 a 63",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o poema de Fernando Pessoa para responder às questões de números **61** a **63**.\n\nAutopsicografia\n\nO poeta é um fingidor.  \nFinge tão completamente\n\nQue chega a fingir que é dor\n\nA dor que deveras sente.\n\nE os que leem o que escreve,\n\nNa dor lida sentem bem,  \nNão as duas que ele teve,\n\nMas só a que eles não têm.\n\nE assim nas calhas de roda\n\nGira, a entreter a razão,  \nEsse comboio de corda  \nQue se chama o coração.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q062": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Obra poética*, 1984.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 61 a 63",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o poema de Fernando Pessoa para responder às questões de números **61** a **63**.\n\nAutopsicografia\n\nO poeta é um fingidor.  \nFinge tão completamente\n\nQue chega a fingir que é dor\n\nA dor que deveras sente.\n\nE os que leem o que escreve,\n\nNa dor lida sentem bem,  \nNão as duas que ele teve,\n\nMas só a que eles não têm.\n\nE assim nas calhas de roda\n\nGira, a entreter a razão,  \nEsse comboio de corda  \nQue se chama o coração.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q063": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o texto de Machado de Assis.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Obra poética*, 1984.)"
+  ],
+  "motivo": "texto-base das questões 64 a 66 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence | texto-base acrescentado (lido no recorte da página): pertence às questões 61 a 63",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ],
+   [
+    "\\A",
+    "Leia o poema de Fernando Pessoa para responder às questões de números **61** a **63**.\n\nAutopsicografia\n\nO poeta é um fingidor.  \nFinge tão completamente\n\nQue chega a fingir que é dor\n\nA dor que deveras sente.\n\nE os que leem o que escreve,\n\nNa dor lida sentem bem,  \nNão as duas que ele teve,\n\nMas só a que eles não têm.\n\nE assim nas calhas de roda\n\nGira, a entreter a razão,  \nEsse comboio de corda  \nQue se chama o coração.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q064": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Dom Casmurro*, 2008.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 64 a 66",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Machado de Assis para responder às questões de números **64** a **66**.\n\nUma noite destas, vindo da cidade para o Engenho Novo, encontrei num trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu. Cumprimentou-me, sentou-se ao pé de mim, falou da lua e dos ministros, e acabou recitando-me versos. A viagem era curta, e os versos pode ser que não fossem inteiramente maus. Sucedeu, porém, que, como eu estava cansado, fechei os olhos três ou quatro vezes; tanto bastou para que ele interrompesse a leitura e metesse os versos no bolso.\n\n– Continue, disse eu acordando.\n\n− Já acabei, murmurou ele.  \n− São muito bonitos.\n\nVi-lhe fazer um gesto para tirá-los outra vez do bolso, mas não passou do gesto; estava amuado. No dia seguinte entrou a dizer de mim nomes feios, e acabou alcunhando-me *Dom Casmurro*. Os vizinhos, que não gostam dos meus hábitos reclusos e calados, deram curso à alcunha, que afinal pegou. Nem por isso me zanguei.\n\n[...]  \nNão consultes dicionários. *Casmurro* não está aqui no sentido que eles lhe dão, mas no que lhe pôs o vulgo de homem calado e metido consigo. *Dom* veio por ironia, para atribuir-me fumos de fidalgo. Tudo por estar cochilando! Também não achei melhor título para a minha narração; se não tiver outro daqui até o fim do livro, vai este mesmo. O meu poeta do trem ficará sabendo que não lhe guardo rancor. E com pequeno esforço, sendo o título seu, poderá cuidar que a obra é sua. Há livros que apenas terão isso dos seus autores; alguns nem tanto.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q065": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Dom Casmurro*, 2008.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 64 a 66",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Machado de Assis para responder às questões de números **64** a **66**.\n\nUma noite destas, vindo da cidade para o Engenho Novo, encontrei num trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu. Cumprimentou-me, sentou-se ao pé de mim, falou da lua e dos ministros, e acabou recitando-me versos. A viagem era curta, e os versos pode ser que não fossem inteiramente maus. Sucedeu, porém, que, como eu estava cansado, fechei os olhos três ou quatro vezes; tanto bastou para que ele interrompesse a leitura e metesse os versos no bolso.\n\n– Continue, disse eu acordando.\n\n− Já acabei, murmurou ele.  \n− São muito bonitos.\n\nVi-lhe fazer um gesto para tirá-los outra vez do bolso, mas não passou do gesto; estava amuado. No dia seguinte entrou a dizer de mim nomes feios, e acabou alcunhando-me *Dom Casmurro*. Os vizinhos, que não gostam dos meus hábitos reclusos e calados, deram curso à alcunha, que afinal pegou. Nem por isso me zanguei.\n\n[...]  \nNão consultes dicionários. *Casmurro* não está aqui no sentido que eles lhe dão, mas no que lhe pôs o vulgo de homem calado e metido consigo. *Dom* veio por ironia, para atribuir-me fumos de fidalgo. Tudo por estar cochilando! Também não achei melhor título para a minha narração; se não tiver outro daqui até o fim do livro, vai este mesmo. O meu poeta do trem ficará sabendo que não lhe guardo rancor. E com pequeno esforço, sendo o título seu, poderá cuidar que a obra é sua. Há livros que apenas terão isso dos seus autores; alguns nem tanto.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q066": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o texto de Oswaldo Porchat Pereira.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Dom Casmurro*, 2008.)"
+  ],
+  "motivo": "texto-base das questões 67 a 69 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence | texto-base acrescentado (lido no recorte da página): pertence às questões 64 a 66",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ],
+   [
+    "\\A",
+    "Leia o texto de Machado de Assis para responder às questões de números **64** a **66**.\n\nUma noite destas, vindo da cidade para o Engenho Novo, encontrei num trem da Central um rapaz aqui do bairro, que eu conheço de vista e de chapéu. Cumprimentou-me, sentou-se ao pé de mim, falou da lua e dos ministros, e acabou recitando-me versos. A viagem era curta, e os versos pode ser que não fossem inteiramente maus. Sucedeu, porém, que, como eu estava cansado, fechei os olhos três ou quatro vezes; tanto bastou para que ele interrompesse a leitura e metesse os versos no bolso.\n\n– Continue, disse eu acordando.\n\n− Já acabei, murmurou ele.  \n− São muito bonitos.\n\nVi-lhe fazer um gesto para tirá-los outra vez do bolso, mas não passou do gesto; estava amuado. No dia seguinte entrou a dizer de mim nomes feios, e acabou alcunhando-me *Dom Casmurro*. Os vizinhos, que não gostam dos meus hábitos reclusos e calados, deram curso à alcunha, que afinal pegou. Nem por isso me zanguei.\n\n[...]  \nNão consultes dicionários. *Casmurro* não está aqui no sentido que eles lhe dão, mas no que lhe pôs o vulgo de homem calado e metido consigo. *Dom* veio por ironia, para atribuir-me fumos de fidalgo. Tudo por estar cochilando! Também não achei melhor título para a minha narração; se não tiver outro daqui até o fim do livro, vai este mesmo. O meu poeta do trem ficará sabendo que não lhe guardo rancor. E com pequeno esforço, sendo o título seu, poderá cuidar que a obra é sua. Há livros que apenas terão isso dos seus autores; alguns nem tanto.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q067": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Rumo ao ceticismo*, 2006. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 67 a 69",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Oswaldo Porchat Pereira para responder às questões de números **67** a **69**.\n\nA experiência do cotidiano nos brinda sempre com anomalias, incongruências, contradições. E, quando tentamos explicá-las, explicações à primeira vista razoáveis acabam por revelar-se insatisfatórias após exame mais acurado. A natureza das coisas e dos eventos não nos parece facilmente inteligível. As opiniões e os pontos de vista dos homens são dificilmente conciliáveis ou, mesmo, uns com os outros inconsistentes. Consensos porventura emergentes se mostram provisórios e precários. Quem sente a necessidade de pensar com um espírito mais crítico e tenta melhor compreender, essa diversidade toda o desnorteia.\n\nTalvez a maioria dos homens conviva bem com esse espetáculo da anomalia mundana. Uns poucos não o conseguem e essa experiência muito os perturba. Alguns destes se fazem filósofos e buscam na filosofia o fim dessa perturbação e a tranquilidade de espírito. Uma tranquilidade de espírito que esperam obter, por exemplo, graças à posse da verdade. A filosofia lhes promete explicar o mundo, dar conta da experiência cotidiana, dissipar as contradições, afastar as névoas da incompreensão. Revelando o ser, que o aparecer oculta; ou, se isso não for possível, desvendando os mistérios do conhecimento e deste delineando a natureza e os precisos limites; ou, pelo menos, esclarecendo a natureza e a função de nossa humana linguagem, na qual dizemos o mundo e formulamos os problemas da filosofia. A filosofia distingue e propõe-se ensinar-nos a distinguir entre verdade e falsidade, conhecimento e crença, ser e aparência, sujeito e objeto, representação e representado, além de muitas outras distinções.\n\nMas a filosofia não nos dá o que nos prometera e bus-cáramos nela. Muito pelo contrário, o que ela nos descobre é uma extraordinária diversidade de posições e pontos de vista, totalmente incompatíveis uns com os outros e nunca conciliáveis. A discordância que divide o comum dos homens, nós a encontramos de novo nas filosofias, mas potencializada agora como ao infinito, de mil modos sofisticada num discurso arguto. Sobre coisa nenhuma se põem os filósofos de acordo, nem mesmo sobre o objeto, a natureza ou o método do próprio empreendimento de filosofar.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q068": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Rumo ao ceticismo*, 2006. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 67 a 69",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Oswaldo Porchat Pereira para responder às questões de números **67** a **69**.\n\nA experiência do cotidiano nos brinda sempre com anomalias, incongruências, contradições. E, quando tentamos explicá-las, explicações à primeira vista razoáveis acabam por revelar-se insatisfatórias após exame mais acurado. A natureza das coisas e dos eventos não nos parece facilmente inteligível. As opiniões e os pontos de vista dos homens são dificilmente conciliáveis ou, mesmo, uns com os outros inconsistentes. Consensos porventura emergentes se mostram provisórios e precários. Quem sente a necessidade de pensar com um espírito mais crítico e tenta melhor compreender, essa diversidade toda o desnorteia.\n\nTalvez a maioria dos homens conviva bem com esse espetáculo da anomalia mundana. Uns poucos não o conseguem e essa experiência muito os perturba. Alguns destes se fazem filósofos e buscam na filosofia o fim dessa perturbação e a tranquilidade de espírito. Uma tranquilidade de espírito que esperam obter, por exemplo, graças à posse da verdade. A filosofia lhes promete explicar o mundo, dar conta da experiência cotidiana, dissipar as contradições, afastar as névoas da incompreensão. Revelando o ser, que o aparecer oculta; ou, se isso não for possível, desvendando os mistérios do conhecimento e deste delineando a natureza e os precisos limites; ou, pelo menos, esclarecendo a natureza e a função de nossa humana linguagem, na qual dizemos o mundo e formulamos os problemas da filosofia. A filosofia distingue e propõe-se ensinar-nos a distinguir entre verdade e falsidade, conhecimento e crença, ser e aparência, sujeito e objeto, representação e representado, além de muitas outras distinções.\n\nMas a filosofia não nos dá o que nos prometera e bus-cáramos nela. Muito pelo contrário, o que ela nos descobre é uma extraordinária diversidade de posições e pontos de vista, totalmente incompatíveis uns com os outros e nunca conciliáveis. A discordância que divide o comum dos homens, nós a encontramos de novo nas filosofias, mas potencializada agora como ao infinito, de mil modos sofisticada num discurso arguto. Sobre coisa nenhuma se põem os filósofos de acordo, nem mesmo sobre o objeto, a natureza ou o método do próprio empreendimento de filosofar.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q069": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Rumo ao ceticismo*, 2006. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 67 a 69",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Oswaldo Porchat Pereira para responder às questões de números **67** a **69**.\n\nA experiência do cotidiano nos brinda sempre com anomalias, incongruências, contradições. E, quando tentamos explicá-las, explicações à primeira vista razoáveis acabam por revelar-se insatisfatórias após exame mais acurado. A natureza das coisas e dos eventos não nos parece facilmente inteligível. As opiniões e os pontos de vista dos homens são dificilmente conciliáveis ou, mesmo, uns com os outros inconsistentes. Consensos porventura emergentes se mostram provisórios e precários. Quem sente a necessidade de pensar com um espírito mais crítico e tenta melhor compreender, essa diversidade toda o desnorteia.\n\nTalvez a maioria dos homens conviva bem com esse espetáculo da anomalia mundana. Uns poucos não o conseguem e essa experiência muito os perturba. Alguns destes se fazem filósofos e buscam na filosofia o fim dessa perturbação e a tranquilidade de espírito. Uma tranquilidade de espírito que esperam obter, por exemplo, graças à posse da verdade. A filosofia lhes promete explicar o mundo, dar conta da experiência cotidiana, dissipar as contradições, afastar as névoas da incompreensão. Revelando o ser, que o aparecer oculta; ou, se isso não for possível, desvendando os mistérios do conhecimento e deste delineando a natureza e os precisos limites; ou, pelo menos, esclarecendo a natureza e a função de nossa humana linguagem, na qual dizemos o mundo e formulamos os problemas da filosofia. A filosofia distingue e propõe-se ensinar-nos a distinguir entre verdade e falsidade, conhecimento e crença, ser e aparência, sujeito e objeto, representação e representado, além de muitas outras distinções.\n\nMas a filosofia não nos dá o que nos prometera e bus-cáramos nela. Muito pelo contrário, o que ela nos descobre é uma extraordinária diversidade de posições e pontos de vista, totalmente incompatíveis uns com os outros e nunca conciliáveis. A discordância que divide o comum dos homens, nós a encontramos de novo nas filosofias, mas potencializada agora como ao infinito, de mil modos sofisticada num discurso arguto. Sobre coisa nenhuma se põem os filósofos de acordo, nem mesmo sobre o objeto, a natureza ou o método do próprio empreendimento de filosofar.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q070": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia os textos 1 e 2.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [],
+  "motivo": "texto-base das questões 71 a 80 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ],
+   [
+    "\\{\\{fonte:2\\}\\}\\n*",
+    ""
+   ]
+  ]
+ },
+ "P7797-Q071": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q072": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q073": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q074": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q075": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q076": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q077": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q078": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q079": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
+ "P7797-Q080": {
+  "alt_sub": {
+   "E": [
+    " \\*\\*CLAssIFICAÇão PeRIÓDICA\\*\\*",
+    ""
+   ]
+  },
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.bbc.com. Adaptado.)",
+   "(http://thechart.blogs.cnn.com. Adaptado.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 71 a 80 'CLASSIFICAÇÃO PERIÓDICA' (título da página seguinte) saiu colado na alternativa E; retirado",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos 1 e 2 para responder às questões de números **71** a **80**.\n\n**Texto 1**\n\nCall to halve target for added sugar\n\nPeople need to more than halve their intake of\n\nadded sugar to tackle the obesity crisis, according to scientific advice\n\nfor the government in England.\n\nA report by the Scientific Advisory Committee on Nutrition (SACN) says sugar added to food or naturally present in fruit juice and honey should account for 5% of energy intake. Many fail to meet the old 10% target. The sugar industry said “demonizing one ingredient” would not “solve the obesity epidemic”.\n\nThe body reviewed 600 scientific studies on the evidence of carbohydrates – including sugar – on health to develop the new recommendations. One 330ml can of soft drink would take a typical adult up to the proposed 5% daily allowance, without factoring in sugar from any other source.\n\nProf Ian MacDonald, chairman of the SACN working group on carbohydrates, said: “The evidence that we have analyzed shows quite clearly that high free sugars intake in adults is associated with increased energy intake and obesity. There is also an association between sugar-sweetened beverages and type-2 diabetes. In children there is clear demonstration that sugar-sweetened beverages are associated with obesity. By reducing it to 5% you would reduce the risk of all of those things, the challenge will be to get there.”\n\nThe target of 5% of energy intake from free sugars amounts to 25g for women (five to six teaspoons) and 35g (seven to eight teaspoons) for men, based on the average diet.\n\nPublic Health Minister for England, Jane Ellison, said: “We know eating too much sugar can have a significant impact on health, and this advice confirms that. We want to help people make healthier choices and get the nation into healthy habits for life. This report will inform the important debate taking place about sugar.”\n\n{{fonte:1}}\n\n**Texto 2**\n\nEating more fruits and veggies won’t make you lose weight\n\nWe’re often told to eat more fruits and vegetables, but the chances that you’ll lose weight just by eating more of these foods are slim. New research suggests increased fruit and vegetable intake is only effective for weight loss if you make an effort to reduce your calorie intake overall.\n\nIn other words, you need to exercise or consume fewer calories to shed those pounds.\n\nDon’t let that stop you from including more fruits and veggies in your diet, though. Even if they don’t directly help you lose weight, these foods still provide a number of health benefits.\n\n{{fonte:2}}\n\n"
+   ]
+  ]
+ },
  "P7801-Q005": {
   "alternativas": {
    "A": "7 cm",
@@ -642,12 +1141,12 @@
   "apos_alternativas": "",
   "atualiza_texto": true,
   "fontes": [
-   "(*A descoberta do mundo*, 1999.)"
+   "(https://istoe.com.br, 25.05.2018.)"
   ],
   "motivo": "texto-base das questões 4 a 5 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
   "statement_sub": [
    [
-    "\\{\\{fonte:1\\}\\}\\n*",
+    "\\{\\{fonte:2\\}\\}\\n*",
     ""
    ],
    [
@@ -659,7 +1158,7 @@
  "P7815-Q004": {
   "atualiza_texto": true,
   "fontes": [
-   "(https://istoe.com.br, 25.05.2018.)"
+   "(*A descoberta do mundo*, 1999.)"
   ],
   "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 4 a 5",
   "statement_sub": [
@@ -672,7 +1171,7 @@
  "P7815-Q005": {
   "atualiza_texto": true,
   "fontes": [
-   "(https://istoe.com.br, 25.05.2018.)"
+   "(*A descoberta do mundo*, 1999.)"
   ],
   "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 4 a 5",
   "statement_sub": [
@@ -695,12 +1194,12 @@
   "apos_alternativas": "",
   "atualiza_texto": true,
   "fontes": [
-   "(*De Pauliceia desvairada a Lira paulistana*, 2016.)"
+   "(*Triste fim de Policarpo Quaresma*, 1992.) <sup>1</sup> Átila: rei dos hunos, governou o maior império europeu de seu tempo, desde o ano 434 até sua morte em 453; muitas lendas o retratam como um impe- rador violento e cruel."
   ],
   "motivo": "texto-base das questões 9 a 10 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
   "statement_sub": [
    [
-    "\\{\\{fonte:1\\}\\}\\n*",
+    "\\{\\{fonte:2\\}\\}\\n*",
     ""
    ]
   ]
@@ -708,7 +1207,7 @@
  "P7815-Q009": {
   "atualiza_texto": true,
   "fontes": [
-   "(*Triste fim de Policarpo Quaresma*, 1992.) <sup>1</sup> Átila: rei dos hunos, governou o maior império europeu de seu tempo, desde o ano 434 até sua morte em 453; muitas lendas o retratam como um impe- rador violento e cruel."
+   "(*De Pauliceia desvairada a Lira paulistana*, 2016.)"
   ],
   "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 9 a 10",
   "statement_sub": [
@@ -721,7 +1220,7 @@
  "P7815-Q010": {
   "atualiza_texto": true,
   "fontes": [
-   "(*Triste fim de Policarpo Quaresma*, 1992.) <sup>1</sup> Átila: rei dos hunos, governou o maior império europeu de seu tempo, desde o ano 434 até sua morte em 453; muitas lendas o retratam como um impe- rador violento e cruel."
+   "(*De Pauliceia desvairada a Lira paulistana*, 2016.)"
   ],
   "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 9 a 10",
   "statement_sub": [
@@ -1661,13 +2160,11 @@
    ]
   ]
  },
- "P7837-Q007": {
+ "P7832-Q001": {
   "apos_alternativas": "",
   "atualiza_texto": true,
-  "fontes": [
-   "(Millôr Fernandes. *Contos fabulosos*, 2007.)"
-  ],
-  "motivo": "texto-base das questões 8 a 9 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "fontes": [],
+  "motivo": "texto-base das questões 2 a 5 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
   "statement_sub": [
    [
     "\\{\\{fonte:1\\}\\}\\n*",
@@ -1675,10 +2172,306 @@
    ]
   ]
  },
- "P7837-Q008": {
+ "P7832-Q002": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Sonetos*, 2007.) <sup>1</sup>herdade: propriedade rural de dimensões consideráveis; fazenda."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 2 a 5",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o soneto de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de **02** a **05**.\n\nFeliz esse mortal que se contenta  \nCom a herdade<sup>1</sup> dos seus antepassados,  \nQue livre de tumulto e de cuidados  \nSó do pão que semeia <u>se</u> alimenta.\n\nDentre os filhos amados afugenta  \nA discórdia cruel; vê dos seus gados,  \nSempre gordos, alegres, bem tratados,  \nNumeroso rebanho que apascenta.\n\nO trono mais ditoso é comparável  \nAo brando estado deste que não sente  \nDe um espectro de ouro o peso formidável?\n\nO que vive na Corte mais contente  \nProvou nunca um prazer tão agradável  \nComo o deste Pastor pobre, inocente?\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7832-Q003": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Sonetos*, 2007.) <sup>1</sup>herdade: propriedade rural de dimensões consideráveis; fazenda."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 2 a 5",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o soneto de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de **02** a **05**.\n\nFeliz esse mortal que se contenta  \nCom a herdade<sup>1</sup> dos seus antepassados,  \nQue livre de tumulto e de cuidados  \nSó do pão que semeia <u>se</u> alimenta.\n\nDentre os filhos amados afugenta  \nA discórdia cruel; vê dos seus gados,  \nSempre gordos, alegres, bem tratados,  \nNumeroso rebanho que apascenta.\n\nO trono mais ditoso é comparável  \nAo brando estado deste que não sente  \nDe um espectro de ouro o peso formidável?\n\nO que vive na Corte mais contente  \nProvou nunca um prazer tão agradável  \nComo o deste Pastor pobre, inocente?\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7832-Q004": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Sonetos*, 2007.) <sup>1</sup>herdade: propriedade rural de dimensões consideráveis; fazenda."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 2 a 5",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o soneto de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de **02** a **05**.\n\nFeliz esse mortal que se contenta  \nCom a herdade<sup>1</sup> dos seus antepassados,  \nQue livre de tumulto e de cuidados  \nSó do pão que semeia <u>se</u> alimenta.\n\nDentre os filhos amados afugenta  \nA discórdia cruel; vê dos seus gados,  \nSempre gordos, alegres, bem tratados,  \nNumeroso rebanho que apascenta.\n\nO trono mais ditoso é comparável  \nAo brando estado deste que não sente  \nDe um espectro de ouro o peso formidável?\n\nO que vive na Corte mais contente  \nProvou nunca um prazer tão agradável  \nComo o deste Pastor pobre, inocente?\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7832-Q005": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Sonetos*, 2007.) <sup>1</sup>herdade: propriedade rural de dimensões consideráveis; fazenda."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 2 a 5",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o soneto de Leonor de Almeida Portugal Lorena e Lencastre, também conhecida como Marquesa de Alorna, para responder às questões de **02** a **05**.\n\nFeliz esse mortal que se contenta  \nCom a herdade<sup>1</sup> dos seus antepassados,  \nQue livre de tumulto e de cuidados  \nSó do pão que semeia <u>se</u> alimenta.\n\nDentre os filhos amados afugenta  \nA discórdia cruel; vê dos seus gados,  \nSempre gordos, alegres, bem tratados,  \nNumeroso rebanho que apascenta.\n\nO trono mais ditoso é comparável  \nAo brando estado deste que não sente  \nDe um espectro de ouro o peso formidável?\n\nO que vive na Corte mais contente  \nProvou nunca um prazer tão agradável  \nComo o deste Pastor pobre, inocente?\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7832-Q006": {
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "emocio\\-nados",
+    "emocionados"
+   ]
+  ]
+ },
+ "P7832-Q007": {
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "emocio\\-nados",
+    "emocionados"
+   ]
+  ]
+ },
+ "P7832-Q008": {
+  "alt_sub": {
+   "D": [
+    "acoto\\-velados",
+    "acotovelados"
+   ]
+  },
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "emocio\\-nados",
+    "emocionados"
+   ]
+  ]
+ },
+ "P7832-Q009": {
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "emocio\\-nados",
+    "emocionados"
+   ]
+  ]
+ },
+ "P7832-Q010": {
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "emocio\\-nados",
+    "emocionados"
+   ]
+  ]
+ },
+ "P7832-Q020": {
+  "motivo": "conferido no recorte: tirinha inteira e no lugar; o texto solto é o crédito"
+ },
+ "P7832-Q045": {
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2023/P7832/img/Q045_altA.png",
+   "_banco/questoes/Famerp/2023/P7832/img/Q045_altB.png",
+   "_banco/questoes/Famerp/2023/P7832/img/Q045_altC.png",
+   "_banco/questoes/Famerp/2023/P7832/img/Q045_altD.png",
+   "_banco/questoes/Famerp/2023/P7832/img/Q045_altE.png"
+  ],
+  "motivo": "alternativas D e E (gráficos, na coluna ao lado) estavam fora do texto e A–C incompletas: as cinco recortadas da página 16",
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico apresenta o espectro de absorção de luz pelos pigmentos clorofila a, clorofila b e carotenoides encontrados na maioria das espécies de plantas.\n\n{{img:1}}\n\nO gráfico que indica a taxa média de liberação de gás oxigênio realizada pelas espécies de plantas analisadas é:"
+   ]
+  ]
+ },
+ "P7832-Q049": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "Esse\\ tipo\\ de\\ herança\\ genética\\ é\\ denominado\\\n\\\ne\\ pode\\-se\\ deduzir\\ que,\\ se\\ dois\\ animais\\ de\\ pelos\\ de\\ comprimento\\ intermediário\\ forem\\ cruzados\\ entre\\ si,\\ em\\ uma\\ próxima\\ ninhada\\ a\\ probabilidade\\ de\\ nascerem\\ machos\\ com\\ \\ \\\n\\.",
+    "Esse tipo de herança genética é denominado ______ e pode-se deduzir que, se dois animais de pelos de comprimento intermediário forem cruzados entre si, em uma próxima ninhada a probabilidade de nascerem machos com ______."
+   ]
+  ]
+ },
+ "P7832-Q051": {
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "ten\\-soativa",
+    "tensoativa"
+   ]
+  ]
+ },
+ "P7832-Q055": {
+  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
+  "statement_sub": [
+   [
+    "estequiomé\\-tricas",
+    "estequiométricas"
+   ]
+  ]
+ },
+ "P7832-Q062": {
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2023/P7832/img/Q062_figura.png"
+  ],
+  "motivo": "figura recortada de novo da página 20 (os rótulos de rotação são texto sobre a imagem)",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P7832-Q070": {
+  "motivo": "fórmula da energia (E_n = –13,6/n²), que era imagem solta no começo, recolocada no texto lendo o recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No modelo do átomo de hidrogênio proposto por Bohr, os elétrons só podem ocupar certos estados estacionários e a energia de cada um desses estados é dada, em elétron-volts (eV), por \\(E_n=-\\dfrac{13{,}6}{n^{2}}\\), sendo n o número quântico principal do estado considerado. Apenas ao passar de um estado para outro o elétron absorve ou emite uma quantidade de energia que corresponde à diferença entre as energias desses dois estados.\n\nNesse modelo, quando um elétron faz uma transição do estado n = 2 para o estado n = 3, ele absorve uma quantidade de energia que é de, aproximadamente,"
+   ]
+  ]
+ },
+ "P7832-Q072": {
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2023/P7832/img/Q072_figura.png"
+  ],
+  "motivo": "símbolos do arco AB (imagens soltas) recolocados no texto e figura recortada de novo da página 24 com seus rótulos",
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura representa as n filas de assentos de um teatro, com o palco em P. As filas estão igualmente espaçadas e são arcos de 60º de circunferência de centro P, sendo \\(\\overset{\\frown}{AB}\\) o arco da n-ésima fila. Sabe-se, ainda, que a fila 1 tem 6 assentos, a fila 2 tem 10 assentos, a fila 3 tem 14 assentos, e assim sucessivamente em progressão aritmética até a n-ésima fila.\n\n{{imgx:1}}\n\nSe a área do teatro, correspondente ao setor circular de centro P e arco \\(\\overset{\\frown}{AB}\\), é de 600π m<sup>2</sup>, sua capacidade máxima, em número de assentos, é igual a"
+   ]
+  ]
+ },
+ "P7832-Q074": {
+  "alternativas": {
+   "A": "\\(\\dfrac{225}{289}\\)",
+   "B": "\\(\\dfrac{15}{17}\\)",
+   "C": "\\(\\dfrac{64}{225}\\)",
+   "D": "\\(\\dfrac{8}{15}\\)",
+   "E": "\\(\\dfrac{64}{289}\\)"
+  },
+  "motivo": "alternativas (frações) lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7832-Q078": {
+  "alternativas": {
+   "A": "\\(\\sqrt{58}\\)",
+   "B": "\\(\\sqrt{59}\\)",
+   "C": "\\(\\sqrt{63}\\)",
+   "D": "\\(\\sqrt{62}\\)",
+   "E": "\\(\\sqrt{61}\\)"
+  },
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2023/P7832/img/Q078_figura.png"
+  ],
+  "motivo": "parte do enunciado estava dentro da imagem (e o texto saiu embaralhado): escrito lendo o recorte; figura recortada de novo da página 26; alternativas (raízes) lidas",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica, no plano cartesiano, o triângulo PQR, as equações das retas \\(\\overleftrightarrow{PR}\\) e \\(\\overleftrightarrow{PQ}\\) e a intersecção das retas \\(\\overleftrightarrow{PR}\\) e \\(\\overleftrightarrow{QR}\\) no ponto R = (8, 0).\n\n{{imgx:1}}\n\nA medida do lado \\(\\overline{PR}\\) do triângulo PQR, em unidades de comprimento do plano cartesiano, é"
+   ]
+  ]
+ },
+ "P7832-Q080": {
+  "alternativas": {
+   "A": "\\(4^{\\frac{b}{c}}\\)",
+   "B": "\\(\\dfrac{b}{c}\\)",
+   "C": "\\(\\sqrt[10]{b\\cdot c}\\)",
+   "D": "\\(\\sqrt[4]{b\\cdot c}\\)",
+   "E": "\\(\\dfrac{c}{b}\\)"
+  },
+  "motivo": "alternativas (potências, razões e raízes) lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7837-Q007": {
+  "apos_alternativas": "",
   "atualiza_texto": true,
   "fontes": [
    "(Drauzio Varella. *Borboletas da alma: escritos sobre* *ciência e saúde*, 2006. Adaptado.)"
+  ],
+  "motivo": "texto-base das questões 8 a 9 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n*",
+    ""
+   ]
+  ]
+ },
+ "P7837-Q008": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(Millôr Fernandes. *Contos fabulosos*, 2007.)"
   ],
   "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 8 a 9",
   "statement_sub": [
@@ -1691,7 +2484,7 @@
  "P7837-Q009": {
   "atualiza_texto": true,
   "fontes": [
-   "(Drauzio Varella. *Borboletas da alma: escritos sobre* *ciência e saúde*, 2006. Adaptado.)"
+   "(Millôr Fernandes. *Contos fabulosos*, 2007.)"
   ],
   "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 8 a 9",
   "statement_sub": [
@@ -2032,7 +2825,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2048,7 +2841,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2064,7 +2857,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2080,7 +2873,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2096,7 +2889,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2112,7 +2905,7 @@
   "statement_sub": [
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2136,7 +2929,7 @@
    ],
    [
     "\\A",
-    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked- -down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+    "Leia o texto e examine o gráfico para responder às questões de **11** a **17**.\n\nWhen Tinder (a mobile dating app) was launched on college campuses in America in 2012, it quickly became a hit. Although online dating had been around since Match.com, a website for lonely hearts, launched in 1995, it had long struggled to shed<sup>1</sup> an image of desperation. But Tinder, by letting users sift through photos of countless potential dates with a simple swipe, made it easy and fun.\n\nSoon Tinder and its rivals had transformed dating. A report found that 30% of American adults had used an online dating service, including more than half of those aged between 18 and 29. One in five couples of that age had met through such a service. Usage surged during the pandemic, as lonely locked-down singles searched for partners. The market capitalisation of Bumble, a rival to Tinder, surged to $13 billion on its first day of trading<sup>2</sup> in February 2021. Later that year the value of Match Group, which owns Tinder, Hinge and scores of other dating services, reached nearly $50 billion.\n\nToday roughly 350 million people around the world have a dating app on their phone, up from 250 million in 2018, according to a research firm. In June 2024 Tokyo’s government even said it would launch a matchmaking app of its own to pair up singles in the city. Yet lately online dating has lost its spark. The apps were downloaded 237 million times globally in 2023, down from 287 million in 2020. According to a research firm, the number of people who use them at least once a month has dwindled from 154 million in 2021 to 137 million in the second quarter of 2024.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
    ]
   ]
  },
@@ -2550,6 +3343,82 @@
   "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
  },
  "_casa": {
+  "P7797-Q054": [
+   114057,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q055": [
+   114058,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q059": [
+   114060,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q061": [
+   114061,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q062": [
+   114062,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q064": [
+   114063,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q065": [
+   114064,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q067": [
+   114065,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q068": [
+   114066,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q069": [
+   114067,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q071": [
+   114068,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q072": [
+   114069,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q073": [
+   114070,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q074": [
+   114071,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q075": [
+   114072,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q076": [
+   114073,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q077": [
+   114074,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q078": [
+   114075,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7797-Q079": [
+   114076,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
   "P7801-Q036": [
    114105,
    "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
