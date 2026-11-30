@@ -4,14 +4,19 @@ def carrega(caminhos):
     corr={}
     for _c in caminhos.split(","):
         for k,v in json.load(open(_c)).items():
-            if k in ("_area","_casa","_pares","_par","_edicao_banco"): corr.setdefault(k,{}).update(v)
+            if k in ("_area","_casa","_pares","_par","_edicao_banco","_nao_casa"): corr.setdefault(k,{}).update(v)
             else: corr[k]=v
     return corr
+def _sub1(a,b,t,o):
+    # exatamente 1 trecho nao vazio (um regex que termina em .*\\Z casa tambem o vazio no fim: nao conta)
+    ms=[m for m in re.finditer(a,t) if m.group(0)]
+    assert len(ms)==1,(o,a)
+    m=ms[0]; return t[:m.start()]+b+t[m.end():]
 def aplica(r,corr):
     c=corr.get(r["origem_texto"])
     if not c: return
     for a,b in c.get("statement_sub",[]):
-        n=re.subn(a,lambda m,b=b:b,r["statement"]); assert n[1]==1,(r["origem_texto"],a); r["statement"]=n[0]
+        n=re.subn(a,lambda m,b=b:b if m.group(0) or not _ja else "",r["statement"]) if False else _sub1(a,b,r["statement"],r["origem_texto"]); r["statement"]=n
     for L,(a,b) in c.get("alt_sub",{}).items():
         for x in r["alternativas"]:
             if x["letra"]==L: n=re.subn(a,lambda m,b=b:b,x["texto"]); assert n[1]==1,(r["origem_texto"],L); x["texto"]=n[0]

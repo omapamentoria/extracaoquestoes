@@ -63,6 +63,9 @@ for i,r in enumerate(reg):
     if r["origem_texto"] in FORCA and FORCA[r["origem_texto"]] in BK:
         b=FORCA[r["origem_texto"]]; kr=chave(*r.get("_chave",(r["statement"],r["alternativas"])))
         cand=[c_ for c_ in cand if c_[1]!=i and c_[2]!=b]+[(2+difflib.SequenceMatcher(None,kr,BK[b],autojunk=False).ratio(),i,b)]
+# "_nao_casa": {"<id da extracao>": [ids do banco]}: semelhanca alta por texto-base repetido, mas e OUTRA questao (nao casar)
+NC=CORR.get("_nao_casa",{})
+cand=[c_ for c_ in cand if c_[2] not in NC.get(reg[c_[1]]["origem_texto"],[])]
 cand.sort(reverse=True); usado_r,usado_b,par={}, set(),{}
 B={q["id"]:q for q in banco}
 # pares forcados a mao (correcoes/<ano>.json, "_pares": {"Pxxxx-Qnnn": id_banco}), quando o banco antigo tem alternativas trocadas

@@ -24,6 +24,7 @@ for p in sorted(O):
     s=int(re.search(r"SSA (\d)",x["fase_etapa"]).group(1)); ano=int(x["ano"]); dia=int(x["dia"] or 0)
     if (ano,s,dia) in {(e["ano"],e["ssa"],e["dia"]) for e in E}: continue
     g=(x.get("gabarito_ids") or "").split()
+    if p=="P4205": dia,g=1,["P4202"]   # caderno_de_provas_ssa3.pdf = SSA 3 2015, 1o dia (o gabarito P4203 e do 2o dia)
     add(ano,s,dia,p,g[0] if g else "","antigo")
 ALL={}
 for e in E:
