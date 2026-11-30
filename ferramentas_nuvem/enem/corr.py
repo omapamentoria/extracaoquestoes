@@ -34,6 +34,8 @@ def aplica(r,corr):
     for L,t in c.get("alternativas",{}).items():
         for x in r["alternativas"]:
             if x["letra"]==L: x["texto"]=t
+        if L not in [x["letra"] for x in r["alternativas"]]:   # alternativa que o extrator nao criou (ex.: alternativas desenhadas): entra na ordem
+            r["alternativas"].append({"letra":L,"texto":t}); r["alternativas"].sort(key=lambda x:x["letra"])
     if "remove_imagens" in c:   # imagem que e pedaco de formula ja transcrita: sai e as outras sao renumeradas
         fica=[k for k in range(1,len(r["imagens_src"])+1) if k not in c["remove_imagens"]]; nova={str(k):str(j) for j,k in enumerate(fica,1)}
         r["imagens_src"]=[r["imagens_src"][k-1] for k in fica]
