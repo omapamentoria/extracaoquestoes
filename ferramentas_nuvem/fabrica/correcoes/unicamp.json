@@ -596,23 +596,7 @@
   },
   "motivo": "alternativas A–D lidas no recorte da página e conferidas com o texto"
  },
- "_fora": {
-  "P9575-Q004": "as 4 alternativas são gráficos (curvas) e só uma (B) está como imagem; faltam A, C, D",
-  "P9575-Q057": "as 4 alternativas são esquemas de circuito (figuras) e só B, C, D estão como imagem; falta a A",
-  "P9577-Q018": "as 4 alternativas são gráficos e só B está como imagem; faltam A, C, D",
-  "P9578-Q082": "as 4 alternativas são gráficos e nenhuma está como imagem",
-  "P9582-Q070": "as 4 alternativas são gráficos v×t e só B, C, D estão como imagem; falta a A",
-  "P9585-Q041": "as 4 alternativas são figuras (triângulos do fogo, 3 por alternativa) e só A está como imagem",
-  "P9587-Q030": "as 4 alternativas são imagens (figuras) e só B, C, D estão extraídas; falta a A",
-  "P9589-Q054": "a figura do triângulo (imagem 2) está cortada na borda da página no recorte; falta a base do triângulo e o ponto M, necessários à questão",
-  "P9577-Q077": "as 4 alternativas são gráficos P×t desenhados numa única imagem (a–d juntos); não dá para separar em 4 alternativas sem recortar a figura de novo",
-  "P9591-Q026": "as alternativas são 4 pares de gráficos; o recorte das imagens está errado (img1 inclui trecho do enunciado e a caixa 'Dados', img4 cortada pela quebra de página): precisa refazer os recortes",
-  "P9591-Q067": "alternativas são 4 fotos; só 3 imagens foram extraídas e estão mal recortadas (várias fotos misturadas/cortadas) e o recorte da página mostra outras questões: precisa refazer as imagens",
-  "P9578-Q084": "questão não extraída que depende de figura (quadrado ABCD, ponto E, C ponto médio de AE) e não há recorte/imagem gerado; texto lido na pág. 27 do PDF mas a figura precisa ser recortada",
-  "P9581-Q063": "Alternativas são gráficos (parábolas); o extrator só trouxe as figuras de B, C e D e perdeu a figura da alternativa A (alternativa A está vazia). Sem a figura A não dá para publicar com certeza.",
-  "P9600-Q020": "Texto e fórmulas lidos no recorte (A = {(x,y)∈ℝ²; x≥0, 0≤y≤f(x)}, f(x)=1/3^x; B com n∈ℤ, n≥0; alternativas 9/10, 3/9, 3/2, 40/27), mas a segunda figura (retângulos sob a curva) está com a imagem cortada: faltam o eixo x, os números 0–4, o 'x' e as reticências '...' que aparecem no recorte da prova. Precisa recortar de novo a figura 2 antes de publicar.",
-  "P9600-Q008": "as alternativas A-D são gráficos com o gás (CO2/He) ao lado; as imagens extraídas dos gráficos estão cortadas (só uma faixa estreita, sem eixos nem a seta), e o texto dos eixos virou lixo nas alternativas: não dá para publicar sem recortar os gráficos inteiros da página"
- },
+ "_fora": {},
  "P9591-Q061": {
   "alternativas": {
    "A": "7/13.",
@@ -2921,5 +2905,378 @@
  },
  "P9587-Q037": {
   "motivo": "a nota 'Massas molares em g.mol-1: H = 1, C = 12, O = 16.' fica logo abaixo das alternativas desta questão no recorte: pertence a ela; enunciado e alternativas conferem"
+ },
+ "P9575-Q004": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o gráfico da função \\(y=f(x)\\) exibido na figura a seguir.\n\n{{imgx:1}}\n\nO gráfico da função inversa \\(y=f^{-1}(x)\\) é dado por"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q004_enun.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q004_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q004_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q004_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q004_d.png"
+  ],
+  "motivo": "Recortados da página 3 do PDF: figura do enunciado (curva de f) e as 4 alternativas (gráficos a, b, c, d); texto conferido na página."
+ },
+ "P9575-Q057": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Muitos dispositivos de aquecimento usados em nosso cotidiano usam resistores elétricos como fonte de calor. Um exemplo é o chuveiro elétrico, em que é possível escolher entre diferentes opções de potência usadas no aquecimento da água, por exemplo, morno (M), quente (Q) e muito quente (MQ). Considere um chuveiro que usa a associação de três resistores, iguais entre si, para oferecer essas três opções de temperatura. A escolha é feita por uma chave que liga a rede elétrica entre o ponto indicado pela letra N e um outro ponto indicado por M, Q ou MQ, de acordo com a opção de temperatura desejada. O esquema que representa corretamente o circuito equivalente do chuveiro é"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q057_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q057_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q057_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9575-Q057_d.png"
+  ],
+  "motivo": "Recortados da página 20 do PDF: os 4 esquemas de circuito (a-d). A imagem 1 antiga do enunciado era a alternativa A solta no início; removida."
+ },
+ "P9577-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o quadrado de lado \\(a>0\\) exibido na figura abaixo. Seja \\(A(x)\\) a função que associa a cada \\(0\\le x\\le a\\) a área da região indicada pela cor cinza.\n\n{{imgx:1}}\n\nO gráfico da função \\(y=A(x)\\) no plano cartesiano é dado por"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q018_enun.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q018_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q018_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q018_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q018_d.png"
+  ],
+  "motivo": "Recortados da página 7 do PDF: figura do quadrado (com x, x, a) e os 4 gráficos a-d."
+ },
+ "P9577-Q077": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Bebidas gaseificadas apresentam o inconveniente de perderem a graça depois de abertas. A pressão do CO<sub>2</sub> no interior de uma garrafa de refrigerante, antes de ser aberta, gira em torno de 3,5 atm, e é sabido que, depois de aberta, ele não apresenta as mesmas características iniciais. Considere uma garrafa de refrigerante de 2 litros, sendo aberta e fechada a cada 4 horas, retirando-se de seu interior 250 mL de refrigerante de cada vez. Nessas condições, pode-se afirmar corretamente que, dos gráficos a seguir, o que mais se aproxima do comportamento da pressão dentro da garrafa, em função do tempo é o"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q077_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q077_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q077_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9577-Q077_d.png"
+  ],
+  "motivo": "Recortados da página 23 do PDF: os 4 gráficos P x tempo (a-d) separados da imagem única; texto conferido."
+ },
+ "P9578-Q082": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir exibe o gráfico de uma função \\(y=f(x)\\) para \\(0\\le x\\le 3\\).\n\n{{imgx:1}}\n\nO gráfico de \\(y=[f(x)]^2\\) é dado por"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9578-Q082_enun.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9578-Q082_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9578-Q082_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9578-Q082_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9578-Q082_d.png"
+  ],
+  "motivo": "Recortados da página 26 do PDF: gráfico de f (0 a 3) e os 4 gráficos a-d; texto do enunciado lido na página (o extrator só trouxe a imagem)."
+ },
+ "P9578-Q084": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere que o quadrado \\(ABCD\\), representado na figura abaixo, tem lados de comprimento de \\(1\\,cm\\), e que \\(C\\) é o ponto médio do segmento \\(AE\\). Consequentemente, a distância entre os pontos \\(D\\) e \\(E\\) será igual a\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{3}\\,cm\\).",
+   "B": "\\(2\\,cm\\).",
+   "C": "\\(\\sqrt{5}\\,cm\\).",
+   "D": "\\(\\sqrt{6}\\,cm\\)."
+  },
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9578-Q084_enun.png"
+  ],
+  "motivo": "Texto, alternativas e figura (quadrado ABCD, E alinhado com A e C) lidos/recortados da página 27 do PDF."
+ },
+ "P9581-Q063": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(a\\) e \\(b\\) números reais positivos. Considere a função quadrática \\(f(x)=x(ax+b)\\), definida para todo número real \\(x\\). No plano cartesiano, qual figura corresponde ao gráfico de \\(y=f(x)\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9581-Q063_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9581-Q063_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9581-Q063_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9581-Q063_d.png"
+  ],
+  "motivo": "Fórmula f(x)=x(ax+b) e os 4 gráficos (parábolas a-d) recortados/lidos da página 22 do PDF; imagens antigas (fórmulas e B-D sem A) removidas."
+ },
+ "P9582-Q070": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A volta da França é uma das maiores competições do ciclismo mundial. Num treino, um ciclista entra num circuito reto e horizontal (movimento em uma dimensão) com velocidade constante e positiva. No instante \\(t_1\\), ele acelera sua bicicleta com uma aceleração constante e positiva até o instante \\(t_2\\). Entre \\(t_2\\) e \\(t_3\\), ele varia sua velocidade com uma aceleração também constante, porém negativa. Ao final do percurso, a partir do instante \\(t_3\\), ele se mantém em movimento retilíneo uniforme. De acordo com essas informações, o gráfico que melhor descreve a velocidade do atleta em função do tempo é"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9582-Q070_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9582-Q070_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9582-Q070_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9582-Q070_d.png"
+  ],
+  "motivo": "Recortados da página os 4 gráficos v×t inteiros (eixos, t1,t2,t3, rótulos); texto do enunciado conferido no recorte; gráfico A (que faltava) incluído."
+ },
+ "P9585-Q041": {
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   2
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9585-Q041_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9585-Q041_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9585-Q041_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9585-Q041_d.png"
+  ],
+  "motivo": "Recortadas da página as 4 alternativas (3 triângulos do fogo cada, com CALOR/COMBUSTÍVEL/COMBURENTE legíveis); figura do enunciado (ações A, B, C) mantida; texto conferido."
+ },
+ "P9587-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O trecho a seguir pertence ao romance “The Bell Jar” (A Redoma de Vidro), da escritora estadunidense Sylvia Plath.\n\n“From the tip of every branch, like a fat purple fig, a wonderful future beckoned and winked. One fig was a husband and a happy home and children, and another fig was a famous poet and another fig was a brilliant professor, (…) and beyond and above these figs were many more figs I couldn't quite make out. (…) I wanted each and every one of them, but choosing one meant losing all the rest, and, as I sat there, unable to decide, the figs began to wrinkle and go black, and, one by one, they plopped to the ground at my feet.”\n\n{{fonte:1}}\n\nQual das imagens representa melhor a reflexão principal do excerto?"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9587-Q030_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9587-Q030_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9587-Q030_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9587-Q030_d.png"
+  ],
+  "motivo": "As 4 alternativas são ilustrações; recortadas da página (a antiga imagem 1, que era a alternativa A, estava no enunciado e foi substituída); texto e fonte conferidos."
+ },
+ "P9589-Q054": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura seguinte mostra um triângulo retângulo \\(ABC\\). O ponto \\(M\\) é o ponto médio do lado \\(AB\\), que é a hipotenusa.\n\n{{imgx:1}}\n\nO valor de \\(\\operatorname{sen}\\,\\alpha\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "24/25.",
+   "B": "5/6.",
+   "C": "1/2.",
+   "D": "\\(\\sqrt{3}/2\\)."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9589-Q054_enun.png"
+  ],
+  "motivo": "Triângulo recortado inteiro da página (A, B, C, M, lados 6 e 5, ângulo α, ângulo reto em C); a imagem 1 antiga era só o título 'QUESTÃO 54'; alternativas 24/25, 5/6, 1/2, √3/2 conferidas."
+ },
+ "P9591-Q026": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um grupo de pesquisadores estudou a atividade antibacteriana – em ação sobre duas bactérias, a saber, <i>Escherichia coli</i> e <i>Staphylococcus aureus</i> – da curcumina livre e da curcumina combinada com octaarginina. Os pesquisadores observaram que a curcumina livre apresenta atividade antibacteriana frente a uma das bactérias. Na forma combinada, a curcumina foi mais eficiente – em comparação com a forma livre – no combate aos dois microrganismos. Tendo em vista essas informações, os gráficos que melhor representam os resultados do estudo são os seguintes:\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q026_enun.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q026_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q026_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q026_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q026_d.png"
+  ],
+  "motivo": "Recortados da página: caixa 'Dados' (i) E. coli, (ii) S. aureus, círculo cheio = livre, vazado = combinada; e os 4 pares de gráficos (i)/(ii) inteiros com eixos."
+ },
+ "P9591-Q067": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma visita a um museu de arte indígena, um estudante observou uma obra seguida de uma placa explicativa:\n\nIn some indigenous cultures, headdresses represent Native peoples’ right to govern themselves according to their own laws. The materials they are constructed with can vary greatly, including wood, iron, feathers, and ivory. Rather than using gridded designs (symbols of spiritual beliefs) or putting birds or mammals at center stage, as several others do, horns were attached to this headdress, an emblem of power reserved for those “whose exceeding worth and power is admitted by all the nation”.\n\n{{fonte:1}}\n\nQual das imagens corresponde à descrição da placa?"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q067_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q067_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q067_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9591-Q067_d.png"
+  ],
+  "motivo": "As 4 fotos das alternativas recortadas uma a uma da página (a, c na linha de cima; b, d embaixo); texto da placa conferido."
+ },
+ "P9600-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o seguinte experimento (ilustrado na figura): em um frasco fechado, há um sensor de condutividade elétrica imerso em água e um sensor de pressão localizado fora da água. Na saída lateral do frasco, há um balão inflado com um gás. O experimento tem início com o registro da condutividade e da pressão. Num dado instante, indicado pela seta no gráfico das alternativas, há a liberação do gás para dentro do frasco.\n\n{{img:1}}\n\nO gás usado para inflar o balão e o gráfico que melhor representa os parâmetros monitorados são, respectivamente,"
+   ]
+  ],
+  "alternativas": {
+   "A": "CO<sub>2</sub>, {{imgx:1}}",
+   "B": "CO<sub>2</sub>, {{imgx:2}}",
+   "C": "He, {{imgx:3}}",
+   "D": "He, {{imgx:4}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9600-Q008_a.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9600-Q008_b.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9600-Q008_c.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9600-Q008_d.png"
+  ],
+  "motivo": "Gases (a CO2, b CO2, c He, d He) lidos no recorte; os 4 gráficos recortados inteiros da página (legenda, eixos, seta); figura do frasco mantida; sem texto solto depois das alternativas.",
+  "apos_alternativas": ""
+ },
+ "P9600-Q020": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a região\n\n\\[A = \\{(x,y)\\in\\mathbb{R}^2;\\ x\\ge 0,\\ 0\\le y\\le f(x)\\}\\]\n\nem que \\(f(x)=\\dfrac{1}{3^{x}}\\), ilustrada na figura a seguir.\n\n{{imgx:1}}\n\nConsidere a região B formada pela união de infinitos retângulos de base 1 e altura \\(f(n)\\), com \\(n\\in\\mathbb{Z},\\ n\\ge 0\\), como ilustrado na figura a seguir.\n\n{{imgx:2}}\n\nA região A está contida na região B, portanto, a área da região B é uma estimativa por excesso para a área da região A.\n\nA área da região B é"
+   ]
+  ],
+  "alternativas": {
+   "A": "9/10.",
+   "B": "3/9.",
+   "C": "3/2.",
+   "D": "40/27."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/unicamp/img_mutirao/P9600-Q020_enun1.png",
+   "_banco/fabrica/unicamp/img_mutirao/P9600-Q020_enun.png"
+  ],
+  "motivo": "Fórmulas lidas no recorte (A, f(x)=1/3^x, n∈ℤ, n≥0); as duas figuras recortadas inteiras (eixos, 0–4, x, reticências); alternativas 9/10, 3/9, 3/2, 40/27."
  }
 }
