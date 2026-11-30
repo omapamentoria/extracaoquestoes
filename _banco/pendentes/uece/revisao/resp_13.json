@@ -1,0 +1,71 @@
+{
+ "ok": [
+  "P8060-Q010",
+  "P8060-Q011",
+  "P8060-Q012",
+  "P8060-Q013",
+  "P8060-Q015",
+  "P8060-Q017",
+  "P8060-Q018",
+  "P8060-Q020",
+  "P8060-Q022",
+  "P8060-Q023",
+  "P8060-Q024",
+  "P8060-Q025",
+  "P8060-Q026",
+  "P8060-Q027",
+  "P8060-Q028",
+  "P8060-Q029",
+  "P8060-Q030",
+  "P8060-Q031",
+  "P8060-Q032",
+  "P8060-Q033",
+  "P8060-Q034",
+  "P8060-Q035"
+ ],
+ "corrigir": {
+  "P8060-Q014": {
+   "motivo": "Expressão embaralhada (fração/linhas soltas); recorte mostra 3log2(36/25)+3log2(6/27)-2log2(16/125)",
+   "statement_sub": [
+    [
+     "(?s)expressão\\s+36.*27\\s*$",
+     "expressão\n\n\\(3\\log_2 \\frac{36}{25} + 3\\log_2\\left(\\frac{6}{27}\\right) - 2\\log_2 \\frac{16}{125}\\) é igual a"
+    ]
+   ]
+  },
+  "P8060-Q016": {
+   "motivo": "Matriz A = [[1/2,0],[0,1/2]] embaralhada; recorte confere",
+   "statement_sub": [
+    [
+     "(?s)Considere as matrizes.*?(?=Se d)",
+     "Considere as matrizes\n\n\\(A = \\begin{bmatrix}\\frac{1}{2} & 0\\\\ 0 & \\frac{1}{2}\\end{bmatrix}\\), \\(A^2 = A \\cdot A\\), \\(A^3 = A^2 \\cdot A\\), ........, \\(A^n = A^{n-1} \\cdot A\\), ........\n\n"
+    ]
+   ]
+  },
+  "P8060-Q019": {
+   "motivo": "Alternativas com raízes corrompidas; recorte: A) raiz 2, B) raiz 6, C) raiz 3, D) raiz 5",
+   "alternativas": {
+    "A": "\\(\\sqrt{2}\\).",
+    "B": "\\(\\sqrt{6}\\).",
+    "C": "\\(\\sqrt{3}\\).",
+    "D": "\\(\\sqrt{5}\\)."
+   }
+  },
+  "P8060-Q021": {
+   "motivo": "Alternativas corrompidas e '2' solto no fim do enunciado; recorte: A) 2/raiz5, B) 8/raiz5, C) 4/raiz5, D) 6/raiz5",
+   "statement_sub": [
+    [
+     "(?s)losango é\\s+2\\s*$",
+     "losango é"
+    ]
+   ],
+   "alternativas": {
+    "A": "\\(\\frac{2}{\\sqrt{5}}\\).",
+    "B": "\\(\\frac{8}{\\sqrt{5}}\\).",
+    "C": "\\(\\frac{4}{\\sqrt{5}}\\).",
+    "D": "\\(\\frac{6}{\\sqrt{5}}\\)."
+   }
+  }
+ },
+ "duvida": {}
+}

@@ -1,0 +1,57 @@
+{
+ "ok": [
+  "P8083-Q027",
+  "P8083-Q028",
+  "P8083-Q029",
+  "P8083-Q030",
+  "P8083-Q031",
+  "P8083-Q032",
+  "P8083-Q033",
+  "P8083-Q034",
+  "P8083-Q035",
+  "P8083-Q036",
+  "P8083-Q037",
+  "P8083-Q039",
+  "P8083-Q040",
+  "P8083-Q041",
+  "P8083-Q042",
+  "P8083-Q044",
+  "P8083-Q045",
+  "P8083-Q046",
+  "P8083-Q047",
+  "P8083-Q048",
+  "P8083-Q049",
+  "P8083-Q050",
+  "P8083-Q051"
+ ],
+ "corrigir": {
+  "P8083-Q038": {
+   "motivo": "Recorte p9 mostra item III em linha própria; no texto publicado 'III.' está colado ao fim do item II.",
+   "statement_sub": [
+    [
+     "\\(MTST\\)\\. III\\. A luta",
+     "(MTST).\n\nIII. A luta"
+    ]
+   ]
+  },
+  "P8083-Q043": {
+   "motivo": "Vetor AB no recorte é seta sobre AB; o texto tem símbolos combinantes soltos (A⃗⃗⃗⃗B⃗).",
+   "statement_sub": [
+    [
+     "A⃗+B⃗",
+     "\\(\\overrightarrow{AB}\\)"
+    ]
+   ]
+  },
+  "P8083-Q052": {
+   "motivo": "Recorte mostra o item 'Onde se encontram os elétrons...' em um único parágrafo; no texto há quebras de parágrafo no meio da frase.",
+   "statement_sub": [
+    [
+     "negativa e\\s+com massa muito menor do que a dos prótons e\\s+nêutrons\\.",
+     "negativa e com massa muito menor do que a dos prótons e nêutrons."
+    ]
+   ]
+  }
+ },
+ "duvida": {}
+}

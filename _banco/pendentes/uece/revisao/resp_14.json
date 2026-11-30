@@ -1,0 +1,44 @@
+{
+ "ok": [
+  "P8060-Q036",
+  "P8060-Q037",
+  "P8060-Q038",
+  "P8060-Q040",
+  "P8060-Q041",
+  "P8060-Q042",
+  "P8060-Q044",
+  "P8060-Q045",
+  "P8060-Q046",
+  "P8060-Q047",
+  "P8060-Q048",
+  "P8060-Q049",
+  "P8060-Q050",
+  "P8060-Q051",
+  "P8060-Q052",
+  "P8060-Q053",
+  "P8060-Q054",
+  "P8060-Q055",
+  "P8060-Q056",
+  "P8060-Q057",
+  "P8060-Q058",
+  "P8060-Q059",
+  "P8060-Q060",
+  "P8060-Q061"
+ ],
+ "corrigir": {
+  "P8060-Q039": {
+   "motivo": "Recorte mostra A) raiz de 80 e D) 4 raiz de 15; texto publicado tem simbolos quebrados (\\widehat{ξ80}, \\widehat{4ξ15.}).",
+   "alternativas": {
+    "A": "\\(\\sqrt{80}\\).",
+    "D": "\\(4\\sqrt{15}\\)."
+   }
+  },
+  "P8060-Q043": {
+   "motivo": "Recorte mostra C) raiz de Delta sobre 2A; publicado tem 'ξ∆/2A'.",
+   "alternativas": {
+    "C": "\\(\\sqrt{\\Delta}/2A\\)."
+   }
+  }
+ },
+ "duvida": {}
+}

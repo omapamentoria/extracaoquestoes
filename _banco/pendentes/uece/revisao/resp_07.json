@@ -1,0 +1,57 @@
+{
+ "ok": [
+  "P8086-Q056",
+  "P8086-Q057",
+  "P8086-Q058",
+  "P8086-Q059",
+  "P8086-Q060",
+  "P8086-Q061",
+  "P8086-Q063",
+  "P8086-Q064",
+  "P8086-Q065",
+  "P8086-Q066",
+  "P8086-Q068",
+  "P8086-Q069",
+  "P8086-Q070",
+  "P8086-Q071",
+  "P8086-Q073",
+  "P8086-Q074",
+  "P8086-Q075",
+  "P8086-Q076",
+  "P8086-Q077",
+  "P8086-Q078-ESP",
+  "P8086-Q079-ESP",
+  "P8086-Q080-ESP",
+  "P8086-Q081-ESP"
+ ],
+ "corrigir": {
+  "P8086-Q062": {
+   "motivo": "Alternativa D traz o título de disciplina (EDUCAÇÃO FÍSICA) da página, que não faz parte da questão; no recorte a alternativa D termina antes do título.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*EDUCAÇÃO FÍSICA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  },
+  "P8086-Q067": {
+   "motivo": "Alternativa D traz o título de disciplina (FILOSOFIA) da página, que não faz parte da questão; no recorte a alternativa D termina antes do título.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*FILOSOFIA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  },
+  "P8086-Q072": {
+   "motivo": "Alternativa D traz o título de disciplina (SOCIOLOGIA) da página, que não faz parte da questão; no recorte a alternativa D termina antes do título.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*SOCIOLOGIA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  }
+ },
+ "duvida": {}
+}

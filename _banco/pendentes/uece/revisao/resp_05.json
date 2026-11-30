@@ -1,0 +1,54 @@
+{
+ "ok": [
+  "P8086-Q005",
+  "P8086-Q006",
+  "P8086-Q007",
+  "P8086-Q008",
+  "P8086-Q009",
+  "P8086-Q010",
+  "P8086-Q011",
+  "P8086-Q013",
+  "P8086-Q014",
+  "P8086-Q015",
+  "P8086-Q016",
+  "P8086-Q017",
+  "P8086-Q018",
+  "P8086-Q019",
+  "P8086-Q020",
+  "P8086-Q021",
+  "P8086-Q022",
+  "P8086-Q023",
+  "P8086-Q024",
+  "P8086-Q026",
+  "P8086-Q027",
+  "P8086-Q028",
+  "P8086-Q029"
+ ],
+ "corrigir": {
+  "P8086-Q004": {
+   "motivo": "Alternativa C: 'Quando' virou fração \\frac{Quando}{Tempo} e a classificação 'Tempo' saiu do texto; no recorte é “Quando” sublinhado/negrito e termina em '– Tempo'.",
+   "alternativas": {
+    "C": "“<u>**Enquanto**</u> a crença popular associa o dia 19 de março às chuvas [...]” (linha 30) e “<u>**Quando**</u> temos boas chuvas nesse período [...]” (linha 48) – Tempo"
+   }
+  },
+  "P8086-Q012": {
+   "motivo": "Título 'MATEMÁTICA' (outra disciplina) sobrando no fim da alternativa D; no recorte é cabeçalho da próxima seção.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*MATEMÁTICA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  },
+  "P8086-Q025": {
+   "motivo": "Alternativa A: ano inicial publicado 1989; o recorte mostra (1889-1930).",
+   "alt_sub": {
+    "A": [
+     "1989-1930",
+     "1889-1930"
+    ]
+   }
+  }
+ },
+ "duvida": {}
+}

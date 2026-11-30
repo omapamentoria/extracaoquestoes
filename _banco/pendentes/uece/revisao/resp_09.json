@@ -1,0 +1,57 @@
+{
+ "ok": [
+  "P8081-Q007",
+  "P8081-Q008",
+  "P8081-Q009",
+  "P8081-Q010",
+  "P8081-Q011",
+  "P8081-Q013",
+  "P8081-Q014",
+  "P8081-Q016",
+  "P8081-Q017",
+  "P8081-Q019",
+  "P8081-Q020",
+  "P8081-Q021",
+  "P8081-Q022",
+  "P8081-Q023",
+  "P8081-Q024",
+  "P8081-Q025",
+  "P8081-Q026",
+  "P8081-Q027",
+  "P8081-Q028",
+  "P8081-Q029",
+  "P8081-Q030",
+  "P8081-Q031",
+  "P8081-Q032"
+ ],
+ "corrigir": {
+  "P8081-Q012": {
+   "motivo": "Alternativa A tem fração KaTeX falsa; no recorte o trecho destacado é 'que ele atira de raiva contra um automóvel' seguido de '– Oração subordinada adjetiva restritiva'.",
+   "alternativas": {
+    "A": "“[...] de repente, ao meio do cigarro <u>**que ele atira de raiva contra um automóvel**</u> [...]” (linhas 49-50) – Oração subordinada adjetiva restritiva"
+   }
+  },
+  "P8081-Q018": {
+   "motivo": "Alternativas A-C misturadas com o quadro de Nota (n!, Por exemplo, 4!=24); no recorte as alternativas são só (4!).(7!), (5!).(6!), (5!).(11!).",
+   "alternativas": {
+    "A": "(4!).(7!)",
+    "B": "(5!).(6!)",
+    "C": "(5!).(11!)"
+   }
+  },
+  "P8081-Q015": {
+   "motivo": "Matriz M ficou ilegível (linhas soltas) e o item IV está desordenado ('são IV. todos positivos'); no recorte M é matriz 3x3 [1 2 3;2 0 2;3 2 -1] e o item é 'IV. Os elementos numéricos da matriz produto M²= M.M são todos positivos.'",
+   "statement_sub": [
+    [
+     "de\\s+1 2 3\\s+Matemática, sobre a matriz M = \\[2 0 2 \\], considere estas\\s+3 2 −1\\s+afirmativas\\.",
+     "de Matemática, sobre a matriz \\(M=\\begin{bmatrix}1&2&3\\\\2&0&2\\\\3&2&-1\\end{bmatrix}\\), considere estas afirmativas."
+    ],
+    [
+     "III\\. A matriz M é invertível\\.\\s+Os elementos numéricos da matriz produto M<sup>2</sup>= M\\.M são IV\\.\\s+todos positivos\\.",
+     "III. A matriz M é invertível.\n\nIV. Os elementos numéricos da matriz produto M<sup>2</sup>= M.M são todos positivos."
+    ]
+   ]
+  }
+ },
+ "duvida": {}
+}

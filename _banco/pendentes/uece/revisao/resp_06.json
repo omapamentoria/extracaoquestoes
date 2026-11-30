@@ -1,0 +1,56 @@
+{
+ "ok": [
+  "P8086-Q031",
+  "P8086-Q032",
+  "P8086-Q033",
+  "P8086-Q034",
+  "P8086-Q035",
+  "P8086-Q036",
+  "P8086-Q037",
+  "P8086-Q039",
+  "P8086-Q040",
+  "P8086-Q041",
+  "P8086-Q042",
+  "P8086-Q043",
+  "P8086-Q044",
+  "P8086-Q045",
+  "P8086-Q046",
+  "P8086-Q047",
+  "P8086-Q048",
+  "P8086-Q049",
+  "P8086-Q050",
+  "P8086-Q051",
+  "P8086-Q052",
+  "P8086-Q053",
+  "P8086-Q055"
+ ],
+ "corrigir": {
+  "P8086-Q030": {
+   "motivo": "Título de seção 'GEOGRAFIA' (cabeçalho da próxima disciplina) colado ao fim da alternativa D; no recorte ele fica fora da questão.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*GEOGRAFIA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  },
+  "P8086-Q038": {
+   "motivo": "Título de seção 'FÍSICA' (cabeçalho da próxima disciplina) colado ao fim da alternativa D; no recorte ele fica fora da questão.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*FÍSICA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  },
+  "P8086-Q054": {
+   "motivo": "Título de seção 'BIOLOGIA' (cabeçalho da próxima disciplina) colado ao fim da alternativa D; no recorte ele fica fora da questão.",
+   "alt_sub": {
+    "D": [
+     "\\s*\\*\\*BIOLOGIA\\*\\*\\s*$",
+     ""
+    ]
+   }
+  }
+ }
+}
