@@ -1,0 +1,537 @@
+{
+ "P6695-Q029": {
+  "motivo": "lido no recorte: alternativas (A) 5x/2, (B) 3x, (C) 7x/2, (D) 4x, (E) 9x/2; removido lixo de OCR e rodapé da página",
+  "statement_sub": [
+   [
+    "\\n\\nA +\\nSs\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{5x}{2}\\)"
+   ],
+   [
+    "B",
+    "3x"
+   ],
+   [
+    "C",
+    "\\(\\frac{7x}{2}\\)"
+   ],
+   [
+    "D",
+    "4x"
+   ],
+   [
+    "E",
+    "\\(\\frac{9x}{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6695-Q032": {
+  "motivo": "expoentes e × lidos no recorte (5,0×10^9; 1,0×10^-3 s; 1,6×10^-19 C; alternativas em A); texto-base reordenado (as linhas vieram embaralhadas do OCR) e ruído 'JEAN ANIME' removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Atenção: Para responder às questões de números 32 a 34, considere o texto a seguir.\n\nA figura a seguir mostra a ocorrência da despolarização, inversão e repolarização, ao longo da membrana excitável de um neurônio. Logo que um canal voltagem-dependente é aberto, além de permitir o movimento de seu íon, é gerada uma pequena corrente que se propaga para as regiões adjacentes, promovendo nessas regiões a abertura de mais canais voltagem-dependentes, e, assim, o potencial de ação vai se propagando ao longo da membrana. Pode-se dizer que os canais voltagem-dependentes são os responsáveis pela condução nervosa.\n\n{{img:1}}\n\n(Disponível em: http://portal.virtual.ufpb.br)\n\nConsidere que uma corrente elétrica seja produzida pelo deslocamento de 5,0 × 10<sup>9</sup> íons através da membrana excitável de um neurônio, em um intervalo de tempo de 1,0 × 10<sup>−3</sup> s, e que a carga elétrica de cada íon seja 1,6 × 10<sup>−19</sup> C. Essa corrente elétrica tem valor:"
+   ]
+  ],
+  "alternativas": {
+   "A": "8,0 × 10<sup>−13</sup> A",
+   "B": "3,2 × 10<sup>−7</sup> A",
+   "C": "8,0 × 10<sup>−7</sup> A",
+   "D": "1,25 × 10<sup>−6</sup> A",
+   "E": "3,2 × 10<sup>−6</sup> A"
+  }
+ },
+ "P6695-Q034": {
+  "motivo": "numeração romana das alternativas e íons Na+/K+ lidos no recorte: (A) I, II e V. (B) III, IV e V. (C) II, III, IV e V. (D) I, III e V. (E) I, II e IV.",
+  "statement_sub": [
+   [
+    "\\(Nat\\)",
+    "(Na<sup>+</sup>)"
+   ],
+   [
+    "\\(K\\*\\)",
+    "(K<sup>+</sup>)"
+   ]
+  ],
+  "alternativas": {
+   "A": "I, II e V.",
+   "B": "III, IV e V.",
+   "C": "II, III, IV e V.",
+   "D": "I, III e V.",
+   "E": "I, II e IV."
+  }
+ },
+ "P6695-Q035": {
+  "motivo": "três equações nucleares desenhadas, lidas no recorte e transcritas em KaTeX (238U+n→239U; 239U→β+xNp; XNp→β+yPu)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A usina nuclear de Zaporizhzhia, localizada na Ucrânia, é a maior usina nuclear da Europa. Seu reator é do tipo PWR, como o das usinas de Angra dos Reis, no Brasil. Os combustíveis usados nesse tipo de reator podem ser o urânio e o plutônio. A produção de plutônio pode ser feita pela transmutação do urânio-238, conforme as reações a seguir:\n\n\\({}^{238}_{92}\\mathrm{U} + {}^{1}_{0}\\mathrm{n} \\rightarrow {}^{239}_{92}\\mathrm{U}\\)\n\n\\({}^{239}_{92}\\mathrm{U} \\rightarrow {}^{\\;0}_{-1}\\beta + {}^{x}_{93}\\mathrm{Np}\\)\n\n\\({}^{X}_{93}\\mathrm{Np} \\rightarrow {}^{\\;0}_{-1}\\beta + {}^{y}_{94}\\mathrm{Pu}\\)\n\nO número de nêutrons que os elementos Np (neptúnio) e Pu (plutônio) possuem nas reações apresentadas são, respectivamente:"
+   ]
+  ]
+ },
+ "P6695-Q038": {
+  "motivo": "alternativas lidas no recorte: (A) I, II, III e IV. (B) I, II e III, apenas. (C) III e IV, apenas. (D) II e IV, apenas. (E) I e III, apenas.; removido ruído 'JJMAIA'",
+  "statement_sub": [
+   [
+    "\\AJJMAIA\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "I, II, III e IV.",
+   "B": "I, II e III, apenas.",
+   "C": "III e IV, apenas.",
+   "D": "II e IV, apenas.",
+   "E": "I e III, apenas."
+  }
+ },
+ "P6698E-Q006": {
+  "motivo": "ℓ de LiCℓ lido no recorte (enunciado e alternativas); legenda da tabela corrigida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os dados a seguir de eletronegatividade de Pauling.\n\n{{img:1}}\n\n(Adaptado de: Escala de Pauling – Eletronegatividade – Química – InfoEscola)\n\nA ordem crescente de caráter iônico para os compostos LiCℓ, NaF, KI e MgO é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "NaF < MgO < LiCℓ < KI",
+   "B": "NaF < LiCℓ < MgO < KI",
+   "C": "KI < MgO < LiCℓ < NaF",
+   "D": "MgO < KI < LiCℓ < NaF",
+   "E": "KI < NaF < MgO < LiCℓ"
+  }
+ },
+ "P6701-Q010": {
+  "motivo": "símbolo (cid:16) é travessão '–' (confirmado na página: 'valor novo – o de lugar de resistência')",
+  "statement_sub": [
+   [
+    "\\* \\(cid:16\\)\\*",
+    " – "
+   ]
+  ]
+ },
+ "P6701-Q016": {
+  "motivo": "símbolo (cid:16) é travessão '–' (confirmado na página: 'benefit – the more committed the more benefit')",
+  "statement_sub": [
+   [
+    "\\* \\(cid:16\\)<u>\\*",
+    " – <u>"
+   ]
+  ]
+ },
+ "P6701-Q019": {
+  "motivo": "símbolo (cid:16) é travessão '–' (mesmo glifo da Q016/Q010: 'system – and yet')",
+  "statement_sub": [
+   [
+    "\\* \\(cid:16\\)\\*",
+    " – "
+   ]
+  ]
+ },
+ "P6701-Q020": {
+  "motivo": "travessões '–' lidos no recorte (alternativa B); resto confere",
+  "alt_sub": {
+   "B": [
+    "sono\\ \\-\\ ou\\ a\\ falta\\ de\\ \\-\\ pode",
+    "sono – ou a falta de – pode"
+   ]
+  }
+ },
+ "P6701-Q023": {
+  "motivo": "segmento PQ (barra) e alternativas com raiz quadrada lidos no recorte",
+  "statement_sub": [
+   [
+    "\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)PQ",
+    "\\(\\overline{PQ}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{-1+2\\sqrt{3}}{2}\\)",
+   "B": "\\(\\frac{1+2\\sqrt{3}}{2}\\)",
+   "C": "\\(1+\\sqrt{3}\\)",
+   "D": "\\(\\frac{3+2\\sqrt{3}}{2}\\)",
+   "E": "\\(2+\\sqrt{3}\\)"
+  }
+ },
+ "P6701-Q024": {
+  "motivo": "conferido com o recorte: confere"
+ },
+ "P6701-Q026": {
+  "motivo": "matrizes M (2×3) e P (3×1) e alternativas lidas no recorte; alternativa C = (1/1000)·M·P^t",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa de transportes urbanos possui duas rotas de metrô (rota Azul e rota Verde), que passam por três estações (Central-C, Norte-N e Sul-S). Em um dia útil, o número de passageiros que embarcam nessas estações para usar uma dessas rotas é dado pela matriz \\(M = \\begin{bmatrix} 8000 & 5000 & 7000 \\\\ 6000 & 9000 & 4000 \\end{bmatrix}\\) em que a primeira linha corresponde à rota Azul (C, N, S) e a segunda linha corresponde à rota Verde (C, N, S).\n\nO preço médio da passagem em cada estação é dado pelo vetor coluna \\(P = \\begin{bmatrix} 5 \\\\ 4 \\\\ 6 \\end{bmatrix}\\), com valores em reais. Sabendo-se que o preço médio mais caro de passagem é o da estação S e o mais barato é o da estação N, a operação matricial que fornece a receita, em milhares de reais, das duas rotas é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{1000} \\cdot M \\cdot P\\)",
+   "B": "\\(\\frac{1}{1000} \\cdot P \\cdot M\\)",
+   "C": "\\(\\frac{1}{1000} \\cdot M \\cdot P^{t}\\)",
+   "D": "\\(M \\cdot P\\)",
+   "E": "\\(M^{-1} \\cdot P\\)"
+  }
+ },
+ "P6701-Q028": {
+  "motivo": "segmento BC e as 5 alternativas (imagens) transcritas em KaTeX lendo o recorte; figura do trapézio mantida",
+  "statement_sub": [
+   [
+    "\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)BC",
+    "\\(\\overline{BC}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{25+32\\cos^{2}40^\\circ-40\\sqrt{2}\\cdot\\cos40^\\circ\\cdot\\mathrm{sen}\\,85^\\circ}}{\\cos40^\\circ}\\)",
+   "B": "\\(\\dfrac{\\sqrt{25+32\\cos^{2}40^\\circ-40\\sqrt{2}\\cdot\\mathrm{sen}\\,40^\\circ\\cdot\\cos85^\\circ}}{\\mathrm{sen}\\,40^\\circ}\\)",
+   "C": "\\(\\dfrac{\\sqrt{25+32\\,\\mathrm{sen}^{2}40^\\circ-40\\sqrt{2}\\cdot\\mathrm{sen}\\,40^\\circ\\cdot\\cos85^\\circ}}{\\mathrm{sen}\\,40^\\circ}\\)",
+   "D": "\\(\\dfrac{\\sqrt{25+32\\cos^{2}40^\\circ-40\\sqrt{2}\\cdot\\cos40^\\circ\\cdot\\cos85^\\circ}}{\\cos40^\\circ}\\)",
+   "E": "\\(\\dfrac{\\sqrt{25+32\\cos^{2}40^\\circ-40\\sqrt{2}\\cdot\\mathrm{sen}\\,40^\\circ\\cdot\\cos85^\\circ}}{\\cos40^\\circ}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6701-Q030": {
+  "motivo": "legenda da imagem '(Disponível em: https://es-academic.com)' estava grudada na alternativa E; movida para depois da imagem; alternativas conferem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{img:1}}\n\n(Disponível em: **https://es-academic.com**)"
+   ]
+  ],
+  "alternativas": {
+   "E": "−30 J."
+  }
+ },
+ "P6701-Q040": {
+  "motivo": "travessões '–' das alternativas lidos no recorte; imagem única já contém as duas fotos com legendas",
+  "alternativas": {
+   "A": "Cordilheira – Grande massa de relevo saliente, produzida por orogenismo.",
+   "B": "Inselbergs – Afloramento residual de antigas superfícies erodidas.",
+   "C": "Cuesta – Cume com declives assimétricos gerados por erosão diferenciada.",
+   "D": "Domo – Elevação circular do relevo produzida por deformações tectônicas.",
+   "E": "Chapada – Planalto sedimentar típico talhado em rochas pré-cambrianas."
+  }
+ },
+ "P6701-Q043": {
+  "motivo": "texto-base reescrito conforme o recorte (hífen de quebra de linha 'pro-blema' unido; marcas de itálico soltas e cabeçalho de matéria removidos); travessões '–' nas alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*No mito, thaumázein é o “maravilhoso”; o efeito de assombro que ele provoca é o sinal da presença nele do sobrenatural. Para os milésios, a estranheza de um fenômeno, em vez de impor o sentimento do divino, propõe-no ao espírito em forma de problema. O insólito não fascina mais, ele mobiliza a inteligência. De silenciosa veneração, a admiração faz-se questionamento. Interrogação.*\n\n(Adaptado de: VERNANT, J. P. **Mito e pensamento entre os gregos: estudos de psicologia e história**. Trad. Haiganuch Sarian. Rio de Janeiro: Paz e Terra, 1990, p. 481)\n\nConstitui uma característica que marca a passagem do pensamento mítico ao filosófico:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Transição – o assombro é ressignificado: de reverência no mito a questionamento na filosofia.",
+   "B": "Ruptura – a filosofia rompe com o mito e adota apenas a lógica.",
+   "C": "Continuidade – mito e filosofia mantêm os mesmos princípios de verdade.",
+   "D": "Afastamento – o assombro filosófico torna-se medo diante da irracionalidade.",
+   "E": "Visão divina – ambos veem o mundo regido por deuses, e o assombro é reverência."
+  }
+ },
+ "P6701E-Q001": {
+  "motivo": "conferido com o recorte: confere (estrutura da nicotina na imagem; alternativas conferem)"
+ },
+ "P6701E-Q003": {
+  "motivo": "'(__**I__**)' normalizado; alternativas completadas com a última coluna (éter/éster) que o extrator havia jogado na Q004; travessões lidos no recorte",
+  "statement_sub": [
+   [
+    "\\(__\\*\\*I__\\*\\*\\)",
+    "(__**I**__)"
+   ]
+  ],
+  "alternativas": {
+   "A": "van der Waals – álcool – álcool – éter.",
+   "B": "van der Waals – fenol – álcool – éster.",
+   "C": "ligação de hidrogênio – álcool – fenol – éster.",
+   "D": "ligação de hidrogênio – fenol – álcool – éter.",
+   "E": "íon-dipolo – álcool – fenol – éter."
+  }
+ },
+ "P6701E-Q004": {
+  "motivo": "removidas as linhas 'éster/éter' soltas (pertencem às alternativas da Q003); alternativas conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=As doenças)",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "vírus – bactéria – vírus",
+   "B": "protozoário – vírus – vírus",
+   "C": "vírus – vírus – bactéria",
+   "D": "vírus – fungo – protozoário",
+   "E": "vírus – vírus – vírus"
+  }
+ },
+ "P6701E-Q006": {
+  "motivo": "(cid:34) é 'ℓ' (NaCℓ, H2O(ℓ), Cℓ2) lido no recorte",
+  "statement_sub": [
+   [
+    "NaC\\(cid:34\\)\\(aq\\)",
+    "NaCℓ(aq)"
+   ],
+   [
+    "O\\(\\(cid:34\\)\\)",
+    "O(ℓ)"
+   ],
+   [
+    "C\\(cid:34\\)<sub>2</sub>\\(g\\)",
+    "Cℓ<sub>2</sub>(g)"
+   ]
+  ]
+ },
+ "P6701E-Q007": {
+  "motivo": "quadro 'Dados' estava grudado nas alternativas A e B; movido para o enunciado; alternativas 0,6 e 0,2 conferem",
+  "statement_sub": [
+   [
+    "aproximadamente,\\Z",
+    "aproximadamente,\n\n**Dados:**\nMassa molar do ácido cítrico = 192 g/mol\nProporção da reação entre o ácido cítrico e o NaOH = 1:3"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,6",
+   "B": "0,2"
+  }
+ },
+ "P6701E-Q008": {
+  "motivo": "quadro 'Dado' (massa molar do etanol) estava grudado na alternativa A; movido para o enunciado; lacunas normalizadas; travessões lidos no recorte",
+  "statement_sub": [
+   [
+    "\\(__\\*\\*I__\\*\\*\\)",
+    "(__**I**__)"
+   ],
+   [
+    "\\(__\\*\\*II__\\*\\*\\)",
+    "(__**II**__)"
+   ],
+   [
+    "\\(__\\*\\*III__\\*\\*\\)",
+    "(__**III**__)"
+   ],
+   [
+    "respectivamente, por\\Z",
+    "respectivamente, por\n\n**Dado:** Massa molar do etanol = 46 g/mol."
+   ]
+  ],
+  "alternativas": {
+   "A": "etanol – 1,5 vezes – bio-óleo.",
+   "B": "etanol – 3 vezes – bio-óleo.",
+   "C": "etanol – 15 vezes – bio-óleo.",
+   "D": "bio-óleo – 3 vezes – etanol.",
+   "E": "bio-óleo – 30 vezes – etanol"
+  }
+ },
+ "P6701E-Q009": {
+  "motivo": "quadro 'Dado' (volume molar = 25 L/mol) estava grudado na alternativa A; movido para o enunciado",
+  "statement_sub": [
+   [
+    "\\*\\*Dado:\\*\\*\\Z",
+    "**Dado:** Volume molar de qualquer gás nas CATP = 25 L/mol"
+   ]
+  ],
+  "alternativas": {
+   "A": "1 × 10<sup>3</sup>"
+  }
+ },
+ "P6701E-Q010": {
+  "motivo": "conferido com o recorte: confere (diagramas em imagem; afirmações e alternativas conferem)"
+ },
+ "P6701E-Q012": {
+  "motivo": "(cid:34) é 'ℓ' (COCℓ2, Cℓ2) nas 5 alternativas; fórmulas de Kc copiadas como no recorte (no recorte, em A e D o '2' final aparece sem subscrito: normalizado para subscrito); lacuna I normalizada",
+  "statement_sub": [
+   [
+    "\\(__\\*\\*I__\\*\\*\\)",
+    "(__**I**__)"
+   ]
+  ],
+  "alternativas": {
+   "A": "COCℓ<sub>2</sub> e Kc = [CO][Cℓ<sub>2</sub>] / [COCℓ<sub>2</sub>]",
+   "B": "COCℓ<sub>2</sub> e Kc = [CO] / [COCℓ<sub>2</sub>][Cℓ<sub>2</sub>]",
+   "C": "COCℓ<sub>2</sub> e Kc = [COCℓ<sub>2</sub>] / [CO][Cℓ<sub>2</sub>]",
+   "D": "CO + Cℓ<sub>2</sub> e Kc = [CO][Cℓ<sub>2</sub>] / [COCℓ<sub>2</sub>]",
+   "E": "CO + Cℓ<sub>2</sub> e Kc = [CO] / [COCℓ<sub>2</sub>][Cℓ<sub>2</sub>]"
+  }
+ },
+ "P6701E-Q015": {
+  "motivo": "conferido com o recorte: confere (alternativas são figuras)"
+ },
+ "P6701E-Q019": {
+  "motivo": "(cid:14) é '+' (Entricitabina + fumarato de tenofovir desoproxila) lido no recorte",
+  "statement_sub": [
+   [
+    "\\* \\(cid:14\\)\\*",
+    " + "
+   ]
+  ]
+ },
+ "P6704-Q022": {
+  "motivo": "segmentos PT e JL, frase final do enunciado e as 5 alternativas com raízes lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura representa uma pista plana de corrida com largada em H e chegada em J. Da largada até a chegada, existem dois caminhos possíveis da pista, sendo que um deles está indicado por uma sequência de setas simples e o outro por uma sequência de setas duplas. Na figura, PADRINHO, PALEST e PUC são polígonos regulares de 8, 6 e 3 lados, respectivamente. Sabe-se que o lado do triângulo PUC mede 2 km e que C é ponto médio de \\(\\overline{PT}\\).\n\n{{img:1}}\n\nSe os dois caminhos de H até J têm o mesmo comprimento, a medida de \\(\\overline{JL}\\), em km, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(2-\\sqrt{5-2\\sqrt{2}}\\)"
+   ],
+   [
+    "B",
+    "\\(1-\\sqrt{3-2\\sqrt{2}}\\)"
+   ],
+   [
+    "C",
+    "\\(2-\\sqrt{3-\\sqrt{2}}\\)"
+   ],
+   [
+    "D",
+    "\\(2-\\sqrt{4-2\\sqrt{2}}\\)"
+   ],
+   [
+    "E",
+    "\\(4-\\sqrt{10-2\\sqrt{2}}\\)"
+   ]
+  ]
+ },
+ "P6704E-Q006": {
+  "motivo": "BrCℓ (ℓ não traduzido) lido no recorte, no enunciado e nas alternativas A, D e E",
+  "statement_sub": [
+   [
+    "BrC,",
+    "BrCℓ,"
+   ],
+   [
+    "CO<sub>2</sub>,\\\n\\\nSO<sub>2</sub>\\ e",
+    "CO<sub>2</sub>, SO<sub>2</sub> e"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "BrC",
+    "BrCℓ"
+   ],
+   "D": [
+    "BrC",
+    "BrCℓ"
+   ],
+   "E": [
+    "BrC",
+    "BrCℓ"
+   ]
+  }
+ },
+ "P6577-Q031": {
+  "motivo": "conferido com o recorte: tabela de potenciais e alternativas conferem (cabeçalho de instruções fica fora do recorte)"
+ },
+ "P6581-Q012": {
+  "motivo": "tabela: fórmulas NO3− e NO2− lidas no recorte; removida linha de sublinhados após a alternativa E",
+  "statement_sub": [
+   [
+    "Nitrato\\ \\(NO\\ −\\)\\ 3",
+    "Nitrato (NO<sub>3</sub><sup>−</sup>)"
+   ],
+   [
+    "Nitrito\\ \\(NO\\ −\\)\\ 2",
+    "Nitrito (NO<sub>2</sub><sup>−</sup>)"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    " ?_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6597-Q011": {
+  "motivo": "tabela confere com o recorte (pepsina 2 a 4; ptialina 6 a 8; tripsina 8 a 10); removida linha de sublinhados após a alternativa E",
+  "alt_sub": {
+   "E": [
+    " ?_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6597-Q027": {
+  "motivo": "conferido com o recorte: tabela (Grupo/Especialização/Principal excreta) e alternativas conferem"
+ },
+ "P6657-Q029": {
+  "motivo": "conferido com o recorte: tabela de bolos confere"
+ },
+ "P6664-Q026": {
+  "motivo": "tabela confere; H+ do cabeçalho com sobrescrito",
+  "statement_sub": [
+   [
+    "íons\\ H\\+\\ \\(mol/L\\)",
+    "íons H<sup>+</sup> (mol/L)"
+   ]
+  ]
+ },
+ "P6664-Q029": {
+  "motivo": "tabela (Ana 7, Bruno 5, Carla 4, Daniel 0) estava colada na alternativa E; posta no enunciado como no recorte; removido cabeçalho de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um torneio de xadrez, Ana, Bruno, Carla e Daniel se enfrentaram uma vez, ou seja, cada um deles participou de três jogos. Uma vitória vale 3 pontos, um empate vale 1 ponto, e uma derrota vale 0 ponto. Ao final do torneio os jogadores acabaram com a seguinte pontuação:\n\n| **Jogador** | **Pontuação Final** |\n|---|---|\n| Ana | 7 |\n| Bruno | 5 |\n| Carla | 4 |\n| Daniel | 0 |\n\nO número de empates nesse torneio foi:"
+   ]
+  ],
+  "alternativas": {
+   "E": "2"
+  }
+ },
+ "P6698-Q026": {
+  "motivo": "tabela confere; alternativas (frações com fatoriais) lidas no recorte e transcritas em KaTeX",
+  "alternativas": {
+   "A": "\\(\\frac{2\\cdot 34!\\cdot 12!}{(15!\\cdot 5!)^{2}\\cdot 4!}\\)",
+   "B": "\\(\\frac{34!\\cdot 12!}{(15!\\cdot 5!)^{2}\\cdot 4!\\cdot 2!}\\)",
+   "C": "\\(\\frac{4\\cdot 34!\\cdot 12!}{4!\\cdot 2!}\\)",
+   "D": "\\(\\frac{2\\cdot 34!\\cdot 12!}{4!\\cdot 2!}\\)",
+   "E": "\\(\\frac{34!\\cdot 12!}{4!\\cdot 2!}\\)"
+  }
+ },
+ "P6698E-Q008": {
+  "motivo": "tabela: cargas (Cu²⁺, Pb²⁺, Fe²⁺, Zn²⁺, Aℓ³⁺) e Aℓ lidos no recorte; alternativas D e E com Aℓ(s)",
+  "statement_sub": [
+   [
+    "Cu2<sup>\\+</sup>\\ \\+",
+    "Cu<sup>2+</sup> +"
+   ],
+   [
+    "Pb<sup>2</sup><sup>\\+</sup>\\ \\+",
+    "Pb<sup>2+</sup> +"
+   ],
+   [
+    "Fe2<sup>\\+</sup>\\ \\+",
+    "Fe<sup>2+</sup> +"
+   ],
+   [
+    "Zn2<sup>\\+</sup>\\ \\+",
+    "Zn<sup>2+</sup> +"
+   ],
+   [
+    "\\|\\ A\\ 3<sup>\\+</sup>\\ \\+\\ 3\\ e<sup>−</sup>\\ →\\ A\\ \\(s\\)\\ \\|",
+    "| Aℓ<sup>3+</sup> + 3 e<sup>−</sup> → Aℓ(s) |"
+   ]
+  ],
+  "alternativas": {
+   "D": "Zn(s) e Aℓ(s).",
+   "E": "Pb(s), Zn(s) e Aℓ(s)."
+  }
+ }
+}
