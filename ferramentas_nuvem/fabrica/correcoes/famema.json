@@ -1,1 +1,529 @@
-{}
+{
+ "P7771-Q012": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; o recorte corta o fim da linha ('x −' e '4' na linha de baixo): o texto do PDF confirma 'por x − 4'; D confere com o gabarito (resto −x+2)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os restos das divisões de um polinômio \\(D(x)\\) por \\(x+2\\) e por \\(x-4\\) são, respectivamente, 4 e −2.\n\nO resto da divisão de \\(D(x)\\) por \\(x^2-2x-8\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "2.",
+   "B": "\\(x+2\\).",
+   "C": "\\(x-2\\).",
+   "D": "\\(-x+2\\).",
+   "E": "\\(-x-2\\)."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7771-Q013": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: sistema linear e itens A–E; conferido resolvendo o sistema (gabarito D)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o sistema linear \\(\\begin{cases}x+2y-z=4\\\\-x+y+2z=3\\\\x-y+az=b\\end{cases}\\), onde \\(a\\) e \\(b\\) são constantes reais.\n\nSobre esse sistema, assinale a afirmativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Se \\(a=-3\\) e \\(b=-2\\), então o sistema é impossível.",
+   "B": "Se \\(a=-2\\) e \\(b=-2\\), então o sistema é possível indeterminado.",
+   "C": "Se \\(a=-2\\) e \\(b=-3\\), então o sistema é impossível.",
+   "D": "Se \\(a=-3\\) e \\(b=-3\\), então o sistema é possível determinado.",
+   "E": "Se \\(a\\neq-3\\) e \\(b=-2\\), então o sistema é possível determinado."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7771-Q014": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (corda = 8, gabarito A)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reta de equação \\(x+2y+1=0\\) determina na circunferência \\((x-4)^2+y^2=21\\) uma corda de comprimento igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "8.",
+   "B": "7.",
+   "C": "\\(6\\sqrt{3}\\).",
+   "D": "\\(6\\sqrt{2}\\).",
+   "E": "\\(4\\sqrt{5}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7771-Q017": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (0,944, gabarito E)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sendo \\(x\\) um número real sabe-se que \\(\\sin x+\\cos x=0{,}8\\).\n\nO valor de \\(\\sin^3 x+\\cos^3 x\\) é:\n\n[Obs: \\(\\sin x\\) é o seno do número \\(x\\) e \\(\\cos x\\) é o cosseno do número \\(x\\).]"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,848.",
+   "B": "0,866.",
+   "C": "0,896.",
+   "D": "0,912.",
+   "E": "0,944."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7771-Q019": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página (√2 = 1,41); resolvida (≈127 g, gabarito B)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pirâmide quadrangular regular, de vidro maciço, tem todas as arestas de 6 cm de comprimento. Sabe-se que a densidade do vidro é de 2,5 g/cm<sup>3</sup>. Considere \\(\\sqrt{2}=1{,}41\\).\n\nA massa, em gramas, dessa pirâmide de vidro é, aproximadamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7771-Q020": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: raízes das alternativas; texto depois da E é o título da área seguinte (Geografia); resolvida (√50, gabarito C)",
+  "alternativas": {
+   "A": "\\(\\sqrt{42}\\).",
+   "B": "\\(\\sqrt{46}\\).",
+   "C": "\\(\\sqrt{50}\\).",
+   "D": "\\(\\sqrt{54}\\).",
+   "E": "\\(\\sqrt{58}\\)."
+  },
+  "apos_alternativas": ""
+ },
+ "P7771-Q038": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: alternativas A–E; a imagem 4 é um resto de legenda; resolvida (média geométrica, gabarito E)",
+  "alternativas": {
+   "A": "\\(\\dfrac{m_1+m_2}{2}\\).",
+   "B": "\\(\\sqrt{m_1+m_2}\\).",
+   "C": "\\(\\sqrt{m_1^2+m_2^2}\\).",
+   "D": "\\(\\sqrt{\\dfrac{m_1^2+m_2^2}{2}}\\).",
+   "E": "\\(\\sqrt{m_1\\cdot m_2}\\)."
+  },
+  "remove_imagens": [
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7769-Q019": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (3/4, gabarito B)",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{2}\\)",
+   "B": "\\(\\dfrac{3}{4}\\)",
+   "C": "\\(\\dfrac{3}{5}\\)",
+   "D": "\\(\\dfrac{5}{8}\\)",
+   "E": "\\(\\dfrac{2}{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7769-Q020": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: frase fora de ordem refeita conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica, em azul, um reservatório em forma de prisma construído a partir de um paralelepípedo reto-retangular, também indicado na figura.\n\n{{img:1}}\n\n*fora de escala*\n\nRelembrando que seno, cosseno e tangente de 30° são iguais a \\(\\dfrac{1}{2}\\), \\(\\dfrac{\\sqrt{3}}{2}\\) e \\(\\dfrac{\\sqrt{3}}{3}\\), respectivamente, o volume do reservatório, em m<sup>3</sup>, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(180+60\\sqrt{3}\\)",
+   "B": "60",
+   "C": "\\(60+90\\sqrt{3}\\)",
+   "D": "\\(30+90\\sqrt{3}\\)",
+   "E": "\\(90+90\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7774-Q011": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (2/3, gabarito D)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica a posição dos pontos A e B sobre a reta dos números reais e a mediatriz de \\(\\overline{AB}\\), que intersecta a reta real no ponto M. Assim, temos que \\(\\dfrac{8}{15}\\) e \\(\\dfrac{4}{5}\\) são coordenadas, na reta real, dos pontos A e B, respectivamente.\n\n{{img:2}}\n\nNessas condições, a coordenada do ponto M, na reta real, é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{5}\\)",
+   "B": "\\(\\dfrac{4}{5}\\)",
+   "C": "\\(\\dfrac{4}{3}\\)",
+   "D": "\\(\\dfrac{2}{3}\\)",
+   "E": "\\(\\dfrac{5}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7774-Q016": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; (E) conferida na página inteira (2/3); resolvida (f(4)=8/3, gabarito C)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam as funções \\(y=f(x)\\) e \\(y=g(x)\\), com \\(f:[0,6]\\longrightarrow\\mathbb{R}\\) e \\(g:[6,10]\\longrightarrow\\mathbb{R}\\), cujos gráficos, representados no plano cartesiano, são segmentos de reta, como indica a figura.\n\n{{img:1}}\n\nSeja \\(f\\circ g:[6,10]\\longrightarrow\\mathbb{R}\\) a função composta de \\(y=f(x)\\) e \\(y=g(x)\\), em que \\((f\\circ g)(x)=f(g(x))\\). Assim, \\(f(g(x))\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "3",
+   "B": "6",
+   "C": "\\(\\dfrac{8}{3}\\)",
+   "D": "\\(\\dfrac{5}{3}\\)",
+   "E": "\\(\\dfrac{2}{3}\\)"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7774-Q017": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (x = 8, gabarito A)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se quadruplicarmos \\(2^x\\) e dividirmos o resultado por \\(4^x\\), o resultado será igual a \\(\\dfrac{1}{64}\\). Nessas condições, o valor de \\(x\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7774-Q019": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; ordem do texto refeita conforme o recorte; resolvida (BI = 3 cm, gabarito D)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura a seguir, AE = 8,5 cm, EF = 12 cm e AF = 10 cm. Sabe-se ainda que AB = BC = CD = DE e que \\(\\overline{BI}\\), \\(\\overline{CH}\\), \\(\\overline{DG}\\) e \\(\\overline{EF}\\) são segmentos paralelos.\n\n{{img:2}}\n\nNas condições descritas, a medida de \\(\\overline{BI}\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7780-Q011": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (handebol, 7,5%, gabarito E)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um professor de educação física fez uma pesquisa com seus 160 alunos para saber qual o esporte preferido nas aulas. Cada aluno escolheu apenas um esporte dentre quatro opções: futebol, vôlei, basquete e handebol. Ao final da pesquisa:\n\n• 55% dos alunos escolheram futebol;\n\n• o número de alunos que escolheram vôlei foi o dobro do número de alunos que escolheram basquete;\n\n• o número de alunos que escolheram handebol foi \\(\\dfrac{3}{5}\\) do número de alunos que escolheram basquete.\n\nNa situação descrita, o esporte menos votado, com sua respectiva porcentagem de votação, foi:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7780-Q013": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; (E) 5/3 conferida na página inteira (no recorte estava cortada); segmentos AE e BD com traço",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O perímetro de um retângulo é de 18 cm. Esse perímetro foi dividido em 18 segmentos de 1 cm e, em seguida, foram traçados \\(\\overline{AE}\\) e \\(\\overline{BD}\\) para a construção do triângulo ABC, como mostra a figura.\n\n{{img:2}}\n\nA área do triângulo ABC, em cm<sup>2</sup>, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{81}{50}\\)",
+   "B": "\\(\\dfrac{27}{16}\\)",
+   "C": "\\(\\dfrac{33}{20}\\)",
+   "D": "\\(\\dfrac{9}{5}\\)",
+   "E": "\\(\\dfrac{5}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7780-Q020": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: segmento TS com traço",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica o projeto da linha de um conduíte (linha azul) que será instalado em um galpão cúbico de aresta 8 m. O caminho da linha inicia em P, que é um dos vértices superiores do galpão, e termina em Q, que fica no centro de uma das faces laterais do galpão. Ainda em relação ao projeto, \\(\\overline{TS}\\) localiza-se na diagonal do chão do galpão, N e M são pontos médios das arestas do galpão a que pertencem, e R é centro de uma face lateral do galpão.\n\n{{img:2}}\n\nA extensão total da linha de conduíte que será instalada nesse galpão, em metros, é um número entre"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7780-Q040": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; alternativas A–E são frações (a E foi lida junto com o título da redação); o texto depois da E é a REDAÇÃO (outra parte da prova); resolvida (3 resistores: 4/3 Pot, gabarito C)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um aquecedor elétrico é construído com 4 resistores ôhmicos de mesmo valor de resistência elétrica cada um. Os fios de ligação e o gerador são ideais. A potência elétrica total original tem valor P<sub>ot</sub> e o circuito elétrico é o indicado na figura.\n\n{{img:1}}\n\nUm pedaço de fio, ideal, é soldado ao circuito, nos pontos indicados pelos números 2 e 3. Promovida essa alteração, a nova potência elétrica total dissipada pelo aquecedor passa a ser"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{3}\\times P_{ot}\\)",
+   "B": "\\(\\dfrac{1}{3}\\times P_{ot}\\)",
+   "C": "\\(\\dfrac{4}{3}\\times P_{ot}\\)",
+   "D": "\\(\\dfrac{1}{2}\\times P_{ot}\\)",
+   "E": "\\(\\dfrac{3}{2}\\times P_{ot}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P7786-Q011": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: tabela de frações lida no recorte; resolvida (5+1+1=7, gabarito D)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela apresenta três frações e as doze primeiras casas decimais correspondentes às representações decimais dessas frações:\n\n| \\(\\dfrac{25}{99}\\) | 0,252525252525… |\n|---|---|\n| \\(\\dfrac{6}{7}\\) | 0,857142857142… |\n| \\(\\dfrac{41}{333}\\) | 0,123123123123… |\n\nPara as três frações apresentadas, a primeira casa decimal é, respectivamente, 2, 8 e 1; a segunda casa decimal é, respectivamente, 5, 5 e 2; e considere que a centésima casa decimal seja representada, respectivamente, pelas letras x, y e z. O valor de x + y + z é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7786-Q015": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; a pergunta 'a área do triângulo hachurado na figura é' foi lida no recorte (o extrator guardou só 'figura é'); tg α = 1/3",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano, um lado de um retângulo está sobre a reta r. Um ponto P, sobre a reta r, é tal que o segmento de reta que liga P a um dos vértices do retângulo forma, com um de seus lados, um ângulo α, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que \\(\\operatorname{tg}\\alpha=\\dfrac{1}{3}\\), a área do triângulo hachurado na figura é"
+   ]
+  ]
+ },
+ "P7786-Q017": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (4/20 = 1/5, gabarito B)",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{4}\\)",
+   "B": "\\(\\dfrac{1}{5}\\)",
+   "C": "\\(\\dfrac{1}{3}\\)",
+   "D": "\\(\\dfrac{1}{6}\\)",
+   "E": "\\(\\dfrac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7791-Q014": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página: razões 1/3 e 2/5; resolvida (Marta = 8, gabarito A)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Marta e Érica jogam em times de futebol diferentes e são as capitãs de seus respectivos times. No campeonato passado, o total de gols marcados pelas jogadoras dos times dessas duas capitãs, incluindo os gols marcados pelas próprias capitãs, foi igual a 81. Considerando o time de Marta, a razão entre o número de gols que ela fez e o número de gols marcados pelas demais jogadoras de seu time foi igual a \\(\\dfrac{1}{3}\\). Considerando o time de Érica, a razão entre o número de gols que ela fez e o número de gols marcados pelas demais jogadoras de seu time foi igual a \\(\\dfrac{2}{5}\\). Sabendo que Marta e Érica, juntas, marcaram um total de 22 gols no campeonato passado, o total de gols marcados por Marta foi"
+   ]
+  ]
+ },
+ "P7791-Q015": {
+  "motivo": "fração/fórmula desenhada, lida no recorte da página; resolvida (30/45 = 2/3, gabarito B)",
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{5}\\)",
+   "B": "\\(\\dfrac{2}{3}\\)",
+   "C": "\\(\\dfrac{1}{5}\\)",
+   "D": "\\(\\dfrac{1}{3}\\)",
+   "E": "\\(\\dfrac{2}{9}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7769-Q013": {
+  "motivo": "figura conferida no recorte da página: arquibancada com as medidas e 'fora de escala' impressos assim; figura inteira"
+ },
+ "P7769-Q035": {
+  "motivo": "figura conferida no recorte da página: cartaz com a fonte (www.wehatetowaste.com) impressa abaixo; figura inteira"
+ },
+ "P7780-Q021": {
+  "motivo": "figura conferida no recorte da página: foto das bandeiras e a fonte abaixo; figura inteira"
+ },
+ "P7780-Q035": {
+  "motivo": "figura conferida no recorte da página: tirinha de três quadros e a fonte (www.gocomics.com); figura inteira"
+ },
+ "P7786-Q030": {
+  "motivo": "figura conferida no recorte da página: cartaz do Plano Marshall com a legenda e a fonte; figura inteira"
+ },
+ "P7791-Q025": {
+  "motivo": "figura conferida no recorte da página: climograma completo, com a fonte abaixo; figura inteira"
+ },
+ "P7794-Q037": {
+  "motivo": "figura conferida no recorte da página: figura das duas situações com 'fora de escala' impresso assim; figura inteira"
+ },
+ "P7771-Q010": {
+  "motivo": "o texto depois da E é só o título da área seguinte (Matemática)",
+  "apos_alternativas": ""
+ },
+ "P7771-Q035": {
+  "motivo": "o texto depois da E é só o título da área seguinte (Física)",
+  "apos_alternativas": ""
+ },
+ "P7786-Q033": {
+  "motivo": "o texto depois da E é o texto-base das questões 34 e 35 (a canção), não desta",
+  "apos_alternativas": ""
+ },
+ "P7780-Q002": {
+  "motivo": "o texto depois da E é o poema das questões 03–05 (texto-base delas): sai do fim desta questão",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*Leia o poema do poeta romântico Fagundes Varela.*",
+    ""
+   ]
+  }
+ },
+ "P7771-Q030": {
+  "motivo": "o texto depois da E é o título 'Língua Inglesa' e o texto-base das questões em inglês (outras questões): sai do fim desta",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*Língua Inglesa\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P7786-Q025": {
+  "motivo": "hífen conferido no recorte: 'hemisférica' e 'sul-americano' (a quebra de linha estava no PDF)",
+  "texto_sub": [
+   [
+    "he-misférica",
+    "hemisférica"
+   ],
+   [
+    "sul- -americano",
+    "sul-americano"
+   ]
+  ]
+ },
+ "P7791-Q029": {
+  "motivo": "hífen conferido no recorte: 'recrutada' (quebra de linha)",
+  "texto_sub": [
+   [
+    "recruta-da",
+    "recrutada"
+   ]
+  ]
+ },
+ "P7769-Q040": {
+  "motivo": "o texto depois da alternativa E é a REDAÇÃO (cabeçalho, textos-motivadores e fontes dela), outra parte da prova: sai do fim da questão e das fontes coladas no enunciado",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*(?i:reda[çc][ãa]o)\\*\\*",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P7774-Q040": {
+  "motivo": "o texto depois da alternativa E é a REDAÇÃO (cabeçalho, textos-motivadores e fontes dela), outra parte da prova: sai do fim da questão e das fontes coladas no enunciado",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*(?i:reda[çc][ãa]o)\\*\\*",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P7786-Q040": {
+  "motivo": "o texto depois da alternativa E é a REDAÇÃO (cabeçalho, textos-motivadores e fontes dela), outra parte da prova: sai do fim da questão e das fontes coladas no enunciado",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*(?i:reda[çc][ãa]o)\\*\\*",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P7791-Q040": {
+  "motivo": "o texto depois da alternativa E é a REDAÇÃO (cabeçalho, textos-motivadores e fontes dela), outra parte da prova: sai do fim da questão e das fontes coladas no enunciado",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*(?i:reda[çc][ãa]o)\\*\\*",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P7794-Q040": {
+  "motivo": "o texto depois da alternativa E é a REDAÇÃO (cabeçalho, textos-motivadores e fontes dela), outra parte da prova: sai do fim da questão e das fontes coladas no enunciado",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*(?i:reda[çc][ãa]o)\\*\\*",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "_gab_oficial": {
+  "P7780-Q015": "anulada",
+  "P7780-Q016": "anulada"
+ }
+}
