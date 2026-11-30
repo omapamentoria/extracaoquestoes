@@ -1,0 +1,64 @@
+{
+ "origem": "P6427-Q010",
+ "prova": "P6427",
+ "arquivo": "DRIVE NOVO/Privadas/Fameca/2024/PROVA CG/prova objetiva",
+ "paginas": [
+  5
+ ],
+ "motivos": [
+  {
+   "tipo": "fórmula",
+   "texto": "imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição"
+  },
+  {
+   "tipo": "tabela",
+   "texto": "tabela transcrita automaticamente — conferir"
+  },
+  {
+   "tipo": "fórmula",
+   "texto": "imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição"
+  },
+  {
+   "tipo": "fórmula",
+   "texto": "imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição"
+  },
+  {
+   "tipo": "fórmula",
+   "texto": "imagem 6 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição"
+  }
+ ],
+ "recorte": "P6427-Q010.png",
+ "statement": "{{img:6}}\n\nConsidere o seguinte código escrito na linguagem de progra­ mação Julia:\n\n{{img:1}}\n\nEsse código cria uma variável x e define seu valor como 1.\n\n{{img:2}}\n\nEm seguida um *loop* executa o comando x = x + i, cinco vezes, e a cada *loop* o valor da variável i aumenta em 1. Observe o teste de mesa que mostra o valor das variáveis x e i durante a execução do *loop*.\n\n| **x** | **i** |\n|---|---|\n| 1 | 1 |\n| 2 | 1 |\n| 2 | 2 |\n| 4 | 2 |\n| 4 | 3 |\n| 7 | 3 |\n| 7 | 4 |\n| 11 | 4 |\n| 11 | 5 |\n| 16 | 5 |\n\n{{img:3}}\n\nTerminado o *loop*, o comando print(x) imprime o valor da variável x, que agora vale 16.\n\nConsidere agora o seguinte código escrito em Julia:\n\n{{img:4}}\n\n{{img:5}}\n\nNesse código, o *loop* executará os comandos x = x + i e\n\npor três vezes em sequência, sendo que na pri­ meira vez o valor de i será 2, na segunda será 3 e na tercei­ ra será 4. O valor de x impresso pelo código será",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "6."
+  },
+  {
+   "letra": "B",
+   "texto": "15."
+  },
+  {
+   "letra": "C",
+   "texto": "12."
+  },
+  {
+   "letra": "D",
+   "texto": "18."
+  },
+  {
+   "letra": "E",
+   "texto": "9."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [
+  "_banco/questoes/Fameca/2024/P6427/img/Q010_img1.png",
+  "_banco/questoes/Fameca/2024/P6427/img/Q010_img2.png",
+  "_banco/questoes/Fameca/2024/P6427/img/Q010_img3.png",
+  "_banco/questoes/Fameca/2024/P6427/img/Q010_img4.png",
+  "_banco/questoes/Fameca/2024/P6427/img/Q010_img5.png",
+  "_banco/questoes/Fameca/2024/P6427/img/Q010_img6.png"
+ ],
+ "gabarito": "E"
+}
