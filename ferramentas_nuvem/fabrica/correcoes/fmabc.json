@@ -211,12 +211,19 @@
   ]
  },
  "P6288-Q059": {
-  "motivo": "palavra dividida pelo fim da linha (hífen de quebra) unida; conferido no texto do recorte",
-  "texto_sub": [
-   [
-    "idênti\\-cas",
-    "idênticas"
-   ]
+  "motivo": "alternativas A–E eram desenho (B vazia); transcritas do recorte: P/2, P, 4P, 2P, 3P/2",
+  "alternativas": {
+   "A": "\\(\\frac{P}{2}\\)",
+   "B": "\\(P\\)",
+   "C": "\\(4P\\)",
+   "D": "\\(2P\\)",
+   "E": "\\(\\frac{3P}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
   ]
  },
  "P6288-Q069": {
@@ -549,5 +556,754 @@
    5,
    6
   ]
+ },
+ "P6297-Q080": {
+  "motivo": "Recorte: alternativa E termina em \"cm2\"; o texto \"REDAÇÃO\" colado na alternativa E é da página seguinte, não faz parte da questão.",
+  "alternativas": {
+   "E": "60\\(\\sqrt{3}\\)π cm<sup>2</sup>"
+  }
+ },
+ "P6280-Q056": {
+  "motivo": "Alternativas lidas do recorte: 3/4, 2/5, 1/3, 2/3, 1/4, todas multiplicando Δt.",
+  "alternativas": {
+   "A": "\\(\\frac{3}{4}\\)\\(\\Delta t\\)",
+   "B": "\\(\\frac{2}{5}\\)\\(\\Delta t\\)",
+   "C": "\\(\\frac{1}{3}\\)\\(\\Delta t\\)",
+   "D": "\\(\\frac{2}{3}\\)\\(\\Delta t\\)",
+   "E": "\\(\\frac{1}{4}\\)\\(\\Delta t\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6280-Q074": {
+  "motivo": "Recorte: a equação logarítmica fica entre \"logarítmica\" e \"o valor real\" (a imagem 1 estava no topo); passada para KaTeX. Alternativas: 3, 5/2, 2, 3/2, 1/3.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "logarítmica\\s+o valor real",
+    "logarítmica\n\n\\(\\log_2 4 + \\log_2 2 + \\log_2 \\sqrt{2} + \\log_2 \\sqrt[4]{2} + \\log_2 \\sqrt[8]{2} + \\ldots = \\log_x 81\\),\n\no valor real"
+   ]
+  ],
+  "alternativas": {
+   "A": "3",
+   "B": "\\(\\frac{5}{2}\\)",
+   "C": "2",
+   "D": "\\(\\frac{3}{2}\\)",
+   "E": "\\(\\frac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6280-Q077": {
+  "motivo": "Recorte: AB supera AH em 1 m; FE supera DE em 1 m (segmentos com barra, faltavam no texto). Alternativas: 10, 6√2, 5√3, 8, 8√2 (D estava vazia).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um pátio retangular ACEG, foram feitos dois jardins retangulares, ABIH e JDEF, sendo que, no primeiro, a medida de \\(\\overline{AB}\\) supera a de \\(\\overline{AH}\\) em 1 m e, no segundo, a medida de \\(\\overline{FE}\\) supera a de \\(\\overline{DE}\\) também em 1 m. Os jardins não se intersectam e algumas medidas do pátio estão indicadas na figura a seguir.\n\n{{img:4}}\n\nSabendo que a área do pátio que não foi ocupada pelos jardins é igual a 30 m<sup>2</sup>, a medida do menor percurso entre os pontos C e G, sem passar por cima dos jardins, tem comprimento, em metros, igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "10",
+   "B": "\\(6\\sqrt{2}\\)",
+   "C": "\\(5\\sqrt{3}\\)",
+   "D": "8",
+   "E": "\\(8\\sqrt{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P6280-Q078": {
+  "motivo": "Recorte: \"...razão entre a área do segmento circular AB (óleo) e a área do círculo.\" e \"Sabendo que a medida de CD é igual a √3 cm,...\" (trechos faltavam). Alternativas: (π-√3)/6π, (π-√3)/4π, (π-√3)/24π, (2π-√3)/12π, (2π-3√3)/12π. Figura movida para depois do 1º parágrafo, como no recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O mostrador do nível de fluido de freio de uma motocicleta é um círculo de centro C e raio igual a 2 cm. A fração que representa quanto desse reservatório está ocupado com fluido de freio pode ser calculada por meio da razão entre a área do segmento circular \\(\\overline{AB}\\) (óleo) e a área do círculo.\n\n{{img:1}}\n\nSabendo que a medida de \\(\\overline{CD}\\) é igual a \\(\\sqrt{3}\\) cm, a fração que representa quanto do reservatório indicado na figura está ocupado com fluido de freio é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{\\pi-\\sqrt{3}}{6\\pi}\\)",
+   "B": "\\(\\frac{\\pi-\\sqrt{3}}{4\\pi}\\)",
+   "C": "\\(\\frac{\\pi-\\sqrt{3}}{24\\pi}\\)",
+   "D": "\\(\\frac{2\\pi-\\sqrt{3}}{12\\pi}\\)",
+   "E": "\\(\\frac{2\\pi-3\\sqrt{3}}{12\\pi}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6280-Q079": {
+  "motivo": "Alternativas lidas do recorte: -5/13, -7/13, -11/20, -14/25, -6/13.",
+  "alternativas": {
+   "A": "\\(\\frac{-5}{13}\\)",
+   "B": "\\(\\frac{-7}{13}\\)",
+   "C": "\\(\\frac{-11}{20}\\)",
+   "D": "\\(\\frac{-14}{25}\\)",
+   "E": "\\(\\frac{-6}{13}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6283-Q074": {
+  "motivo": "Recorte: probabilidades 1/5 (João) e 1/4 (Tiago) estavam em imagem solta. Alternativas: 3/160, 9/160, 21/160, 27/160, 15/160.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um jogo basquete, a probabilidade de João acertar um lance livre é \\(\\frac{1}{5}\\) e a probabilidade de Tiago acertar um lance livre é \\(\\frac{1}{4}\\). Se João fará dois lances livres e Tiago fará três lances livres, a probabilidade de João acertar mais lances livres do que Tiago é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3}{160}\\)",
+   "B": "\\(\\frac{9}{160}\\)",
+   "C": "\\(\\frac{21}{160}\\)",
+   "D": "\\(\\frac{27}{160}\\)",
+   "E": "\\(\\frac{15}{160}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6286-Q059": {
+  "motivo": "Recorte: o vetor B (com seta) estava sem símbolo; alternativas são setas (A diagonal para cima/direita, B para cima, C para a direita, D para baixo, E para a esquerda), transcritas com setas Unicode (A e D estavam vazias).",
+  "statement_sub": [
+   [
+    "magnética\\s+B no ponto P",
+    "magnética \\(\\vec{B}\\) no ponto P"
+   ]
+  ],
+  "alternativas": {
+   "A": "↗",
+   "B": "↑",
+   "C": "→",
+   "D": "↓",
+   "E": "←"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P6288-Q051": {
+  "motivo": "Recorte: \"Adotando √2 = 1,4\"; a raiz estava em imagem solta no topo.",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Adotando\\s+= 1,4",
+    "Adotando \\(\\sqrt{2}\\) = 1,4"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6288-Q071": {
+  "motivo": "Recorte: PG (1, 3/4, 9/16, ...), a1 = 1, razão q = 3/4, menor do que 1/100 (frações estavam em imagens soltas fora de ordem).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A progressão geométrica \\(\\left(1, \\frac{3}{4}, \\frac{9}{16}, \\ldots\\right)\\) tem primeiro termo a<sub>1</sub> = 1 e razão \\(q = \\frac{3}{4}\\). Usando os valores log<sub>2</sub>3 = 1,6 e log<sub>2</sub>5 = 2,3, o primeiro termo dessa progressão geométrica que é menor do que \\(\\frac{1}{100}\\) é o"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6288-Q074": {
+  "motivo": "Alternativas lidas do recorte: 3/16, 1/3, 2/9, 5/12, 7/24.",
+  "alternativas": {
+   "A": "\\(\\frac{3}{16}\\)",
+   "B": "\\(\\frac{1}{3}\\)",
+   "C": "\\(\\frac{2}{9}\\)",
+   "D": "\\(\\frac{5}{12}\\)",
+   "E": "\\(\\frac{7}{24}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6288-Q075": {
+  "motivo": "Alternativas lidas do recorte: 24/5, 26/5, 22/5, 19/5, 16/5.",
+  "alternativas": {
+   "A": "\\(\\frac{24}{5}\\)",
+   "B": "\\(\\frac{26}{5}\\)",
+   "C": "\\(\\frac{22}{5}\\)",
+   "D": "\\(\\frac{19}{5}\\)",
+   "E": "\\(\\frac{16}{5}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6288-Q076": {
+  "motivo": "Alternativas lidas do recorte: -3/2, -1/2, -5/2, -7/2, -9/2.",
+  "alternativas": {
+   "A": "\\(\\frac{-3}{2}\\)",
+   "B": "\\(\\frac{-1}{2}\\)",
+   "C": "\\(\\frac{-5}{2}\\)",
+   "D": "\\(\\frac{-7}{2}\\)",
+   "E": "\\(\\frac{-9}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6290-Q054": {
+  "motivo": "Alternativas lidas do recorte: A E_mec^A > E_mec^B; B E_cin^A < E_cin^B; C E_cin^A > E_cin^B; D E_mec^A < E_mec^B; E E_pot^A < E_pot^B.",
+  "alternativas": {
+   "A": "\\(E_{mec}^{A} > E_{mec}^{B}\\)",
+   "B": "\\(E_{cin}^{A} < E_{cin}^{B}\\)",
+   "C": "\\(E_{cin}^{A} > E_{cin}^{B}\\)",
+   "D": "\\(E_{mec}^{A} < E_{mec}^{B}\\)",
+   "E": "\\(E_{pot}^{A} < E_{pot}^{B}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6290-Q057": {
+  "motivo": "Recorte: \"o valor da razão x/y é\"; a fração estava em imagem solta no topo.",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "valor da razão é",
+    "valor da razão \\(\\frac{x}{y}\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6290-Q058": {
+  "motivo": "Recorte: \"...pode ser calculada por v = √(T/µ). Considere uma corda de piano...\" (trecho em imagem no topo). Alternativas: f0/8, 4f0, 2f0, f0/4, f0/2.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A velocidade de propagação de uma onda em uma corda de densidade linear de massa µ, quando submetida a uma força de tração T, pode ser calculada por \\(v = \\sqrt{\\frac{T}{\\mu}}\\). Considere uma corda de piano de comprimento L, que, submetida a determinada força de tração, vibra no seu modo fundamental emitindo uma onda sonora de frequência f<sub>0</sub>, conforme a figura.\n\n{{img:2}}\n\nAdmita que essa corda seja envolvida por um fio metálico de modo a ter sua densidade linear de massa quadruplicada. Se ela for submetida à mesma força de tração inicial, emitirá, no seu modo fundamental de vibração, uma onda sonora de frequência"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{f_0}{8}\\)",
+   "B": "\\(4f_0\\)",
+   "C": "\\(2f_0\\)",
+   "D": "\\(\\frac{f_0}{4}\\)",
+   "E": "\\(\\frac{f_0}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6290-Q059": {
+  "motivo": "Recorte: \"adotando ... e √10 = 3,1\"; a raiz estava em imagem solta no topo.",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "ar e\\s+, a intensidade",
+    "ar e \\(\\sqrt{10} = 3{,}1\\), a intensidade"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6290-Q075": {
+  "motivo": "Alternativas lidas do recorte: g(x)=2x/3+2/3; 2x/7+9/7; x/7+9/7; x/5+9/5; 2x/5+9/5. A imagem 1 (função por partes) está correta e foi mantida.",
+  "alternativas": {
+   "A": "\\(g(x) = \\frac{2x}{3} + \\frac{2}{3}\\)",
+   "B": "\\(g(x) = \\frac{2x}{7} + \\frac{9}{7}\\)",
+   "C": "\\(g(x) = \\frac{x}{7} + \\frac{9}{7}\\)",
+   "D": "\\(g(x) = \\frac{x}{5} + \\frac{9}{5}\\)",
+   "E": "\\(g(x) = \\frac{2x}{5} + \\frac{9}{5}\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6290-Q077": {
+  "motivo": "Recorte: o vetor v (com seta) estava em imagens soltas; alternativas A-E reconstruídas do recorte (as imagens 4 e 5 eram pedaços das alternativas D e E; B estava com lixo de C/D/E).",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "considere um vetor sobre",
+    "considere um vetor \\(\\vec{v}\\) sobre"
+   ],
+   [
+    "\\{\\{img:3\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "módulo do vetor e que",
+    "módulo do vetor \\(\\vec{v}\\) e que"
+   ]
+  ],
+  "alternativas": {
+   "A": "reflexão em relação a r, translação por \\(\\vec{v}\\) e reflexão em relação a r.",
+   "B": "rotação de 50º em torno de D, reflexão em relação a r e rotação de 40º em torno de D\".",
+   "C": "translação por \\(\\overrightarrow{DD\\'}\\), reflexão em relação a D'D\" e translação por \\(\\overrightarrow{D\"D\\'\"}\\).",
+   "D": "reflexão em relação a r, translação por \\(\\overrightarrow{DD\\'}\\) e rotação de 50º em torno de D'.",
+   "E": "reflexão em relação a \\(\\overleftrightarrow{DD\\'}\\), translação por \\(\\vec{v}\\) e translação por \\(\\overrightarrow{D\"D\\'\"}\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6290-Q080": {
+  "motivo": "Recorte: nomes de função/instrução (Unidade(x), Unidade(120), Unidade(-123), x *= n, x *= 3) estavam em imagens soltas; passados para texto. O código (imagem 6) está correto e foi mantido. Alternativa E trazia \"**redação**\" colado de outra página.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma linguagem de programação natural, a função \\(\\texttt{Unidade(x)}\\) recebe como argumento um número inteiro x e retorna o algarismo das unidades desse número. Por exemplo, \\(\\texttt{Unidade(120)}\\) retorna o algarismo zero e \\(\\texttt{Unidade(-123)}\\) retorna o algarismo 3. A instrução \\(\\texttt{x *= n}\\), em que n é um número inteiro, multiplica o valor da variável x por n e armazena o resultado em x. Por exemplo, se x armazena o valor 4, após a instrução \\(\\texttt{x *= 3}\\), o valor armazenado em x passará a ser 12, pois 4 ⋅ 3 = 12.\n\nConsidere o seguinte código escrito nessa linguagem:\n\n{{img:6}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n{{fonte:3}}\n\nO valor de y impresso por esse programa será"
+   ]
+  ],
+  "alternativas": {
+   "E": "0."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6293-Q067": {
+  "motivo": "Recorte: tabela com as seis reações e setas (reagentes → produtos); a imagem 1 era só linha/seta da tabela.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as seis reações químicas:\n\nReação 1: zinco + nitrato de chumbo(II)\\( \\longrightarrow \\)nitrato de zinco + chumbo\n\nReação 2: nitrato de prata + cloreto de potássio\\( \\longrightarrow \\)cloreto de prata + nitrato de potássio\n\nReação 3: gás cloro + hidróxido de sódio\\( \\longrightarrow \\)cloreto de sódio + clorato de sódio + água\n\nReação 4: bicarbonato de amônio\\( \\longrightarrow \\)amoníaco + gás carbônico + água\n\nReação 5: sulfato de cobre(II) + hidróxido de potássio\\( \\longrightarrow \\)sulfato de potássio + hidróxido de cobre(II)\n\nReação 6: óxido de sódio + dióxido de enxofre\\( \\longrightarrow \\)sulfito de sódio\n\nAs reações químicas consideradas de dupla-troca são, apenas, as de números"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6295-Q051": {
+  "motivo": "Alternativas lidas do recorte: 1/2 π, 1/4 π, 1/9 π, 2/3 π, 2/9 π rad.",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)\\(\\pi\\) rad",
+   "B": "\\(\\frac{1}{4}\\)\\(\\pi\\) rad",
+   "C": "\\(\\frac{1}{9}\\)\\(\\pi\\) rad",
+   "D": "\\(\\frac{2}{3}\\)\\(\\pi\\) rad",
+   "E": "\\(\\frac{2}{9}\\)\\(\\pi\\) rad"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6295-Q076": {
+  "motivo": "Recorte: \"o ângulo ABC com chapéu = α\" (imagem solta no topo). Alternativas: 3/5, 5/6, 2/3, 4/5, 3/4.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "com\\s+AC = 12 cm, o ângulo\\s+= α,",
+    "com AC = 12 cm, o ângulo \\(A\\hat{B}C\\) = α,"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3}{5}\\)",
+   "B": "\\(\\frac{5}{6}\\)",
+   "C": "\\(\\frac{2}{3}\\)",
+   "D": "\\(\\frac{4}{5}\\)",
+   "E": "\\(\\frac{3}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6295-Q077": {
+  "motivo": "Recorte: segmentos com barra (CF, CG, CB, DF, EG, AB, AC, BC); sublinhado em \"de\" era lixo; alternativas: 21√3/4, 35√3/4, 21√3/2, 6√3, 4√3 cm².",
+  "statement_sub": [
+   [
+    "<u>de</u> modo",
+    "de modo"
+   ],
+   [
+    "lado AC foram",
+    "lado \\(\\overline{AC}\\) foram"
+   ],
+   [
+    "lado BC foram",
+    "lado \\(\\overline{BC}\\) foram"
+   ],
+   [
+    "segmentos DF e EG são paralelos ao lado AB,",
+    "segmentos \\(\\overline{DF}\\) e \\(\\overline{EG}\\) são paralelos ao lado \\(\\overline{AB}\\),"
+   ],
+   [
+    "\\\\\\(\\\\overline\\{CF,\\}\\\\\\)\\ \\\\\\(\\\\overline\\{CG\\}\\\\\\)\\ e\\ \\\\\\(\\\\overline\\{CB,\\}\\\\\\)\\ nesta",
+    "\\(\\overline{CF}\\), \\(\\overline{CG}\\) e \\(\\overline{CB}\\), nesta"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{21}{4}\\sqrt{3}\\) cm<sup>2</sup>",
+   "B": "\\(\\frac{35}{4}\\sqrt{3}\\) cm<sup>2</sup>",
+   "C": "\\(\\frac{21}{2}\\sqrt{3}\\) cm<sup>2</sup>",
+   "D": "\\(6\\sqrt{3}\\) cm<sup>2</sup>",
+   "E": "\\(4\\sqrt{3}\\) cm<sup>2</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6295-Q078": {
+  "motivo": "Recorte: barras em BC e AB; alternativas: y=3x/2; y=x/2-2; y=2x+1; y=-x-5; y=x-1.",
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\overline\\{BC,\\}\\\\\\)\\ a\\ equação",
+    "\\(\\overline{BC}\\), a equação"
+   ],
+   [
+    "lado AB paralelo",
+    "lado \\(\\overline{AB}\\) paralelo"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = \\frac{3x}{2}\\)",
+   "B": "\\(y = \\frac{x}{2} - 2\\)",
+   "C": "\\(y = 2x + 1\\)",
+   "D": "\\(y = -x - 5\\)",
+   "E": "\\(y = x - 1\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6295-Q079": {
+  "motivo": "Alternativas lidas do recorte: 1/8, 1/9, 1/3, 1/5, 1/4.",
+  "alternativas": {
+   "A": "\\(\\frac{1}{8}\\)",
+   "B": "\\(\\frac{1}{9}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{1}{5}\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6295-Q080": {
+  "motivo": "Recorte: \"altura H = 4/3 R e geratriz (g) medindo 10 cm\" (faltava no texto; o texto dizia \"altura medindo 10 cm\") e razão Área lateral / Área da base (imagens soltas). Alternativas: 5/4, 5/2, 10/3, 2/3, 5/3; E trazia \"**redação**\" colado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cone reto tem raio de base R, altura \\(H = \\frac{4}{3}R\\) e geratriz (g) medindo 10 cm, conforme mostra a figura, em que todas as medidas indicadas estão em cm.\n\n{{img:2}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n{{fonte:3}}\n\nSabendo que a área lateral (A<sub>L</sub>) desse cone é calculada pela expressão A<sub>L</sub> = π · g · R, o valor da razão \\(\\frac{\\text{Área lateral}}{\\text{Área da base}}\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{5}{4}\\)",
+   "B": "\\(\\frac{5}{2}\\)",
+   "C": "\\(\\frac{10}{3}\\)",
+   "D": "\\(\\frac{2}{3}\\)",
+   "E": "\\(\\frac{5}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P6286-Q052": {
+  "motivo": "Recorte: η = ΔE_cinética / (Δt · P_T).",
+  "statement_sub": [
+   [
+    "\\(cid:27\\)\\ \\(cid:28\\)\\ \\\\\\(\\\\frac\\{ΔE_\\{cinética\\}\\}\\{Δt\\\\,•\\\\,\\(cid:31\\)_\\{T\\}\\}\\\\\\)",
+    "\\[\\eta = \\frac{\\Delta E_{\\text{cinética}}}{\\Delta t \\cdot P_{T}}\\]"
+   ]
+  ]
+ },
+ "P6286-Q054": {
+  "motivo": "Recorte: alternativa E é (π/3) × 10^-3 rad/s; B e C com marcação de negrito removida.",
+  "alternativas": {
+   "B": "\\(\\frac{1}{6}\\) × 10<sup>–3</sup> rad/s",
+   "C": "2π × 10<sup>–2</sup> rad/s",
+   "E": "\\(\\frac{\\pi}{3}\\) × 10<sup>–3</sup> rad/s"
+  }
+ },
+ "P6286-Q056": {
+  "motivo": "Recorte: equação 1/f = (1 − n_material/n_meio).",
+  "statement_sub": [
+   [
+    "(?s)\\(cid:26\\)  \\n\\(cid:29\\).*?\\(cid:30\\)\\n",
+    "\\[\\frac{1}{f} = \\left(1 - \\frac{n_{material}}{n_{meio}}\\right)\\]\n"
+   ]
+  ]
+ },
+ "P6286-Q057": {
+  "motivo": "Recorte: v = √(T/µ); alternativas com raiz: (2L/3)√(µ/T), (2/3L)√(µ/T), (3/2L)√(T/µ), (3L/2)√(T/µ), (L/3)√(T/µ). Imagens soltas eram só as raízes.",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "tal\\ que\\ v\\ \\(cid:30\\)\\ \\\\\\(\\\\frac\\{T\\}\\{\\(cid:31\\)\\}\\\\\\)\\.",
+    "tal que \\(v = \\sqrt{\\frac{T}{\\mu}}\\)."
+   ],
+   [
+    "esta-\\n\\n\\{\\{img:3\\}\\}\\n\\ncionária",
+    "esta-\\n\\ncionária"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{2L}{3}\\sqrt{\\frac{\\mu}{T}}\\)",
+   "B": "\\(\\frac{2}{3L}\\sqrt{\\frac{\\mu}{T}}\\)",
+   "C": "\\(\\frac{3}{2L}\\sqrt{\\frac{T}{\\mu}}\\)",
+   "D": "\\(\\frac{3L}{2}\\sqrt{\\frac{T}{\\mu}}\\)",
+   "E": "\\(\\frac{L}{3}\\sqrt{\\frac{T}{\\mu}}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6286-Q066": {
+  "motivo": "Recorte: 1/2 H2(g) + 1/2 Cl2(g) → HCl(g), ΔH = -92 kJ/mol de HCl(g); HCl(g) → H(g) + Cl(g), ΔH = +431 kJ/mol de HCl(g); H2(g) → 2H(g), ΔH = +436 kJ/mol de H2(g).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Examine as equações termoquímicas:\n\n\\[\\frac{1}{2}\\text{H}_2(g) + \\frac{1}{2}\\text{Cl}_2(g) \\longrightarrow \\text{HCl}(g) \\qquad \\Delta H = -92\\ \\text{kJ/mol de HCl}(g)\\]\n\n\\[\\text{HCl}(g) \\longrightarrow \\text{H}(g) + \\text{Cl}(g) \\qquad \\Delta H = +431\\ \\text{kJ/mol de HCl}(g)\\]\n\n\\[\\text{H}_2(g) \\longrightarrow 2\\text{H}(g) \\qquad \\Delta H = +436\\ \\text{kJ/mol de H}_2(g)\\]\n\nA partir dessas equações termoquímicas, é possível prever que o valor da energia necessária para romper 1 mol de ligações Cl─Cl será igual a"
+   ]
+  ]
+ },
+ "P6286-Q072": {
+  "motivo": "Recorte: alternativas √6/2, √3/6, √6/3, 2√3, √6; barras em AB, BC.",
+  "statement_sub": [
+   [
+    "os lados AB e BC do triângulo",
+    "os lados \\(\\overline{AB}\\) e \\(\\overline{BC}\\) do triângulo"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{\\sqrt{6}}{2}\\)",
+   "B": "\\(\\frac{\\sqrt{3}}{6}\\)",
+   "C": "\\(\\frac{\\sqrt{6}}{3}\\)",
+   "D": "\\(2\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{6}\\)"
+  }
+ },
+ "P6286-Q073": {
+  "motivo": "Recorte: A = (x z; 1 -4), B = (2x x+y; 3 1), C = (x+z 2; y 3), det A = -8, det B = 1, det C = 8.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dadas as matrizes \\(A = \\begin{pmatrix} x & z \\\\ 1 & -4 \\end{pmatrix}\\), \\(B = \\begin{pmatrix} 2x & x+y \\\\ 3 & 1 \\end{pmatrix}\\) e \\(C = \\begin{pmatrix} x+z & 2 \\\\ y & 3 \\end{pmatrix}\\), sendo \\(\\det A = -8\\), \\(\\det B = 1\\) e \\(\\det C = 8\\).\n\nO valor de \\(x - y + z\\) é igual a"
+   ]
+  ]
+ },
+ "P6286-Q075": {
+  "motivo": "Recorte: circunferência de comprimento 4√2 π.",
+  "statement_sub": [
+   [
+    "comprimento\\ 4\\ 2\\ \\(cid:31\\),",
+    "comprimento \\(4\\sqrt{2}\\,\\pi\\),"
+   ]
+  ]
+ },
+ "P6286-Q077": {
+  "motivo": "Recorte: razão entre a área da base e a área lateral é 5√3/24.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere uma embalagem na forma de um prisma hexagonal regular com dimensões indicadas em centímetros, conforme mostra a figura.\n\n{{img:1}}\n\nSe a razão entre a área da base e a área lateral, nesta ordem, é \\(\\frac{5\\sqrt{3}}{24}\\), então a medida da altura do prisma, indicada por h na figura, é igual a"
+   ]
+  ]
+ },
+ "P6293-Q062": {
+  "motivo": "Recorte: alfa (⁴₊₂α) e beta (⁰₋₁β) entre parênteses grandes; série com setas entre os núcleos (setas ausentes no texto).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma série de desintegração radioativa natural é um conjunto de elementos químicos com núcleos estáveis que segue uma sequência ordenada de desintegrações espontâneas, as quais emitem partículas alfa \\(\\left({}^{\\ 4}_{+2}\\alpha\\right)\\) e beta \\(\\left({}^{\\ 0}_{-1}\\beta\\right)\\) até que se origine um núcleo estável de chumbo.\n\nConsidere a seguinte série de desintegração radioativa natural:\n\n\\[{}^{238}_{92}\\text{U} \\longrightarrow {}^{234}_{90}\\text{Th} \\longrightarrow {}^{234}_{91}\\text{Pa} \\longrightarrow {}^{234}_{92}\\text{U} \\longrightarrow {}^{230}_{90}\\text{Th} \\longrightarrow\\]\n\n\\[{}^{226}_{88}\\text{Ra} \\longrightarrow {}^{222}_{86}\\text{Rn} \\longrightarrow {}^{218}_{84}\\text{Po} \\longrightarrow {}^{214}_{82}\\text{Pb}\\]\n\nOs números de partículas alfa e beta emitidas nessa série de desintegração natural correspondem a:"
+   ]
+  ]
+ },
+ "P6293-Q065": {
+  "motivo": "Recorte: alternativas A 1/(P_N2·P_H2O); B (P_N2·P_Cr2O3)/(P_H2O)^4; C P_N2·P_H2O; D (P_H2O)^4/P_N2; E [Cr2O3]·P_N2·(P_H2O)^4/[(NH4)2Cr2O7]. Cópia fiel do recorte (gabarito não alterado).",
+  "alternativas": {
+   "A": "\\(\\frac{1}{P_{N_2} \\cdot P_{H_2O}}\\)",
+   "B": "\\(\\frac{P_{N_2} \\cdot P_{Cr_2O_3}}{(P_{H_2O})^{4}}\\)",
+   "C": "\\(P_{N_2} \\cdot P_{H_2O}\\)",
+   "D": "\\(\\frac{(P_{H_2O})^{4}}{P_{N_2}}\\)",
+   "E": "\\(\\frac{[\\text{Cr}_2\\text{O}_3] \\cdot P_{N_2} \\cdot (P_{H_2O})^{4}}{[(\\text{NH}_4)_2\\text{Cr}_2\\text{O}_7]}\\)"
+  }
+ },
+ "P6293-Q066": {
+  "motivo": "Recorte e página do PDF: a equação é impressa SEM seta de reação (só o espaço entre H⁺ e Cr³⁺); mantida como no original, sem acrescentar seta (cópia fiel).",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\[\\text{Cr}_2\\text{O}_7^{2-} + \\text{H}_2\\text{O}_2 + \\text{H}^{+} \\qquad\\qquad \\text{Cr}^{3+} + \\text{H}_2\\text{O} + \\text{O}_2\\]"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6293-Q074": {
+  "motivo": "Recorte: distância AC = √18; alternativas y=x/6+2, y=x/3+1, y=2x-9, y=x/2, y=x-3.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere, em um plano cartesiano, o triângulo ABC, com A(1, 4), B(6, 3) e C(k + 3, k), em que k é um número real, de modo que a distância entre os vértices A e C seja \\(\\sqrt{18}\\).\n\n{{img:1}}\n\nA equação da reta que passa pelos pontos B e C é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = \\frac{x}{6} + 2\\)",
+   "B": "\\(y = \\frac{x}{3} + 1\\)",
+   "C": "\\(y = 2x - 9\\)",
+   "D": "\\(y = \\frac{x}{2}\\)",
+   "E": "\\(y = x - 3\\)"
+  }
+ },
+ "P6293-Q079": {
+  "motivo": "Recorte: AD = 40 cm; ângulo BAF = α; EF sobre CD e BC; sen α = √10/10.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o retângulo ABCD, com AB = 30 cm e AD = 40 cm, o ângulo \\(B\\hat{A}F = \\alpha\\), e os pontos E e F sobre os lados \\(\\overline{CD}\\) e \\(\\overline{BC}\\), respectivamente, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que sen α = \\(\\frac{\\sqrt{10}}{10}\\), a área do triângulo AEF, destacado na figura, é"
+   ]
+  ]
+ },
+ "P6295-Q058": {
+  "motivo": "Recorte: subíndices MOTOR, APROX e AFAST conferem com o texto; apenas a palavra \"Denomi-nando\" tinha hífen indevido.",
+  "statement_sub": [
+   [
+    "Denomi-nando",
+    "Denominando"
+   ]
+  ]
+ },
+ "P6295-Q031": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6295-Q033": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6295-Q060": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6295-Q067": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6297-Q028": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6297-Q037": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6297-Q054": {
+  "motivo": "conferido com o recorte da página: texto/figura certo, nada a corrigir"
+ },
+ "P6280-Q066": {
+  "motivo": "recorte: a figura depois da alternativa E (reações do ácido láctico) pertence ao texto das questões 67 e 68; transcrita no texto-base P6280-T10; a Q66 termina em (E) 25 g."
  }
 }
