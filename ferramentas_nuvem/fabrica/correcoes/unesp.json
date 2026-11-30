@@ -24,7 +24,8 @@
     "(?<![\\w-])esperte-zas(?![\\w-])",
     "espertezas"
    ]
-  ]
+  ],
+  "junta_paragrafos": true
  },
  "P9771-Q051": {
   "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF: hífen no fim da linha e palavra juntada não existe com hífen); palavra juntada",
@@ -719,7 +720,8 @@
   "motivo": "hífens conferidos no PDF (cada hífen do texto está no meio da linha ou é de pronome/composto, como -se, -o, -lo, vermelho-escura); nenhuma palavra partida pela quebra de linha"
  },
  "P9737-Q003": {
-  "motivo": "hífens conferidos no PDF (cada hífen do texto está no meio da linha ou é de pronome/composto, como -se, -o, -lo, vermelho-escura); nenhuma palavra partida pela quebra de linha"
+  "motivo": "hífens conferidos no PDF (cada hífen do texto está no meio da linha ou é de pronome/composto, como -se, -o, -lo, vermelho-escura); nenhuma palavra partida pela quebra de linha",
+  "junta_paragrafos": true
  },
  "P9744-Q011": {
   "motivo": "hífens conferidos no PDF (cada hífen do texto está no meio da linha ou é de pronome/composto, como -se, -o, -lo, vermelho-escura); nenhuma palavra partida pela quebra de linha"
@@ -1445,7 +1447,17 @@
     "hipoxantina"
    ]
   ],
-  "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF); palavra juntada"
+  "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF); palavra juntada; as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "semelhante à da\\n\\n, ocorre",
+    "semelhante à da __________, ocorre"
+   ],
+   [
+    "passa a ser  \\nem vez",
+    "passa a ser __________ em vez"
+   ]
+  ]
  },
  "P9762-Q020": {
   "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E, e o enunciado refeito lendo o recorte",
@@ -2328,7 +2340,22 @@
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
  },
  "P9762-Q071": {
-  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
+  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro; as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "junta_paragrafos": true,
+  "statement_sub": [
+   [
+    "denominada  \\n, sendo que a clorofila\\n\\né a principal",
+    "denominada __________, sendo que a clorofila __________ é a principal"
+   ],
+   [
+    "número de carga\\n\\n\\. A diferença",
+    "número de carga __________. A diferença"
+   ],
+   [
+    "função orgânica\\n\\n, em vez",
+    "função orgânica __________, em vez"
+   ]
+  ]
  },
  "P9762-Q083": {
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
@@ -2385,7 +2412,18 @@
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
  },
  "P9788-Q068": {
-  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
+  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro; as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "junta_paragrafos": true,
+  "statement_sub": [
+   [
+    "A hidrólise enzimática da gordura\\n\\nproduz maior porcentagem de ácidos graxos\\n\\n, que contribuem",
+    "A hidrólise enzimática da gordura __________ produz maior porcentagem de ácidos graxos __________, que contribuem"
+   ],
+   [
+    "do tipo\\n\\n\\. Essas",
+    "do tipo __________. Essas"
+   ]
+  ]
  },
  "P9788-Q070": {
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
@@ -2415,7 +2453,21 @@
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
  },
  "P9803-Q072": {
-  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
+  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro; as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "fórmula molecular\\n\\n, é um",
+    "fórmula molecular __________, é um"
+   ],
+   [
+    "glândulas\\n\\n\\. Na estrutura",
+    "glândulas __________. Na estrutura"
+   ],
+   [
+    "denominada  \\n\\.",
+    "denominada __________."
+   ]
+  ]
  },
  "P9822-Q030": {
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
@@ -2433,13 +2485,15 @@
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
  },
  "P9829-Q051": {
-  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
+  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro",
+  "junta_paragrafos": true
  },
  "P9829-Q058": {
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
  },
  "P9829-Q069": {
-  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
+  "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro",
+  "junta_paragrafos": true
  },
  "P9829-Q071": {
   "motivo": "conferido no recorte da página e na imagem recortada: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro"
@@ -3243,7 +3297,8 @@
     "10<sup>–8</sup>"
    ]
   ],
-  "motivo": "as ligações de hidrogênio do enunciado (O ··· H – N e N – H ··· N) tinham os pontos desenhados e a figura 1 vinha antes do texto: refeitos/recolocados lendo o recorte; expoentes negativos arrumados"
+  "motivo": "as ligações de hidrogênio do enunciado (O ··· H – N e N – H ··· N) tinham os pontos desenhados e a figura 1 vinha antes do texto: refeitos/recolocados lendo o recorte; expoentes negativos arrumados",
+  "junta_paragrafos": true
  },
  "P9788-Q078": {
   "remove_imagens": [
@@ -3766,5 +3821,354 @@
    ]
   ],
   "motivo": "o ℓ da água, a seta da reação e as três lacunas (linhas em branco) não saíam do PDF; crédito da foto ligado à fonte: refeitos lendo o recorte"
+ },
+ "P9820-Q070": {
+  "statement_sub": [
+   [
+    "(?s)Concentração aproximada, em mg Elemento.*?37,40",
+    "| Elemento | Concentração aproximada, em mg de cátion por litro de água mineral de São Lourenço (MG) |\n|---|---|\n| Bário | 0,49 |\n| Estrôncio | 0,06 |\n| Lítio | 0,02 |\n| Magnésio | 17,11 |\n| Potássio | 42,81 |\n| Sódio | 40,79 |\n| Cálcio | 37,40 |"
+   ]
+  ],
+  "motivo": "tabela refeita como tabela de texto (as linhas vinham soltas)"
+ },
+ "P9820-Q083": {
+  "statement_sub": [
+   [
+    "(?s)IMC = m ÷ h<sup>2</sup>  \\nClassificação do.*?obesidade grau III",
+    "| IMC = m ÷ h<sup>2</sup> (kg/m<sup>2</sup>) | Classificação do estado nutricional do indivíduo |\n|---|---|\n| < 18,5 | abaixo do peso |\n| 18,5 a 24,9 | peso normal |\n| 25,0 a 29,9 | sobrepeso |\n| 30,0 a 34,9 | obesidade grau I |\n| 35,0 a 39,9 | obesidade grau II |\n| ≥ 40,0 | obesidade grau III |"
+   ]
+  ],
+  "motivo": "tabela do IMC refeita como tabela de texto (as linhas vinham soltas)"
+ },
+ "P9820-Q060": {
+  "statement_sub": [
+   [
+    "Mesmo quando tudo pede um pouco mais de\\n\\nCalma\\n\\nMesmo quando o corpo pede um pouco mais\\n\\nde alma  \\nEu sei,",
+    "Mesmo quando tudo pede um pouco mais de  \nCalma\n\nMesmo quando o corpo pede um pouco mais  \nde alma  \nEu sei,"
+   ]
+  ],
+  "motivo": "versos da canção com quebras de linha erradas: refeitos",
+  "junta_paragrafos": true
+ },
+ "P9822-Q036": {
+  "statement_sub": [
+   [
+    "ouviu alguém\\n\\nacusar-me",
+    "ouviu alguém acusar-me"
+   ]
+  ],
+  "motivo": "linha partida no meio da frase: juntada",
+  "junta_paragrafos": true
+ },
+ "P9829-Q027": {
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{thus\\}\\{with\\}\\\\\\)",
+    "<u>thus</u>"
+   ],
+   [
+    "can be replaced,\\n\\nno change in meaning",
+    "can be replaced, with no change in meaning"
+   ]
+  ],
+  "motivo": "palavra sublinhada (thus) tinha virado fórmula e \"with\" saiu do lugar: refeito lendo a página",
+  "junta_paragrafos": true
+ },
+ "P9737-Q001": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q002": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q004": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q005": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q006": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q007": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q008": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q009": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q010": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q011": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9737-Q083": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "(?s)Se A for um polo.*?sentido\\n\\n\\.",
+    "Se A for um polo __________, B um polo __________ e X um polo __________, dado um impulso inicial na espira, ela mantém-se girando no sentido __________."
+   ]
+  ]
+ },
+ "P9737-Q088": {
+  "junta_paragrafos": true,
+  "motivo": "a equação (fração com raiz) estava como imagem solta e o enunciado partido: refeita em KaTeX lendo o recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nNo universo dos números reais, a equação\\n\\né satisfeita por apenas",
+    "No universo dos números reais, a equação \\(\\dfrac{(x^{2}-13x+40)(x^{2}-13x+42)}{\\sqrt{x^{2}-12x+35}} = 0\\) é satisfeita por apenas"
+   ]
+  ]
+ },
+ "P9744-Q043": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "Os países\\n\\nnão têm",
+    "Os países __________ não têm"
+   ],
+   [
+    "sobre a\\n\\n, em função",
+    "sobre a __________, em função"
+   ]
+  ]
+ },
+ "P9744-Q050": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "distribuição das  \\ncomo resultado",
+    "distribuição das __________ como resultado"
+   ],
+   [
+    "como consequência\\n\\nna região",
+    "como consequência __________ na região"
+   ]
+  ]
+ },
+ "P9788-Q020": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9788-Q075": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "ocorre  \\ndo grupo\\n\\nde um composto opticamente\\n\\n, formando um composto opticamente  \\n\\.",
+    "ocorre __________ do grupo __________ de um composto opticamente __________, formando um composto opticamente __________."
+   ]
+  ]
+ },
+ "P9800-Q063": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "representa a\\n\\n, principal",
+    "representa a __________, principal"
+   ],
+   [
+    "ação de\\n\\npresentes na água",
+    "ação de __________ presentes na água"
+   ],
+   [
+    "como a  \\n\\.",
+    "como a __________."
+   ]
+  ]
+ },
+ "P9803-Q001": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q002": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q003": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q004": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q005": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q006": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q007": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q056": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9803-Q065": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "devem\\n\\nos músculos",
+    "devem __________ os músculos"
+   ],
+   [
+    "pH sanguíneo\\n\\ne, ao retornarem à superfície, o\\n\\npromove",
+    "pH sanguíneo __________ e, ao retornarem à superfície, o __________ promove"
+   ]
+  ]
+ },
+ "P9809-Q039": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9822-Q047": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9822-Q060": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9822-Q075": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "oxigenada\\n\\n\\. A digestão",
+    "oxigenada __________. A digestão"
+   ],
+   [
+    "que produz\\n\\ne glicerol",
+    "que produz __________ e glicerol"
+   ],
+   [
+    "no suco\\n\\n, conhecidas como\\n\\n\\. Para",
+    "no suco __________, conhecidas como __________. Para"
+   ]
+  ]
+ },
+ "P9822-Q082": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua); as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas",
+  "statement_sub": [
+   [
+    "vai\\n\\ne, para que",
+    "vai __________ e, para que"
+   ],
+   [
+    "deve ser\\n\\ncoeficiente de dilatação",
+    "deve ser __________ coeficiente de dilatação"
+   ]
+  ]
+ },
+ "P9820-Q005": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9820-Q014": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9820-Q015": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9820-Q016": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9820-Q017": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9820-Q018": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9820-Q019": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9829-Q040": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9829-Q046": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9829-Q087": {
+  "junta_paragrafos": true,
+  "motivo": "linhas partidas no meio da frase juntadas (o PDF quebra a linha, o texto continua)"
+ },
+ "P9822-Q062": {
+  "statement_sub": [
+   [
+    "que possui\\n\\n, apresenta as funções orgânicas e  \\nem sua",
+    "que possui __________, apresenta as funções orgânicas __________ e __________ em sua"
+   ]
+  ],
+  "motivo": "as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas"
+ },
+ "P9820-Q061": {
+  "statement_sub": [
+   [
+    "denominado  \\n, e uma causa",
+    "denominado __________, e uma causa"
+   ],
+   [
+    "florestas é  \\n\\.",
+    "florestas é __________."
+   ]
+  ],
+  "motivo": "as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas"
+ },
+ "P9829-Q061": {
+  "statement_sub": [
+   [
+    "sulfúrico \\(\\n\\n\\) e nítrico \\(\\n\\n\\)",
+    "sulfúrico (__________) e nítrico (__________)"
+   ],
+   [
+    "destroem a\\n\\n, camada",
+    "destroem a __________, camada"
+   ]
+  ],
+  "motivo": "as lacunas (linhas em branco) não saíam do PDF: recolocadas nos lugares certos pela leitura do enunciado, com a mesma quantidade de itens das alternativas"
+ },
+ "P9762-Q003": {
+  "texto_sub": [
+   [
+    "se a 1 , se a 2 \\.",
+    "se a __1__, se a __2__."
+   ]
+  ],
+  "motivo": "lacunas numeradas (1 e 2) do texto marcadas com sublinhado"
  }
 }

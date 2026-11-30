@@ -20,6 +20,15 @@ def aplica(r,corr):
         for campo in ("statement","apos_alternativas"):
             r[campo],k=re.subn(a,lambda m,b=b:b,r.get(campo,"") or ""); n+=k
         for x in r["alternativas"]: x["texto"],k=re.subn(a,lambda m,b=b:b,x["texto"]); n+=k
+    if c.get("junta_paragrafos"):   # linha partida no meio da frase (o extrator pôs "\n\n" no lugar do espaço): junta quando o parágrafo de cima é longo e não termina frase
+        def _j(t):
+            ps=(t or "").split("\n\n"); out=[]
+            for p_ in ps:
+                if out and len(out[-1].split("\n")[-1])>=60 and not re.search(r"[.:;!?”\")»…\]>}]$",out[-1].rstrip()) and re.match(r"[a-zà-ú]",p_) and not out[-1].rstrip().endswith("  "):
+                    out[-1]=out[-1].rstrip()+" "+p_
+                else: out.append(p_)
+            return "\n\n".join(out)
+        r["statement"]=_j(r["statement"]); r["apos_alternativas"]=_j(r.get("apos_alternativas",""))
     if "alternativas_lista" in c:   # lista inteira (quando o extrator criou alternativas a mais, ex.: itens a), b), c) do texto)
         r["alternativas"]=[{"letra":L,"texto":t} for L,t in c["alternativas_lista"]]
     for L,t in c.get("alternativas",{}).items():
