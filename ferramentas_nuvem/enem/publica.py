@@ -69,11 +69,11 @@ for ij in INTS:
     if fora_: print(d["pid"],"fora da prova completa (ver motivo em _fora):",[r["origem_texto"] for r in fora_]); rel["fora da prova completa (incertas)"]+=len(fora_)
     # fabrica v2 (roda_lote.py): questoes pendentes (com alerta do extrator) nao sao publicadas; a prova so ganha os campos
     # prova_completa* quando nao ha nenhuma pendente ("prova_completa": false no int_*.json)
-    PEND=set(d.get("pendentes",[])); COMPLETA=d.get("prova_completa",True)
+    PEND=set(d.get("pendentes",[])); COMPLETA=d.get("prova_completa",True) and c["vestibular"]=="ENEM"   # fora do ENEM nao ha cor de caderno: sem prova_completa* ate o Matheus definir o padrao
     if PEND: rel["pendentes (não publicadas)"]+=len(PEND)
     d["novas"]=[r for r in d["novas"] if r["origem_texto"] not in set(FORA)|PEND]; d["casadas"]=[x for x in d["casadas"] if x["origem_texto"] not in set(FORA)|PEND]
     # ENEM 2009+: areas de 45 questoes (ou 50 no dia com idioma); ENEM 1998-2008: prova unica de 63, sem area no caderno
-    if int(c["ano"])>=2009: assert all(v in (45,50) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)
+    if c["vestibular"]=="ENEM" and int(c["ano"])>=2009: assert all(v in (45,50) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)
     def esp(q):
         k=0
         for campo in ("statement","apos_alternativas"):
@@ -82,7 +82,7 @@ for ij in INTS:
         for a in q["alternativas"]: a["texto"],n=ESP.corrige(a["texto"]); k+=n
         return k
     # padrao da plataforma: "EXAME ANO edicao - dia N - caderno cor" (cor em minusculo, masculino); prova de dia unico = dia 1
-    COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_)
+    COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_,edicao=c.get("edicao") or "regular"); EXAME=c["vestibular"].upper()
     nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
     def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"prova_completa":nome,
@@ -100,7 +100,7 @@ for ij in INTS:
         assert not any("PENDENTE" in a for a in r["alertas"]), r["origem_texto"]
         assert "(cid:" not in json.dumps(r,ensure_ascii=False), r["origem_texto"]
         assert not re.search(r"[\ue000-\uf8ff]",json.dumps({k:r[k] for k in ("statement","alternativas","apos_alternativas")},ensure_ascii=False)), ("símbolo sem tradução",r["origem_texto"])
-    def fixos(r): return {"vestibular":"ENEM","exam":"ENEM","ano":str(c["ano"]),"edicao":c["edicao"],"dia":str(c["dia"]),"formato":"objetiva",
+    def fixos(r): return {"vestibular":EXAME,"exam":EXAME,"ano":str(c["ano"]),"edicao":c["edicao"],"dia":str(c["dia"] or ""),"formato":"objetiva",
                           "tipo_prova":"oficial","idioma":r["idioma"],"area_prova":r["area_prova"]}
     for x in d["casadas"]:
         f,q=idx[x["id_banco"]]; r=x["registro"]
@@ -144,10 +144,10 @@ for ij in INTS:
         else: nid=prox; prox+=1
         novos_ids.append(nid)
         imgs=[webp(s,f"{nid}_{k}.webp") for k,s in enumerate(r["imagens_src"],1)]
-        q={"id":nid,"exam":"ENEM","prova":c["arquivo"],"ano":str(c["ano"]),"number":num(r),"subject":"","tema_n1":"","tema_n2":"","tema_n3":"","tema_n4":"",
+        q={"id":nid,"exam":EXAME,"prova":c["arquivo"],"ano":str(c["ano"]),"number":num(r),"subject":"","tema_n1":"","tema_n2":"","tema_n3":"","tema_n4":"",
            "statement":r["statement"],"fontes":r["fontes"],"alternativas":r["alternativas"],"apos_alternativas":r["apos_alternativas"],
-           "gabarito":r["gabarito"],"tem_imagem":"sim" if imgs else "nao","imagens":imgs,"url":"","vestibular":"ENEM","edicao":c["edicao"],
-           "dia":str(c["dia"]),"formato":"objetiva","tipo_prova":"oficial","instituicao":"","simulado_n":"","area_prova":r["area_prova"],
+           "gabarito":r["gabarito"],"tem_imagem":"sim" if imgs else "nao","imagens":imgs,"url":"","vestibular":EXAME,"edicao":c["edicao"],
+           "dia":str(c["dia"] or ""),"formato":"objetiva","tipo_prova":"oficial","instituicao":"","simulado_n":"","area_prova":r["area_prova"],
            "idioma":r["idioma"],"origem_texto":r["origem_texto"],**json.loads(json.dumps(VAZIO)),"nota_revisao":None,
            "area_codigo":area_cod(r["area_prova"]),"materia_codigo":"","assunto_codigo":"","subassunto_codigo":""}
         q.update(campos(r)); rel["novas"]+=1
