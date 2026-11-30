@@ -1,6 +1,6 @@
 # Fábrica v2 — lote facisb
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:24 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:26 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -34,11 +34,11 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/facisb/`.
 - baixa: 0.1 s
 - extrai: 0.0 s
 - gabarito: 1.8 s
-- casa: 5.8 s
+- casa: 6.1 s
 - separa: 0.1 s
-- classifica: 36.2 s
-- publica: 20.4 s
-- verifica: 3.9 s
+- classifica: 39.0 s
+- publica: 19.2 s
+- verifica: 4.0 s
 
 ## Verificação
 
