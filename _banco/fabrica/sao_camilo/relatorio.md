@@ -1,6 +1,6 @@
 # Fábrica v2 — lote sao_camilo
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:39 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:44 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -28,18 +28,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/sao_camil
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 640; confiança baixa (para confirmar): 10
+- classificadas: 640; confiança baixa (para confirmar): 6
 
 ## Tempo de cada etapa
 
 - baixa: 0.1 s
 - extrai: 0.0 s
 - gabarito: 1.4 s
-- casa: 7.9 s
+- casa: 8.2 s
 - separa: 0.1 s
-- classifica: 23.0 s
-- publica: 12.8 s
-- verifica: 2.9 s
+- classifica: 26.3 s
+- publica: 13.2 s
+- verifica: 3.4 s
 
 ## Verificação
 

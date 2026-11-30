@@ -275,11 +275,19 @@
  },
  "P7108-Q031": {
   "_script": "01_textos_base",
-  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado",
+  "motivo": "texto-base (cabeçalho, texto e fonte) lido na coluna do PDF e posto no começo do enunciado; lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
     "Leia o texto para responder às questões de números **31** e **32**.\n\nUm frasco de 150 mL de um medicamento para tratamento de azia contém suspensão oral de hidróxido de alumínio Al(OH)<sub>3</sub>. Cada 10 mL dessa suspensão contêm 0,624 g de Al(OH)<sub>3</sub>. O hidróxido de alumínio apresenta uma ação antiácida reagindo com o ácido clorídrico do estômago, resultando em cloreto de alumínio e água.\n\n{{fonte:1}}\n\nUm frasco fechado desse medicamento contém\n\nmol de hidróxido de alumínio. O hidróxido de alumínio é uma substância  \nem água destilada.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do texto."
+   ],
+   [
+    "contém\\s+mol",
+    "contém ______________ mol"
+   ],
+   [
+    "substância\\s+em água",
+    "substância ______________ em água"
    ]
   ],
   "fontes": [
@@ -1073,43 +1081,67 @@
  },
  "P7108-Q060": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "1, 2, 3 e 4."
+  }
  },
  "P7139-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "29."
+  }
  },
  "P7144-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "18 cm."
+  }
  },
  "P7146-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "Y < 43 < X"
+  }
  },
  "P7154-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "3 960."
+  }
  },
  "P7156-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "73,8 cm."
+  }
  },
  "P7160-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "10 cm."
+  }
  },
  "P7165-Q040": {
   "_script": "01_textos_base",
-  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado",
-  "apos_alternativas": ""
+  "motivo": "o que veio depois da alternativa E é a proposta de redação (fora do banco: só objetivas) e foi retirado; título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado",
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "20 cm."
+  }
  },
  "P7108-Q038": {
   "_script2": true,
@@ -1247,7 +1279,21 @@
     "intoxicadas"
    ]
   ],
-  "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: intoxicadas)"
+  "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: intoxicadas); lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página",
+  "statement_sub": [
+   [
+    "espécies de\\s+que liberam",
+    "espécies de ______________ que liberam"
+   ],
+   [
+    "dentre eles,\\s+no ambiente",
+    "dentre eles, ______________ no ambiente"
+   ],
+   [
+    "denominada\\s*\\.",
+    "denominada ______________."
+   ]
+  ]
  },
  "P7154-Q022": {
   "_script2": true,
@@ -1300,7 +1346,13 @@
   "motivo": "hífens de quebra de linha conferidos no texto cru do PDF (palavras sem hífen: antibotrópico)"
  },
  "P7144-Q029": {
-  "motivo": "conferido no recorte da página: figura inteira (pilha de Edison); o \"X\" é a célula da tabela de potenciais"
+  "motivo": "conferido no recorte da página: figura inteira (pilha de Edison); o \"X\" é a célula da tabela de potenciais; lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página",
+  "statement_sub": [
+   [
+    "eletrodo de\\s+e o potencial-padrão de redução da semirreação II é\\s*\\.",
+    "eletrodo de ______________ e o potencial-padrão de redução da semirreação II é ______________."
+   ]
+  ]
  },
  "P7151-Q023": {
   "motivo": "conferido no recorte da página: a tabela é uma imagem inteira e legível"
@@ -1959,5 +2011,138 @@
     "2CO (*g*) + O<sub>2</sub> (*g*)"
    ]
   ]
+ },
+ "P7125-Q028": {
+  "statement_sub": [
+   [
+    "no conflito\\s*\\.",
+    "no conflito ______________."
+   ],
+   [
+    "século XIX,\\s*, quando\\s*\\.",
+    "século XIX, ______________, quando ______________."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7139-Q030": {
+  "statement_sub": [
+   [
+    "função orgânica\\s*, e a reação que ocorre com o cobre é de\\s*\\.",
+    "função orgânica ______________, e a reação que ocorre com o cobre é de ______________."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7139-Q038": {
+  "statement_sub": [
+   [
+    "mais de\\s+empresas por mês",
+    "mais de ______________ empresas por mês"
+   ],
+   [
+    "com apenas\\s+empresas",
+    "com apenas ______________ empresas"
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7144-Q001": {
+  "statement_sub": [
+   [
+    "do termo\\s+e recorre à\\s*\\.",
+    "do termo ______________ e recorre à ______________."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7144-Q033": {
+  "statement_sub": [
+   [
+    "cada ciclo é\\s+e que",
+    "cada ciclo é ______________ e que"
+   ],
+   [
+    "transformações\\s*\\.",
+    "transformações ______________."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7146-Q029": {
+  "statement_sub": [
+   [
+    "exemplo o\\s*, e visa a",
+    "exemplo o ______________, e visa a"
+   ],
+   [
+    "temperatura\\s+de 419,5",
+    "temperatura ______________ de 419,5"
+   ],
+   [
+    "banho de imersão é\\s*\\.",
+    "banho de imersão é ______________."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7154-Q023": {
+  "statement_sub": [
+   [
+    "filo dos\\s+e são\\s*\\. Sua",
+    "filo dos ______________ e são ______________. Sua"
+   ],
+   [
+    "no\\s+humano\\.",
+    "no ______________ humano."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7156-Q026": {
+  "statement_sub": [
+   [
+    "orgânicas identificadas é a\\s*\\. Dentre",
+    "orgânicas identificadas é a ______________. Dentre"
+   ],
+   [
+    "são as de\\s*\\.",
+    "são as de ______________."
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7165-Q025": {
+  "statement_sub": [
+   [
+    "movimento de\\s+do músculo diafragma entre\\s+e\\s+segundos",
+    "movimento de ______________ do músculo diafragma entre ______________ e ______________ segundos"
+   ]
+  ],
+  "motivo": "lacunas (traços em branco) que o extrator perdeu, restauradas lendo o recorte da página"
+ },
+ "P7111-Q056": {
+  "alternativas": {
+   "E": "{{img:6}}"
+  },
+  "motivo": "alternativa E é o gráfico (img 6); \"RASCUNHO\" era o título da página, retirado"
+ },
+ "P7111-Q048": {
+  "alternativas": {
+   "E": "820."
+  },
+  "motivo": "título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado"
+ },
+ "P7111-Q050": {
+  "alternativas": {
+   "E": "12,0."
+  },
+  "motivo": "título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado"
+ },
+ "P7151-Q040": {
+  "alternativas": {
+   "E": "15,8 anos."
+  },
+  "motivo": "título da próxima seção da prova (redação/rascunho) que veio grudado na alternativa E retirado"
  }
 }
