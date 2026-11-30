@@ -87,6 +87,18 @@
   "P9857-Q015": [
    121550,
    "mesma questão; o texto-base (que o extrator tinha deixado em outra questão) foi posto no começo do enunciado"
+  ],
+  "P9837-Q031": [
+   121439,
+   "mesma questão; o quadrinho-base (que o extrator tinha deixado na questão 30) foi posto no começo do enunciado"
+  ],
+  "P9837-Q032": [
+   121440,
+   "mesma questão; o quadrinho-base (que o extrator tinha deixado na questão 30) foi posto no começo do enunciado"
+  ],
+  "P9837-Q033": [
+   121441,
+   "mesma questão; o quadrinho-base (que o extrator tinha deixado na questão 30) foi posto no começo do enunciado"
   ]
  },
  "P9832-Q045": {
@@ -1208,5 +1220,175 @@
  "P9876-Q009": {
   "_script": "01_textos_base",
   "motivo": "hífens conferidos no texto do PDF: todos são da palavra (ênclise/composto)"
+ },
+ "P9832-Q030": {
+  "_script": "02_figuras",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as misturou; cada uma recortada da página, na ordem A–E, com a legenda lida no recorte; enunciado reunido num parágrafo só e rótulo \"(C)\" solto retirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nesta obra, o observador é atraído por uma ideia poética: a de um objeto que assume a substância do material em que se sente à vontade.\n\n{{fonte:1}}\n\nTal comentário aplica-se à seguinte obra do pintor belga René Magritte (1898-1967):"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}\n\n(*A cascata*, 1961.)"
+   ],
+   [
+    "B",
+    "{{imgx:2}}\n\n(*A explicação*, 1954.)"
+   ],
+   [
+    "C",
+    "{{imgx:3}}\n\n(*O sedutor*, 1953.)"
+   ],
+   [
+    "D",
+    "{{imgx:4}}\n\n(*As férias de Hegel*, 1958.)"
+   ],
+   [
+    "E",
+    "{{imgx:5}}\n\n(*Decalcomania*, 1966.)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9832_Q030_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9832_Q030_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9832_Q030_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9832_Q030_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9832_Q030_E.png"
+  ]
+ },
+ "P9837-Q030": {
+  "_script": "02_figuras",
+  "motivo": "alternativas são figuras (A–B na coluna da esquerda, C–E na da direita): o extrator juntou o resto com o quadrinho da questão seguinte; cada figura recortada da página, na ordem A–E, com a legenda lida no recorte (a E não tem legenda impressa); enunciado reunido num parágrafo só e rótulo \"(C)\" solto retirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Tal vanguarda rompeu radicalmente com a ideia de arte como imitação da natureza, prevalecente na pintura europeia desde a Renascença. Seus principais adeptos abandonaram as noções tradicionais de perspectiva, tentando representar solidez e volume numa superfície bidimensional, sem converter pela ilusão a tela plana num espaço pictórico tridimensional. Múltiplos aspectos do objeto eram figurados simultaneamente; as formas visíveis eram analisadas e transformadas em planos geométricos, que eram recompostos segundo vários pontos de vista simultâneos. Tal vanguarda era e dizia ser realista, mas tratava-se de um realismo conceitual, e não óptico.\n\n{{fonte:1}}\n\nUma pintura representativa da vanguarda à qual o texto se refere está reproduzida em:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}\n\n(René Magritte. *Império das luzes*, 1954.)"
+   ],
+   [
+    "B",
+    "{{imgx:2}}\n\n(Pablo Picasso. *As senhoritas de Avignon*, 1907.)"
+   ],
+   [
+    "C",
+    "{{imgx:3}}\n\n(Henri Matisse. *Violinista à janela*, 1917.)"
+   ],
+   [
+    "D",
+    "{{imgx:4}}\n\n(Roy Lichtenstein. *Luminárias vermelhas*, 1990.)"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_Q030_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_Q030_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_Q030_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_Q030_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_Q030_E.png"
+  ]
+ },
+ "P9842-Q030": {
+  "_script": "02_figuras",
+  "motivo": "alternativas são figuras (A na coluna da esquerda, B–E na da direita): o extrator perdeu as legendas de B e D; cada figura recortada da página, na ordem A–E, com a legenda lida no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}\n\n(René Magritte. *Variante da tristeza*.)"
+   ],
+   [
+    "B",
+    "{{imgx:2}}\n\n(Salvador Dalí. *Sonho causado pelo voo de uma abelha ao redor de uma romã um segundo antes de acordar*.)"
+   ],
+   [
+    "C",
+    "{{imgx:3}}\n\n(Wassily Kandinsky. *Composição VIII*.)"
+   ],
+   [
+    "D",
+    "{{imgx:4}}\n\n(Roy Lichtenstein. *No carro*.)"
+   ],
+   [
+    "E",
+    "{{imgx:5}}\n\n(Jackson Pollock. *Sem título*.)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9842_Q030_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9842_Q030_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9842_Q030_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9842_Q030_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9842_Q030_E.png"
+  ]
+ },
+ "P9837-Q031": {
+  "_script": "02_figuras",
+  "motivo": "quadrinho-base (cabeçalho \"Leia os quadrinhos… questões 31 a 33\", tira e endereço) que o extrator deixou na alternativa B da questão 30, posto no começo da questão",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os quadrinhos para responder às questões de **31** a **33**.\n\n{{imgx:1}}\n\n(http://etxerox.blogspot.com.br)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_quadrinhos_Q031-33.png"
+  ]
+ },
+ "P9837-Q032": {
+  "_script": "02_figuras",
+  "motivo": "quadrinho-base (cabeçalho \"Leia os quadrinhos… questões 31 a 33\", tira e endereço) que o extrator deixou na alternativa B da questão 30, posto no começo da questão",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os quadrinhos para responder às questões de **31** a **33**.\n\n{{imgx:1}}\n\n(http://etxerox.blogspot.com.br)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_quadrinhos_Q031-33.png"
+  ]
+ },
+ "P9837-Q033": {
+  "_script": "02_figuras",
+  "motivo": "quadrinho-base (cabeçalho \"Leia os quadrinhos… questões 31 a 33\", tira e endereço) que o extrator deixou na alternativa B da questão 30, posto no começo da questão",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os quadrinhos para responder às questões de **31** a **33**.\n\n{{imgx:1}}\n\n(http://etxerox.blogspot.com.br)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unifesp_img/P9837_quadrinhos_Q031-33.png"
+  ]
+ },
+ "P9842-Q036": {
+  "_script": "02_figuras",
+  "motivo": "conferido no recorte: \"(www.pinterest.co.uk)\" é a fonte da tirinha, que fica abaixo da figura; nada a mudar"
  }
 }
