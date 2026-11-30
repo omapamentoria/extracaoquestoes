@@ -1,6 +1,6 @@
 # Fábrica v2 — lote santa_marcelina
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:43 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:58 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,18 +37,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/santa_mar
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 1360; confiança baixa (para confirmar): 22
+- classificadas: 1360; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.2 s
 - extrai: 0.0 s
-- gabarito: 3.2 s
-- casa: 20.3 s
+- gabarito: 3.3 s
+- casa: 24.3 s
 - separa: 0.2 s
-- classifica: 48.1 s
-- publica: 25.6 s
-- verifica: 5.7 s
+- classifica: 53.9 s
+- publica: 27.1 s
+- verifica: 6.1 s
 
 ## Verificação
 
