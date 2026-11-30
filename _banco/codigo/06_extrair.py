@@ -246,8 +246,8 @@ def palavras(page):
     _dig = [w for w in ws if re.fullmatch(r"\d+[.)]?", w["text"])]   # "2" + "9." (UPE: numero da questao partido pelo kerning)
     for u in sorted(_dig, key=lambda w: -w["x0"]):        # da direita para a esquerda: "1" entra no "9" antes
         for w in _dig:
-            if (w is not u and w["text"].isdigit() and not w.get("_junto") and not u.get("_junto") and abs(u["top"] - w["top"]) < 1
-                    and -0.5 <= u["x0"] - w["x1"] < 0.1 * u["size"] and u["fontname"] == w["fontname"]):
+            if (w is not u and w["text"].isdigit() and not w.get("_junto") and not u.get("_junto") and abs(u["top"] - w["top"]) < (2 if u["text"][-1] in ".)" else 1)
+                    and -0.5 <= u["x0"] - w["x1"] < 0.1 * u["size"] and (u["fontname"] == w["fontname"] or not u["text"].isdigit())):
                 w.update(text=w["text"] + u["text"], x1=u["x1"], bottom=max(u["bottom"], w["bottom"])); u["_junto"] = True; break
     ws = [w for w in ws if not w.get("_junto")]
     # numero de lista escondido debaixo do titulo "QUESTAO N" (ENEM 2012: "5." no mesmo lugar do "QUESTAO 94"): nao e texto

@@ -86,6 +86,7 @@ def gabarito():
     import gab_enem,gab_generico,gab_upe
     for pid in PIDS:
         if P[pid]["estado"]!="verde": continue
+        import injeta_transcritas; injeta_transcritas.run(pid)   # questoes que o extrator nao achou, transcritas a mao (_banco/transcricoes/<PID>.json "_novas")
         qs=json.load(open(pasta(pid)+"/questoes.json")); g=gab_id(pid); cor=CAT[pid].get("caderno") or None
         if not g and pid in ("P9578","P9600"): g="P9572"   # UNICAMP 2018/2027: gabarito vem do site da Comvest (gab_unicamp.EXTRA/IMAGEM)
         if not g: P[pid].update(estado="vermelha",motivo="sem gabarito ligado no catálogo"); continue

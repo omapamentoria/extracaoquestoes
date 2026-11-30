@@ -1,6 +1,6 @@
 # Fábrica v2 — lote ssa_upe
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:08 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:24 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -8,11 +8,11 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:08 (sem IA)
 | P9675 | UPE 2021 1 FASE 2 DIA BIO, QUI, HIST.GEO E SOCIOLOGIA.pdf | verde | 46 | 43 | 3 | 43 | 3 (0) | 0 | não |
 | P9677 | UPE 2021 2 FASE 1 DIA PORT., MAAT.FIS, FILOSOFIA E LINGUA ESTRANGEIRA.pdf | verde | 44 | 37 | 7 | 10 | 34 (0) | 0 | não |
 | P9679 | UPE 2021 2 FASE 2 DIA BIO, QUI, HIST.GEO E SOCIOLOGIA.pdf | verde | 46 | 42 | 4 | 21 | 25 (5) | 0 | não |
-| P9681 | UPE 2021 3 FASE 2 DIA BIO,QUI,FIS,HIST,GEO E FILOSOFIA aplicada em 05-02-21.pdf | verde | 58 | 54 | 4 | 15 | 42 (0) | 0 | não |
+| P9681 | UPE 2021 3 FASE 2 DIA BIO,QUI,FIS,HIST,GEO E FILOSOFIA aplicada em 05-02-21.pdf | verde | 58 | 55 | 3 | 17 | 41 (0) | 0 | não |
 | P9682 | UPE 2022 SSA 2 - 1 DIA - aplicada em 12-12-21.pdf | verde | 44 | 38 | 6 | 44 | 0 (0) | 0 | não |
 | P9685 | UPE 2022 SSA 2 - 2 DIA - aplicada em 12-12-21.pdf | verde | 46 | 40 | 6 | 46 | 0 (0) | 0 | não |
 | P9687 | UPE 2022 SSA 3 - 1 DIA - PORT, MAT, LE, FILOSOFIA -aplicada em 19-12-21..pdf | verde | 42 | 36 | 6 | 26 | 16 (16) | 0 | não |
-| P9690 | UPE 2022 SSA 3 - 2 DIA - BIO,QUI,FIS,HIST E SOCIOLOGIA-aplicada em 20-12-21..pdf | verde | 58 | 28 | 30 | 13 | 44 (44) | 0 | não |
+| P9690 | UPE 2022 SSA 3 - 2 DIA - BIO,QUI,FIS,HIST E SOCIOLOGIA-aplicada em 20-12-21..pdf | verde | 58 | 28 | 30 | 13 | 45 (45) | 0 | não |
 | P9692 | UPE 2023 SSA 1 - 1 DIA LINGUAGENS E C.HUMANAS aplicada em 11-12-22..pdf | verde | 49 | 36 | 13 | 48 | 0 (0) | 0 | não |
 | P9694 | UPE 2023 SSA 1 - 2 DIA MATEM E CIENCIAS DA NATUREZA aplicada em 12-12-22..pdf | verde | 45 | 21 | 24 | 10 | 35 (4) | 0 | não |
 | P9696 | UPE 2023 SSA 2 - 1 DIA PORT, MAT, FIS, ING E FILOSOFIA aplicada em 11-12-22..pdf | verde | 44 | 31 | 13 | 26 | 18 (1) | 2 | não |
@@ -31,7 +31,7 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:08 (sem IA)
 | P4079 | PROVA-SSA1-2DIA.pdf | verde | 46 | 40 | 6 | 27 | 19 (0) | 0 | não |
 | P4082 | prova-SSA 1-1dia.pdf | verde | 44 | 40 | 4 | 6 | 38 (0) | 0 | não |
 | P4083 | CADERNO_DE_PROVAS_SSA_1_1_dia.pdf | verde | 44 | 42 | 2 | 10 | 34 (0) | 0 | não |
-| P4084 | CADERNO_DE_PROVAS_SSA_1_2_DIA.pdf | verde | 46 | 38 | 8 | 4 | 40 (9) | 0 | não |
+| P4084 | CADERNO_DE_PROVAS_SSA_1_2_DIA.pdf | verde | 46 | 40 | 6 | 7 | 39 (8) | 0 | não |
 | P4087 | CADERNO-SSA-1-1-DIA.pdf | verde | 44 | 36 | 8 | 8 | 36 (26) | 0 | não |
 | P4088 | CADERNO-SSA1-2-DIA.pdf | verde | 46 | 40 | 6 | 0 | 46 (35) | 0 | não |
 | P4091 | 2020-1º dia.pdf | verde | 44 | 35 | 9 | 27 | 17 (0) | 0 | não |
@@ -61,37 +61,37 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 17:08 (sem IA)
 | P4227 | 2020-2º dia.pdf | verde | 58 | 51 | 7 | 52 | 6 (0) | 0 | não |
 | P4231 | CADERNO-DE-PROVAS-3FASE-1DIA.pdf | verde | 42 | 34 | 8 | 10 | 32 (0) | 0 | não |
 
-**Total:** 2203 prontas sem IA, 433 pendentes, 1001 novas, 1619 já no banco, 5 gabaritos corrigidos pelo oficial.
+**Total:** 2206 prontas sem IA, 430 pendentes, 1006 novas, 1618 já no banco, 5 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
 - figura: 106
 - alternativas: 68
 - casamento: 55
+- transcrição: 42
 - fórmula: 41
-- transcrição: 41
 - símbolo: 39
 - hífen: 24
 - outro: 20
-- não extraída: 16
 - tabela: 14
+- não extraída: 12
 - gabarito: 9
 
 Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/ssa_upe/`. Mutirão: `ferramentas_nuvem/fabrica/mutirao.py ssa_upe`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 675; confiança baixa (para confirmar): 459
+- classificadas: 679; confiança baixa (para confirmar): 460
 
 ## Tempo de cada etapa
 
 - baixa: 0.5 s
-- extrai: 384.1 s
-- gabarito: 5.1 s
-- casa: 48.8 s
-- separa: 47.5 s
-- classifica: 32.9 s
-- publica: 48.3 s
+- extrai: 385.5 s
+- gabarito: 5.6 s
+- casa: 49.5 s
+- separa: 48.0 s
+- classifica: 32.8 s
+- publica: 47.7 s
 - verifica: 12.3 s
 
 ## Verificação
@@ -101,12 +101,12 @@ OK P9671 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [
 OK P9675 publicadas 43/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9677 publicadas 37/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9679 publicadas 42/42 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-OK P9681 publicadas 54/54 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P9681 publicadas 55/55 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9682 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9685 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9687 publicadas 36/36 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9690 publicadas 28/28 (pendentes fora 30) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-FALHA P9692 publicadas 36/36 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(370204, 'B', 'C'), (370207, 'C', 'D')] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+FALHA P9692 publicadas 36/36 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(370205, 'B', 'C'), (370208, 'C', 'D')] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9694 publicadas 21/21 (pendentes fora 24) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9696 publicadas 31/31 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P9698 publicadas 31/31 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
@@ -124,7 +124,7 @@ FALHA P4078 publicadas 39/37 (pendentes fora 7) | prova completa não ok | falta
 OK P4079 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P4082 publicadas 40/40 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 FALHA P4083 publicadas 47/42 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4083-Q003', 'P4083-Q006', 'P4083-Q024', 'P4083-Q039', 'P4083-Q042'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-OK P4084 publicadas 38/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+FALHA P4084 publicadas 41/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4084-Q030'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 FALHA P4087 publicadas 37/36 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4087-Q006'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P4088 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 FALHA P4091 publicadas 50/35 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4091-Q005', 'P4091-Q012', 'P4091-Q013', 'P4091-Q018', 'P4091-Q020'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []

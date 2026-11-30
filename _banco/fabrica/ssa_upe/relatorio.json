@@ -174,7 +174,7 @@
   "P9677": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "29 s",
+   "extracao": "28 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -360,11 +360,11 @@
   "P9681": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "42 s",
+   "extracao": "41 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 58,
-    "conferidas": 57,
+    "conferidas": 58,
     "divergencias": [
      [
       "P9681-Q054",
@@ -373,9 +373,7 @@
      ]
     ]
    },
-   "nao_extraidas": [
-    47
-   ],
+   "nao_extraidas": [],
    "sem_letra": [
     "P9681-Q054"
    ],
@@ -395,6 +393,8 @@
     "P9681-Q027",
     "P9681-Q031",
     "P9681-Q032",
+    "P9681-Q047",
+    "P9681-Q048",
     "P9681-Q011",
     "P9681-Q012",
     "P9681-Q013",
@@ -427,7 +427,6 @@
     "P9681-Q044",
     "P9681-Q045",
     "P9681-Q046",
-    "P9681-Q048",
     "P9681-Q049",
     "P9681-Q050",
     "P9681-Q051",
@@ -438,8 +437,8 @@
     "P9681-Q057",
     "P9681-Q058"
    ],
-   "novas": 15,
-   "casadas": 42,
+   "novas": 17,
+   "casadas": 41,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
    "pendentes": {
@@ -455,16 +454,13 @@
      "alternativas",
      "gabarito",
      "gabarito"
-    ],
-    "P9681-Q047": [
-     "não extraída"
     ]
    }
   },
   "P9682": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "28 s",
+   "extracao": "29 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -653,7 +649,7 @@
   "P9687": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "18 s",
+   "extracao": "19 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 42,
@@ -740,12 +736,10 @@
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 58,
-    "conferidas": 57,
+    "conferidas": 58,
     "divergencias": []
    },
-   "nao_extraidas": [
-    22
-   ],
+   "nao_extraidas": [],
    "sem_letra": [],
    "sem_letra_oficial": {},
    "prontas": [
@@ -754,7 +748,6 @@
     "P9690-Q006",
     "P9690-Q013",
     "P9690-Q014",
-    "P9690-Q021",
     "P9690-Q027",
     "P9690-Q029",
     "P9690-Q031",
@@ -765,6 +758,7 @@
     "P9690-Q017",
     "P9690-Q018",
     "P9690-Q019",
+    "P9690-Q022",
     "P9690-Q023",
     "P9690-Q024",
     "P9690-Q025",
@@ -779,13 +773,18 @@
     "P9690-Q047"
    ],
    "novas": 13,
-   "casadas": 44,
-   "do_banco_antigo": 44,
+   "casadas": 45,
+   "do_banco_antigo": 45,
    "gab_corrigido": [],
    "pendentes": {
     "P9690-Q012": [
      "figura",
      "figura"
+    ],
+    "P9690-Q021": [
+     "transcrição",
+     "alternativas",
+     "alternativas"
     ],
     "P9690-Q058": [
      "figura"
@@ -873,9 +872,6 @@
     ],
     "P9690-Q057": [
      "casamento"
-    ],
-    "P9690-Q022": [
-     "não extraída"
     ]
    }
   },
@@ -1143,7 +1139,7 @@
   "P9696": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "31 s",
+   "extracao": "30 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -1740,7 +1736,7 @@
   "P4012": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "34 s",
+   "extracao": "32 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 51,
@@ -1844,7 +1840,7 @@
   "P4013": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "28 s",
+   "extracao": "26 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 45,
@@ -1949,7 +1945,7 @@
   "P4014": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "33 s",
+   "extracao": "34 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 45,
@@ -2077,7 +2073,7 @@
   "P4073": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "16 s",
+   "extracao": "15 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -2169,7 +2165,7 @@
   "P4074": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "20 s",
+   "extracao": "19 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -2696,16 +2692,16 @@
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
-    "conferidas": 44,
+    "conferidas": 46,
     "divergencias": []
    },
-   "nao_extraidas": [
-    23,
-    29
-   ],
+   "nao_extraidas": [],
    "sem_letra": [],
    "sem_letra_oficial": {},
    "prontas": [
+    "P4084-Q023",
+    "P4084-Q029",
+    "P4084-Q030",
     "P4084-Q045",
     "P4084-Q001",
     "P4084-Q002",
@@ -2731,7 +2727,6 @@
     "P4084-Q026",
     "P4084-Q027",
     "P4084-Q028",
-    "P4084-Q030",
     "P4084-Q032",
     "P4084-Q033",
     "P4084-Q034",
@@ -2745,9 +2740,9 @@
     "P4084-Q044",
     "P4084-Q046"
    ],
-   "novas": 4,
-   "casadas": 40,
-   "do_banco_antigo": 9,
+   "novas": 7,
+   "casadas": 39,
+   "do_banco_antigo": 8,
    "gab_corrigido": [],
    "pendentes": {
     "P4084-Q013": [
@@ -2771,19 +2766,13 @@
     ],
     "P4084-Q039": [
      "figura"
-    ],
-    "P4084-Q023": [
-     "não extraída"
-    ],
-    "P4084-Q029": [
-     "não extraída"
     ]
    }
   },
   "P4087": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "23 s",
+   "extracao": "24 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -2873,7 +2862,7 @@
   "P4088": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "25 s",
+   "extracao": "26 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -2955,7 +2944,7 @@
   "P4091": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "30 s",
+   "extracao": "32 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -3065,7 +3054,7 @@
   "P4092": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "23 s",
+   "extracao": "24 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -3146,7 +3135,7 @@
   "P4137": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "14 s",
+   "extracao": "15 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -3219,7 +3208,7 @@
   "P4138": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "17 s",
+   "extracao": "18 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -3296,7 +3285,7 @@
   "P4141": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "16 s",
+   "extracao": "17 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -3387,7 +3376,7 @@
   "P4142": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "17 s",
+   "extracao": "18 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -3567,7 +3556,7 @@
   "P4144": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "19 s",
+   "extracao": "20 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -4012,7 +4001,7 @@
   "P4155": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "26 s",
+   "extracao": "28 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 44,
@@ -4109,7 +4098,7 @@
   "P4156": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "30 s",
+   "extracao": "32 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 46,
@@ -4314,7 +4303,7 @@
   "P4207": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "21 s",
+   "extracao": "22 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 58,
@@ -4423,7 +4412,7 @@
   "P4208": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "19 s",
+   "extracao": "20 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 42,
@@ -4966,7 +4955,7 @@
   "P4221": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "26 s",
+   "extracao": "27 s",
    "gabarito": {
     "leitor": "gab_enem",
     "chaves": 42,
@@ -5079,7 +5068,7 @@
   "P4222": {
    "estado": "verde",
    "motivo": "",
-   "extracao": "30 s",
+   "extracao": "31 s",
    "gabarito": {
     "leitor": "gab_upe",
     "chaves": 58,
@@ -6046,6 +6035,20 @@
    "vizinho": 117490,
    "baixa": false
   },
+  "P9681-Q047": {
+   "subassunto": "A067-02",
+   "confianca": 0.48,
+   "sim1": 0.61,
+   "vizinho": 117504,
+   "baixa": false
+  },
+  "P9681-Q048": {
+   "subassunto": "A067-02",
+   "confianca": 0.75,
+   "sim1": 0.8,
+   "vizinho": 117504,
+   "baixa": false
+  },
   "P9682-Q001": {
    "subassunto": "A085-01",
    "confianca": 0.43,
@@ -6786,13 +6789,6 @@
    "confianca": 0.65,
    "sim1": 0.65,
    "vizinho": 9741,
-   "baixa": false
-  },
-  "P9690-Q021": {
-   "subassunto": "A017-02",
-   "confianca": 0.44,
-   "sim1": 0.55,
-   "vizinho": 9805,
    "baixa": false
   },
   "P9690-Q027": {
@@ -8776,6 +8772,27 @@
    "vizinho": 100713,
    "baixa": true
   },
+  "P4084-Q023": {
+   "subassunto": "A049-03",
+   "confianca": 0.29,
+   "sim1": 0.07,
+   "vizinho": 105829,
+   "baixa": true
+  },
+  "P4084-Q029": {
+   "subassunto": "A056-03",
+   "confianca": 0.57,
+   "sim1": 0.75,
+   "vizinho": 9385,
+   "baixa": false
+  },
+  "P4084-Q030": {
+   "subassunto": "A056-03",
+   "confianca": 0.55,
+   "sim1": 0.66,
+   "vizinho": 9385,
+   "baixa": false
+  },
   "P4084-Q045": {
    "subassunto": "A079-01",
    "confianca": 0.38,
@@ -10234,25 +10251,25 @@
   }
  },
  "classif_corrigidas": 0,
- "publica": "COMENTÁRIOS A REFAZER (gabarito corrigido): [(116944, 'C', '->', 'anulada'), (116698, 'D', '->', 'anulada')]\nreextraídas: [(117376, ['imagens desencontradas do texto']), (10004, ['imagens desencontradas do texto']), (10030, ['imagens desencontradas do texto']), (10043, ['imagens desencontradas do texto']), (10098, ['imagens desencontradas do texto']), (10099, ['imagens desencontradas do texto']), (10029, ['imagens desencontradas do texto']), (10068, ['imagens desencontradas do texto']), (10103, ['imagens desencontradas do texto']), (10059, ['imagens desencontradas do texto']), (10069, ['imagens desencontradas do texto']), (10149, ['imagens desencontradas do texto']), (10170, ['imagens desencontradas do texto']), (10082, ['imagens desencontradas do texto']), (116875, ['imagens desencontradas do texto']), (117094, ['imagens desencontradas do texto']), (117136, ['imagens desencontradas do texto']), (117333, ['imagens desencontradas do texto']), (117465, ['imagens desencontradas do texto'])]\nver à mão: [(117291, ['palavras grudadas'], ['palavras grudadas']), (117335, ['palavras grudadas', 'imagens desencontradas do texto'], ['palavras grudadas'])]\n{'pendentes (não publicadas)': 433, 'atualizadas': 1528, 'título de área retirado': 0, 'antigas reextraídas': 19, 'novas': 675, 'banco antigo: texto do PDF oficial': 262, 'area_prova corrigida': 171, 'gabarito corrigido': 2, 'antigas com defeito e extração nova também (ver à mão)': 2} ids novos [370000] … [370674]\n",
- "grava_classif": "classificadas 675 de 675 | sem: [] | área diferente da prova: []",
- "verifica": "OK P9671 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9675 publicadas 43/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9677 publicadas 37/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9679 publicadas 42/42 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9681 publicadas 54/54 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9682 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9685 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9687 publicadas 36/36 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9690 publicadas 28/28 (pendentes fora 30) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P9692 publicadas 36/36 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(370204, 'B', 'C'), (370207, 'C', 'D')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9694 publicadas 21/21 (pendentes fora 24) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9696 publicadas 31/31 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9698 publicadas 31/31 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9700 publicadas 47/47 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9706 publicadas 33/33 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9708 publicadas 54/54 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4011 publicadas 42/42 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(117809, 'B', 'C'), (117811, 'A', 'B'), (117813, 'E', 'A')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4012 publicadas 45/45 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(117851, 'E', 'C'), (117853, 'B', 'D'), (117854, 'C', 'E'), (117856, 'D', 'A'), (117857, 'A', 'B')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4013 publicadas 34/34 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4014 publicadas 24/24 (pendentes fora 21) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4073 publicadas 37/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4074 publicadas 43/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4077 publicadas 38/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4078 publicadas 39/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram ['P4078-Q009'] | repetidas ['P4078-Q008'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4079 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4082 publicadas 40/40 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4083 publicadas 47/42 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4083-Q003', 'P4083-Q006', 'P4083-Q024', 'P4083-Q039', 'P4083-Q042'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4084 publicadas 38/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4087 publicadas 37/36 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4087-Q006'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4088 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4091 publicadas 50/35 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4091-Q005', 'P4091-Q012', 'P4091-Q013', 'P4091-Q018', 'P4091-Q020'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4092 publicadas 42/42 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4137 publicadas 42/42 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4138 publicadas 49/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4138-Q004', 'P4138-Q007', 'P4138-Q012', 'P4138-Q015', 'P4138-Q023'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4141 publicadas 48/40 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4141-Q007', 'P4141-Q011', 'P4141-Q012', 'P4141-Q013', 'P4141-Q015'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4142 publicadas 37/37 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4143 publicadas 39/39 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4144 publicadas 38/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4147 publicadas 41/41 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4150 publicadas 44/44 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4151 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4152 publicadas 39/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram ['P4152-Q009'] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4155 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4156 publicadas 59/41 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4156-Q021', 'P4156-Q023', 'P4156-Q028', 'P4156-Q029', 'P4156-Q030'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4204 publicadas 53/53 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4207 publicadas 51/50 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4207-Q053'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4208 publicadas 33/33 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4212 publicadas 35/35 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4213 publicadas 50/50 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4216 publicadas 37/37 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4217 publicadas 48/48 (pendentes fora 10) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4221 publicadas 34/31 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4221-Q008', 'P4221-Q016', 'P4221-Q034'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4222 publicadas 44/44 (pendentes fora 14) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4226 publicadas 36/36 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4227 publicadas 75/51 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4227-Q001', 'P4227-Q002', 'P4227-Q003', 'P4227-Q004', 'P4227-Q005'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4231 publicadas 34/34 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
+ "publica": "COMENTÁRIOS A REFAZER (gabarito corrigido): [(116944, 'C', '->', 'anulada'), (116698, 'D', '->', 'anulada')]\nreextraídas: [(117376, ['imagens desencontradas do texto']), (10004, ['imagens desencontradas do texto']), (10030, ['imagens desencontradas do texto']), (10043, ['imagens desencontradas do texto']), (10098, ['imagens desencontradas do texto']), (10099, ['imagens desencontradas do texto']), (10029, ['imagens desencontradas do texto']), (10068, ['imagens desencontradas do texto']), (10103, ['imagens desencontradas do texto']), (10059, ['imagens desencontradas do texto']), (10069, ['imagens desencontradas do texto']), (10149, ['imagens desencontradas do texto']), (10170, ['imagens desencontradas do texto']), (10082, ['imagens desencontradas do texto']), (116875, ['imagens desencontradas do texto']), (117094, ['imagens desencontradas do texto']), (117136, ['imagens desencontradas do texto']), (117333, ['imagens desencontradas do texto']), (117465, ['imagens desencontradas do texto'])]\nver à mão: [(117291, ['palavras grudadas'], ['palavras grudadas']), (117335, ['palavras grudadas', 'imagens desencontradas do texto'], ['palavras grudadas'])]\n{'pendentes (não publicadas)': 430, 'atualizadas': 1527, 'título de área retirado': 0, 'antigas reextraídas': 19, 'novas': 679, 'banco antigo: texto do PDF oficial': 262, 'area_prova corrigida': 171, 'gabarito corrigido': 2, 'antigas com defeito e extração nova também (ver à mão)': 2} ids novos [370000] … [370678]\n",
+ "grava_classif": "classificadas 679 de 679 | sem: [] | área diferente da prova: []",
+ "verifica": "OK P9671 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9675 publicadas 43/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9677 publicadas 37/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9679 publicadas 42/42 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9681 publicadas 55/55 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9682 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9685 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9687 publicadas 36/36 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9690 publicadas 28/28 (pendentes fora 30) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P9692 publicadas 36/36 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(370205, 'B', 'C'), (370208, 'C', 'D')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9694 publicadas 21/21 (pendentes fora 24) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9696 publicadas 31/31 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9698 publicadas 31/31 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9700 publicadas 47/47 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9706 publicadas 33/33 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9708 publicadas 54/54 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4011 publicadas 42/42 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(117809, 'B', 'C'), (117811, 'A', 'B'), (117813, 'E', 'A')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4012 publicadas 45/45 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(117851, 'E', 'C'), (117853, 'B', 'D'), (117854, 'C', 'E'), (117856, 'D', 'A'), (117857, 'A', 'B')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4013 publicadas 34/34 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4014 publicadas 24/24 (pendentes fora 21) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4073 publicadas 37/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4074 publicadas 43/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4077 publicadas 38/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4078 publicadas 39/37 (pendentes fora 7) | prova completa não ok | faltam [] | sobram ['P4078-Q009'] | repetidas ['P4078-Q008'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4079 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4082 publicadas 40/40 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4083 publicadas 47/42 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4083-Q003', 'P4083-Q006', 'P4083-Q024', 'P4083-Q039', 'P4083-Q042'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4084 publicadas 41/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4084-Q030'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4087 publicadas 37/36 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4087-Q006'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4088 publicadas 40/40 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4091 publicadas 50/35 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4091-Q005', 'P4091-Q012', 'P4091-Q013', 'P4091-Q018', 'P4091-Q020'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4092 publicadas 42/42 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4137 publicadas 42/42 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4138 publicadas 49/43 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4138-Q004', 'P4138-Q007', 'P4138-Q012', 'P4138-Q015', 'P4138-Q023'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4141 publicadas 48/40 (pendentes fora 4) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4141-Q007', 'P4141-Q011', 'P4141-Q012', 'P4141-Q013', 'P4141-Q015'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4142 publicadas 37/37 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4143 publicadas 39/39 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4144 publicadas 38/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4147 publicadas 41/41 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4150 publicadas 44/44 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4151 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4152 publicadas 39/38 (pendentes fora 8) | prova completa não ok | faltam [] | sobram ['P4152-Q009'] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4155 publicadas 38/38 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4156 publicadas 59/41 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4156-Q021', 'P4156-Q023', 'P4156-Q028', 'P4156-Q029', 'P4156-Q030'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4204 publicadas 53/53 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4207 publicadas 51/50 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4207-Q053'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4208 publicadas 33/33 (pendentes fora 9) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4212 publicadas 35/35 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4213 publicadas 50/50 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4216 publicadas 37/37 (pendentes fora 5) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4217 publicadas 48/48 (pendentes fora 10) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4221 publicadas 34/31 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4221-Q008', 'P4221-Q016', 'P4221-Q034'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4222 publicadas 44/44 (pendentes fora 14) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4226 publicadas 36/36 (pendentes fora 6) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P4227 publicadas 75/51 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas ['P4227-Q001', 'P4227-Q002', 'P4227-Q003', 'P4227-Q004', 'P4227-Q005'] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P4231 publicadas 34/34 (pendentes fora 8) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
  "verifica_ok": false,
  "tempo_s": {
   "baixa": 0.5,
-  "extrai": 384.1,
-  "gabarito": 5.1,
-  "casa": 48.8,
-  "separa": 47.5,
-  "classifica": 32.9,
-  "publica": 48.3,
+  "extrai": 385.5,
+  "gabarito": 5.6,
+  "casa": 49.5,
+  "separa": 48.0,
+  "classifica": 32.8,
+  "publica": 47.7,
   "verifica": 12.3
  },
  "totais": {
-  "prontas": 2203,
-  "pendentes": 433,
-  "novas": 1001,
-  "casadas": 1619,
+  "prontas": 2206,
+  "pendentes": 430,
+  "novas": 1006,
+  "casadas": 1618,
   "do_banco_antigo": 320,
   "gab_corrigido": 5
  },
@@ -10260,13 +10277,13 @@
   "figura": 106,
   "alternativas": 68,
   "casamento": 55,
+  "transcrição": 42,
   "fórmula": 41,
-  "transcrição": 41,
   "símbolo": 39,
   "hífen": 24,
   "outro": 20,
-  "não extraída": 16,
   "tabela": 14,
+  "não extraída": 12,
   "gabarito": 9
  }
 }
