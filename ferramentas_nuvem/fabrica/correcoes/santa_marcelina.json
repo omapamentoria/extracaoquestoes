@@ -214,6 +214,10 @@
    "E": "\\(\\pi - 2\\)"
   },
   "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
    6
   ],
   "apos_alternativas": "",
@@ -1756,11 +1760,7 @@
    ]
   ]
  },
- "_fora": {
-  "P6196-Q056": "alternativas A-E são só desenhos (sapato refletido); o extrator trouxe apenas 4 imagens para 5 alternativas (A=img2; B-E=img3,4,5 + 1 faltando) e não há como associar sem recortar de novo",
-  "P6195-Q057": "o enunciado depende da figura (grade com espelhos E1, E2, observador O e pontos R, S, T, U) que saiu como tabela vazia sem imagem; é preciso recortar a figura como imagem e remover a tabela",
-  "P6168-Q045": "esquema da reação (diisocianato de tolueno + etilenoglicol → poliuretano) está dividido entre {{img:1}}, {{img:2}} e pedaços de texto soltos ('N C O + CH2 CH2 / OH OH', 'O H poliuretano'); precisa recortar o esquema inteiro como uma imagem só e apagar os pedaços de texto"
- },
+ "_fora": {},
  "P6164-Q002": {
   "motivo": "recorte conferido; enunciado e alternativas conferem. O texto depois da alternativa E e texto-base (letra \"Salve a parteira\") das questoes 03 a 05, nao desta questao; removida da alternativa E a frase de abertura do proximo texto-base",
   "apos_alternativas": "",
@@ -1945,30 +1945,7 @@
   ]
  },
  "P6173-Q033": {
-  "motivo": "transcrito do PDF FASM_2015_V2_P2.pdf, pagina 11, coluna direita (texto extraido do PDF conferido com a imagem da pagina). TEM FIGURA: foto (menina correndo, guerra do Vietna) com credito (http://g1.globo.com) entre o titulo da questao e o enunciado; precisa ser cortada",
-  "enunciado": "(http://g1.globo.com)\n\nA foto refere-se à Guerra do Vietnã encerrada em 1975. Esse conflito",
-  "alternativas_lista": [
-   [
-    "A",
-    "comprova que russos e norte-americanos se enfrentaram diretamente em território vietnamita, assegurando a divisão do país após o fim do conflito."
-   ],
-   [
-    "B",
-    "atesta que a intervenção das duas superpotências, durante a Guerra Fria, se dava apenas de forma indireta, por meio de apoio material às forças em luta."
-   ],
-   [
-    "C",
-    "relaciona-se à radicalização ideológica instalada a partir do desfecho da Segunda Guerra Mundial e ao declínio do colonialismo na Ásia."
-   ],
-   [
-    "D",
-    "demonstra que o terror nuclear instaurado no período da Guerra Fria promoveu acordos diplomáticos a fim de se evitar guerras regionais."
-   ],
-   [
-    "E",
-    "insere-se no confronto ideológico entre as duas superpotências, durante a Guerra Fria, que competiam por territórios asiáticos para desenvolver a corrida espacial."
-   ]
-  ]
+  "motivo": "questão que o extrator não achou: transcrita da página 11 do PDF; gabarito oficial C"
  },
  "P6170-Q030": {
   "motivo": "gabarito nao alterado; so conferencia (ver relatorio)"
@@ -2276,6 +2253,57 @@
     "HC[-]?,",
     "HCℓ,"
    ]
+  ]
+ },
+ "P6168-Q045": {
+  "motivo": "esquema da reação lido na página 17 do PDF (um desenho só); recortado como imagem e os pedaços soltos apagados",
+  "statement_sub": [
+   [
+    "(?s)polimerização:\\n\\n\\{\\{img:1\\}\\}.*?\\*poliuretano\\*",
+    "polimerização:\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6168_Q045_esquema.png"
+  ]
+ },
+ "P6195-Q057": {
+  "motivo": "a figura (grade com espelhos E1 e E2, O, R, S, T, U) saiu como tabela vazia; recortada da página 18 do PDF como imagem",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\| +\\|.*?(?=\\n\\nConsiderando)",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6195_Q057_grade.png"
+  ]
+ },
+ "P6196-Q056": {
+  "motivo": "alternativas A-E são desenhos de sapato (4 imagens extraídas para 5 alternativas); recortadas da página 21 do PDF, uma por alternativa",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6196_Q056_altA.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6196_Q056_altB.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6196_Q056_altC.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6196_Q056_altD.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/santa_marcelina_img/P6196_Q056_altE.png"
   ]
  }
 }
