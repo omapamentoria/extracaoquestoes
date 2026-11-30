@@ -5,8 +5,9 @@
 #   fora(lote, origem, motivo)                          fica de fora (incerto)
 import json,re,os,glob
 R="/home/user/extracaoquestoes"
-def _carrega(lote): return json.load(open(f"{R}/ferramentas_nuvem/fabrica/correcoes/{lote}.json"))
-def _grava(lote,c): json.dump(c,open(f"{R}/ferramentas_nuvem/fabrica/correcoes/{lote}.json","w"),ensure_ascii=False,indent=1)
+def _arq(lote): return os.environ.get("CORR_FILE") or f"{R}/ferramentas_nuvem/fabrica/correcoes/{lote}.json"   # CORR_FILE: arquivo proprio de um lote do mutirao (varias sessoes ao mesmo tempo)
+def _carrega(lote): return json.load(open(_arq(lote)))
+def _grava(lote,c): json.dump(c,open(_arq(lote),"w"),ensure_ascii=False,indent=1)
 def _pend(lote,o): return json.load(open(f"{R}/_banco/pendentes/{lote}/{o}.json"))
 def subs(lote,o,pares,motivo):
     d=_pend(lote,o); c=_carrega(lote); e=c.get(o,{}); e["motivo"]=(e.get("motivo","")+"; " if e.get("motivo") else "")+motivo
