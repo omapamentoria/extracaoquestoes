@@ -100,6 +100,15 @@ def gabarito():
             if melhor is None or len(dif)<len(melhor[1]): melhor=(nome,dif,len(gg),sorted({k[0] for k in gg}))
             if not dif: break
         if not melhor: P[pid].update(estado="vermelha",motivo="gabarito oficial não lido"); continue
+        # leitura do extrator errada (ex.: letra do caderno marcada) e a leitura independente do oficial CONFIRMADA a mao com a
+        # resolucao da questao: correcoes/<lote>.json "_gab_oficial": {origem: letra}. So vale se for igual ao oficial.
+        fix=CORR.get("_gab_oficial",{}); aplicou=False
+        for x in qs:
+            o_,e_=x["id"],fix.get(x["id"])
+            if e_ and any(d[0]==o_ and d[1]==e_ for d in melhor[1]): x["gabarito"]=e_; x["anulada"]=(e_=="anulada"); aplicou=True
+        if aplicou:
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+            melhor=(melhor[0],[d for d in melhor[1] if fix.get(d[0])!=d[1]],melhor[2],melhor[3])
         P[pid]["gabarito"]={"leitor":melhor[0],"chaves":melhor[2],"conferidas":len(qs),"divergencias":melhor[1][:20]}
         # questoes que o gabarito oficial tem e o extrator nao achou: pendentes "não extraída" (a prova nao fica completa)
         P[pid]["nao_extraidas"]=sorted(set(melhor[3])-{x["numero"] for x in qs})
@@ -188,7 +197,7 @@ def separa():
             # questao que o extrator leu sem letra (ex.: alternativas numa linha so) e que foi corrigida a mao olhando o recorte:
             # o gabarito passa a ser o do PDF oficial (leitura independente), nunca outro
             o_=r["origem_texto"]
-            if o_ in st.get("sem_letra_oficial",{}) and o_ in CORR and o_ not in CORR.get("_fora",{}) and r.get("gabarito") is None and st["sem_letra_oficial"][o_] in list("ABCDE"):
+            if o_ in st.get("sem_letra_oficial",{}) and o_ in CORR and o_ not in CORR.get("_fora",{}) and r.get("gabarito") is None and st["sem_letra_oficial"][o_] in list("ABCDE")+["anulada"]:
                 r["gabarito"]=st["sem_letra_oficial"][o_]; st["sem_letra"]=[x for x in st["sem_letra"] if x!=o_]
             m=problemas(r)
             if r["origem_texto"] in st.get("sem_letra",[]): m.append(("gabarito","o extrator não leu a letra desta questão (o oficial tem)"))

@@ -8,7 +8,7 @@
 import re,sys,json,subprocess
 CORES=r"amarel[oa]|branc[oa]|rosa|verde|azul|cinza|laranja"
 LET=r"(?:[A-E]|\*|[Aa]nulad[oa]|ANULAD[OA])"
-def _v(x): return "anulada" if x=="*" or x.lower().startswith("anulad") else x
+def _v(x): return "anulada" if x in ("*","N") or x.lower().startswith("anulad") else x
 def le(pdf,cor=None):
     t=subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
     g={}; col=None; k=1
@@ -18,7 +18,7 @@ def le(pdf,cor=None):
             if not cor or cor.lower()[:4] not in cs: raise SystemExit("tabela com varias cores: informe a cor (uma de %s)"%cs)
             col=cs.index(cor.lower()[:4]); k=len(cs); continue
         # "1–B  1–C  1–A  1–A": k pares numero-letra com traco
-        pr=re.findall(r"(?<!\d)(\d{1,3})\s*[–—-]\s*("+LET+r")(?![A-Za-z])",L)
+        pr=re.findall(r"(?<!\d)(\d{1,3})\s*[–—-]\s*("+LET+r"|N)(?![A-Za-z])",L)   # "N" = questão nula (UEA/SIS)
         if pr:
             if col is not None and len(pr)==k: n,v=pr[col]; g.setdefault((int(n),None),_v(v))
             elif col is None: [g.setdefault((int(n),None),_v(v)) for n,v in pr]
