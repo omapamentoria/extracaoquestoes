@@ -1,0 +1,73 @@
+{
+ "origem": "P6701-Q026",
+ "prova": "P6701",
+ "arquivo": "DRIVE NOVO/Privadas/PUC-CAMP/2026/P6701_GERAL.pdf",
+ "paginas": [
+  9
+ ],
+ "motivos": [
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:4675) em que a primeira linha corresponde à rota Azul (C, N, S) e” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “dessas rotas é dado pela matriz M = (cid:4674)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “O preço médio da passagem em cada estação é dado pelo vetor coluna P =” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:2930)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "transcrição",
+   "texto": "PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página"
+  },
+  {
+   "tipo": "alternativas",
+   "texto": "alternativa vazia"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)"
+  },
+  {
+   "tipo": "alternativas",
+   "texto": "alternativa vazia"
+  }
+ ],
+ "recorte": "P6701-Q026.png",
+ "statement": "Uma empresa de transportes urbanos possui duas rotas de metrô (rota Azul e rota Verde), que passam por três estações\n\n(Central-C, Norte-N e Sul-S). Em um dia útil, o número de passageiros que embarcam nessas estações para usar uma\n\n8000 5000 7000\n\n(cid:4675) em que a primeira linha corresponde à rota Azul (C, N, S) e a dessas rotas é dado pela matriz M = (cid:4674)\n\n6000 9000 4000  \nsegunda linha corresponde à rota Verde (C, N, S).\n\n5  \nO preço médio da passagem em cada estação é dado pelo vetor coluna P = (cid:3429)4(cid:3433), com valores em reais. Sabendo-se que o\n\n6  \npreço médio mais caro de passagem é o da estação S e o mais barato é o da estação N, a operação matricial que fornece a re-\n\nceita, em milhares de reais, das duas rotas é",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "\\(\\frac{1}{1ooo}\\) ▪ M ▪ P"
+  },
+  {
+   "letra": "B",
+   "texto": "\\(\\frac{1}{1ooo}\\) ▪ P ▪ M\n\n(cid:2930)  \n▪ M ▪ P \\(\\frac{1}{1000}\\)"
+  },
+  {
+   "letra": "C",
+   "texto": ""
+  },
+  {
+   "letra": "D",
+   "texto": "M • P"
+  },
+  {
+   "letra": "E",
+   "texto": "M−1 • P"
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [],
+ "gabarito": "A"
+}

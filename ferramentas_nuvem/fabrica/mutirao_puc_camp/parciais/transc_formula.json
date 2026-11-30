@@ -1,0 +1,242 @@
+{
+ "P6577-Q049": {
+  "motivo": "tabela desenhada lida no recorte: alternativas A-E com Carpa/Sapo/Jacaré",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A alternativa que contém dados corretos sobre o revestimento dos animais citados na tabela é"
+   ]
+  ],
+  "alternativas": {
+   "A": "Carpa: com escamas dérmicas; Sapo: sem escamas; Jacaré: com escamas epidérmicas",
+   "B": "Carpa: com escamas epidérmicas; Sapo: sem escamas; Jacaré: com escamas dérmicas",
+   "C": "Carpa: sem escamas; Sapo: com escamas dérmicas; Jacaré: com escamas epidérmicas",
+   "D": "Carpa: com escamas dérmicas; Sapo: com escamas epidérmicas; Jacaré: com escamas dérmicas",
+   "E": "Carpa: com escamas epidérmicas; Sapo: com escamas dérmicas; Jacaré: sem escamas"
+  }
+ },
+ "P6581-Q039": {
+  "motivo": "frase com lacunas I, II, III e tabela A-E transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)As fibras musculares estriadas.*$",
+    "As fibras musculares estriadas das patas de trás dos sapos necessitam de energia para que eles possam pular.\n\nAs células musculares armazenam grande quantidade de um (I), denominado de (II), formado por inúmeras moléculas de (III).\n\nAssinale a alternativa que completa corretamente a frase acima."
+   ]
+  ],
+  "alternativas": {
+   "A": "I: polissacarídio; II: amido; III: sacarose",
+   "B": "I: polipeptídio; II: glicogênio; III: sacarose",
+   "C": "I: polissacarídio; II: glicogênio; III: glicose",
+   "D": "I: polipeptídio; II: miosina; III: aminoácidos",
+   "E": "I: polinucleotídio; II: miosina; III: glicose"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6581-Q042": {
+  "motivo": "tabela desenhada lida no recorte (Ovos, Segmentação, Destino do blastóporo, Anexos embrionários)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Assinale a alternativa que contém características do desenvolvimento embrionário de sapos, rãs e pererecas."
+   ]
+  ],
+  "alternativas": {
+   "A": "Ovos: isolécitos; Segmentação: total igual; Destino do blastóporo: boca; Anexos embrionários: ausentes",
+   "B": "Ovos: alécitos; Segmentação: total desigual; Destino do blastóporo: ânus; Anexos embrionários: presentes",
+   "C": "Ovos: centrolécitos; Segmentação: superficial; Destino do blastóporo: boca; Anexos embrionários: presentes",
+   "D": "Ovos: telolécitos; Segmentação: discoidal; Destino do blastóporo: ânus; Anexos embrionários: presentes",
+   "E": "Ovos: heterolécitos; Segmentação: total desigual; Destino do blastóporo: ânus; Anexos embrionários: ausentes"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6695-Q033": {
+  "motivo": "lacunas I, II, III e alternativas A-E (tabela) lidas do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Os íons que se movimentam pertencem ao grupo dos metais I e possuem, em relação aos seus números atômicos, II elétron(s) a III, cada um.\n\nAs lacunas I, II e III são preenchidas, correta e respectivamente, por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "alcalinos – 1 – mais",
+   "B": "alcalinos – 1 – menos",
+   "C": "alcalinos terrosos – 1 – menos",
+   "D": "alcalinos terrosos – 2 – menos",
+   "E": "alcalinos terrosos – 2 – mais"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6585-Q021": {
+  "motivo": "equilíbrio químico desenhado transcrito em KaTeX; sublinhado de rodapé removido da alternativa E",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O pH determina a dureza total – quantidade de sais de cálcio e magnésio dissolvidos – num aquário. Considerando o equilíbrio químico a seguir, em pH = 6,8,\n\n\\(\\mathrm{Ca^{2+}(aq) + 2\\,HCO_3^{-}(aq) \\rightleftharpoons CaCO_3(s) + H_2O(\\ell) + CO_2(g)}\\)\n\ne a adequação do pH para 7,2 para abrigar um peixe betta, conclui-se que ocorrerá"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6686-Q022": {
+  "motivo": "enunciado com itens I e II reordenado conforme o recorte; imagem 1 não aparece no recorte (só o número da questão)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considere fatos ocorridos em agosto de 2022.\n\nI. O Paquistão está experimentando um sério problema ambiental há muito tempo. Os satélites detectaram aproximadamente 86.600 quilômetros quadrados de áreas inundadas cumulativas no Paquistão, cerca de 10% da área total do país. Dois terços das áreas inundadas são terras agrícolas. As Nações Unidas estimam que trinta e três milhões de pessoas estão potencialmente expostas a essas inundações.\n\n(Disponível em: https://g1.globo.com. Adaptado)\n\nII. As inundações e deslizamentos de terra causados pelas chuvas na Índia já deixaram pelo menos 50 mortos nos últimos três dias, segundo informações divulgadas ontem por autoridades locais.\n\n(Disponível em: https://www.uol.com.br. Adaptado)\n\nOs fatos divulgados estão relacionados"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6686-Q026": {
+  "motivo": "fórmula M = log A − log A0 e frase reordenadas conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)1935, é uma escala logarítmica.*$",
+    "A escala Richter (M), desenvolvida por Charles Richter em 1935, é uma escala logarítmica que mede a magnitude (em graus) de um terremoto. A magnitude depende da amplitude das ondas produzidas pela liberação de energia de um terremoto e é dada por:\n\n\\(M = \\log A - \\log A_0\\),\n\nem que M: magnitude, A: amplitude máxima, \\(A_0\\): amplitude de referência. Se compararmos um terremoto de magnitude de 7,6 graus com um de 8,6 graus, na escala Richter, podemos corretamente afirmar que as amplitudes das ondas do terremoto de 8,6 graus são"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6695-Q002": {
+  "motivo": "recorte é a página inteira: removidas as instruções da capa (imagens 1-5) e restaurado o texto lido do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Atenção: Para responder às questões de números 1 a 8, considere o texto a seguir.\n\nA batalha entre o bem e o mal\n\nHá religiões dualistas, que reconhecem a existência de dois poderes opostos: o bem e o mal. As religiões dualistas floresceram por mais de mil anos. Ao contrário do monoteísmo, o dualismo acredita que o mal é um poder independente, nem criado pelo Deus bom e nem subordinado a ele.\n\nO dualismo é uma visão de mundo muito atraente, porque tem uma resposta simples e sucinta para o famoso problema do mal, uma das preocupações fundamentais do pensamento humano. “Por que há mal no mundo? Por que há sofrimento? Por que acontecem coisas ruins com pessoas boas?” Os monoteístas têm de praticar uma ginástica intelectual para explicar como um Deus onisciente, todo-poderoso e perfeitamente bom permite tanto sofrimento no mundo. Uma explicação conhecida é que essa é a maneira que Deus encontrou de dotar os humanos de livre-arbítrio. Se não houvesse mal, os humanos não poderiam escolher entre o bem e o mal; por conseguinte, não haveria livre-arbítrio.\n\nCom efeito, muitos escolhem o mal, e, de acordo com o relato monoteísta padrão, essa escolha deve ter como consequência a punição divina. Se Deus escolhesse de antemão que determinada pessoa usaria seu livre-arbítrio para escolher o mal, e que, em consequência, ela seria punida por isso, por que Deus a criaria? Os teólogos escreveram inúmeros livros para responder a tais perguntas. Alguns consideram as respostas convincentes. Outros não. O que é inegável é que os monoteístas têm dificuldade de lidar com o problema do mal.\n\nPara os dualistas, é fácil explicar o mal. Coisas ruins acontecem até mesmo para pessoas boas porque o mundo não é governado tão somente por um Deus bom. Há um poder maligno independente à solta no mundo. O poder maligno faz coisas ruins.\n\nOutro conceito dualista essencial era a nítida distinção entre corpo e alma, entre matéria e espírito. Afirma-se que o Deus bom criou o espírito e a alma, ao passo que a matéria e o corpo foram criação do Deus mau. O homem, de acordo com essa visão, serve como um campo de batalha entre a alma boa e o corpo mau.\n\n(Adaptado de: HARARI, Yuval Noah. Sapiens. Uma breve história da humanidade. Trad. Janaína Marcoantonio. Porto Alegre, L&PM, 2018, p. 228-229)\n\nCom base no primeiro parágrafo do texto, deve-se concluir que"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6695-Q025": {
+  "motivo": "frações lidas do recorte; removido ruído de OCR no início",
+  "statement_sub": [
+   [
+    "^JJMAIA NAUM\\s*",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{32!}\\)",
+   "B": "\\(\\dfrac{6}{32!}\\)",
+   "C": "\\(\\dfrac{1}{26!}\\)",
+   "D": "\\(\\dfrac{1}{4960}\\)",
+   "E": "\\(\\dfrac{3}{2480}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6704-Q025": {
+  "motivo": "frações lidas do recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{24}{31}\\)",
+   "B": "\\(\\dfrac{4}{5}\\)",
+   "C": "\\(\\dfrac{24}{29}\\)",
+   "D": "\\(\\dfrac{6}{7}\\)",
+   "E": "\\(\\dfrac{8}{9}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6704-Q028": {
+  "motivo": "alternativas em fração lidas do recorte; imagem 1 (gráfico) mantida",
+  "alternativas": {
+   "A": "\\(\\dfrac{\\pi}{3}\\)",
+   "B": "\\(\\dfrac{2\\pi}{5}\\)",
+   "C": "\\(\\dfrac{5\\pi}{12}\\)",
+   "D": "\\(\\dfrac{4\\pi}{9}\\)",
+   "E": "\\(\\dfrac{\\pi}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6704E-Q008": {
+  "motivo": "alternativas com núcleo e tempo lidas do recorte",
+  "alternativas": {
+   "A": "\\(^{69}_{31}\\mathrm{Ga}\\) e 5,7",
+   "B": "\\(^{68}_{30}\\mathrm{Zn}\\) e 5,7",
+   "C": "\\(^{68}_{30}\\mathrm{Zn}\\) e 6,8",
+   "D": "\\(^{68}_{29}\\mathrm{Cu}\\) e 5,7",
+   "E": "\\(^{68}_{29}\\mathrm{Cu}\\) e 6,8"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "_fora": {
+  "P6589-Q002": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6589-Q003": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6589-Q004": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6589-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6589-Q006": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6597-Q002": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6597-Q003": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6597-Q004": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6597-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6602-Q002": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6602-Q003": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6602-Q004": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6602-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6602-Q006": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6657-Q002": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6657-Q003": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6657-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6657-Q006": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6657-Q009": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6657-Q010": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6695-Q001": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6698-Q001": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6698-Q003": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6698-Q004": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6698-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6698-Q006": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6698-Q007": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q001": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q004": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q006": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q007": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q008": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6701-Q009": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q001": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q004": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q005": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q006": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q007": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q008": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir",
+  "P6704-Q009": "item das instruções da capa da prova (recorte cortado no meio da linha), não é questão: sem enunciado nem alternativas para conferir"
+ }
+}

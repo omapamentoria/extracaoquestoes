@@ -1,0 +1,193 @@
+{
+ "P6577-Q010": {
+  "motivo": "recorte: 'des-/cuidada' é quebra de linha (palavra descuidada); 'desa-/tino' já estava junto; 'encaminhá-los', 'removê-lo', 'acompanhar-lhe' têm hífen de verdade",
+  "alt_sub": {
+   "C": [
+    "des-cuidada",
+    "descuidada"
+   ]
+  }
+ },
+ "P6581-Q001": {
+  "motivo": "recorte: 'estaciona-/mento' (texto) e 'solucio-/nará' (E) são quebras de linha; 'pré-reconhecidas', 'fala-se', 'dispensando-o' têm hífen de verdade",
+  "statement_sub": [
+   [
+    "estaciona-\\*\\n\\n\\*mento",
+    "estacionamento"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "solucio-nará",
+    "solucionará"
+   ]
+  }
+ },
+ "P6581-Q005": {
+  "motivo": "recorte: 'aço-/rianos' é quebra de linha (açorianos); removido da alternativa E o cabeçalho da próxima questão ('Atenção: ... 6 a 8 ...') que o extrator colou, não faz parte da alternativa",
+  "alternativas": {
+   "E": "para ilustrar **Feito a mãos**, foram escolhidos artesãos açorianos que desenharam brinquedos portugueses nas sopeiras e travessas que fabricam."
+  }
+ },
+ "P6581-Q006": {
+  "motivo": "recorte: 'tratáva-/mos' (texto) e 'aglu-/tinadamente' (B) são quebras de linha; 'tem-se' tem hífen de verdade. Obs.: a numeração de linha '5' fica antes de 'os bichos' (início da linha 5 no PDF era 'mos')",
+  "statement_sub": [
+   [
+    "tratáva-\\*\\n\\n5 \\*mos ",
+    "tratávamos*\n\n5 *"
+   ]
+  ],
+  "alt_sub": {
+   "B": [
+    "agluti-nadamente",
+    "aglutinadamente"
+   ]
+  }
+ },
+ "P6585-Q011": {
+  "motivo": "conferido com o recorte: confere (injetá-la, recém-saídas, duplas-hélices têm hífen de verdade; sem hífen incerto)"
+ },
+ "P6585-Q036": {
+  "motivo": "recorte: 'isoa-/mílico' é quebra de linha (isoamílico)",
+  "statement_sub": [
+   [
+    "isoa-mílico",
+    "isoamílico"
+   ]
+  ]
+ },
+ "P6589-Q009": {
+  "motivo": "recorte: 'exces-/são' é quebra de linha; a prova grafa 'excessão' (mantido, cópia fiel); 'convencê-la', 'advertir-lhe' têm hífen de verdade",
+  "alt_sub": {
+   "E": [
+    "exces-são",
+    "excessão"
+   ]
+  }
+ },
+ "P6589-Q014": {
+  "motivo": "conferido com o recorte: confere (células-guarda, afirmou-se têm hífen de verdade)"
+ },
+ "P6593-Q027": {
+  "motivo": "recorte: 'vome-/ronasal' é quebra de linha (vomeronasal)",
+  "alt_sub": {
+   "D": [
+    "vome-ronasal",
+    "vomeronasal"
+   ]
+  }
+ },
+ "P6593-Q032": {
+  "motivo": "recorte: 'euca-/riótico' é quebra de linha (eucariótico)",
+  "statement_sub": [
+   [
+    "euca-riótico",
+    "eucariótico"
+   ]
+  ]
+ },
+ "P6597-Q022": {
+  "motivo": "recorte: 'eri-/çamento' é quebra de linha (eriçamento); 'ho-/meostasia' já estava junto",
+  "statement_sub": [
+   [
+    "eri-çamento",
+    "eriçamento"
+   ]
+  ]
+ },
+ "P6602-Q008": {
+  "motivo": "recorte mostra só a questão 8 ('O trecho justifica a seguinte assertiva:'); o extrator colou antes o enunciado das questões 2 a 7. Descartados os 73 primeiros parágrafos (questões 2-6), mantido o texto de Jorge Amado (base da 8), removida a questão 7 inteira e os cabeçalhos 'PUCCAMP-13'. Hífens: 'emaranha-/dos', 'tra-/ços', 'par-/ticularizando-o' são quebras de linha; 'descrevendo-o' etc. têm hífen de verdade",
+  "statement_sub": [
+   [
+    "PUCCAMP-13-Língua Portuguesa <u>Atenção:</u> Para responder às questões de números 7 a 9",
+    "<u>Atenção:</u> Para responder às questões de números 7 a 9"
+   ],
+   [
+    "(?s)\\n\\n7\\. O fragmento acima.*?\\n\\nPUCCAMP-13-Língua Portuguesa\\n\\n(?=O trecho justifica)",
+    "\n\n"
+   ]
+  ],
+  "descarta_inicio": 73,
+  "alt_sub": {
+   "A": [
+    "emaranha-\\* \\*dos",
+    "emaranhados"
+   ],
+   "C": [
+    "tra-\\*</u> <u>\\*ços",
+    "traços"
+   ],
+   "D": [
+    "par-ticularizando",
+    "particularizando"
+   ]
+  }
+ },
+ "P6602-Q010": {
+  "motivo": "conferido com o recorte: confere (recém-formados, adotá-la, lugar-comum têm hífen de verdade; princi-/palmente e con-/correntes já estavam juntos)"
+ },
+ "P6602-Q049": {
+  "motivo": "recorte: legenda da figura é uma fonte (URL) e 'embrio-/narios' é quebra de linha do endereço (anexos-embrionarios-dos-vertebrados.htm); é legenda, não texto solto",
+  "statement_sub": [
+   [
+    "embrio-narios",
+    "embrionarios"
+   ]
+  ]
+ },
+ "P6664-Q037": {
+  "motivo": "recorte: 'acome-/tiam' é quebra de linha (acometiam); demais alternativas conferem. Obs.: o rótulo 'História − Geografia' do enunciado não aparece no recorte (provável cabeçalho de seção)",
+  "alt_sub": {
+   "C": [
+    "acome-tiam",
+    "acometiam"
+   ]
+  }
+ },
+ "P6698E-Q013": {
+  "motivo": "recorte: 'eritro-/poiese' é quebra de linha (eritropoiese); 'sabe-se' tem hífen de verdade",
+  "statement_sub": [
+   [
+    "eritro-poiese",
+    "eritropoiese"
+   ]
+  ]
+ },
+ "P6701-Q041": {
+  "motivo": "recorte: 'apa-/rentemente', 'dó-/lar' (citação) e 'conversibi-/lidade' (E) são quebras de linha; 'Peça-chave' tem hífen de verdade",
+  "statement_sub": [
+   [
+    "apa-\\* \\*rentemente",
+    "aparentemente"
+   ],
+   [
+    "dó-\\* \\*lar",
+    "dólar"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "conversibi-lidade",
+    "conversibilidade"
+   ]
+  }
+ },
+ "P6704-Q020": {
+  "motivo": "recorte: 'supervisio-/nadas' é quebra de linha (supervisionadas); 'com-/pletarem' já estava junto",
+  "alt_sub": {
+   "B": [
+    "supervisio-nadas",
+    "supervisionadas"
+   ]
+  }
+ },
+ "P6570-Q021": {
+  "motivo": "questão visível no PDF PUC-CAMP_2008_1D_MEDICINA.pdf, página 4 do arquivo (impressa como página 6), coluna da direita, no topo, antes das 'Instruções: ... questões 22 a 25'; enunciado 'A parte da molécula cis-9-tricoseno mais indicada para ocorrer uma reação de adição é' (A) formada por ligações simples. (B) a que apresenta insaturação. (C) o grupo octila. (D) o grupo – (CH2)12 – (E) o grupo metila. Usa o texto-base das questões 20 e 21 (feromônio cis-9-tricoseno, coluna da esquerda)"
+ },
+ "_fora": {
+  "P6657-Q008": "não é questão: é o item 8 das instruções da capa/livrete ('As respostas às Questões Discursivas ... SIGA TODAS AS INSTRUÇÕES CONSTANTES DESTA QUESTÃO.'), sem alternativas nem enunciado de prova; recorte confirma",
+  "P6602-Q001": "não é questão: item 1 das instruções da capa do caderno ('Escreva na capa, em local próprio, o seu NÚMERO DE ...'), sem alternativas; não há gabarito no oficial",
+  "P6701-Q002": "não é questão: item 2 das instruções da capa ('Capa deste Livrete de Questões: escreva o seu NOME COMPLETO...'), sem alternativas; não há gabarito no oficial",
+  "P6701-Q003": "não é questão: item 3 das instruções ('Formulário de Respostas: escreva o seu NOME COMPLETO e ASSINE.'), sem alternativas; não há gabarito no oficial"
+ }
+}

@@ -1,0 +1,21 @@
+# Lotes do mutirão — puc_camp
+
+- `símbolo_01.md`: símbolo, 20 questões
+- `símbolo_02.md`: símbolo, 20 questões
+- `símbolo_03.md`: símbolo, 20 questões
+- `símbolo_04.md`: símbolo, 10 questões
+- `outro_01.md`: outro, 20 questões
+- `outro_02.md`: outro, 20 questões
+- `outro_03.md`: outro, 15 questões
+- `transcrição_01.md`: transcrição, 20 questões
+- `transcrição_02.md`: transcrição, 20 questões
+- `transcrição_03.md`: transcrição, 5 questões
+- `figura_01.md`: figura, 20 questões
+- `figura_02.md`: figura, 12 questões
+- `hífen_01.md`: hífen, 19 questões
+- `alternativas_01.md`: alternativas, 10 questões
+- `tabela_01.md`: tabela, 9 questões
+- `fórmula_01.md`: fórmula, 8 questões
+- `gabarito_01.md`: gabarito, 3 questões
+- `não_extraída_01.md`: não extraída, 1 questões
+- `classificacao.md`: classificação, 27 questões
