@@ -1,4 +1,31 @@
 {
+ "P7801-Q005": {
+  "alternativas": {
+   "A": "7 cm",
+   "B": "6 cm",
+   "C": "\\(2\\sqrt[3]{9}\\) cm",
+   "D": "\\(3\\sqrt[3]{6}\\) cm",
+   "E": "\\(2\\sqrt[3]{6}\\) cm"
+  },
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2016/P7801/img/Q005_figura.png"
+  ],
+  "motivo": "fórmulas das alternativas e a linha 'de lado x, e altura AE…' (que estava dentro da imagem) lidas no recorte; figura recortada de novo sem essa linha",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura representa uma pirâmide com base quadrada ABCD de lado x, e altura \\(\\overline{AE}\\) de medida \\(\\frac{3x}{4}\\).\n\n{{imgx:1}}\n\nSe o volume dessa pirâmide é igual a 54 cm<sup>3</sup>, x é igual a"
+   ]
+  ]
+ },
  "P7801-Q006": {
   "alternativas": {
    "A": "\\(y=\\log_{\\frac12} x\\) e \\(y=\\log_{\\frac12} 2x\\)",
@@ -16,12 +43,69 @@
    6
   ]
  },
+ "P7801-Q007": {
+  "alternativas": {
+   "A": "\\(X+Y\\cdot\\begin{bmatrix}1&1\\\\0{,}95&0{,}95\\end{bmatrix}\\)",
+   "B": "\\(X+1{,}95\\cdot Y^{2}\\)",
+   "C": "\\(X+2{,}9\\cdot Y\\)",
+   "D": "\\(X+Y\\cdot\\begin{bmatrix}1&2{,}9\\\\1&1{,}9\\end{bmatrix}\\)",
+   "E": "\\(X^{t}+\\begin{bmatrix}1&0{,}95\\\\1&0{,}95\\end{bmatrix}\\cdot Y^{t}\\)"
+  },
+  "motivo": "alternativas (operações com matrizes) lidas no recorte; as matrizes X e Y ficam como imagem (figura com rótulos de linhas e colunas)",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7801-Q016": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7801-Q017": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
   "statement_sub": [
    [
     "limoei\\-ros",
     "limoeiros"
+   ]
+  ]
+ },
+ "P7801-Q029": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7801-Q034": {
+  "motivo": "vetor \\(\\vec{E}\\) (desenhado) recolocado depois de 'empuxo', lendo o recorte",
+  "statement_sub": [
+   [
+    "módulo do\\n\\nempuxo\\s*[-]*\\s*exercido",
+    "módulo do empuxo \\(\\vec{E}\\) exercido"
+   ]
+  ]
+ },
+ "P7801-Q036": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "Pela\\ observação\\ da\\ figura,\\ constata\\-se\\ que\\ a\\ lente\\ 1\\ é\\\n\\\ne\\ a\\ imagem\\ por\\ ela\\ formada\\ é\\\n\\\ne\\ que\\ a\\ lente\\ 2\\ é\\\n\\\ne\\ a\\ imagem\\ por\\ ela\\ formada\\ é\\ \\ \\\n\\.",
+    "Pela observação da figura, constata-se que a lente 1 é ______ e a imagem por ela formada é ______ e que a lente 2 é ______ e a imagem por ela formada é ______."
+   ]
+  ]
+ },
+ "P7801-Q038": {
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2016/P7801/img/Q038_figura.png"
+  ],
+  "motivo": "vetores lidos no recorte; a grade (tabela vazia) e as cargas/vetores são uma figura só: recortada da página 13",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma carga puntiforme Q<sub>1</sub>, positiva, encontra-se fixa no plano cartesiano indicado na figura. Ela gera um campo elétrico ao seu redor, representado pelos vetores \\(\\vec{E}_F\\) e \\(\\vec{E}_G\\), nos pontos F e G, respectivamente.\n\n{{imgx:1}}\n\nUma segunda carga puntiforme Q<sub>2</sub>, também positiva, com Q<sub>1</sub> = Q<sub>2</sub>, deve ser fixa no mesmo plano, de maneira que o campo elétrico resultante no ponto P, devido às presenças de Q<sub>1</sub> e Q<sub>2</sub>, seja nulo. Para que se consiga esse efeito, a carga Q<sub>2</sub> deve ser fixa no ponto"
    ]
   ]
  },
@@ -63,12 +147,8 @@
   "imagens_extra": [
    "_banco/questoes/Famerp/2016/P7801/img/Q055_img1.png"
   ],
-  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada texto-base acrescentado (lido no recorte da página): pertence às questões 56 a 58",
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 56 a 58",
   "statement_sub": [
-   [
-    "lioti\\-ronina",
-    "liotironina"
-   ],
    [
     "\\A",
     "As questões de **56** a **58** referem-se à liotironina, um hormônio produzido pela glândula tireoide, também conhecido como T3.\n\n{{imgx:1}}\n\n"
@@ -89,6 +169,64 @@
    ]
   ]
  },
+ "P7801-Q059": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7801-Q060": {
+  "alt_sub": {
+   "E": [
+    " Leia o texto de Marilda Rebouças para responder às questões \\*\\*61\\*\\* e \\*\\*62\\*\\*\\.",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [],
+  "motivo": "texto-base das questões 61 a 62 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte seta de equilíbrio (imagem) recolocada no texto: C (s) + CO2 (g) ⇌ 2CO (g)",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ],
+   [
+    "O\\ rendimento\\ em\\ CO\\ \\(\\*g\\*\\)\\ desse\\ equilíbrio\\ aumenta\\ com\\ o\\ aumento\\ da\\\n\\\n,\\ com\\ a\\ diminuição\\ da\\\n\\\ne\\ não\\ se\\ altera\\ pela\\ adição\\ de\\\n\\\n\\.",
+    "O rendimento em CO (*g*) desse equilíbrio aumenta com o aumento da ______, com a diminuição da ______ e não se altera pela adição de ______."
+   ],
+   [
+    "\\{\\{img:1\\}\\}\\n\\nC \\(\\*s\\*\\) \\+ CO<sub>2</sub> \\(\\*g\\*\\) 2CO \\(\\*g\\*\\) ; ∆H = \\+ 88 kJ / mol de CO \\(\\*g\\*\\) O rendimento",
+    "C (*s*) + CO<sub>2</sub> (*g*) ⇌ 2CO (*g*) ; ∆H = + 88 kJ / mol de CO (*g*)\n\nO rendimento"
+   ]
+  ]
+ },
+ "P7801-Q061": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Surrealismo*, 1986.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 61 a 62",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Marilda Rebouças para responder às questões **61** e **62**.\n\nA primeira manifestação surrealista aconteceu em 1924 com a divulgação do panfleto “Um cadáver”, a propósito da morte de Anatole France, prêmio Nobel de literatura. Os surrealistas não estavam interessados no estilo límpido, nem no famoso ceticismo desse escritor consagrado e, por isso mesmo, alvo perfeito para o grupo de jovens lobos mostrarem suas garras. Numa linguagem violenta, afirmavam que acabava de morrer “um pouco da servilidade humana”. E, como esperavam, a repercussão foi enorme. Como consequência funesta, Breton e Aragon perderam o emprego oferecido pelo colecionador Jacques Doucet.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7801-Q062": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Surrealismo*, 1986.)"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 61 a 62",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Marilda Rebouças para responder às questões **61** e **62**.\n\nA primeira manifestação surrealista aconteceu em 1924 com a divulgação do panfleto “Um cadáver”, a propósito da morte de Anatole France, prêmio Nobel de literatura. Os surrealistas não estavam interessados no estilo límpido, nem no famoso ceticismo desse escritor consagrado e, por isso mesmo, alvo perfeito para o grupo de jovens lobos mostrarem suas garras. Numa linguagem violenta, afirmavam que acabava de morrer “um pouco da servilidade humana”. E, como esperavam, a repercussão foi enorme. Como consequência funesta, Breton e Aragon perderam o emprego oferecido pelo colecionador Jacques Doucet.\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
  "P7801-Q065": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
   "statement_sub": [
@@ -98,6 +236,104 @@
    ]
   ]
  },
+ "P7805-Q003": {
+  "motivo": "fração 12/5 estava como imagem solta no começo; recolocada no texto lendo o recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "o que equivale a de uma colher de chá rasa\\n\\npor indivíduo",
+    "o que equivale a \\(\\frac{12}{5}\\) de uma colher de chá rasa por indivíduo"
+   ]
+  ]
+ },
+ "P7805-Q005": {
+  "alternativas": {
+   "A": "\\(\\frac{7\\pi}{36}\\)",
+   "B": "\\(\\frac{31\\pi}{162}\\)",
+   "C": "\\(\\frac{5\\pi}{27}\\)",
+   "D": "\\(\\frac{65\\pi}{324}\\)",
+   "E": "\\(\\frac{16\\pi}{81}\\)"
+  },
+  "motivo": "enunciado (arcos e semicircunferência) e alternativas lidos no recorte; a alternativa E estava vazia e foi lida na página 3 (16π/81)",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma circunferência trigonométrica de centro C e origem dos arcos em O, foram marcados os pontos P e Q, sendo que as medidas dos arcos \\(\\overset{\\frown}{OP}\\) e \\(\\overset{\\frown}{OQ}\\) são iguais, respectivamente, a α e 2α, conforme indica a figura.\n\n{{img:1}}\n\nSabendo-se que Q’ é a projeção ortogonal de Q sobre o eixo y, que λ é uma semicircunferência de diâmetro \\(\\overline{CQ'}\\) e que sen α = \\(\\frac{1}{3}\\), a área da região colorida na figura é"
+   ]
+  ]
+ },
+ "P7805-Q006": {
+  "alternativas": {
+   "A": "\\(\\frac{1}{425}\\)",
+   "B": "\\(\\frac{1}{625}\\)",
+   "C": "\\(\\frac{1}{289}\\)",
+   "D": "\\(\\frac{1}{825}\\)",
+   "E": "\\(\\frac{1}{51}\\)"
+  },
+  "motivo": "tabela transcrita, fração 1/17 recolocada no texto e alternativas lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O banco de sangue de um hospital possui 100 bolsas de sangue, cada uma obtida de um doador diferente. As bolsas estão distribuídas por grupo sanguíneo, conforme mostra a tabela.\n\n| Grupo sanguíneo | Número de bolsas |\n|---|---|\n| O | 45 |\n| A | 29 |\n| B | 22 |\n| AB | 4 |\n| Total | 100 |\n\nDois dos 100 doadores das bolsas indicadas na tabela pretendem voltar ao hospital para fazer nova doação de uma bolsa de sangue cada um. Considerando que os dados da tabela não tenham se alterado até que essas duas pessoas voltem a fazer sua doação, a probabilidade de que a proporção de bolsas do grupo sanguíneo AB, desse hospital, passe a ser igual a \\(\\frac{1}{17}\\) do total de bolsas após essas duas novas doações é de"
+   ]
+  ]
+ },
+ "P7805-Q007": {
+  "alternativas": {
+   "A": "\\(\\frac{36}{5}\\)",
+   "B": "7",
+   "C": "\\(\\frac{37}{5}\\)",
+   "D": "\\(\\frac{34}{5}\\)",
+   "E": "\\(\\frac{32}{5}\\)"
+  },
+  "motivo": "alternativas (frações) lidas no recorte; o gráfico de f e g fica como imagem",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7805-Q010": {
+  "alternativas": {
+   "A": "\\(\\sqrt[20]{6{,}25}\\)",
+   "B": "\\(\\log_{1{,}6} 20\\)",
+   "C": "\\(\\log_{20} 6{,}25\\)",
+   "D": "\\(\\log_{20} 1{,}6\\)",
+   "E": "\\(\\sqrt[20]{1{,}6}\\)"
+  },
+  "motivo": "alternativas (raiz e logaritmos) lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
  "P7805-Q021": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
   "statement_sub": [
@@ -105,6 +341,25 @@
     "geopoliti\\-camente",
     "geopoliticamente"
    ]
+  ]
+ },
+ "P7805-Q026": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7805-Q034": {
+  "alternativas": {
+   "A": "\\(mv\\sqrt{2}\\)",
+   "B": "zero",
+   "C": "mv",
+   "D": "2mv",
+   "E": "\\(mv\\sqrt{3}\\)"
+  },
+  "motivo": "alternativas lidas no recorte (a B estava vazia: 'zero')",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
   ]
  },
  "P7805-Q037": {
@@ -119,6 +374,22 @@
    ]
   ]
  },
+ "P7805-Q038": {
+  "alternativas": {
+   "A": "zero",
+   "B": "\\(4\\cdot E\\)",
+   "C": "\\(\\sqrt{2}\\cdot E\\)",
+   "D": "\\(2\\cdot\\sqrt{2}\\cdot E\\)",
+   "E": "\\(4\\cdot\\sqrt{2}\\cdot E\\)"
+  },
+  "motivo": "alternativas lidas no recorte (a A estava vazia: 'zero')",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
  "P7805-Q043": {
   "alt_sub": {
    "E": [
@@ -127,6 +398,16 @@
    ]
   },
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada"
+ },
+ "P7805-Q056": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "A\\ mistura\\ conhecida\\ como\\ soro\\ fisiológico\\ é\\ um\\ exemplo\\ de\\ \\ \\\n,\\ na\\ qual\\ o\\\n\\\né\\ a\\ água\\ e\\ o\\ \\ \\\né\\ o\\ \\ \\\nde\\ sódio\\.",
+    "A mistura conhecida como soro fisiológico é um exemplo de ______, na qual o ______ é a água e o ______ é o ______ de sódio."
+   ]
+  ]
  },
  "P7805-Q067": {
   "apos_alternativas": "",
@@ -190,6 +471,9 @@
    ]
   ]
  },
+ "P7810-Q028": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7810-Q045": {
   "alt_sub": {
    "C": [
@@ -198,6 +482,9 @@
    ]
   },
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada"
+ },
+ "P7810-Q046": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
  },
  "P7810-Q052": {
   "motivo": "tabela conferida no recorte; fórmulas com índices corrigidas (Fe2O3.H2O, Fe2O3)",
@@ -212,17 +499,160 @@
    ]
   ]
  },
+ "P7810-Q054": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "Sulfato\\ de\\ amônio\\ e\\ nitrato\\ de\\ potássio\\ são\\ compostos\\ \\ \\\n,\\ classificados\\ como\\\n\\\n,\\ amplamente\\ empregados\\ na\\ composição\\ de\\ \\ \\\n\\.",
+    "Sulfato de amônio e nitrato de potássio são compostos ______, classificados como ______, amplamente empregados na composição de ______."
+   ]
+  ]
+ },
+ "P7810-Q064": {
+  "alternativas": {
+   "A": "\\(\\dfrac{4\\cdot\\omega}{3}\\)",
+   "B": "\\(\\dfrac{\\omega}{2}\\)",
+   "C": "\\(\\omega\\)",
+   "D": "\\(\\dfrac{3\\cdot\\omega}{4}\\)",
+   "E": "\\(2\\cdot\\omega\\)"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7810-Q068": {
+  "motivo": "tabela estava só como imagem; transcrita célula por célula do recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Região do espectro eletromagnético | Faixa de frequência (Hz) |\n|---|---|\n| Ondas de rádio | < 3,0 × 10<sup>9</sup> |\n| Micro-ondas | 3,0 × 10<sup>9</sup> a 3,0 × 10<sup>12</sup> |\n| Infravermelho | 3,0 × 10<sup>12</sup> a 4,3 × 10<sup>14</sup> |\n| Visível | 4,3 × 10<sup>14</sup> a 7,5 × 10<sup>14</sup> |\n| Ultravioleta | 7,5 × 10<sup>14</sup> a 3,0 × 10<sup>17</sup> |\n| Raios X | 3,0 × 10<sup>17</sup> a 3,0 × 10<sup>19</sup> |\n| Raios gama | > 3,0 × 10<sup>19</sup> |"
+   ]
+  ]
+ },
+ "P7810-Q072": {
+  "alternativas": {
+   "A": "\\(\\dfrac{3\\sqrt{3}}{2}\\)",
+   "B": "\\(\\dfrac{6\\sqrt{3}}{5}\\)",
+   "C": "\\(\\dfrac{4\\sqrt{3}}{3}\\)",
+   "D": "\\(3\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{3}\\)"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7810-Q074": {
+  "motivo": "fração 7/2 (desenhada) recolocada no texto, lendo o recorte",
+  "statement_sub": [
+   [
+    "conjunto\\n\\n\\{3,",
+    "conjunto {3,"
+   ],
+   [
+    "é igual a [-]*\\. Dessa\\n\\nforma",
+    "é igual a \\(\\dfrac{7}{2}\\). Dessa forma"
+   ]
+  ]
+ },
+ "P7810-Q075": {
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{6}\\)",
+   "D": "\\(\\frac{5}{6}\\)",
+   "E": "\\(\\frac{1}{2}\\)"
+  },
+  "motivo": "alternativas (frações) lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7810-Q077": {
+  "motivo": "raiz −1/2 estava como imagem solta; recolocada no texto lendo o recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabendo-se que uma das raízes da equação algébrica 2x<sup>3</sup> – 3x<sup>2</sup> – 72x – 35 = 0 é \\(-\\frac{1}{2}\\), a soma das outras duas raízes é igual a"
+   ]
+  ]
+ },
+ "P7810-Q079": {
+  "alternativas": {
+   "A": "\\(\\pi+2\\sqrt{3}\\)",
+   "B": "\\(\\dfrac{\\pi+3\\sqrt{3}}{2}\\)",
+   "C": "\\(\\pi+3\\sqrt{3}\\)",
+   "D": "\\(\\dfrac{2\\pi+6\\sqrt{3}}{3}\\)",
+   "E": "\\(\\pi+\\sqrt{3}\\)"
+  },
+  "motivo": "enunciado (M e N pontos médios de AB e BC, área do triângulo equilátero) e alternativas lidos no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As tomografias computadorizadas envolvem sobreposição de imagens e, em algumas situações, é necessário conhecer a área da região de intersecção das imagens sobrepostas. Na figura, um triângulo equilátero ABC se sobrepõe a um círculo de centro N e raio NB = NC = NM, com M e N sendo pontos médios, respectivamente, de \\(\\overline{AB}\\) e \\(\\overline{BC}\\).\n\n{{img:1}}\n\nSendo a área de triângulo equilátero de lado \\(\\ell\\) igual a \\(\\dfrac{\\ell^{2}\\sqrt{3}}{4}\\) e a área de círculo de raio r igual a πr<sup>2</sup>, se o lado do triângulo ABC medir 4 cm, então, a área de intersecção entre o triângulo e o círculo, em cm<sup>2</sup>, será igual a"
+   ]
+  ]
+ },
+ "P7810-Q080": {
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{5}}{4}\\)",
+   "B": "\\(\\dfrac{\\sqrt{3}}{4}\\)",
+   "C": "\\(\\dfrac{\\sqrt{2}}{3}\\)",
+   "D": "\\(\\dfrac{\\sqrt{5}}{5}\\)",
+   "E": "\\(\\dfrac{\\sqrt{6}}{4}\\)"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
  "P7815-Q003": {
   "apos_alternativas": "",
   "atualiza_texto": true,
   "fontes": [
    "(*A descoberta do mundo*, 1999.)"
   ],
-  "motivo": "texto-base das questões 4 a 5 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "motivo": "texto-base das questões 4 a 5 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
   "statement_sub": [
    [
     "\\{\\{fonte:1\\}\\}\\n*",
     ""
+   ],
+   [
+    "A\\ palavra\\ “disponível”\\ modifica\\ o\\ sentido\\ da\\ palavra\\\n\\\n,\\ e\\ a\\ palavra\\ “seu”\\ retoma\\ o\\ sentido\\ da\\ palavra\\ \\ \\\n\\.",
+    "A palavra “disponível” modifica o sentido da palavra ______, e a palavra “seu” retoma o sentido da palavra ______."
    ]
   ]
  },
@@ -301,6 +731,165 @@
    ]
   ]
  },
+ "P7815-Q030": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7815-Q031": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7815-Q032": {
+  "motivo": "título da figura (Projeção de Robinson) estava depois da imagem; recolocado antes, como no recorte",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nProjeção de Robinson",
+    "Projeção de Robinson\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P7815-Q042": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "De\\ acordo\\ com\\ o\\ texto,\\ a\\ ovelha\\ Polly\\ foi\\ gerada\\ pela\\ fusão\\ de\\ um\\ óvulo\\ anucleado\\ com\\ uma\\ célula\\\n\\\nsubmetida\\ à\\ técnica\\ de\\\n\\\n\\.",
+    "De acordo com o texto, a ovelha Polly foi gerada pela fusão de um óvulo anucleado com uma célula ______ submetida à técnica de ______."
+   ]
+  ]
+ },
+ "P7815-Q049": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7815-Q053": {
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2019/P7815/img/Q053_tabela.png"
+  ],
+  "motivo": "tabela (com fórmulas estruturais desenhadas) saiu embaralhada; substituída pela imagem da tabela recortada da página 16",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Umectantes são substâncias que apresentam grande afinidade por moléculas de água e, por isso, têm a propriedade de manter a umidade dos materiais, sendo adicionados a bolos, bolachas, panetones e outros alimentos. A tabela a seguir apresenta algumas substâncias utilizadas na preparação de alimentos.\n\n{{imgx:1}}\n\nA substância presente na tabela que possui composição adequada para atuar como umectante é"
+   ]
+  ]
+ },
+ "P7815-Q056": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "A\\ combinação\\ dos\\ elementos\\ Ca\\ e\\ Br\\ forma\\ uma\\ substância\\ solúvel\\ em\\ água,\\ de\\ fórmula\\\n\\\n\\.\\ Uma\\ solução\\ aquosa\\ dessa\\ substância\\ é\\ classificada\\ como\\\n\\\nde\\ eletricidade\\.",
+    "A combinação dos elementos Ca e Br forma uma substância solúvel em água, de fórmula ______. Uma solução aquosa dessa substância é classificada como ______ de eletricidade."
+   ]
+  ]
+ },
+ "P7815-Q066": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7815-Q069": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7815-Q070": {
+  "alternativas": {
+   "A": "nulo",
+   "B": "↗",
+   "C": "↑",
+   "D": "→",
+   "E": "↙"
+  },
+  "motivo": "alternativas eram setas desenhadas (vetores): escritas com as setas ↗ ↑ → ↙, como no recorte; A = nulo",
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P7815-Q073": {
+  "alternativas": {
+   "A": "\\(4\\sqrt{2}\\) cm",
+   "B": "\\(\\dfrac{4\\sqrt{2}}{3}\\) cm",
+   "C": "\\(\\dfrac{3\\sqrt{2}}{4}\\) cm",
+   "D": "\\(\\dfrac{4\\sqrt{3}}{3}\\) cm",
+   "E": "\\(\\dfrac{3\\sqrt{3}}{4}\\) cm"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7815-Q074": {
+  "alternativas": {
+   "A": "\\(-\\dfrac{4}{3}\\)",
+   "B": "\\(\\dfrac{5}{3}\\)",
+   "C": "\\(\\dfrac{1}{2}\\)",
+   "D": "\\(\\dfrac{3}{2}\\)",
+   "E": "\\(\\dfrac{4}{3}\\)"
+  },
+  "motivo": "conjunto ℝ→ℝ (imagem solta no começo) recolocado no texto e alternativas lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "f: → ,",
+    "f: \\(\\mathbb{R}\\to\\mathbb{R}\\),"
+   ]
+  ]
+ },
+ "P7815-Q078": {
+  "motivo": "conjuntos (ℝ₊* e ℝ) estavam como imagens soltas; recolocados no texto lendo o recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica os gráficos das funções f e g, definidas de \\(\\mathbb{R}_{+}^{*}\\) em \\(\\mathbb{R}\\), cujas leis são, respectivamente, f(x) = 4 log x e g(x) = 3 log x.\n\n{{img:2}}\n\nO valor de m, indicado na figura, é igual a"
+   ]
+  ]
+ },
+ "P7815-Q080": {
+  "alternativas": {
+   "A": "\\(-\\dfrac{1}{2}\\)",
+   "B": "1",
+   "C": "\\(\\dfrac{1}{2}\\)",
+   "D": "–1",
+   "E": "0"
+  },
+  "motivo": "matrizes (M e M⁻¹) estavam como imagens soltas e a frase saiu cortada; texto e alternativas lidos no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A matriz quadrada \\(M=\\begin{bmatrix}-1&0\\\\0&2\\end{bmatrix}\\) representa uma mensagem codificada. A mensagem decodificada é a matriz quadrada \\(M^{-1}=\\begin{bmatrix}x&y\\\\z&w\\end{bmatrix}\\), tal que \\(M^{-1}\\) é a inversa da matriz M. Sendo assim, o valor de x + y + z + w é"
+   ]
+  ]
+ },
+ "P7821-Q001": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7821-Q007": {
   "apos_alternativas": "",
   "atualiza_texto": true,
@@ -354,6 +943,159 @@
    ]
   ]
  },
+ "P7821-Q044": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "Na\\ orelha\\ humana\\ encontram\\-se\\ os\\ ossículos\\ martelo,\\ bigorna\\ e\\ estribo,\\ que\\ são\\ essenciais\\ ao\\ fenômeno\\ da\\ audição\\.\\ Essas\\ estruturas\\ ficam\\ localizadas\\ na\\ orelha\\\n\\\n,\\ apresentam\\ células\\ derivadas\\ do\\ tecido\\\n\\\ne\\ são\\ ricas\\ em\\ \\ \\\n\\.",
+    "Na orelha humana encontram-se os ossículos martelo, bigorna e estribo, que são essenciais ao fenômeno da audição. Essas estruturas ficam localizadas na orelha ______, apresentam células derivadas do tecido ______ e são ricas em ______."
+   ]
+  ]
+ },
+ "P7821-Q053": {
+  "motivo": "tabela estava só como imagem; transcrita célula por célula do recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Substância | I | II | III | IV |\n|---|---|---|---|---|\n| Solubilidade em água | imiscível | miscível | miscível | miscível |\n| Condução de eletricidade em solução aquosa | não | sim | sim | não |\n| Condução de eletricidade no estado líquido | sim | sim | não | não |"
+   ]
+  ]
+ },
+ "P7821-Q057": {
+  "alternativas": {
+   "A": "ZnCO<sub>3</sub> (*s*) → ZnO (*s*) + CO (*g*) + \\(\\frac{1}{2}\\) O<sub>2</sub> (*g*) + 71,5 kJ",
+   "B": "ZnCO<sub>3</sub> (*s*) + 71,5 kJ → ZnO (*s*) + CO (*g*) + \\(\\frac{1}{2}\\) O<sub>2</sub> (*g*)",
+   "C": "ZnCO<sub>3</sub> (*s*) + 71,5 kJ → ZnO<sub>2</sub> (*s*) + CO (*g*)",
+   "D": "ZnCO<sub>3</sub> (*s*) → ZnO (*s*) + CO<sub>2</sub> (*g*) + 71,5 kJ",
+   "E": "ZnCO<sub>3</sub> (*s*) + 71,5 kJ → ZnO (*s*) + CO<sub>2</sub> (*g*)"
+  },
+  "motivo": "setas das equações e ½ O₂ recolocados nas alternativas, lendo o recorte; imagem solta do começo (índice 3) retirada",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P7821-Q059": {
+  "motivo": "nêutron (¹₀n) e partícula beta (⁰₋₁β), que eram imagens soltas, e as quebras de linha embaralhadas refeitas lendo o recorte",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O urânio-235, ao ser bombardeado por um nêutron \\(\\left({}^{1}_{0}n\\right)\\), forma dois nuclídeos radioativos: o bário-144, que decai emitindo partículas beta \\(\\left({}^{\\;0}_{-1}\\beta\\right)\\), e o nuclídeo X. Esse bombardeamento produz também três nêutrons, que colidirão com outros núcleos de urânio, causando uma reação em cadeia. O nuclídeo produzido pelo decaimento do bário-144 e o nuclídeo X são, respectivamente,"
+   ]
+  ]
+ },
+ "P7821-Q062": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7821-Q063": {
+  "motivo": "texto conferido no recorte (E e Q com índices INICIAL/FINAL já corretos); só as quebras de linha foram desfeitas",
+  "statement_sub": [
+   [
+    "(?s)Sendo E<sub>INICIAL</sub> e E<sub>FINAL</sub>, respectivamente.*pode-se afirmar que:",
+    "Sendo E<sub>INICIAL</sub> e E<sub>FINAL</sub>, respectivamente, a soma das energias cinéticas dos automóveis imediatamente antes e imediatamente depois da colisão, e Q<sub>INICIAL</sub> e Q<sub>FINAL</sub>, respectivamente, a soma dos módulos das quantidades de movimento dos automóveis imediatamente antes e imediatamente depois da colisão, pode-se afirmar que:"
+   ]
+  ]
+ },
+ "P7821-Q067": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7821-Q068": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7821-Q072": {
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{6}}{2}\\) dm<sup>2</sup>",
+   "B": "\\(\\dfrac{\\sqrt{6}}{3}\\) dm<sup>2</sup>",
+   "C": "\\(\\dfrac{\\sqrt{3}}{2}\\) dm<sup>2</sup>",
+   "D": "\\(\\dfrac{\\sqrt{6}}{6}\\) dm<sup>2</sup>",
+   "E": "\\(\\dfrac{2\\sqrt{3}}{3}\\) dm<sup>2</sup>"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7821-Q074": {
+  "alternativas": {
+   "A": "\\(\\dfrac{4\\sqrt{3}}{5}\\)",
+   "B": "\\(\\dfrac{3\\sqrt{3}}{4}\\)",
+   "C": "\\(\\dfrac{2\\sqrt{5}}{5}\\)",
+   "D": "\\(\\dfrac{4\\sqrt{5}}{5}\\)",
+   "E": "\\(\\dfrac{\\sqrt{3}}{2}\\)"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7821-Q076": {
+  "alternativas": {
+   "A": "\\(-1<k<0\\)",
+   "B": "\\(\\dfrac{1}{2}<k<1\\)",
+   "C": "\\(-1<k<-\\dfrac{1}{2}\\)",
+   "D": "\\(k<-\\dfrac{1}{2}\\)",
+   "E": "\\(k<1\\)"
+  },
+  "motivo": "sistema de equações estava como imagens soltas; recolocado no texto, e alternativas lidas no recorte (a E estava vazia)",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja k um número real e \\(\\begin{cases}y=kx+14\\\\y=x+28\\end{cases}\\) um sistema de equações nas incógnitas x e y. Os valores de k para que a solução gráfica desse sistema pertença ao interior do terceiro quadrante do plano cartesiano são dados pelo intervalo"
+   ]
+  ]
+ },
+ "P7821-Q079": {
+  "alternativas": {
+   "A": "\\(3\\sqrt{3}\\) m",
+   "B": "\\(4\\sqrt{3}\\) m",
+   "C": "\\(5\\sqrt{2}\\) m",
+   "D": "\\(3\\sqrt{2}\\) m",
+   "E": "\\(4\\sqrt{2}\\) m"
+  },
+  "motivo": "enunciado saiu cortado (faltavam 'perpendicular…' e a pergunta) e as alternativas eram imagens de raízes; texto completo e alternativas lidos no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica o retângulo FAME e o losango MERP desenhados, respectivamente, em uma parede e no chão a ela perpendicular. O ângulo \\(M\\hat{E}R\\) mede 120°, ME = 2 m e a área do retângulo FAME é igual a 12 m<sup>2</sup>.\n\n{{img:1}}\n\nNa situação descrita, a medida de \\(\\overline{RA}\\) é"
+   ]
+  ]
+ },
  "P7825-Q007": {
   "apos_alternativas": "",
   "atualiza_texto": true,
@@ -382,21 +1124,11 @@
   ]
  },
  "P7825-Q009": {
-  "alt_sub": {
-   "A": [
-    "desconfia\\-das",
-    "desconfiadas"
-   ],
-   "B": [
-    "desconfia\\-das",
-    "desconfiadas"
-   ]
-  },
   "atualiza_texto": true,
   "fontes": [
    "(*O mundo assombrado pelos demônios*, 2006. Adaptado.) <sup>1</sup>cornucópia: vaso em forma de chifre, com frutas e flores que dele extrava- sam profusamente, antigo símbolo da fertilidade, riqueza, abundância."
   ],
-  "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada texto-base acrescentado (lido no recorte da página): pertence às questões 8 a 10",
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 8 a 10",
   "statement_sub": [
    [
     "\\A",
@@ -417,6 +1149,9 @@
    ]
   ]
  },
+ "P7825-Q018": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7825-Q036": {
   "motivo": "tabela conferida célula por célula com o recorte: igual"
  },
@@ -429,8 +1164,89 @@
    ]
   ]
  },
+ "P7825-Q042": {
+  "motivo": "setas (→) conferidas no recorte: iguais ao texto"
+ },
  "P7825-Q046": {
   "motivo": "tabela conferida célula por célula com o recorte: igual (sinais + e –)"
+ },
+ "P7825-Q051": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7825-Q052": {
+  "alternativas": {
+   "A": "C (*gr*) → C (*d*)",
+   "B": "O<sub>2</sub> (ℓ) → O<sub>2</sub> (*g*)",
+   "C": "2H<sub>2</sub>O (ℓ) → 2H<sub>2</sub> (*g*) + O<sub>2</sub> (*g*)",
+   "D": "CO<sub>2</sub> (*s*) → CO<sub>2</sub> (*g*)",
+   "E": "I<sub>2</sub> (*g*) → I<sub>2</sub> (*s*)"
+  },
+  "motivo": "setas e (ℓ) das equações (desenhadas) recolocadas nas alternativas, lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A natureza das ligações intermoleculares define as propriedades das substâncias. Ocorre quebra de ligações intermoleculares em uma substância simples no processo representado pela equação:"
+   ]
+  ]
+ },
+ "P7825-Q053": {
+  "motivo": "símbolo ℓ (cloro) e seta da equação recolocados lendo o recorte; sobrescritos limpos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O oxigênio é o produto gasoso da reação de decomposição do clorato de potássio (KCℓO<sub>3</sub>), de acordo com a equação:\n\n2KCℓO<sub>3</sub> → 2KCℓ + 3O<sub>2</sub>\n\nConsiderando a constante universal dos gases igual a 0,082 atm · L · mol<sup>–1</sup> · K<sup>–1</sup>, o volume de gás oxigênio produzido na decomposição de 0,5 mol de clorato de potássio a 1 atm e 400 K é igual a"
+   ]
+  ]
+ },
+ "P7825-Q054": {
+  "alternativas": {
+   "A": "NH<sub>4</sub>Cℓ, CHCℓ<sub>3</sub>, KCℓ, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>",
+   "B": "KCℓ, NH<sub>4</sub>Cℓ, CHCℓ<sub>3</sub>, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>",
+   "C": "KCℓ, CHCℓ<sub>3</sub>, NH<sub>4</sub>Cℓ, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>",
+   "D": "NH<sub>4</sub>Cℓ, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, KCℓ, CHCℓ<sub>3</sub>",
+   "E": "NH<sub>4</sub>Cℓ, KCℓ, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, CHCℓ<sub>3</sub>"
+  },
+  "motivo": "símbolo ℓ (cloro) recolocado e tabela (imagem + linhas soltas) transcrita do recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Amostras das substâncias cloreto de potássio (KCℓ), cloreto de amônio (NH<sub>4</sub>Cℓ), clorofórmio (CHCℓ<sub>3</sub>) e sacarose (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>) foram colocadas, separadamente e não necessariamente nessa ordem, em quatro tubos de ensaio contendo água, identificados de 1 a 4. Cada sistema formado foi submetido a testes de condutividade elétrica e pH. Os resultados foram reunidos na tabela a seguir.\n\n| Tubo | Classificação do sistema | O sistema é condutor de corrente elétrica? | pH |\n|---|---|---|---|\n| 1 | homogêneo | sim | 4,5 |\n| 2 | heterogêneo | não | --- |\n| 3 | homogêneo | sim | 7,0 |\n| 4 | homogêneo | não | 7,0 |\n\nAs substâncias adicionadas aos tubos 1, 2, 3 e 4 foram, respectivamente,"
+   ]
+  ]
+ },
+ "P7825-Q055": {
+  "motivo": "símbolo ℓ e expoentes negativos recolocados lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A mistura de 100 mL de uma solução de HCℓ, de concentração 2 × 10<sup>–2</sup> mol/L, com 400 mL de uma solução de NaOH, de concentração 6,25 × 10<sup>–3</sup> mol/L, gera uma solução de caráter"
+   ]
+  ]
+ },
+ "P7825-Q056": {
+  "motivo": "setas das equações e símbolos de ΔH (desenhados) recolocados lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O etanol (C<sub>2</sub>H<sub>6</sub>O) pode ser produzido em laboratório por meio da hidratação do etileno (C<sub>2</sub>H<sub>4</sub>), conforme a equação:\n\nC<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O → C<sub>2</sub>H<sub>6</sub>O\n\nA entalpia dessa reação pode ser calculada por meio da Lei de Hess, utilizando-se as equações:\n\nC<sub>2</sub>H<sub>4</sub> + 3O<sub>2</sub> → 2CO<sub>2</sub> + 2H<sub>2</sub>O  ΔH = –1 322 kJ/mol de C<sub>2</sub>H<sub>4</sub>  \nC<sub>2</sub>H<sub>6</sub>O + 3O<sub>2</sub> → 2CO<sub>2</sub> + 3H<sub>2</sub>O  ΔH = –1 367 kJ/mol de C<sub>2</sub>H<sub>6</sub>O\n\nCom base nas informações fornecidas, a produção de 10 mol de etanol"
+   ]
+  ]
+ },
+ "P7825-Q058": {
+  "motivo": "símbolo ℓ e expressão Kp = 1/p(x) (imagens soltas) recolocados lendo o recorte",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as equações químicas:\n\nI. N<sub>2</sub>O<sub>4</sub> (*g*) ⇌ 2NO<sub>2</sub> (*g*)  \nII. CaO (*s*) + CO<sub>2</sub> (*g*) ⇌ CaCO<sub>3</sub> (*s*)  \nIII. NH<sub>4</sub>Cℓ (*s*) ⇌ NH<sub>3</sub> (*g*) + HCℓ (*g*)  \nIV. Sn (*s*) + H<sub>2</sub> (*g*) ⇌ Sn (*s*) + H<sub>2</sub>O (*g*)  \nV. 4Aℓ (*s*) + 3O<sub>2</sub> (*g*) ⇌ 2Aℓ<sub>2</sub>O<sub>3</sub> (*s*)\n\nConsiderando x um dos compostos químicos presentes nas equações citadas, a expressão da constante de equilíbrio representada por \\(K_p=\\dfrac{1}{p(x)}\\) descreve corretamente o equilíbrio representado na equação"
+   ]
+  ]
  },
  "P7825-Q064": {
   "alternativas": {
@@ -449,6 +1265,186 @@
    7
   ]
  },
+ "P7825-Q065": {
+  "motivo": "símbolos (×, índices) conferidos no recorte: texto igual"
+ },
+ "P7825-Q068": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7825-Q070": {
+  "motivo": "expoentes limpos, 'tecnécio-99m' junto e tabela de detectores (imagem) transcrita do recorte",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em certos exames de medicina nuclear, uma substância radioativa é administrada ao paciente que, posteriormente, é acomodado em um aparelho. Quando o elemento radioativo decai, os detectores do aparelho captam parte dos fótons emitidos.\n\n{{img:1}}\n\n{{fonte:1}}\n\nSabe-se que a energia associada a um fóton está relacionada com a frequência da radiação pela expressão E<sub>f</sub> = h · f, sendo h a constante de Planck, cujo valor é 6,63 × 10<sup>–34</sup> J·s. Suponha que o elemento radioativo utilizado em um desses exames seja o tecnécio-99m, que emite radiação cujos fótons têm energia associada de 2,24 × 10<sup>–14</sup> J, e considere os detectores de radiação sensíveis às faixas de frequência indicadas na tabela.\n\n| Detector | Faixa de sensibilidade (Hz) |\n|---|---|\n| I | 10<sup>12</sup> a 10<sup>13</sup> |\n| V | 10<sup>13</sup> a 10<sup>14</sup> |\n| U | 10<sup>16</sup> a 10<sup>17</sup> |\n| X | 10<sup>17</sup> a 10<sup>18</sup> |\n| G | 10<sup>19</sup> a 10<sup>20</sup> |\n\nPara que possam captar os fótons emitidos pelo tecnécio-99m, os detectores utilizados no aparelho devem ser do tipo"
+   ]
+  ]
+ },
+ "P7825-Q073": {
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{9}\\)",
+   "B": "\\(\\dfrac{4}{9}\\)",
+   "C": "\\(\\dfrac{1}{6}\\)",
+   "D": "\\(\\dfrac{1}{4}\\)",
+   "E": "\\(\\dfrac{11}{20}\\)"
+  },
+  "motivo": "fórmula do limiar de imunidade (que virou seta ←) e alternativas lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "é calculada por ← \\.",
+    "é calculada por \\(\\left(1-\\dfrac{1}{R_{0}}\\right)\\cdot 100\\)."
+   ]
+  ]
+ },
+ "P7825-Q074": {
+  "alternativas": {
+   "C": "a medida de \\(\\overline{AC}\\) for igual à de \\(\\overline{BC}\\)."
+  },
+  "motivo": "alternativa C com os segmentos AC e BC lidos no recorte (estavam como imagens soltas)",
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P7825-Q075": {
+  "alternativas": {
+   "A": "\\(48\\sqrt{2}\\)",
+   "B": "78",
+   "C": "\\(54\\sqrt{2}\\)",
+   "D": "72",
+   "E": "60"
+  },
+  "motivo": "ângulo ABC e alternativas lidos no recorte",
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, ABCD é um paralelogramo e ABCE é um trapézio retângulo, com ângulo reto em E. Sabe-se que o ângulo \\(A\\hat{B}C\\) mede 135º, AB = 12 cm e AE = 6 cm.\n\n{{img:2}}\n\nA área do paralelogramo ABCD, em cm<sup>2</sup>, é igual a"
+   ]
+  ]
+ },
+ "P7825-Q078": {
+  "alternativas": {
+   "A": "\\(\\dfrac{10}{n^{2}-n}\\)",
+   "B": "\\(\\dfrac{10}{n!}\\)",
+   "C": "\\(\\dfrac{20}{n^{2}-n}\\)",
+   "D": "\\(\\dfrac{10}{(n-2)!}\\)",
+   "E": "\\(\\dfrac{20}{(n-2)!}\\)"
+  },
+  "motivo": "sinal ≥ (que veio como código) e alternativas (frações) lidos no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma loteria são sorteados dois números de um conjunto de n números, com n ≥ 5. Se João escolheu cinco dos n números, a probabilidade de que os dois números sorteados estejam entre os números escolhidos por ele é igual a"
+   ]
+  ]
+ },
+ "P7825-Q080": {
+  "alternativas": {
+   "A": "\\(150\\sqrt{21}\\)",
+   "B": "\\(200\\sqrt{21}\\)",
+   "C": "\\(120\\sqrt{21}\\)",
+   "D": "\\(180\\sqrt{21}\\)",
+   "E": "\\(100\\sqrt{21}\\)"
+  },
+  "motivo": "alternativas lidas no recorte",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7829-Q004": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o trecho do romance.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [],
+  "motivo": "texto-base das questões 5 a 7 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n*",
+    ""
+   ]
+  ]
+ },
+ "P7829-Q005": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Memórias póstumas de Brás Cubas*, 2008.) <sup>1</sup>Epicuro: Filósofo grego (341 a.C. – 271 a.C.)."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 5 a 7",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *Memórias póstumas de Brás Cubas*, de Machado de Assis, para responder às questões de **05** a **07**.\n\nA propósito das botas\n\nMeu pai, que não me esperava, abraçou-me cheio de ternura e agradecimento. “— Agora é deveras?, disse ele. Posso enfim...?”\n\nDeixei-o nessa reticência, e fui descalçar as botas, que estavam apertadas. Uma vez aliviado, respirei à larga, e deitei-me a fio comprido, enquanto os pés, e todo eu atrás deles, entrávamos numa relativa bem-aventurança. Então considerei que as botas apertadas são uma das maiores venturas da Terra, porque, fazendo doer os pés, dão azo ao prazer de as descalçar. Mortifica os pés, desgraçado, desmortifica-os depois, e aí tens a felicidade barata, ao sabor dos sapateiros e de Epicuro<sup>1</sup>. [...] Quatro ou cinco dias depois, saboreava esse rápido, inefável e incoercível momento de gozo, que sucede a uma dor pungente, a uma preocupação, a um incômodo... Daqui inferi eu que a vida é o mais engenhoso dos fenômenos, porque só aguça a fome, com o fim de deparar a ocasião de comer, e não inventou os calos, senão porque eles aperfeiçoam a felicidade terrestre. Em verdade vos digo que toda a sabedoria humana não vale um par de botas curtas.\n\nTu, minha Eugênia, é que não as descalçaste nunca; foste aí pela estrada da vida, manquejando da perna e do amor, triste como os enterros pobres, solitária, calada, laboriosa, até que vieste também para esta outra margem...\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7829-Q006": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Memórias póstumas de Brás Cubas*, 2008.) <sup>1</sup>Epicuro: Filósofo grego (341 a.C. – 271 a.C.)."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 5 a 7",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *Memórias póstumas de Brás Cubas*, de Machado de Assis, para responder às questões de **05** a **07**.\n\nA propósito das botas\n\nMeu pai, que não me esperava, abraçou-me cheio de ternura e agradecimento. “— Agora é deveras?, disse ele. Posso enfim...?”\n\nDeixei-o nessa reticência, e fui descalçar as botas, que estavam apertadas. Uma vez aliviado, respirei à larga, e deitei-me a fio comprido, enquanto os pés, e todo eu atrás deles, entrávamos numa relativa bem-aventurança. Então considerei que as botas apertadas são uma das maiores venturas da Terra, porque, fazendo doer os pés, dão azo ao prazer de as descalçar. Mortifica os pés, desgraçado, desmortifica-os depois, e aí tens a felicidade barata, ao sabor dos sapateiros e de Epicuro<sup>1</sup>. [...] Quatro ou cinco dias depois, saboreava esse rápido, inefável e incoercível momento de gozo, que sucede a uma dor pungente, a uma preocupação, a um incômodo... Daqui inferi eu que a vida é o mais engenhoso dos fenômenos, porque só aguça a fome, com o fim de deparar a ocasião de comer, e não inventou os calos, senão porque eles aperfeiçoam a felicidade terrestre. Em verdade vos digo que toda a sabedoria humana não vale um par de botas curtas.\n\nTu, minha Eugênia, é que não as descalçaste nunca; foste aí pela estrada da vida, manquejando da perna e do amor, triste como os enterros pobres, solitária, calada, laboriosa, até que vieste também para esta outra margem...\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7829-Q007": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(*Memórias póstumas de Brás Cubas*, 2008.) <sup>1</sup>Epicuro: Filósofo grego (341 a.C. – 271 a.C.)."
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 5 a 7",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *Memórias póstumas de Brás Cubas*, de Machado de Assis, para responder às questões de **05** a **07**.\n\nA propósito das botas\n\nMeu pai, que não me esperava, abraçou-me cheio de ternura e agradecimento. “— Agora é deveras?, disse ele. Posso enfim...?”\n\nDeixei-o nessa reticência, e fui descalçar as botas, que estavam apertadas. Uma vez aliviado, respirei à larga, e deitei-me a fio comprido, enquanto os pés, e todo eu atrás deles, entrávamos numa relativa bem-aventurança. Então considerei que as botas apertadas são uma das maiores venturas da Terra, porque, fazendo doer os pés, dão azo ao prazer de as descalçar. Mortifica os pés, desgraçado, desmortifica-os depois, e aí tens a felicidade barata, ao sabor dos sapateiros e de Epicuro<sup>1</sup>. [...] Quatro ou cinco dias depois, saboreava esse rápido, inefável e incoercível momento de gozo, que sucede a uma dor pungente, a uma preocupação, a um incômodo... Daqui inferi eu que a vida é o mais engenhoso dos fenômenos, porque só aguça a fome, com o fim de deparar a ocasião de comer, e não inventou os calos, senão porque eles aperfeiçoam a felicidade terrestre. Em verdade vos digo que toda a sabedoria humana não vale um par de botas curtas.\n\nTu, minha Eugênia, é que não as descalçaste nunca; foste aí pela estrada da vida, manquejando da perna e do amor, triste como os enterros pobres, solitária, calada, laboriosa, até que vieste também para esta outra margem...\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7829-Q020": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7829-Q022": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
   "statement_sub": [
@@ -457,6 +1453,9 @@
     "sarracenos"
    ]
   ]
+ },
+ "P7829-Q028": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
  },
  "P7829-Q029": {
   "alt_sub": {
@@ -467,6 +1466,34 @@
   },
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada"
  },
+ "P7829-Q041": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "A\\ tirinha\\ ilustra\\ uma\\ mudança\\ que\\ ocorre\\ no\\ hábito\\ alimentar\\ de\\ um\\ ruminante\\ em\\ determinada\\ fase\\ de\\ sua\\ vida\\.\\ O\\ animal\\ reduz\\ ou\\ deixa\\ de\\ sintetizar\\ a\\\n\\\ne\\ a\\ presença\\ de\\\n\\\nno\\ seu\\ estômago\\ possibilita\\ a\\ digestão\\ dos\\ alimentos\\ porque\\ estes\\ micro\\-organismos\\ produzem\\ a\\ enzima\\ \\ \\\n\\.",
+    "A tirinha ilustra uma mudança que ocorre no hábito alimentar de um ruminante em determinada fase de sua vida. O animal reduz ou deixa de sintetizar a ______ e a presença de ______ no seu estômago possibilita a digestão dos alimentos porque estes micro-organismos produzem a enzima ______."
+   ]
+  ]
+ },
+ "P7829-Q048": {
+  "alternativas": {
+   "A": "uma pessoa de genótipo *aa* terá acúmulo de ácido fenilpirúvico no corpo."
+  },
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2022/P7829/img/Q048_esquema.png"
+  ],
+  "motivo": "esquema (setas e rótulos em vermelho) recortado inteiro da página 14; 'fenilpirúvico' junto (hífen era só de quebra de linha)",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)Proteína ou  \\naminoácido\\n\\n\\{\\{img:1\\}\\}\\n\\nMelanina\\n\\nPele  \\nFenilcetonúria  \\npigmentada\\n\\n",
+    "{{imgx:1}}\n\n"
+   ]
+  ]
+ },
  "P7829-Q053": {
   "imagens_extra": [
    "_banco/questoes/Famerp/2022/P7829/img/Q053_quadro.png"
@@ -476,6 +1503,161 @@
    [
     "(?s)\\A.*\\Z",
     "O ponto de ebulição das substâncias está relacionado com o tipo de interação existente entre suas moléculas e com a massa molecular. O quadro apresenta substâncias com massas moleculares próximas e suas respectivas fórmulas estruturais.\n\n{{imgx:1}}\n\nA ordem crescente de temperaturas de ebulição das substâncias apresentadas no quadro é"
+   ]
+  ]
+ },
+ "P7829-Q055": {
+  "motivo": "seta da equação e ΔH recolocados lendo o recorte",
+  "statement_sub": [
+   [
+    "Fe \\+ 2HCℓ  \\nFeCℓ<sub>2</sub> \\+ H<sub>2</sub>  \\n∆H = -88 kJ/mol",
+    "Fe + 2HCℓ → FeCℓ<sub>2</sub> + H<sub>2</sub>  ΔH = –88 kJ/mol"
+   ]
+  ]
+ },
+ "P7829-Q057": {
+  "alternativas": {
+   "A": "ácido graxo; oxidado; 2+ e zero",
+   "B": "aminoácido; oxidado; 1+ e 1–",
+   "C": "aminoácido; reduzido; 1+ e 1–",
+   "D": "ácido graxo; reduzido; zero e 1+",
+   "E": "carboidrato; oxidado; 2+ e 1–"
+  },
+  "atualiza_texto": true,
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2022/P7829/img/Q057_reacao.png"
+  ],
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte reação com fórmulas estruturais recortada da página 16 (estava embaralhada), lacunas recolocadas e sinais 1– das alternativas conferidos",
+  "statement_sub": [
+   [
+    "Nessa\\ reação,\\ verifica\\-se\\ que\\ o\\ átomo\\ de\\ carbono\\ do\\\n\\\nglicina\\ é\\\n\\\npelo\\ íon\\ hipoclorito\\ e\\ o\\ átomo\\ de\\ cloro\\ tem\\ seu\\ número\\ de\\ oxidação\\ alterado\\ de\\\n\\\npara\\ \\ \\\n\\.",
+    "Nessa reação, verifica-se que o átomo de carbono do ______ glicina é ______ pelo íon hipoclorito e o átomo de cloro tem seu número de oxidação alterado de ______ para ______."
+   ],
+   [
+    "(?s)\\A.*\\Z",
+    "O hipoclorito de sódio (NaCℓO) apresenta propriedades bactericidas por promover a oxidação de proteínas, lipídeos e carboidratos existentes nas células bacterianas. A equação mostra a reação entre a glicina e o íon hipoclorito (CℓO<sup>–</sup>).\n\n{{imgx:1}}\n\nNessa reação, verifica-se que o átomo de carbono do ______ glicina é ______ pelo íon hipoclorito e o átomo de cloro tem seu número de oxidação alterado de ______ para ______.\n\nAs lacunas do texto são preenchidas, respectivamente, por:"
+   ]
+  ]
+ },
+ "P7829-Q058": {
+  "motivo": "equação nuclear (seta, números atômicos e de massa) recolocada em fórmula lendo o recorte",
+  "statement_sub": [
+   [
+    "<sup>20</sup><sub>10</sub>Ne \\+ X <sup>18</sup><sub>9</sub>F \\+ <sup>4</sup><sub>2</sub>α",
+    "\\({}^{20}_{10}\\mathrm{Ne}+X\\to{}^{18}_{9}\\mathrm{F}+{}^{4}_{2}\\alpha\\)"
+   ]
+  ]
+ },
+ "P7829-Q061": {
+  "alternativas": {
+   "A": "\\(\\dfrac{3600}{\\Delta t}\\)",
+   "B": "\\(\\dfrac{\\Delta t}{3600}\\)",
+   "C": "\\(3600\\cdot\\Delta t\\)",
+   "D": "\\(\\Delta t\\cdot 60\\)",
+   "E": "\\(\\dfrac{60}{\\Delta t}\\)"
+  },
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2022/P7829/img/Q061_relogio.png"
+  ],
+  "motivo": "relógio (taquímetro) recortado inteiro da página 17 com os rótulos; expoentes h⁻¹ limpos, 'taquímetro' junto e alternativas lidas no recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "h\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>\\. Se",
+    "h<sup>–1</sup>. Se"
+   ],
+   [
+    "h\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>, por meio",
+    "h<sup>–1</sup>, por meio"
+   ],
+   [
+    "o taquí-metro relaciona",
+    "o taquímetro relaciona"
+   ]
+  ]
+ },
+ "P7829-Q062": {
+  "alternativas": {
+   "A": "400 \\(\\sqrt{2}\\) km/h",
+   "B": "420 \\(\\sqrt{3}\\) km/h",
+   "C": "360 \\(\\sqrt{3}\\) km/h",
+   "D": "480 \\(\\sqrt{2}\\) km/h",
+   "E": "400 \\(\\sqrt{3}\\) km/h"
+  },
+  "motivo": "tg 30º = √3/3 e raízes das alternativas (que viraram traço sobre o número) recolocados lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)utilizando\\n\\n3  \\ntg 30º \\(cid:31\\) , os cálculos corretos o levariam a encontrar que\\n\\n3\\n\\na velocidade",
+    "utilizando \\(\\mathrm{tg}\\,30^{\\circ}=\\dfrac{\\sqrt{3}}{3}\\), os cálculos corretos o levariam a encontrar que a velocidade"
+   ]
+  ]
+ },
+ "P7829-Q074": {
+  "alternativas": {
+   "A": "164 \\(\\sqrt{3}\\) cm<sup>2</sup>",
+   "B": "144 \\(\\sqrt{3}\\) cm<sup>2</sup>",
+   "C": "72 \\(\\sqrt{3}\\) cm<sup>2</sup>",
+   "D": "82 \\(\\sqrt{3}\\) cm<sup>2</sup>",
+   "E": "288 \\(\\sqrt{3}\\) cm<sup>2</sup>"
+  },
+  "motivo": "raízes das alternativas (que viraram traço sobre o número) recolocadas lendo o recorte"
+ },
+ "P7829-Q077": {
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2022/P7829/img/Q077_diagrama.png"
+  ],
+  "motivo": "o rótulo Q do diagrama saiu como texto solto e a imagem veio sem ele; imagem recortada de novo da página 23 com os rótulos P e Q",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n\\\\\\(\\\\overrightarrow\\{Q\\}\\\\\\)",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P7829-Q078": {
+  "alternativas": {
+   "A": "–17",
+   "B": "–189",
+   "C": "189",
+   "D": "\\(\\dfrac{1}{289}\\)",
+   "E": "\\(\\dfrac{1}{17}\\)"
+  },
+  "motivo": "tabela (imagem) transcrita e sinais de menos das alternativas A e B lidos no recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela indica o valor máximo de percentual de gordura considerado ótimo para atletas mulheres, em três faixas etárias distintas:\n\n| Faixa etária (x) | Percentual máximo de gordura (y) |\n|---|---|\n| 1 | 16 |\n| 2 | 17 |\n| 3 | 20 |\n\nUtilizando para modelar a relação entre x e y a função polinomial do 2<u><sup>o</sup></u> grau definida por y = ax<sup>2</sup> + bx + c, com a, b, e c reais, o valor de c<sup>a+b</sup> será"
+   ]
+  ]
+ },
+ "P7829-Q079": {
+  "alternativas": {
+   "A": "\\(\\log_{2}(2+\\sqrt{5})\\)",
+   "B": "\\(\\log_{2}(2+\\sqrt{2})\\)",
+   "C": "\\(\\log_{2}(1+2\\sqrt{2})\\)",
+   "D": "\\(\\log_{2}(3+\\sqrt{3})\\)",
+   "E": "\\(\\log_{2}(3+\\sqrt{5})\\)"
+  },
+  "motivo": "conjuntos ℝ, funções f e g e alternativas lidos no recorte (símbolos vieram como códigos)",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra os gráficos das funções f e g, definidas de \\(\\mathbb{R}\\) em \\(\\mathbb{R}\\), dadas por \\(f(x)=2^{x}-8\\) e \\(g(x)=\\dfrac{1}{2^{x}}-4\\). O ponto P indica a intersecção dos gráficos dessas funções.\n\n{{img:2}}\n\nA abscissa x, do ponto P, é igual a"
    ]
   ]
  },
@@ -507,27 +1689,189 @@
   ]
  },
  "P7837-Q009": {
-  "alt_sub": {
-   "A": [
-    "pro\\-tegê",
-    "protegê"
-   ],
-   "C": [
-    "pro\\-tegê",
-    "protegê"
-   ]
-  },
   "atualiza_texto": true,
   "fontes": [
    "(Drauzio Varella. *Borboletas da alma: escritos sobre* *ciência e saúde*, 2006. Adaptado.)"
   ],
-  "motivo": "quebra de linha no meio de palavra (protegê-lo, hífen do pronome mantido) texto-base acrescentado (lido no recorte da página): pertence às questões 8 a 9",
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 8 a 9",
   "statement_sub": [
    [
     "\\A",
     "Leia a narrativa “O protetor”, de Millôr Fernandes, para responder às questões **08** e **09**.\n\nO homem vinha guiando o carro a 120 km/h quando o pneu furou. O carro deu três voltas sobre si mesmo, foi atirado pelos ares, bateu num galho de árvore e, quando ia se esborrachando no chão, alguém o segurou sem que ele pudesse ver quem. Ele ficou um pouco tonto e foi aí que ouviu a voz misteriosa que lhe disse: “Não se estás morto, não! Estás vivo! Eu continuo aqui para proteger-te. Sou teu anjo da guarda. Quando tiveste aquele ataque de coqueluche, aos seis meses de idade, eu estava lá para te salvar. Quando ficaste na frente do trem, aos seis anos, eu estava lá para te ajudar. Quando foste para a guerra na Itália, quando saltaste de paraquedas na Coreia, quando ias te afogando em Copacabana, sempre fui eu quem te ajudou.”\n\n“Está bem, está bem, muito obrigado”, disse então o homem agradecido. “Mas onde diabos estava você quando eu me casei?”\n\n{{fonte:1}}\n\n"
    ]
   ]
+ },
+ "P7837-Q016": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o pôster de um depoimento.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [
+   "(Gaathier Mahed. https://theconversation.com, 21.03.2023. Adaptado.)"
+  ],
+  "motivo": "texto-base das questões 17 a 18 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence",
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7837-Q017": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.narf.org.uk)"
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2024/P7837/img/Q016_img1.png"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 17 a 18",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o pôster de um depoimento publicado no website “Natasha Allergy Research Foundation” para responder às questões **17** e **18**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7837-Q018": {
+  "alt_sub": {
+   "E": [
+    "(?s) Leia a tirinha do cartunista.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.narf.org.uk)"
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2024/P7837/img/Q016_img1.png"
+  ],
+  "motivo": "texto-base das questões 19 a 20 estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence | texto-base acrescentado (lido no recorte da página): pertence às questões 17 a 18",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o pôster de um depoimento publicado no website “Natasha Allergy Research Foundation” para responder às questões **17** e **18**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7837-Q019": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.gocomics.com)"
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2024/P7837/img/Q019_tirinha.png"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 19 a 20",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tirinha do cartunista Jim Davis para responder às questões **19** e **20**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7837-Q020": {
+  "atualiza_texto": true,
+  "fontes": [
+   "(www.gocomics.com)"
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Famerp/2024/P7837/img/Q019_tirinha.png"
+  ],
+  "motivo": "texto-base acrescentado (lido no recorte da página): pertence às questões 19 a 20",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tirinha do cartunista Jim Davis para responder às questões **19** e **20**.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ]
+ },
+ "P7837-Q022": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7837-Q042": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "A\\ parte\\ proteica\\ de\\ uma\\ glicoproteína\\ é\\ sintetizada\\ pelos\\\n\\\ndo\\\n\\\n,\\ e\\ a\\ parte\\ glicídica\\ é\\ sintetizada\\ no\\\n\\\n\\.\\ Uma\\ das\\ funções\\ do\\ glicocálice\\ é\\ atuar\\ no\\ \\ \\\n\\.",
+    "A parte proteica de uma glicoproteína é sintetizada pelos ______ do ______, e a parte glicídica é sintetizada no ______. Uma das funções do glicocálice é atuar no ______."
+   ]
+  ]
+ },
+ "P7837-Q048": {
+  "motivo": "tabela estava cortada (imagem + linhas soltas); transcrita célula por célula do recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}.*?(?=Diante desses resultados)",
+    "| Fenótipos | Porcentagens aproximadas de descendentes |\n|---|---|\n| Moscas cinzas com asas normais | 42% |\n| Moscas pretas com asas vestigiais | 42% |\n| Moscas cinzas com asas vestigiais | 8% |\n| Moscas pretas com asas normais | 8% |\n\n"
+   ]
+  ]
+ },
+ "P7837-Q049": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "A\\ carne\\\n\\\né\\\n\\\nem\\ mioglobina,\\ o\\ que\\ favorece\\ esforços\\ físicos\\ de\\\n\\\nduração\\ e\\ exige\\ contração\\ das\\ células\\ musculares\\.",
+    "A carne ______ é ______ em mioglobina, o que favorece esforços físicos de ______ duração e exige contração das células musculares."
+   ]
+  ]
+ },
+ "P7837-Q051": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7837-Q057": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte tabela estava só como imagem; transcrita célula por célula do recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "A\\ concentração\\ de\\ íons\\ H<sup>\\+</sup>\\ na\\ água\\ mineral\\ 1\\ é\\ da\\ ordem\\ de\\ 10<sup>4</sup>\\ vezes\\\n\\\nque\\ na\\ água\\ mineral\\ 2\\.\\ Contribuem\\ para\\ o\\ elevado\\ pH\\ da\\ água\\ mineral\\ 2\\ a\\ presença\\ dos\\ íons\\\n\\\ne\\ \\ \\\n\\.",
+    "A concentração de íons H<sup>+</sup> na água mineral 1 é da ordem de 10<sup>4</sup> vezes ______ que na água mineral 2. Contribuem para o elevado pH da água mineral 2 a presença dos íons ______ e ______."
+   ],
+   [
+    "\\{\\{img:1\\}\\}",
+    "| | Água mineral 1 | Água mineral 2 |\n|---|---|---|\n| Composição química (mg/L) | pH = 6,07 | pH = 10,0 |\n| Bicarbonato, HCO<sub>3</sub><sup>–</sup> | 19,55 | 78,43 |\n| Carbonato, CO<sub>3</sub><sup>2–</sup> | — | 61,19 |\n| Sódio, Na<sup>+</sup> | 6,57 | 75,81 |\n| Potássio, K<sup>+</sup> | 9,97 | 0,21 |\n| Nitrato, NO<sub>3</sub><sup>–</sup> | 0,30 | 0,50 |"
+   ]
+  ]
+ },
+ "P7837-Q074": {
+  "motivo": "produto de frações (sinais de multiplicação que vieram como código) reescrito lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o produto de infinitas frações que seguem determinado padrão:\n\n\\(\\dfrac{16}{2}\\cdot\\dfrac{16}{4}\\cdot\\dfrac{16}{8}\\cdot\\dfrac{16}{16}\\cdot\\ldots\\cdot\\dfrac{16}{2^{n}}\\cdot\\ldots\\)\n\nO produto das 16 primeiras frações desse padrão é igual a:"
+   ]
+  ]
+ },
+ "P7837-Q076": {
+  "alternativas": {
+   "A": "\\(48(\\sqrt{3}+3)\\)",
+   "B": "\\(6(\\sqrt{3}+3)\\)",
+   "C": "\\(12(\\sqrt{3}+3)\\)",
+   "D": "\\(3(\\sqrt{3}+3)\\)",
+   "E": "\\(24(\\sqrt{3}+3)\\)"
+  },
+  "motivo": "alternativas (raízes e sinais) lidas no recorte"
+ },
+ "P7837-Q078": {
+  "alternativas": {
+   "A": "\\(\\left(\\dfrac{19}{2},0\\right)\\)",
+   "B": "\\(\\left(\\dfrac{17}{2},0\\right)\\)",
+   "C": "\\((10,0)\\)",
+   "D": "\\(\\left(\\dfrac{21}{2},0\\right)\\)",
+   "E": "\\((11,0)\\)"
+  },
+  "motivo": "alternativas (pares ordenados) lidas no recorte"
  },
  "P7842-Q001": {
   "atualiza_texto": true,
@@ -868,6 +2212,9 @@
    ]
   ]
  },
+ "P7842-Q027": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7842-Q028": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
   "statement_sub": [
@@ -877,6 +2224,9 @@
    ]
   ]
  },
+ "P7842-Q036": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7842-Q042": {
   "alt_sub": {
    "D": [
@@ -885,6 +2235,19 @@
    ]
   },
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada"
+ },
+ "P7842-Q043": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7842-Q050": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "A\\ enzima\\ X\\ é\\ secretada\\ pelas\\ glândulas\\ presentes\\\n\\\ne\\ é\\ responsável\\ pela\\ hidrólise\\ das\\ moléculas\\ de\\ \\ \\\n\\.\\ A\\ enzima\\ Y\\ é\\ secretada\\ por\\ células\\ presentes\\ no\\ \\ \\\ne\\ hidrolisa\\ moléculas\\ de\\\n\\\n\\.",
+    "A enzima X é secretada pelas glândulas presentes ______ e é responsável pela hidrólise das moléculas de ______. A enzima Y é secretada por células presentes no ______ e hidrolisa moléculas de ______."
+   ]
+  ]
  },
  "P7842-Q051": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
@@ -898,6 +2261,56 @@
     "livermório"
    ]
   ]
+ },
+ "P7842-Q056": {
+  "motivo": "seta da equação (perdida na extração) recolocada, ℓ como no recorte, e a tabela de condições (imagem) transcrita",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\(HCl\\)",
+    "(HCℓ)"
+   ],
+   [
+    "Fe \\(\\*s\\*\\) \\+ 2HCl \\(\\*aq\\*\\)  \\nFeCl<sub>2</sub>",
+    "Fe (*s*) + 2HCℓ (*aq*) → FeCℓ<sub>2</sub>"
+   ],
+   [
+    "\\{\\{img:2\\}\\}",
+    "| Grupo | Amostra de ferro | Concentração da solução de HCℓ | Temperatura |\n|---|---|---|---|\n| 1 | Lâminas de aço | 6 mol/L | 30 ºC |\n| 2 | Lâminas de aço | 1 mol/L | 50 ºC |\n| 3 | Lâminas de aço | 0,5 mol/L | 40 ºC |\n| 4 | Palha de aço | 6 mol/L | 50 ºC |\n| 5 | Palha de aço | 1 mol/L | 30 ºC |"
+   ]
+  ]
+ },
+ "P7842-Q063": {
+  "alternativas": {
+   "A": "\\(v=\\sqrt{\\dfrac{2\\cdot G\\cdot M}{R}}\\)",
+   "B": "\\(v=\\dfrac{G\\cdot M}{R^{2}}\\)",
+   "C": "\\(v=\\sqrt{\\dfrac{G\\cdot M}{2\\cdot R}}\\)",
+   "D": "\\(v=\\dfrac{G\\cdot M\\cdot m}{R}\\)",
+   "E": "\\(v=\\sqrt{\\dfrac{G\\cdot M}{R}}\\)"
+  },
+  "motivo": "alternativas (raízes e frações; ponto de multiplicação que veio como código) lidas no recorte"
+ },
+ "P7842-Q075": {
+  "alternativas": {
+   "A": "\\(\\dfrac{3\\sqrt{2}}{2}\\)",
+   "B": "\\(2\\sqrt{2}\\)",
+   "C": "\\(\\dfrac{9}{2}\\)",
+   "D": "\\(3\\sqrt{2}\\)",
+   "E": "6"
+  },
+  "motivo": "alternativas (raízes e frações) lidas no recorte"
+ },
+ "P7842-Q079": {
+  "alternativas": {
+   "A": "\\(\\dfrac{5(x-y)}{7}\\)",
+   "B": "\\(1+x-y\\)",
+   "C": "\\(\\dfrac{x-y}{2}\\)",
+   "D": "\\(1-x+y\\)",
+   "E": "\\(-1+x+y\\)"
+  },
+  "motivo": "alternativas (o x veio como sinal ×) lidas no recorte"
  },
  "P7846-Q001": {
   "apos_alternativas": "",
@@ -1033,6 +2446,12 @@
    ]
   ]
  },
+ "P7846-Q016": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7846-Q020": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "P7846-Q025": {
   "motivo": "quebra de linha no meio de palavra simples (hífen não faz parte da grafia); palavra juntada",
   "statement_sub": [
@@ -1042,62 +2461,198 @@
    ]
   ]
  },
+ "P7846-Q027": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7846-Q044": {
+  "atualiza_texto": true,
+  "motivo": "lacunas (linhas desenhadas) tinham sumido do texto; recolocadas lendo o recorte",
+  "statement_sub": [
+   [
+    "Na\\ classificação\\ taxonômica,\\ os\\ hominídeos\\ são\\ incluídos\\ na\\ ordem\\\n\\\n,\\ formada\\ por\\ espécies\\ que\\ apresentam,\\ como\\ característica\\ exclusiva\\ desse\\ grupo,\\ \\ \\\n\\.",
+    "Na classificação taxonômica, os hominídeos são incluídos na ordem ______, formada por espécies que apresentam, como característica exclusiva desse grupo, ______."
+   ]
+  ]
+ },
+ "P7846-Q064": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
+ "P7846-Q071": {
+  "motivo": "fração 29/4 (imagem solta) recolocada no texto lendo o recorte",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "a<sub>2</sub> = , tem 35 termos\\. O número de termos negativos\\n\\nnessa",
+    "a<sub>2</sub> = \\(\\dfrac{29}{4}\\), tem 35 termos. O número de termos negativos nessa"
+   ]
+  ]
+ },
+ "P7846-Q073": {
+  "alternativas": {
+   "A": "\\(\\dfrac{9}{16}\\)",
+   "B": "\\(\\dfrac{1}{2}\\)",
+   "C": "\\(\\dfrac{3}{4}\\)",
+   "D": "\\(\\dfrac{5}{8}\\)",
+   "E": "\\(\\dfrac{11}{32}\\)"
+  },
+  "motivo": "alternativas (frações) lidas no recorte",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7846-Q077": {
+  "alternativas": {
+   "A": "\\(12\\sqrt{2}\\) cm<sup>2</sup>",
+   "B": "\\(14\\sqrt{2}\\) cm<sup>2</sup>",
+   "C": "\\(16\\sqrt{2}\\) cm<sup>2</sup>",
+   "D": "\\(20\\sqrt{2}\\) cm<sup>2</sup>",
+   "E": "\\(18\\sqrt{2}\\) cm<sup>2</sup>"
+  },
+  "motivo": "enunciado saiu cortado (faltava 'Sabendo que cos α = 1/3, a área…') e as raízes das alternativas estavam em imagens; lido no recorte",
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No retângulo PQRS, a diagonal \\(\\overline{QS}\\) mede 9 cm e o ângulo \\(P\\hat{Q}S\\) tem medida α, conforme mostra a figura.\n\n{{img:2}}\n\nSabendo que \\(\\cos(\\alpha)=\\dfrac{1}{3}\\), a área do retângulo PQRS é:"
+   ]
+  ]
+ },
+ "P7846-Q078": {
+  "motivo": "nomes dos ângulos (imagens soltas) escritos no texto lendo o recorte; 'fora de escala' mantido",
+  "remove_imagens": [
+   1,
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No pentágono KLMNO, os ângulos \\(L\\hat{K}M\\), \\(M\\hat{K}N\\) e \\(N\\hat{K}O\\) têm a mesma medida, e os ângulos \\(M\\hat{L}K\\), \\(N\\hat{M}K\\) e \\(O\\hat{N}K\\) têm a mesma medida, como mostra a figura.\n\n{{img:2}}\n\n*fora de escala*\n\nSabendo que KL = 4 cm e KM = 6 cm, a medida do segmento \\(\\overline{KO}\\) é"
+   ]
+  ]
+ },
+ "P7846-Q079": {
+  "motivo": "conferido no recorte da página: figura inteira e no lugar; o texto solto junto da figura é o crédito/título dela, não rótulo de dentro da figura"
+ },
  "_casa": {
+  "P7801-Q036": [
+   114105,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
   "P7801-Q056": [
    114122,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7801-Q058": [
    114123,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7801-Q061": [
+   114124,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7801-Q062": [
+   114125,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7805-Q056": [
+   114187,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7805-Q068": [
    114198,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7805-Q069": [
    114199,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7805-Q070": [
    114200,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7810-Q054": [
+   114259,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7815-Q004": [
    114280,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7815-Q005": [
    114281,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7815-Q009": [
    114283,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7815-Q010": [
    114284,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7815-Q042": [
+   114313,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7815-Q056": [
+   114325,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7821-Q008": [
    114348,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7821-Q009": [
    114349,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7821-Q010": [
    114350,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7821-Q044": [
+   114384,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7825-Q008": [
    114416,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ],
   "P7825-Q010": [
    114417,
-   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado; mantém id, comentário e classificação"
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7829-Q005": [
+   114470,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7829-Q006": [
+   114471,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7829-Q007": [
+   114472,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
+  ],
+  "P7829-Q041": [
+   114502,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado/retirado ou as lacunas foram recolocadas; mantém id, comentário e classificação"
   ]
  }
 }
