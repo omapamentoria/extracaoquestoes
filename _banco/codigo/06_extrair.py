@@ -2612,6 +2612,7 @@ def le_gabarito(ids=None):
                 if P["caderno"].lower()[:4] in norm_c: cor_col = (norm_c.index(P["caderno"].lower()[:4]), len(norm_c))
                 break
         for linha in (t.splitlines() if not eh_res else []):   # leitura solta de linha: so em arquivo de gabarito
+            if re.search(r"(?i)\b(prova|conhecimentos|reda[çc][ãa]o)\b", linha) and not re.search(r"\d\s*[-–]\s*[A-E]\b", linha): continue   # titulo "002. PROVA DE ... E REDAÇÃO" nao e resposta (2, "E")
             toks = re.findall(r"(?<![\w,])\d{1,3}(?![\w,])|[Aa]nulad[ao]|ANULAD[AO]|(?<![A-Za-zÀ-ÿ])[A-E](?![A-Za-zÀ-ÿ])", linha)
             if cor_col:
                 pares_c = re.findall(r"(?<![\w,])(\d{1,3})\s*[–—-]?\s*([A-E]|[Aa]nulad[ao]|ANULAD[AO])(?![A-Za-zÀ-ÿ])", linha)
