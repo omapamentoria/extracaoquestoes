@@ -1,6 +1,6 @@
 # Fábrica v2 — lote unicamp
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:01 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:08 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -27,18 +27,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/unicamp/`
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 480; confiança baixa (para confirmar): 422
+- classificadas: 480; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 0.7 s
-- casa: 16.7 s
+- gabarito: 0.6 s
+- casa: 15.9 s
 - separa: 0.2 s
-- classifica: 29.0 s
-- publica: 17.2 s
-- verifica: 5.7 s
+- classifica: 29.7 s
+- publica: 17.0 s
+- verifica: 5.9 s
 
 ## Verificação
 

@@ -49,4 +49,15 @@ def aplica(r,corr):
         for x in r["alternativas"]: x["texto"]=cv(x["texto"])
     if "apos_alternativas" in c: r["apos_alternativas"]=c["apos_alternativas"]
     if "fontes" in c: r["fontes"]=c["fontes"]
+    if "descarta_inicio" in c:   # N primeiros paragrafos do enunciado sao texto-base de OUTRAS questoes (colado pelo extrator): saem, com suas fontes e imagens
+        ps=r["statement"].split("\n\n"); gone="\n\n".join(ps[:c["descarta_inicio"]]); rest="\n\n".join(ps[c["descarta_inicio"]:])
+        usadas_f=sorted({int(k) for k in re.findall(r"\{\{fonte:(\d+)\}\}",rest)}); mf={str(k):str(j) for j,k in enumerate(usadas_f,1)}
+        r["fontes"]=[r["fontes"][k-1] for k in usadas_f if k-1<len(r["fontes"])]
+        todos=lambda t:{int(k) for k in re.findall(r"\{\{img:(\d+)\}\}",t)}
+        resto_i=todos(rest)|todos(r.get("apos_alternativas",""))|set().union(*[todos(x["texto"]) for x in r["alternativas"]]) if r["alternativas"] else todos(rest)|todos(r.get("apos_alternativas",""))
+        fica=[k for k in range(1,len(r["imagens_src"])+1) if k in resto_i]; ni={str(k):str(j) for j,k in enumerate(fica,1)}
+        r["imagens_src"]=[r["imagens_src"][k-1] for k in fica]
+        rn=lambda t:re.sub(r"\{\{img:(\d+)\}\}",lambda m:"{{img:%s}}"%ni[m.group(1)] if m.group(1) in ni else "",re.sub(r"\{\{fonte:(\d+)\}\}",lambda m:"{{fonte:%s}}"%mf[m.group(1)] if m.group(1) in mf else "",t))
+        r["statement"]=rn(rest); r["apos_alternativas"]=rn(r.get("apos_alternativas",""))
+        for x in r["alternativas"]: x["texto"]=rn(x["texto"])
     r["alertas"]=[]
