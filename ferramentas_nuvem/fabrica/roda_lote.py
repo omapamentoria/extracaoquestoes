@@ -83,7 +83,7 @@ def extrai():
 # ---------------------------------------------------------------- 3. gabarito
 @etapa("gabarito")
 def gabarito():
-    import gab_enem,gab_generico
+    import gab_enem,gab_generico,gab_upe
     for pid in PIDS:
         if P[pid]["estado"]!="verde": continue
         qs=json.load(open(pasta(pid)+"/questoes.json")); g=gab_id(pid); cor=CAT[pid].get("caderno") or None
@@ -99,7 +99,7 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
-        for nome,le in ((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+(("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
+        for nome,le in ((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
             try: gg=le(R+"/"+CAT[g]["caminho"],cor)
             except (SystemExit,Exception) as e: continue
             dif=[]

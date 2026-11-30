@@ -7,8 +7,8 @@
 # Uso: gab_generico.py <gabarito.pdf> <questoes.json> [cor]   -> imprime divergencias (como o gab_enem.py)
 import re,sys,json,subprocess
 CORES=r"amarel[oa]|branc[oa]|rosa|verde|azul|cinza|laranja"
-LET=r"(?:[A-E]|\*|[Aa]nulad[oa]|ANULAD[OA])"
-def _v(x): return "anulada" if x in ("*","N") or x.lower().startswith("anulad") else x
+LET=r"(?:[A-E]|\*|[Aa]nulad[oa]|ANULAD[OA]|NULA)"
+def _v(x): return "anulada" if x in ("*","N","NULA") or x.lower().startswith("anulad") else x
 def le(pdf,cor=None):
     t=subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
     g={}; col=None; k=1

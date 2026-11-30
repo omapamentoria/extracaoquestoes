@@ -2569,7 +2569,7 @@ def le_gabarito(ids=None):
             rot_ = re.match(r"(?i)^\s*quest", a_) and re.match(r"(?i)^\s*(gabarito|resposta)", b_)
             ta = re.sub(r"(?i)^\s*quest(ão|ao|ões|oes)\s*", "", a_).split()
             tb_ = re.sub(r"(?i)^\s*(gabarito|resposta)s?\s*", "", b_).split()
-            if len(ta) >= (1 if rot_ else 5) and len(ta) == len(tb_) and all(x.isdigit() for x in ta) and all(re.fullmatch(r"[A-E]|(?i:anulad[ao])|\*", x) for x in tb_):
+            if len(ta) >= (1 if rot_ else 5) and len(ta) == len(tb_) and all(x.isdigit() for x in ta) and all(re.fullmatch(r"[A-E]|(?i:anulad[ao]|nula)|\*", x) for x in tb_):
                 for n_, g_ in zip(ta, tb_):
                     if g_ != "*": gab.setdefault(int(n_), g_)
         # resolucao: "91. Gabarito: E", "Questão 12 – Resposta: C", "Alternativa correta: B"
@@ -2613,13 +2613,13 @@ def le_gabarito(ids=None):
                 break
         for linha in (t.splitlines() if not eh_res else []):   # leitura solta de linha: so em arquivo de gabarito
             if re.search(r"(?i)\b(prova|conhecimentos|reda[çc][ãa]o)\b", linha) and not re.search(r"\d\s*[-–]\s*[A-E]\b", linha): continue   # titulo "002. PROVA DE ... E REDAÇÃO" nao e resposta (2, "E")
-            toks = re.findall(r"(?<![\w,])\d{1,3}(?![\w,])|[Aa]nulad[ao]|ANULAD[AO]|(?<![A-Za-zÀ-ÿ])[A-E](?![A-Za-zÀ-ÿ])", linha)
+            toks = re.findall(r"(?<![\w,])\d{1,3}(?![\w,])|[Aa]nulad[ao]|ANULAD[AO]|NULA|(?<![A-Za-zÀ-ÿ])[A-E](?![A-Za-zÀ-ÿ])", linha)
             if cor_col:
-                pares_c = re.findall(r"(?<![\w,])(\d{1,3})\s*[–—-]?\s*([A-E]|[Aa]nulad[ao]|ANULAD[AO])(?![A-Za-zÀ-ÿ])", linha)
+                pares_c = re.findall(r"(?<![\w,])(\d{1,3})\s*[–—-]?\s*([A-E]|[Aa]nulad[ao]|ANULAD[AO]|NULA)(?![A-Za-zÀ-ÿ])", linha)
                 if len(pares_c) == cor_col[1]:
                     gab.setdefault(int(pares_c[cor_col[0]][0]), pares_c[cor_col[0]][1])
                 # linha "Q1   A   D   D   A" (numero e uma letra por cor; ENEM 2000-2005)
-                m_l = re.match(r"^\s*Q?\.?\s*(\d{1,3})((?:\s+(?:[A-E]|\*|[Aa]nulad[ao]|ANULAD[AO])){%d})\s*$" % cor_col[1], linha)
+                m_l = re.match(r"^\s*Q?\.?\s*(\d{1,3})((?:\s+(?:[A-E]|\*|[Aa]nulad[ao]|ANULAD[AO]|NULA)){%d})\s*$" % cor_col[1], linha)
                 if m_l:
                     v_ = m_l.group(2).split()[cor_col[0]]
                     if v_ != "*": gab.setdefault(int(m_l.group(1)), v_)
@@ -3224,8 +3224,8 @@ for q, r in _montadas:
         "apos_alternativas": r.get("apos_alternativas", ""),
         "formato": "discursiva" if r.get("discursiva") else "objetiva", "itens": r.get("itens", []),
         "gabarito_discursivo": gd,
-        "imagens": r["imagens"], "gabarito": None if (g or "").lower().startswith("anul") else g,
-        "anulada": bool(g and g.lower().startswith("anul")),
+        "imagens": r["imagens"], "gabarito": None if (g or "").lower().startswith(("anul","nula")) else g,
+        "anulada": bool(g and g.lower().startswith(("anul","nula"))),
         "paginas": sorted(q["caixas"].keys()), "caixas": {str(k): v for k, v in q["caixas"].items()},
         "arquivo_origem": P["caminho"], "gabarito_origem": GAB_IDS, "alertas": al,
         "status_revisao": "revisar" if al else "automático ok"})
