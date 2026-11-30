@@ -485,10 +485,11 @@
   }
  },
  "P6107-Q060": {
-  "motivo": "a imagem 1 é a Classificação Periódica da última página (não faz parte desta questão; o texto da questão não a cita); Recorte: enunciado e alternativas conferem; os {{fonte:1}} e {{fonte:2}} do começo são as fontes dos textos da Redação (Praxedes, Perrone-Moysés) e o texto depois da E é a Tabela Periódica da página e a Redação (não é questão do banco): removidos.",
+  "motivo": "a imagem 1 é a Classificação Periódica da última página (não faz parte desta questão; o texto da questão não a cita); créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: enunciado e alternativas conferem; os {{fonte:1}} e {{fonte:2}} do começo são as fontes dos textos da Redação (Praxedes, Perrone-Moysés) e o texto depois da E é a Tabela Periódica da página e a Redação (não é questão do banco): removidos.",
   "remove_imagens": [
    1
   ],
+  "fontes": [],
   "statement_sub": [
    [
     "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
@@ -543,8 +544,9 @@
   ]
  },
  "P6130-Q080": {
-  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte mostra o enunciado sem texto antes dele; os marcadores {{fonte:1}} e {{fonte:2}} do início são dos textos da redação (que vêm depois da questão) e a alternativa E tem '**redação**' colado, que é título da seção seguinte",
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; recorte mostra o enunciado sem texto antes dele; os marcadores {{fonte:1}} e {{fonte:2}} do início são dos textos da redação (que vêm depois da questão) e a alternativa E tem '**redação**' colado, que é título da seção seguinte",
   "apos_alternativas": "",
+  "fontes": [],
   "statement_sub": [
    [
     "(?s)^\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
@@ -559,8 +561,9 @@
   }
  },
  "P6135-Q080": {
-  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte: imagem 1 é a fração 3/11 (após 'é'); os {{fonte}} são textos/figura da redação que não fazem parte da questão e foram removidos; lixo '**redação** T 2 exTo' tirado da alternativa E",
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; recorte: imagem 1 é a fração 3/11 (após 'é'); os {{fonte}} são textos/figura da redação que não fazem parte da questão e foram removidos; lixo '**redação** T 2 exTo' tirado da alternativa E",
   "apos_alternativas": "",
+  "fontes": [],
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\n\\n",
@@ -582,8 +585,9 @@
   ]
  },
  "P6137-Q080": {
-  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; recorte: enunciado 'Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função p(t) = 3,14·3^((t+1)/4), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição...'; o extrator embaralhou a ordem, deixou {{fonte}} dos textos da redação no meio e a fórmula como imagem (img1 lida: p(t) = 3,14 · 3^((t+1)/4), que fornece); alternativa E tem '**redação**' colado",
+  "motivo": "texto da proposta de Redação (outra prova, discursiva) que veio colado depois da alternativa E sai; só a questão objetiva fica; créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; recorte: enunciado 'Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função p(t) = 3,14·3^((t+1)/4), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição...'; o extrator embaralhou a ordem, deixou {{fonte}} dos textos da redação no meio e a fórmula como imagem (img1 lida: p(t) = 3,14 · 3^((t+1)/4), que fornece); alternativa E tem '**redação**' colado",
   "apos_alternativas": "",
+  "fontes": [],
   "statement_sub": [
    [
     "(?s)^.*$",
@@ -616,6 +620,113 @@
    ]
   },
   "fontes": []
+ },
+ "P6115-Q080": {
+  "motivo": "créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: enunciado, gráficos e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e 'REdaçÃO' é cabeçalho da página seguinte na alternativa E; o texto depois da E é a Redação (não há questão 81): removidos.",
+  "fontes": [],
+  "statement_sub": [
+   [
+    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?i)\\s*\\*\\*redaçã?o\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6125-Q080": {
+  "motivo": "créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: enunciado e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e '**redação**' é cabeçalho da página seguinte na alternativa E; texto depois da E é a Redação (não há questão 81): removidos.",
+  "fontes": [],
+  "statement_sub": [
+   [
+    "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6127-Q080": {
+  "motivo": "créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: enunciado e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e '**redação**' é cabeçalho da página seguinte na alternativa E; texto depois da E é a Redação (não há questão 81): removidos.",
+  "fontes": [],
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P9990-Q080": {
+  "motivo": "créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: a média é X̄ (X com barra), que saiu como 'X'; frase cortada por quebra ('per-' / 'maneceu') com 4 {{fonte}} no meio, que são fontes dos textos da Redação; '**redação**' na alternativa E é cabeçalho da página seguinte; texto depois da E é a Redação (não há questão 81): corrigidos/removidos.",
+  "fontes": [],
+  "statement_sub": [
+   [
+    "pessoas,\\s*em cm, é igual a X\\. Em certo",
+    "pessoas, em cm, é igual a \\(\\bar{X}\\). Em certo"
+   ],
+   [
+    "restantes per-\\s*(?:\\{\\{fonte:\\d\\}\\}\\s*)+maneceu, em cm, igual a X\\.",
+    "restantes permaneceu, em cm, igual a \\(\\bar{X}\\)."
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6132-Q080": {
+  "motivo": "créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: a sequência de 8 comandos do texto confere com o recorte; a alternativa E é o desenho (imagem 7) e a palavra 'redação' é cabeçalho da página seguinte; o texto depois da E é a Redação (não é questão do banco), apagado. Os 3 {{fonte}} do enunciado são fontes dos textos da Redação e foram removidos.",
+  "fontes": [],
+  "alternativas": {
+   "E": "{{img:7}}"
+  },
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P6139-Q080": {
+  "motivo": "créditos dos textos da proposta de Redação (outra prova, discursiva) saem: a questão objetiva não os usa; Recorte: tg α = 10/9 e tg β = 1/2 (frações perdidas no texto); os 3 {{fonte}} são as fontes dos textos da Redação (Forbes, Infomoney, IAB), que vazaram para o enunciado; alternativa E trazia 'redação' (cabeçalho da página); o texto depois da E é a Redação (não há questão 81), apagado.",
+  "fontes": [],
+  "statement_sub": [
+   [
+    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
+    ""
+   ],
+   [
+    "tg α = e tg β = ,",
+    "tg \\(\\alpha\\) = \\(\\frac{10}{9}\\) e tg \\(\\beta\\) = \\(\\frac{1}{2}\\),"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
  },
  "P6107-Q028": {
   "motivo": "conferido com o recorte: confere (figura do sistema urinário e legenda (http://pt.123rf.com) conferem com o recorte; enunciado e alternativas fiéis)"
@@ -1627,26 +1738,6 @@
    "E": "10<sup>–14</sup> mol/L."
   }
  },
- "P6139-Q080": {
-  "motivo": "Recorte: tg α = 10/9 e tg β = 1/2 (frações perdidas no texto); os 3 {{fonte}} são as fontes dos textos da Redação (Forbes, Infomoney, IAB), que vazaram para o enunciado; alternativa E trazia 'redação' (cabeçalho da página); o texto depois da E é a Redação (não há questão 81), apagado.",
-  "statement_sub": [
-   [
-    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
-    ""
-   ],
-   [
-    "tg α = e tg β = ,",
-    "tg \\(\\alpha\\) = \\(\\frac{10}{9}\\) e tg \\(\\beta\\) = \\(\\frac{1}{2}\\),"
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*redação\\*\\*",
-    ""
-   ]
-  },
-  "apos_alternativas": ""
- },
  "P9990-Q032": {
   "motivo": "conferido com o recorte: confere; '(https://br.freepik.com)' é o crédito da foto."
  },
@@ -1792,19 +1883,6 @@
    1
   ]
  },
- "P6132-Q080": {
-  "motivo": "Recorte: a sequência de 8 comandos do texto confere com o recorte; a alternativa E é o desenho (imagem 7) e a palavra 'redação' é cabeçalho da página seguinte; o texto depois da E é a Redação (não é questão do banco), apagado. Os 3 {{fonte}} do enunciado são fontes dos textos da Redação e foram removidos.",
-  "alternativas": {
-   "E": "{{img:7}}"
-  },
-  "apos_alternativas": "",
-  "statement_sub": [
-   [
-    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
-    ""
-   ]
-  ]
- },
  "P6137-Q075": {
   "motivo": "Recorte: tg α = 3/4 (fração perdida no texto).",
   "statement_sub": [
@@ -1813,74 +1891,6 @@
     "tg \\(\\alpha\\) = \\(\\frac{3}{4}\\), a área"
    ]
   ]
- },
- "P6115-Q080": {
-  "motivo": "Recorte: enunciado, gráficos e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e 'REdaçÃO' é cabeçalho da página seguinte na alternativa E; o texto depois da E é a Redação (não há questão 81): removidos.",
-  "statement_sub": [
-   [
-    "\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}",
-    ""
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "(?i)\\s*\\*\\*redaçã?o\\*\\*",
-    ""
-   ]
-  },
-  "apos_alternativas": ""
- },
- "P6125-Q080": {
-  "motivo": "Recorte: enunciado e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e '**redação**' é cabeçalho da página seguinte na alternativa E; texto depois da E é a Redação (não há questão 81): removidos.",
-  "statement_sub": [
-   [
-    "\\A\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
-    ""
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*redação\\*\\*",
-    ""
-   ]
-  },
-  "apos_alternativas": ""
- },
- "P6127-Q080": {
-  "motivo": "Recorte: enunciado e alternativas conferem; os 3 {{fonte}} são fontes dos textos da Redação e '**redação**' é cabeçalho da página seguinte na alternativa E; texto depois da E é a Redação (não há questão 81): removidos.",
-  "statement_sub": [
-   [
-    "\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
-    ""
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*redação\\*\\*",
-    ""
-   ]
-  },
-  "apos_alternativas": ""
- },
- "P9990-Q080": {
-  "motivo": "Recorte: a média é X̄ (X com barra), que saiu como 'X'; frase cortada por quebra ('per-' / 'maneceu') com 4 {{fonte}} no meio, que são fontes dos textos da Redação; '**redação**' na alternativa E é cabeçalho da página seguinte; texto depois da E é a Redação (não há questão 81): corrigidos/removidos.",
-  "statement_sub": [
-   [
-    "pessoas,\\s*em cm, é igual a X\\. Em certo",
-    "pessoas, em cm, é igual a \\(\\bar{X}\\). Em certo"
-   ],
-   [
-    "restantes per-\\s*(?:\\{\\{fonte:\\d\\}\\}\\s*)+maneceu, em cm, igual a X\\.",
-    "restantes permaneceu, em cm, igual a \\(\\bar{X}\\)."
-   ]
-  ],
-  "alt_sub": {
-   "E": [
-    "\\s*\\*\\*redação\\*\\*",
-    ""
-   ]
-  },
-  "apos_alternativas": ""
  },
  "P6107-Q002": {
   "motivo": "enunciado e alternativas conferem; o texto depois da E é o texto-base 'A última crônica' (Fernando Sabino) das questões 03 a 05, não desta questão."
