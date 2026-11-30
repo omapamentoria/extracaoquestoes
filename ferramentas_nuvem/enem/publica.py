@@ -69,7 +69,7 @@ for ij in INTS:
     if fora_: print(d["pid"],"fora da prova completa (ver motivo em _fora):",[r["origem_texto"] for r in fora_]); rel["fora da prova completa (incertas)"]+=len(fora_)
     # fabrica v2 (roda_lote.py): questoes pendentes (com alerta do extrator) nao sao publicadas; a prova so ganha os campos
     # prova_completa* quando nao ha nenhuma pendente ("prova_completa": false no int_*.json)
-    PEND=set(d.get("pendentes",[])); COMPLETA=d.get("prova_completa",True) and c["vestibular"]=="ENEM"   # fora do ENEM nao ha cor de caderno: sem prova_completa* ate o Matheus definir o padrao
+    PEND=set(d.get("pendentes",[])); COMPLETA=d.get("prova_completa",True)
     if PEND: rel["pendentes (não publicadas)"]+=len(PEND)
     d["novas"]=[r for r in d["novas"] if r["origem_texto"] not in set(FORA)|PEND]; d["casadas"]=[x for x in d["casadas"] if x["origem_texto"] not in set(FORA)|PEND]
     # ENEM 2009+: areas de 45 questoes (ou 50 no dia com idioma); ENEM 1998-2008: prova unica de 63, sem area no caderno
@@ -84,6 +84,7 @@ for ij in INTS:
     # padrao da plataforma: "EXAME ANO edicao - dia N - caderno cor" (cor em minusculo, masculino); prova de dia unico = dia 1
     COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_,edicao=c.get("edicao") or "regular"); EXAME=c["vestibular"].upper()
     nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
+    if c["vestibular"]!="ENEM": nome=f"{c['vestibular'].upper()} {c['ano']} {c['edicao']} - dia {c.get('dia') or 1}"   # padrao aprovado em 30/11: fora do ENEM nao ha caderno de cor (prova_completa_cor fica vazio)
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
     def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"prova_completa":nome,
                            "prova_completa_cor":c["caderno"],"prova_completa_ordem":r["numero"]} if COMPLETA else {})}
