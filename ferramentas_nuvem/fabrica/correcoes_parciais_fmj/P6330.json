@@ -349,7 +349,7 @@
   ]
  },
  "P6330-Q002": {
-  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas; \"De-safasta\" era hífen de quebra de linha (Desafasta)",
+  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas (Vim/aqui, mas/a patroa, sério,/porque); \"De-safasta\" era hífen de quebra de linha (Desafasta)",
   "statement_sub": [
    [
     "para\\ responder\\ às\\ questões\\ de\\ \\*\\*02\\*\\*\\ a\\ \\*\\*05\\*\\*\\.",
@@ -360,12 +360,15 @@
    [
     "De-safasta",
     "Desafasta"
+   ],
+   [
+    "(?<=[^.:;!?”\"»…\\]>}\\s])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
-  ],
-  "junta_paragrafos": true
+  ]
  },
  "P6330-Q003": {
-  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas; \"De-safasta\" era hífen de quebra de linha (Desafasta)",
+  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas (Vim/aqui, mas/a patroa, sério,/porque); \"De-safasta\" era hífen de quebra de linha (Desafasta)",
   "statement_sub": [
    [
     "para\\ responder\\ às\\ questões\\ de\\ \\*\\*02\\*\\*\\ a\\ \\*\\*05\\*\\*\\.",
@@ -376,12 +379,15 @@
    [
     "De-safasta",
     "Desafasta"
+   ],
+   [
+    "(?<=[^.:;!?”\"»…\\]>}\\s])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
-  ],
-  "junta_paragrafos": true
+  ]
  },
  "P6330-Q004": {
-  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas; \"De-safasta\" era hífen de quebra de linha (Desafasta)",
+  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas (Vim/aqui, mas/a patroa, sério,/porque); \"De-safasta\" era hífen de quebra de linha (Desafasta)",
   "statement_sub": [
    [
     "para\\ responder\\ às\\ questões\\ de\\ \\*\\*02\\*\\*\\ a\\ \\*\\*05\\*\\*\\.",
@@ -392,12 +398,15 @@
    [
     "De-safasta",
     "Desafasta"
+   ],
+   [
+    "(?<=[^.:;!?”\"»…\\]>}\\s])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
-  ],
-  "junta_paragrafos": true
+  ]
  },
  "P6330-Q005": {
-  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas; \"De-safasta\" era hífen de quebra de linha (Desafasta); alternativa A tinha \"9º\" e \"10º\" quebrados (fórmula errada), refeitos conforme p. 4",
+  "motivo": "Faltava o cabeçalho \"Leia a crônica “Suspeita”, de Carlos Drummond de Andrade,\" (página 3, texto T1 não ligado); linhas partidas no meio da frase juntadas (Vim/aqui, mas/a patroa, sério,/porque); \"De-safasta\" era hífen de quebra de linha (Desafasta); alternativa A tinha \"9º\" e \"10º\" quebrados (fórmula errada), refeitos conforme p. 4",
   "statement_sub": [
    [
     "para\\ responder\\ às\\ questões\\ de\\ \\*\\*02\\*\\*\\ a\\ \\*\\*05\\*\\*\\.",
@@ -408,9 +417,12 @@
    [
     "De-safasta",
     "Desafasta"
+   ],
+   [
+    "(?<=[^.:;!?”\"»…\\]>}\\s])\\n\\n(?=[a-zà-ú])",
+    " "
    ]
   ],
-  "junta_paragrafos": true,
   "alternativas": {
    "A": "“Enfim, cada um com sua <u>mania.”</u> (9<sup>o</sup> parágrafo) e “O povo tem <u>radar</u> para esses casos.” (10<sup>o</sup> parágrafo)"
   }
