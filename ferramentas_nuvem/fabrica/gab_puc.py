@@ -36,8 +36,11 @@ def le_B(pdf,sp):
     g={}
     with pdfplumber.open(pdf) as d:
         pg=d.pages[sp["pagina"]-1]; ws=pg.extract_words(keep_blank_chars=False,use_text_flow=False)
-    linhas={}
-    for w in ws: linhas.setdefault(round(w["top"]/3),[]).append(w)
+    linhas={}; ult=None; k=0
+    for w in sorted(ws,key=lambda w:(w["top"]+w["bottom"])/2):
+        c=(w["top"]+w["bottom"])/2
+        if ult is None or c-ult>3.2: k+=1
+        ult=c; linhas.setdefault(k,[]).append(w)
     for k in sorted(linhas):
         row=sorted(linhas[k],key=lambda w:w["x0"]); toks=[w["text"] for w in row]
         # "1C" colado ou "1" "C" separados
@@ -70,7 +73,7 @@ def le(pdf,cor=None,pid=None):
     sp=_spec().get(pid) if pid else None
     if sp is None: raise SystemExit("prova fora da PUC-Campinas")
     s=sp["gab"]
-    if tem_texto(pdf):
+    if not s.get("visual"):
         a=le_A(pdf,s); b=le_B(pdf,s)
         if a!=b: raise SystemExit(f"leitores A e B do gabarito divergem em {sorted(k for k in set(a)|set(b) if a.get(k)!=b.get(k))}")
         g=a

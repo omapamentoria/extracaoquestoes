@@ -93,7 +93,8 @@ def gabarito():
         melhor=None
         import gab_unicamp,gab_puc
         if pid in gab_puc._spec():   # PUC-Campinas: tabela por cor/curso (gab_puc.py); a leitura do extrator pode pegar a coluna errada
-            gp=gab_puc.le(R+"/"+CAT[g]["caminho"],None,pid)
+            try: gp=gab_puc.le(R+"/"+CAT[g]["caminho"],None,pid)
+            except (SystemExit,Exception) as e: P[pid].update(estado="vermelha",motivo=f"gab_puc: {e}"); continue
             for x in qs:
                 o=gp.get((x["numero"],None))
                 if o is not None: x["gabarito"]=o; x["anulada"]=False; x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
