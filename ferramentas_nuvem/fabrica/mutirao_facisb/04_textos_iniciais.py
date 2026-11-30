@@ -71,3 +71,42 @@ if not any(q['numero']==4 for q in qs):
     qs.append(q); qs.sort(key=lambda x:(x['numero'],x.get('idioma') or '')); t5['questoes']=sorted(set(t5['questoes']+['P6107-Q004']))
     for i,a in enumerate(qs):pass
     json.dump(tbs,open(D+'/textos_base.json','w'),ensure_ascii=False,indent=1); json.dump(qs,open(D+'/questoes.json','w'),ensure_ascii=False,indent=1); print('P6107 Q4 inserida')
+# ---- Provas 2015 (P6111), 2020 (P6127), 2023 (P6132), 2018 (P6121), 2017 (P6119)
+def tira_fonte(pid,numero):   # tira a fonte colada na questão errada ({{fonte:1}} em qualquer ponto do enunciado)
+    D,qs,tbs=carrega(pid); q=[x for x in qs if x['numero']==numero][0]
+    if len(q['fontes'])==1 and '{{fonte:1}}' in q['enunciado']:
+        q['enunciado']=re.sub(r'\n*\{\{fonte:1\}\}\n*',lambda m:'\n\n' if m.start()>0 and m.end()<len(q['enunciado']) else '',q['enunciado']).strip(); q['fontes']=[]
+        json.dump(qs,open(D+'/questoes.json','w'),ensure_ascii=False,indent=1)
+# P6111 (2015): fontes coladas: Q4 (poema 05-07), Q7 (texto 08-10), Q58 (texto 59-60)
+for n in (4,7,58): tira_fonte('P6111',n)
+novo('P6111','t14','Leia o texto de Renan Truffi para responder às questões de números **01** a **04**.',1,4,3,(34,55,291,517),fonte='(*Carta Capital*, 07.07.2014. Adaptado.)')
+novo('P6111','t57','Leia o poema de Carlos Drummond de Andrade para responder às questões de números **05** a **07**.',5,7,4,(34,55,291,297),modo='verso',fonte='(*Reunião*, 1976.)')
+novo('P6111','t810','Leia o texto de Antonio Candido para responder às questões de números **08** a **10**.',8,10,5,(34,55,291,591),fonte='(*Literatura e sociedade*, 2008. Adaptado.)')
+novo('P6111','t5960','Leia o texto para responder às questões de números **59** e **60**.',59,60,20,(305,50,561,404),col_x0=305,fonte='(www.inovacaotecnologica.com.br. Adaptado.)',subs=[('norte- -americana','norte-americana')])
+# P6127 (2020): Q1 tem a figura (cartum); a fonte do conto de Machado de Assis estava colada nela
+tira_fonte('P6127',1)
+novo('P6127','t29','Leia o trecho do conto “Marcha fúnebre”, de Machado de Assis, para responder às questões de **02** a **09**.',2,9,3,(34,430,291,805),extra_par=extrai(pdf('P6127'),3,(305,28,561,168),'prosa',305),fonte='(Machado de Assis. *Contos: uma antologia*, vol. 2, 1998.)')
+# P6132 (2023): Q1 tem a figura (cartum); fontes do conto (Q1), do soneto (Q5) e do comentário crítico (Q8) coladas nas questões seguintes
+for n in (1,5,8): tira_fonte('P6132',n)
+novo('P6132','t25','Leia o conto “A opinião em palácio”, de Carlos Drummond de Andrade, para responder às questões de **02** a **05**.',2,5,3,(34,430,291,781),fonte='(Carlos Drummond de Andrade. *Contos plausíveis*, 2012.)')
+novo('P6132','t68','Leia o soneto de Luís de Camões para responder às questões de **06** a **08**.',6,8,4,(34,315,291,545),modo='verso',
+    fonte='(*20 Sonetos*, 2020. Adaptado.) <sup>1</sup> lasso e trabalhado: cansado e experiente. <sup>2</sup> em que: ainda que. <sup>3</sup> bonançoso: calmo. <sup>4</sup> Dá-me por preço ver-vos: obriga-me que a veja.',
+    subs=[('trabalhado1','trabalhado<sup>1</sup>'),('que2','que<sup>2</sup>'),('bonançoso3','bonançoso<sup>3</sup>'),('ver-vos4','ver-vos<sup>4</sup>')])
+novo('P6132','t910','Leia o comentário crítico de João Pacheco, para responder às questões **09** e **10**.',9,10,4,(305,410,561,562),col_x0=305,fonte='(João Pacheco. *A literatura brasileira*, vol. III, 1963. Adaptado.)')
+# P6121 (2018): o cabeçalho do texto das questões 09-10 ficou em textos_nao_ligados.json; completa o cabeçalho do texto-base T5
+D,qs,tbs=carrega('P6121'); t=[x for x in tbs if x['id']=='P6121-T5'][0]
+if t['texto'].startswith('para responder'):
+    t['texto']='Leia o trecho da entrevista de Carl Hart para a revista Época '+t['texto']; json.dump(tbs,open(D+'/textos_base.json','w'),ensure_ascii=False,indent=1)
+if os.path.exists(D+'/textos_nao_ligados.json'):
+    nl=[x for x in json.load(open(D+'/textos_nao_ligados.json')) if x['id']!='P6121-T4']
+    json.dump(nl,open(D+'/textos_nao_ligados.json','w'),ensure_ascii=False,indent=1)
+# P6119 (2017) e P6121 (2018): "Read the text ... questions 11 through 20" vale para as questões 11 a 20 (todas em inglês)
+def amplia(pid,tid,lo,hi):
+    D,qs,tbs=carrega(pid); t=[x for x in tbs if x['id']==tid][0]; por={q['numero']:q for q in qs}
+    t['faixa_questoes']=[lo,hi]; t['questoes']=[por[k]['id'] for k in range(lo,hi+1)]
+    for k in range(lo,hi+1):
+        q=por[k]
+        if tid not in (q.get('textos_base_ids') or []): q['textos_base_ids']=(q.get('textos_base_ids') or [])+[tid]
+        q['texto_base_id']=q.get('texto_base_id') or tid
+    json.dump(qs,open(D+'/questoes.json','w'),ensure_ascii=False,indent=1); json.dump(tbs,open(D+'/textos_base.json','w'),ensure_ascii=False,indent=1)
+amplia('P6119','P6119-T5',11,20); amplia('P6121','P6121-T6',11,20)
