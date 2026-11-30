@@ -45,3 +45,9 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - Plataforma: o Lovable ainda não usa os campos `prova_completa*` ("fazer a prova inteira").
 - Catálogo do Drive novo: 1.030 provas vermelhas (sem gabarito, escaneadas, gabarito em formato que o script não lê) e
   169 discursivas, para depois das verdes e amarelas (`_banco/catalogo_drive2/resumo/`).
+
+## PUC-SP (30/11/2026, sessão fábrica-puc-sp, em andamento, nada publicado)
+- Catálogo = vestibular unificado do campus São Paulo (não há prova só de Medicina/Sorocaba). 29 provas objetivas (2007–2020, extra 2024, 2024–2027); 2021–2023 são discursivas (fora).
+- Faixa: parte 53, ids 490000+. Ajustes de catálogo em `_banco/catalogo_drive2/puc_sp_ajustes.json`. Extrator corrigido para "• Questão N •", "Questão (01)" e "1." no alto da página.
+- Primeira rodada (25 provas): ~600 prontas, ~650 pendentes (símbolo, figura, texto depois das alternativas), 4 provas vermelhas (P6999, P7005, P7011, P7026: gabarito). Não lidas pelo extrator: P6969, P6971, P6975, P6987 (2008, 2009, verão 2010, verão 2013).
+- Verão 2018 (P7005): questões 68 e 69 têm duas letras aceitas (A/D): ficam fora até o Matheus decidir. P7024 (verão 2024) tem fonte ilegível: precisa de OCR.
