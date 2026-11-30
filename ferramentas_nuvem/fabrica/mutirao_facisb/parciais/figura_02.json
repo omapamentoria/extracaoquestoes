@@ -1,0 +1,131 @@
+{
+ "P6127-Q071": {
+  "motivo": "conferido com o recorte: confere; 'Situação 1' e 'Situação 2' são títulos acima das figuras, enunciado e alternativas fiéis"
+ },
+ "P6130-Q019": {
+  "motivo": "conferido com o recorte: confere; o gráfico e a legenda estão na imagem, '(www.buffer.com. Adapted.)' é a fonte; 'woks' está assim no original"
+ },
+ "P6130-Q020": {
+  "motivo": "conferido com o recorte: confere; a legenda 'BOB WORKS FROM HOME...' está dentro da imagem e '(www.pinterest.com)' é a fonte"
+ },
+ "P6130-Q040": {
+  "motivo": "conferido com o recorte: confere; '(https://en.wikipedia.org)' é a fonte da foto, texto fiel"
+ },
+ "P6130-Q069": {
+  "motivo": "conferido com o recorte: confere; 'Esse circuito' é o início do pedido após a figura, rótulos C1, C2, L1, L2, x, y e 127 V estão na imagem"
+ },
+ "P6132-Q018": {
+  "motivo": "conferido com o recorte: confere; o texto do anúncio está dentro da imagem, '(www.aaronbraver.com. Adapted.)' é a fonte"
+ },
+ "P6132-Q025": {
+  "motivo": "conferido com o recorte: confere; '(www.sopitas.com)' é a fonte, a legenda 'Tortura, nunca mais' está dentro do croqui"
+ },
+ "P6132-Q031": {
+  "motivo": "conferido com o recorte: confere; '(https://educa.ibge.gov.br)' é a fonte da anamorfose"
+ },
+ "P6132-Q032": {
+  "motivo": "conferido com o recorte: confere; título 'As rugas de um país' está na imagem e a fonte é o texto solto"
+ },
+ "P6132-Q034": {
+  "motivo": "conferido com o recorte: confere; '(http://profissionaldebiologia.blogspot.com)' é a fonte da foto"
+ },
+ "P6132-Q047": {
+  "motivo": "conferido com o recorte: confere; a tabela de frequências (X 0,2/0,8→0,4/0,6; Y 0,4/0,6→0,4/0,6; Z 0,3/0,7→0,5/0,5) está na imagem e o texto está fiel"
+ },
+ "P6132-Q052": {
+  "motivo": "conferido com o recorte: confere; a tabela de massas está inteira na imagem e o texto está fiel"
+ },
+ "P6135-Q018": {
+  "motivo": "conferido com o recorte: confere; o infográfico está na imagem e '(https://yourmobile.com. Adapted.)' é a fonte"
+ },
+ "P6135-Q020": {
+  "motivo": "conferido com o recorte: confere; '(www.artesvelata.it)' é a fonte do afresco"
+ },
+ "P6135-Q038": {
+  "motivo": "conferido com o recorte: confere; '(https://denstoredanske.lex.dk)' é a fonte da foto"
+ },
+ "P6135-Q048": {
+  "motivo": "conferido com o recorte: confere; a tabela (40,0 g; 10,0 mL, d = 0,89 g/mL; X) está inteira na imagem"
+ },
+ "P6135-Q062": {
+  "motivo": "conferido com o recorte: confere; o quadro de produtos e substâncias está inteiro na imagem"
+ },
+ "P6137-Q025": {
+  "motivo": "conferido com o recorte: confere; '(www.gov.br)' é a fonte da imagem"
+ },
+ "P6137-Q037": {
+  "motivo": "conferido com o recorte: confere; '(https://em-lab.berkeley.edu)' é a fonte da micrografia"
+ },
+ "P6137-Q048": {
+  "motivo": "conferido com o recorte: confere; o gráfico e a tabela de pontos de fusão e ebulição estão nas imagens 1 e 2, texto e alternativas fiéis"
+ },
+ "P6137-Q056": {
+  "motivo": "conferido com o recorte: confere; a tabela de entalpias está na imagem; a equação do enunciado está fiel (a seta de reação é omitida no texto extraído, mas o texto da questão confere)"
+ },
+ "P6137-Q062": {
+  "motivo": "conferido com o recorte: confere; o quadro e o pictograma estão nas imagens 1 e 2, '(https://ec.europa.eu)' é a fonte"
+ },
+ "P6137-Q063": {
+  "motivo": "conferido com o recorte: confere; '(www.jamesvernacotola.com)' é a fonte da foto"
+ },
+ "P6137-Q068": {
+  "motivo": "conferido com o recorte: confere; '(https://gallerix.org)' é a fonte do quadro"
+ },
+ "P6137-Q074": {
+  "motivo": "conferido com o recorte: confere; a imagem 1 traz o início do enunciado com as equações das retas, a imagem 2 o gráfico, 'fora de escala' é legenda do gráfico"
+ },
+ "P6130-Q080": {
+  "motivo": "recorte mostra o enunciado sem texto antes dele; os marcadores {{fonte:1}} e {{fonte:2}} do início são dos textos da redação (que vêm depois da questão) e a alternativa E tem '**redação**' colado, que é título da seção seguinte",
+  "statement_sub": [
+   [
+    "(?s)^\\s*\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P6137-Q080": {
+  "motivo": "recorte: enunciado 'Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função p(t) = 3,14·3^((t+1)/4), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição...'; o extrator embaralhou a ordem, deixou {{fonte}} dos textos da redação no meio e a fórmula como imagem (img1 lida: p(t) = 3,14 · 3^((t+1)/4), que fornece); alternativa E tem '**redação**' colado",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Um colecionador modelou o valor de certa figurinha rara, adquirida no ano 2000, pela função \\(p(t) = 3{,}14 \\cdot 3^{\\frac{t+1}{4}}\\), que fornece o valor da figurinha, em milhares de reais, t anos após sua aquisição. De acordo com esse modelo, o ano em que o valor dessa figurinha passou a valer 9 vezes o valor que esse colecionador pagou por ela foi"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  }
+ },
+ "P6132-Q053": {
+  "motivo": "recorte: Par 2 é texto, CH3 – CH2 – CH2 – CH3 (butano) e CH3 – CH2 – CH2 – CH2 – CH3 (pentano); o extrator quebrou as fórmulas em fragmentos soltos",
+  "statement_sub": [
+   [
+    "(?s)CH CH CH CH\\n\\n3 .*?pentano",
+    "CH<sub>3</sub> – CH<sub>2</sub> – CH<sub>2</sub> – CH<sub>3</sub>\n\nbutano\n\nCH<sub>3</sub> – CH<sub>2</sub> – CH<sub>2</sub> – CH<sub>2</sub> – CH<sub>3</sub>\n\npentano"
+   ]
+  ]
+ },
+ "P6137-Q064": {
+  "motivo": "recorte: o enunciado termina 'A intensidade da força N_Y (vetor) que a base Y aplica na prateleira é de'; o extrator perdeu a parte com o vetor e ficou só 'é de'",
+  "statement_sub": [
+   [
+    "(?s)\\n\\né de\\s*$",
+    "\n\nA intensidade da força N<sub>Y</sub> que a base Y aplica na prateleira é de"
+   ]
+  ]
+ },
+ "P6132-Q054": {
+  "motivo": "conferido com o recorte: confere; a tabela de sais (carga, raio, temperatura de fusão com t, q, r) está inteira na imagem e as alternativas estão fiéis"
+ }
+}

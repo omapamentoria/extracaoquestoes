@@ -1,0 +1,244 @@
+{
+ "P6130-Q075": {
+  "motivo": "recorte: alternativas A-E são raízes desenhadas (2√5, 3√5, 2√6, 5√3, √6); imagem 1 é a figura das circunferências (mantida)",
+  "alternativas": {
+   "A": "\\(2\\sqrt{5}\\)",
+   "B": "\\(3\\sqrt{5}\\)",
+   "C": "\\(2\\sqrt{6}\\)",
+   "D": "\\(5\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6135-Q065": {
+  "motivo": "recorte: alternativas são relações de energia desenhadas (E2=1/4 E1, 1/2 E1, 1/3 E1, 4 E1, 2 E1)",
+  "alternativas": {
+   "A": "\\(E_2 = \\frac{1}{4}E_1\\)",
+   "B": "\\(E_2 = \\frac{1}{2}E_1\\)",
+   "C": "\\(E_2 = \\frac{1}{3}E_1\\)",
+   "D": "\\(E_2 = 4E_1\\)",
+   "E": "\\(E_2 = 2E_1\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6135-Q073": {
+  "motivo": "recorte: alternativas são frações desenhadas (1/3, 1/2, 4/7, 3/5, 2/3); A e D estavam vazias no texto",
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{4}{7}\\)",
+   "D": "\\(\\frac{3}{5}\\)",
+   "E": "\\(\\frac{2}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6135-Q075": {
+  "motivo": "recorte: imagens 2-6 são o símbolo ℝ de cada alternativa (a 2 estava solta no enunciado); gráfico (img 1) mantido; alternativas reescritas conforme o recorte",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\{x \\in \\mathbb{R} : x < -1 \\text{ ou } x > 3\\}\\)",
+   "B": "\\(\\{x \\in \\mathbb{R} : x < -1 \\text{ ou } x > 2\\}\\)",
+   "C": "\\(\\{x \\in \\mathbb{R} : -1 < x < 3\\}\\)",
+   "D": "\\(\\{x \\in \\mathbb{R} : -1 < x < 2 \\text{ ou } x > 3\\}\\)",
+   "E": "\\(\\{x \\in \\mathbb{R} : -1 < x < 1 \\text{ ou } x > 3\\}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6135-Q077": {
+  "motivo": "recorte: imagem 1 é o segmento CD com barra (\\overline{CD}), que estava no começo do enunciado e deve ficar após 'dividido por'; figuras 1 e 2 (img 2) mantidas",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "dividido por ,",
+    "dividido por \\\\(\\\\overline{CD}\\\\),"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6135-Q080": {
+  "motivo": "recorte: imagem 1 é a fração 3/11 (após 'é'); os {{fonte}} são textos/figura da redação que não fazem parte da questão e foram removidos; lixo '**redação** T 2 exTo' tirado da alternativa E",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "é \\. Entre os medalhis-\\n\\n(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+tas,",
+    "é \\\\(\\\\frac{3}{11}\\\\). Entre os medalhistas,"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*redação\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6137-Q072": {
+  "motivo": "recorte: alternativas são frações desenhadas (1/7, 5/7, 13/21, 15/41, 1/5)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{7}\\)",
+   "B": "\\(\\frac{5}{7}\\)",
+   "C": "\\(\\frac{13}{21}\\)",
+   "D": "\\(\\frac{15}{41}\\)",
+   "E": "\\(\\frac{1}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6139-Q073": {
+  "motivo": "recorte: alternativas são raízes desenhadas com cm (4√3, 3√2, 2√6, 5√2, 5√3); figura (img 1) mantida",
+  "alternativas": {
+   "A": "\\(4\\sqrt{3}\\) cm",
+   "B": "\\(3\\sqrt{2}\\) cm",
+   "C": "\\(2\\sqrt{6}\\) cm",
+   "D": "\\(5\\sqrt{2}\\) cm",
+   "E": "\\(5\\sqrt{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6139-Q074": {
+  "motivo": "recorte: alternativas são frações desenhadas (2/25, 1/27, 1/15, 2/87, 1/14)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{25}\\)",
+   "B": "\\(\\frac{1}{27}\\)",
+   "C": "\\(\\frac{1}{15}\\)",
+   "D": "\\(\\frac{2}{87}\\)",
+   "E": "\\(\\frac{1}{14}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9990-Q070": {
+  "motivo": "recorte: alternativas desenhadas (i e U; i/2 e U/2; i/2 e U; i e U/2; i/2 e 2U); na E o denominador do i está cortado na borda do recorte, só se vê a ponta do 2; figura do circuito (img 1) mantida",
+  "alternativas": {
+   "A": "\\(i\\) e \\(U\\).",
+   "B": "\\(\\frac{i}{2}\\) e \\(\\frac{U}{2}\\).",
+   "C": "\\(\\frac{i}{2}\\) e \\(U\\).",
+   "D": "\\(i\\) e \\(\\frac{U}{2}\\).",
+   "E": "\\(\\frac{i}{2}\\) e \\(2U\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9990-Q078": {
+  "motivo": "recorte: alternativas são 15+√65, 14+√66, 16+√63, 17+√61, 13+√67 (cm); figura (img 1) mantida",
+  "alternativas": {
+   "A": "\\(15+\\sqrt{65}\\) cm",
+   "B": "\\(14+\\sqrt{66}\\) cm",
+   "C": "\\(16+\\sqrt{63}\\) cm",
+   "D": "\\(17+\\sqrt{61}\\) cm",
+   "E": "\\(13+\\sqrt{67}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6139-Q035": {
+  "motivo": "conferido: tabela de 4 tubos idêntica ao recorte (4 linhas, células e itálicos corretos), enunciado e alternativas conferem"
+ },
+ "P6115-Q075": {
+  "motivo": "recorte: faltava no enunciado 'Se o raio da circunferência mede 2√3, então a sua equação' antes de 'reduzida é'; alternativas são equações desenhadas; figura (img 1) mantida",
+  "statement_sub": [
+   [
+    "reduzida é",
+    "Se o raio da circunferência mede \\\\(2\\\\sqrt{3}\\\\), então a sua equação reduzida é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\((x-\\sqrt{3})^2+(y-2\\sqrt{3})^2=12\\)",
+   "B": "\\((x-2)^2+(y-2\\sqrt{3})^2=6\\)",
+   "C": "\\((x-2)^2+(y-2\\sqrt{3})^2=12\\)",
+   "D": "\\((x-\\sqrt{3})^2+(y-2\\sqrt{3})^2=6\\)",
+   "E": "\\((x-\\sqrt{3})^2+(y-\\sqrt{3})^2=12\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6121-Q068": {
+  "motivo": "recorte: alternativas desenhadas com subscritos romanos (V_I, λ, f); figura das ondas (img 1) mantida",
+  "alternativas": {
+   "A": "\\(v_I = v_{II} < v_{III}\\) e \\(\\lambda_I = \\lambda_{II} = 2\\lambda_{III}\\)",
+   "B": "\\(v_I = v_{II} < v_{III}\\) e \\(f_I = f_{II} = \\frac{f_{III}}{2}\\)",
+   "C": "\\(v_I = v_{II} = v_{III}\\) e \\(f_I = f_{II} = \\frac{f_{III}}{2}\\)",
+   "D": "\\(v_I = v_{II} = v_{III}\\) e \\(\\lambda_I = \\lambda_{II} = \\frac{\\lambda_{III}}{2}\\)",
+   "E": "\\(v_I = v_{II} = v_{III}\\) e \\(f_I = f_{II} = 2f_{III}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "_fora": {
+  "P9990-Q068": "a 'tabela' é só a malha vazia da figura (cuba com 3 meios e trajeto do feixe); não há imagem separada da figura nos arquivos, então a figura essencial está perdida e não dá para provar/reconstruir",
+  "P6139-Q067": "alternativas são diagramas p x V; as imagens extraídas estão fragmentadas (eixos soltos, A sem eixo p, C e E sem o diagrama completo), impossível montar com certeza"
+ }
+}

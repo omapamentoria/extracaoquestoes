@@ -1,0 +1,69 @@
+{
+ "P6139-Q024": {
+  "motivo": "conferido com o recorte: confere; o texto solto é só o crédito da fonte do cartaz, que está no recorte."
+ },
+ "P6139-Q034": {
+  "motivo": "No recorte, as pirâmides I e II ficam na imagem 1 (com o título 'Pirâmide etária II' dentro dela) e a pirâmide III é a imagem 2, que fica abaixo do rótulo 'Pirâmide etária III'; no texto a imagem 2 estava no começo, antes do enunciado. Reordenado sem alterar texto.",
+  "statement_sub": [
+   [
+    "^\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "Pirâmide etária III\\s*\\{\\{fonte:1\\}\\}",
+    "Pirâmide etária III\n\n{{img:2}}\n\n{{fonte:1}}"
+   ]
+  ]
+ },
+ "P6139-Q059": {
+  "motivo": "A imagem 1 mostra só a linha do Zn2+ (cortada); Hg2+ (7 – 14) e Pb2+ (9 – 11) ficaram como texto solto. Tabela completa do recorte reconstruída em texto (Zn 7–9, Hg 7–14, Pb 9–11) e alternativas com marcação de negrito/sobrescrito quebrada normalizadas.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*7 – 14\\s*Hg<sup>2\\+</sup>\\s*9 – 11\\s*Pb<sup>2\\+</sup>",
+    "| Íon metálico | pH ótimo |\n|---|---|\n| Zn<sup>2+</sup> | 7 – 9 |\n| Hg<sup>2+</sup> | 7 – 14 |\n| Pb<sup>2+</sup> | 9 – 11 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "10<sup>–7</sup> mol/L.",
+   "B": "10<sup>–9</sup> mol/L.",
+   "C": "10<sup>–10</sup> mol/L.",
+   "D": "10<sup>–11</sup> mol/L.",
+   "E": "10<sup>–14</sup> mol/L."
+  }
+ },
+ "P6139-Q080": {
+  "motivo": "Recorte: tg α = 10/9 e tg β = 1/2 (frações perdidas no texto; os marcadores {{fonte}} são resíduos); alternativa E trazia a palavra 'redação' de cabeçalho da página seguinte; o texto depois da E é o enunciado/textos da Redação (não há questão 81 no banco), não pertence à questão.",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
+    ""
+   ],
+   [
+    "tg α = e tg β = ,",
+    "tg \\(\\alpha\\) = \\(\\frac{10}{9}\\) e tg \\(\\beta\\) = \\(\\frac{1}{2}\\),"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*redação\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P9990-Q032": {
+  "motivo": "conferido com o recorte: confere; '(https://br.freepik.com)' é o crédito da foto."
+ },
+ "P9990-Q038": {
+  "motivo": "conferido com o recorte: confere; '(https://easttroy.org)' é o crédito da foto."
+ },
+ "P9990-Q046": {
+  "motivo": "conferido com o recorte: confere; a tabela de Mohs está na imagem e o enunciado e as alternativas batem com o recorte."
+ },
+ "P9990-Q063": {
+  "motivo": "conferido com o recorte: confere; '(https://tinyurl.com)' é o crédito da foto."
+ }
+}
