@@ -1,1 +1,319 @@
-{}
+{
+ "P6311-Q005": {
+  "motivo": "fração 6/5 estava como imagem solta no topo; transcrita no lugar (conferido no recorte e conta: 18,6 = gabarito)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nA\\ concentração",
+    "A concentração"
+   ],
+   [
+    "igual\\ a\\ da\\ quantidade",
+    "igual a \\(\\frac{6}{5}\\) da quantidade"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6311-Q006": {
+  "motivo": "cabeçalho da questão virou imagem e fórmulas desenhadas: transcrito (AO, OC = 4√3/3 cm, alternativas π/2, 4π, 2π, π, 3π/2); conferido no recorte; conta confere com gabarito C",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nbissetriz\\ do\\ ângulo\\ Â",
+    "Na figura, o triângulo ABC é equilátero, o segmento \\(\\overline{AO}\\) é bissetriz do ângulo Â"
+   ],
+   [
+    "Se\\ o\\ segmento\\ mede\\ ←\\ cm,\\ a\\ área\\ do\\ semicírculo\\\n\\\nde\\ raio\\ r",
+    "Se o segmento \\(\\overline{OC}\\) mede \\(4\\dfrac{\\sqrt{3}}{3}\\) cm, a área do semicírculo de raio r"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\pi}{2}\\)",
+   "B": "\\(4\\pi\\)",
+   "C": "\\(2\\pi\\)",
+   "D": "\\(\\pi\\)",
+   "E": "\\(\\dfrac{3\\pi}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6311-Q007": {
+  "motivo": "alternativas em fração eram imagens: transcritas (7/8, 1/8, 3/8, 5/6, 8/9); conferido no recorte; conta confere com gabarito A",
+  "alternativas": {
+   "A": "\\(\\dfrac{7}{8}\\)",
+   "B": "\\(\\dfrac{1}{8}\\)",
+   "C": "\\(\\dfrac{3}{8}\\)",
+   "D": "\\(\\dfrac{5}{6}\\)",
+   "E": "\\(\\dfrac{8}{9}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6311-Q011": {
+  "motivo": "segmento DB e alternativas com raiz eram imagens: transcritos (2√3, 4√3, 2√2, √2, 4√2); conferido no recorte; conta confere com gabarito C",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nEm\\ um\\ sistema",
+    "Em um sistema"
+   ],
+   [
+    "segmento\\\n\\\n,\\ diagonal",
+    "segmento \\(\\overline{DB}\\), diagonal"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2\\sqrt{3}\\)",
+   "B": "\\(4\\sqrt{3}\\)",
+   "C": "\\(2\\sqrt{2}\\)",
+   "D": "\\(\\sqrt{2}\\)",
+   "E": "\\(4\\sqrt{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6311-Q026": {
+  "motivo": "o texto solto \"(http://fotografia...)\" é a fonte da charge (conferido no recorte): passou a fonte",
+  "statement_sub": [
+   [
+    "\\(http://fotografia\\.folha\\.uol\\.com\\.br\\.\\)",
+    "{{fonte:1}}"
+   ]
+  ],
+  "fontes": [
+   "(http://fotografia.folha.uol.com.br.)"
+  ]
+ },
+ "P6311-Q042": {
+  "motivo": "vetor E (campo elétrico) estava faltando na linha \"campo elétrico E.\"; conferido no recorte",
+  "statement_sub": [
+   [
+    "direção\\ do\\\n\\\ncampo\\ elétrico\\ \\.",
+    "direção do campo elétrico \\(\\vec{E}\\)."
+   ]
+  ]
+ },
+ "P6311-Q052": {
+  "motivo": "hífen de quebra de linha (\"transfi-gurou\", \"hispano- -americana\") conferido no recorte: palavra correta é transfigurou / hispano-americana",
+  "texto_sub": [
+   [
+    "transfi-gurou",
+    "transfigurou"
+   ],
+   [
+    "hispano- -americana",
+    "hispano-americana"
+   ]
+  ]
+ },
+ "P6311-Q053": {
+  "motivo": "hífen de quebra de linha: \"oscila-vam\" = oscilavam (conferido no recorte)",
+  "texto_sub": [
+   [
+    "oscila-vam",
+    "oscilavam"
+   ]
+  ]
+ },
+ "P6311-Q066": {
+  "motivo": "tabela transcrita errado pelo extrator; refeita lendo o recorte (CaCO3 –1206,9; CaO –635,5; CO2 –394,0). Conta: +177,4 = gabarito B",
+  "statement_sub": [
+   [
+    "\\|\\ substância\\ \\|\\ ∆Ho\\ \\(kJ\\ ·\\ mol\\ –\\ 1\\)\\ f\\ \\|\\\n\\|\\-\\-\\-\\|\\-\\-\\-\\|\\\n\\|\\ CaCO\\ \\(s\\)\\ 3\\ CaO\\ \\(s\\)\\ CO\\ \\(g\\)\\ 2\\ \\|\\ –\\ 1\\ 206,9<br>–\\ 635,5<br>–\\ 394,0\\ \\|",
+    "| substância | \\(\\Delta H^{\\circ}_{f}\\) (kJ · mol<sup>–1</sup>) |\n|---|---|\n| CaCO<sub>3</sub> (s) | – 1 206,9 |\n| CaO (s) | – 635,5 |\n| CO<sub>2</sub> (g) | – 394,0 |"
+   ]
+  ]
+ },
+ "P6311-Q069": {
+  "motivo": "o parágrafo \"O poema 12.207, de Alex Polari...\" depois das alternativas é a introdução do poema das questões 70 a 72, não desta questão: removido (colado nas Q70-72)",
+  "apos_alternativas": ""
+ },
+ "P6311-Q072": {
+  "motivo": "faltava a introdução do poema (\"O poema 12.207, de Alex Polari...\", que o extrator deixou depois das alternativas da Q69); estrofes do poema refeitas como no PDF (3 estrofes)",
+  "texto_sub": [
+   [
+    "aban-donei",
+    "abandonei"
+   ],
+   [
+    "renun-ciei",
+    "renunciei"
+   ],
+   [
+    "reco-brei",
+    "recobrei"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "Leia\\-o\\ para\\ responder\\ às\\ questões\\ de\\ \\*\\*70\\*\\*\\ a\\ \\*\\*73\\*\\*\\.",
+    "O poema “12.207”, de Alex Polari, relata a chegada do poeta ao Presídio de Ilha Grande, no Rio de Janeiro, para onde foi levado por participar de movimentos contra a ditadura militar no Brasil.\n\nLeia-o para responder às questões de **70** a **73**."
+   ],
+   [
+    "Desembarcamos\\ \\ \\\nos\\ ferros\\ foram\\ lançados\\ \\ \\\nno\\ porto\\ e\\ nos\\ pulsos\\ \\ \\\nenquanto\\ fomos\\ expulsos\\ \\ \\\nda\\ vida\\ e\\ do\\ continente\\ \\ \\\nestando\\ sujeitos\\ ao\\ pulsar\\ \\ \\\nde\\ incríveis\\ sentimentos\\ \\ \\\ne\\ ao\\ sabor\\\n\\\ndas\\ ondas\\ e\\ das\\ contingências\\\n\\\nrondamos\\ em\\ redor\\\n\\\ndas\\ continências\\ dos\\ guardas\\.\\\n\\\nDepois\\ da\\ viagem\\ \\ \\\nda\\ travessia\\ e\\ do\\ enjoo\\\n\\\nnos\\ colocaram\\ em\\ uma\\ sala\\\n\\\ntiraram\\ nossa\\ roupa\\\n\\\nnos\\ revistaram,\\ nos\\ vestiram\\\n\\\nnos\\ revestiram\\ de\\ oco\\ \\ \\\ne\\ fizeram\\ a\\ chamada\\.\\\n\\\nGanhei\\ um\\ número\\ de\\ registro\\\n\\\ne\\ por\\ um\\ instante\\ \\ \\\nperdi\\ as\\ esperanças\\.",
+    "Desembarcamos  \nos ferros foram lançados  \nno porto e nos pulsos  \nenquanto fomos expulsos  \nda vida e do continente  \nestando sujeitos ao pulsar  \nde incríveis sentimentos  \ne ao sabor  \ndas ondas e das contingências  \nrondamos em redor  \ndas continências dos guardas.\n\nDepois da viagem  \nda travessia e do enjoo  \nnos colocaram em uma sala  \ntiraram nossa roupa  \nnos revistaram, nos vestiram  \nnos revestiram de oco  \ne fizeram a chamada.\n\nGanhei um número de registro  \ne por um instante  \nperdi as esperanças."
+   ]
+  ]
+ },
+ "P6311-Q086": {
+  "motivo": "\"ClaSSifiCaçÃO PERiÓDiCa\" grudado na alternativa E é o título da página seguinte (tabela periódica), não faz parte da questão",
+  "alternativas": {
+   "E": "body."
+  }
+ },
+ "P6311-Q008": {
+  "motivo": "frase \"líquidos de administração conjunta, que ocupam 1/4 das respectivas capacidades\" tinha sumido (fração desenhada) e a linha da Q10 (\"A área do triângulo OKM...\") estava colada aqui; conferido na página 5. Conta: 3,0 = gabarito D",
+  "statement_sub": [
+   [
+    "contêm\\ medicamentos\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\nA\\ área\\ do\\ triângulo\\ OKM\\ é\\ igual\\ a\\\n\\\nPara",
+    "contêm medicamentos líquidos de administração conjunta, que ocupam \\(\\frac{1}{4}\\) das respectivas capacidades.\n\n{{img:1}}\n\nPara"
+   ]
+  ]
+ },
+ "P6311-Q009": {
+  "motivo": "frase cortada \"pelos segmen-\": completada com os segmentos KC e DC desenhados (conferido na página 5)",
+  "statement_sub": [
+   [
+    "pelos\\ segmen\\-\\\n\\\n\\{\\{img:1\\}\\}",
+    "pelos segmentos \\(\\overline{KC}\\) e \\(\\overline{DC}\\).\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6311-Q010": {
+  "motivo": "a pergunta \"A área do triângulo OKM é igual a\" estava na Q8; devolvida ao fim do enunciado, depois da figura (conferido na página 5)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nEm\\ um\\ sistema",
+    "Em um sistema"
+   ],
+   [
+    "no\\ intervalo\\ dado\\.",
+    "no intervalo dado.\n\n{{img:1}}\n\nA área do triângulo OKM é igual a"
+   ]
+  ]
+ },
+ "P6311-Q012": {
+  "motivo": "fonte da tira ficou de fora (texto \"(Folha de S.Paulo, 12.02.2015.)\" no PDF)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nUm\\ caranguejo",
+    "{{img:1}}\n\n{{fonte:1}}\n\nUm caranguejo"
+   ]
+  ],
+  "fontes": [
+   "(Folha de S.Paulo, 12.02.2015.)"
+  ]
+ },
+ "P6311-Q077": {
+  "motivo": "fonte da charge ficou de fora (texto \"(Folha de S.Paulo, 12.03.2014.)\" no PDF)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nExaminando",
+    "{{img:1}}\n\n{{fonte:1}}\n\nExaminando"
+   ]
+  ],
+  "fontes": [
+   "(Folha de S.Paulo, 12.03.2014.)"
+  ]
+ },
+ "P6311-Q044": {
+  "motivo": "a primeira linha do enunciado (\"A figura mostra as linhas de um campo magnético uniforme B\") estava só como imagem de cabeçalho; transcrita e imagem do cabeçalho removida (conferido na página 14)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\ne\\ uma\\ carga",
+    "A figura mostra as linhas de um campo magnético uniforme \\(\\vec{B}\\) e uma carga"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6311-Q068": {
+  "motivo": "hífen de quebra de linha \"cons- ciência\"",
+  "texto_sub": [
+   [
+    "cons- ciência",
+    "consciência"
+   ]
+  ]
+ },
+ "P6311-Q070": {
+  "motivo": "faltava a introdução do poema (\"O poema 12.207, de Alex Polari...\", que o extrator deixou depois das alternativas da Q69); estrofes do poema refeitas como no PDF (3 estrofes)",
+  "statement_sub": [
+   [
+    "Leia\\-o\\ para\\ responder\\ às\\ questões\\ de\\ \\*\\*70\\*\\*\\ a\\ \\*\\*73\\*\\*\\.",
+    "O poema “12.207”, de Alex Polari, relata a chegada do poeta ao Presídio de Ilha Grande, no Rio de Janeiro, para onde foi levado por participar de movimentos contra a ditadura militar no Brasil.\n\nLeia-o para responder às questões de **70** a **73**."
+   ],
+   [
+    "Desembarcamos\\ \\ \\\nos\\ ferros\\ foram\\ lançados\\ \\ \\\nno\\ porto\\ e\\ nos\\ pulsos\\ \\ \\\nenquanto\\ fomos\\ expulsos\\ \\ \\\nda\\ vida\\ e\\ do\\ continente\\ \\ \\\nestando\\ sujeitos\\ ao\\ pulsar\\ \\ \\\nde\\ incríveis\\ sentimentos\\ \\ \\\ne\\ ao\\ sabor\\\n\\\ndas\\ ondas\\ e\\ das\\ contingências\\\n\\\nrondamos\\ em\\ redor\\\n\\\ndas\\ continências\\ dos\\ guardas\\.\\\n\\\nDepois\\ da\\ viagem\\ \\ \\\nda\\ travessia\\ e\\ do\\ enjoo\\\n\\\nnos\\ colocaram\\ em\\ uma\\ sala\\\n\\\ntiraram\\ nossa\\ roupa\\\n\\\nnos\\ revistaram,\\ nos\\ vestiram\\\n\\\nnos\\ revestiram\\ de\\ oco\\ \\ \\\ne\\ fizeram\\ a\\ chamada\\.\\\n\\\nGanhei\\ um\\ número\\ de\\ registro\\\n\\\ne\\ por\\ um\\ instante\\ \\ \\\nperdi\\ as\\ esperanças\\.",
+    "Desembarcamos  \nos ferros foram lançados  \nno porto e nos pulsos  \nenquanto fomos expulsos  \nda vida e do continente  \nestando sujeitos ao pulsar  \nde incríveis sentimentos  \ne ao sabor  \ndas ondas e das contingências  \nrondamos em redor  \ndas continências dos guardas.\n\nDepois da viagem  \nda travessia e do enjoo  \nnos colocaram em uma sala  \ntiraram nossa roupa  \nnos revistaram, nos vestiram  \nnos revestiram de oco  \ne fizeram a chamada.\n\nGanhei um número de registro  \ne por um instante  \nperdi as esperanças."
+   ]
+  ]
+ },
+ "P6311-Q071": {
+  "motivo": "faltava a introdução do poema (\"O poema 12.207, de Alex Polari...\", que o extrator deixou depois das alternativas da Q69); estrofes do poema refeitas como no PDF (3 estrofes)",
+  "statement_sub": [
+   [
+    "Leia\\-o\\ para\\ responder\\ às\\ questões\\ de\\ \\*\\*70\\*\\*\\ a\\ \\*\\*73\\*\\*\\.",
+    "O poema “12.207”, de Alex Polari, relata a chegada do poeta ao Presídio de Ilha Grande, no Rio de Janeiro, para onde foi levado por participar de movimentos contra a ditadura militar no Brasil.\n\nLeia-o para responder às questões de **70** a **73**."
+   ],
+   [
+    "Desembarcamos\\ \\ \\\nos\\ ferros\\ foram\\ lançados\\ \\ \\\nno\\ porto\\ e\\ nos\\ pulsos\\ \\ \\\nenquanto\\ fomos\\ expulsos\\ \\ \\\nda\\ vida\\ e\\ do\\ continente\\ \\ \\\nestando\\ sujeitos\\ ao\\ pulsar\\ \\ \\\nde\\ incríveis\\ sentimentos\\ \\ \\\ne\\ ao\\ sabor\\\n\\\ndas\\ ondas\\ e\\ das\\ contingências\\\n\\\nrondamos\\ em\\ redor\\\n\\\ndas\\ continências\\ dos\\ guardas\\.\\\n\\\nDepois\\ da\\ viagem\\ \\ \\\nda\\ travessia\\ e\\ do\\ enjoo\\\n\\\nnos\\ colocaram\\ em\\ uma\\ sala\\\n\\\ntiraram\\ nossa\\ roupa\\\n\\\nnos\\ revistaram,\\ nos\\ vestiram\\\n\\\nnos\\ revestiram\\ de\\ oco\\ \\ \\\ne\\ fizeram\\ a\\ chamada\\.\\\n\\\nGanhei\\ um\\ número\\ de\\ registro\\\n\\\ne\\ por\\ um\\ instante\\ \\ \\\nperdi\\ as\\ esperanças\\.",
+    "Desembarcamos  \nos ferros foram lançados  \nno porto e nos pulsos  \nenquanto fomos expulsos  \nda vida e do continente  \nestando sujeitos ao pulsar  \nde incríveis sentimentos  \ne ao sabor  \ndas ondas e das contingências  \nrondamos em redor  \ndas continências dos guardas.\n\nDepois da viagem  \nda travessia e do enjoo  \nnos colocaram em uma sala  \ntiraram nossa roupa  \nnos revistaram, nos vestiram  \nnos revestiram de oco  \ne fizeram a chamada.\n\nGanhei um número de registro  \ne por um instante  \nperdi as esperanças."
+   ]
+  ]
+ },
+ "P6311-Q073": {
+  "motivo": "a Q73 (soneto de Bocage) veio com o poema \"12.207\" das Q70-72 colado no início (o cabeçalho do PDF diz \"70 a 73\", mas a Q73 tem texto próprio): poema removido (descarta_inicio); versos do soneto refeitos como no PDF (tercetos estavam quebrados)",
+  "statement_sub": [
+   [
+    "Fiei\\-me\\ nos\\ sorrisos\\ da\\ Ventura,\\ \\ \\\nEm\\ mimos\\ feminis\\.\\ Como\\ fui\\ louco!\\ \\ \\\nVi\\ raiar\\ o\\ prazer;\\ porém\\ tão\\ pouco\\ \\ \\\nMomentâneo\\ relâmpago\\ não\\ dura\\.\\\n\\\nNo\\ meio\\ agora\\ desta\\ selva\\ escura,\\ \\ \\\nDentro\\ deste\\ penedo\\ úmido\\ e\\ oco,\\ \\ \\\nPareço,\\ até\\ no\\ tom\\ lúgubre<sup>1</sup>\\ e\\ rouco,\\ \\ \\\nTriste\\ sombra\\ a\\ carpir\\ na\\ sepultura\\.\\\n\\\nQue\\ estância\\ para\\ mim\\ tão\\ própria\\ é\\ esta!\\ Causais\\-me\\ um\\ doce\\ e\\ fúnebre\\ transporte,\\\n\\\nÁridos\\ matos,\\ lôbrega<sup>2</sup>\\ floresta!\\\n\\\nAh!,\\ não\\ me\\ roubou\\ tudo\\ a\\ negra\\ Sorte:\\\n\\\nInda\\ tenho\\ este\\ abrigo,\\ inda\\ me\\ resta\\\n\\\nO\\ pranto,\\ a\\ queixa,\\ a\\ solidão\\ e\\ a\\ morte\\.",
+    "Fiei-me nos sorrisos da Ventura,  \nEm mimos feminis. Como fui louco!  \nVi raiar o prazer; porém tão pouco  \nMomentâneo relâmpago não dura.\n\nNo meio agora desta selva escura,  \nDentro deste penedo úmido e oco,  \nPareço, até no tom lúgubre<sup>1</sup> e rouco,  \nTriste sombra a carpir na sepultura.\n\nQue estância para mim tão própria é esta!  \nCausais-me um doce e fúnebre transporte,  \nÁridos matos, lôbrega<sup>2</sup> floresta!\n\nAh!, não me roubou tudo a negra Sorte:  \nInda tenho este abrigo, inda me resta  \nO pranto, a queixa, a solidão e a morte."
+   ]
+  ],
+  "descarta_inicio": 13
+ },
+ "P6311-Q076": {
+  "motivo": "versos do poema reorganizados em estrofes como no PDF (2 quartetos e 2 tercetos); texto inalterado",
+  "statement_sub": [
+   [
+    "Cabelos!\\ Quantas\\ sensações\\ ao\\ vê\\-los!\\ \\ \\\ncabelos\\ negros,\\ do\\ esplendor\\ sombrio,\\\n\\\npor\\ onde\\ corre\\ o\\ fluido\\ vago\\ e\\ frio\\\n\\\ndos\\ brumosos\\ e\\ longos\\ pesadelos…\\\n\\\nSonhos,\\ mistérios,\\ ansiedades,\\ zelos,\\ \\ \\\ntudo\\ que\\ lembra\\ as\\ convulsões\\ de\\ um\\ rio\\\n\\\npassa\\ na\\ noite\\ cálida,\\ no\\ estio<sup>1</sup>\\ \\ \\\nda\\ noite\\ tropical\\ dos\\ teus\\ cabelos\\.\\\n\\\nPassa\\ através\\ dos\\ teus\\ cabelos\\ quentes,\\\n\\\npela\\ chama\\ dos\\ beijos\\ inclementes,\\ \\ \\\ndas\\ dolências\\ fatais,\\ da\\ nostalgia…\\\n\\\nAuréola<sup>2</sup>\\ negra,\\ majestosa,\\ ondeada,\\\n\\\nalma\\ de\\ treva,\\ densa\\ e\\ perfumada,\\ \\ \\\nlânguida\\ Noite\\ da\\ melancolia!",
+    "Cabelos! Quantas sensações ao vê-los!  \ncabelos negros, do esplendor sombrio,  \npor onde corre o fluido vago e frio  \ndos brumosos e longos pesadelos…\n\nSonhos, mistérios, ansiedades, zelos,  \ntudo que lembra as convulsões de um rio  \npassa na noite cálida, no estio<sup>1</sup>  \nda noite tropical dos teus cabelos.\n\nPassa através dos teus cabelos quentes,  \npela chama dos beijos inclementes,  \ndas dolências fatais, da nostalgia…\n\nAuréola<sup>2</sup> negra, majestosa, ondeada,  \nalma de treva, densa e perfumada,  \nlânguida Noite da melancolia!"
+   ]
+  ]
+ },
+ "P6311-Q074": {
+  "motivo": "frase cortada em 2 parágrafos (\"mas se se / casa é sempre\"): juntada",
+  "statement_sub": [
+   [
+    "mas\\ se\\ se\\\n\\\ncasa",
+    "mas se se casa"
+   ]
+  ]
+ },
+ "P6311-Q075": {
+  "motivo": "frase cortada em 2 parágrafos (\"mas se se / casa é sempre\"): juntada",
+  "statement_sub": [
+   [
+    "mas\\ se\\ se\\\n\\\ncasa",
+    "mas se se casa"
+   ]
+  ]
+ }
+}
