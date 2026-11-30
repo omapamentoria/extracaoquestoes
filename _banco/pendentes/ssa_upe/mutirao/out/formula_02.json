@@ -1,0 +1,377 @@
+{
+ "P9671-Q018": {
+  "motivo": "recorte conferido: enunciado fiel; alternativas lidas no recorte (a 30+8√3, b 45+8√3, c 39−4√3, d 45−4√3, e 42−4√3) e imagens 2-6 trocadas por KaTeX",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(30 + 8\\sqrt{3}\\)"
+   ],
+   [
+    "B",
+    "\\(45 + 8\\sqrt{3}\\)"
+   ],
+   [
+    "C",
+    "\\(39 - 4\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(45 - 4\\sqrt{3}\\)"
+   ],
+   [
+    "E",
+    "\\(42 - 4\\sqrt{3}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9677-Q020": {
+  "motivo": "imagem 2 é 'm³' (unidade) no meio da frase 'em m³, que será utilizado'; trocada por KaTeX",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "em , que",
+    "em \\(m^3\\), que"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9682-Q016": {
+  "motivo": "recorte conferido: enunciado fiel; alternativas são potências de dez (a 3,3·10^12, b 3,3·10^9, c 2,1·10^6, d 1,1·10^12, e 1,1·10^9)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(3{,}3 \\cdot 10^{12}\\)"
+   ],
+   [
+    "B",
+    "\\(3{,}3 \\cdot 10^{9}\\)"
+   ],
+   [
+    "C",
+    "\\(2{,}1 \\cdot 10^{6}\\)"
+   ],
+   [
+    "D",
+    "\\(1{,}1 \\cdot 10^{12}\\)"
+   ],
+   [
+    "E",
+    "\\(1{,}1 \\cdot 10^{9}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9687-Q019": {
+  "motivo": "recorte conferido: alternativas são números (a 23, b 45, c 968, d 1 022, e 3 600), eram imagens",
+  "alternativas_lista": [
+   [
+    "A",
+    "23"
+   ],
+   [
+    "B",
+    "45"
+   ],
+   [
+    "C",
+    "968"
+   ],
+   [
+    "D",
+    "1 022"
+   ],
+   [
+    "E",
+    "3 600"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9687-Q022": {
+  "motivo": "imagem 1 é o símbolo √ de 'Considere √13 = 3,6'; imagem 2 é a figura do quadrado (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A formiga *Avelina* partiu do vértice A do quadrado ABCD e chegou ao vértice C caminhando sobre os segmentos AG, GH e HC, cujas medidas podem ser observadas na figura ao lado. O seu amigo *Belinho* também partiu do vértice A, mas este chegou ao vértice C caminhando sobre os lados AB e BC. Considere \\(\\sqrt{13} = 3{,}6\\).\n\n{{img:2}}\n\nPortanto, é **CORRETO** afirmar que"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9692-Q010": {
+  "motivo": "trecho desenhado da alternativa A lido no recorte: 'abrir suas asas e voar' entre aspas; imagem 2 removida; demais alternativas conferidas",
+  "alternativas": {
+   "A": "a personagem Liberdade, como ansiavam os poetas do Arcadismo, também encontra no campo o espaço apropriado para “abrir suas asas e voar”."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P9692-Q022-ING": {
+  "motivo": "itens III a V lidos no recorte: imagens 6 e 7 (trechos desenhados) eram 'conclusão e adição respectivamente.' + item IV completo e a palavra 'parágrafo' do item V; trocadas por texto. Parágrafos 1-4 do texto-base (imagens 4-5) estão fora do recorte e não foram alterados",
+  "statement_sub": [
+   [
+    "ideia de\\s*\\{\\{img:6\\}\\}\\s*\\{\\{img:7\\}\\}\\s*V\\. O 3º ág ",
+    "ideia de conclusão e adição respectivamente.\n\nIV. No 2º parágrafo, a palavra ‘*breadwinnwers*’ significa ‘provedoras’ e está sendo empregada para dimensionar o papel das mulheres indígenas.\n\nV. O 3º parágrafo "
+   ]
+  ],
+  "remove_imagens": [
+   6,
+   7
+  ]
+ },
+ "P9694-Q001": {
+  "motivo": "imagem 2 é a letra 'h' de 'cada altura h registrada'; movida para o texto em KaTeX; imagem 1 (aquário) mantida",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "cada altura registrada",
+    "cada altura \\(h\\) registrada"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9694-Q004": {
+  "motivo": "recorte: equação 4^(x+1)=2^x e potência 3^(2x²−4) eram desenhadas; enunciado reescrito conforme recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quando estudava *equações exponenciais*, Bernardo resolveu a equação \\(4^{x+1} = 2^{x}\\), obteve a solução (raiz) e substituiu na potência \\(3^{2x^{2}-4}\\). Se Bernardo não cometeu erros, qual foi o valor que ele obteve para essa potência?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9694-Q021": {
+  "motivo": "imagem 2 é 'π = 22/7' depois de 'Considere'; trocada por KaTeX; figura (imagem 1) mantida",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\s*Considere",
+    "Considere \\(\\pi = \\frac{22}{7}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9694-Q022": {
+  "motivo": "fórmulas do recorte: α (aparece como ∝ na fonte do PDF), K = m·α², 0 < α < 1, K = 4,8·10^-5; enunciado reescrito, imagens 1-7 removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma aula de química, um grupo de estudantes está interessado em determinar o grau de dissociação iônica (\\(\\alpha\\)) de um ácido, que está em uma solução com molaridade igual a 0,03 mol/L. Para isso, decidiram utilizar a lei da diluição de Ostwald para eletrólitos muito fracos, que é particularizada por\n\n\\(K = m \\cdot \\alpha^{2}\\)\n\nna qual \\(m\\) é a molaridade da solução, \\(K\\) é a constante de ionização e \\(0 < \\alpha < 1\\).\n\nApós consultar os manuais do laboratório e deduzir que a constante de ionização desse ácido é igual a \\(4{,}8 \\cdot 10^{-5}\\), os estudantes calcularam corretamente que o grau de dissociação iônica do ácido em questão, em termos percentuais, é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P9696-Q017": {
+  "motivo": "recorte conferido: alternativas 500π, 600π, 750π, 800π, 1200π (eram imagens)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(500\\pi\\)"
+   ],
+   [
+    "B",
+    "\\(600\\pi\\)"
+   ],
+   [
+    "C",
+    "\\(750\\pi\\)"
+   ],
+   [
+    "D",
+    "\\(800\\pi\\)"
+   ],
+   [
+    "E",
+    "\\(1200\\pi\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9696-Q020": {
+  "motivo": "recorte conferido: alternativas 1,5·10^8; 1,5·10^11; 1,5·10^14; 2,6·10^9; 2,6·10^12 (eram imagens)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(1{,}5 \\cdot 10^{8}\\)"
+   ],
+   [
+    "B",
+    "\\(1{,}5 \\cdot 10^{11}\\)"
+   ],
+   [
+    "C",
+    "\\(1{,}5 \\cdot 10^{14}\\)"
+   ],
+   [
+    "D",
+    "\\(2{,}6 \\cdot 10^{9}\\)"
+   ],
+   [
+    "E",
+    "\\(2{,}6 \\cdot 10^{12}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9698-Q017": {
+  "motivo": "recorte mostra 'm0' (img 1) no meio de 'Nesta função, m0 e c' e a diferença 'v − c'. A fórmula da função (caixa com texto de Física básica, Ferraro, p. 680) aparece no recorte da Q18 (mesma página) mas pertence ao texto 'Leia o seguinte texto' desta questão; incluída aqui em KaTeX. Questão com gabarito 'anulada'",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o seguinte texto.\n\nSabemos que a massa é a medida da inércia de um corpo. Assim, seja \\(m_0\\) a massa de um corpo em repouso em relação a um sistema de referência inercial e *m* sua massa quando dotado de velocidade v. As massas *m* e \\(m_0\\) relacionam-se por\n\n\\(m = m_0 \\cdot \\dfrac{1}{\\sqrt{1 - \\dfrac{v^2}{c^2}}}\\)\n\nFERRARO, N. G. *Física básica:* volume único. São Paulo: Atual, 2009. p. 680\n\nNesta função, \\(m_0\\) e *c* são constantes, sendo *m* uma variável dependente de *v*.\n\nQuanto ao domínio de validade dessa função, é correto afirmar que ela está definida apenas para valores de *v* para os quais a diferença \\(v - c\\) é, necessariamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9698-Q018": {
+  "motivo": "recorte: retas y = x + 3 e y = x − 2; coeficiente multiplicado por −4. A caixa do texto de Física (m, m0, fonte Ferraro) que a extração misturou aqui pertence à Q17 e foi tirada deste enunciado (incluída na Q17); marcador {{fonte:1}} removido junto. Questão com gabarito 'anulada'",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A planta baixa de um condomínio é construída sobre um plano cartesiano ortogonal em um *software*. Dois trechos para passeio são representados no projeto por duas retas r e s, de equações iguais a \\(y = x + 3\\) e \\(y = x - 2\\), respectivamente.\n\nDevido ao aumento das dimensões de uma praça, o projeto precisou ser modificado e, com isso, as retas r e s passaram a ser perpendiculares, e a reta r sofreu um giro responsável por seu coeficiente angular ser multiplicado por \\(-4\\).\n\nPara garantir que essas modificações sejam realizadas, o coeficiente angular da reta s precisou sofrer um(a)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9706-Q013": {
+  "motivo": "recorte conferido: alternativas a 1/4×1/2+1/3; b 0,20×0,30+0,25; c 1/4+1/2÷3; d 1/4+0,3333…×4; e 0,25×0,3333…+0,25 (eram imagens)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{4} \\times \\frac{1}{2} + \\frac{1}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(0{,}20 \\times 0{,}30 + 0{,}25\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{1}{4} + \\frac{1}{2} \\div 3\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{1}{4} + 0{,}3333\\ldots \\times 4\\)"
+   ],
+   [
+    "E",
+    "\\(0{,}25 \\times 0{,}3333\\ldots + 0{,}25\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9706-Q016": {
+  "motivo": "imagem 1 é '√5 = 2,23.' após 'Adote'; trocada por KaTeX",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*Adote",
+    "Adote \\(\\sqrt{5} = 2{,}23\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9706-Q019": {
+  "motivo": "imagem 1 é '√3 = 1,7.' após 'Considere π =3,0 e'; trocada por KaTeX; figura (imagem 2) mantida",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*",
+    ""
+   ],
+   [
+    "Considere π =3,0 e",
+    "Considere π = 3,0 e \\(\\sqrt{3} = 1{,}7\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9706-Q020": {
+  "motivo": "imagem 2 é '√5 = 2,23.' após 'Adote'; trocada por KaTeX; gráfico (imagem 1) mantido",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "Adote",
+    "Adote \\(\\sqrt{5} = 2{,}23\\)."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "_fora": {}
+}

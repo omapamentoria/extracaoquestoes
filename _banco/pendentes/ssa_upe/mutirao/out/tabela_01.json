@@ -1,0 +1,88 @@
+{
+ "P4014-Q011": {
+  "motivo": "tabela do recorte tem 8 colunas (rótulo + 7 valores); extrator criou colunas vazias; refeita",
+  "statement_sub": [
+   [
+    "(?s)\\|  \\| “Peso” \\(kg\\) \\|.*?\\| 8 \\|",
+    "| “Peso” (kg) | 50 | 52 | 54 | 58 | 60 | 62 | 64 |\n|---|---|---|---|---|---|---|---|\n| N<sup>o</sup> de alunos | 6 | 4 | 6 | 7 | 5 | 4 | 8 |"
+   ]
+  ]
+ },
+ "P4074-Q017": {
+  "motivo": "fórmulas moleculares da tabela refeitas com subscritos (C7H14O2, C9H8O, C10H12O); demais células conferidas",
+  "statement_sub": [
+   [
+    "C H 0 7 14 2",
+    "C<sub>7</sub>H<sub>14</sub>O<sub>2</sub>"
+   ],
+   [
+    "C H 0 9 8",
+    "C<sub>9</sub>H<sub>8</sub>O"
+   ],
+   [
+    "C H 0 10 12",
+    "C<sub>10</sub>H<sub>12</sub>O"
+   ]
+  ]
+ },
+ "P4082-Q019": {
+  "motivo": "recorte conferido: tabela idades/atletas e alternativas fiéis"
+ },
+ "P4141-Q014": {
+  "motivo": "recorte conferido: tabela 0->16, 80->41 fiel"
+ },
+ "P4142-Q011": {
+  "motivo": "recorte conferido: tabela de concentrações fiel"
+ },
+ "P4144-Q013": {
+  "motivo": "recorte conferido: tabela de flúor fiel"
+ },
+ "P4204-Q016": {
+  "motivo": "recorte conferido: tabela e fórmula (img1) fiéis"
+ },
+ "P9671-Q016": {
+  "motivo": "img2 era o √2 do fim do enunciado, estava mal posicionada; removida e texto 'Adote √2 = 1,4' escrito; aspas de 'peso' corrigidas; tabela conferida",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "―peso‖ normal\\? Adote √",
+    "“peso” normal? Adote \\(\\sqrt{2} = 1{,}4\\)."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9687-Q017": {
+  "motivo": "recorte conferido: tabela das cidades fiel"
+ },
+ "P9694-Q003": {
+  "motivo": "recorte conferido: tabela de categorias e fórmula (img1) fiéis"
+ },
+ "P9694-Q015": {
+  "motivo": "tabela do recorte tem 8 colunas; extrator criou colunas vazias; refeita",
+  "statement_sub": [
+   [
+    "(?s)\\|  \\| Massa \\(kg\\) \\|.*?\\| 3 \\| 2 \\|",
+    "| Massa (kg) | 46 | 48 | 50 | 54 | 55 | 60 | 65 |\n|---|---|---|---|---|---|---|---|\n| N<sup>o</sup> de alunos | 2 | 4 | 6 | 5 | 3 | 3 | 2 |"
+   ]
+  ]
+ },
+ "P9706-Q022": {
+  "motivo": "tabela (conferida) estava depois das alternativas; movida para o enunciado, após 'quadro a seguir.'",
+  "statement_sub": [
+   [
+    "quadro a seguir\\.",
+    "quadro a seguir.\n\n| Área Avaliada | Média | Desvio Padrão |\n|---|---|---|\n| Linguagens | 7,8 | 0,69 |\n| Redação | 8,5 | 0,78 |\n| Ciências Humanas e Sociais | 9,5 | 0,80 |\n| Ciências da Natureza | 6,5 | 0,50 |\n| Matemática | 8,2 | 0,85 |"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "_fora": {
+  "P4014-Q017": "o gráfico (reta na malha) não foi extraído como imagem (imagens vazio); a tabela vazia não representa a figura",
+  "P9706-Q009": "alternativas a)-e) são linhas de um quadro (§/excerto/análise), o enunciado extraído traz resto de outra questão ('com relação aos homens', fonte:1) e a ordem de fontes/imagem não é verificável"
+ }
+}

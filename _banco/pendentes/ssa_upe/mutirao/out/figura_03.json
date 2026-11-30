@@ -1,0 +1,190 @@
+{
+ "P4144-Q010": {
+  "motivo": "recorte conferido: quadrinhos e quadro de texto da Maria estão dentro da imagem 1 (conferido na imagem); enunciado e afirmativas fiéis"
+ },
+ "P4144-Q019": {
+  "motivo": "recorte conferido: gráfico com a fonte como legenda; texto fiel"
+ },
+ "P4144-Q046": {
+  "motivo": "recorte conferido: foto + 'Disponível em' como fonte; RASCUNHO/ATENÇÃO fora da questão; texto fiel"
+ },
+ "P4151-Q043": {
+  "motivo": "recorte conferido: tirinha na imagem 1 completa, fontes e citação de Marx fiéis"
+ },
+ "P4152-Q032": {
+  "motivo": "recorte conferido: foto com fonte; texto fiel"
+ },
+ "P4207-Q029": {
+  "motivo": "recorte conferido: diagramas I a V inteiros na imagem 1; alternativas fiéis"
+ },
+ "P4207-Q058": {
+  "motivo": "recorte conferido: citação em caixa e fonte, texto fiel; ATENÇÃO fora da questão"
+ },
+ "P4212-Q024": {
+  "motivo": "recorte conferido: gráfico completo na imagem 1; enunciado e alternativas fiéis; Inglês abaixo é outra questão"
+ },
+ "P4212-Q042": {
+  "motivo": "recorte conferido: pintura com fonte, citação PEGORARO e alternativas fiéis; ATENÇÃO fora da questão"
+ },
+ "P4213-Q040": {
+  "motivo": "recorte conferido: montagem dos filmes na imagem 1; texto fiel; GEOGRAFIA é cabeçalho"
+ },
+ "P4217-Q002": {
+  "motivo": "recorte conferido: foto das cobras, fonte e tabela de cruzamentos (img 2) conferidas; texto fiel"
+ },
+ "P4217-Q041": {
+  "motivo": "recorte conferido: charge com título 'TRUMP ANUNCIA SAÍDA...' dentro da imagem 1; texto fiel"
+ },
+ "P4217-Q043": {
+  "motivo": "recorte conferido: citação de Romariz na imagem 1 completa; texto fiel"
+ },
+ "P4147-Q044": {
+  "motivo": "citação de Descartes: aspas simples no recorte (‘somente… ‘penso, logo sou’), extração trouxe „ ‟",
+  "statement_sub": [
+   [
+    "„somente",
+    "‘somente"
+   ],
+   [
+    "„penso, logo sou‟",
+    "‘penso, logo sou’"
+   ]
+  ]
+ },
+ "P4151-Q044": {
+  "motivo": "caverna na imagem 1 completa; aspas simples no recorte, extração trouxe ‗ ‘",
+  "statement_sub": [
+   [
+    "‗Alegoria da Caverna‘",
+    "‘Alegoria da Caverna’"
+   ],
+   [
+    "‗verdadeira ciência‘",
+    "‘verdadeira ciência’"
+   ]
+  ]
+ },
+ "P4152-Q001": {
+  "motivo": "tirinha completa; lixo '.**' no início do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A\\.\\*\\* ",
+    ""
+   ]
+  ]
+ },
+ "P4156-Q026": {
+  "motivo": "enunciado e alternativas estavam truncados/misturados; reescritos do recorte (legenda da capa é texto abaixo da imagem)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a imagem a seguir:\n\n{{img:1}}\n\nCapa da revista *The All-Story Magazine*, outubro de 1912.\n\nA obra do escritor norte-americano Edgar Burroughs, retratada na revista, recebeu forte influência do evolucionismo do século XIX.\nQual característica está relacionada ao neocolonialismo e ao personagem da imagem em questão?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Oposição à seleção natural como desenvolvimento humano."
+   ],
+   [
+    "B",
+    "Superioridade do homem branco, filho da aristocracia inglesa."
+   ],
+   [
+    "C",
+    "Afirmação de que todas as espécies se desenvolvem de forma equânime."
+   ],
+   [
+    "D",
+    "Defesa de que os indivíduos não sofrem modificações ao longo do tempo."
+   ],
+   [
+    "E",
+    "Contraposição da ideia de que os organismos vivem numa constante luta pela sobrevivência."
+   ]
+  ]
+ },
+ "P4207-Q005": {
+  "motivo": "enunciado e alternativas embaralhados; '3 - disruptiva' era alternativa A; reescrito do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As figuras ao lado apresentam três tipos de seleção natural, nas quais os besouros claros e escuros se proliferaram e desenvolveram, ao longo das gerações, certas características. Com base nos conhecimentos sobre seleção natural e nas figuras, analise os tipos de seleção a seguir:\n\nAs figuras 1, 2 e 3 correspondem, respectivamente, aos seguintes tipos de seleção natural:\n\n{{img:1}}\n\n{{fonte:1}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1 - estabilizadora 2 - direcional 3 - disruptiva"
+   ],
+   [
+    "B",
+    "1 - conservadora 2 - disruptiva 3 - reprodutiva"
+   ],
+   [
+    "C",
+    "1 - reprodutiva 2 - estabilizadora 3 - direcional"
+   ],
+   [
+    "D",
+    "1 - conservadora 2 - reprodutiva 3 - direcional"
+   ],
+   [
+    "E",
+    "1 - reprodutiva 2 - disruptiva 3 - direcional"
+   ]
+  ]
+ },
+ "P4207-Q020": {
+  "motivo": "caixa Dados na imagem 1; tabela de alternativas virou texto (imagens 2-5 eram linhas da tabela, sem cabeçalho); colunas: Ânodo, Cátodo, Eletrólito, Fio condutor",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Ânodo: Metal galvanizado (zinco); Cátodo: Grafite e óxido de mercúrio; Eletrólito: KOH (50%); Fio condutor: Cobre"
+   ],
+   [
+    "B",
+    "Ânodo: Cobre; Cátodo: KOH (50%); Eletrólito: Grafite e óxido de mercúrio; Fio condutor: Metal galvanizado (zinco)"
+   ],
+   [
+    "C",
+    "Ânodo: Grafite e óxido de mercúrio; Cátodo: Metal galvanizado (zinco); Eletrólito: KOH (50%); Fio condutor: Cobre"
+   ],
+   [
+    "D",
+    "Ânodo: KOH (50%); Cátodo: Cobre; Eletrólito: Grafite e óxido de mercúrio; Fio condutor: Metal galvanizado (zinco)"
+   ],
+   [
+    "E",
+    "Ânodo: Cobre; Cátodo: Grafite e óxido de mercúrio; Eletrólito: KOH (50%); Fio condutor: Metal galvanizado (zinco)"
+   ]
+  ]
+ },
+ "P4212-Q018": {
+  "motivo": "foto de hexágonos; 'Considere √3 = 1,7' no recorte",
+  "statement_sub": [
+   [
+    "Considere \\\\\\(\\\\widehat\\{√3\\}\\\\\\)=1,7",
+    "Considere \\\\( \\\\sqrt{3} \\\\) = 1,7"
+   ]
+  ]
+ },
+ "P4213-Q006": {
+  "motivo": "gráfico na imagem 1; fonte 'Extraído de' é legenda do gráfico, movida para depois da imagem",
+  "statement_sub": [
+   [
+    "(?s)(Extraído de: http\\S+)\\s+\\{\\{img:1\\}\\}",
+    "{{img:1}}\n\n\\1"
+   ]
+  ]
+ },
+ "_fora": {
+  "P4212-Q034": "imagem 1 é o poema de Pignatari (de outra questão); imagem 2 (textos 6-8) tem um buraco no Text 6 (faltam 'Earth, and no one really knows how long it would' dentro da figura) e enunciado extraído vem misturado com poemas alheios; precisa refazer recorte/imagem"
+ }
+}

@@ -1,0 +1,27 @@
+# Lotes do mutirão — ssa_upe
+
+- `figura_01.md`: figura, 22 questões
+- `figura_02.md`: figura, 22 questões
+- `figura_03.md`: figura, 22 questões
+- `figura_04.md`: figura, 22 questões
+- `figura_05.md`: figura, 18 questões
+- `alternativas_01.md`: alternativas, 22 questões
+- `alternativas_02.md`: alternativas, 22 questões
+- `alternativas_03.md`: alternativas, 22 questões
+- `alternativas_04.md`: alternativas, 2 questões
+- `casamento_01.md`: casamento, 22 questões
+- `casamento_02.md`: casamento, 22 questões
+- `casamento_03.md`: casamento, 11 questões
+- `transcrição_01.md`: transcrição, 22 questões
+- `transcrição_02.md`: transcrição, 20 questões
+- `fórmula_01.md`: fórmula, 22 questões
+- `fórmula_02.md`: fórmula, 19 questões
+- `símbolo_01.md`: símbolo, 22 questões
+- `símbolo_02.md`: símbolo, 17 questões
+- `hífen_01.md`: hífen, 22 questões
+- `hífen_02.md`: hífen, 2 questões
+- `outro_01.md`: outro, 20 questões
+- `tabela_01.md`: tabela, 14 questões
+- `não_extraída_01.md`: não extraída, 12 questões
+- `gabarito_01.md`: gabarito, 9 questões
+- `classificacao.md`: classificação, 460 questões

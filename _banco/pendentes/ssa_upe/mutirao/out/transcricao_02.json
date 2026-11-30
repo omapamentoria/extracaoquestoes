@@ -1,0 +1,343 @@
+{
+ "P4221-Q002": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P4221-Q003": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9698-Q002": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9698-Q003": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9698-Q001": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P4226-Q016": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9671-Q023": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9685-Q044": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9696-Q024": {
+  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
+ },
+ "P9677-Q003": {
+  "motivo": "aspas do recorte: “Quando vi aquilo”, “mesa central ... ‘Navio Negreiro’”",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em: “Quando vi <u>aquilo</u>”, o pronome (destacado) se refere ao trecho “mesa central do refeitório, decorada com as palavras ‘Navio Negreiro’”; o uso de ‘aquilo’, nesse caso, reforça que o narrador despreza a ação de seus colegas e discorda dela."
+   ]
+  ]
+ },
+ "P9682-Q025": {
+  "motivo": "alternativas lidas no recorte (a-e)",
+  "alternativas_lista": [
+   [
+    "A",
+    "0,6 cm."
+   ],
+   [
+    "B",
+    "0,9 cm."
+   ],
+   [
+    "C",
+    "1,0 cm."
+   ],
+   [
+    "D",
+    "1,4 cm."
+   ],
+   [
+    "E",
+    "1,8 cm."
+   ]
+  ]
+ },
+ "P9682-Q028": {
+  "motivo": "alternativas lidas no recorte; enunciado fiel",
+  "alternativas_lista": [
+   [
+    "A",
+    "1,2"
+   ],
+   [
+    "B",
+    "1,3"
+   ],
+   [
+    "C",
+    "1,5"
+   ],
+   [
+    "D",
+    "1,7"
+   ],
+   [
+    "E",
+    "1,9"
+   ]
+  ]
+ },
+ "P9682-Q032": {
+  "motivo": "recorte da prova mostra o texto sem numeração de parágrafos; removidos os números 7, 8, 9 extraídos; restante fiel",
+  "statement_sub": [
+   [
+    "\\*\\*7\\*\\* ",
+    ""
+   ],
+   [
+    "\\*\\*8\\*\\* ",
+    ""
+   ],
+   [
+    "\\*\\*9\\*\\* ",
+    ""
+   ]
+  ]
+ },
+ "P9687-Q018": {
+  "motivo": "alternativas transcritas do recorte em LaTeX; imagens das alternativas descartadas",
+  "statement_sub": [
+   [
+    "(?s)\\s*\\(A\\) \\{\\{img:1\\}\\}.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(h(t)=25+25\\cdot\\mathrm{sen}(4\\pi t+3\\pi/2)\\)"
+   ],
+   [
+    "B",
+    "\\(h(t)=25+25\\cdot\\mathrm{sen}(4\\pi t)\\)"
+   ],
+   [
+    "C",
+    "\\(h(t)=25+25\\cdot\\mathrm{sen}(0{,}5\\pi t)\\)"
+   ],
+   [
+    "D",
+    "\\(h(t)=25-25\\cdot\\mathrm{sen}(0{,}5\\pi t+3\\pi/2)\\)"
+   ],
+   [
+    "E",
+    "\\(h(t)=25-25\\cdot\\mathrm{sen}(\\pi t)\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9690-Q021": {
+  "motivo": "alternativas lidas no recorte; cabeçalho de constantes extraído está embaralhado e não faz parte do recorte da questão, removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=\\{\\{img:1\\}\\})",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "3,6 cm"
+   ],
+   [
+    "B",
+    "4,4 cm"
+   ],
+   [
+    "C",
+    "7,2 cm"
+   ],
+   [
+    "D",
+    "8,6 cm"
+   ],
+   [
+    "E",
+    "9,8 cm"
+   ]
+  ]
+ },
+ "P9696-Q016": {
+  "motivo": "alternativas transcritas do recorte; imagens descartadas",
+  "statement_sub": [
+   [
+    "(?s)\\s*\\(A\\) \\{\\{img:1\\}\\}.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(10^{-6}\\) e \\(10^{-5}\\)."
+   ],
+   [
+    "B",
+    "\\(10^{-7}\\) e \\(10^{-6}\\)."
+   ],
+   [
+    "C",
+    "\\(10^{-8}\\) e \\(10^{-7}\\)."
+   ],
+   [
+    "D",
+    "\\(10^{-9}\\) e \\(10^{-8}\\)."
+   ],
+   [
+    "E",
+    "\\(10^{-10}\\) e \\(10^{-9}\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9698-Q013": {
+  "motivo": "enunciado e alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um quadrado ABCD tem uma área medindo 10 cm<sup>2</sup>. Esse quadrado, com o seu centro no ponto O (3,3), é representado em um plano cartesiano ortogonal, conforme a figura ao lado.\n\n{{img:1}}\n\nApós fixar o seu centro O, o quadrado começa a girar no sentido horário, dando várias voltas completas. Nesse processo, é correto afirmar que a trajetória do ponto A é representada por qual equação?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(x^2+y^2-6x-6y+13=0\\)"
+   ],
+   [
+    "B",
+    "\\(x^2+y^2-3x-3y+10=0\\)"
+   ],
+   [
+    "C",
+    "\\(x^2+y^2-2x-2y+1=0\\)"
+   ],
+   [
+    "D",
+    "\\(x^2-y^2-2x+1=0\\)"
+   ],
+   [
+    "E",
+    "\\(x+y-5=0\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9698-Q015": {
+  "motivo": "enunciado completo e alternativas lidos no recorte (enunciado extraído estava truncado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um supermercado funciona das 6h às 18h todos os dias. Após um acompanhamento por algumas semanas, o proprietário obteve, a partir do número médio de clientes em cada horário do dia, o gráfico ao lado:\n\n{{img:1}}\n\nO gráfico da função trigonométrica com domínio contínuo que melhor aproxima esses dados está representado a seguir.\n\n{{img:2}}\n\nA variável t indica a hora do dia, e a variável C(t) indica o número de clientes no supermercado no instante t. Qual das seguintes funções representa adequadamente a situação descrita?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(C(t)=40-40\\cos\\left[\\frac{\\pi}{12}(t-12)\\right]\\), \\(6\\le t\\le 18\\)"
+   ],
+   [
+    "B",
+    "\\(C(t)=40+40\\cos\\left[\\frac{\\pi}{12}(t-6)\\right]\\), \\(6\\le t\\le 18\\)"
+   ],
+   [
+    "C",
+    "\\(C(t)=60+20\\cos\\left[\\frac{\\pi}{2}(t-6)\\right]\\), \\(6\\le t\\le 18\\)"
+   ],
+   [
+    "D",
+    "\\(C(t)=80\\cos\\left[\\frac{\\pi}{12}(t-12)\\right]\\), \\(6\\le t\\le 18\\)"
+   ],
+   [
+    "E",
+    "\\(C(t)=80\\cos\\left[\\frac{\\pi}{12}(t-6)\\right]\\), \\(6\\le t\\le 18\\)"
+   ]
+  ]
+ },
+ "P9706-Q008": {
+  "motivo": "alternativas a-e movidas do enunciado para a lista; sublinhados conferidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\n\\na\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“[...] a imagem da virgem Maria, retratada <u>no século XIV</u> por Michelangelo, em *La Pietá*” (2º §)"
+   ],
+   [
+    "B",
+    "“Devia, <u>como antes</u>, trabalhar em casa ou nos campos e cuidar de sua família” (3º §)"
+   ],
+   [
+    "C",
+    "“<u>Só recentemente, no ano de 2016,</u> o Papa Francisco canonizou Maria de Magdala [...]” (3º §)"
+   ],
+   [
+    "D",
+    "“[...] só se modifica <u>depois do período que abrange as duas grandes guerras mundiais</u> [...]” (4º §)"
+   ],
+   [
+    "E",
+    "“[...] Dolores Ibárruri, <u>em discurso datado de 19/07/1936</u>, assim convocava [...]” (4º §)"
+   ]
+  ]
+ },
+ "P9708-Q039": {
+  "motivo": "enunciado e alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a imagem que segue.\n\n{{img:1}}\n\n{{fonte:1}}\n\nEla se refere a que evento político que marcou o final da transição democrática na América Latina?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Criação do Mercado Comum do Sul."
+   ],
+   [
+    "B",
+    "Implantação das Comissões da Verdade."
+   ],
+   [
+    "C",
+    "Acordo com o Fundo Monetário Internacional."
+   ],
+   [
+    "D",
+    "Formação da União das Nações Sul-americanas."
+   ],
+   [
+    "E",
+    "Reunião da Organização para Cooperação e Desenvolvimento Econômico."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "P4013-Q022": {
+  "motivo": "Recorte mostra '(utilize π = 3,14)'; símbolo π lido na imagem",
+  "statement_sub": [
+   [
+    "utilize[^=]*=",
+    "utilize \\(\\pi\\) ="
+   ]
+  ]
+ },
+ "P4073-Q038": {
+  "motivo": "Recorte conferido: caixa com Launch, Campaign, Mood, Ad, Soundtrack (nenhum símbolo faltando; só a ordem da caixa estava embaralhada); definições e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Complete the definitions with the words or expressions from the box.\n\n• Launch • Campaign • Mood • Ad • Soundtrack\n\n• ………… - the way you feel (happy, sad, etc.).\n\n• ………… - to start a new activity or product.\n\n• ………… - a series of ads for a product.\n\n• ………… - the music played during a movie or a TV program.\n\n• ………… - public communication about causes, goods and services, ideas, places, etc. through means such as print, radio, television, and internet.\n\nThe **CORRECT** sequence of words that complete the gaps is"
+   ]
+  ]
+ },
+ "P4077-Q014": {
+  "motivo": "Equação lida no recorte: Ni(s, impuro) + 4 CO(g) → Ni(CO)4 (g); também o '240 °C' (o 'o' solto era o grau)",
+  "statement_sub": [
+   [
+    "(?s)\\+ 4 C\\(cid:1841\\).*?\\(cid:3042\\)\\)",
+    "\\(\\text{Ni}_{(s,\\ impuro)} + 4\\ \\text{CO}_{(g)} \\rightarrow \\text{Ni(CO)}_{4\\ (g)}\\)"
+   ],
+   [
+    "(?s)pela\\s+o\\s+decomposição",
+    "pela decomposição"
+   ],
+   [
+    "240 C\\.",
+    "240<sup>o</sup>C."
+   ]
+  ]
+ },
+ "P4077-Q020": {
+  "motivo": "Equação lida no recorte: Al2(SO4)3 + 3 Ca(OH)2 → 3 CaSO4 + 2 Al(OH)3",
+  "statement_sub": [
+   [
+    "A\\(cid:1864\\)<sub>2</sub>.*→.*\\(\\(cid:1841\\)H\\)<sub>3</sub>",
+    "\\(\\text{Al}_2(\\text{SO}_4)_3 + 3\\ \\text{Ca(OH)}_2 \\rightarrow 3\\ \\text{CaSO}_4 + 2\\ \\text{Al(OH)}_3\\)"
+   ]
+  ]
+ },
+ "P4078-Q013": {
+  "motivo": "Recorte conferido: fração do item I é 9/20 (extrator leu '2o'); demais fiel",
+  "statement_sub": [
+   [
+    "\\{2o\\}",
+    "{20}"
+   ]
+  ]
+ },
+ "P4084-Q018": {
+  "motivo": "Recorte conferido: faltava a seta → na equação Fe2O3 + 3 CO → 2 Fe + 3 CO2",
+  "statement_sub": [
+   [
+    "CO<sub>\\(g\\)</sub>[^2]*2 Fe<sub>\\(l\\)",
+    "CO<sub>(g)</sub> → 2 Fe<sub>(l)"
+   ]
+  ]
+ },
+ "P4087-Q013": {
+  "motivo": "Recorte conferido: item III termina com a fração 8/9 (24 mortos / 27 casos); removido o apóstrofo solto acima da figura (sujeira do recorte)",
+  "statement_sub": [
+   [
+    "Piedade é[^.]*\\.",
+    "Piedade é \\(\\frac{8}{9}\\)."
+   ],
+   [
+    "\\n\\n[^\\n]{1,2}\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P4087-Q018": {
+  "motivo": "Recorte conferido: razão de semelhança de B para A é 3/5",
+  "statement_sub": [
+   [
+    "A é de[^.]*\\.",
+    "A é de \\(\\frac{3}{5}\\)."
+   ]
+  ]
+ },
+ "P4087-Q019": {
+  "motivo": "Recorte conferido: f(x) = x² − 4 e g(x) = −x − 2",
+  "statement_sub": [
+   [
+    "funções[^.]*\\.",
+    "funções \\(f(x) = x^2 - 4\\) e \\(g(x) = -x - 2\\)."
+   ]
+  ]
+ },
+ "P4087-Q031": {
+  "motivo": "Recorte conferido: aceleração de 5/8 m/s² (confere: tempo total 40 s)",
+  "statement_sub": [
+   [
+    "aceleração de\\W*m/s",
+    "aceleração de \\(\\frac{5}{8}\\) m/s"
+   ]
+  ]
+ },
+ "P4091-Q024": {
+  "motivo": "Recorte conferido: vetores A, B e C (com seta)",
+  "statement_sub": [
+   [
+    "coplanares.*de mesmo módulo",
+    "coplanares \\(\\vec{A}\\), \\(\\vec{B}\\) e \\(\\vec{C}\\) de mesmo módulo"
+   ]
+  ]
+ },
+ "P4092-Q014": {
+  "motivo": "Recorte conferido: faltava a seta → na equação Cl2 + 2 NaOH → NaCl + NaClO + H2O",
+  "statement_sub": [
+   [
+    "NaOH<sub>\\(aq\\)</sub>[^N]*NaCl<sub>",
+    "NaOH<sub>(aq)</sub> → NaCl<sub>"
+   ]
+  ]
+ },
+ "P4137-Q019": {
+  "motivo": "Recorte conferido: V = 36√7 cm³ e 'Considere √2 = 1,4'",
+  "statement_sub": [
+   [
+    "\\(cid:1848\\) = 36√7",
+    "\\(V = 36\\sqrt{7}\\)"
+   ],
+   [
+    "\\\\widehat\\{√2\\}",
+    "\\sqrt{2}"
+   ]
+  ]
+ },
+ "P4138-Q018": {
+  "motivo": "Recorte conferido: faltava a seta de equilíbrio ⇌ entre os dois lados da equação",
+  "statement_sub": [
+   [
+    "\\*\\*[^*]*\\*\\*\\[Co\\(",
+    "** ⇌ **[Co("
+   ]
+  ]
+ },
+ "P4141-Q018": {
+  "motivo": "Recorte conferido: 'Adote √5 = 2,2'",
+  "statement_sub": [
+   [
+    "\\\\widehat\\{√5\\}",
+    "\\sqrt{5}"
+   ]
+  ]
+ },
+ "P4142-Q020": {
+  "motivo": "Equação lida no recorte: 2 KClO3(s) → 2 KCl(s) + 3 O2(g)",
+  "statement_sub": [
+   [
+    "(?m)^2 \\(cid:2167\\).*$",
+    "\\(2\\ \\text{KClO}_{3\\,(s)} \\rightarrow 2\\ \\text{KCl}_{(s)} + 3\\ \\text{O}_{2\\,(g)}\\)"
+   ]
+  ]
+ },
+ "P4147-Q019": {
+  "motivo": "Recorte conferido: 'Utilize √3 = 1,7' (confere: área 12√3 ≈ 20 cm²)",
+  "statement_sub": [
+   [
+    "Utilize √\\W*= 1,7",
+    "Utilize \\(\\sqrt{3}\\) = 1,7"
+   ]
+  ]
+ },
+ "P4156-Q015": {
+  "motivo": "Recorte conferido: faltava a seta → na equação Zn + 2 HCl → H2 + ZnCl2",
+  "statement_sub": [
+   [
+    "HCl<sub>\\(aq\\)</sub>[^H]*H<sub>2\\(g\\)</sub>",
+    "HCl<sub>(aq)</sub> → H<sub>2(g)</sub>"
+   ]
+  ]
+ },
+ "P4156-Q016": {
+  "motivo": "Recorte conferido: faltava a seta → na equação Pb2+ + H2S → PbS + 2 H+",
+  "statement_sub": [
+   [
+    "S<sub>\\(aq\\)</sub>[^P]*PbS<sub>",
+    "S<sub>(aq)</sub> → PbS<sub>"
+   ]
+  ]
+ },
+ "P4156-Q020": {
+  "motivo": "Recorte conferido: faltava a seta → na equação 2 Mg + O2 → 2 MgO; {{img:2}} é o banner 'HISTÓRIA' (cabeçalho da próxima matéria), removido",
+  "statement_sub": [
+   [
+    "O<sub>2</sub>\\(g\\)[^2]*2 MgO",
+    "O<sub>2</sub>(g) → 2 MgO"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P4204-Q010": {
+  "motivo": "Recorte conferido: nada desenhado faltando (era a grade da tabela); texto refeito sem quebras no meio das frases e tabela Causa/Efeito reorganizada em duas listas na ordem do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Parte do estoque de Carbono da Terra encontra-se na atmosfera, sob a forma de gás carbônico (CO<sub>2</sub>), e a outra, no tecido dos organismos, além do carbono guardado no subsolo, nas reservas de gás natural, carvão mineral e petróleo. Os oceanos absorvem quase a metade do CO<sub>2</sub> liberado na atmosfera. No final do século XIX, a concentração de CO<sub>2</sub> na atmosfera vem crescendo, consequência da queima de combustível fóssil pela indústria, e os oceanos vêm absorvendo esse excesso desde então, ficando saturados. Essa saturação provoca uma mudança química, aumentando a concentração dos íons de hidrogênio (H+). Na tabela abaixo, estão a causa e o efeito dessa alteração nos oceanos.\n\n**Causa**  \nI - Neutralização  \nII - Alcalinização  \nIII - Acidificação  \nIV - Carbonização  \nV - Eutrofização\n\n**Efeito**  \nA – Aumento da concentração de moléculas de CO<sub>2</sub> nos oceanos causa a corrosão dos tecidos do fitoplâncton e zooplâncton.  \nB - Aumento na quantidade de nutrientes provoca a proliferação de fitoplâncton calcário.  \nC – Aumento da concentração de carbonato causa o acúmulo excessivo desse composto nos esqueletos e carapaças dos organismos.  \nD - Desestabilização das concentrações naturais de carbonato afeta a formação de esqueletos e carapaças dos organismos.  \nE – Desestabilização do ciclo biogeoquímico causa a desnitrificação da matéria orgânica e o acúmulo de fósforo nos tecidos animais.\n\nAssinale a alternativa que correlaciona **CORRETAMENTE** causa e efeito."
+   ]
+  ]
+ },
+ "P4207-Q045": {
+  "motivo": "Recorte conferido: texto-base em caixa à esquerda e pergunta/alternativas à direita (o extrator misturou as colunas); enunciado e alternativas refeitos conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia, com atenção, o texto a seguir:\n\n“Realizada em 1972, essa Conferência chamou a atenção das nações para o fato de que a ação humana estava causando séria degradação da natureza e criando severos riscos para o bem-estar e para a própria sobrevivência da humanidade. Foi marcada por uma visão antropocêntrica de mundo, em que o homem era tido como o centro de toda a atividade realizada no planeta, desconsiderando o fato de a espécie humana ser parte da grande cadeia ecológica que rege a vida na Terra. A Conferência foi marcada pelo confronto entre as perspectivas dos países desenvolvidos e dos países em desenvolvimento.”\n\nA que Conferência o texto se refere?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Conferência do Rio de Janeiro"
+   ],
+   [
+    "B",
+    "Conferência de Estocolmo"
+   ],
+   [
+    "C",
+    "Conferência de Washington"
+   ],
+   [
+    "D",
+    "Conferência de Kyoto"
+   ],
+   [
+    "E",
+    "Conferência de Nairóbi"
+   ]
+  ]
+ }
+}

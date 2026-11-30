@@ -247,6 +247,38 @@
   "P4212-Q042": [
    9221,
    "mesma questão do banco (id 9221): semelhança 0.927 e mesmo gabarito oficial; diferenças só de formatação/texto-base"
+  ],
+  "P4084-Q030": [
+   9385,
+   "mesma questão (alternativas idênticas); o registro antigo tinha o enunciado misturado com o fim da questão 29"
+  ],
+  "P4151-Q004": [
+   117059,
+   "questão real do número (o registro antigo 117059 tinha o texto de outra questão, numeração trocada); texto corrigido pelo PDF, comentário apagado"
+  ],
+  "P4152-Q007": [
+   117093,
+   "questão real do número (o registro antigo 117093 tinha o texto de outra questão, numeração trocada); texto corrigido pelo PDF, comentário apagado"
+  ],
+  "P4221-Q004": [
+   117131,
+   "questão real do número (o registro antigo 117131 tinha o texto de outra questão, numeração trocada); texto corrigido pelo PDF, comentário apagado"
+  ],
+  "P4091-Q004": [
+   117203,
+   "questão real do número (o registro antigo 117203 tinha o texto de outra questão, numeração trocada); texto corrigido pelo PDF, comentário apagado"
+  ],
+  "P4155-Q004": [
+   117258,
+   "questão real do número (o registro antigo 117258 tinha o texto de outra questão, numeração trocada); texto corrigido pelo PDF, comentário apagado"
+  ],
+  "P9677-Q004": [
+   117384,
+   "questão real do número (o registro antigo 117384 tinha o texto de outra questão, numeração trocada); texto corrigido pelo PDF, comentário apagado"
+  ],
+  "P4078-Q008": [
+   116593,
+   "mesma questão (alternativas e gabarito idênticos); o registro antigo trazia o texto-base de outra questão"
   ]
  },
  "_nao_casa": {
@@ -339,12 +371,16 @@
   ]
  },
  "P4073-Q035": {
-  "motivo": "recorte da Q35 traz só a pergunta e as 5 alternativas; cabeçalho 'Texto 2', imagem e fontes extraídos no enunciado pertencem às questões 36-38; o texto a que a pergunta se refere (2º parágrafo) está no Texto 1 da Q33-35 e não no recorte",
+  "motivo": "Página 18 conferida: a questão 35 é do Texto 1 (cosplay, questões 33 a 35), não do Texto 2; o extrator colou o Texto 2 (36-38) dentro da alternativa B e ligou a figura/fonte erradas. Enunciado e 5 alternativas refeitos. ATENÇÃO: a ligação de texto-base da Q035 está em P4073-T2 (questões 7 e 8) e deveria ser P4073-T7 (Texto 1, 33 a 35), como as Q033 e Q034.",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
     "The past tense for “there are” (second paragraph) is"
    ]
+  ],
+  "remove_imagens": [
+   1,
+   2
   ],
   "alternativas_lista": [
    [
@@ -368,9 +404,7 @@
     "There isn’t."
    ]
   ],
-  "remove_imagens": [
-   1
-  ]
+  "apos_alternativas": ""
  },
  "P4078-Q018": {
   "motivo": "recorte: 5 figuras a-e; ordem das imagens extraídas conferida visualmente: img1=a, img2=b, img3=d, img4=c, img5=e",
@@ -1064,12 +1098,18 @@
   "apos_alternativas": ""
  },
  "P4208-Q025": {
-  "motivo": "recorte: questão 25 (sexting) com itens I-V e alternativas a)-e); texto extraído estava misturado com restos de outras questões; enunciado e alternativas refeitos",
+  "motivo": "enunciado extraído estava ligado ao texto espanhol (T7) por engano; Q25 de inglês pertence ao Texto 1 'Sexting' (p.18), reinserido com foto recortada; alternativas A–E reconstruídas",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "According to the text, sexting\n\nI. is the sending of provocative or sexual photos, messages or videos.  \nII. is the gesture of posting messages or sexual photos online.  \nIII. can have serious social and legal consequences.  \nIV. can make people get into serious troubles.  \nV. is not a joke and is very dangerous.\n\nIt is **CORRECT**"
+    "**Texto 1 (questões de 25 a 29)**\n\n{{imgx:1}}\n\n**Sexting**\n\nSexting is the sending of provocative or sexual photos, messages or videos. They are generally sent using a mobile phone but can also include posting this type of material online. While sharing suggestive images or text messages may seem like innocent flirting or be considered funny for young people, sexting can have serious social and legal consequences.  \nWhat do I need to know?\n\n**Stay calm and delete**\n\nIf you have sent a picture or video you regret to a friend or your girlfriend/boyfriend ask them to delete it immediately. If it is posted online then un-tag yourself and report it so it can be removed. Ask friends you trust to help hunt down images and also delete and/or report those images. If you think it would help you could tell a trusted adult at school and they may be able to send a note to students directing them to delete any private photos or videos they have received without naming you.\n\n**Report it**\n\nIf someone else has posted sexual or naked photos or videos of you online, report them to the service they posted it on. If they are at your school you can report them to a teacher if you choose to. It is not OK for them to share your image without your permission.\n\n**Try to relax and talk to someone**\n\nIf the video or image has already spread online, try to stay calm. You might like to have a free and confidential talk with <u>Kids Helpline</u>. You can phone them on 1800 551 800 for advice and how to handle the situation.\n\nYou might also want to tell your parents. It is possible they may find out some other way. They might be upset, angry or in shock, so you might like to ask a trusted friend or relative to help.\n\n**What if the police get involved?**\n\nThe Police sometimes need to become involved in sexting cases where creating and/or distributing sexual images with minors constitutes the production and/or distribution of child pornography. This differs under state laws.\n\nWhere the Police are involved, it’s best to be honest. Tell them how the video/image was made and where it might have been sent/posted. They will want to know who was involved and whether there was consent from all involved. Their concern is preventing any harm to you and other young people.\n\n**Take care of yourself**\n\nAvoid looking at the video/image and any comments. Distract yourself by spending time with friends and family that you trust. Remember to stay positive. Many people have had similar experiences. Stay strong, you will be ok.\n\nhttp://esafety.gov.au/esafety-information/esafety-issues/sexting. Acesso em: 27/07/15\n\nAccording to the text, sexting\n\nI. is the sending of provocative or sexual photos, messages or videos.  \nII. is the gesture of posting messages or sexual photos online.  \nIII. can have serious social and legal consequences.  \nIV. can make people get into serious troubles.  \nV. is not a joke and is very dangerous.\n\nIt is **CORRECT**"
    ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q025_a.png"
+  ],
+  "remove_imagens": [
+   1
   ],
   "alternativas_lista": [
    [
@@ -1276,17 +1316,24 @@
   ]
  },
  "P4221-Q027": {
-  "motivo": "recorte: enunciado é só a pergunta; Texto 2/cartum (para q. 28 e 29) não pertence à questão; a)-e) lidas como no recorte (inclui 'Yes,there is.' e 'Sure, itis.' sem espaço, fiel ao PDF)",
+  "motivo": "enunciado estava ligado à charge do Texto 2 por engano; a Q27 pertence ao Text 1 (Facebook, questões 25 a 27) — texto-base e logotipo reinseridos; alternativas A–E reconstruídas",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "According to the text, is there any possibility of the disappearance of the Facebook?"
+    "**Text 1** (for questions 25, 26, and 27)\n\n{{imgx:1}}\n\n**WHY FACEBOOK WILL NEVER DIE**\n\nDespite scandals over fake news and data privacy, the social network is unlikely to disappear\nany time soon\n\nBy Bryan Lufkin\n\nI was a freshman at Indiana University in 2004 when I first heard about a new website for people my age. I was chatting with some friends on AOL Instant Messenger in my dorm room, at the start of a new semester.\n\n“Have you heard of The Facebook?” a couple of them asked. “You should sign up. It’s this new site for college kids.”\n\nFast forward to April 2018: founder and CEO of “The Facebook,” Mark Zuckerberg, sat before US Congress trying to convince lawmakers his social network, initially set up as a way for students to stay in touch with each other, does not pose a threat to the stability of Western democracy and does not treat its users’ personal information with disdain.\n\nThe hearing saw him admit that his company had not done enough to prevent the service it provides being used for fake news, foreign interference in elections and data leaks. In March, it emerged that a political consultancy called Cambridge Analytica used data harvested from millions of Facebook users without their consent. The scandal rocked Facebook to its core and has forced its founder to reconsider how it does business.\n\nIn the latest round of his grand apology tour Zuckerberg also faced the European Parliament and faced even tougher questioning, just as Europe is poised to introduce new laws that will give it some of the strictest data privacy rules in the world: General Data Protection Regulation (GDPR).\n\nIt’s a far cry from what my college pals and I used the site for 14 years ago: sending a friend request crushes from maths class or clicking through photos of last Friday’s frat party. As one of the first few thousands of users, I find Facebook’s evolution and societal function both equally fascinating and disturbing.\n\nHow has a university directory evolved to last as long as it has? Why did it flourish while competitors like MySpace failed? Why have so many users stayed, despite constant interface changes and scandals?\n\nThe biggest question of all that gnaws at the back of my mind is whether there is any stopping Facebook in the future? It looks increasingly like the answer is no.\n\nDisponível em: http://www.bbc.com/capital/story/20180523-why-facebook-will-never-die. Em 26/05/18. Adaptado.\n\nAccording to the text, is there any possibility of the disappearance of the Facebook?"
    ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4221/img/ssa2_P4221_Q027_a.png"
+  ],
+  "remove_imagens": [
+   1,
+   2
   ],
   "alternativas_lista": [
    [
     "A",
-    "Yes,there is."
+    "Yes, there is."
    ],
    [
     "B",
@@ -1294,7 +1341,7 @@
    ],
    [
     "C",
-    "Sure, itis."
+    "Sure, it is."
    ],
    [
     "D",
@@ -1308,39 +1355,8 @@
   "apos_alternativas": ""
  },
  "_fora": {
-  "P4207-Q017": "alternativas b) e c) sem imagem completa: img1 traz só uma das duas moléculas de b), img2 é faixa em branco e a estrutura de c) não foi extraída; precisa recortar as figuras do PDF",
-  "P4208-Q016": "só 3 imagens extraídas (b, d, e); gráficos a) e c) não estão nas imagens (apareciam no recorte, mas não foram extraídos)",
-  "P4213-Q013": "imagens c) e d) vieram juntas numa só imagem (img2); impossível separar sem recortar o PDF",
-  "P4213-Q022": "circuito da alternativa b) não foi extraído (imagens: legenda, a, c, d, e); precisa recortar do PDF",
-  "P4217-Q014": "imagem da alternativa a) não foi extraída e d) e e) vieram juntas numa só imagem (img4); precisa recortar do PDF",
-  "P9694-Q041": "alternativas são estruturas químicas, mas as imagens extraídas (img1-5) são recortes quebrados/parciais; não dá para usar",
-  "P9700-Q011": "as 5 estruturas vieram numa única imagem (img1) lado a lado; não há como separar por alternativa sem novo recorte",
-  "P9700-Q013": "alternativas são estruturas químicas e as imagens img1-5 são recortes quebrados/parciais; não dá para usar",
-  "P4082-Q018": "as alternativas a-e são gráficos de pizza desenhados na imagem 2, sem texto extraível; as legendas de a) e e) são idênticas (112,5/67,5/157,5/22,5) e só o desenho distingue, então não dá para transcrever com certeza",
-  "P4212-Q034": "imagem 1 é o poema de Pignatari (de outra questão); imagem 2 (textos 6-8) tem um buraco no Text 6 (faltam 'Earth, and no one really knows how long it would' dentro da figura) e enunciado extraído vem misturado com poemas alheios; precisa refazer recorte/imagem",
-  "P4222-Q002": "imagem 1 é um recorte da caixa da página cortado embaixo (gel de eletroforese sem as últimas bandas e sem a legenda 'Gel de eletroforese/Fonte'), com trechos do enunciado dentro; precisa re-recortar a figura da página",
-  "P4226-Q041": "imagem 1 tem o texto-base com lacunas (linhas do texto cortadas, só 'A palavra democracia vem do grego demos' e 'destinos da pólis'); precisa re-recortar a caixa inteira",
-  "P9679-Q025": "imagem 1 traz a pintura e também o enunciado e alternativas cortados à direita; alternativas A-E (a Exaltação da riqueza e símbolos nacionais; b Exposição do naturalismo e expressionismo; c Divulgação do nacionalismo e protecionismo; d Promoção dos ciclos econômicos e extrativismo; e Difusão do imaginário republicano e abolicionista) legíveis no recorte, mas a figura precisa ser re-recortada só com a pintura e a legenda 'A Natureza Morta – Agostinho da Motta (1824-1878)'",
-  "P9690-Q011": "imagens cortadas/misturadas: estrutura (I) está na img2 com o CH3 cortado e sem rótulos (I)-(IV); img1 traz (II),(III),(IV) sem rótulos; precisa recortar a figura inteira da página",
-  "P9690-Q016": "img2 (2ª etapa) cortada à direita, faltando o produto HCOOH; a seta e condições da 1ª etapa estão soltas no texto; precisa recorte da figura inteira",
-  "P9690-Q058": "imagem da escultura (A fome e o brado) não existe no PDF (espaço em branco); a figura da pág. 31 é só RASCUNHO; sem figura a questão não é respondível",
-  "P9698-Q014": "img1 é um recorte composto das questões 14 e 15 (contém enunciado e a figura do gráfico da Q15); enunciado extraído truncado; precisa recortar só a malha/vetores da Q14",
-  "P4231-Q016": "as definições de f(x) e g(x) têm trechos em branco no próprio PDF (sinais '=', 'x²−' e '+' não aparecem, mesmo em página renderizada); só se pode supor f(x)=x²−7x+12 e g(x)=f(x)+k",
-  "P9692-Q006": "Alternativa A: lido 'sentimentos exagerados do eu lírico, conforme os versos:' (img 7), mas o enunciado extraído está poluído com restos da Q05 ('05 U', imagens 1-6, alternativas a-d soltas) e os Textos 9/10 estão intercalados em colunas; o recorte só mostra o comando, então não dá para reconstruir os textos-base com certeza.",
-  "P4014-Q017": "o gráfico (reta na malha) não foi extraído como imagem (imagens vazio); a tabela vazia não representa a figura",
-  "P9706-Q009": "alternativas a)-e) são linhas de um quadro (§/excerto/análise), o enunciado extraído traz resto de outra questão ('com relação aos homens', fonte:1) e a ordem de fontes/imagem não é verificável",
-  "P4013-Q010": "Figura 1 (quadrado ABCD vazio com rótulos A,B,C,D) é desenho vetorial que não foi extraído; a sequência de figuras fica incompleta. Precisa recorte de figura.",
-  "P4087-Q017": "img1 mistura o fim do enunciado ('que as relaciona é y=5/x, com x>0?') com os gráficos a) e b); alternativas são gráficos. Precisa novo recorte das figuras.",
-  "P4091-Q016": "Alternativas são figuras (quadriculados) em imagens compostas com rótulos embutidos e ordem trocada (img4 traz duas figuras); precisa recorte de figura.",
-  "P4091-Q032": "Enunciado extraído é de outra questão (Texto 1/inglês), não corresponde ao recorte (física, colisão de blocos, gráficos a-e); extração desalinhada.",
-  "P4150-Q027": "Alternativas são pinturas em imagens com rótulos (d, e) e legenda 'Fonte' cortada embutidos, e legendas soltas no texto; precisa recorte de figura.",
-  "P4151-Q002": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 2 da Q01).",
-  "P4151-Q003": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 3 da Q01).",
-  "P4152-Q004": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 4 da Q003; já incluído na Q003).",
-  "P4152-Q005": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 5 da Q003; já incluído na Q003).",
-  "P4152-Q006": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 6 da Q003; já incluído na Q003).",
-  "P4155-Q002": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 2 da Q01).",
-  "P4155-Q003": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 3 da Q01)."
+  "P9690-Q058": "a imagem da escultura 'A fome e o brado' não existe no PDF (página 29 tem espaço em branco, sem imagem embutida; pág. 31 é só rascunho); sem a figura a questão não é respondível",
+  "P4231-Q016": "as definições de f(x) e g(x) estão em branco no próprio PDF (sinais '=', 'x²−', '+' e os nomes das funções não aparecem, nem renderizando a página): impossível copiar; questão consta como anulada (gabarito 'anulada')"
  },
  "P4222-Q017": {
   "motivo": "recorte: alternativas a)-e) em linha, texto fiel",
@@ -5328,40 +5344,371 @@
   ]
  },
  "P4221-Q002": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P4221-Q003": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9698-Q002": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9698-Q003": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9698-Q001": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P4226-Q016": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9671-Q023": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9685-Q044": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9696-Q024": {
-  "motivo": "recorte conferido: texto fiel (alternativas são figuras/desenho ou fragmento de texto)"
- },
- "P9677-Q003": {
-  "motivo": "aspas do recorte: “Quando vi aquilo”, “mesa central ... ‘Navio Negreiro’”",
+  "motivo": "item '2.' da lista de Q1 foi extraído como questão; a questão real 02 está na p.7 (enunciado + A–E); texto-base 'Da dor à doação' (Texto 1) incluído no enunciado",
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
-    "Em: “Quando vi <u>aquilo</u>”, o pronome (destacado) se refere ao trecho “mesa central do refeitório, decorada com as palavras ‘Navio Negreiro’”; o uso de ‘aquilo’, nesse caso, reforça que o narrador despreza a ação de seus colegas e discorda dela."
+    "**Texto 1**\n\n**Da dor à doação**\n\n(1) Sofrimentos lancinantes podem ser vistos como provações. Como trajetos necessários no percurso, ou paradas forçadas no meio do caminho. Entre o susto de repentino golpe e a espera do que se costumava chamar de normalidade, nem sempre a distância é grande. Pode ser um passo. Um gesto de generosidade que provoca o sentimento de impagável gratidão. É assim, via de regra, nos casos de transplante de órgãos e tecidos, quando a razão e a emoção podem ser exigidas ao limite, para tomar difíceis decisões que dizem respeito à nossa compreensão, nem sempre exposta, sobre a vida e a morte.\n\n(2) [...] Um milagre que se torna possível graças à doação. São, de fato, vidas compartilhadas, consumidas pela dor, reanimadas pela esperança. Compartilhamento que une vidas desconectadas num ato de pura fé na vida. A incompreensão é desafiada a crer, quando um órgão que habitava um corpo passa a morar em outro. E tudo em que se crê alcança o território da dúvida, quando a vida, vista como inquilina, põe à prova toda experiência, todo o saber de alguém.\n\n(3) Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado: cerca de 1.800 pessoas recuperaram a condição de viver mais próximas da plenitude que nomeamos de vida saudável. Pacientes de graves enfermidades, às vezes pacientes terminais, assim como seus círculos familiares e de amigos, deixaram de pensar na morte para aproveitar a vida. Sim, o tempo será sempre incerto, mas a recuperação do horizonte vital, para quem não enxerga nada além de sombras, é quase o renascimento.\n\n(4) Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio. Por isso a doação é, também, um gesto de cidadania que deve ser estimulado por políticas públicas direcionadas para acolher as famílias em agonia, primeiro, para depois receber e transmitir os órgãos de potenciais doadores a quem se encontra no aguardo de uma chance de vida. A realização de um transplante envolve o esforço de convencimento, se não houver desejo previamente declarado de quem vem a ter a morte encefálica confirmada pela medicina. Em Pernambuco, onde há mais de mil na fila do transplante, metade das tentativas junto às famílias é frustrada por negativas. Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor. [...]\n\n(5) É verdade que não é fácil sair da dor à doação. E se soa estranho imaginar a córnea, o pulmão, o fígado ou o coração de um ente querido sendo nutrido pelo calor e pelo sangue de outra pessoa, vale a pena pensar o quanto é estranha a natureza da vida. Perdida numa ilhota minúscula no meio do universo, a vida humana conta com o luxo da consciência para relatar a perplexidade que não nos abandona, desde o despertar da existência.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nO Texto 1, como todos os textos que lemos, traz informações explícitas e informações implícitas. A esse respeito, assinale a alternativa **CORRETA**."
    ]
-  ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "No trecho: “Um gesto de generosidade que provoca o sentimento de impagável gratidão.” (1º parágrafo), o leitor recupera a informação implícita de que o autor considera a doação de órgãos como uma negociação que deveria ser remunerada."
+   ],
+   [
+    "B",
+    "No trecho: “Um milagre que se torna possível graças à doação.” (2º parágrafo), encontramos, implicitamente, a informação de que a doação de órgãos é uma decisão condicionada a doadores com alguma inclinação religiosa."
+   ],
+   [
+    "C",
+    "No trecho: “Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado” (3º parágrafo), o leitor recupera a informação implícita de que nosso estado alcançou, em 2017, um índice de pessoas transplantadas mais animador do que nos anos anteriores."
+   ],
+   [
+    "D",
+    "No trecho: “Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio.” (4º parágrafo), está dito, implicitamente, que os familiares têm o direito de opor-se à vontade de doar os órgãos anteriormente declarada pelo doador."
+   ],
+   [
+    "E",
+    "No trecho: “Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor.” (4º parágrafo), é possível recuperar a informação implícita de que, em nosso estado, a fila de pacientes que necessitam de transplante de órgãos tende a diminuir."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4221-Q003": {
+  "motivo": "item '3.' da lista de Q1 foi extraído como questão; a questão real 03 está na p.7; texto-base 'Da dor à doação' (Texto 1) incluído no enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**Da dor à doação**\n\n(1) Sofrimentos lancinantes podem ser vistos como provações. Como trajetos necessários no percurso, ou paradas forçadas no meio do caminho. Entre o susto de repentino golpe e a espera do que se costumava chamar de normalidade, nem sempre a distância é grande. Pode ser um passo. Um gesto de generosidade que provoca o sentimento de impagável gratidão. É assim, via de regra, nos casos de transplante de órgãos e tecidos, quando a razão e a emoção podem ser exigidas ao limite, para tomar difíceis decisões que dizem respeito à nossa compreensão, nem sempre exposta, sobre a vida e a morte.\n\n(2) [...] Um milagre que se torna possível graças à doação. São, de fato, vidas compartilhadas, consumidas pela dor, reanimadas pela esperança. Compartilhamento que une vidas desconectadas num ato de pura fé na vida. A incompreensão é desafiada a crer, quando um órgão que habitava um corpo passa a morar em outro. E tudo em que se crê alcança o território da dúvida, quando a vida, vista como inquilina, põe à prova toda experiência, todo o saber de alguém.\n\n(3) Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado: cerca de 1.800 pessoas recuperaram a condição de viver mais próximas da plenitude que nomeamos de vida saudável. Pacientes de graves enfermidades, às vezes pacientes terminais, assim como seus círculos familiares e de amigos, deixaram de pensar na morte para aproveitar a vida. Sim, o tempo será sempre incerto, mas a recuperação do horizonte vital, para quem não enxerga nada além de sombras, é quase o renascimento.\n\n(4) Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio. Por isso a doação é, também, um gesto de cidadania que deve ser estimulado por políticas públicas direcionadas para acolher as famílias em agonia, primeiro, para depois receber e transmitir os órgãos de potenciais doadores a quem se encontra no aguardo de uma chance de vida. A realização de um transplante envolve o esforço de convencimento, se não houver desejo previamente declarado de quem vem a ter a morte encefálica confirmada pela medicina. Em Pernambuco, onde há mais de mil na fila do transplante, metade das tentativas junto às famílias é frustrada por negativas. Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor. [...]\n\n(5) É verdade que não é fácil sair da dor à doação. E se soa estranho imaginar a córnea, o pulmão, o fígado ou o coração de um ente querido sendo nutrido pelo calor e pelo sangue de outra pessoa, vale a pena pensar o quanto é estranha a natureza da vida. Perdida numa ilhota minúscula no meio do universo, a vida humana conta com o luxo da consciência para relatar a perplexidade que não nos abandona, desde o despertar da existência.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nO segmento sublinhado em: “<u>Para que a doação de órgãos se espalhe</u>, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio.” estabelece com o trecho que o sucede uma relação sintático-semântica de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "comparação."
+   ],
+   [
+    "B",
+    "concessão."
+   ],
+   [
+    "C",
+    "condição."
+   ],
+   [
+    "D",
+    "conformidade."
+   ],
+   [
+    "E",
+    "finalidade."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9698-Q002": {
+  "motivo": "páginas 7-8 conferidas: o extrator pegou só o item 2 do Manifesto Futurista; a Q02 real ('Podemos perceber, pelos Textos 4 e 5...') tem Textos 4 e 5 como base e alternativas a)-e) (c) continua na página 8); tudo lido no PDF. Gabarito B coerente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 4**\n\n**Manifesto Futurista**\n\n1. Nós queremos cantar o amor ao perigo, o hábito à energia e à temeridade.  \n2. Os elementos essenciais de nossa poesia serão a coragem, a audácia e a revolta.  \n3. Tendo a literatura até aqui enaltecido a imobilidade pensativa, o êxtase e o sono, nós queremos exaltar o movimento agressivo, a insônia febril, o passo ginástico, o salto mortal, a bofetada e o soco.  \n4. Nós declaramos que o esplendor do mundo se enriqueceu com uma beleza nova: a beleza da velocidade. Um automóvel de corrida com seu cofre adornado de grossos tubos como serpentes de fôlego explosivo.\n\nMARINETTI, Filippo Tommaso. Manifesto do futurismo. *In:* TELES, Gilberto Mendonça. *Vanguarda europeia e modernismo brasileiro.* Petrópolis: Vozes, 1976. p. 85. (Excertos). O Manifesto foi publicado originalmente no jornal francês “*Le Figaro*” em 1909.\n\n**Texto 5**\n\n**Manifesto da Poesia Pau-Brasil**\n\nA poesia existe nos fatos. Os casebres de açafrão e de ocre nos verdes da Favela, sob o azul cabralino, são fatos estéticos.  \nO Carnaval no Rio é o acontecimento religioso da raça. Pau-Brasil.\n\nANDRADE, Oswald de. Manifesto da poesia pau-brasil. *In:* TELES, Gilberto Mendonça. *Vanguarda europeia e modernismo brasileiro.* Petrópolis: Vozes, 1976, p. 266. (Excertos). O Manifesto foi publicado originalmente no *Correio da manhã*, em 18 de março de 1924.\n\nPodemos perceber, pelos **Textos 4 e 5**, que participantes de alguns Movimentos recorrem ao gênero *manifesto* para expressar e defender o ideário que sustenta esses movimentos. Acerca desses dois textos e do gênero em que eles se materializam, assinale a alternativa **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Ambos os **Textos (4 e 5)** evidenciam que prevalecem, em um manifesto, os segmentos de tipologia narrativa, uma vez que, nesse gênero, objetiva-se detalhar, para os leitores, quais fatos aconteceram e justificam a reivindicação que se faz no texto. Isso se verifica, por exemplo, em: “Os casebres de açafrão e de ocre nos verdes da Favela, sob o azul cabralino, são fatos estéticos.” **(Texto 5)**."
+   ],
+   [
+    "B",
+    "Os **Textos 4** e **5** demonstram que, por meio de um manifesto, seu autor apresenta uma crítica contundente a algum fato e/ou ideia e pretende, assim, convencer o leitor a comungar da crítica exposta no texto, como se vê em: “Tendo a literatura até aqui enaltecido a imobilidade pensativa, o êxtase e o sono, nós queremos exaltar o movimento agressivo, a insônia febril, o passo ginástico, o salto mortal, a bofetada e o soco.” **(Texto 4)**."
+   ],
+   [
+    "C",
+    "Dentre as várias funções sociais de um texto do gênero manifesto, não é raro que ele tenha, também, uma intenção publicitária, como se observa no trecho “Nós declaramos que o esplendor do mundo se enriqueceu com uma beleza nova: a beleza da velocidade. Um automóvel de corrida com seu cofre adornado de grossos tubos como serpentes de fôlego explosivo.” **(Texto 4)**, em que se pretende anunciar um automóvel de corrida."
+   ],
+   [
+    "D",
+    "Os **Textos 4** e **5** são bons exemplos de que um texto do gênero manifesto é eminentemente argumentativo e que o posicionamento de seu autor, na maioria das vezes, é conservador, autoritário e moralizante, como se observa no trecho “O Carnaval no Rio é o acontecimento religioso da raça.” **(Texto 5)**, em que seu autor se manifesta contrário à realização da festa popular mais marcadamente brasileira, o carnaval."
+   ],
+   [
+    "E",
+    "No caso do **Texto 4**, observamos que se trata de um manifesto que tematiza o comportamento humano, o que fica claro no trecho “Os elementos essenciais de nossa poesia serão a coragem, a audácia e a revolta.”; já o **Texto 5** tematiza a cultura brasileira, pois nele seu autor, criticando nossa identidade cultural, defende um país que seja culturalmente menos miscigenado, ou um país “Pau-Brasil”."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9698-Q003": {
+  "motivo": "páginas 8-9 conferidas: o extrator pegou só o item 3 do Manifesto Futurista; a Q03 real ('Em fevereiro de 1922, acontece a Semana de Arte Moderna...') usa os Textos 5, 6, 7 e 8; Texto 7 (pintura) recortada da página 9; alternativas a)-e) lidas na página 9. Gabarito E coerente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 5**\n\n**Manifesto da Poesia Pau-Brasil**\n\nA poesia existe nos fatos. Os casebres de açafrão e de ocre nos verdes da Favela, sob o azul cabralino, são fatos estéticos.  \nO Carnaval no Rio é o acontecimento religioso da raça. Pau-Brasil.\n\nANDRADE, Oswald de. Manifesto da poesia pau-brasil. *In:* TELES, Gilberto Mendonça. *Vanguarda europeia e modernismo brasileiro.* Petrópolis: Vozes, 1976, p. 266. (Excertos). O Manifesto foi publicado originalmente no *Correio da manhã*, em 18 de março de 1924.\n\n**Texto 6**\n\n**Os sapos**\n\nEnfunando os papos,  \nSaem da penumbra,  \nAos pulos, os sapos.  \nA luz os deslumbra.\n\nEm ronco que aterra,  \nBerra o sapo-boi:  \n— \"Meu pai foi à guerra!\"  \n— \"Não foi!\" — \"Foi!\" — \"Não foi!\".\n\nO sapo-tanoeiro,  \nParnasiano aguado,  \nDiz: — \"Meu cancioneiro  \nÉ bem martelado.\n\nVede como primo  \nEm comer os hiatos!  \nQue arte! E nunca rimo  \nOs termos cognatos.\n\nO meu verso é bom  \nFrumento sem joio.  \nFaço rimas com  \nConsoantes de apoio.\n\nVai por cinquenta anos  \nQue lhes dei a norma:  \nReduzi sem danos  \nA fôrmas a forma.\n\nClame a saparia  \nEm críticas céticas:  \nNão há mais poesia,  \nMas há artes poéticas...\n\nUrra o sapo-boi:  \n— \"Meu pai foi rei!\" — \"Foi!\"  \n— \"Não foi!\" — \"Foi!\" — \"Não foi!\".\n\nBrada em um assomo  \nO sapo-tanoeiro:  \n— A grande arte é como  \nLavor de joalheiro.\n\nOu bem de estatuário.  \nTudo quanto é belo,  \nTudo quanto é vário,  \nCanta no martelo\".\n\nOutros, sapos-pipas  \n(Um mal em si cabe),  \nFalam pelas tripas,  \n— \"Sei!\" — \"Não sabe!\" — \"Sabe!\".\n\nLonge dessa grita,  \nLá onde mais densa  \nA noite infinita  \nVeste a sombra imensa;\n\nLá, fugido ao mundo,  \nSem glória, sem fé,  \nNo perau profundo  \nE solitário, é\n\nQue soluças tu,  \nTransido de frio,  \nSapo-cururu  \nDa beira do rio...\n\nBANDEIRA, Manuel. *Antologia poética*. Rio de Janeiro: José Olympio, 1976. p. 24\n\n**Texto 7**\n\n{{imgx:1}}\n\n*O homem amarelo*, de Anita Malfatti (1915-1916). Disponível em:https://arteeartistas.com.br/o-homem-amarelo-anita-malfatti/ Acesso em: 12 abr. 2022.\n\n**Texto 8**\n\n**A emoção estética na Arte Moderna**\n\nQue importa que o homem amarelo ou a paisagem louca, ou o Gênio angustiado não sejam o que se chama convencionalmente reais? O que nos interessa é a emoção que nos vem daquelas cores intensas e surpreendentes, daquelas formas estranhas, inspiradoras de imagens e que nos traduzem o sentimento patético ou satírico do artista. [...] É na essência da arte que está a Arte.\n\nARANHA, Graça. A emoção estética da arte moderna. *In:* TELES, Gilberto Mendonça. *Vanguarda europeia e modernismo brasileiro.* Petrópolis: Vozes, 1976. p. 220. (Excertos). Conferência apresentada na Semana de Arte Moderna, no Teatro Municipal de São Paulo, em 13 de fevereiro de 1922.\n\nEm fevereiro de 1922, acontece a Semana de Arte Moderna com a participação de intelectuais e artistas de diversas áreas que apresentaram suas produções a favor de ideais estéticos modernos. Com base na leitura dos **Textos 5, 6, 7 e 8**, considerando as características do Modernismo brasileiro, assinale a alternativa que registra uma análise **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "O poema “*Os sapos*” revela-se como metapoesia ao valorizar e confirmar a arte poética dos parnasianos com apego à métrica perfeita. O **Texto 5** também evidencia essa função metalinguística da poesia moderna e prega a valorização da identidade nacional e de valores culturais canônicos a partir da Poesia Pau-Brasil, defendida por Oswald de Andrade."
+   ],
+   [
+    "B",
+    "No **Texto 6**, a palavra “sapo” é utilizada como metáfora para identificar os diversos tipos de poetas modernistas com seus diferentes estilos ancorados nos padrões estéticos canônicos: “*sapo-boi, sapo-tanoeiro, sapo-pipa, sapo-cururu*”. Ao valorizar a influência parnasiana na arte poética do Modernismo brasileiro, o poema “*Os sapos*” **(Texto 6)** foi interpretado como manifesto crítico na Semana de Arte Moderna."
+   ],
+   [
+    "C",
+    "O poema “*Os sapos*” **(Texto 6)** foi declamado na Semana de Arte Moderna com a finalidade de criticar as estéticas parnasianas, simbolistas e expressionistas, conforme os versos “*- A grande arte é como/Lavor de joalheiro*”. Esse manifesto crítico também está presente no **Texto 8**, com a valorização da Arte pela Arte."
+   ],
+   [
+    "D",
+    "Com pinceladas disformes e traços surrealistas, a obra “*O homem amarelo*” **(Texto 7)** foi bem aceita pela crítica do Pré-Modernismo brasileiro e tornou-se marco importante na produção artística moderna. O **Texto 8** faz referência à obra de Malfatti ao defender a pintura da artista por romper com padrões artísticos tradicionais."
+   ],
+   [
+    "E",
+    "No contexto da Semana de Arte Moderna, a leitura do poema “*Os sapos*” **(Texto 6)** destacou-se como marco na crítica aos padrões estéticos do Parnasianismo. No poema, o “sapo-tanoeiro” representa o estilo parnasiano: “*O sapo-tanoeiro,/Parnasiano aguado,/Diz: - Meu cancioneiro/É bem martelado*” [...] “*O sapo-tanoeiro:/- A grande arte é como/Lavor de joalheiro*”."
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9698/img/ssa2_P9698_Q003_a.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9698-Q001": {
+  "motivo": "páginas 6-7 conferidas: o extrator pegou só o item 1 do Manifesto (Texto 4); a Q01 real começa na página 7 ('Diversos escritores do Modernismo brasileiro...') com alternativas a)-e), todas lidas; Textos 1-4 copiados da página 6 (Texto 2: 'declaram alforria do relógio'). Gabarito A coerente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**Cota Zero**\n\nStop.  \nA vida parou  \nou foi o automóvel?\n\nANDRADE, Carlos Drummond de. *Reunião.* Rio de Janeiro: José Olympio, 1977. p. 23. Poema publicado originalmente em 1930.\n\n**Texto 2**\n\n**A ordem é desacelerar**  \n*Nada de apertar a agenda para caber mais um compromisso. Adeptos do slow life declaram alforria do relógio na hora de comer, viajar e trabalhar.*\n\n\"Stop. A vida parou ou foi o automóvel?\" Em poucas palavras, o poeta Carlos Drummond de Andrade expressou a aflição que corre junto com o tempo na cidade. Almoçar um lanche rápido, ficar preso no trânsito, correr para buscar os filhos na escola, descansar, se divertir – são muitas atividades para apenas 24 horas. Para a maioria dos habitantes das metrópoles, essa rotina é comum. Mas precisa ser assim? Não, pelo menos na opinião dos adeptos do *slow life* (vida devagar).\n\nMAMBRINI, Verônica. *A ordem é desacelerar. Revista Istoé*. 27 ago. 2008, n. 2025. Disponível em: https://istoe.com.br/9264_A+ORDEM+E+DESACELERAR/. Acesso em: 25 abr. 2022.\n\n**Texto 3**\n\n{{img:1}}\n\n*Automóvel + velocidade + luz* (1913), obra de Giacomo Balla. Disponível em: https://historiadoesporte.files.wordpress.com/2011/04/imagesca0ia94t.jpg Acesso em: 20 abr. 2022.\n\n**Texto 4**\n\n**Manifesto Futurista**\n\n1. Nós queremos cantar o amor ao perigo, o hábito à energia e à temeridade.  \n2. Os elementos essenciais de nossa poesia serão a coragem, a audácia e a revolta.  \n3. Tendo a literatura até aqui enaltecido a imobilidade pensativa, o êxtase e o sono, nós queremos exaltar o movimento agressivo, a insônia febril, o passo ginástico, o salto mortal, a bofetada e o soco.  \n4. Nós declaramos que o esplendor do mundo se enriqueceu com uma beleza nova: a beleza da velocidade. Um automóvel de corrida com seu cofre adornado de grossos tubos como serpentes de fôlego explosivo.\n\nMARINETTI, Filippo Tommaso. Manifesto do futurismo. *In:* TELES, Gilberto Mendonça. *Vanguarda europeia e modernismo brasileiro.* Petrópolis: Vozes, 1976. p. 85. (Excertos). O Manifesto foi publicado originalmente no jornal francês “*Le Figaro*” em 1909.\n\nDiversos escritores do Modernismo brasileiro foram influenciados por vanguardas europeias, como o Futurismo. Publicado em fevereiro de 1909, no jornal francês “*Le Figaro*”, o *Manifesto Futurista*, de Filippo Tommaso Marinetti **(Texto 4)**, apresenta as premissas do Futurismo. Com base nas características da vanguarda futurista, considerando a leitura dos **Textos 1, 2, 3** e **4**, assinale a alternativa que registra uma análise **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Ao explorar características da poética do Modernismo brasileiro, como valorização poética de temas do cotidiano, utilização de versos livres e liberdade formal, o poema “*Cota Zero*” **(Texto 1)** evidencia a crítica à vida acelerada, com a imagem do automóvel na representação simbólica da velocidade."
+   ],
+   [
+    "B",
+    "*“Cota zero”* **(Texto 1)** incorpora a concisão, a não discursividade e a organização métrica perfeita como características da poesia modernista influenciada pelos ideais do Futurismo apresentados no poema, em que se destaca a imagem do automóvel como símbolo positivo das transformações tecnológicas e industriais."
+   ],
+   [
+    "C",
+    "O **Texto 2** mantém conexão intertextual implícita com o **Texto 1** e atualiza a temática futurista da poesia de Drummond ao articular a mensagem do poema ao movimento *slow life* (vida devagar). No poema, as palavras “*stop*” e “*parou*” produzem um ritmo que integra, harmonicamente, a velocidade impulsionada pelo automóvel e a brevidade da vida."
+   ],
+   [
+    "D",
+    "A tela de Giacomo Balla **(Texto 3)** apresenta características do Futurismo, como valorização das formas geométricas grotescas e exaltação à velocidade. A pintura mostra sobreposição de traços impressionistas para passar a ideia de um estado onírico, com foco no sonho, na fantasia e na valorização do inconsciente, conforme preceitos modernos da estética futurista."
+   ],
+   [
+    "E",
+    "O **Texto 4** apresenta o Futurismo como vanguarda literária caracterizada pela exaltação à tecnologia, com ênfase na “*imobilidade pensativa*” no processo do fazer poético, evidenciando, assim, nova concepção estética para a produção literária pós-moderna."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4226-Q016": {
+  "motivo": "recorte conferido; figura do ícone e 5 planos a)-e) recortados da página 17; alternativas A–E são figuras",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano representado a seguir, temos a imagem de um ícone formado por um conjunto de pontos de coordenadas (x,y).\n\n{{imgx:1}}\n\nQue figura obteremos se para cada ponto do ícone trocarmos as coordenadas de x e y?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_m.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": ""
+ },
+ "P9671-Q023": {
+  "motivo": "recorte e página 18 conferidos: enunciado da Q23 (U = - ABcosθ, A > B) e 5 configurações vetoriais a)-e) recortadas da página; a imagem antiga não existia no disco",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em diversos sistemas físicos, duas grandezas vetoriais de módulos A e B interagem com energia potencial na forma \\(U = - AB\\cos\\theta\\), onde \\(\\theta\\) é o menor ângulo entre os dois vetores. Assinale a alternativa que contém a configuração de vetores que resulta na menor energia potencial U, sabendo que \\(A > B\\)."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2021/P9671/img/ssa2_P9671_Q023_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2021/P9671/img/ssa2_P9671_Q023_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2021/P9671/img/ssa2_P9671_Q023_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2021/P9671/img/ssa2_P9671_Q023_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2021/P9671/img/ssa2_P9671_Q023_e.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9685-Q044": {
+  "motivo": "página 28 conferida: charge recortada da página; enunciado 'A questão ambiental não pode ser dissociada...' e alternativas a)-e) lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a charge a seguir:\n\n{{imgx:1}}\n\nA questão ambiental não pode ser dissociada do conceito de cidadania, por isso o comportamento apresentado na charge demonstra a ausência de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apatia ambiental."
+   ],
+   [
+    "B",
+    "educação institucional."
+   ],
+   [
+    "C",
+    "códigos constitucionais."
+   ],
+   [
+    "D",
+    "consciência ecológica."
+   ],
+   [
+    "E",
+    "monopólios urbanos."
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2022/P9685/img/ssa2_P9685_Q044_a.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9696-Q024": {
+  "motivo": "página 17 conferida: figura de referência (lente convexa com seta entre 2f e f) e as 5 alternativas (figuras a-e) recortadas da página; enunciado lido no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um experimento de óptica, um pequeno objeto em forma de seta é posicionado na frente de uma lente convexa, conforme mostrado na figura a seguir. Assinale a alternativa que mostra **CORRETAMENTE** a imagem do objeto produzida pela lente.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9696/img/ssa2_P9696_Q024_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9696/img/ssa2_P9696_Q024_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9696/img/ssa2_P9696_Q024_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9696/img/ssa2_P9696_Q024_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9696/img/ssa2_P9696_Q024_e.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9696/img/ssa2_P9696_Q024_f.png"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P9677-Q003": {
+  "motivo": "página 4 conferida: o extrator pegou o item 3) da Q02 como se fosse Q03 (esse item já está dentro da Q02). A Q03 real é 'No trecho: “E, de fato, aquele episódio...”' com alternativas a)-e) confirmação/atenuação/contraste/dúvida/ironia; Texto 1 copiado da página 3. Gabarito A (confirmação) coerente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**13 DE MAIO**  \nFoi quando eu era seminarista no interior de São Paulo. Era 13 de maio de 1966 e os meus colegas de seminário, quase todos descendentes de italianos ou alemães, resolveram homenagear o dia da abolição dos escravos com um almoço. Nós, os poucos negros ou pardos da turma, fomos “convidados” a sentar na mesa central do refeitório, decorada com as palavras ‘Navio Negreiro’. Quando vi aquilo me recusei e me sentei numa mesa lateral, com todos os outros colegas. Pois os organizadores daquilo me pegaram à força, me arrastaram e me fizeram sentar na marra junto aos outros negros, no que considerei uma ofensa gravíssima. Arrumei as malas para ir embora, mas fui convencido a ficar pelo padre do local. Ele me recomendou que deixasse o ódio passar e que tomasse aquele episódio como bandeira de luta para um mundo melhor. E, de fato, aquele episódio alterou radicalmente a direção da minha vida. Foi a partir de então que tirei a foto do meu pai, que era negro, do fundo da minha mala, e coloquei-a ao lado da fotografia da minha mãe, branca, com os meus objetos pessoais.\n\nFrei David Raimundo dos Santos, 63 anos, frade, fundador da ONG Educafro. Disponível em: www.educafro.org.br Acesso em: 15 set. 2020. Adaptado.\n\nNo trecho: “E, <u>de fato</u>, aquele episódio alterou radicalmente a direção da minha vida.” (**Texto 1**), o termo destacado acrescenta ao trecho em questão um/uma:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "confirmação."
+   ],
+   [
+    "B",
+    "atenuação."
+   ],
+   [
+    "C",
+    "contraste."
+   ],
+   [
+    "D",
+    "dúvida."
+   ],
+   [
+    "E",
+    "ironia."
+   ]
+  ],
+  "apos_alternativas": ""
  },
  "P9682-Q025": {
   "motivo": "alternativas lidas no recorte (a-e)",
@@ -5414,21 +5761,45 @@
   ]
  },
  "P9682-Q032": {
-  "motivo": "recorte da prova mostra o texto sem numeração de parágrafos; removidos os números 7, 8, 9 extraídos; restante fiel",
+  "motivo": "página 19 conferida: a extração trouxe texto de outra prova (Texto 1 do padre Júlio) e o texto de Inglês misturados; a Q32 real é Física (máquina de Carnot em dois estágios) com figura do esquema (recortada) e alternativas a)-e) lidas no recorte",
   "statement_sub": [
    [
-    "\\*\\*7\\*\\* ",
-    ""
-   ],
-   [
-    "\\*\\*8\\*\\* ",
-    ""
-   ],
-   [
-    "\\*\\*9\\*\\* ",
-    ""
+    "(?s)\\A.*\\Z",
+    "Um projetista de motores deseja separar em dois estágios, 1 e 2, a realização de trabalho de uma máquina térmica de Carnot com o objetivo de tentar aumentar a sua eficiência total. O esquema idealizado é mostrado na figura a seguir:\n\n{{imgx:1}}\n\nConsidere que as eficiências de Carnot associadas aos Trabalhos 1 e 2 são iguais a η<sub>1</sub> e η<sub>2</sub>, respectivamente. Então, é **CORRETO** afirmar que o(a)"
    ]
-  ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Trabalho 2 vale 1400 kJ."
+   ],
+   [
+    "B",
+    "eficiência do Estágio 1, η<sub>1</sub>, é igual a 0.25."
+   ],
+   [
+    "C",
+    "calor rejeitado no Estágio 1 é igual a 1500 kJ."
+   ],
+   [
+    "D",
+    "eficiência de Carnot associada ao trabalho da máquina é igual a 5/8."
+   ],
+   [
+    "E",
+    "eficiência total da máquina é igual a η<sub>1</sub> + η<sub>2</sub> = 0.75."
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2022/P9682/img/ssa2_P9682_Q032_a.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "apos_alternativas": ""
  },
  "P9687-Q018": {
   "motivo": "alternativas transcritas do recorte em LaTeX; imagens das alternativas descartadas",
@@ -5655,5 +6026,1508 @@
     "Reunião da Organização para Cooperação e Desenvolvimento Econômico."
    ]
   ]
+ },
+ "P9679-Q025": {
+  "motivo": "página 17 conferida: tela 'A Natureza Morta' recortada só com a pintura; legenda no texto; enunciado e alternativas a)-e) lidos no recorte (a alternativa a) estava faltando no texto extraído)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nA Natureza Morta – Agostinho da Motta (1824-1878)\n\nQuais as principais características do Brasil imperial retratadas na obra?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Exaltação da riqueza e símbolos nacionais"
+   ],
+   [
+    "B",
+    "Exposição do naturalismo e expressionismo"
+   ],
+   [
+    "C",
+    "Divulgação do nacionalismo e protecionismo"
+   ],
+   [
+    "D",
+    "Promoção dos ciclos econômicos e extrativismo"
+   ],
+   [
+    "E",
+    "Difusão do imaginário republicano e abolicionista"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2021/P9679/img/ssa2_P9679_Q025_a.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9698-Q014": {
+  "motivo": "página 17 conferida: figura (malha quadriculada com vetores u e v, rosa dos ventos, escala 1 m) recortada só da Q14; enunciado completo e alternativas a)-e) lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um *drone*, partindo de um ponto A, deslocou-se na direção nordeste e, em seguida, na direção sudeste. Esses dois deslocamentos estão representados pelos vetores \\(\\vec{u}\\) e \\(\\vec{v}\\), respectivamente, conforme representado na malha quadriculada ao lado.\n\n{{imgx:1}}\n\nQual é o módulo de \\(\\vec{u}+\\vec{v}\\), em metros?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "8"
+   ],
+   [
+    "B",
+    "\\(8\\sqrt{2}\\)"
+   ],
+   [
+    "C",
+    "10"
+   ],
+   [
+    "D",
+    "\\(10\\sqrt{2}\\)"
+   ],
+   [
+    "E",
+    "12"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9698/img/ssa2_P9698_Q014_a.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9706-Q009": {
+  "motivo": "páginas 10-11 conferidas: a Q09 real é 'Como um texto mais monitorado...' (Texto 4 como base) com quadro analítico § / EXCERTO / ANÁLISE cujas linhas a)-e) viram as alternativas; sobras da questão seguinte (Texto 5, infográfico) removidas; texto do Texto 4 conferido nas páginas 10-11. Gabarito A coerente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos anteriores revelam avanços ou retrocessos em relação à figura da mulher em nossa sociedade. Continuando essa temática, vamos ler o **Texto 4**, a seguir, um excerto de **artigo científico** que resgata o papel social da mulher na história.\n\n**Texto 4**\n\nO papel social da mulher, ao longo da história, vem se modificando de acordo com os interesses dominantes de cada época. A Igreja Católica, em tempos medievais, teve papel decisivo na execução de centenas de mulheres acusadas de bruxaria, reafirmando no contexto da época a figura da “Eva sedutora” a serviço do demônio (FEDERICI, 2017).\n\nA partir do período renascentista, a religião deixa de ser o centro da vida em sociedade. Os artistas se preocupam em apresentar o homem como centro do universo (antropocentrismo) e a relação que ele estabelece com a natureza. Valorizam a harmonia e o equilíbrio, elementos considerados importantes durante a antiguidade clássica. Relevante exemplo, nesse cenário, é a imagem da virgem Maria, retratada no século XIV por Michelangelo, em *La Pietá*.\n\nA situação da mulher, no Renascimento, apesar de uma melhora no sentido da consideração social, não mudou de forma expressiva. Devia, como antes, trabalhar em casa ou nos campos e cuidar de sua família. Devia ser recatada e modesta, portadora de uma fé inabalável, seguindo os ditames da religião cristã. Só recentemente, no ano de 2016, o Papa Francisco canonizou Maria de Magdala (Madalena), tornando-a “apostola Apostolorum\", a apóstola dos apóstolos, em uma ruptura com a percepção anterior. Magdalena é conhecida nas escrituras bíblicas como prostituta e a primeira testemunha da ressurreição de Jesus Cristo.\n\nO estereótipo de “mãe cuidadora e zelosa pelo lar” só se modifica depois do período que abrange as duas grandes guerras mundiais. A dirigente comunista da guerra civil espanhola, Dolores Ibárruri, em discurso datado de 19/07/1936, assim convocava as mulheres para a luta armada: “Mulheres, heroicas mulheres do povo! [...] lutem ao lado dos homens para defender a vida e a liberdade de seus filhos, que o fascismo ameaça!”.\n\nEssas breves considerações históricas evidenciam que, de acordo com os interesses da religião e do Estado, a figura feminina se amolda às regras do “poder masculino”, que confere “à bruxa ou à santa” o lugar que lhe convém de dominação e violência, apropriando-se do poder de decisão sobre seus corpos. Essas mudanças históricas, que tiveram o seu auge no século XIX, com a criação da figura da dona de casa em tempo integral, redefiniram a posição das mulheres na sociedade e com relação aos homens.\n\nDisponível em: https://cadernosuninter.com/index.php/humanidades/article/view/2638 Acesso em: 10 jul. 2023. Adaptado.\n\nComo um texto mais monitorado, o **Texto 4** cumpre certos requisitos no que diz respeito à norma de referência da língua portuguesa e a sua própria configuração sintática. A seguir, alguns desses aspectos são organizados num quadro analítico. Assim, assinale a alternativa que registra a análise **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "**§** 1º — **Excerto:** “[...] reafirmando no contexto da época a figura da ‘Eva sedutora’ [...]” — **Análise:** Há uma expressão adverbial que deveria vir entre vírgulas, por ser de maior extensão."
+   ],
+   [
+    "B",
+    "**§** 2º — **Excerto:** “Valorizam a harmonia e o equilíbrio [...]” — **Análise:** O plural do verbo é justificado pela concordância com o sujeito composto, que vem posposto a ele."
+   ],
+   [
+    "C",
+    "**§** 2º — **Excerto:** “Relevante exemplo, nesse cenário, é a imagem da virgem Maria [...]” — **Análise:** Observa-se um exemplo de oração em ordem direta da língua portuguesa"
+   ],
+   [
+    "D",
+    "**§** 3º — **Excerto:** “[...] como prostituta e a primeira testemunha [...]” — **Análise:** Deveria haver uma vírgula antes do ‘e’, já que há mudança de sujeito das orações coordenadas."
+   ],
+   [
+    "E",
+    "**§** 5º — **Excerto:** “[...] confere ‘à bruxa ou à santa’ o lugar que lhe convém [...]” — **Análise:** O pronome ‘lhe’ deveria assumir a forma plural (lhes), já que substitui dois antecedentes."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9690-Q011": {
+  "motivo": "Figura inteira recortada da página 9 com rótulos (I)-(IV) e CH3; enunciado conferido; imagens antigas quebradas removidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura apresenta a estrutura química de alguns metabólitos presentes no plasma humano. Sabe-se que dois desses metabólitos são importantes biomarcadores da atividade renal. O primeiro deles tem um eixo de simetria, enquanto o outro se apresenta, também, na forma de enol estabilizado por ressonância.\n\n{{imgx:1}}\n\nAssinale a alternativa que apresenta esses dois metabólitos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2022/P9690/img/ssa2_P9690_Q011_a.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9690-Q016": {
+  "motivo": "Esquema completo das duas etapas recortado da página 11 (inclui HCOOH e condições 200°C/10 atm); enunciado conferido.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Ácido metanoico é comumente conhecido como ácido fórmico, por ser responsável pelo ardor e pela coceira sentida na região picada por formigas. Ele também é muito importante para a indústria, principalmente para a fixação de cores em tecidos e curtumes, possuindo uma especificidade que o torna quimicamente importante: é o único ácido carboxílico que reage com alquenos para formar ésteres formiato. Atualmente, a sua produção ainda segue a técnica de Berthelot, em duas etapas. A primeira começa a partir da reação entre o monóxido de carbono e o hidróxido de sódio, em alta temperatura e pressão elevada, formando um produto orgânico que, na segunda etapa, reage com o ácido sulfúrico, conforme representação a seguir:\n\n{{imgx:1}}\n\nSobre esse processo, assinale a alternativa **CORRETA**."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2022/P9690/img/ssa2_P9690_Q016_a.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9692-Q006": {
+  "motivo": "Página 7 conferida: enunciado limpo (restos da Q05 e textos-base intercalados removidos; Textos 7-10 ficam como texto-base); alternativa A completada lendo a página: '...sentimentos exagerados do eu lírico, conforme os versos:'.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na literatura, os textos barrocos exploram a plurissignificação da linguagem literária e as figuras de linguagem na construção de efeitos de sentido. Na contemporaneidade, diversas expressões artísticas revelam influências da estética Barroca. Na leitura dos **Textos 7, 8, 9 e 10**, considere as características da produção artístico-literária do Barroco e assinale a alternativa **CORRETA**."
+   ]
+  ],
+  "alternativas": {
+   "A": "Ao citar a canção \"Exagerado\", o **Texto 7** estabelece uma relação intertextual explícita com essa canção de Cazuza. A metonímia, figura muito recorrente na produção literária do Barroco, é apresentada no **Texto 8** para revelar os sentimentos exagerados do eu lírico, conforme os versos: *“Te trago mil rosas roubadas/ Eu nunca mais vou respirar/ Se você não me notar/ Eu posso até morrer de fome/ Se você não me amar”.*"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "apos_alternativas": ""
+ },
+ "P9694-Q041": {
+  "motivo": "Cinco estruturas (a-e) recortadas individualmente da página 24; alternativa d é a cisteína (HS-CH2-), coerente com ligações dissulfeto.",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9694/img/ssa2_P9694_Q041_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9694/img/ssa2_P9694_Q041_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9694/img/ssa2_P9694_Q041_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9694/img/ssa2_P9694_Q041_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9694/img/ssa2_P9694_Q041_e.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9700-Q011": {
+  "motivo": "Cinco estruturas (a-e) recortadas individualmente da página 10; enunciado conferido (banner QUÍMICA removido).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma classe de fármacos importantes, que ajuda o planejamento familiar, é a que contém os anticoncepcionais. Um anticoncepcional que é frequentemente utilizado para esse fim tem, em sua estrutura, cinco carbonos quirais e três insaturações. A seguir, são apresentadas estruturas químicas de alguns fármacos prescritos comumente pelos médicos.\n\nAssinale a alternativa que apresenta a estrutura do anticoncepcional mencionado."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q011_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q011_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q011_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q011_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q011_e.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9700-Q013": {
+  "motivo": "Cinco estruturas (a-e) recortadas individualmente da página 10; enunciado conferido, rótulos soltos removidos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma investigação que visava determinar a fórmula estrutural de um certo composto indicou a fórmula molecular C<sub>4</sub>H<sub>8</sub>O, com cadeia carbônica linear. A partir dessa informação, o químico separou uma porção do analito e adicionou a amostra a uma solução de nitrato de prata amoniacal contida em um tubo de ensaio. Após a adição, observou a formação de uma camada de prata nas paredes do tubo de ensaio.\n\nConsiderando as informações apresentadas, assinale a alternativa que apresenta a fórmula estrutural do composto analisado."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q013_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q013_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q013_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q013_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9700/img/ssa2_P9700_Q013_e.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P4013-Q010": {
+  "motivo": "Recorte e página conferidos: sequência de 4 figuras (Fig.1 quadrado ABCD vazio, Fig.2, 3 e 4) recortada da página como uma só imagem; alternativas a-e (6,0; 5,5; 5,0; 4,5; 4,0 cm²) lidas na página.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na construção da sequência formada pelas figuras 1, 2, 3 e 4, que será utilizada como logomarca de um evento de matemática numa Universidade, um quadrado é dividido em quatro partes iguais e pintam-se duas dessas partes. Isso é feito sucessivamente até chegar à figura 4.\n\n{{imgx:1}}\n\nSe a medida da área do quadrado ABCD é de 16 cm<sup>2</sup>, quanto vale a soma das medidas das áreas dos quatro quadrados de cor branca da figura 4?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P4013/img/ssa2_P4013_Q010_a.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "6,0 cm<sup>2</sup>"
+   ],
+   [
+    "B",
+    "5,5 cm<sup>2</sup>"
+   ],
+   [
+    "C",
+    "5,0 cm<sup>2</sup>"
+   ],
+   [
+    "D",
+    "4,5 cm<sup>2</sup>"
+   ],
+   [
+    "E",
+    "4,0 cm<sup>2</sup>"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4082-Q018": {
+  "motivo": "Página 15 conferida: tabela de idades (1=16 anos: 5 quadradinhos, 2=17 anos: 3, 3=18 anos: 7, 4=19 anos: 1) recortada como imagem; as 5 alternativas são gráficos de pizza, recortados um a um (a-e) com a legenda embutida. AVISO: legendas de a) e e) são iguais e o desenho das duas parece quase igual; o gabarito desta questão está ausente (null) e precisa ser conferido no oficial.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pesquisa foi realizada numa turma de Ensino Médio, com a intenção de saber quais seriam as frequências das idades dos alunos de 16 a 19 anos em determinada escola. Os dados obtidos foram tabulados e organizados, conforme apresentados a seguir:\n\n{{imgx:1}}\n\nSabendo que os números **1, 2, 3, 4**, ao lado de cada legenda, representam, em graus, uma idade, identifique qual dos gráficos a seguir melhor representa as frequências dos alunos com relação a suas respectivas idades."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_t.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4087-Q017": {
+  "motivo": "Página 14 conferida: enunciado completo e 5 gráficos (a-e) recortados um a um, sem o texto do enunciado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Qual dos gráficos a seguir representa duas grandezas inversamente proporcionais cuja equação que as relaciona é \\(y=\\frac{5}{x}\\), com \\(x > 0\\)?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4091-Q016": {
+  "motivo": "Página 15 conferida: figura original 4x4 e as 5 alternativas recortadas uma a uma. Verifiquei a transformação (rotação 90° horária + reflexão horizontal): resulta na figura da alternativa d, coerente com o gabarito D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura representada abaixo vai sofrer duas transformações isométricas, uma simetria de rotação de 90<sup>0</sup> no sentido horário, seguida de uma simetria de reflexão segundo um eixo horizontal.\n\n{{imgx:1}}\n\nApós essas transformações, a figura obtida está indicada na alternativa"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_o.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4091-Q032": {
+  "motivo": "Páginas 19-20 conferidas: a Q32 real é de Física (colisão dos blocos A e B, gráficos E×t e Q×t); o enunciado extraído era do texto de inglês (outra questão). Enunciado refeito, figura dos blocos e os 5 gráficos recortados. Coerente com gabarito A (colisão perfeitamente inelástica: E cai em tc).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um bloco A de massa m<sub>A</sub> = 1,0 kg parte com velocidade constante e horizontal de módulo v = 2,0 m/s em t = 0. No instante de tempo t = t<sub>c</sub> = 4,0 s, o bloco A colide com um bloco B, de massa m<sub>B</sub> = 4,0 kg que está inicialmente em repouso, conforme figura ao lado. Após a colisão, os blocos seguem unidos no sentido positivo do eixo x. Não há atrito entre a superfície horizontal e os blocos.\n\nSendo E a energia cinética do sistema e Q a quantidade de movimento do sistema, assinale a alternativa que apresenta o gráfico **CORRETO** associado ao processo de colisão entre os blocos.\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_f.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4150-Q027": {
+  "motivo": "Página 17 conferida: as 5 pinturas recortadas uma a uma, cada uma com a legenda 'Fonte' do PDF (a Delacroix, b Velázquez, c Caravaggio, d Klimt, e Duchamp). Gabarito A (Delacroix, Romantismo) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos primeiros movimentos artísticos, que surge em reação ao Neoclassicismo do século XVIII, é o Romantismo, historicamente situado entre 1820 e 1850. Os artistas românticos procuraram se libertar das convenções acadêmicas em favor da livre expressão da personalidade do artista.\n\n{{fonte:1}}\n\nAssinale a obra que corresponde ao movimento artístico descrito no texto."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}\n\nFonte: Delacroix: *A Liberdade guiando o povo*."
+   ],
+   [
+    "B",
+    "{{imgx:2}}\n\nFonte: Diego Velázquez, *As Meninas*."
+   ],
+   [
+    "C",
+    "{{imgx:3}}\n\nFonte: Caravaggio, Medusa."
+   ],
+   [
+    "D",
+    "{{imgx:4}}\n\nFonte: Gustav Klimt, *A Dama Dourada*."
+   ],
+   [
+    "E",
+    "{{imgx:5}}\n\nFonte: Marcel Duchamp, *Jovem Triste num comboio*."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4151-Q002": {
+  "motivo": "Fragmento de lista: o item 2. era da Q01. A Q02 real está na página 4 (situação inicial/fato novo da crônica); texto e alternativas copiados da página. Gabarito E coerente (o passarinho ter levado embora a medalha do Conde).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As narrativas costumam partir de uma situação habitual de normalidade que é interrompida por um fato novo, que dá sequência à história. No Texto 1, a situação inicial é o passeio do Conde Matarazzo no parque. Já o fato novo, que rompe com essa normalidade e dá sequência à história, é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a presença de um passarinho no parque."
+   ],
+   [
+    "B",
+    "a publicação da história pelo Diário de São Paulo."
+   ],
+   [
+    "C",
+    "a opção do narrador pelo passarinho, ao invés do Conde."
+   ],
+   [
+    "D",
+    "o estranho fato de o narrador desejar ser um urubu."
+   ],
+   [
+    "E",
+    "o passarinho ter levado embora a medalha do Conde."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4151-Q003": {
+  "motivo": "Fragmento de lista: o item 3. era da Q01. A Q03 real está na página 4 (perspectiva do narrador/posição ideológica); texto e alternativas (trechos entre aspas com indicação do parágrafo) copiados da página. Gabarito B coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A perspectiva como o narrador conta a história marca fortemente sua posição ideológica. Assinale o trecho em que essa posição está especialmente saliente."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“E esses dois personagens – o Conde e o passarinho – foram os únicos da singular história narrada pelo Diário de São Paulo.” (2º parágrafo)"
+   ],
+   [
+    "B",
+    "“O Conde gorjeia com apitos de usinas, barulheiras enormes, de fábricas espalhadas pelo Brasil, vozes dos operários, dos teares, das máquinas de aço e de carne que trabalham para o Conde.” (3º parágrafo)"
+   ],
+   [
+    "C",
+    "“[O passarinho] Tem um ninho, sabe cantar, sabe voar, é apenas um passarinho e isso é gentil, ser um passarinho. Eu quisera ser um passarinho. Não, um passarinho, não. Uma ave maior, mais triste. Eu quisera ser um urubu.” (3º parágrafo)"
+   ],
+   [
+    "D",
+    "“Mas voltemos ao Conde e ao passarinho. Ora, o Conde estava passeando e veio o passarinho. O Conde desejou ser que nem o seu patrício, o outro Francisco, o Francisco da Umbria, para conversar com o passarinho.” (5º parágrafo)"
+   ],
+   [
+    "E",
+    "“O passarinho desviou e se dirigiu firme para o peito do Conde. Ia bicar seu coração? Não, ele não era um bicho grande de bico forte, não era, por exemplo, um urubu, era apenas um passarinho.” (5º parágrafo)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4152-Q004": {
+  "motivo": "Fragmento de lista (item 4 das sete pistas da Q003). A Q004 real está na página 5 (caso clínico de DST: gonorreia); texto e alternativas copiados da página, nomes científicos em itálico. Gabarito B coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise o caso abaixo:\n\nO paciente queixou-se de ardência ao urinar, coceira, secreção uretral de cor amarelada, com odor desagradável e hemorragia. O urologista solicitou alguns exames para concluir o diagnóstico. No retorno da consulta, analisou os exames e identificou uma doença sexualmente transmissível, dando-lhe as orientações de rotina e prescrevendo como tratamento um antibiótico específico para o caso.\n\nRelacionando os sintomas apresentados pelo paciente com o resultado de seus exames e o tratamento, é **CORRETO** afirmar que a doença adquirida e o agente etiológico identificado correspondem à alternativa"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Os sintomas do paciente estão relacionados com a sífilis, causada pela bactéria *Treponema pallidum.*"
+   ],
+   [
+    "B",
+    "O paciente infectado com a bactéria *Neisseria gonorrheae* apresentava os sintomas de gonorreia."
+   ],
+   [
+    "C",
+    "O protozoário *Chlamydia trachomatis* causou a doença, pois foram vistos sintomas de um linfogranuloma venéreo característico da candidíase."
+   ],
+   [
+    "D",
+    "Os exames apontaram para uma infecção pelo vírus *Haemophilus ducreyi,* uma vez que os sintomas são característicos do cancro mole."
+   ],
+   [
+    "E",
+    "O paciente apresentava o fungo da herpes genital cujo agente etiológico é o *Trychomonas vaginalis,* responsável pelos sintomas descritos, semelhantes aos da candidíase."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4152-Q005": {
+  "motivo": "Fragmento de lista (item 5 das sete pistas da Q003). A Q005 real está nas páginas 5-6 (poema de Manoel de Barros e animais); poema com quebras de verso, atribuição e 5 alternativas copiados. Gabarito E coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia os trechos do poema a seguir:\n\n...Dou mais respeito  \nàs que vivem de barriga no chão  \ntipo água pedra sapo....\n\nPrezo a velocidade  \ndas tartarugas mais que a dos mísseis.  \nTenho em mim esse atraso de nascença.  \nEu fui aparelhado  \npara gostar de passarinhos.  \nTenho abundância de ser feliz por isso.  \nMeu quintal é maior do que o mundo.  \nSou um apanhador de desperdícios:  \nAmo os restos  \ncomo as boas moscas.\n\nManoel de Barros\n\n*Memórias inventadas – As Infâncias de Manoel de Barros, São Paulo: Planeta do Brasil, 2010. p. 47.*\n\nConsiderando as características que o poeta valoriza nos bichos e o que você recorda desses animais mencionados nos trechos do poema, analise as proposições a seguir e assinale a **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Os sapos vivem em contato com a água, com as pedras e com o solo úmido. Seus membros posteriores são mais longos que os anteriores e estão adaptados para saltar e, também, para abraçar a fêmea durante o acasalamento."
+   ],
+   [
+    "B",
+    "A velocidade de locomoção da tartaruga é maior na água que na terra, porque, nas espécies aquáticas, os membros são adaptados para o nado, tendo um formato hidrodinâmico, diferente do que ocorre nas espécies terrestres, embora a forma do plastrão e da carapaça não varie entre as espécies aquáticas e terrestres."
+   ],
+   [
+    "C",
+    "Os passarinhos se locomovem mais rapidamente no ar que na terra, graças à adaptação de suas asas à forma aerodinâmica. Além disso, os grandes músculos peitorais que se inserem nas costelas são especializados na elevação das asas, e os pequenos peitorais, no seu abaixamento."
+   ],
+   [
+    "D",
+    "A locomoção das moscas é semelhante à dos passarinhos. Elas também têm um par de asas aerodinâmico, mas diferem dos passarinhos em relação ao tipo de fibra muscular que compõe as asas, as quais se inserem nos músculos do tórax, auxiliando nos movimentos de elevação e abaixamento das asas."
+   ],
+   [
+    "E",
+    "As moscas comem restos de alimentos com o seu aparelho bucal sugador labial. Os sapos, predadores das moscas, usam a língua viscosa para capturá-las. Os passarinhos, por causa da variedade de bicos, apresentam maior diversidade de hábitos alimentares entre os animais citados no poema."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4152-Q006": {
+  "motivo": "Fragmento de lista (item 6 das sete pistas da Q003). A Q006 real está nas páginas 6-7 (exoesqueleto, Projeto Andar de Novo); texto, 2 fotos recortadas com legendas e 5 alternativas copiados. Gabarito D coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir:\n\nA abertura da Copa do Mundo de 2014, no Estádio Itaquerão (SP), foi palco de um chute histórico: um cidadão brasileiro paraplégico, por meio de um exoesqueleto controlado diretamente pela mente, desferiu o chute inicial da Copa. Em 2016, o Projeto Andar de Novo, coordenado pelo neurocientista brasileiro Miguel Nicolelis, publicou, na revista *Scientific Reports*, a descoberta de que o grupo de pacientes que continuou a treinar com sistemas controlados pela atividade cerebral, incluindo o exoesqueleto (ver figuras), foi capaz de readquirir a habilidade de mover voluntariamente alguns músculos das pernas e experimentar sensações de tato, dor, propriocepção e vibração emanadas dos membros paralisados. A divulgação desse estudo clínico repercutiu em todo o mundo, de maneira extremamente positiva, instaurando um novo conceito da palavra reabilitação.\n\n{{imgx:1}}\n\n**Figura 1** – Exoesqueleto (divulgação: Associação Alberto Santos Dumont para Apoio à Pesquisa).\n\n{{imgx:2}}\n\n**Figura 2** – Após o chute (divulgação: Associação Alberto Santos Dumont para Apoio à Pesquisa)\n\n(Adaptado. Fonte: finep.gov.br/a-finep-externo/aqui-tem-finep/projeto-andar-de-novo)\n\nDe acordo com o texto, é **CORRETO** afirmar que"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4152/img/ssa2_P4152_Q006_f1.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4152/img/ssa2_P4152_Q006_f2.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "o movimento foi recuperado, porque a estimulação possibilitou o surgimento de novas sinapses e a síntese de acetilcolina, que é necessária para a ativação dos interneurônios e dos neurônios motores da raiz dorsal da medula até a placa motora, a fim de ocorrer a contração da musculatura esquelética dos membros."
+   ],
+   [
+    "B",
+    "com a ajuda do exoesqueleto, foi possível ao paciente com lesão medular a reativação da conexão de eferências do córtex cerebral para a medula, estimulando os neurônios motores dos nervos mistos que controlam o movimento voluntário dos membros inferiores."
+   ],
+   [
+    "C",
+    "as sensações de tato e dor das terminações nervosas livres foram percebidas, porque neurônios eferentes levaram a informação dos receptores periféricos para a região sensorial do córtex cerebral, via nervos sensitivos presentes na medula espinhal."
+   ],
+   [
+    "D",
+    "graças à recuperação da função de mecanorreceptores presentes nos músculos, tendões e articulações, foi possível os pacientes adquirirem as sensações de propriocepção, que os ajudaram a coordenar os movimentos e a manter a postura corporal."
+   ],
+   [
+    "E",
+    "o exoesqueleto estimulou o cérebro e a musculatura dos membros na fase inicial dos testes, utilizando a atividade elétrica. Com o passar do tempo, os pacientes começaram a realizar movimentos sem a ajuda do exoesqueleto, demonstrando que o movimento passou a ser voluntário com a retirada do equipamento."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4155-Q002": {
+  "motivo": "Fragmento de lista (item 2 da Q01). A Q02 real está na página 4 (vozes e intertextualidade, afirmativas 1-4); texto e alternativas copiados da página. Gabarito E (1, 2, 3 e 4) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quanto às diferentes vozes presentes no **Texto 1** e à relação deste com outros textos (intertextualidade), analise as afirmativas a seguir.\n\n1) Fatos como os citados em: “O espaço não tem janela, água tratada e conta apenas com duas camas” foram, muito provavelmente, colhidos de textos jornalísticos autênticos que serviram de base ao texto de Freixo, o qual também circula na esfera jornalística.\n\n2) A citação da obra de Caio Prado Jr., *Formação do Brasil contemporâneo*, vem reforçar o discurso do autor, ajudando-o a relacionar o Brasil dos tempos coloniais ao Brasil contemporâneo.\n\n3) Freixo escreveu o trecho: [Como escreveu Caio Prado, aquele passado colonial ainda está presente naqueles quartinhos apertados] (5º parágrafo) sem aspas; isso revela que ele concorda com Caio Prado e pretendeu incorporar a voz desse autor à sua própria voz.\n\n4) Os exemplos mencionados no último período do texto (quartinhos apertados; resistência a direitos trabalhistas das empregadas domésticas, criminalização do funk etc.) ecoam vozes de diferentes enunciadores que relataram fatos amplamente conhecidos pelos leitores.\n\nEstão **CORRETAS**:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1 e 3, apenas."
+   ],
+   [
+    "B",
+    "1, 3 e 4, apenas."
+   ],
+   [
+    "C",
+    "2 e 3, apenas."
+   ],
+   [
+    "D",
+    "2 e 4, apenas."
+   ],
+   [
+    "E",
+    "1, 2, 3 e 4."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4155-Q003": {
+  "motivo": "Fragmento de lista (item 3 da Q01). A Q03 real está na página 4 (efeito de sentido de 'uniforme'; palavra 'distintivo' sublinhada no PDF); texto e alternativas copiados. Gabarito C (discriminação e exclusão) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No trecho: “(aquele passado colonial ainda está presente) na proibição de uma babá entrar num clube da Zona Sul sem seu <u>distintivo</u> uniforme”, a palavra destacada imprime a “uniforme” um efeito de sentido associado a:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "nobreza e discrição."
+   ],
+   [
+    "B",
+    "distinção e elegância."
+   ],
+   [
+    "C",
+    "discriminação e exclusão."
+   ],
+   [
+    "D",
+    "sobriedade e simplicidade."
+   ],
+   [
+    "E",
+    "individualidade e informalidade."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4205-Q013": {
+  "motivo": "recorte conferido: 5 figuras poligonais a)-e) recortadas da página 15 (as extraídas estavam faltando/embaralhadas); enunciado fiel",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4205-Q020": {
+  "motivo": "quadro conferido no recorte e transcrito como tabela; enunciado fiel",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Competidor/Desempenho | Prova 1 | Prova 2 | Prova 3 | Mediana | Desvio-Padrão |\n|---|---|---|---|---|---|\n| João | 3,0 | 6,0 | 6,0 | 6,0 | 1,91 |\n| Miguel | 3,0 | 9,0 | 3,0 | 3,0 | 3,83 |\n| Paulo | 7,0 | 4,0 | 4,0 | 4,0 | 1,41 |\n| Artur | 5,0 | 4,0 | 6,0 | 5,0 | 0,82 |\n| Caio | 5,0 | 7,0 | 3,0 | 5,0 | 1,63 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4205-Q021": {
+  "motivo": "recorte conferido: caixa 'Considere π = 3'",
+  "statement_sub": [
+   [
+    "\\(cid:2024\\) = 3",
+    "\\(\\pi = 3\\)"
+   ]
+  ]
+ },
+ "P4205-Q025": {
+  "motivo": "recorte conferido; alternativas A–E reconstruídas (extrator juntou em 2); hífen de intervalo '10–15%' unido",
+  "alternativas_lista": [
+   [
+    "A",
+    "I, II, and III."
+   ],
+   [
+    "B",
+    "III and IV."
+   ],
+   [
+    "C",
+    "I and IV."
+   ],
+   [
+    "D",
+    "III, IV, and V."
+   ],
+   [
+    "E",
+    "II and V."
+   ]
+  ],
+  "statement_sub": [
+   [
+    "10– 15%",
+    "10–15%"
+   ]
+  ]
+ },
+ "P4205-Q027": {
+  "motivo": "recorte conferido; alternativas A–E reconstruídas; 10–15% unido",
+  "alternativas_lista": [
+   [
+    "A",
+    "Amplo"
+   ],
+   [
+    "B",
+    "Verdadeiro"
+   ],
+   [
+    "C",
+    "Justo"
+   ],
+   [
+    "D",
+    "Correto"
+   ],
+   [
+    "E",
+    "Imprescindível"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "10– 15%",
+    "10–15%"
+   ]
+  ]
+ },
+ "P4205-Q028": {
+  "motivo": "recorte conferido; alternativas A–E reconstruídas; 10–15% unido",
+  "alternativas_lista": [
+   [
+    "A",
+    "students."
+   ],
+   [
+    "B",
+    "vestibular."
+   ],
+   [
+    "C",
+    "examination."
+   ],
+   [
+    "D",
+    "entrance system."
+   ],
+   [
+    "E",
+    "Brazilian universities."
+   ]
+  ],
+  "statement_sub": [
+   [
+    "10– 15%",
+    "10–15%"
+   ]
+  ]
+ },
+ "P4205-Q029": {
+  "motivo": "enunciado estava ligado ao Texto 2 (Bat Man/robôs) por engano; esta questão pertence ao Texto 1 (Vestibular, questões 25 a 29) — texto-base reinserido com sua imagem; alternativas A–E reconstruídas; remove imagem do Texto 2",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1 (questões de 25 a 29)**\n\n{{imgx:1}}\n\nThe **Vestibular** (from Portuguese: *vestíbulo*, \"entrance hall\") is a competitive examination and is the primary and widespread entrance system used by Brazilian universities to select their students.\n\nThe Vestibular usually takes place from November to January, right before the start of school year in February or March, although certain universities hold it every semester. The exams often span several days, usually three, with different disciplines being tested each day.\n\nOrigin  \nThe Vestibular was implanted primarily as a way to prevent nepotism or some other form of unfair or beneficial selection of candidates. It was considered by law the only authorized selection method until 1996, when the new Education Law was passed.\n\nCriticism  \nWhile the Vestibular is generally considered to be a fair and unbiased system to select students, there are controversies.\n\nThere is some criticism to the alleged standardization of the high school curriculum for the whole country to match the Vestibular agenda. As most types of academic evaluation, the vestibular suffers from the same limitations as a regular test; that is, factors such as stress come into play. It also seems to favor candidates that come from a wealthier background, who had access to better and deeper education in private schools, as opposed to the comparatively poor public high school educational system, although many university boards claim that it doesn't matter which background the candidates have, since their Vestibular aims to select the best students based solely on their knowledge.\n\nTo ease this problem, some universities such as the Federal University of Minas Gerais, provide a 10–15% bonus for students who received their middle and high education in public schools. There is also the alternative of taking classes at cram schools called *cursinhos*. Those are revisions of Vestibular subjects, given through periods of 9 months (the regular year-long one), 6 months (the semi-intensive one), and 3 months (known as intensive). These \"cursinhos\" are given usually for the most prestigious schools and can be done after concluding high school or as a complement of the last year of it.\n\n(Disponível em: http://en.wikipedia.org/wiki/Vestibular)\n\nThe word “their” (first paragraph) is"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/T8_img1.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a possessive adjective."
+   ],
+   [
+    "B",
+    "a possessive pronoun."
+   ],
+   [
+    "C",
+    "a preposition."
+   ],
+   [
+    "D",
+    "an object pronoun."
+   ],
+   [
+    "E",
+    "a noun."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4207-Q017": {
+  "motivo": "recorte conferido: enunciado fiel; 5 conjuntos de estruturas a)-e) recortados da página 10",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P4208-Q016": {
+  "motivo": "recorte conferido: enunciado fiel; 5 gráficos a)-e) recortados da página 15",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P4212-Q034": {
+  "motivo": "enunciado extraído vinha misturado com poemas de outras questões e imagem do poema; refeito com o enunciado de Q34 e os 3 textos (globo, tirinha Text 7, tirinha Text 8) recortados da página 22; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia os textos 6, 7 e 8 e complete as lacunas com verbos auxiliares modais**.** Atenção para o contexto e o uso da língua, conforme a gramática.\n\n**Text 6**\n\n{{imgx:1}}\n\nThere are more than five million cubic miles of ice on Earth, and no one really knows how long it would take to melt it all. Probably more than 5,000 years, some scientists say. But if we burn all the coal, oil, and gas, adding some five trillion more tons of carbon to the atmosphere, we’ll very likely create an ice-free planet. It ___________ be a hot planet, with an average temperature of perhaps 80 degrees Fahrenheit instead of the current 58. (…)\n\n(If All the Ice Melted. National Geographic, September, 2013. Adaptado.)\n\n**Text 7**\n\n{{imgx:2}}\n\n(Kleefeldon.comics.com)\n\n**Text 8**\n\n{{imgx:3}}\n\n(comicskingdom.com)\n\nA sequência **CORRETA** que completa as lacunas dos textos 6, 7 e 8 está indicada na alternativa"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4212/img/ssa2_P4212_Q034_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4212/img/ssa2_P4212_Q034_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4212/img/ssa2_P4212_Q034_c.png"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P4213-Q013": {
+  "motivo": "recorte conferido: enunciado fiel; estruturas a)-e) recortadas separadamente da página 10",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4213-Q022": {
+  "motivo": "recorte conferido: enunciado fiel; legenda e 5 circuitos a)-e) recortados da página 14",
+  "statement_sub": [
+   [
+    "do sistema\\?$",
+    "do sistema?\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_leg.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P4217-Q014": {
+  "motivo": "enunciado reconstruído (a legenda de átomos H C N O Cl F é figura) e 5 representações a)-e) recortadas da página 10; fonte da figura posta após as alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma indústria iniciou o desenvolvimento do protótipo de um novo produto. Para isso, necessitava utilizar um polímero que fosse insolúvel em solventes polares e apresentasse aspecto escorregadio e resistência a altas temperaturas (500°C) e ao ataque por ácido corrosivo, a quente.\n\nConsiderando a relação, {{imgx:1}}, qual das representações a seguir corresponde ao polímero almejado?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_leg.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "apos_alternativas": "Fonte: https://commons.wikimedia.org"
+ },
+ "P4222-Q002": {
+  "motivo": "enunciado reconstruído do quadro da p.3 (faltava a frase 'peixe-boi marinho, classificada pelo IBAMA...' e legendas/fontes); foto e gel (completo, com legenda) recortados; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nFilhote de Peixe-boi marinho\n\nFonte: https://www.anda.jor.br/2013/06/projeto-de-preservacao-do-peixe-boi-marinho-salva-especie-da-extincao/\n\nNo Brasil, o pequeno tamanho populacional (500 indivíduos), a baixa taxa reprodutiva, a alta mortalidade dos filhotes e a poluição dos estuários dificultam a sobrevivência da espécie *Trichechus manatus manatus,* peixe-boi marinho, classificada pelo IBAMA como criticamente em perigo de extinção.\n\nUma bióloga observou um filhote dessa espécie desgarrado em uma área protegida, onde são conhecidos cinco adultos, um macho e quatro fêmeas, os quais possuem DNA estocado para estudo. A pesquisadora ficou interessada em saber qual fêmea havia produzido prole. Assim, realizou um teste molecular (Figura ao lado) para poder ajudar na conservação da espécie.\n\nFonte: FRANKHAM, R.; BALLOU, J.D.; BRISCOE D.A. **Fundamentos de Genética da Conservação**. Editora da SBG, 2008. Adaptado.\n\n{{imgx:2}}\n\nGel de eletroforese\n\nFonte: OLIVEIRA, F. B.; SILVEIRA **Revista Genética na Escola**, Vol. 1: 01-04, 2010. ISSN 1980-3540 (Figura adaptada).\n\nSobre a pesquisa, assinale a alternativa **CORRETA.**"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4222/img/ssa2_P4222_Q002_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4222/img/ssa2_P4222_Q002_b.png"
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4226-Q041": {
+  "motivo": "texto-base transcrito completo da caixa (a imagem extraída estava cortada); pintura 'Democracia Ateniense' recortada; alternativas conferidas (c e d começam com 'real', como no PDF)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação à questão democrática, leia o seguinte texto e observe a imagem:\n\nA palavra democracia vem do grego demos (“povo”) e Kratia, de krátos (“governo”, “poder”, “autoridade”). Os atenienses são o primeiro povo a elaborar teoricamente o ideal democrático, dando ao cidadão a capacidade de decidir os destinos da pólis (cidade-estado grega).\n\n(ARANHA, Maria Lúcia de Arruda; MARTINS, Maria Helena Pires. *Filosofando*, 1996, p. 181.)\n\n{{imgx:1}}\n\nDisponível em: https://www.google.com/search?q=democracia+grega&client= Acesso em: jul., 2019.\n\nA autora retrata acima a origem da palavra democracia. Desde seu nascedouro, o sentido do termo tem se transformado ao longo do tempo. Sobre esse tema, é **CORRETO** afirmar que o"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q041_a.png"
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4151-Q004": {
+  "motivo": "pág.5 do PDF: questão real 04 (recursos expressivos, itens 1-4 sobre Texto 1); o registro era o item 4 da Q01 (pág.4). Texto 1 copiado do texto-base. Gabarito B (1,3,4) coerente com a leitura.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**O Conde e o Passarinho**\n\n*Rubem Braga*\n\n(1) Acontece que o Conde Matarazzo estava passeando pelo parque. O Conde Matarazzo é um Conde muito velho, que tem muitas fábricas. Tem também muitas honras. Uma delas consiste em uma preciosa medalhinha de ouro que o Conde exibia à lapela, amarrada a uma fitinha. Era uma condecoração (sem trocadilho).\n\n(2) Ora, aconteceu também um passarinho. No parque havia um passarinho. E esses dois personagens – o Conde e o passarinho – foram os únicos da singular história narrada pelo Diário de São Paulo.\n\n(3) Devo confessar preliminarmente que, entre um Conde e um passarinho, prefiro um passarinho. Torço pelo passarinho. Não é por nada. Nem sei mesmo explicar essa preferência. Afinal de contas, um passarinho canta e voa. O Conde não sabe gorjear nem voar. O Conde gorjeia com apitos de usinas, barulheiras enormes, de fábricas espalhadas pelo Brasil, vozes dos operários, dos teares, das máquinas de aço e de carne que trabalham para o Conde. O Conde gorjeia com o dinheiro que entra e sai de seus cofres, o Conde é um industrial, e o Conde é Conde porque é industrial. O passarinho não é industrial, não é Conde, não tem fábricas. Tem um ninho, sabe cantar, sabe voar, é apenas um passarinho e isso é gentil, ser um passarinho. Eu quisera ser um passarinho. Não, um passarinho, não. Uma ave maior, mais triste. Eu quisera ser um urubu.\n\n(4) Entretanto, eu não quisera ser Conde. A minha vida sempre foi orientada pelo fato de eu não pretender ser Conde. Não amo os Condes. Também não amo os industriais. Que eu amo? Pierina e pouco mais. Pierina e a vida, duas coisas que se confundem hoje, e amanhã mais se confundirão na morte. (...) Quando poderás ser um urubu, meu velho Rubem?\n\n(5) Mas voltemos ao Conde e ao passarinho. Ora, o Conde estava passeando e veio o passarinho. O Conde desejou ser que nem o seu patrício, o outro Francisco, o Francisco da Umbria, para conversar com o passarinho. Mas não era aquele, o São Francisco de Assis, era apenas o Conde Francisco Matarazzo. Porém, ficou encantado ao reparar que o passarinho voava para ele. O Conde ergueu as mãos feito uma criança, feito um santo. Mas não eram mãos de criança nem de santo, eram mãos de Conde industrial. O passarinho desviou e se dirigiu firme para o peito do Conde. Ia bicar seu coração? Não, ele não era um bicho grande de bico forte, não era, por exemplo, um urubu, era apenas um passarinho. Bicou a fitinha, puxou, saiu voando com a fitinha e com a medalha.\n\n(6) O Conde ficou muito aborrecido, achou muita graça. Ora essa! Que passarinho mais esquisito!\n\n(7) Isso foi o que o Diário de São Paulo contou. O passarinho, a esta hora assim, está voando, com a medalhinha no bico. Em que peito a colocareis, irmão passarinho? Voai, voai, voai por entre as chaminés do Conde, varando as fábricas do Conde, sobre as máquinas de carne que trabalham para o Conde, voai, voai, voai, voai, passarinho, voai.\n\n*Disponível em: https://rubem.wordpress.com/grandes-cronicas-brasileiras/ Acesso em: 15 jul. 2018. Adaptado.*\n\n04. Acerca dos efeitos obtidos por meio dos recursos expressivos empregados no texto, analise as afirmativas a seguir.\n\n1. No trecho: “Era uma condecoração (sem trocadilho).” (1º parágrafo), a ressalva entre parênteses faz um jogo com “decoração” e pretende depreciar a medalha recebida pelo Conde.\n\n2. No trecho: “O Conde <u>gorjeia</u> com o dinheiro que entra e sai de seus cofres” (3º parágrafo), a forma verbal destacada, comparando o Conde ao passarinho, tem como efeito valorizar a situação financeira do Conde.\n\n3. Em: “Mas não era aquele, o São Francisco de Assis, era <u>apenas</u> o Conde Francisco Matarazzo.” (5º parágrafo), o termo sublinhado destaca a diferença entre São Francisco de Assis e o Conde, e evidencia o menosprezo do narrador pela figura e pelo título do Conde.\n\n4. No trecho: “<u>as máquinas de carne</u> que trabalham para o Conde” (último parágrafo), a expressão destacada se refere aos operários, o que evidencia uma crítica às condições de trabalho nas fábricas.\n\nEstão **CORRETAS**, apenas:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1, 2 e 3."
+   ],
+   [
+    "B",
+    "1, 3 e 4."
+   ],
+   [
+    "C",
+    "1 e 4."
+   ],
+   [
+    "D",
+    "2 e 3."
+   ],
+   [
+    "E",
+    "3 e 4."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true
+ },
+ "P4152-Q007": {
+  "motivo": "pág.7 do PDF: questão real 7 (tirinha da leptospirose, afirmativas a-e); o registro era o item 7 de lista da pág.4. Tirinha recortada. Gabarito D (água de enchentes/ingestão) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a tirinha a seguir:\n\n{{imgx:1}}\n\nSobre a transmissão da doença em questão, analise as afirmativas a seguir e assinale a **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "O rato pode transmitir a *Leptospira*, através das fezes, para o gato, sendo este um dos hospedeiros, que a transmite para o homem."
+   ],
+   [
+    "B",
+    "A transmissão de pessoa a pessoa é bastante frequente assim como entre os animais observados na figura."
+   ],
+   [
+    "C",
+    "O vírus se multiplica nos rins dos ratos, sendo eliminado pela urina."
+   ],
+   [
+    "D",
+    "A ingestão de água e a de alimento contaminado com a bactéria ou o contato com a água de enchentes podem levar à contaminação."
+   ],
+   [
+    "E",
+    "A vacina pode provocar reações adversas, como erupções na pele em pessoas sensíveis."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true,
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4152/img/ssa2_P4152_Q007_a.png"
+  ]
+ },
+ "P4221-Q004": {
+  "motivo": "pág.8 do PDF: questão real 04 (recursos expressivos, itens 1-4 sobre Texto 1); o registro era o item 4 da Q01 (pág.7). Texto 1 copiado do texto-base. Gabarito B (1,2,4) coerente (item 3 'perenidade' é falso).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**Da dor à doação**\n\n(1) Sofrimentos lancinantes podem ser vistos como provações. Como trajetos necessários no percurso, ou paradas forçadas no meio do caminho. Entre o susto de repentino golpe e a espera do que se costumava chamar de normalidade, nem sempre a distância é grande. Pode ser um passo. Um gesto de generosidade que provoca o sentimento de impagável gratidão. É assim, via de regra, nos casos de transplante de órgãos e tecidos, quando a razão e a emoção podem ser exigidas ao limite, para tomar difíceis decisões que dizem respeito à nossa compreensão, nem sempre exposta, sobre a vida e a morte.\n\n(2) [...] Um milagre que se torna possível graças à doação. São, de fato, vidas compartilhadas, consumidas pela dor, reanimadas pela esperança. Compartilhamento que une vidas desconectadas num ato de pura fé na vida. A incompreensão é desafiada a crer, quando um órgão que habitava um corpo passa a morar em outro. E tudo em que se crê alcança o território da dúvida, quando a vida, vista como inquilina, põe à prova toda experiência, todo o saber de alguém.\n\n(3) Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado: cerca de 1.800 pessoas recuperaram a condição de viver mais próximas da plenitude que nomeamos de vida saudável. Pacientes de graves enfermidades, às vezes pacientes terminais, assim como seus círculos familiares e de amigos, deixaram de pensar na morte para aproveitar a vida. Sim, o tempo será sempre incerto, mas a recuperação do horizonte vital, para quem não enxerga nada além de sombras, é quase o renascimento.\n\n(4) Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio. Por isso a doação é, também, um gesto de cidadania que deve ser estimulado por políticas públicas direcionadas para acolher as famílias em agonia, primeiro, para depois receber e transmitir os órgãos de potenciais doadores a quem se encontra no aguardo de uma chance de vida. A realização de um transplante envolve o esforço de convencimento, se não houver desejo previamente declarado de quem vem a ter a morte encefálica confirmada pela medicina. Em Pernambuco, onde há mais de mil na fila do transplante, metade das tentativas junto às famílias é frustrada por negativas. Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor. [...]\n\n(5) É verdade que não é fácil sair da dor à doação. E se soa estranho imaginar a córnea, o pulmão, o fígado ou o coração de um ente querido sendo nutrido pelo calor e pelo sangue de outra pessoa, vale a pena pensar o quanto é estranha a natureza da vida. Perdida numa ilhota minúscula no meio do universo, a vida humana conta com o luxo da consciência para relatar a perplexidade que não nos abandona, desde o despertar da existência.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\n04. Considerando alguns dos recursos expressivos empregados na construção do Texto 1, analise os itens a seguir.\n\n1. No enunciado: “Como <u>trajetos necessários no percurso</u>, ou <u>paradas forçadas no meio do caminho</u>.” (1º parágrafo), os segmentos sublinhados, propostos como metáforas, buscam a ressignificação de conceitos ou de narrativas comuns ao tema.\n\n2. No enunciado: “São, de fato, vidas compartilhadas, <u>consumidas pela dor</u>, <u>reanimadas pela esperança</u>.” (2º parágrafo), os segmentos sublinhados formam rigoroso paralelismo sintático e, sob o ponto de vista semântico, são apresentados numa relação de oposição.\n\n3. No enunciado: “a vida, vista como <u>inquilina</u>, põe à prova toda experiência, todo o saber de alguém.” (2º parágrafo), o segmento destacado corrobora um dos argumentos presentes no texto: o da perenidade da vida.\n\n4. No enunciado: “E se soa estranho imaginar a córnea, o pulmão, o fígado ou o coração de um ente querido sendo <u>nutrido pelo calor e pelo sangue</u> de outra pessoa (...)” (5º parágrafo), o segmento sublinhado imprime ao trecho em questão grande força argumentativa.\n\nEstão **CORRETOS**:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1, 2 e 3, apenas."
+   ],
+   [
+    "B",
+    "1, 2 e 4, apenas."
+   ],
+   [
+    "C",
+    "2 e 3, apenas."
+   ],
+   [
+    "D",
+    "3 e 4, apenas."
+   ],
+   [
+    "E",
+    "1, 2, 3 e 4."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true
+ },
+ "P4091-Q004": {
+  "motivo": "pág.5 do PDF: questão real 04 (formas verbais no Texto 1, alternativas a-e); o registro era o item 4 da Q03 (pág.4). Texto 1 copiado do texto-base. Gabarito A (locução 'pode render' = possibilidade) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n(1) Juventude, cidadania e participação: que papo é esse? Pode ser um papo furado, que não leve a nada. Pode ser que não renda, que seja insuficiente em termos de contribuição à democracia, de questionar padrões da cultura brasileira. Por outro lado, este papo pode render muito. Pode render, sim, com muitos desafios. Não é nada automático, nada mágico. Pode ser um importante elemento construtor de democracia, de uma sociedade mais justa de direitos.\n\n(2) Acho que essa pergunta ―que papo é esse?‖ poderia ser substituída por ―que onda é essa?‖, ―que moda é essa?‖. Por que está na moda falar em políticas públicas para a juventude? Por que se inventou agora que a juventude é depositária de todas as possibilidades? Por que agora a juventude aparece? Infelizmente, não é por uma coisa boa. Poderia ser por reconhecimento. Mas não é. A questão da juventude vem para a cena pública quando ela passa a ser o segmento mais vulnerável frente às mudanças sociais que acontecem no mundo de hoje.\n\n(3) Quando a gente soma, em especial no Brasil, uma história de desigualdades sociais e de exclusão com uma realidade mundial de mudanças de relações de produção e de exclusão de grupos sociais, a juventude torna-se o segmento mais atingido. É por isso que a juventude aparece, atualmente, como um ator social, enfrentando diversos desafios da sociedade contemporânea. A grande questão é que o jovem dos dias atuais tem medo de sobrar. A sua inserção produtiva não está garantida.\n\n(4) Há quem possa dizer que sempre foi assim. Sempre existiu o jovem pobre e o jovem rico, o jovem incluído e o excluído. Sim, isto é verdade. Mas acontece que tínhamos um sistema de produção que garantia uma reprodução: o filho do camponês continuaria o trabalho do pai, da mesma forma que o filho do operário. Era injusto porque o jovem não tinha possibilidade de ascender socialmente, mas havia a possibilidade de pensar o futuro a partir de um lugar social. Aqueles que estudavam, que passavam no funil, tinham a garantia de que poderiam exercer a sua profissão ao final dos estudos. Com a mudança do mundo do trabalho, cada vez mais restritivo e mutante, os jovens foram e são atingidos. Todos os jovens passaram a ter medo do futuro. Neste cenário, temos que ver todas as diferentes juventudes e suas questões sociais e raciais, suas questões de gênero e opções/orientações sexuais. Os mais vulneráveis têm mais medo de sobrar e são os mais atingidos. Estamos diante de uma geração que é atingida na possibilidade de pensar o futuro a partir de mudanças estruturais da sociedade. [...]\n\n(5) As políticas públicas têm que somar estas duas coisas: os direitos universais (o acesso à educação, ao trabalho etc.) e os específicos. As políticas públicas têm que pensar então numa nova interface entre escolaridade e preparação para o mundo do trabalho. O Estado tem que ter o compromisso de fazer as suas políticas macro, mas tem que fazer isto com a sociedade civil, para que cada um participe, transformando a política de juventude numa política de Estado, não de Governo. Queremos colocar duas palavras na roda: direitos e oportunidades.\n\n(6) Mas para que isso aconteça e para que este papo seja produtivo e dê resultado positivo, dependemos muito da ação de levar para a sociedade a perspectiva geracional. Uma questão complicada. A questão da juventude é uma questão marcada por uma faixa etária específica. Portanto, ela não pode ser pensada sem levar em conta a relação intergeracional. Os jovens e os adultos se colocam em todos os espaços sociais. É preciso que os jovens consigam aprender com os adultos valores da cidadania que são trazidos pela história social do país. Os jovens não podem achar que estão começando do zero. É preciso promover um diálogo intergeracional, um diálogo que traz valores. Os jovens têm que escutar os adultos e vice-versa, o que provocará um aprendizado mútuo. Só sabe o que é ser jovem hoje quem é jovem. Os adultos de hoje foram jovens em outro tempo histórico.\n\n(7) É necessário, também, que haja um diálogo intrageracional. Esse é o maior desafio, porque as tribos existem, os grupos são heterogêneos e têm objetivos diferentes. Precisamos encontrar o que une esta geração e a partir daí desenvolver políticas públicas. Claro que as diferenças continuarão existindo.\n\n(8) Os jovens estarão no mesmo jogo dos adultos (que às vezes não é um jogo muito bom) se eles se fragmentarem completamente, não perceberem o que há de comum entre eles a partir dos desafios e dos direitos de sua geração. Estabelecer os diálogos é difícil. Não é fácil porque muitas vezes os jovens reproduzem os preconceitos e os ‗faccionalismos‘ dos adultos. Esta geração tem uma chance de inovar na cultura política, inovar a partir de seus interesses e de uma forma que faça até mesmo que os adultos aprendam.\n\n*Regina Novaes. Disponível em: http://revistapontocom.org.br/edicoes-anteriores-artigos/juventude-participacao-e-cidadania-que-papo-e-esse. Acesso em: 16/08/2019. Adaptado.*\n\n04. No que se refere ao emprego de algumas formas verbais no **Texto 1**, assinale a alternativa **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Com a locução verbal empregada no trecho: “Por outro lado, este papo pode render muito.” (1º §), a autora sinaliza que está percebendo a ação de ‘render’ como uma possibilidade."
+   ],
+   [
+    "B",
+    "No trecho: “A questão da juventude vem para a cena pública quando ela <u>passa</u> a ser o segmento mais vulnerável (...)” (2º §), a forma verbal no presente foi empregada para indicar uma ação que já aconteceu."
+   ],
+   [
+    "C",
+    "No trecho: “Com a mudança do mundo do trabalho, cada vez mais restritivo e mutante, os jovens foram e são atingidos.” (4º §), não apenas verbos diferentes, mas também tempos e modos verbais diferentes são empregados para expressar as ideias da autora."
+   ],
+   [
+    "D",
+    "Com a afirmação de que “As políticas públicas <u>têm que pensar</u> então numa nova interface entre escolaridade e preparação para o mundo do trabalho.” (5º §), a autora expressa a ideia de que a ação de ‘pensar’ já está em curso."
+   ],
+   [
+    "E",
+    "É o emprego das formas verbais no modo indicativo que confere ao segmento destacado em “Esta geração tem uma chance de inovar na cultura política, inovar a partir de seus interesses <u>e de uma forma que faça até mesmo que os adultos aprendam</u>.” (8º §) seu tom categórico."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true
+ },
+ "P4155-Q004": {
+  "motivo": "pág.4-5 do PDF: questão real 04 (Releia: trecho de Romário, 'Apesar disso' sublinhado; substituição mantém coesão); o registro era o item 4 da Q01 (pág.3). Gabarito D ('Mesmo trabalhando duro...', concessão) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "04. Releia:\n\n> Após 13 horas golpeando o canavial da fazenda com seu facão, o negro Romário chega, sob os últimos raios de sol, ao barraco minúsculo onde vive trancafiado com outros três homens, igualmente escravizados e negros. O espaço não tem janela, água tratada e conta apenas com duas camas. <u>Apesar disso</u>, ele precisa comer os restos que o capataz lhe oferece (...).\n\nAssinale a alternativa em que a substituição do segmento destacado mantém as relações coesivas do trecho em questão e recupera os sentidos pretendidos pelo autor."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Além de Romário viver em condições de trabalho análogas à escravidão, ele precisa comer os restos que o capataz lhe oferece."
+   ],
+   [
+    "B",
+    "As condições de trabalho de Romário são tão cruéis que ele precisa comer os restos que o capataz lhe oferece."
+   ],
+   [
+    "C",
+    "Enquanto trabalha duro no canavial por 13 horas seguidas, ele precisa comer os restos que o capataz lhe oferece."
+   ],
+   [
+    "D",
+    "Mesmo trabalhando duro durante 13 horas, ele precisa comer os restos que o capataz lhe oferece."
+   ],
+   [
+    "E",
+    "Uma vez que Romário vive trancafiado com outros três homens, ele precisa comer os restos que o capataz lhe oferece."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true
+ },
+ "P9677-Q004": {
+  "motivo": "pág.4 do PDF: questão real 04 ('Foi a partir de então', substituição do articulador); o registro era o item 4 da Q02 (pág.3). Texto 1 copiado do texto-base. Gabarito B ('após aquele triste acontecimento do dia 13 de maio de 1966') coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**13 DE MAIO**\nFoi quando eu era seminarista no interior de São Paulo. Era 13 de maio de 1966 e os meus colegas de seminário, quase todos descendentes de italianos ou alemães, resolveram homenagear o dia da abolição dos escravos com um almoço. Nós, os poucos negros ou pardos da turma, fomos ―convidados‖ a sentar na mesa central do refeitório, decorada com as palavras ‗Navio Negreiro‘. Quando vi aquilo me recusei e me sentei numa mesa lateral, com todos os outros colegas. Pois os organizadores daquilo me pegaram à força, me arrastaram e me fizeram sentar na marra junto aos outros negros, no que considerei uma ofensa gravíssima. Arrumei as malas para ir embora, mas fui convencido a ficar pelo padre do local. Ele me recomendou que deixasse o ódio passar e que tomasse aquele episódio como bandeira de luta para um mundo melhor. E, de fato, aquele episódio alterou radicalmente a direção da minha vida. Foi a partir de então que tirei a foto do meu pai, que era negro, do fundo da minha mala, e coloquei-a ao lado da fotografia da minha mãe, branca, com os meus objetos pessoais.\n\n*Frei David Raimundo dos Santos, 63 anos, frade, fundador da ONG Educafro.*\n\n*Disponível em: **www.educafro.org.br** Acesso em: 15 set. 2020. Adaptado.*\n\n04. Em: “Foi <u>a partir de então</u> [...]” (Texto 1), o articulador destacado pode ser substituído, sem alterações significativas nos sentidos do texto, por:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“depois que entrei pro seminário”."
+   ],
+   [
+    "B",
+    "“após aquele triste acontecimento do dia 13 de maio de 1966”."
+   ],
+   [
+    "C",
+    "“depois de ser convencido a ficar pelo padre do local”."
+   ],
+   [
+    "D",
+    "“após o meu ódio ter passado”."
+   ],
+   [
+    "E",
+    "“depois que tirei a foto do meu pai do fundo da mala”."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true
+ },
+ "P9698-Q004": {
+  "motivo": "pág.10-11 do PDF: questão real 04 (Textos 9-13: Guernica, Meireles, Vinicius, Portinari, Banksy; alternativas a-e); o registro era o item 4 do Manifesto Futurista (Texto 4). Imagens recortadas da pág.10. Gabarito C (Texto 10, linguagem figurada/vermelho) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os **Textos 9, 10, 11, 12 e 13** servem de base à **Questão 4**.\n\n**Texto 9**\n\n{{imgx:1}}\n\n*Guernica*, de Pablo Picasso.\n\n*Disponível em: https://gauchazh.clicrbs.com.br/cultura-e-lazer/artes/noticia/2017/02/guernica-de-picasso-comemora-80-anos-em-2017-e-e-celebrada-pelo-mundo-9727859.html Acesso em: 7 maio 2022.*\n\n**Texto 10**\n\n**Guerra**\n\nTudo é sangue  \nque os rios desistem de seu ritmo,  \ne o oceano delira  \ne rejeita as espumas vermelhas.  \nTanto sangue  \nque até a lua se levanta horrível,  \ne erra nos lugares serenos, sonâmbula de auréolas rubras,  \ncom o fogo do inferno em suas madeixas.[...]\n\nMEIRELES, Cecília. *Mar absoluto*. Rio de Janeiro: Nova Fronteira, 1983. (Excertos).\n\n**Texto 11**\n\n**A Rosa de Hiroxima**\n\nPensem nas crianças  \nMudas telepáticas  \nPensem nas meninas  \nCegas inexatas  \nPensem nas mulheres  \nRotas alteradas  \nPensem nas feridas  \nComo rosas cálidas  \nMas oh não se esqueçam  \nDa rosa da rosa  \nDa rosa de Hiroxima  \nA rosa hereditária  \nA rosa radioativa  \nEstúpida e inválida  \nA rosa com cirrose  \nA antirrosa atômica  \nSem cor sem perfume  \nSem rosa sem nada.\n\nMORAES, Vinicius de. A rosa de Hiroxima. *In*: MORICONI, Ítalo (org.). *Os cem melhores poemas brasileiros do século*. Rio de Janeiro: Objetiva, 2001. p. 147.\n\n**Texto 12**\n\n{{imgx:2}}\n\nPORTINARI, Candido. *Guerra e Paz* (1953-1956). Detalhe do painel “Guerra”, da obra “Guerra e Paz”, de Portinari.\n\n**Texto 13**\n\n{{imgx:3}}\n\n*Soldado Guerra Paz* – Arte Urbana, grafite de Banksy. Disponível em: https://http2.mlstatic.com/D_NQ_NP_921510-MLB25703382121_062017-O.jpg Acesso em: 15 abr. 2022.\n\n04. Nas produções vanguardistas e modernas, diversos artistas e escritores já abordaram temas sociais, como, por exemplo, a guerra, denunciando, em suas obras, conflitos e cenas de violência. Considerando as potencialidades do campo artístico-literário na representação social e, com base na leitura dos **Textos 9, 10, 11, 12** e **13**, assinale a alternativa que registra uma análise **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "No Texto 11, a bomba atômica é metaforicamente simbolizada pela imagem de uma “rosa”, conforme versos “A rosa hereditária/A rosa radioativa/ Estúpida e inválida/A rosa com cirrose”. No poema, a linguagem literária assume sua força denotativa e sua potência referencial na construção simbólica da explosão da bomba atômica."
+   ],
+   [
+    "B",
+    "Com características da vanguarda dadaísta, a obra “Guernica” mostra a atmosfera criada por Picasso na representação dos horrores da guerra. O Texto 9 dialoga com a obra \"Guerra e Paz\" (Texto 12) quanto à utilização de figuras geometricamente decompostas. Ao contrário da estética surrealista de Picasso, Portinari explora cores fortes na representação do sofrimento das personagens."
+   ],
+   [
+    "C",
+    "No Texto 10, a imagem devastadora da guerra é elaborada poeticamente, por meio de linguagem figurada. No poema, nota-se a referência cromática ao vermelho na representação simbólica das imagens: “Tudo é sangue/ que os rios desistem de seu ritmo,/e o oceano delira/ e rejeita as espumas vermelhas.”."
+   ],
+   [
+    "D",
+    "Os Textos 9, 10, 11 e 12 exploram diferentes linguagens na apresentação temática da guerra. Nos Textos 9 e 12, as atmosferas criadas pelos pintores expressionistas evidenciam os horrores da guerra e suas terríveis consequências. No Texto 11, a poeticidade é minimizada nos versos finais quando surge a imagem da “antirrosa atômica/Sem cor sem perfume/Sem rosa sem nada/”. No Texto 10, o eu lírico extravasa seus sentimentos por meio de hipérboles na construção das imagens poéticas."
+   ],
+   [
+    "E",
+    "O Texto 13 explora o grafite como manifestação artística para realizar a crítica social à guerra e sugere mensagem de esperança por meio da imagem da flor que brota da arma do soldado. Essa mensagem de esperança também está presente nos Textos 9, 10, 11 e 12, com suas construções poéticas que evidenciam a objetividade do eu lírico no processo de representação surreal da realidade."
+   ]
+  ],
+  "apos_alternativas": "",
+  "atualiza_texto": true,
+  "apaga_comentario": true,
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9698/img/ssa2_P9698_Q004_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9698/img/ssa2_P9698_Q004_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2023/P9698/img/ssa2_P9698_Q004_c.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": []
+ },
+ "P4014-Q017": {
+  "motivo": "gráfico (reta na malha) recortado da página 11 do PDF; tabela vazia removida; texto conferido (a taxa de variação do texto original diz 'e, em especial' e 'A figura a seguir é a representação gráfica...'); alternativas A-E conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A taxa de variação é um conceito matemático que descreve a mudança de uma quantidade em relação a outra quantidade, comumente utilizado em álgebra, e, em especial, no estudo das funções para descrever a velocidade com que uma grandeza muda em relação a outra. É possível calcular a taxa de variação de uma função em um determinado ponto ou em um intervalo de valores.\n\nA figura a seguir é a representação gráfica da relação entre duas grandezas y e x.\n\n{{imgx:1}}\n\nQual é a taxa de variação da grandeza y relativamente à grandeza x?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P4014/img/ssa2_P4014_Q017.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P4078-Q008": {
+  "motivo": "conferido: registro antigo 116593 tinha o enunciado de outra questão (Texto da Q36/37); alternativas e gabarito iguais; texto passa a ser o do PDF",
+  "atualiza_texto": true
  }
 }

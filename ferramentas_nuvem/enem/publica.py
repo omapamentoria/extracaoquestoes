@@ -129,6 +129,11 @@ for ij in INTS:
             q.update({"statement":r["statement"],"alternativas":r["alternativas"],"apos_alternativas":r["apos_alternativas"],"fontes":r["fontes"],
                       "imagens":imgs,"tem_imagem":"sim" if imgs else "nao"})
             rel["antigas com texto corrigido à mão"]+=1
+            if corr[r["origem_texto"]].get("apaga_comentario") and q.get("analise_correta_texto"):
+                # a questao antiga tinha o texto de OUTRA questao (numeracao trocada): o comentario era dessa outra e sai
+                refazer.append({"id":q["id"],"gabarito":r["gabarito"],"gabarito_antigo":q["gabarito"],"motivo":"texto_corrigido","fonte":f"texto do {nome}","tinha_comentario":True})
+                q.update(json.loads(json.dumps(VAZIO))); rel["comentário apagado (texto era de outra questão)"]+=1
+            if q["gabarito"]!=r["gabarito"]: pass   # o teste de gabarito logo abaixo corrige e apaga o comentario
         elif dv and not dn:
             # questao antiga extraida com erro: texto e imagens da extracao nova (mesmo id, gabarito, comentario e classificacao)
             imgs=[webp(s_,f"{q['id']}_n{k}.webp") for k,s_ in enumerate(r["imagens_src"],1)]

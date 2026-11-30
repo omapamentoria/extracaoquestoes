@@ -29,6 +29,7 @@ PROPRIO_DESDE=121560   # ids criados por esta frente (provas completas): numa no
 def candidato(q):
     if q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return False
     if c["vestibular"]!="ENEM":   # outras instituicoes (fabrica v2): mesma instituicao e mesmo ano, qualquer edicao/dia
+        if q["id"]<PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return True   # banco antigo extraido deste mesmo PDF (o "ano" do rotulo antigo pode estar trocado)
         return str(q.get("vestibular") or q.get("exam") or "").upper()==c["vestibular"].upper() and str(q.get("ano"))==str(c["ano"])
     if q["id"]<10000:   # banco antigo (FPS/SSA/ENEM de site), sem vestibular/edicao: mesmo ano, qualquer aplicacao
         return q.get("exam")=="ENEM" and str(q.get("ano"))==str(c["ano"])

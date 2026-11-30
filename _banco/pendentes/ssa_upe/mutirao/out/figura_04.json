@@ -1,0 +1,86 @@
+{
+ "P4217-Q047": {
+  "motivo": "recorte conferido: o 'Fonte' é a legenda da figura (Brexit/mapa), texto do enunciado e alternativas fiéis"
+ },
+ "P4217-Q052": {
+  "motivo": "recorte conferido: o 'Fonte' é a legenda da foto, texto fiel"
+ },
+ "P4217-Q057": {
+  "motivo": "recorte conferido: o 'Fonte' é a legenda da foto, texto fiel"
+ },
+ "P4222-Q004": {
+  "motivo": "recorte conferido: legenda 'Fonte' correta; a lista de sintomas faz parte da imagem; texto fiel"
+ },
+ "P4222-Q005": {
+  "motivo": "recorte conferido: legenda 'Fonte' da tirinha; falas estão na imagem; texto fiel"
+ },
+ "P4222-Q011": {
+  "motivo": "recorte conferido: legenda 'Fonte' das fotos; texto fiel"
+ },
+ "P4222-Q019": {
+  "motivo": "recorte conferido: legenda 'Fonte' do esquema da usina nuclear (rótulos dentro da figura); texto fiel"
+ },
+ "P4222-Q043": {
+  "motivo": "recorte conferido: legenda 'Fonte' da charge; texto fiel"
+ },
+ "P4231-Q024": {
+  "motivo": "recorte conferido: a figura/texto de Inglês após a alternativa E não faz parte da questão; enunciado e alternativas fiéis"
+ },
+ "P9675-Q028": {
+  "motivo": "recorte conferido: imagem do manuscrito com legenda 'Disponível em' continuada em fonte:1; texto fiel"
+ },
+ "P9677-Q014": {
+  "motivo": "recorte conferido: tabela de vendas está na imagem e completa (Dia 1 a Dia 10: 46,53,38,45,49,53,47,47,51,53); texto fiel"
+ },
+ "P9679-Q038": {
+  "motivo": "recorte conferido: imagem traz o texto-base completo (caixa verde com a fonte do Ministério do Meio Ambiente); alternativas fiéis"
+ },
+ "P9681-Q005": {
+  "motivo": "recorte conferido: imagem traz o texto e o heredograma completos, nada cortado; alternativas fiéis"
+ },
+ "P9682-Q026": {
+  "motivo": "recorte conferido: tabela de coeficientes está na imagem completa; texto e alternativas fiéis"
+ },
+ "P9685-Q007": {
+  "motivo": "recorte conferido: tabela A-E x 1-5 está na imagem completa; texto fiel"
+ },
+ "P9675-Q009": {
+  "motivo": "recorte conferido: tabela 'Os incríveis' na imagem; a linha 'Beto Pêra: Sr. Incrível, o \"herói dos heróis,\"' é o início do texto cortado da 1ª célula e está no enunciado; nada perdido (apenas posição)"
+ },
+ "P4227-Q013": {
+  "motivo": "a imagem traz só as 9 estruturas; a tabela de teores estava embaralhada no enunciado, refeita como tabela; item V separado do IV",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=\\{\\{img:1\\}\\})",
+    "Óleos essenciais são normalmente extraídos a partir de plantas medicinais, sendo seu uso como antimicrobiano amplamente difundido. Abaixo, são apresentados dados da composição de óleos essenciais de Citronela, Eucalipto, Lavanda e Melaleuca e, ao lado, as estruturas desses compostos.\n\n| Óleo essencial de | Compostos | Teor no óleo (%)\\* |\n|---|---|---|\n| Citronela | Citronelal | 41,8 |\n| | Citronelol | 10,4 |\n| | Geraniol | 19,6 |\n| Eucalipto | α-Pineno | 55,5 |\n| | α-Terpineno | 15,8 |\n| Lavanda | 1,8-Cineol | 46,8 |\n| | Cânfora | 13,7 |\n| Melaleuca | Terpinen-4-ol | 40,1 |\n| | α-Terpineno | 10,4 |\n| | γ-Terpineno | 23,0 |\n\n"
+   ],
+   [
+    "estereogênico\\. V\\. O óleo",
+    "estereogênico.\n\nV. O óleo"
+   ]
+  ]
+ },
+ "P4227-Q043": {
+  "motivo": "foto das terras raras no recorte; o início do texto (título 'Terras raras' e 1º trecho) estava truncado no enunciado; completado do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{fonte:1\\}\\}",
+    "Observe a figura e o texto a seguir:\n\n{{img:1}}\n\n{{fonte:1}}\n\n**Terras raras**\n\nAs “terras raras”, como ficaram conhecidas mundialmente, abarcam um grupo de 17 elementos químicos diferentes, com propriedades físico-químicas semelhantes (condução de calor e eletricidade e alta capacidade de magnetismo) e vêm sendo empregadas intensivamente na indústria de ponta. Hoje é um mercado inteiramente dominado pela China, responsável por 95% da produção e dona de 36% das reservas conhecidas."
+   ]
+  ]
+ },
+ "P4221-Q010": {
+  "motivo": "enunciado estava truncado no início e as legendas dos autores deslocadas uma foto para trás; refeito conforme o recorte (img1=foto 1, img3..7=fotos 2-6, img2=coluna Imagem 1-6); itens das proposições unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Abaixo, observe as fotos de romancistas das diferentes gerações do Modernismo e as imagens a eles relacionadas.\n\n{{img:1}}\n\n**1. Rachel de Queiroz**\n\n{{img:3}}\n\n**2. José Lins do Rego**\n\n{{img:4}}\n\n**3. Graciliano Ramos**\n\n{{img:5}}\n\n**4. Jorge Amado**\n\n{{img:6}}\n\n**5. Clarice Lispector**\n\n{{img:7}}\n\n**6. Guimarães Rosa**\n\n{{img:2}}\n\nLeia as proposições e coloque V para as Verdadeiras e F para as Falsas.\n\n( ) As fotos 5 e 6 estão corretamente relacionadas com as respectivas imagens; pertencem aos romancistas que se tornaram célebres, reconhecidos nacional e internacionalmente pelas suas produções ficcionais; utilizam linguagem bem peculiar, o que os torna inovadores e pertencentes à terceira Geração do Modernismo. Por outro lado, a imagem 5 pertence à versão cinematográfica de *A Hora da Estrela*, cuja autoria está identificada na foto 5.\n\n( ) Há uma relação estreita entre os autores 1 e 2 com as imagens 2 e 1, respectivamente. Ambos pertencem à segunda geração do Modernismo e são reconhecidos por desenvolverem, em suas obras, a temática do ciclo da seca e da cana-de-açúcar.\n\n( ) Há relação entre as fotos 3 e 4 com as imagens 3 e 4. Seus autores são reconhecidos como regionalistas ou neorrealistas, tendo o da foto 4 nascido na Bahia, e o da foto 3, em Quebrangulo, pequena cidade do Estado de Alagoas, espaços que estão bem presentes em suas obras.\n\n( ) A imagem 4 pertence ao filme *Vidas Secas*, tendo por base a obra de mesmo nome do autor da foto 3. Trata-se de uma narrativa que tem, dentre suas personagens, a cadela Baleia, antropomorfizada pelo autor, ao passo que a personagem Fabiano se autoidentifica bicho.\n\n( ) O autor da foto 6 é também criador de narrativas curtas, dentre elas, destaca-se *Primeiras Histórias,* com 45 contos de narradores oniscientes, todos eles tendo como espaço as grandes cidades, característica peculiar à produção do autor gaúcho.\n\nAssinale a alternativa que apresenta a sequência **CORRETA**."
+   ]
+  ]
+ },
+ "_fora": {
+  "P4222-Q002": "imagem 1 é um recorte da caixa da página cortado embaixo (gel de eletroforese sem as últimas bandas e sem a legenda 'Gel de eletroforese/Fonte'), com trechos do enunciado dentro; precisa re-recortar a figura da página",
+  "P4226-Q041": "imagem 1 tem o texto-base com lacunas (linhas do texto cortadas, só 'A palavra democracia vem do grego demos' e 'destinos da pólis'); precisa re-recortar a caixa inteira",
+  "P9679-Q025": "imagem 1 traz a pintura e também o enunciado e alternativas cortados à direita; alternativas A-E (a Exaltação da riqueza e símbolos nacionais; b Exposição do naturalismo e expressionismo; c Divulgação do nacionalismo e protecionismo; d Promoção dos ciclos econômicos e extrativismo; e Difusão do imaginário republicano e abolicionista) legíveis no recorte, mas a figura precisa ser re-recortada só com a pintura e a legenda 'A Natureza Morta – Agostinho da Motta (1824-1878)'"
+ }
+}

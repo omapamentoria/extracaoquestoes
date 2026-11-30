@@ -1,0 +1,522 @@
+{
+ "P4012-Q020-ING": {
+  "motivo": "recorte conferido: imagem 3 é o trecho '(5th' do enunciado, fora de lugar; reposicionado como texto com ordinal em sobrescrito; alternativas fiéis",
+  "statement_sub": [
+   [
+    "\\{\\{img:3\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "a must see\\*\\n\\nparagraph\\), the",
+    "a must see.*” (5<sup>th</sup> paragraph), the"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P4013-Q008": {
+  "motivo": "imagem 1 é √2) dentro da expressão 4 × f(√2) + 3 × f(2) + 6 × f(1/2) + 10 × f(π); alternativas conferidas",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n\\*4 × f\\( \\+ 3",
+    "*4 × f(\\(\\sqrt{2}\\)) + 3"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4013-Q013": {
+  "motivo": "imagem 1 é a reta (mantida); imagens 2-6 são as frações das alternativas A-E lidas no recorte: 5n/3, 7n/3, 7n/4, 15n/4, 16n/3",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{5n}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{7n}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{7n}{4}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{15n}{4}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{16n}{3}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P4014-Q004": {
+  "motivo": "imagens 1-3 são φ, a fórmula φ = K·A·Δθ/L e Δθ; imagem 4 são as alternativas a)7 b)8 c)9 d)10 e)12; enunciado reescrito conforme recorte (fonte mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A transmissão de calor por condução entre dois pontos separados por um determinado meio é regida pela Lei de Fourier. Consideremos uma barra metálica de comprimento L, seção transversal A. O fluxo de calor \\(\\varphi\\) ao longo da barra é dado pela fórmula\n\n\\(\\varphi = K \\cdot \\frac{A \\cdot \\Delta\\theta}{L}\\)\n\nna qual K é uma constante positiva, e \\(\\Delta\\theta\\), a variação de temperatura entre as extremidades da barra.\n\n{{fonte:1}}\n\nSe a seção transversal da barra metálica é um círculo, é **CORRETO** afirmar que, ao triplicar o seu raio, sem modificar nenhuma das outras variáveis nem o material da barra, o fluxo de calor será multiplicado por quanto?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "7"
+   ],
+   [
+    "B",
+    "8"
+   ],
+   [
+    "C",
+    "9"
+   ],
+   [
+    "D",
+    "10"
+   ],
+   [
+    "E",
+    "12"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4014-Q006": {
+  "motivo": "imagem 1 é a foto da tora (mantida); imagem 2 é √2 em 'Adote π = 3,14 e √2 = 1,4'",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\nAdote π = 3,14 e = 1,4\\.",
+    "Adote π = 3,14 e \\(\\sqrt{2}\\) = 1,4."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P4014-Q010": {
+  "motivo": "imagem 1 é 'π = 3.' na frase 'considerou seu raio igual a 500 km e π = 3.'",
+  "statement_sub": [
+   [
+    "500 km e\\n\\n\\{\\{img:1\\}\\}",
+    "500 km e \\(\\pi = 3\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4014-Q013": {
+  "motivo": "imagem 1 é log_a b = x ⇔ a^x = b; imagem 2 é 100^(log 16), que no recorte vem depois de 'seguinte potência:'",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\(\\log_{a} b = x \\Leftrightarrow a^{x} = b\\)”"
+   ],
+   [
+    "\\{\\{img:2\\}\\}\\n\\nAgora",
+    "Agora"
+   ],
+   [
+    "potência:",
+    "potência:\n\n\\(100^{\\log 16}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P4073-Q016": {
+  "motivo": "imagem 1 são os três cubos (mantida); imagem 2 é o rosto sorridente que fica dentro da pergunta ('a figura ☺ ?'), reposicionada no lugar certo; imagens 3-7 são os símbolos das alternativas (mantidas)",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\nNesse cubo, qual figura aparece na face oposta àquela em que aparece a figura \\?",
+    "Nesse cubo, qual figura aparece na face oposta àquela em que aparece a figura {{img:2}} ?"
+   ]
+  ]
+ },
+ "P4083-Q015": {
+  "motivo": "imagem 1 é 'tg θ = 0,75' dentro da frase; imagem 2 é o triângulo (mantida), que fica após o enunciado",
+  "statement_sub": [
+   [
+    "Sendo\\n\\n\\{\\{img:1\\}\\}\\n\\n\\{\\{img:2\\}\\}\\n\\n, quais são as medidas do perímetro e da área desse triângulo, respectivamente\\?",
+    "Sendo \\(\\mathrm{tg}\\,\\theta = 0{,}75\\), quais são as medidas do perímetro e da área desse triângulo, respectivamente?\n\n{{img:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4091-Q021": {
+  "motivo": "imagem 1 é √3 em 'Use √3 = 1,73'; alternativas B-E estavam coladas em uma só",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Use = 1,73",
+    "Use \\(\\sqrt{3}\\) = 1,73"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "24 m"
+   ],
+   [
+    "B",
+    "26 m"
+   ],
+   [
+    "C",
+    "29 m"
+   ],
+   [
+    "D",
+    "32 m"
+   ],
+   [
+    "E",
+    "35 m"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4143-Q019": {
+  "motivo": "frações 1/3 (não extraída), 4/15 (imagem 1) e 48/225 (imagem 2) dentro das afirmativas I, II, III; enunciado reescrito conforme o recorte (aspas corrigidas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Numa aula de matemática, o professor pediu que seus alunos construíssem argumentos, envolvendo conhecimentos sobre probabilidade, a partir do seguinte enunciado: “Um saco contém fichas idênticas, mas com cores diferentes, sendo 2 vermelhas, 4 verdes, 6 amarelas e 3 pretas”. Foram apresentados três argumentos, presentes nas afirmativas a seguir:\n\nI. Mariana falou que, se uma ficha fosse retirada ao acaso, a probabilidade de ela ser preta seria de \\(\\frac{1}{3}\\).\n\nII. Antônia afirmou que, se forem retiradas duas fichas do saco ao acaso, a probabilidade de elas serem vermelhas ou verdes seria de \\(\\frac{4}{15}\\).\n\nIII. Bruna disse: Caso sejam retiradas 3 fichas ao acaso, uma a uma, sem reposição, a probabilidade de sair uma amarela, uma verde e uma vermelha, nessa ordem, será de \\(\\frac{48}{225}\\).\n\nAnalisando as afirmativas das três alunas, é **CORRETO** afirmar que"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P4144-Q030": {
+  "motivo": "imagens 1-4 são letras soltas (XX, çã, G, çã) que o extrator separou; texto reescrito conforme o recorte (XIX, XX, prostituição, espaço, Grandes, zonas, pensões, dançarinas, gigolôs, garçons, cozinheiras)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No final do século XIX e início do século XX, a prostituição ganhou espaço na sociedade brasileira. Grandes bordéis e zonas de meretrício foram construídos e frequentados por homens de várias classes sociais. Os lugares de prostituição, tais como cabarés, cafés-encontros, pensões chiques, teatros e restaurantes, estabeleceram uma grande rede de sociabilidade, mantida por uma série de personagens: artistas, músicos, coristas, dançarinas, boêmios, gigolôs, prostitutas de diversas nacionalidades, clientes, choferes, garçons, arrumadeiras, cozinheiras, manicures, costureiras, porteiros e meninos de recados.\n\n{{fonte:1}}\n\nO texto apresenta o bordel como meio de entretenimento para a população brasileira do século XIX, que possuía como uma de suas principais características sociais"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4147-Q023": {
+  "motivo": "imagem 1 é o símbolo '<' de 'T0 < T' (fora de lugar); imagem 2 é a figura do cilindro (mantida). Obs.: o cabeçalho de constantes (ex.: 'utilize (3) = 1,7', '1/2 cal') não aparece neste recorte e não pôde ser conferido",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "T<sub>0</sub> T\\.",
+    "\\(T_0 < T\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4151-Q017": {
+  "motivo": "alternativas lidas no recorte: a) 1/2 b) 1/3 c) 6/5 d) 3/20 e) 3/10 (imagens 1 e 2 eram D e E)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{1}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{6}{5}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{3}{20}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{3}{10}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P4216-Q013": {
+  "motivo": "alternativas lidas no recorte: 1/3, 2/3, 2/9, 4/9, 5/9 (imagem 1 era a E); lixo 'c) d) e)' removido do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n2\\s+c\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{2}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{2}{9}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{4}{9}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{5}{9}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4216-Q014": {
+  "motivo": "alternativas lidas no recorte: 3/7, 4/7, 5/7, 5/14, 9/14 (imagens 1-3 eram B, E, D); rótulos soltos removidos do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\{\\{img:1\\}\\}\\n\\nb\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{3}{7}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{4}{7}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{5}{7}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{5}{14}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{9}{14}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P4216-Q017": {
+  "motivo": "expressão lida no recorte: raiz de 4/(2−√6)² menos raiz de 4/(2+√6)²; alternativas: 0, 4, 2√6, 4√6, 2+2√6 (imagens 2 e 3 eram √6 de D/E, imagem 1 pedaço da expressão)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Qual é o valor da expressão \\(\\sqrt{\\frac{4}{(2-\\sqrt{6})^{2}}} - \\sqrt{\\frac{4}{(2+\\sqrt{6})^{2}}}\\) ?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0"
+   ],
+   [
+    "B",
+    "4"
+   ],
+   [
+    "C",
+    "\\(2\\sqrt{6}\\)"
+   ],
+   [
+    "D",
+    "\\(4\\sqrt{6}\\)"
+   ],
+   [
+    "E",
+    "\\(2 + 2\\sqrt{6}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P4221-Q019": {
+  "motivo": "alternativas lidas no recorte: 1/28, 7/28, 15/28, 9/14, 3/14 (imagens 1-5). Obs.: a figura das peças de dominó citada no enunciado ('figura ao lado') não está entre as imagens extraídas",
+  "statement_sub": [],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{28}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{7}{28}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{15}{28}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{9}{14}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{3}{14}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P4221-Q023": {
+  "motivo": "alternativas lidas no recorte: (a²√2)/8, (a²√3)/4, (a²√3)/2, a²√2, 2a²/4; lixo removido do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\n\\nd\\) a2.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{a^{2}\\sqrt{2}}{8}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{a^{2}\\sqrt{3}}{4}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{a^{2}\\sqrt{3}}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(a^{2}\\sqrt{2}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{2a^{2}}{4}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4231-Q020": {
+  "motivo": "alternativas lidas no recorte: a, 100/a, 100/(100+a), 100a/(100+a), (100+a)/a (imagens 1-4 eram B-E)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(a\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{100}{a}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{100}{100+a}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{100a}{100+a}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{100+a}{a}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P9671-Q017": {
+  "motivo": "parábola é y = 0,2x² + k (expoente perdido); alternativas lidas no recorte: 1/2, 11/20, 3/5, 13/20, 7/10 (imagens 2-4 eram B, D, E); imagem 1 é o gráfico (mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir traz a representação gráfica de cinco retângulos e de parte da parábola \\(y = 0{,}2x^{2} + k\\), na qual k é um número real.\n\n{{img:1}}\n\nSe a soma das medidas das áreas dos retângulos é igual a 14, então qual o valor de k?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{11}{20}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{3}{5}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{13}{20}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{7}{10}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "_fora": {
+  "P4231-Q016": "as definições de f(x) e g(x) têm trechos em branco no próprio PDF (sinais '=', 'x²−' e '+' não aparecem, mesmo em página renderizada); só se pode supor f(x)=x²−7x+12 e g(x)=f(x)+k"
+ }
+}

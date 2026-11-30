@@ -1,0 +1,181 @@
+{
+ "P9685-Q030": {
+  "motivo": "recorte: faltava a frase 'Entre os principais anseios dos seus defensores, encontram-se' e as alternativas D e E estavam erradas/coladas; quadrinhos conferidos em img1",
+  "statement_sub": [
+   [
+    "XIX\\.",
+    "XIX. Entre os principais anseios dos seus defensores, encontram-se"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "o ciclo econômico e a imigração."
+   ],
+   [
+    "B",
+    "a escravidão e o parlamentarismo."
+   ],
+   [
+    "C",
+    "o federalismo e a centralização política."
+   ],
+   [
+    "D",
+    "o militarismo e a delimitação de território."
+   ],
+   [
+    "E",
+    "a modernização e o desenvolvimento do país."
+   ]
+  ]
+ },
+ "P9685-Q034": {
+  "motivo": "recorte conferido: '(Fonte: EMBRAPA)' é a legenda da imagem SRTM; números 1, 2, 3 estão dentro da figura; texto e alternativas fiéis"
+ },
+ "P9685-Q035": {
+  "motivo": "recorte conferido: '(Fonte: INMET)' é a legenda da imagem de satélite; texto e alternativas fiéis"
+ },
+ "P9690-Q004": {
+  "motivo": "recorte conferido: texto, foto do crânio e legenda (fontes 1 e 2) fiéis; texto da imagem é só foto"
+ },
+ "P9690-Q012": {
+  "motivo": "recorte: a caixa 'Dado: Equação de Nernst' estava na img2 (e 'Se log x = y' cortada); transcrita como texto/LaTeX e img2 removida; img1 (pilha com voltímetro) mantida, traz ao final o fragmento da caixa 'Se log x=y' cortado",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}",
+    "Dado: *Equação de Nernst*: \\\\( E = E^0 - \\\\frac{0{,}06}{n}\\\\log Q \\\\)\n\nSe \\\\( \\\\log x = y \\\\), então \\\\( x = 10^{y} \\\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9692-Q003": {
+  "motivo": "recorte: enunciado e alternativas estavam em imagens-fragmento (img1 = 2ª linha do enunciado, img2 = alternativas) e a lacuna 'fazê- “ ”' do Texto 6 (p.4 do PDF: 'fazê-lo “falar”.'); transcrito como texto",
+  "statement_sub": [
+   [
+    "fazê- “ ”",
+    "fazê-lo “falar”."
+   ],
+   [
+    "(?s)É verdade que um texto não se faz.*\\Z",
+    "É verdade que um texto não se faz apenas de palavras, mas as palavras são um componente essencial para expressar variados sentidos. O sentido de “protagonismo indígena”, por exemplo, tão importante no **Texto 6**, está alinhado à seguinte ideia do texto:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“os povos indígenas comparecem como objeto do interesse de outros agentes” (1º parágrafo)."
+   ],
+   [
+    "B",
+    "“trazer o indígena à cena histórica e fazê-lo ‘falar’” (1º parágrafo)."
+   ],
+   [
+    "C",
+    "“abandono de uma postura que assume [...] a Europa como a matriz da História do Brasil” (2º parágrafo)."
+   ],
+   [
+    "D",
+    "“Este último movimento se mostra fundamental para a escrita da história indígena” (3º parágrafo)."
+   ],
+   [
+    "E",
+    "“os indígenas são descritos como coadjuvantes exóticos, passivos e atemporais dessas ações” (4º parágrafo)."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P9692-Q025": {
+  "motivo": "recorte: texto base (Ferraz) estava em img2 e o enunciado truncado; transcrito como texto. img1 é a foto do cemitério (traz a palavra 'acompanha.' cortada no topo do recorte). Ordem das fontes 1/2 mantida como no extrator (não verificável)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{fonte:1\\}\\}",
+    "{{img:1}}\n\nObserve a foto a seguir, do Cemitério de Belém de São Francisco, no sertão pernambucano, e faça a leitura do texto que a acompanha.\n\nPara Michel Duarte Ferraz, “essa necrópole já estava em pleno funcionamento em 1905 (...) Aos poucos o cemitério foi ganhando construções vultosas que lembram pequenos templos ou casas. Algumas delas - em estilos neoclássico, gótico ou eclético - são tão requintadas que deixam os visitantes a imaginar como tais obras teriam sido erguidas em pleno sertão nordestino, tão carente de recursos (humanos, materiais e tecnológicos) no final do séc. XIX e início do XX.\n\n{{fonte:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9692-Q027": {
+  "motivo": "recorte: trechos I e II estavam em img1 e o III truncado; transcrito os três trechos como texto e img1 removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\nSobre esses trechos",
+    "Leia a seguir três trechos de poemas de Hesíodo (750 – 650 a.C.), um dos mais importantes poetas da literatura grega antiga.\n\nI. “Reia submetida a Crono pariu brilhantes filhos: Héstia, Deméter e Hera [...] o forte Hades [...] o troante Treme-Terra (Posêidon) [...] e o sábio Zeus, pai dos Deuses e dos homens, sob cujo trovão até a ampla terra se abala” (*Teogonia*, 453-458).\n\nII. “Primeira de ouro a raça dos homens mortais criaram os imortais que mantêm olímpicas moradas. Eram do tempo de Cronos, quando no céu este reinava” (*Os Trabalhos e os Dias*, 108-111).\n\nIII. “Agora cantem sobre a tribo das mulheres, musas olímpicas de voz doce, filhas de Zeus portador da égide, aquelas que eram as melhores naqueles dias [...] e soltaram seus cintos [...] misturando-se aos deuses [...]” (*O catálogo das mulheres*).\n\nSobre esses trechos"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9692-Q030": {
+  "motivo": "recorte: texto ao lado da foto truncado ('Igreja' / '” – escreveu...'); reescrito conforme o recorte. img1 é a foto de Mértola (traz fragmentos de texto cortados à direita, defeito do recorte da imagem)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\{\\{fonte:2\\}\\}",
+    "Observe imagem a seguir e leia o texto que a acompanha.\n\n{{img:1}}\n\n{{fonte:1}}\n\nEntre 1509 e 1510, ao desenhar Mértola para o seu Livro das Fortalezas, Duarte de Armas, escudeiro da casa real de Dom Manuel I, fez uma anotação curiosa junto do edifício da Igreja Matriz: “Igreja que foi mesquita” – escreveu. Não escapou assim ao observador uma característica vital do templo religioso cristão que domina a vila alentejana. É um dos indícios documentais mais antigos da prática, certamente comum, de conversão de templos religiosos islâmicos.\n\n{{fonte:2}}"
+   ]
+  ]
+ },
+ "P9692-Q041": {
+  "motivo": "recorte: 'L' solto e img1 eram fragmento da 1ª linha ('Leia o trecho a seguir, da “Crítica da filosofia do direito de Hegel”, de Karl Marx.'); transcrito como texto e img1 removida; resto fiel",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?No estamento",
+    "Leia o trecho a seguir, da “Crítica da filosofia do direito de Hegel”, de Karl Marx.\n\nNo estamento"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9694-Q007": {
+  "motivo": "recorte: figura das 3 prateleiras completa (img1, sem rótulos); frase 'Alice concluiu que tem 1,8 kg...' estava quebrada em dois parágrafos e os rótulos Prateleira 1/2/3 soltos antes da imagem; reorganizados: texto contínuo, imagem, depois rótulos",
+  "statement_sub": [
+   [
+    "(?s)concluiu que\\n\\ntem 1,8 kg.*\\{\\{img:1\\}\\}",
+    "concluiu que tem 1,8 kg na primeira, 2,2 kg na segunda e 1,7 kg na terceira prateleira.\n\n{{img:1}}\n\n***Prateleira 1***\n\n***Prateleira 2***\n\n***Prateleira 3***"
+   ]
+  ]
+ },
+ "P9700-Q006": {
+  "motivo": "recorte: a tabela Causa/Efeito estava partida (coluna Efeito na img1, causas soltas no texto); transcrita como texto e img1 removida; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\n\\nLeia o texto a seguir",
+    "Leia o texto a seguir"
+   ],
+   [
+    "(?s)\\*\\*Causa\\*\\*.*?\\n\\nRelacione",
+    "**Causa**  \nI - áreas de várzeas secas e compactação do solo devido à exploração madeireira  \nII - produção de gado de corte em pastagem  \nIII - incêndios florestais  \nIV - desmatamento e diminuição da área de floresta\n\n**Efeito**  \nA - emissão de carbono negro ou partículas pequenas de fuligem na atmosfera  \nB - aumento das emissões de óxido nitroso na atmosfera  \nC - emissão de gás metano na atmosfera  \nD - diminuição da emissão de gases e partículas responsáveis pela condensação de nuvens\n\nRelacione"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9700-Q008": {
+  "motivo": "recorte: img1 traz os dois diagramas com rótulos A e B dentro; removido o '**A**' solto do texto; resto fiel",
+  "statement_sub": [
+   [
+    "\\*\\*A\\*\\*\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P9708-Q014": {
+  "motivo": "recorte conferido: 'Fonte: Braindead Brocolli' é a legenda da imagem; texto e alternativas fiéis"
+ },
+ "_fora": {
+  "P9690-Q011": "imagens cortadas/misturadas: estrutura (I) está na img2 com o CH3 cortado e sem rótulos (I)-(IV); img1 traz (II),(III),(IV) sem rótulos; precisa recortar a figura inteira da página",
+  "P9690-Q016": "img2 (2ª etapa) cortada à direita, faltando o produto HCOOH; a seta e condições da 1ª etapa estão soltas no texto; precisa recorte da figura inteira",
+  "P9690-Q058": "imagem da escultura (A fome e o brado) não existe no PDF (espaço em branco); a figura da pág. 31 é só RASCUNHO; sem figura a questão não é respondível",
+  "P9698-Q014": "img1 é um recorte composto das questões 14 e 15 (contém enunciado e a figura do gráfico da Q15); enunciado extraído truncado; precisa recortar só a malha/vetores da Q14"
+ }
+}

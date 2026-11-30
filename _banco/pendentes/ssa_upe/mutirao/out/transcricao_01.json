@@ -1,0 +1,383 @@
+{
+ "P4012-Q012": {
+  "motivo": "Recorte lido: alternativas a-e estavam desenhadas (img1); transcritas. Poema (Texto 6) conferido, fiel.",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\n*\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "romântica, de caráter popular, voltada para a imaginação e os sentimentos."
+   ],
+   [
+    "B",
+    "realista, em que predominam a objetividade e a análise crítica da realidade."
+   ],
+   [
+    "C",
+    "naturalista, que aplica o pensamento científico à análise da sociedade."
+   ],
+   [
+    "D",
+    "parnasiana, que busca laboriosamente a perfeição formal na poesia."
+   ],
+   [
+    "E",
+    "simbolista, que tematiza o inconsciente e busca a transcendência."
+   ]
+  ]
+ },
+ "P4012-Q034": {
+  "motivo": "Recorte lido: alternativas a-e estavam desenhadas (img1); transcritas. Removido resíduo '.**' do início do enunciado.",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\A\\.\\*\\*\\s*",
+    ""
+   ],
+   [
+    "\\n*\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "disputa entre missionários e nativos."
+   ],
+   [
+    "B",
+    "conquista liderada pelos bandeirantes paulistas."
+   ],
+   [
+    "C",
+    "intercâmbio cultural entre nativos e colonos."
+   ],
+   [
+    "D",
+    "movimento de resistência contra a dominação."
+   ],
+   [
+    "E",
+    "agrupamento de soldados indígenas e portugueses."
+   ]
+  ]
+ },
+ "P4012-Q038": {
+  "motivo": "Recorte lido: alternativas a-e estavam desenhadas (img2); transcritas. Mapas (img1) mantidos.",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\n*\\{\\{img:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "fins identitários."
+   ],
+   [
+    "B",
+    "território linguístico."
+   ],
+   [
+    "C",
+    "interesses econômicos."
+   ],
+   [
+    "D",
+    "acordo geopolítico."
+   ],
+   [
+    "E",
+    "remembramento."
+   ]
+  ]
+ },
+ "P4013-Q002": {
+  "motivo": "Recorte lido: fórmula (img1) transcrita em LaTeX; alternativas (img2) transcritas; '1.600 m²' estava quebrado pelo extrator.",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\( H = 1{,}20 \\cdot \\left(1.400 + 140 \\times \\sqrt{\\text{área}(m^2)}\\right) \\)"
+   ],
+   [
+    "(?s)\\n*\\{\\{img:2\\}\\}.*1\\.600 m\\s*\\?",
+    " 1.600 m<sup>2</sup>?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "R$ 8.400,00"
+   ],
+   [
+    "B",
+    "R$ 8.600,00"
+   ],
+   [
+    "C",
+    "R$ 9.000,00"
+   ],
+   [
+    "D",
+    "R$ 9.200,00"
+   ],
+   [
+    "E",
+    "R$ 9.400,00"
+   ]
+  ]
+ },
+ "P4013-Q017": {
+  "motivo": "Recorte lido: alternativas a-e estavam desenhadas (img1); transcritas (mantido 'x' como no PDF).",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\n*\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1,0566 x 10<sup>-2</sup>"
+   ],
+   [
+    "B",
+    "1,0566 x 10<sup>4</sup>"
+   ],
+   [
+    "C",
+    "1,80 x 10<sup>-2</sup>"
+   ],
+   [
+    "D",
+    "1,80 x 10<sup>4</sup>"
+   ],
+   [
+    "E",
+    "1,80 x 10<sup>-6</sup>"
+   ]
+  ]
+ },
+ "P4013-Q018": {
+  "motivo": "Recorte lido: quadro (img1) transcrito como tabela; alternativas (img2) transcritas.",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Valor da Bolsa (R$) | Frequência de Estudantes Atendidos |\n|---|---|\n| 50,00 | 30 |\n| 100,00 | 60 |\n| 150,00 | 10 |"
+   ],
+   [
+    "\\n*\\{\\{img:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,25%"
+   ],
+   [
+    "B",
+    "0,33%"
+   ],
+   [
+    "C",
+    "12,75%"
+   ],
+   [
+    "D",
+    "25,15%"
+   ],
+   [
+    "E",
+    "46,7%"
+   ]
+  ]
+ },
+ "P4014-Q009": {
+  "motivo": "Recorte lido: alternativas (img1) eram desenhadas; transcritas em LaTeX.",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\( P_n = P_o \\cdot 10^{n} \\)"
+   ],
+   [
+    "B",
+    "\\( P_n = P_o \\cdot 10^{-n} \\)"
+   ],
+   [
+    "C",
+    "\\( P_n = P_o \\cdot (0{,}9)^{n} \\)"
+   ],
+   [
+    "D",
+    "\\( P_n = P_o \\cdot 9^{n} \\)"
+   ],
+   [
+    "E",
+    "\\( P_n = P_o \\cdot (0{,}10)^{n} \\)"
+   ]
+  ]
+ },
+ "P4014-Q016": {
+  "motivo": "Recorte lido: fórmula de B(i) (img1), final do enunciado (img2+img3, que o extrator pôs fora de ordem) e alternativas (img4-8) transcritos em LaTeX.",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\[ B(i) = \\log_{10}\\left(1 + \\frac{1}{i}\\right), \\; i \\in \\{1, 2, \\ldots, 9\\} \\]"
+   ],
+   [
+    "\\{\\{img:2\\}\\}\\s*\\{\\{img:3\\}\\}\\s*",
+    ""
+   ],
+   [
+    "Lei de Benford,",
+    "Lei de Benford, \\( B(1) + B(2) + \\cdots + B(n) \\), com \\( n \\in \\{1, 2, \\ldots, 9\\} \\), é igual a que valor?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\( \\log_{10}\\left(\\frac{n}{9}\\right) \\)"
+   ],
+   [
+    "B",
+    "\\( \\log_{10}(1-n) \\)"
+   ],
+   [
+    "C",
+    "\\( \\log_{10}(n+1) \\)"
+   ],
+   [
+    "D",
+    "\\( \\log_{10}(9n) \\)"
+   ],
+   [
+    "E",
+    "\\( \\log_{10}(n+9) \\)"
+   ]
+  ]
+ },
+ "P4152-Q003": {
+  "motivo": "Recorte e página 4 lidos: faltavam os itens 4 a 7, a pergunta final e as alternativas (que o extrator separou em questões falsas Q004-Q006); completados. Removido resíduo '.**'.",
+  "statement_sub": [
+   [
+    "\\A\\.\\*\\*\\s*",
+    ""
+   ],
+   [
+    "dimorfismo sexual;",
+    "dimorfismo sexual;  \n4. O ciclo de vida envolve mais de um hospedeiro;  \n5. O ciclo de vida envolve mais de um estágio larval;  \n6. Os ovos do parasita são evacuados junto com as fezes do hospedeiro;  \n7. A falta de saneamento básico dificulta o controle da doença.\n\nA parasitose a que se referem é a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "oxiurose."
+   ],
+   [
+    "B",
+    "teníase."
+   ],
+   [
+    "C",
+    "giardíase."
+   ],
+   [
+    "D",
+    "ascaridíase."
+   ],
+   [
+    "E",
+    "esquistossomose."
+   ]
+  ]
+ },
+ "P4221-Q001": {
+  "motivo": "Recorte e página 7 lidos: faltavam itens 2-4, 'Estão CORRETAS:' e alternativas; completados.",
+  "statement_sub": [
+   [
+    "forte oposição entre “dor” e “doação”\\.",
+    "forte oposição entre “dor” e “doação”.  \n2. a introdução, iniciada com um período curto e formulada com itens lexicais do campo semântico da dor: “sofrimentos lancinantes podem ser vistos como provações.”.  \n3. o anúncio do tema protelado até o final do 1º parágrafo, o que gera certo suspense no texto: “é assim (...) nos casos de transplante de órgãos.”.  \n4. subestimar a importância do gesto da doação, para que o leitor se sinta capaz de fazê-lo: “é verdade que não é fácil sair da dor à doação.” (5º parágrafo).\n\nEstão **CORRETAS**:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1, 2 e 3, apenas."
+   ],
+   [
+    "B",
+    "1, 2 e 4, apenas."
+   ],
+   [
+    "C",
+    "1 e 4, apenas."
+   ],
+   [
+    "D",
+    "2 e 3, apenas."
+   ],
+   [
+    "E",
+    "1, 2, 3 e 4."
+   ]
+  ]
+ },
+ "_fora": {
+  "P4013-Q010": "Figura 1 (quadrado ABCD vazio com rótulos A,B,C,D) é desenho vetorial que não foi extraído; a sequência de figuras fica incompleta. Precisa recorte de figura.",
+  "P4087-Q017": "img1 mistura o fim do enunciado ('que as relaciona é y=5/x, com x>0?') com os gráficos a) e b); alternativas são gráficos. Precisa novo recorte das figuras.",
+  "P4091-Q016": "Alternativas são figuras (quadriculados) em imagens compostas com rótulos embutidos e ordem trocada (img4 traz duas figuras); precisa recorte de figura.",
+  "P4091-Q032": "Enunciado extraído é de outra questão (Texto 1/inglês), não corresponde ao recorte (física, colisão de blocos, gráficos a-e); extração desalinhada.",
+  "P4150-Q027": "Alternativas são pinturas em imagens com rótulos (d, e) e legenda 'Fonte' cortada embutidos, e legendas soltas no texto; precisa recorte de figura.",
+  "P4151-Q002": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 2 da Q01).",
+  "P4151-Q003": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 3 da Q01).",
+  "P4152-Q004": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 4 da Q003; já incluído na Q003).",
+  "P4152-Q005": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 5 da Q003; já incluído na Q003).",
+  "P4152-Q006": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 6 da Q003; já incluído na Q003).",
+  "P4155-Q002": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 2 da Q01).",
+  "P4155-Q003": "fragmento (item de lista numerada) separado como se fosse questão; pertence à questão anterior, não existe como questão própria (item 3 da Q01)."
+ }
+}

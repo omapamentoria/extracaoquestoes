@@ -1,0 +1,101 @@
+{
+ "P4011-Q031": {
+  "motivo": "recorte conferido: 'Compositor: Caetano Veloso' faz parte da letra (abaixo dela), imagem 1 é a notícia do G1 inteira, fonte 'Disponível em' abaixo; texto fiel"
+ },
+ "P4012-Q022-ING": {
+  "motivo": "recorte conferido: o enunciado da questão 22 é só o trecho sublinhado e as alternativas; a tirinha Peanuts (Text 10) após a alternativa E pertence à questão seguinte e foi corretamente descartada"
+ },
+ "P4013-Q024": {
+  "motivo": "imagem 1 é a coluna 'Animal' do quadro (estrela-do-mar, gafanhoto, rã, peixe, aranha, de cima para baixo), inteira, com a fonte 'Disponíveis em: www.google.com.br' abaixo; a coluna 'Tipo de ovo' são as alternativas A-E na mesma ordem das linhas. O rótulo solto '**Tipo de ovo**' é cabeçalho da coluna e foi removido do fim do enunciado",
+  "statement_sub": [
+   [
+    "\\n\\n\\*\\*Tipo de ovo\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P4014-Q030": {
+  "motivo": "recorte conferido: 'Fonte: Google Imagens' é legenda da foto; texto e alternativas fiéis"
+ },
+ "P4014-Q034": {
+  "motivo": "recorte conferido: a charge após a alternativa E pertence à questão 36 e foi corretamente descartada; texto fiel"
+ },
+ "P4073-Q018": {
+  "motivo": "recorte conferido: os rótulos 4 cm, 6 cm, 60° e a caixa 'Considere √3 = 1,7' fazem parte das figuras/enunciado; imagem 1 traz retângulo e paralelogramo com as medidas"
+ },
+ "P4073-Q044": {
+  "motivo": "recorte conferido: figura ausente após E é só o aviso 'ATENÇÃO!' do caderno, corretamente descartado; texto fiel"
+ },
+ "P4074-Q046": {
+  "motivo": "recorte conferido: foto do povo indígena de Pesqueira com fonte abaixo; 'ATENÇÃO!' é aviso do caderno, descartado"
+ },
+ "P4077-Q010": {
+  "motivo": "a imagem 1 é o quadro CÉLULAS/DESENHOS/FUNÇÕES, cortado: faltam nela os nomes 1 a 5 (dois deles quebrados em linhas) e o fim da função V, que ficaram soltos no enunciado fora de ordem. Reorganizei com os nomes das células e o fim da função V em texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tecido nervoso é um dos mais especializados e complexos do corpo humano. Por meio dele, percebemos o mundo, aprendemos e armazenamos memórias. Sua origem é ectodérmica, sendo constituído por células altamente especializadas, responsáveis pela recepção e resposta adequada aos estímulos, atuando na condução do impulso nervoso.\n\nEm relação às células gliais, estabeleça relação entre o nome, o desenho e as funções de cada uma.\n\n{{img:1}}\n\nCélulas: **1. Oligodendrócitos**; **2. Astrócitos**; **3. Células de Schwann**; **4. Células Ependimárias**; **5. Células da Micróglia**.\n\nContinuação da função **V**: \"...absorvem excessos localizados de neurotransmissores e sintetizam moléculas neuroativas.\"\n\n{{fonte:1}}\n\nAssinale a alternativa que apresenta a associação **CORRETA**."
+   ]
+  ]
+ },
+ "P4077-Q013": {
+  "motivo": "recorte conferido: 'No fenômeno ilustrado,' é a frase final do enunciado antes das alternativas; foto do tubo de ensaio com fonte 'Disponível em: misteriosdomundo.org' abaixo"
+ },
+ "P4077-Q028": {
+  "motivo": "imagem 2 é apenas a URL da fonte impressa como imagem (duplica o texto solto); URL quebrada em 'artid=8983' + '6' = artid=89836. Removi a imagem 2 e juntei a URL",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\nhttp://www\\.agelioforos\\.gr/default\\.asp\\?pid=7&ct=36&artid=8983 6",
+    "http://www.agelioforos.gr/default.asp?pid=7&ct=36&artid=89836"
+   ]
+  ]
+ },
+ "P4077-Q036": {
+  "motivo": "no PDF a pergunta vem primeiro e o esquema (imagem 1, com todo o texto dentro) depois, antes das alternativas; ordem corrigida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A qual princípio da Ciência Geográfica estão relacionadas as características apresentadas no esboço esquemático a seguir?\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P4077-Q040": {
+  "motivo": "recorte conferido: organograma na imagem 1 com o texto dentro, inteiro; enunciado e alternativas fiéis"
+ },
+ "P4077-Q046": {
+  "motivo": "recorte conferido: 'ATENÇÃO!' é aviso do caderno, não há figura da questão; texto fiel"
+ },
+ "P4078-Q019": {
+  "motivo": "recorte conferido: tabela de IMC (imagem 1, com a fórmula dentro) inteira, com fonte abaixo; texto fiel"
+ },
+ "P4078-Q044": {
+  "motivo": "recorte conferido: o texto está numa caixa com a fonte CARVALHO abaixo; 'ATENÇÃO!' descartado"
+ },
+ "P4079-Q009": {
+  "motivo": "recorte conferido: figura do corpo humano com os rótulos I-VI dentro e fonte 'Figura modificada de Benjamin Cummings (2001)'; alternativas fiéis"
+ },
+ "P4079-Q023": {
+  "motivo": "recorte conferido: a linha da Wikipédia é a fonte da imagem do Estandarte de Ur; texto fiel"
+ },
+ "P4079-Q027": {
+  "motivo": "recorte conferido: a URL abaixo é a fonte da imagem da Tapeçaria de Bayeux; o cabeçalho 'SSA 2017 – 1ª Fase' no topo do recorte não é da questão"
+ },
+ "P4079-Q046": {
+  "motivo": "o texto-base no PDF começa com 'As danças africanas...'; o 'As' inicial faltava na extração",
+  "statement_sub": [
+   [
+    "danças africanas desenvolvidas",
+    "As danças africanas desenvolvidas"
+   ]
+  ]
+ },
+ "P4082-Q044": {
+  "motivo": "recorte conferido: gravura do teatro grego com fonte 'Disponível em: professorbiriba.com.br'; 'ATENÇÃO!' descartado; texto fiel"
+ },
+ "_fora": {
+  "P4082-Q018": "as alternativas a-e são gráficos de pizza desenhados na imagem 2, sem texto extraível; as legendas de a) e e) são idênticas (112,5/67,5/157,5/22,5) e só o desenho distingue, então não dá para transcrever com certeza"
+ }
+}

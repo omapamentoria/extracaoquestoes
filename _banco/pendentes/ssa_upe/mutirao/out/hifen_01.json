@@ -1,0 +1,147 @@
+{
+ "P4011-Q002": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4013-Q043": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4078-Q028": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4087-Q036": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4088-Q027": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4142-Q022": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4142-Q041": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4207-Q041": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4213-Q035": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4217-Q031": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4222-Q001": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4227-Q053": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4231-Q036": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P9690-Q008": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P9690-Q009": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P9700-Q057": {
+  "motivo": "recorte conferido: hífens corretos"
+ },
+ "P4150-Q003": {
+  "motivo": "hífens do recorte conferidos (bugio-preto, bugio-ruivo); o extrator embaralhou as duas colunas (legenda da foto misturada ao texto): texto reconstruído do recorte",
+  "statement_sub": [
+   [
+    "(?s)circulação\\n\\nwww\\.icmbio.*?alouatta-guariba-papel de",
+    "circulação do vírus da febre amarela, podendo ainda eliminar o papel de"
+   ],
+   [
+    "\\*Alouatta\\* \\*guariba clamitans\\*",
+    "*Alouatta guariba clamitans*"
+   ]
+  ]
+ },
+ "P4155-Q036": {
+  "motivo": "recorte mostra só a questão; hífen 'pró-sustentabilidade' conferido; juntadas quebras de parágrafo no meio de frases do texto 2 (in the region / bird populations / repeated journeys)",
+  "statement_sub": [
+   [
+    "in the\\n\\nregion",
+    "in the region"
+   ],
+   [
+    "bird\\n\\npopulations",
+    "bird populations"
+   ],
+   [
+    "repeated\\n\\njourneys",
+    "repeated journeys"
+   ]
+  ]
+ },
+ "P4208-Q012": {
+  "motivo": "hífens conferidos (imprimindo-lhes, Acresce-se); afirmativa III estava colada na II e itálico partido em Vidas Secas",
+  "statement_sub": [
+   [
+    "escola\\. III\\. Há",
+    "escola.\\n\\nIII. Há"
+   ],
+   [
+    "\\*Vidas\\* \\*Secas\\* e \\*Famigerado",
+    "*Vidas Secas* e *Famigerado"
+   ]
+  ]
+ },
+ "P4222-Q055": {
+  "motivo": "hífens conferidos; alternativa E estava misturada com a URL da legenda da foto",
+  "alternativas": {
+   "E": "o comportamento apresentado na imagem é conhecido pela Sociologia como sistema escravocrata em que os indivíduos se tornam alienados, sem ideias próprias e sem condições de racionalizar seus próprios comportamentos."
+  }
+ },
+ "P4231-Q035": {
+  "motivo": "recorte mostra só a questão 35 (tirinha); hífens conferidos (democrático-parlamentar); enunciado trazia o texto e as questões 32-34 de Espanhol e o título FILOSOFIA, removidos; imagens 1 e 2 são do texto de Espanhol",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a tirinha e assinale a alternativa **CORRETA**.\n\n{{img:3}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P9694-Q010": {
+  "motivo": "hífens da URL conferidos; juntadas quebras de parágrafo no meio das frases",
+  "statement_sub": [
+   [
+    "São Paulo,\\n\\nrelativos",
+    "São Paulo, relativos"
+   ],
+   [
+    "mês de\\n\\nabril",
+    "mês de abril"
+   ],
+   [
+    "Acesso\\n\\nem:",
+    "Acesso em:"
+   ]
+  ]
+ },
+ "P9708-Q017": {
+  "motivo": "hífens da URL conferidos; parágrafo e legenda estavam intercalados (duas colunas): reconstruído do recorte",
+  "statement_sub": [
+   [
+    "(?s)hidrólise do\\n\\nDisponível em:.*?manutenção da vida\\.",
+    "hidrólise do grupo éster, produzindo metanol, enquanto o consumo excessivo de sorbitol, que tem quatro carbonos quirais, pode ter efeitos diuréticos, causando perda de eletrólitos importantes para a manutenção da vida.\n\nDisponível em: https://www.tnh1.com.br/noticia/nid/oms-alerta-quais-adocantes-voce-nao-deve-usar-veja-a-lista/. Acesso em: 4 set. 2023."
+   ]
+  ]
+ },
+ "P9708-Q044": {
+  "motivo": "hífens conferidos (leste-nordeste); alternativa E tinha quebra de parágrafo no meio",
+  "alt_sub": {
+   "E": [
+    "atmosférica\\n\\nglobal\\.",
+    "atmosférica global."
+   ]
+  }
+ }
+}

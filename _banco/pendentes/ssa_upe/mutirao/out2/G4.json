@@ -1,0 +1,640 @@
+{
+ "P4205-Q013": {
+  "motivo": "recorte conferido: 5 figuras poligonais a)-e) recortadas da página 15 (as extraídas estavam faltando/embaralhadas); enunciado fiel",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/ssa2_P4205_Q013_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4205-Q020": {
+  "motivo": "quadro conferido no recorte e transcrito como tabela; enunciado fiel",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| Competidor/Desempenho | Prova 1 | Prova 2 | Prova 3 | Mediana | Desvio-Padrão |\n|---|---|---|---|---|---|\n| João | 3,0 | 6,0 | 6,0 | 6,0 | 1,91 |\n| Miguel | 3,0 | 9,0 | 3,0 | 3,0 | 3,83 |\n| Paulo | 7,0 | 4,0 | 4,0 | 4,0 | 1,41 |\n| Artur | 5,0 | 4,0 | 6,0 | 5,0 | 0,82 |\n| Caio | 5,0 | 7,0 | 3,0 | 5,0 | 1,63 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4205-Q021": {
+  "motivo": "recorte conferido: caixa 'Considere π = 3'",
+  "statement_sub": [
+   [
+    "\\(cid:2024\\) = 3",
+    "\\(\\pi = 3\\)"
+   ]
+  ]
+ },
+ "P4205-Q025": {
+  "motivo": "recorte conferido; alternativas A–E reconstruídas (extrator juntou em 2); hífen de intervalo '10–15%' unido",
+  "alternativas_lista": [
+   [
+    "A",
+    "I, II, and III."
+   ],
+   [
+    "B",
+    "III and IV."
+   ],
+   [
+    "C",
+    "I and IV."
+   ],
+   [
+    "D",
+    "III, IV, and V."
+   ],
+   [
+    "E",
+    "II and V."
+   ]
+  ],
+  "statement_sub": [
+   [
+    "10– 15%",
+    "10–15%"
+   ]
+  ]
+ },
+ "P4205-Q027": {
+  "motivo": "recorte conferido; alternativas A–E reconstruídas; 10–15% unido",
+  "alternativas_lista": [
+   [
+    "A",
+    "Amplo"
+   ],
+   [
+    "B",
+    "Verdadeiro"
+   ],
+   [
+    "C",
+    "Justo"
+   ],
+   [
+    "D",
+    "Correto"
+   ],
+   [
+    "E",
+    "Imprescindível"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "10– 15%",
+    "10–15%"
+   ]
+  ]
+ },
+ "P4205-Q028": {
+  "motivo": "recorte conferido; alternativas A–E reconstruídas; 10–15% unido",
+  "alternativas_lista": [
+   [
+    "A",
+    "students."
+   ],
+   [
+    "B",
+    "vestibular."
+   ],
+   [
+    "C",
+    "examination."
+   ],
+   [
+    "D",
+    "entrance system."
+   ],
+   [
+    "E",
+    "Brazilian universities."
+   ]
+  ],
+  "statement_sub": [
+   [
+    "10– 15%",
+    "10–15%"
+   ]
+  ]
+ },
+ "P4205-Q029": {
+  "motivo": "enunciado estava ligado ao Texto 2 (Bat Man/robôs) por engano; esta questão pertence ao Texto 1 (Vestibular, questões 25 a 29) — texto-base reinserido com sua imagem; alternativas A–E reconstruídas; remove imagem do Texto 2",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1 (questões de 25 a 29)**\n\n{{imgx:1}}\n\nThe **Vestibular** (from Portuguese: *vestíbulo*, \"entrance hall\") is a competitive examination and is the primary and widespread entrance system used by Brazilian universities to select their students.\n\nThe Vestibular usually takes place from November to January, right before the start of school year in February or March, although certain universities hold it every semester. The exams often span several days, usually three, with different disciplines being tested each day.\n\nOrigin  \nThe Vestibular was implanted primarily as a way to prevent nepotism or some other form of unfair or beneficial selection of candidates. It was considered by law the only authorized selection method until 1996, when the new Education Law was passed.\n\nCriticism  \nWhile the Vestibular is generally considered to be a fair and unbiased system to select students, there are controversies.\n\nThere is some criticism to the alleged standardization of the high school curriculum for the whole country to match the Vestibular agenda. As most types of academic evaluation, the vestibular suffers from the same limitations as a regular test; that is, factors such as stress come into play. It also seems to favor candidates that come from a wealthier background, who had access to better and deeper education in private schools, as opposed to the comparatively poor public high school educational system, although many university boards claim that it doesn't matter which background the candidates have, since their Vestibular aims to select the best students based solely on their knowledge.\n\nTo ease this problem, some universities such as the Federal University of Minas Gerais, provide a 10–15% bonus for students who received their middle and high education in public schools. There is also the alternative of taking classes at cram schools called *cursinhos*. Those are revisions of Vestibular subjects, given through periods of 9 months (the regular year-long one), 6 months (the semi-intensive one), and 3 months (known as intensive). These \"cursinhos\" are given usually for the most prestigious schools and can be done after concluding high school or as a complement of the last year of it.\n\n(Disponível em: http://en.wikipedia.org/wiki/Vestibular)\n\nThe word “their” (first paragraph) is"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2015/P4205/img/T8_img1.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a possessive adjective."
+   ],
+   [
+    "B",
+    "a possessive pronoun."
+   ],
+   [
+    "C",
+    "a preposition."
+   ],
+   [
+    "D",
+    "an object pronoun."
+   ],
+   [
+    "E",
+    "a noun."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4207-Q017": {
+  "motivo": "recorte conferido: enunciado fiel; 5 conjuntos de estruturas a)-e) recortados da página 10",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4207/img/ssa2_P4207_Q017_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P4208-Q016": {
+  "motivo": "recorte conferido: enunciado fiel; 5 gráficos a)-e) recortados da página 15",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q016_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P4208-Q025": {
+  "motivo": "enunciado extraído estava ligado ao texto espanhol (T7) por engano; Q25 de inglês pertence ao Texto 1 'Sexting' (p.18), reinserido com foto recortada; alternativas A–E reconstruídas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1 (questões de 25 a 29)**\n\n{{imgx:1}}\n\n**Sexting**\n\nSexting is the sending of provocative or sexual photos, messages or videos. They are generally sent using a mobile phone but can also include posting this type of material online. While sharing suggestive images or text messages may seem like innocent flirting or be considered funny for young people, sexting can have serious social and legal consequences.  \nWhat do I need to know?\n\n**Stay calm and delete**\n\nIf you have sent a picture or video you regret to a friend or your girlfriend/boyfriend ask them to delete it immediately. If it is posted online then un-tag yourself and report it so it can be removed. Ask friends you trust to help hunt down images and also delete and/or report those images. If you think it would help you could tell a trusted adult at school and they may be able to send a note to students directing them to delete any private photos or videos they have received without naming you.\n\n**Report it**\n\nIf someone else has posted sexual or naked photos or videos of you online, report them to the service they posted it on. If they are at your school you can report them to a teacher if you choose to. It is not OK for them to share your image without your permission.\n\n**Try to relax and talk to someone**\n\nIf the video or image has already spread online, try to stay calm. You might like to have a free and confidential talk with <u>Kids Helpline</u>. You can phone them on 1800 551 800 for advice and how to handle the situation.\n\nYou might also want to tell your parents. It is possible they may find out some other way. They might be upset, angry or in shock, so you might like to ask a trusted friend or relative to help.\n\n**What if the police get involved?**\n\nThe Police sometimes need to become involved in sexting cases where creating and/or distributing sexual images with minors constitutes the production and/or distribution of child pornography. This differs under state laws.\n\nWhere the Police are involved, it’s best to be honest. Tell them how the video/image was made and where it might have been sent/posted. They will want to know who was involved and whether there was consent from all involved. Their concern is preventing any harm to you and other young people.\n\n**Take care of yourself**\n\nAvoid looking at the video/image and any comments. Distract yourself by spending time with friends and family that you trust. Remember to stay positive. Many people have had similar experiences. Stay strong, you will be ok.\n\nhttp://esafety.gov.au/esafety-information/esafety-issues/sexting. Acesso em: 27/07/15\n\nAccording to the text, sexting\n\nI. is the sending of provocative or sexual photos, messages or videos.  \nII. is the gesture of posting messages or sexual photos online.  \nIII. can have serious social and legal consequences.  \nIV. can make people get into serious troubles.  \nV. is not a joke and is very dangerous.\n\nIt is **CORRECT**"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2016/P4208/img/ssa2_P4208_Q025_a.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "only I."
+   ],
+   [
+    "B",
+    "only I and II."
+   ],
+   [
+    "C",
+    "only I, II, and III."
+   ],
+   [
+    "D",
+    "only I, II, III, and IV."
+   ],
+   [
+    "E",
+    "I, II, III, IV, and V."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4212-Q034": {
+  "motivo": "enunciado extraído vinha misturado com poemas de outras questões e imagem do poema; refeito com o enunciado de Q34 e os 3 textos (globo, tirinha Text 7, tirinha Text 8) recortados da página 22; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia os textos 6, 7 e 8 e complete as lacunas com verbos auxiliares modais**.** Atenção para o contexto e o uso da língua, conforme a gramática.\n\n**Text 6**\n\n{{imgx:1}}\n\nThere are more than five million cubic miles of ice on Earth, and no one really knows how long it would take to melt it all. Probably more than 5,000 years, some scientists say. But if we burn all the coal, oil, and gas, adding some five trillion more tons of carbon to the atmosphere, we’ll very likely create an ice-free planet. It ___________ be a hot planet, with an average temperature of perhaps 80 degrees Fahrenheit instead of the current 58. (…)\n\n(If All the Ice Melted. National Geographic, September, 2013. Adaptado.)\n\n**Text 7**\n\n{{imgx:2}}\n\n(Kleefeldon.comics.com)\n\n**Text 8**\n\n{{imgx:3}}\n\n(comicskingdom.com)\n\nA sequência **CORRETA** que completa as lacunas dos textos 6, 7 e 8 está indicada na alternativa"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4212/img/ssa2_P4212_Q034_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4212/img/ssa2_P4212_Q034_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4212/img/ssa2_P4212_Q034_c.png"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P4213-Q013": {
+  "motivo": "recorte conferido: enunciado fiel; estruturas a)-e) recortadas separadamente da página 10",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q013_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P4213-Q022": {
+  "motivo": "recorte conferido: enunciado fiel; legenda e 5 circuitos a)-e) recortados da página 14",
+  "statement_sub": [
+   [
+    "do sistema\\?$",
+    "do sistema?\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_leg.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4213/img/ssa2_P4213_Q022_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P4217-Q014": {
+  "motivo": "enunciado reconstruído (a legenda de átomos H C N O Cl F é figura) e 5 representações a)-e) recortadas da página 10; fonte da figura posta após as alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma indústria iniciou o desenvolvimento do protótipo de um novo produto. Para isso, necessitava utilizar um polímero que fosse insolúvel em solventes polares e apresentasse aspecto escorregadio e resistência a altas temperaturas (500°C) e ao ataque por ácido corrosivo, a quente.\n\nConsiderando a relação, {{imgx:1}}, qual das representações a seguir corresponde ao polímero almejado?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_leg.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4217/img/ssa2_P4217_Q014_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "apos_alternativas": "Fonte: https://commons.wikimedia.org"
+ },
+ "P4221-Q002": {
+  "motivo": "item '2.' da lista de Q1 foi extraído como questão; a questão real 02 está na p.7 (enunciado + A–E); texto-base 'Da dor à doação' (Texto 1) incluído no enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**Da dor à doação**\n\n(1) Sofrimentos lancinantes podem ser vistos como provações. Como trajetos necessários no percurso, ou paradas forçadas no meio do caminho. Entre o susto de repentino golpe e a espera do que se costumava chamar de normalidade, nem sempre a distância é grande. Pode ser um passo. Um gesto de generosidade que provoca o sentimento de impagável gratidão. É assim, via de regra, nos casos de transplante de órgãos e tecidos, quando a razão e a emoção podem ser exigidas ao limite, para tomar difíceis decisões que dizem respeito à nossa compreensão, nem sempre exposta, sobre a vida e a morte.\n\n(2) [...] Um milagre que se torna possível graças à doação. São, de fato, vidas compartilhadas, consumidas pela dor, reanimadas pela esperança. Compartilhamento que une vidas desconectadas num ato de pura fé na vida. A incompreensão é desafiada a crer, quando um órgão que habitava um corpo passa a morar em outro. E tudo em que se crê alcança o território da dúvida, quando a vida, vista como inquilina, põe à prova toda experiência, todo o saber de alguém.\n\n(3) Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado: cerca de 1.800 pessoas recuperaram a condição de viver mais próximas da plenitude que nomeamos de vida saudável. Pacientes de graves enfermidades, às vezes pacientes terminais, assim como seus círculos familiares e de amigos, deixaram de pensar na morte para aproveitar a vida. Sim, o tempo será sempre incerto, mas a recuperação do horizonte vital, para quem não enxerga nada além de sombras, é quase o renascimento.\n\n(4) Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio. Por isso a doação é, também, um gesto de cidadania que deve ser estimulado por políticas públicas direcionadas para acolher as famílias em agonia, primeiro, para depois receber e transmitir os órgãos de potenciais doadores a quem se encontra no aguardo de uma chance de vida. A realização de um transplante envolve o esforço de convencimento, se não houver desejo previamente declarado de quem vem a ter a morte encefálica confirmada pela medicina. Em Pernambuco, onde há mais de mil na fila do transplante, metade das tentativas junto às famílias é frustrada por negativas. Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor. [...]\n\n(5) É verdade que não é fácil sair da dor à doação. E se soa estranho imaginar a córnea, o pulmão, o fígado ou o coração de um ente querido sendo nutrido pelo calor e pelo sangue de outra pessoa, vale a pena pensar o quanto é estranha a natureza da vida. Perdida numa ilhota minúscula no meio do universo, a vida humana conta com o luxo da consciência para relatar a perplexidade que não nos abandona, desde o despertar da existência.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nO Texto 1, como todos os textos que lemos, traz informações explícitas e informações implícitas. A esse respeito, assinale a alternativa **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "No trecho: “Um gesto de generosidade que provoca o sentimento de impagável gratidão.” (1º parágrafo), o leitor recupera a informação implícita de que o autor considera a doação de órgãos como uma negociação que deveria ser remunerada."
+   ],
+   [
+    "B",
+    "No trecho: “Um milagre que se torna possível graças à doação.” (2º parágrafo), encontramos, implicitamente, a informação de que a doação de órgãos é uma decisão condicionada a doadores com alguma inclinação religiosa."
+   ],
+   [
+    "C",
+    "No trecho: “Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado” (3º parágrafo), o leitor recupera a informação implícita de que nosso estado alcançou, em 2017, um índice de pessoas transplantadas mais animador do que nos anos anteriores."
+   ],
+   [
+    "D",
+    "No trecho: “Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio.” (4º parágrafo), está dito, implicitamente, que os familiares têm o direito de opor-se à vontade de doar os órgãos anteriormente declarada pelo doador."
+   ],
+   [
+    "E",
+    "No trecho: “Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor.” (4º parágrafo), é possível recuperar a informação implícita de que, em nosso estado, a fila de pacientes que necessitam de transplante de órgãos tende a diminuir."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4221-Q003": {
+  "motivo": "item '3.' da lista de Q1 foi extraído como questão; a questão real 03 está na p.7; texto-base 'Da dor à doação' (Texto 1) incluído no enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1**\n\n**Da dor à doação**\n\n(1) Sofrimentos lancinantes podem ser vistos como provações. Como trajetos necessários no percurso, ou paradas forçadas no meio do caminho. Entre o susto de repentino golpe e a espera do que se costumava chamar de normalidade, nem sempre a distância é grande. Pode ser um passo. Um gesto de generosidade que provoca o sentimento de impagável gratidão. É assim, via de regra, nos casos de transplante de órgãos e tecidos, quando a razão e a emoção podem ser exigidas ao limite, para tomar difíceis decisões que dizem respeito à nossa compreensão, nem sempre exposta, sobre a vida e a morte.\n\n(2) [...] Um milagre que se torna possível graças à doação. São, de fato, vidas compartilhadas, consumidas pela dor, reanimadas pela esperança. Compartilhamento que une vidas desconectadas num ato de pura fé na vida. A incompreensão é desafiada a crer, quando um órgão que habitava um corpo passa a morar em outro. E tudo em que se crê alcança o território da dúvida, quando a vida, vista como inquilina, põe à prova toda experiência, todo o saber de alguém.\n\n(3) Pernambuco teve, no ano passado, o maior número de vidas salvas por transplantes já registrado no Estado: cerca de 1.800 pessoas recuperaram a condição de viver mais próximas da plenitude que nomeamos de vida saudável. Pacientes de graves enfermidades, às vezes pacientes terminais, assim como seus círculos familiares e de amigos, deixaram de pensar na morte para aproveitar a vida. Sim, o tempo será sempre incerto, mas a recuperação do horizonte vital, para quem não enxerga nada além de sombras, é quase o renascimento.\n\n(4) Para que a doação de órgãos se espalhe, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio. Por isso a doação é, também, um gesto de cidadania que deve ser estimulado por políticas públicas direcionadas para acolher as famílias em agonia, primeiro, para depois receber e transmitir os órgãos de potenciais doadores a quem se encontra no aguardo de uma chance de vida. A realização de um transplante envolve o esforço de convencimento, se não houver desejo previamente declarado de quem vem a ter a morte encefálica confirmada pela medicina. Em Pernambuco, onde há mais de mil na fila do transplante, metade das tentativas junto às famílias é frustrada por negativas. Portanto, a fila dos pacientes ansiosos por órgãos e tecidos poderia ser menor. [...]\n\n(5) É verdade que não é fácil sair da dor à doação. E se soa estranho imaginar a córnea, o pulmão, o fígado ou o coração de um ente querido sendo nutrido pelo calor e pelo sangue de outra pessoa, vale a pena pensar o quanto é estranha a natureza da vida. Perdida numa ilhota minúscula no meio do universo, a vida humana conta com o luxo da consciência para relatar a perplexidade que não nos abandona, desde o despertar da existência.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nDa dor à doação. *Jornal do Commercio*, Recife, 1º de jul. 2018. Opiniões. Editorial. p. 22. Adaptado.\n\nO segmento sublinhado em: “<u>Para que a doação de órgãos se espalhe</u>, mais indivíduos precisam declarar à família qual escolha fazer na hora do pior infortúnio.” estabelece com o trecho que o sucede uma relação sintático-semântica de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "comparação."
+   ],
+   [
+    "B",
+    "concessão."
+   ],
+   [
+    "C",
+    "condição."
+   ],
+   [
+    "D",
+    "conformidade."
+   ],
+   [
+    "E",
+    "finalidade."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4221-Q027": {
+  "motivo": "enunciado estava ligado à charge do Texto 2 por engano; a Q27 pertence ao Text 1 (Facebook, questões 25 a 27) — texto-base e logotipo reinseridos; alternativas A–E reconstruídas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Text 1** (for questions 25, 26, and 27)\n\n{{imgx:1}}\n\n**WHY FACEBOOK WILL NEVER DIE**\n\nDespite scandals over fake news and data privacy, the social network is unlikely to disappear\nany time soon\n\nBy Bryan Lufkin\n\nI was a freshman at Indiana University in 2004 when I first heard about a new website for people my age. I was chatting with some friends on AOL Instant Messenger in my dorm room, at the start of a new semester.\n\n“Have you heard of The Facebook?” a couple of them asked. “You should sign up. It’s this new site for college kids.”\n\nFast forward to April 2018: founder and CEO of “The Facebook,” Mark Zuckerberg, sat before US Congress trying to convince lawmakers his social network, initially set up as a way for students to stay in touch with each other, does not pose a threat to the stability of Western democracy and does not treat its users’ personal information with disdain.\n\nThe hearing saw him admit that his company had not done enough to prevent the service it provides being used for fake news, foreign interference in elections and data leaks. In March, it emerged that a political consultancy called Cambridge Analytica used data harvested from millions of Facebook users without their consent. The scandal rocked Facebook to its core and has forced its founder to reconsider how it does business.\n\nIn the latest round of his grand apology tour Zuckerberg also faced the European Parliament and faced even tougher questioning, just as Europe is poised to introduce new laws that will give it some of the strictest data privacy rules in the world: General Data Protection Regulation (GDPR).\n\nIt’s a far cry from what my college pals and I used the site for 14 years ago: sending a friend request crushes from maths class or clicking through photos of last Friday’s frat party. As one of the first few thousands of users, I find Facebook’s evolution and societal function both equally fascinating and disturbing.\n\nHow has a university directory evolved to last as long as it has? Why did it flourish while competitors like MySpace failed? Why have so many users stayed, despite constant interface changes and scandals?\n\nThe biggest question of all that gnaws at the back of my mind is whether there is any stopping Facebook in the future? It looks increasingly like the answer is no.\n\nDisponível em: http://www.bbc.com/capital/story/20180523-why-facebook-will-never-die. Em 26/05/18. Adaptado.\n\nAccording to the text, is there any possibility of the disappearance of the Facebook?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4221/img/ssa2_P4221_Q027_a.png"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Yes, there is."
+   ],
+   [
+    "B",
+    "No, it doesn’t."
+   ],
+   [
+    "C",
+    "Sure, it is."
+   ],
+   [
+    "D",
+    "No, there isn’t."
+   ],
+   [
+    "E",
+    "Of course."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4222-Q002": {
+  "motivo": "enunciado reconstruído do quadro da p.3 (faltava a frase 'peixe-boi marinho, classificada pelo IBAMA...' e legendas/fontes); foto e gel (completo, com legenda) recortados; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nFilhote de Peixe-boi marinho\n\nFonte: https://www.anda.jor.br/2013/06/projeto-de-preservacao-do-peixe-boi-marinho-salva-especie-da-extincao/\n\nNo Brasil, o pequeno tamanho populacional (500 indivíduos), a baixa taxa reprodutiva, a alta mortalidade dos filhotes e a poluição dos estuários dificultam a sobrevivência da espécie *Trichechus manatus manatus,* peixe-boi marinho, classificada pelo IBAMA como criticamente em perigo de extinção.\n\nUma bióloga observou um filhote dessa espécie desgarrado em uma área protegida, onde são conhecidos cinco adultos, um macho e quatro fêmeas, os quais possuem DNA estocado para estudo. A pesquisadora ficou interessada em saber qual fêmea havia produzido prole. Assim, realizou um teste molecular (Figura ao lado) para poder ajudar na conservação da espécie.\n\nFonte: FRANKHAM, R.; BALLOU, J.D.; BRISCOE D.A. **Fundamentos de Genética da Conservação**. Editora da SBG, 2008. Adaptado.\n\n{{imgx:2}}\n\nGel de eletroforese\n\nFonte: OLIVEIRA, F. B.; SILVEIRA **Revista Genética na Escola**, Vol. 1: 01-04, 2010. ISSN 1980-3540 (Figura adaptada).\n\nSobre a pesquisa, assinale a alternativa **CORRETA.**"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4222/img/ssa2_P4222_Q002_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4222/img/ssa2_P4222_Q002_b.png"
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P4226-Q016": {
+  "motivo": "recorte conferido; figura do ícone e 5 planos a)-e) recortados da página 17; alternativas A–E são figuras",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano representado a seguir, temos a imagem de um ícone formado por um conjunto de pontos de coordenadas (x,y).\n\n{{imgx:1}}\n\nQue figura obteremos se para cada ponto do ícone trocarmos as coordenadas de x e y?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_m.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q016_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": ""
+ },
+ "P4226-Q041": {
+  "motivo": "texto-base transcrito completo da caixa (a imagem extraída estava cortada); pintura 'Democracia Ateniense' recortada; alternativas conferidas (c e d começam com 'real', como no PDF)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação à questão democrática, leia o seguinte texto e observe a imagem:\n\nA palavra democracia vem do grego demos (“povo”) e Kratia, de krátos (“governo”, “poder”, “autoridade”). Os atenienses são o primeiro povo a elaborar teoricamente o ideal democrático, dando ao cidadão a capacidade de decidir os destinos da pólis (cidade-estado grega).\n\n(ARANHA, Maria Lúcia de Arruda; MARTINS, Maria Helena Pires. *Filosofando*, 1996, p. 181.)\n\n{{imgx:1}}\n\nDisponível em: https://www.google.com/search?q=democracia+grega&client= Acesso em: jul., 2019.\n\nA autora retrata acima a origem da palavra democracia. Desde seu nascedouro, o sentido do termo tem se transformado ao longo do tempo. Sobre esse tema, é **CORRETO** afirmar que o"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4226/img/ssa2_P4226_Q041_a.png"
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "_fora": {
+  "P4231-Q016": "as definições de f(x) e g(x) estão em branco no próprio PDF (sinais '=', 'x²−', '+' e os nomes das funções não aparecem, nem renderizando a página): impossível copiar; questão consta como anulada (gabarito 'anulada')"
+ }
+}

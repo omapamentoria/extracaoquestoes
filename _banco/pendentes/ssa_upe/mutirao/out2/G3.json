@@ -1,0 +1,533 @@
+{
+ "P4013-Q010": {
+  "motivo": "Recorte e página conferidos: sequência de 4 figuras (Fig.1 quadrado ABCD vazio, Fig.2, 3 e 4) recortada da página como uma só imagem; alternativas a-e (6,0; 5,5; 5,0; 4,5; 4,0 cm²) lidas na página.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na construção da sequência formada pelas figuras 1, 2, 3 e 4, que será utilizada como logomarca de um evento de matemática numa Universidade, um quadrado é dividido em quatro partes iguais e pintam-se duas dessas partes. Isso é feito sucessivamente até chegar à figura 4.\n\n{{imgx:1}}\n\nSe a medida da área do quadrado ABCD é de 16 cm<sup>2</sup>, quanto vale a soma das medidas das áreas dos quatro quadrados de cor branca da figura 4?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P4013/img/ssa2_P4013_Q010_a.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "6,0 cm<sup>2</sup>"
+   ],
+   [
+    "B",
+    "5,5 cm<sup>2</sup>"
+   ],
+   [
+    "C",
+    "5,0 cm<sup>2</sup>"
+   ],
+   [
+    "D",
+    "4,5 cm<sup>2</sup>"
+   ],
+   [
+    "E",
+    "4,0 cm<sup>2</sup>"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4073-Q035": {
+  "motivo": "Página 18 conferida: a questão 35 é do Texto 1 (cosplay, questões 33 a 35), não do Texto 2; o extrator colou o Texto 2 (36-38) dentro da alternativa B e ligou a figura/fonte erradas. Enunciado e 5 alternativas refeitos. ATENÇÃO: a ligação de texto-base da Q035 está em P4073-T2 (questões 7 e 8) e deveria ser P4073-T7 (Texto 1, 33 a 35), como as Q033 e Q034.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "The past tense for “there are” (second paragraph) is"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "There was."
+   ],
+   [
+    "B",
+    "There is."
+   ],
+   [
+    "C",
+    "There will be."
+   ],
+   [
+    "D",
+    "There were."
+   ],
+   [
+    "E",
+    "There isn’t."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4082-Q018": {
+  "motivo": "Página 15 conferida: tabela de idades (1=16 anos: 5 quadradinhos, 2=17 anos: 3, 3=18 anos: 7, 4=19 anos: 1) recortada como imagem; as 5 alternativas são gráficos de pizza, recortados um a um (a-e) com a legenda embutida. AVISO: legendas de a) e e) são iguais e o desenho das duas parece quase igual; o gabarito desta questão está ausente (null) e precisa ser conferido no oficial.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pesquisa foi realizada numa turma de Ensino Médio, com a intenção de saber quais seriam as frequências das idades dos alunos de 16 a 19 anos em determinada escola. Os dados obtidos foram tabulados e organizados, conforme apresentados a seguir:\n\n{{imgx:1}}\n\nSabendo que os números **1, 2, 3, 4**, ao lado de cada legenda, representam, em graus, uma idade, identifique qual dos gráficos a seguir melhor representa as frequências dos alunos com relação a suas respectivas idades."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_t.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2017/P4082/img/ssa2_P4082_Q018_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4087-Q017": {
+  "motivo": "Página 14 conferida: enunciado completo e 5 gráficos (a-e) recortados um a um, sem o texto do enunciado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Qual dos gráficos a seguir representa duas grandezas inversamente proporcionais cuja equação que as relaciona é \\(y=\\frac{5}{x}\\), com \\(x > 0\\)?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4087/img/ssa2_P4087_Q017_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4091-Q016": {
+  "motivo": "Página 15 conferida: figura original 4x4 e as 5 alternativas recortadas uma a uma. Verifiquei a transformação (rotação 90° horária + reflexão horizontal): resulta na figura da alternativa d, coerente com o gabarito D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura representada abaixo vai sofrer duas transformações isométricas, uma simetria de rotação de 90<sup>0</sup> no sentido horário, seguida de uma simetria de reflexão segundo um eixo horizontal.\n\n{{imgx:1}}\n\nApós essas transformações, a figura obtida está indicada na alternativa"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_o.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q016_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4091-Q032": {
+  "motivo": "Páginas 19-20 conferidas: a Q32 real é de Física (colisão dos blocos A e B, gráficos E×t e Q×t); o enunciado extraído era do texto de inglês (outra questão). Enunciado refeito, figura dos blocos e os 5 gráficos recortados. Coerente com gabarito A (colisão perfeitamente inelástica: E cai em tc).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um bloco A de massa m<sub>A</sub> = 1,0 kg parte com velocidade constante e horizontal de módulo v = 2,0 m/s em t = 0. No instante de tempo t = t<sub>c</sub> = 4,0 s, o bloco A colide com um bloco B, de massa m<sub>B</sub> = 4,0 kg que está inicialmente em repouso, conforme figura ao lado. Após a colisão, os blocos seguem unidos no sentido positivo do eixo x. Não há atrito entre a superfície horizontal e os blocos.\n\nSendo E a energia cinética do sistema e Q a quantidade de movimento do sistema, assinale a alternativa que apresenta o gráfico **CORRETO** associado ao processo de colisão entre os blocos.\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_f.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2020/P4091/img/ssa2_P4091_Q032_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4150-Q027": {
+  "motivo": "Página 17 conferida: as 5 pinturas recortadas uma a uma, cada uma com a legenda 'Fonte' do PDF (a Delacroix, b Velázquez, c Caravaggio, d Klimt, e Duchamp). Gabarito A (Delacroix, Romantismo) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos primeiros movimentos artísticos, que surge em reação ao Neoclassicismo do século XVIII, é o Romantismo, historicamente situado entre 1820 e 1850. Os artistas românticos procuraram se libertar das convenções acadêmicas em favor da livre expressão da personalidade do artista.\n\n{{fonte:1}}\n\nAssinale a obra que corresponde ao movimento artístico descrito no texto."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2018/P4150/img/ssa2_P4150_Q027_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}\n\nFonte: Delacroix: *A Liberdade guiando o povo*."
+   ],
+   [
+    "B",
+    "{{imgx:2}}\n\nFonte: Diego Velázquez, *As Meninas*."
+   ],
+   [
+    "C",
+    "{{imgx:3}}\n\nFonte: Caravaggio, Medusa."
+   ],
+   [
+    "D",
+    "{{imgx:4}}\n\nFonte: Gustav Klimt, *A Dama Dourada*."
+   ],
+   [
+    "E",
+    "{{imgx:5}}\n\nFonte: Marcel Duchamp, *Jovem Triste num comboio*."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4151-Q002": {
+  "motivo": "Fragmento de lista: o item 2. era da Q01. A Q02 real está na página 4 (situação inicial/fato novo da crônica); texto e alternativas copiados da página. Gabarito E coerente (o passarinho ter levado embora a medalha do Conde).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As narrativas costumam partir de uma situação habitual de normalidade que é interrompida por um fato novo, que dá sequência à história. No Texto 1, a situação inicial é o passeio do Conde Matarazzo no parque. Já o fato novo, que rompe com essa normalidade e dá sequência à história, é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a presença de um passarinho no parque."
+   ],
+   [
+    "B",
+    "a publicação da história pelo Diário de São Paulo."
+   ],
+   [
+    "C",
+    "a opção do narrador pelo passarinho, ao invés do Conde."
+   ],
+   [
+    "D",
+    "o estranho fato de o narrador desejar ser um urubu."
+   ],
+   [
+    "E",
+    "o passarinho ter levado embora a medalha do Conde."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4151-Q003": {
+  "motivo": "Fragmento de lista: o item 3. era da Q01. A Q03 real está na página 4 (perspectiva do narrador/posição ideológica); texto e alternativas (trechos entre aspas com indicação do parágrafo) copiados da página. Gabarito B coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A perspectiva como o narrador conta a história marca fortemente sua posição ideológica. Assinale o trecho em que essa posição está especialmente saliente."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“E esses dois personagens – o Conde e o passarinho – foram os únicos da singular história narrada pelo Diário de São Paulo.” (2º parágrafo)"
+   ],
+   [
+    "B",
+    "“O Conde gorjeia com apitos de usinas, barulheiras enormes, de fábricas espalhadas pelo Brasil, vozes dos operários, dos teares, das máquinas de aço e de carne que trabalham para o Conde.” (3º parágrafo)"
+   ],
+   [
+    "C",
+    "“[O passarinho] Tem um ninho, sabe cantar, sabe voar, é apenas um passarinho e isso é gentil, ser um passarinho. Eu quisera ser um passarinho. Não, um passarinho, não. Uma ave maior, mais triste. Eu quisera ser um urubu.” (3º parágrafo)"
+   ],
+   [
+    "D",
+    "“Mas voltemos ao Conde e ao passarinho. Ora, o Conde estava passeando e veio o passarinho. O Conde desejou ser que nem o seu patrício, o outro Francisco, o Francisco da Umbria, para conversar com o passarinho.” (5º parágrafo)"
+   ],
+   [
+    "E",
+    "“O passarinho desviou e se dirigiu firme para o peito do Conde. Ia bicar seu coração? Não, ele não era um bicho grande de bico forte, não era, por exemplo, um urubu, era apenas um passarinho.” (5º parágrafo)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4152-Q004": {
+  "motivo": "Fragmento de lista (item 4 das sete pistas da Q003). A Q004 real está na página 5 (caso clínico de DST: gonorreia); texto e alternativas copiados da página, nomes científicos em itálico. Gabarito B coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise o caso abaixo:\n\nO paciente queixou-se de ardência ao urinar, coceira, secreção uretral de cor amarelada, com odor desagradável e hemorragia. O urologista solicitou alguns exames para concluir o diagnóstico. No retorno da consulta, analisou os exames e identificou uma doença sexualmente transmissível, dando-lhe as orientações de rotina e prescrevendo como tratamento um antibiótico específico para o caso.\n\nRelacionando os sintomas apresentados pelo paciente com o resultado de seus exames e o tratamento, é **CORRETO** afirmar que a doença adquirida e o agente etiológico identificado correspondem à alternativa"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Os sintomas do paciente estão relacionados com a sífilis, causada pela bactéria *Treponema pallidum.*"
+   ],
+   [
+    "B",
+    "O paciente infectado com a bactéria *Neisseria gonorrheae* apresentava os sintomas de gonorreia."
+   ],
+   [
+    "C",
+    "O protozoário *Chlamydia trachomatis* causou a doença, pois foram vistos sintomas de um linfogranuloma venéreo característico da candidíase."
+   ],
+   [
+    "D",
+    "Os exames apontaram para uma infecção pelo vírus *Haemophilus ducreyi,* uma vez que os sintomas são característicos do cancro mole."
+   ],
+   [
+    "E",
+    "O paciente apresentava o fungo da herpes genital cujo agente etiológico é o *Trychomonas vaginalis,* responsável pelos sintomas descritos, semelhantes aos da candidíase."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4152-Q005": {
+  "motivo": "Fragmento de lista (item 5 das sete pistas da Q003). A Q005 real está nas páginas 5-6 (poema de Manoel de Barros e animais); poema com quebras de verso, atribuição e 5 alternativas copiados. Gabarito E coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia os trechos do poema a seguir:\n\n...Dou mais respeito  \nàs que vivem de barriga no chão  \ntipo água pedra sapo....\n\nPrezo a velocidade  \ndas tartarugas mais que a dos mísseis.  \nTenho em mim esse atraso de nascença.  \nEu fui aparelhado  \npara gostar de passarinhos.  \nTenho abundância de ser feliz por isso.  \nMeu quintal é maior do que o mundo.  \nSou um apanhador de desperdícios:  \nAmo os restos  \ncomo as boas moscas.\n\nManoel de Barros\n\n*Memórias inventadas – As Infâncias de Manoel de Barros, São Paulo: Planeta do Brasil, 2010. p. 47.*\n\nConsiderando as características que o poeta valoriza nos bichos e o que você recorda desses animais mencionados nos trechos do poema, analise as proposições a seguir e assinale a **CORRETA**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Os sapos vivem em contato com a água, com as pedras e com o solo úmido. Seus membros posteriores são mais longos que os anteriores e estão adaptados para saltar e, também, para abraçar a fêmea durante o acasalamento."
+   ],
+   [
+    "B",
+    "A velocidade de locomoção da tartaruga é maior na água que na terra, porque, nas espécies aquáticas, os membros são adaptados para o nado, tendo um formato hidrodinâmico, diferente do que ocorre nas espécies terrestres, embora a forma do plastrão e da carapaça não varie entre as espécies aquáticas e terrestres."
+   ],
+   [
+    "C",
+    "Os passarinhos se locomovem mais rapidamente no ar que na terra, graças à adaptação de suas asas à forma aerodinâmica. Além disso, os grandes músculos peitorais que se inserem nas costelas são especializados na elevação das asas, e os pequenos peitorais, no seu abaixamento."
+   ],
+   [
+    "D",
+    "A locomoção das moscas é semelhante à dos passarinhos. Elas também têm um par de asas aerodinâmico, mas diferem dos passarinhos em relação ao tipo de fibra muscular que compõe as asas, as quais se inserem nos músculos do tórax, auxiliando nos movimentos de elevação e abaixamento das asas."
+   ],
+   [
+    "E",
+    "As moscas comem restos de alimentos com o seu aparelho bucal sugador labial. Os sapos, predadores das moscas, usam a língua viscosa para capturá-las. Os passarinhos, por causa da variedade de bicos, apresentam maior diversidade de hábitos alimentares entre os animais citados no poema."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4152-Q006": {
+  "motivo": "Fragmento de lista (item 6 das sete pistas da Q003). A Q006 real está nas páginas 6-7 (exoesqueleto, Projeto Andar de Novo); texto, 2 fotos recortadas com legendas e 5 alternativas copiados. Gabarito D coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir:\n\nA abertura da Copa do Mundo de 2014, no Estádio Itaquerão (SP), foi palco de um chute histórico: um cidadão brasileiro paraplégico, por meio de um exoesqueleto controlado diretamente pela mente, desferiu o chute inicial da Copa. Em 2016, o Projeto Andar de Novo, coordenado pelo neurocientista brasileiro Miguel Nicolelis, publicou, na revista *Scientific Reports*, a descoberta de que o grupo de pacientes que continuou a treinar com sistemas controlados pela atividade cerebral, incluindo o exoesqueleto (ver figuras), foi capaz de readquirir a habilidade de mover voluntariamente alguns músculos das pernas e experimentar sensações de tato, dor, propriocepção e vibração emanadas dos membros paralisados. A divulgação desse estudo clínico repercutiu em todo o mundo, de maneira extremamente positiva, instaurando um novo conceito da palavra reabilitação.\n\n{{imgx:1}}\n\n**Figura 1** – Exoesqueleto (divulgação: Associação Alberto Santos Dumont para Apoio à Pesquisa).\n\n{{imgx:2}}\n\n**Figura 2** – Após o chute (divulgação: Associação Alberto Santos Dumont para Apoio à Pesquisa)\n\n(Adaptado. Fonte: finep.gov.br/a-finep-externo/aqui-tem-finep/projeto-andar-de-novo)\n\nDe acordo com o texto, é **CORRETO** afirmar que"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4152/img/ssa2_P4152_Q006_f1.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2019/P4152/img/ssa2_P4152_Q006_f2.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "o movimento foi recuperado, porque a estimulação possibilitou o surgimento de novas sinapses e a síntese de acetilcolina, que é necessária para a ativação dos interneurônios e dos neurônios motores da raiz dorsal da medula até a placa motora, a fim de ocorrer a contração da musculatura esquelética dos membros."
+   ],
+   [
+    "B",
+    "com a ajuda do exoesqueleto, foi possível ao paciente com lesão medular a reativação da conexão de eferências do córtex cerebral para a medula, estimulando os neurônios motores dos nervos mistos que controlam o movimento voluntário dos membros inferiores."
+   ],
+   [
+    "C",
+    "as sensações de tato e dor das terminações nervosas livres foram percebidas, porque neurônios eferentes levaram a informação dos receptores periféricos para a região sensorial do córtex cerebral, via nervos sensitivos presentes na medula espinhal."
+   ],
+   [
+    "D",
+    "graças à recuperação da função de mecanorreceptores presentes nos músculos, tendões e articulações, foi possível os pacientes adquirirem as sensações de propriocepção, que os ajudaram a coordenar os movimentos e a manter a postura corporal."
+   ],
+   [
+    "E",
+    "o exoesqueleto estimulou o cérebro e a musculatura dos membros na fase inicial dos testes, utilizando a atividade elétrica. Com o passar do tempo, os pacientes começaram a realizar movimentos sem a ajuda do exoesqueleto, demonstrando que o movimento passou a ser voluntário com a retirada do equipamento."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4155-Q002": {
+  "motivo": "Fragmento de lista (item 2 da Q01). A Q02 real está na página 4 (vozes e intertextualidade, afirmativas 1-4); texto e alternativas copiados da página. Gabarito E (1, 2, 3 e 4) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quanto às diferentes vozes presentes no **Texto 1** e à relação deste com outros textos (intertextualidade), analise as afirmativas a seguir.\n\n1) Fatos como os citados em: “O espaço não tem janela, água tratada e conta apenas com duas camas” foram, muito provavelmente, colhidos de textos jornalísticos autênticos que serviram de base ao texto de Freixo, o qual também circula na esfera jornalística.\n\n2) A citação da obra de Caio Prado Jr., *Formação do Brasil contemporâneo*, vem reforçar o discurso do autor, ajudando-o a relacionar o Brasil dos tempos coloniais ao Brasil contemporâneo.\n\n3) Freixo escreveu o trecho: [Como escreveu Caio Prado, aquele passado colonial ainda está presente naqueles quartinhos apertados] (5º parágrafo) sem aspas; isso revela que ele concorda com Caio Prado e pretendeu incorporar a voz desse autor à sua própria voz.\n\n4) Os exemplos mencionados no último período do texto (quartinhos apertados; resistência a direitos trabalhistas das empregadas domésticas, criminalização do funk etc.) ecoam vozes de diferentes enunciadores que relataram fatos amplamente conhecidos pelos leitores.\n\nEstão **CORRETAS**:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1 e 3, apenas."
+   ],
+   [
+    "B",
+    "1, 3 e 4, apenas."
+   ],
+   [
+    "C",
+    "2 e 3, apenas."
+   ],
+   [
+    "D",
+    "2 e 4, apenas."
+   ],
+   [
+    "E",
+    "1, 2, 3 e 4."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P4155-Q003": {
+  "motivo": "Fragmento de lista (item 3 da Q01). A Q03 real está na página 4 (efeito de sentido de 'uniforme'; palavra 'distintivo' sublinhada no PDF); texto e alternativas copiados. Gabarito C (discriminação e exclusão) coerente.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No trecho: “(aquele passado colonial ainda está presente) na proibição de uma babá entrar num clube da Zona Sul sem seu <u>distintivo</u> uniforme”, a palavra destacada imprime a “uniforme” um efeito de sentido associado a:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "nobreza e discrição."
+   ],
+   [
+    "B",
+    "distinção e elegância."
+   ],
+   [
+    "C",
+    "discriminação e exclusão."
+   ],
+   [
+    "D",
+    "sobriedade e simplicidade."
+   ],
+   [
+    "E",
+    "individualidade e informalidade."
+   ]
+  ],
+  "apos_alternativas": ""
+ }
+}
