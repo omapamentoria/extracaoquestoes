@@ -10,7 +10,7 @@ def le(pdf,cor=None):
         if not m: continue
         for j in range(i+1,min(i+3,len(pal))):
             x2,y2,t2=pal[j]
-            if abs(y2-y)<3 and re.fullmatch(r"[A-E]|N|\*|anulad[ao]",t2,re.I) and x2>x: out.append((int(m.group(1)),x,"anulada" if t2 in("N","*") or t2.lower().startswith("anul") else t2)); break
+            if abs(y2-y)<3 and re.fullmatch(r"[A-E]|N|\*|anulad[ao]|alterado",t2,re.I) and x2>x: out.append((int(m.group(1)),x,"alterado" if t2.lower().startswith("alter") else "anulada" if t2 in("N","*") or t2.lower().startswith("anul") else t2)); break
             if re.fullmatch(r"[A-E]",t) : break
     g={}
     por={}
