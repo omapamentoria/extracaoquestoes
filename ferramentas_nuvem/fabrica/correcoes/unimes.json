@@ -1,0 +1,728 @@
+{
+ "P7284-Q006": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): ajaeza-do → ajaezado",
+  "texto_sub": [
+   [
+    "ajaeza-do",
+    "ajaezado"
+   ]
+  ]
+ },
+ "P7284-Q009": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): idealizada-mente → idealizadamente; hífen repetido na quebra de linha (\"- -\") reduzido a um hífen: interrompê-la, língua-padrão (conferido no recorte)",
+  "texto_sub": [
+   [
+    "idealizada-mente",
+    "idealizadamente"
+   ],
+   [
+    "interrompê- -la",
+    "interrompê-la"
+   ],
+   [
+    "língua- -padrão",
+    "língua-padrão"
+   ]
+  ]
+ },
+ "P7284-Q027": {
+  "motivo": "hífens conferidos no texto do PDF: todos são da palavra, nenhum de quebra; hífen de quebra de linha desfeito (lido no recorte: \"ar-/remessavam\")",
+  "texto_sub": [
+   [
+    "ar-remessavam",
+    "arremessavam"
+   ]
+  ]
+ },
+ "P7288-Q003": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): co-queirais → coqueirais",
+  "texto_sub": [
+   [
+    "co-queirais",
+    "coqueirais"
+   ]
+  ]
+ },
+ "P7288-Q027": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): se-lecionava → selecionava; hífen repetido na quebra de linha: cidades-Estado",
+  "texto_sub": [
+   [
+    "se-lecionava",
+    "selecionava"
+   ],
+   [
+    "cidades- -Estado",
+    "cidades-Estado"
+   ]
+  ]
+ },
+ "P7292-Q001": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): averi-guadas → averiguadas",
+  "texto_sub": [
+   [
+    "averi-guadas",
+    "averiguadas"
+   ]
+  ]
+ },
+ "P7292-Q002": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): paras-sintética → parassintética",
+  "texto_sub": [
+   [
+    "paras-sintética",
+    "parassintética"
+   ]
+  ]
+ },
+ "P7292-Q004": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): sata-nismo → satanismo",
+  "texto_sub": [
+   [
+    "sata-nismo",
+    "satanismo"
+   ]
+  ]
+ },
+ "P7292-Q006": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): turíbu-los → turíbulos",
+  "texto_sub": [
+   [
+    "turíbu-los",
+    "turíbulos"
+   ]
+  ]
+ },
+ "P7292-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "texto_sub": [
+   [
+    "incen-tivaria",
+    "incentivaria"
+   ]
+  ],
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7306-Q024": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): de-liberando → deliberando",
+  "texto_sub": [
+   [
+    "de-liberando",
+    "deliberando"
+   ]
+  ]
+ },
+ "P7306-Q027": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): inabi-tado → inabitado",
+  "texto_sub": [
+   [
+    "inabi-tado",
+    "inabitado"
+   ]
+  ]
+ },
+ "P7306-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "texto_sub": [
+   [
+    "en-riquecedor",
+    "enriquecedor"
+   ]
+  ],
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "\\A\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P7312-Q036": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): funi-cular → funicular",
+  "texto_sub": [
+   [
+    "funi-cular",
+    "funicular"
+   ]
+  ]
+ },
+ "P7284-Q014": {
+  "motivo": "recorte: após o gráfico faltava a frase com a função; alternativas são frações (imagens 2–5) e a E (8/60) não tinha imagem; conferido na página do PDF",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nsendo t",
+    "{{img:1}}\\n\\nA função H(t), em centímetros, é dada por \\\\(H(t) = 25 \\\\cdot 2^{\\\\frac{k \\\\cdot t}{2}}\\\\), sendo t"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{10}\\)",
+   "B": "\\(\\dfrac{1}{20}\\)",
+   "C": "\\(\\dfrac{2}{5}\\)",
+   "D": "\\(\\dfrac{8}{30}\\)",
+   "E": "\\(\\dfrac{8}{60}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7284-Q016": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{3}\\)",
+   "B": "\\(\\dfrac{7}{8}\\)",
+   "C": "\\(\\dfrac{3}{4}\\)",
+   "D": "\\(\\dfrac{1}{4}\\)",
+   "E": "\\(\\dfrac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7288-Q013": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{10}{39}\\)",
+   "B": "\\(\\dfrac{20}{40}\\)",
+   "C": "\\(\\dfrac{19}{39}\\)",
+   "D": "\\(\\dfrac{10}{40}\\)",
+   "E": "\\(\\dfrac{20}{39}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7288-Q016": {
+  "motivo": "a fração 1/k (imagem 1) estava no início do enunciado; no recorte ela fica em \"então 1/k pode ser representado\"",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\nConsidere",
+    "Considere"
+   ],
+   [
+    "então\\n\\npode",
+    "então \\\\(\\\\dfrac{1}{k}\\\\) pode"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7303-Q011": {
+  "motivo": "PA e alternativas são frações desenhadas; lidas no recorte",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\nO primeiro termo negativo da progressão aritmética",
+    "O primeiro termo negativo da progressão aritmética \\\\(\\\\left(10, \\\\dfrac{67}{7}, \\\\dfrac{64}{7}, \\\\dfrac{61}{7}, \\\\ldots\\\\right)\\\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\dfrac{3}{7}\\)",
+   "B": "\\(-\\dfrac{2}{7}\\)",
+   "C": "\\(-\\dfrac{1}{7}\\)",
+   "D": "\\(-\\dfrac{4}{7}\\)",
+   "E": "\\(-\\dfrac{5}{7}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7303-Q012": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte (figura do tabuleiro mantida)",
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{3}\\)",
+   "B": "\\(\\dfrac{3}{5}\\)",
+   "C": "\\(\\dfrac{4}{9}\\)",
+   "D": "\\(\\dfrac{3}{7}\\)",
+   "E": "\\(\\dfrac{5}{12}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7303-Q018": {
+  "motivo": "alternativas com raízes desenhadas; lidas no recorte (figura mantida)",
+  "alternativas": {
+   "A": "\\(20 - 3\\sqrt{3}\\) cm",
+   "B": "\\(10 - 6\\sqrt{6}\\) cm",
+   "C": "\\(10 - 3\\sqrt{2}\\) cm",
+   "D": "\\(15 - 5\\sqrt{2}\\) cm",
+   "E": "\\(20 - 5\\sqrt{6}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7303-Q019": {
+  "motivo": "alternativas com raízes desenhadas; lidas no recorte (figura mantida)",
+  "alternativas": {
+   "A": "\\(16 + 3\\sqrt{2}\\) cm²",
+   "B": "\\(18 + 2\\sqrt{3}\\) cm²",
+   "C": "\\(20 + \\sqrt{6}\\) cm²",
+   "D": "\\(15 + 2\\sqrt{5}\\) cm²",
+   "E": "\\(14 + 2\\sqrt{2}\\) cm²"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7306-Q011": {
+  "motivo": "razão −2/3 (desenhada, faltava no texto) lida no recorte; imagem 1 era só a fração",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "razão é \\. Sabendo",
+    "razão é \\\\(-\\\\dfrac{2}{3}\\\\). Sabendo"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7306-Q013": {
+  "motivo": "alternativas são frações desenhadas (a D não tinha imagem); lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{4}{7}\\)",
+   "B": "\\(\\dfrac{7}{12}\\)",
+   "C": "\\(\\dfrac{3}{5}\\)",
+   "D": "\\(\\dfrac{5}{8}\\)",
+   "E": "\\(\\dfrac{2}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7306-Q016": {
+  "motivo": "símbolos de segmento (barras) e a tangente 5/8 estavam soltos/ausentes; enunciado reescrito conforme o recorte; figura mantida (imagem 4); alternativas com raízes lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O triângulo ABC é reto no vértice B e tem lado \\(\\overline{BC}\\) medindo 10 cm. Os pontos P e Q foram tomados sobre os lados \\(\\overline{AB}\\) e \\(\\overline{AC}\\), respectivamente, de modo que os segmentos de reta \\(\\overline{PQ}\\) e \\(\\overline{BC}\\) sejam paralelos e que as áreas do triângulo APQ e do trapézio BPQC sejam iguais, conforme a figura.\n\n{{img:4}}\n\nSabendo que a tangente do ângulo \\(C\\hat{A}B\\) é \\(\\dfrac{5}{8}\\), a distância entre os pontos A e P é de"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(5\\sqrt{6}\\) cm",
+   "B": "\\(8\\sqrt{2}\\) cm",
+   "C": "\\(7\\sqrt{3}\\) cm",
+   "D": "\\(4\\sqrt{7}\\) cm",
+   "E": "\\(6\\sqrt{5}\\) cm"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "P7312-Q012": {
+  "motivo": "frações 11/16 e 7/9 (desenhadas, ausentes no texto) lidas no recorte; imagem 1 era só uma delas",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "foi igual a \\. Prevendo",
+    "foi igual a \\\\(\\\\dfrac{11}{16}\\\\). Prevendo"
+   ],
+   [
+    "passou a ser igual a \\.\\n\\n",
+    "passou a ser igual a \\\\(\\\\dfrac{7}{9}\\\\).\\n\\n"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7312-Q016": {
+  "motivo": "faltava \"é tal que BDE é um triângulo retângulo e CE = √41 cm, conforme mostra a figura\" e tg β = 7/10; alternativas são frações (B não tinha imagem); figura mantida (imagem 1); lido no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um ponto D está sobre o cateto AB de um triângulo retângulo ABC, tal que AD = 4 cm. Um ponto E, externo ao triângulo ABC, é tal que BDE é um triângulo retângulo e CE = \\(\\sqrt{41}\\) cm, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que tg β = \\(\\dfrac{7}{10}\\), o valor da tg α é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{7}{10}\\)",
+   "B": "\\(\\dfrac{3}{5}\\)",
+   "C": "\\(\\dfrac{1}{4}\\)",
+   "D": "\\(\\dfrac{1}{3}\\)",
+   "E": "\\(\\dfrac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7312-Q018": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{1}{6}\\)",
+   "C": "\\(\\dfrac{1}{3}\\)",
+   "D": "\\(\\dfrac{2}{3}\\)",
+   "E": "\\(\\dfrac{4}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7316-Q012": {
+  "motivo": "equações das retas (frações desenhadas) lidas no recorte: y = −3x/4 + 9 e y = 5x/4 + 5",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, a reta r, de equação \\(y = -\\dfrac{3x}{4} + 9\\), intersecta o eixo x no ponto A, e a reta s, de equação \\(y = \\dfrac{5x}{4} + 5\\), intersecta o eixo y no ponto B.\n\nA distância entre os pontos A e B é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7316-Q016": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{8}\\)",
+   "B": "\\(\\dfrac{1}{6}\\)",
+   "C": "\\(\\dfrac{3}{8}\\)",
+   "D": "\\(\\dfrac{25}{72}\\)",
+   "E": "\\(\\dfrac{1}{72}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7316-Q017": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte (figura mantida)",
+  "alternativas": {
+   "A": "\\(\\dfrac{27}{16}\\)",
+   "B": "\\(\\dfrac{81}{64}\\)",
+   "C": "\\(\\dfrac{1}{4}\\)",
+   "D": "\\(\\dfrac{16}{27}\\)",
+   "E": "\\(\\dfrac{64}{81}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7284-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7288-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "A": [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>3</sup>",
+    "10<sup>–3</sup>"
+   ],
+   "B": [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>3</sup>",
+    "10<sup>–3</sup>"
+   ],
+   "C": [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>6</sup>",
+    "10<sup>–6</sup>"
+   ],
+   "D": [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>6</sup>",
+    "10<sup>–6</sup>"
+   ],
+   "E": [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>6</sup> C\\. \\*\\*redação\\*\\*",
+    "10<sup>–6</sup> C."
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7299-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7303-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7312-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7316-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P7288-Q015": {
+  "motivo": "matriz coluna (imagem 1) lida no recorte: M = (m_ij) = [0; 3; z] de ordem 3×1",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Considere a matriz\\n\\n, cuja",
+    "Considere a matriz \\\\(M = (m_{ij}) = \\\\begin{bmatrix} 0 \\\\\\\\ 3 \\\\\\\\ z \\\\end{bmatrix}_{3 \\\\times 1}\\\\), cuja"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7299-Q015": {
+  "motivo": "questão estava só como imagem de página (com parte da figura da Q17); transcrita lendo o recorte; gabarito oficial C = 1,8 confere com a conta (b=9, a=6, log 54 = 1,8)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dadas as matrizes \\(A = \\begin{bmatrix} -4 & a \\\\ 1 & 2 \\end{bmatrix}\\), \\(B = \\begin{bmatrix} b \\\\ 3 \\end{bmatrix}\\) e \\(C = \\begin{bmatrix} -18 \\\\ 15 \\end{bmatrix}\\), se A · B = C, e admitindo-se que log 2 = 0,3 e log 3 = 0,5, obtém-se para log(ab) o valor"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "2,0."
+   ],
+   [
+    "B",
+    "1,4."
+   ],
+   [
+    "C",
+    "1,8."
+   ],
+   [
+    "D",
+    "1,2."
+   ],
+   [
+    "E",
+    "1,6."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7299-Q012": {
+  "motivo": "raízes desenhadas lidas no recorte (hipotenusa 20√3 m; alternativas 100√3, 60√3, 60+√3, 50+√3, 50√3 m²); figura mantida",
+  "statement_sub": [
+   [
+    "mede 20 3 m,",
+    "mede \\\\(20\\\\sqrt{3}\\\\) m,"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(100\\sqrt{3}\\) m²",
+   "B": "\\(60\\sqrt{3}\\) m²",
+   "C": "\\(60 + \\sqrt{3}\\) m²",
+   "D": "\\(50 + \\sqrt{3}\\) m²",
+   "E": "\\(50\\sqrt{3}\\) m²"
+  }
+ },
+ "P7299-Q013": {
+  "motivo": "raiz de 2 desenhada: \"Usando √2 = 1,41\" (lido no recorte)",
+  "statement_sub": [
+   [
+    "Usando 2 = 1,41",
+    "Usando \\\\(\\\\sqrt{2}\\\\) = 1,41"
+   ]
+  ]
+ },
+ "P7306-Q018": {
+  "motivo": "alternativas com raízes desenhadas lidas no recorte (figura mantida)",
+  "alternativas": {
+   "A": "\\(5\\sqrt{15} + 2\\sqrt{2} + 5\\)",
+   "B": "\\(3\\sqrt{6} + 4\\sqrt{2} + 5\\)",
+   "C": "\\(2\\sqrt{13} + 3\\sqrt{5} + 5\\)",
+   "D": "\\(4\\sqrt{7} + \\sqrt{6} + 5\\)",
+   "E": "\\(\\sqrt{11} + 5\\sqrt{3} + 5\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7284-Q017": {
+  "motivo": "tabela (imagem) conferida no recorte: Quiosque 1 sanduíches R$ 10,00, lucro R$ 20,00 a cada 5; 2 minipizza R$ 6,00, R$ 6,00 a cada 4; 3 brigadeiro R$ 4,00, R$ 12,00 a cada 6; tabela mantida como imagem"
+ },
+ "P7288-Q024": {
+  "motivo": "tabela (imagem) conferida no recorte; mantida como imagem"
+ },
+ "P7292-Q013": {
+  "motivo": "tabela (imagem) conferida no recorte; mantida como imagem"
+ },
+ "P7292-Q022": {
+  "motivo": "linha \"(www.facebook.com/cerradoemquadrinhos)\" é a fonte do quadrinho; conferido no recorte"
+ },
+ "P7292-Q023": {
+  "motivo": "\"Altimetria do Brasil\" é o título do mapa; conferido"
+ },
+ "P7292-Q037": {
+  "motivo": "linha com site é a fonte da figura; conferido"
+ },
+ "P7299-Q017": {
+  "motivo": "\"fora de escala\" é legenda da figura; conferido"
+ },
+ "P7312-Q001": {
+  "motivo": "linha é a fonte da tirinha; conferido"
+ },
+ "P7316-Q010": {
+  "motivo": "linha é a fonte da tirinha; conferido"
+ },
+ "P7316-Q024": {
+  "motivo": "linha é a fonte do mapa; conferido"
+ },
+ "P7299-Q005": {
+  "motivo": "texto-base das questões 06–08 (soneto) estava depois da alternativa E: virou texto-base (05_textos_base.py)"
+ },
+ "P7303-Q003": {
+  "motivo": "texto-base das questões 04–07 (podcast) estava depois da alternativa E: virou texto-base (05_textos_base.py)"
+ },
+ "P7316-Q002": {
+  "motivo": "texto-base das questões 03–09 (Quincas Borba) estava depois da alternativa E: virou texto-base (05_textos_base.py)"
+ }
+}
