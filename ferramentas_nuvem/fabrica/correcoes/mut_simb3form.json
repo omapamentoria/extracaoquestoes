@@ -171,5 +171,327 @@
     "**some**"
    ]
   ]
+ },
+ "P9578-Q050": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir exibe uma representação estilizada do mapa do Estado de São Paulo. As linhas pontilhadas horizontais e verticais indicam intervalos iguais de longitude e latitude, e o ponto preto representa a cidade de Campinas.\n\n{{img:1}}\n\nConsidere que o Estado de São Paulo está, aproximadamente, entre as latitudes \\(20^\\circ\\) e \\(25^\\circ\\) Sul e entre as longitudes \\(44^\\circ\\) e \\(54^\\circ\\) Oeste. A partir da representação acima, conclui-se que Campinas se localiza entre"
+   ]
+  ],
+  "alternativas": {
+   "A": "as latitudes \\(24^\\circ\\) e \\(25^\\circ\\) Sul.",
+   "B": "as latitudes \\(21^\\circ\\) e \\(22^\\circ\\) Sul.",
+   "C": "as longitudes \\(46^\\circ\\) e \\(48^\\circ\\) Oeste.",
+   "D": "as longitudes \\(50^\\circ\\) e \\(52^\\circ\\) Oeste."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "motivo": "Recorte lido: os graus (20º, 25º, 44º, 54º) estavam em imagens pequenas; texto 'Considere que o Estado de São Paulo está entre as latitudes 20º e 25º Sul e entre as longitudes 44º e 54º Oeste' vem depois da figura (coluna da direita); alternativas a) lat. 24º e 25º Sul, b) lat. 21º e 22º Sul, c) long. 46º e 48º Oeste, d) long. 50º e 52º Oeste; mapa (img 1) mantido."
+ },
+ "P9578-Q083": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura abaixo exibe um setor circular dividido em duas regiões de mesma área. A razão \\(a/b\\) é igual a\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{3}+1\\).",
+   "B": "\\(\\sqrt{2}+1\\).",
+   "C": "\\(\\sqrt{3}\\).",
+   "D": "\\(\\sqrt{2}\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "Recorte lido: razão a/b; alternativas a) √3+1, b) √2+1, c) √3, d) √2 (extrator tinha embaralhado com a questão 84). O texto da Q84 que ficou depois das alternativas foi descartado (é de outra questão). Obs.: a imagem 1 (setor circular, com a e b) veio recortada com meia linha do enunciado ('regiões de mesma área. A razão a/b é igual a') no topo.; texto depois das alternativas é a questão 84 (quadrado ABCD / segmento AE), não faz parte desta",
+  "apos_alternativas": ""
+ },
+ "P9581-Q059": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os preços que aparecem no cardápio de um restaurante já incluem um acréscimo de \\(10\\%\\) referente ao total de impostos. Na conta, o valor a ser pago contém o acréscimo de \\(10\\%\\) relativo aos serviços (gorjeta). Se o valor total da conta for \\(p\\) reais, o cliente estará desembolsando pelo custo original da refeição, em reais, a quantia de"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(p/1{,}20\\).",
+   "B": "\\(p/1{,}21\\).",
+   "C": "\\(p \\times 0{,}80\\).",
+   "D": "\\(p \\times 0{,}81\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "Recorte lido: '10%' e a variável p estavam em imagens pequenas; alternativas a) p/1,20, b) p/1,21, c) p × 0,80, d) p × 0,81."
+ },
+ "P9581-Q061": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A representação decimal de certo número inteiro positivo tem dois algarismos. Se o triplo da soma desses algarismos é igual ao próprio número, então o produto dos algarismos é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "10.",
+   "B": "12.",
+   "C": "14.",
+   "D": "16."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "Recorte lido: alternativas a) 10, b) 12, c) 14, d) 16 (o '10' da alternativa A era imagem pequena e a A tinha ficado vazia)."
+ },
+ "P9581-Q062": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sistema de segurança de um aeroporto consiste de duas inspeções. Na primeira delas, a probabilidade de um passageiro ser inspecionado é de \\(\\frac{3}{5}\\). Na segunda, a probabilidade se reduz para \\(\\frac{1}{4}\\). A probabilidade de um passageiro ser inspecionado pelo menos uma vez é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{17}{20}\\).",
+   "B": "\\(\\frac{7}{10}\\).",
+   "C": "\\(\\frac{3}{10}\\).",
+   "D": "\\(\\frac{3}{20}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "Recorte lido: probabilidades 3/5 e 1/4 estavam em imagens pequenas e saíram do texto; alternativas a) 17/20, b) 7/10, c) 3/10, d) 3/20 (a A era imagem, e o extrator tinha escrito 17/20, 7/10, 3/10 deslocados)."
+ },
+ "P9581-Q065": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No triângulo \\(ABC\\) exibido na figura a seguir, \\(AD\\) é a bissetriz do ângulo interno em \\(A\\), e \\(\\overline{AD} = \\overline{DB}\\). O ângulo interno em \\(A\\) é igual a\n\n{{img:2}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(60^\\circ\\).",
+   "B": "\\(70^\\circ\\).",
+   "C": "\\(80^\\circ\\).",
+   "D": "\\(90^\\circ\\)."
+  },
+  "remove_imagens": [
+   1,
+   3
+  ],
+  "motivo": "Recorte lido: enunciado estava inteiro em imagem; AD bissetriz do ângulo em A, AD=DB (com barras), alternativas a) 60º, b) 70º, c) 80º, d) 90º; figura do triângulo (C=60º, D em CB) mantida."
+ },
+ "P9581-Q066": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No triângulo \\(ABC\\) exibido na figura a seguir, \\(M\\) é o ponto médio do lado \\(AB\\), e \\(N\\) é o ponto médio do lado \\(AC\\). Se a área do triângulo \\(MBN\\) é igual a \\(t\\), então a área do triângulo \\(ABC\\) é igual a\n\n{{img:4}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(3t\\).",
+   "B": "\\(2\\sqrt{3}\\,t\\).",
+   "C": "\\(4t\\).",
+   "D": "\\(3\\sqrt{2}\\,t\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "Recorte lido: nomes dos pontos/triângulos (ABC, M, AB, N, AC, MBN, t) estavam em imagens pequenas; alternativas a) 3t, b) 2√3 t, c) 4t, d) 3√2 t; figura (triângulo com MBN sombreado) mantida."
+ },
+ "P9581-Q068": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabendo que \\(a\\) e \\(b\\) são números reais, considere a matriz quadrada de ordem 3,\n\n\\(A = \\begin{pmatrix} 1 & a & 1 \\\\ b & 1 & a \\\\ 2 & b & 2 \\end{pmatrix}\\).\n\nSe a soma dos elementos em cada linha da matriz \\(A\\) tem sempre o mesmo valor, então o determinante de \\(A\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "0.",
+   "B": "2.",
+   "C": "5.",
+   "D": "10."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "Recorte lido: matriz 3×3 com linhas (1, a, 1), (b, 1, a), (2, b, 2); a frase final 'Se a soma dos elementos em cada linha...' está na coluna da direita; alternativas a) 0, b) 2, c) 5, d) 10 (extrator tinha embaralhado)."
+ },
+ "P9581-Q083": {
+  "motivo": "Recorte lido: texto em inglês conferido; alternativas a) 23, b) 29, c) 31, d) 37 (o '23' era imagem pequena e as alternativas tinham deslocado).",
+  "statement_sub": [
+   [
+    "\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n",
+    "\n\n"
+   ]
+  ],
+  "alternativas": {
+   "A": "23.",
+   "B": "29.",
+   "C": "31.",
+   "D": "37."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9585-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A força normal aplicada pela agulha de um toca-discos sobre o disco tem módulo igual a \\(|\\vec{N}| = 2{,}0 \\times 10^{-2}\\) N. A área de contato entre a agulha e o disco é igual a \\(1{,}6 \\times 10^{-3}\\) mm\\(^2\\). Qual é a pressão exercida pela agulha sobre o disco?\n\nDado: \\(1{,}0\\) atm \\(= 1{,}0 \\times 10^{5}\\) N/m\\(^2\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(1{,}25 \\times 10^{-4}\\) atm.",
+   "B": "\\(3{,}20 \\times 10^{-3}\\) atm.",
+   "C": "\\(3{,}20 \\times 10^{1}\\) atm.",
+   "D": "\\(1{,}25 \\times 10^{2}\\) atm."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "Recorte lido: o símbolo desenhado era |N⃗| (módulo do vetor força normal) = 2,0×10⁻² N; área 1,6×10⁻³ mm²; dado 1,0 atm = 1,0×10⁵ N/m²; alternativas a) 1,25×10⁻⁴, b) 3,20×10⁻³, c) 3,20×10¹, d) 1,25×10² atm (extrator tinha fundido em 2 linhas)."
+ },
+ "P9587-Q013": {
+  "alternativas": {
+   "A": "1.500.000.",
+   "B": "2.000.000.",
+   "C": "2.500.000.",
+   "D": "3.000.000."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "Recorte lido: enunciado do texto conferido; alternativas a) 1.500.000, b) 2.000.000, c) 2.500.000, d) 3.000.000 (a e c eram imagens e as alternativas estavam misturadas)."
+ },
+ "P9587-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dados os números reais positivos \\(a_1, a_2, \\ldots, a_n\\), a média geométrica \\(M\\) destes termos é calculada por:\n\n\\(M = \\sqrt[n]{a_1 \\ldots a_n}\\).\n\nA média geométrica de \\(1, 10, 100, \\ldots, 10^{22}\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(10^{11}\\).",
+   "B": "\\(10^{12}\\).",
+   "C": "\\(10^{13}\\).",
+   "D": "\\(10^{14}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "Recorte lido: a_1, a_2, …, a_n, M, M = raiz n-ésima de a_1…a_n; sequência 1, 10, 100, …, 10^22; alternativas a) 10^11, b) 10^12, c) 10^13, d) 10^14. O texto-base das questões 17 e 18 (que o extrator tinha colado na alternativa) foi levado para elas.; texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 17–18' grudado nela) levado para as questões 017/018",
+  "apos_alternativas": ""
+ },
+ "P9587-Q017": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 17 E 18.**\n\nPara conter uma certa epidemia viral, uma vacina será aplicada a uma população. Sabe-se que:\n\n• a efetividade de uma vacina pode ser entendida como sendo a porcentagem dos indivíduos vacinados que estarão imunes à doença; e  \n• para controlar a epidemia, a porcentagem mínima de uma dada população a ser imunizada é dada pela fórmula \\\\(I(R_0) = 100(R_0 - 1)/R_0\\\\), em que \\\\(R_0 > 1\\\\) é um valor associado às características da epidemia.\n\nAssume-se, ainda, que uma eventual imunização somente é adquirida por meio da vacina.\n\n\n\n"
+   ]
+  ],
+  "motivo": "Recorte lido: o R₀ das alternativas b), c), d) estava em imagem pequena; alternativas reescritas com \\(R_0\\); a) 'sempre maior que 50%' conferida.",
+  "alternativas": {
+   "B": "para uma vacina, quanto maior \\(R_0\\), menor a porcentagem mínima da população que deve ser vacinada para controlar a epidemia.",
+   "C": "para uma vacina, quanto maior \\(R_0\\), maior a porcentagem mínima da população que deve ser vacinada para controlar a epidemia.",
+   "D": "para um dado \\(R_0\\), quanto maior a efetividade da vacina, maior a porcentagem mínima da população que deve ser vacinada para controlar a epidemia."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P9587-Q018": {
+  "statement_sub": [
+   [
+    "\\A",
+    "**USE O TEXTO A SEGUIR PARA RESPONDER ÀS QUESTÕES 17 E 18.**\n\nPara conter uma certa epidemia viral, uma vacina será aplicada a uma população. Sabe-se que:\n\n• a efetividade de uma vacina pode ser entendida como sendo a porcentagem dos indivíduos vacinados que estarão imunes à doença; e  \n• para controlar a epidemia, a porcentagem mínima de uma dada população a ser imunizada é dada pela fórmula \\\\(I(R_0) = 100(R_0 - 1)/R_0\\\\), em que \\\\(R_0 > 1\\\\) é um valor associado às características da epidemia.\n\nAssume-se, ainda, que uma eventual imunização somente é adquirida por meio da vacina.\n\n\n\n"
+   ],
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nSabendo\\ que\\ uma\\ dada\\ vacina\\ tem\\ Assuma\\ que\\ 80%\\ de\\ efetividade,<sub>0</sub>\\ em\\ qual\\ dos\\ intervalos\\ se\\ encontra\\ a\\ porcentagem\\ mínima𝑅\\ =\\ 2\\.\\ da\\ população\\ que\\ deve\\ ser\\ vacinada\\ para\\ controlar\\ a\\ epidemia\\?",
+    "Assuma que \\(R_0 = 2\\). Sabendo que uma dada vacina tem 80% de efetividade, em qual dos intervalos se encontra a porcentagem mínima da população que deve ser vacinada para controlar a epidemia?"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P9587-Q016) posto no começo da questão; Recorte lido: enunciado 'Assuma que R₀ = 2. Sabendo que uma dada vacina tem 80% de efetividade, em qual dos intervalos...' (a ordem estava embaralhada); alternativas conferidas.",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9587-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um círculo está inscrito em um quadrilátero \\(ABCD\\). Seja \\(T\\) o ponto de tangência do lado \\(DA\\) com o círculo. Sabe-se que as medidas dos lados \\(AB\\), \\(BC\\) e \\(CD\\) formam, nesta ordem, uma progressão aritmética crescente de números inteiros e que a medida do lado \\(DA\\) é 3. Considerando que a medida do segmento \\(TA\\) é um número inteiro, as medidas dos lados \\(AB\\), \\(BC\\) e \\(CD\\) são, respectivamente:"
+   ]
+  ],
+  "alternativas": {
+   "A": "1, 3, 5.",
+   "B": "2, 3, 4.",
+   "C": "2, 4, 6.",
+   "D": "3, 4, 5."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "Recorte lido: nomes dos vértices/lados (ABCD, T, DA, AB, BC, CD, TA) estavam em imagens pequenas; alternativas a) 1, 3, 5, b) 2, 3, 4, c) 2, 4, 6, d) 3, 4, 5."
+ },
+ "P9587-Q021": {
+  "motivo": "Recorte lido: alternativas a) 16/27, b) 17/27, c) 18/27, d) 19/27 (a A era imagem). Os três desenhos de mão (punho = pedra, mão aberta = papel, V = tesoura) foram representados pelos emojis 👊 ✋ ✌ na ordem Pedra, Papel, Tesoura.",
+  "statement_sub": [
+   [
+    "Pedra:\\ \\ \\\nPapel:\\ Tesoura:\\\n\\\n👊\\ ✋\\ ✌",
+    "Pedra: 👊   Papel: ✋   Tesoura: ✌"
+   ]
+  ],
+  "alternativas": {
+   "A": "16/27.",
+   "B": "17/27.",
+   "C": "18/27.",
+   "D": "19/27."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9591-Q059": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os conjuntos\n\n\\(A = \\{x \\in \\mathbb{R} \\mid x^2 - 2x - 24 < 0\\}\\) e\n\n\\(B = \\{x \\in \\mathbb{R} \\mid 2x - 7 \\leq 0\\}\\).\n\nQuantos números inteiros pertencem à interseção \\(A \\cap B\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "3.",
+   "B": "5.",
+   "C": "7.",
+   "D": "9."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "Recorte lido: o símbolo desenhado é '∈ ℝ' (x ∈ ℝ) nos dois conjuntos e '∩' em A ∩ B; alternativas a) 3, b) 5, c) 7, d) 9 (extrator tinha fundido em 2 linhas)."
  }
 }
