@@ -77,7 +77,7 @@
   "motivo": "vetor B (campo magnético) era desenho sem texto; lido no recorte; quebra de linha no meio da frase",
   "statement_sub": [
    [
-    "Nessa\\n\\nregião atua um campo magnético uniforme , perpendicular",
+    "Nessa\\s*região atua um campo magnético uniforme , perpendicular",
     "Nessa região atua um campo magnético uniforme \\(\\vec{B}\\), perpendicular"
    ]
   ]
@@ -86,7 +86,7 @@
   "motivo": "fração 2/5 era desenho sem texto; lida no recorte",
   "statement_sub": [
    [
-    "números de litros\\n\\nde sorvete de chocolate e de baunilha vendidos foi igual a \\.",
+    "números de litros\\s*de sorvete de chocolate e de baunilha vendidos foi igual a \\.",
     "números de litros de sorvete de chocolate e de baunilha vendidos foi igual a \\(\\dfrac{2}{5}\\)."
    ]
   ]
@@ -95,7 +95,7 @@
   "motivo": "fração 1/4 do enunciado e frações das alternativas (3/4, 8/9, 4/5, 5/8, 7/8) lidas no recorte",
   "statement_sub": [
    [
-    "ser\\n\\nsorteado é igual a \\. Para sortear um número de 1 a 8,\\n\\nPatrícia",
+    "ser\\s*sorteado é igual a \\. Para sortear um número de 1 a 8,\\s*Patrícia",
     "ser sorteado é igual a \\(\\dfrac{1}{4}\\). Para sortear um número de 1 a 8, Patrícia"
    ]
   ],
@@ -854,11 +854,21 @@
   ]
  },
  "P6088-Q026": {
-  "motivo": "hífen de quebra de linha desfeito: erradi-cá-lo → erradicá-lo",
+  "motivo": "4 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (4 termos cada)",
   "texto_sub": [
    [
     "erradi-cá-lo",
     "erradicá-lo"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "ao filo\\s*e pode reproduzir-se de forma por regeneração",
+    "ao filo ________ e pode reproduzir-se de forma ________ por regeneração"
+   ],
+   [
+    "o animal morre porque\\s*por \\.",
+    "o animal morre porque ________ por ________."
    ]
   ]
  },
@@ -1138,6 +1148,185 @@
    [
     "(?s)\\A.*\\Z",
     "Um triângulo ABC possui os pontos E e D, respectivamente, sobre os lados \\(\\overline{AC}\\) e \\(\\overline{BC}\\). Sabe-se que AB = 3 cm, EC = 1 cm, ED = 2 cm, que o ângulo \\(C\\hat{E}D\\) é reto e que a medida do ângulo \\(B\\hat{A}C\\) é o dobro da medida do ângulo \\(C\\hat{D}E\\).\n\n{{img:1}}\n\nA medida, em cm, do lado \\(\\overline{BC}\\) desse triângulo é:"
+   ]
+  ]
+ },
+ "P6055-Q028": {
+  "motivo": "3 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (3 termos cada)",
+  "statement_sub": [
+   [
+    "tem\\s*número de bases",
+    "tem ________ número de bases"
+   ],
+   [
+    "associou-se a um\\s*,\\s*que orientou a síntese de uma cadeia polipeptídica com\\s*aminoácidos\\.",
+    "associou-se a um ________, que orientou a síntese de uma cadeia polipeptídica com ________ aminoácidos."
+   ]
+  ]
+ },
+ "P6055-Q034": {
+  "motivo": "3 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (3 termos cada)",
+  "statement_sub": [
+   [
+    "Kw,\\s*com a elevação",
+    "Kw, ________ com a elevação"
+   ],
+   [
+    "autoionização da água\\s*energia",
+    "autoionização da água ________ energia"
+   ],
+   [
+    "um processo\\s*\\.",
+    "um processo ________."
+   ]
+  ]
+ },
+ "P6060-Q029": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "ambiente\\s*e os produtos",
+    "ambiente ________ e os produtos"
+   ],
+   [
+    "foram\\s*\\.",
+    "foram ________."
+   ]
+  ]
+ },
+ "P6060-Q035": {
+  "motivo": "3 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (3 termos cada)",
+  "statement_sub": [
+   [
+    "químicas\\s*e \\. Eles são\\s*ao ambiente",
+    "químicas ________ e ________. Eles são ________ ao ambiente"
+   ]
+  ]
+ },
+ "P6064-Q033": {
+  "motivo": "3 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (3 termos cada)",
+  "statement_sub": [
+   [
+    "ocorre\\s*da temperatura",
+    "ocorre ________ da temperatura"
+   ],
+   [
+    "em água é\\s*e sua solubilidade com",
+    "em água é ________ e sua solubilidade ________ com"
+   ]
+  ]
+ },
+ "P6073-Q035": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "desidratação\\s*,\\s*em que a espécie química representada por\\s*atua",
+    "desidratação ________, em que a espécie química representada por ________ atua"
+   ]
+  ]
+ },
+ "P6088-Q032": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "ânion fosfato,\\s*\\.",
+    "ânion fosfato, ________."
+   ],
+   [
+    "classificado como óxido\\s*\\.",
+    "classificado como óxido ________."
+   ]
+  ]
+ },
+ "P6096-Q032": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "é um processo\\s*e a sua entalpia",
+    "é um processo ________ e a sua entalpia"
+   ],
+   [
+    "dissolução\\)\\s*é\\s*\\.",
+    "dissolução) é ________."
+   ]
+  ]
+ },
+ "P6101-Q034": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "é o\\s*e o composto que apresenta",
+    "é o ________ e o composto que apresenta"
+   ],
+   [
+    "mais alto é o\\s*\\.",
+    "mais alto é o ________."
+   ]
+  ]
+ },
+ "P6069-Q010": {
+  "motivo": "lacuna (traço) perdida pelo extrator: \"o ______ resultou\"",
+  "statement_sub": [
+   [
+    "movimentos literários anteriores, o resultou",
+    "movimentos literários anteriores, o ________ resultou"
+   ]
+  ]
+ },
+ "P6055-Q039": {
+  "motivo": "fórmula v = √(T/µ) (desenhada) faltava e o texto estava embaralhado; lido no recorte; imagem 2 era só o pedaço da fórmula",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um bloco de massa m = 4 kg é mantido em repouso, preso a uma corda de densidade linear de massa µ = 4 × 10<sup>–3</sup> kg/m, que tem sua outra extremidade fixa no ponto A de uma parede vertical. Essa corda passa por uma roldana ideal presa em uma barra fixa na parede, formando um ângulo de 60º com a barra. Considere que um diapasão seja colocado para vibrar próximo desse sistema e que ondas estacionárias se estabeleçam no trecho AB da corda.\n\n{{img:1}}\n\nSabendo que a velocidade de propagação de uma onda por uma corda de densidade linear de massa µ, submetida a uma força de tração T, é dada por \\(v=\\sqrt{\\dfrac{T}{\\mu}}\\), que g = 10 m/s<sup>2</sup>, que cos 60º = sen 30º = 0,5 e considerando as informações da figura, pode-se afirmar que a frequência fundamental de ondas estacionárias no trecho AB da corda é"
+   ]
+  ]
+ },
+ "P6064-Q050": {
+  "motivo": "sistema de equações (chave grande) faltava no texto; lido no recorte; a imagem 1 era só o pedaço do sistema",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sistema de equações \\(\\begin{cases}x+2y=4\\\\ x+my=5\\end{cases}\\), nas incógnitas x e y, apresenta grande mudança no par ordenado (x, y) de sua solução quando o parâmetro m é alterado de 1,99 para 1,999. Para essa variação de m, o valor de x aumenta em"
+   ]
+  ]
+ },
+ "P6073-Q039": {
+  "motivo": "fórmula v = √(T/µ) faltava no texto; lida no recorte; a imagem 1 era só o pedaço da fórmula",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A velocidade de propagação de uma onda em uma corda pode ser calculada pela expressão \\(v=\\sqrt{\\dfrac{T}{\\mu}}\\), em que T é a intensidade da força com que a corda é tracionada e µ é sua densidade linear de massa. Considere que uma corda tenha massa de 120 g, 3 m de comprimento e que se pretenda estabelecer ondas estacionárias nessa corda, como representado na figura.\n\n{{img:2}}\n\nPara que a frequência de oscilação das ondas nessa corda seja de 30 Hz, deve-se submetê-la a uma força de tração de intensidade"
+   ]
+  ]
+ },
+ "P6073-Q049": {
+  "motivo": "os cinco pares S1 a S5 (imagem) transcritos do recorte; frase final recomposta",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)dados por\\s*\\n\\n\\{\\{img:2\\}\\}\\s*\\n\\nS<sub>1</sub> =\\s*\\n, sendo que apenas um deles garante que o alvo\\s*\\n\\nserá atingido corretamente\\.",
+    "dados por \\(S_{1}=\\left(2\\sqrt{3},\\dfrac{\\pi}{3}\\right)\\), \\(S_{2}=\\left(3\\sqrt{3},\\dfrac{\\pi}{6}\\right)\\), \\(S_{3}=\\left(2,\\dfrac{\\pi}{4}\\right)\\), \\(S_{4}=\\left(\\dfrac{2\\sqrt{3}}{3},\\dfrac{\\pi}{6}\\right)\\) e \\(S_{5}=\\left(1,\\dfrac{\\pi}{4}\\right)\\), sendo que apenas um deles garante que o alvo será atingido corretamente."
+   ]
+  ]
+ },
+ "P6088-Q050": {
+  "motivo": "índices e expoentes da definição de base B reescritos em KaTeX conforme o recorte (estavam quebrados em linhas soltas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dados dois inteiros positivos n e B, a representação de n na base B é denotada por \\((a_{k} : a_{k-1} : \\ldots : a_{1} : a_{0})_{B}\\), em que \\(a_{i} \\in \\{0, 1, \\ldots, B-1\\}\\), se:\n\n\\(n = a_{k}\\cdot B^{k} + a_{k-1}\\cdot B^{k-1} + \\ldots + a_{1}\\cdot B^{1} + a_{0}\\cdot B^{0}\\)\n\nPor exemplo, a representação de 139 na base 8 é \\((2 : 1 : 3)_{8}\\), pois \\(139 = 2\\cdot 8^{2} + 1\\cdot 8^{1} + 3\\cdot 8^{0}\\). A representação na base 6 do inteiro positivo que tem representação \\((1 : 0 : 2 : 6)_{7}\\) na base 7 é"
    ]
   ]
  }

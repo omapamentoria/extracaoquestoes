@@ -2,11 +2,11 @@ import sys; sys.path[:0]=['/home/user/extracaoquestoes/ferramentas_nuvem/enem','
 from eins import add,crop
 ALL=r"(?s)\A.*\Z"
 add('P6064-Q040',motivo='vetor B (campo magnético) era desenho sem texto; lido no recorte; quebra de linha no meio da frase',
-    statement_sub=[[r"Nessa\n\nregião atua um campo magnético uniforme , perpendicular","Nessa região atua um campo magnético uniforme \\(\\vec{B}\\), perpendicular"]])
+    statement_sub=[[r"Nessa\s*região atua um campo magnético uniforme , perpendicular","Nessa região atua um campo magnético uniforme \\(\\vec{B}\\), perpendicular"]])
 add('P6096-Q041',motivo='fração 2/5 era desenho sem texto; lida no recorte',
-    statement_sub=[[r"números de litros\n\nde sorvete de chocolate e de baunilha vendidos foi igual a \.","números de litros de sorvete de chocolate e de baunilha vendidos foi igual a \\(\\dfrac{2}{5}\\)."]])
+    statement_sub=[[r"números de litros\s*de sorvete de chocolate e de baunilha vendidos foi igual a \.","números de litros de sorvete de chocolate e de baunilha vendidos foi igual a \\(\\dfrac{2}{5}\\)."]])
 add('P6096-Q042',motivo='fração 1/4 do enunciado e frações das alternativas (3/4, 8/9, 4/5, 5/8, 7/8) lidas no recorte',
-    statement_sub=[[r"ser\n\nsorteado é igual a \. Para sortear um número de 1 a 8,\n\nPatrícia","ser sorteado é igual a \\(\\dfrac{1}{4}\\). Para sortear um número de 1 a 8, Patrícia"]],
+    statement_sub=[[r"ser\s*sorteado é igual a \. Para sortear um número de 1 a 8,\s*Patrícia","ser sorteado é igual a \\(\\dfrac{1}{4}\\). Para sortear um número de 1 a 8, Patrícia"]],
     alternativas={'A':'\\(\\dfrac{3}{4}\\)','B':'\\(\\dfrac{8}{9}\\)','C':'\\(\\dfrac{4}{5}\\)','D':'\\(\\dfrac{5}{8}\\)','E':'\\(\\dfrac{7}{8}\\)'},remove_imagens=[1,2,3,4,5])
 add('P6101-Q043',motivo='símbolo ℝ (conjunto dos reais) sem tradução no PDF; lido no recorte',
     statement_sub=[[r"A = \{x ∈  : \| x – 1\| < 4 \+ x\}","\\(A = \\{x \\in \\mathbb{R} : |x-1| < 4+x\\}\\)"],[r"B = \{x ∈  : x \+ \| x \| < 5\}","\\(B = \\{x \\in \\mathbb{R} : x+|x| < 5\\}\\)"]])
