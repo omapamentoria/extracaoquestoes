@@ -488,3 +488,5 @@ e consolida o HANDOFF. Catálogo do Drive novo por ano em `_banco/catalogo_drive
 - As questões novas estão sem comentário ("Comentário em produção"): falta o lote do Gemini.
 - A plataforma ainda não usa os campos `prova_completa*`: falta o prompt do Lovable para "fazer a prova inteira".
 - Palavras grudadas também existem em questões antigas de outros anos: corrigir ano a ano com `espacos.py`.
+
+**Lote 2 (fábrica v2, 30/11/2026), FAMERP:** 10 provas verdes, 800 questões; 655 prontas (gabarito 100% igual ao oficial, 0 corrigidos), 145 pendentes, 216 novas (ids 200000–200215, parte 38), PR #34 (sem merge). Mudanças nas ferramentas: o extrator, o `integra.py` e o `publica.py` agora aceitam instituições fora do ENEM (sem `prova_completa*`); a classificação de confiança baixa só sai da lista se existir `correcoes/<lote>_classif.txt` (antes era marcada como conferida sozinha: no Famerp 71 de 216 estavam erradas). Precisa do atalho `~/mnt/BM` → repositório (`ln -sfn /home/user/extracaoquestoes ~/mnt/BM`). Próximo: uma instituição por sessão.
