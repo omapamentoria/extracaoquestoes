@@ -7,7 +7,7 @@ import json,re,os,copy,glob
 R='/home/user/extracaoquestoes'
 CASOS={
  'P6164':{2:(3,5,[]),5:(6,8,[]),8:(9,10,[1]),10:(11,13,[]),13:(14,16,[1]),36:(37,38,[]),38:(39,40,[]),40:(41,42,[])},
- 'P6165':{4:(5,6,[1]),6:(7,10,[1]),10:(11,15,[1]),37:(38,39,[]),39:(40,41,[]),43:(44,46,[1])},
+ 'P6165':{4:(5,6,[1]),6:(7,10,[1]),10:(11,15,[1]),37:(38,39,[]),39:(40,41,[1]),43:(44,46,[1])},
  'P6168':{3:(4,4,[1]),4:(5,6,[1]),8:(9,10,[1]),10:(11,14,[]),32:(33,34,[1]),38:(39,40,[])},
  'P6170':{3:(4,5,[1]),5:(6,9,[1]),10:(11,14,[1,2]),39:(40,41,[3])},
  'P6173':{6:(7,8,[1]),8:(9,10,[1])},
@@ -19,8 +19,12 @@ CASOS={
  'P6203':{1:(2,6,[1])},
  'P6218':{4:(5,10,[1])},
 }
+# Figuras do texto-base que o extrator não pegou: recorte da página do PDF (pdftoppm -r 150 -x -y -W -H), colocado no fim do texto, antes das fontes.
+# (prova, questão de origem) -> [(página do PDF, x, y, largura, altura)]
+EXTRA={('P6170',39):[(13,60,235,530,370)]}
 REDACAO={'P6164':[60],'P6165':[60],'P6168':[60],'P6170':[60],'P6234':[40]}
 HDR=re.compile(r'(?:Leia|Considere|Examine|Observe|Read)[^\n]*?quest[õo]es?[^\n]*')
+PDFS={'P6170':'FASM_2015.pdf'}
 def ren_img(txt,mp): return re.sub(r'\{\{img:(\d+)\}\}',lambda m:'{{img:%s}}'%mp.get(m.group(1),m.group(1)),txt or '')
 for pid in sorted(set(CASOS)|set(REDACAO)):
     D=os.path.dirname(glob.glob(f'{R}/_banco/questoes/*/*/{pid}/questoes.json')[0])
@@ -52,6 +56,10 @@ for pid in sorted(set(CASOS)|set(REDACAO)):
         q['imagens']=fica
         q['enunciado']=ren_img(q['enunciado'],nova)
         for a in q['alternativas']: a['texto']=ren_img(a['texto'],nova)
+        for (pg,x,y,w,h) in EXTRA.get((pid,n),[]):
+            k=len(imgs)+1; nome=f'img/TB_Q{n:03d}_extra{k}.png'; pdf=glob.glob(f'{R}/DRIVE NOVO/Privadas/*SANTA MARCELINA/*/*/{PDFS[pid]}')[0]
+            os.system(f'pdftoppm -f {pg} -l {pg} -r 150 -x {x} -y {y} -W {w} -H {h} -png -singlefile "{pdf}" "{D}/{nome[:-4]}"')
+            imgs.append({'id':k,'arquivo':nome,'pagina':pg,'bbox':[x,y,w,h]}); seg+='\n\n{{img:%d}}'%k
         # fontes que pertencem ao texto-base
         fontes=[]
         for k in sorted(mvf,reverse=True):

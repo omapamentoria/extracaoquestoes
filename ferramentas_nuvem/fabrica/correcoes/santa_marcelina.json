@@ -199,7 +199,7 @@
   ]
  },
  "P6165-Q060": {
-  "motivo": "alternativas lidas no recorte; E (img6) e pi - 2; REDACAO e fontes 1-3 nao pertencem a questao (sao do bloco de redacao)",
+  "motivo": "alternativas lidas no recorte; E (img6) e pi - 2; REDACAO e fontes 1-3 nao pertencem a questao (sao do bloco de redacao) | alternativa E trazia 'REDAÇÃO' de outra parte da prova e os placeholders de fonte eram dos textos da redação; recorte mostra E = π − 2 (img6)",
   "statement_sub": [
    [
     "\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
@@ -216,7 +216,13 @@
   "remove_imagens": [
    6
   ],
-  "apos_alternativas": ""
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "^\\*\\*REDAÇÃO\\*\\*\\n\\n",
+    ""
+   ]
+  }
  },
  "P6173-Q019": {
   "motivo": "overline AB e BC (img1, img2) devolvidos ao texto; alternativas lidas",
@@ -720,19 +726,15 @@
   ]
  },
  "P6203-Q057": {
-  "motivo": "vetor T (img1) devolvido ao texto; formula de Taylor transcrita (img2 contem tambem a figura da corda, mantida)",
+  "motivo": "vetor T (img1) devolvido ao texto; formula de Taylor transcrita (img2 contem tambem a figura da corda, mantida) | img1 é o vetor T (inline no enunciado) e estava fora de lugar; img2 já traz 'fórmula de Taylor, v=√(T/μ)' e a figura da corda",
   "statement_sub": [
    [
-    "\\{\\{img:1\\}\\}\\s*",
+    "^\\{\\{img:1\\}\\}\\n\\n",
     ""
    ],
    [
     "horizontal , que",
-    "horizontal \\(\\vec{T}\\), que"
-   ],
-   [
-    "ou pela\\s*\\{\\{img:2\\}\\}",
-    "ou pela fórmula de Taylor, \\(v = \\sqrt{\\dfrac{T}{\\mu}}\\).\n\n{{img:2}}"
+    "horizontal {{img:1}}, que"
    ]
   ]
  },
@@ -1534,7 +1536,7 @@
   }
  },
  "P6176-Q017": {
-  "motivo": "recorte: início do enunciado e alternativas A-E eram desenho; E é (x−2)²+(y−5)²=25 (não 'Rascunho')",
+  "motivo": "recorte: início do enunciado e alternativas A-E eram desenho; E é (x−2)²+(y−5)²=25 (não 'Rascunho') | recorte e imagens conferidos: início do enunciado e alternativas eram fórmulas desenhadas; transcritas como texto; 'Rascunho' removido",
   "statement_sub": [
    [
     "^\\{\\{img:1\\}\\}\\s*tivamente",
@@ -1546,14 +1548,15 @@
    2,
    3,
    4,
-   5
+   5,
+   6
   ],
   "alternativas": {
-   "A": "\\((x-2)^2+(y-5)^2=\\sqrt{5}\\)",
-   "B": "\\((x-5)^2+(y-2)^2=5\\)",
-   "C": "\\((x-2)^2+(y-2)^2=\\sqrt{5}\\)",
-   "D": "\\((x-2)^2+(y-5)^2=5\\)",
-   "E": "\\((x-2)^2+(y-5)^2=25\\)"
+   "A": "(x − 2)<sup>2</sup> + (y − 5)<sup>2</sup> = √5",
+   "B": "(x − 5)<sup>2</sup> + (y − 2)<sup>2</sup> = 5",
+   "C": "(x − 2)<sup>2</sup> + (y − 2)<sup>2</sup> = √5",
+   "D": "(x − 2)<sup>2</sup> + (y − 5)<sup>2</sup> = 5",
+   "E": "(x − 2)<sup>2</sup> + (y − 5)<sup>2</sup> = 25"
   }
  },
  "P6165-Q043": {
@@ -1913,8 +1916,18 @@
   }
  },
  "P6165-Q039": {
-  "motivo": "recorte conferido; enunciado e alternativas conferem. O texto depois da alternativa E e texto-base (cafeina, estrutura e grafico de solubilidade) das questoes 40 e 41, nao desta questao; as 2 imagens (estrutura da cafeina e grafico de solubilidade) pertencem a questao 40/41, nao a 39",
-  "apos_alternativas": ""
+  "motivo": "símbolo ℓ lido na página 14 do PDF (Aℓ(OH)3 e HCℓ)",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "A[-]?\\(OH\\)<sub>3</sub>",
+    "Aℓ(OH)<sub>3</sub>"
+   ],
+   [
+    "HC[-]?,",
+    "HCℓ,"
+   ]
+  ]
  },
  "P6165-Q003": {
   "motivo": "conferido, texto correto. As linhas soltas da pagina 3 (Leia o trecho... questoes 01 a 04; O superfluo; texto de Jorge Coli ate Adaptado) sao o texto-base das questoes 01 a 04, nao desta"
@@ -1962,5 +1975,307 @@
  },
  "P6176-Q026": {
   "motivo": "gabarito nao alterado; so conferencia (ver relatorio)"
+ },
+ "P6160-Q053": {
+  "motivo": "recorte conferido: esquema do aparelho auditivo e gráfico nível x frequência (limiares da dor e da audição); texto correto"
+ },
+ "P6162-Q030": {
+  "motivo": "recorte conferido: árvore filogenética de plantas com A, B, C; texto correto"
+ },
+ "P6164-Q024": {
+  "motivo": "recorte conferido: dois mapas de Mâncio Lima (malária e desmatamento) com legendas; texto correto"
+ },
+ "P6165-Q033": {
+  "motivo": "recorte conferido: foto de gato egípcio mumificado; epígrafe e crédito corretos; texto correto"
+ },
+ "P6168-Q024": {
+  "motivo": "recorte conferido: charge 'Até quando?!' sobre enchente; texto correto"
+ },
+ "P6170-Q015": {
+  "motivo": "recorte conferido: cartoon Editorial Dept. com fala em inglês dentro da imagem; texto correto"
+ },
+ "P6170-Q042": {
+  "motivo": "recorte conferido: fórmula estrutural do eugenol desenhada; texto correto"
+ },
+ "P6173-Q025": {
+  "motivo": "recorte conferido: mapa esquemático da bacia do Rio Paraná; texto correto"
+ },
+ "P6176-Q056": {
+  "motivo": "recorte conferido: foto da pegada na Lua; texto correto"
+ },
+ "P6183-Q029": {
+  "motivo": "recorte conferido: esquema de ilha de calor com rótulos; texto correto"
+ },
+ "P6187-Q028": {
+  "motivo": "recorte conferido: anamorfose mundial; texto correto"
+ },
+ "P6191-Q038": {
+  "motivo": "recorte conferido: foto de fila sob cartaz 'World's highest standard of living'; texto correto"
+ },
+ "P6196-Q023": {
+  "motivo": "recorte conferido: foto da estátua de Borba Gato em chamas; texto correto"
+ },
+ "P6203-Q021": {
+  "motivo": "recorte conferido: charge da Ucrânia com Tio Sam, velha senhora e urso; texto correto"
+ },
+ "P6208-Q001": {
+  "motivo": "recorte conferido: tirinha de André Dahmer 'A estrada da vida'; texto correto"
+ },
+ "P6213-Q025": {
+  "motivo": "recorte conferido: mapa do Brasil por cor/raça com legenda 1-4; texto correto"
+ },
+ "P6213-Q059": {
+  "motivo": "recorte conferido: foto de pente com papeizinhos; texto correto"
+ },
+ "P6222-Q038": {
+  "motivo": "recorte conferido: cartaz 7 de setembro de 1922; texto correto"
+ },
+ "P6226-Q028": {
+  "motivo": "recorte conferido: esquema de fotogrametria (fotos, modelo 3D, representação cartográfica); texto correto"
+ },
+ "P6231-Q027": {
+  "motivo": "recorte conferido: esquema da circulação geral da atmosfera; texto correto"
+ },
+ "P6234-Q039": {
+  "motivo": "recorte conferido: foto de bateria de placa-mãe; texto correto"
+ },
+ "P6160-Q001": {
+  "motivo": "recorte contém cabeçalho/capa e cartão-resposta (lixo da capa) antes da questão; removido do enunciado. A tirinha (img 3) é a figura da questão; após remover img 1 e 2 a figura restante é a antiga img:3 (renumerar se o pipeline não fizer).",
+  "statement_sub": [
+   [
+    "\\AProva de\\*\\*\\n\\n\\{\\{fonte:1\\}\\}\\n\\n\\{\\{img:1\\}\\}\\n\\n\\{\\{img:2\\}\\}\\n\\n\\*\\*conhecimentos gerais\\*\\*\\n\\n\\*\\*01\\.\\*\\* ",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6164-Q047": {
+  "motivo": "tabela de especificações embaralhada; reorganizada como no recorte (nome: valor)",
+  "statement_sub": [
+   [
+    "faixa\\ de\\ medição\\ 30\\ \\-\\ 280\\ mmHg\\\n\\\n40\\ \\-\\ 200\\ batimentos\\ \\ \\\npulsação\\ \\ \\\npor\\ minuto\\\n\\\nalimentação\\ \\ \\\n6\\ V\\\n\\\ntemperatura\\ de\\ \\ \\\n10\\ \\-\\ 40\\ °C\\ \\ \\\nfuncionamento",
+    "faixa de medição: 30 - 280 mmHg\n\npulsação: 40 - 200 batimentos por minuto\n\nalimentação: 6 V\n\ntemperatura de funcionamento: 10 - 40 °C"
+   ]
+  ]
+ },
+ "P6160-Q028": {
+  "motivo": "recorte conferido: micrografia de microvilosidades de célula intestinal; texto correto"
+ },
+ "P6162-Q060": {
+  "motivo": "recorte conferido: Tabelas 1 (porções A/B/C x I/II/III) e 2 (X, Y, Z) desenhadas na imagem, citada por {{img:1}}; texto correto"
+ },
+ "P6164-Q030": {
+  "motivo": "recorte conferido: três fotos (caramujo, mosquito, barbeiro) com créditos dentro da imagem; terceiro crédito solto é fonte; texto correto"
+ },
+ "P6164-Q052": {
+  "motivo": "recorte conferido: foto de microscópio trinocular; crédito é da figura; texto correto"
+ },
+ "P6165-Q049": {
+  "motivo": "recorte conferido: foto de espelho de dentista na boca; crédito da figura; texto correto"
+ },
+ "P6168-Q035": {
+  "motivo": "recorte conferido: foto de cobra-cega (anfíbio) com ovos; crédito da figura; texto correto"
+ },
+ "P6170-Q016": {
+  "motivo": "recorte conferido: cartoon de tubarão e casal no celular, com balões em inglês dentro da imagem; texto correto"
+ },
+ "P6170-Q050": {
+  "motivo": "recorte conferido: haste horizontal com pontos A, B (25 cm), 60 cm e bloco de 10 kg; 'fora de escala' é legenda; texto correto"
+ },
+ "P6173-Q029": {
+  "motivo": "recorte conferido: fotos do Mar de Aral 1960 e 2015; crédito da figura; fonte do texto citada por {{fonte:1}}; texto correto"
+ },
+ "P6179-Q028": {
+  "motivo": "recorte conferido: foto de smog em Daqing; crédito da figura; texto correto"
+ },
+ "P6183-Q055": {
+  "motivo": "recorte conferido: esquema do experimento de Torricelli (h = 76 cm, vácuo, ar, Hg); crédito da figura; texto correto"
+ },
+ "P6187-Q052": {
+  "motivo": "recorte conferido: spinner com seta de 1 200 rpm; crédito da figura; texto correto"
+ },
+ "P6195-Q029": {
+  "motivo": "recorte conferido: mapa de transmissão de energia elétrica do Brasil; título do mapa é texto fora da imagem, ok; texto correto"
+ },
+ "P6196-Q026": {
+  "motivo": "recorte conferido: foto de palmeiras (carnaúba); crédito da figura; texto correto"
+ },
+ "P6203-Q049": {
+  "motivo": "recorte conferido: tirinha Hägar com balões em inglês dentro da imagem; texto correto"
+ },
+ "P6208-Q018": {
+  "motivo": "recorte conferido: cubo com pirâmide sobre uma face; 'fora de escala' é legenda; texto correto"
+ },
+ "P6213-Q037": {
+  "motivo": "recorte conferido: foto da Avenida Central em obras, 1905; crédito da figura; texto correto"
+ },
+ "P6218-Q016": {
+  "motivo": "recorte conferido: retângulo ABCD com triângulos T1 e T2 e lado 6 cm na imagem; 'fora de escala' legenda; texto correto"
+ },
+ "P6222-Q055": {
+  "motivo": "recorte conferido: foto de espelho convexo em loja; crédito da figura; texto correto"
+ },
+ "P6226-Q039": {
+  "motivo": "recorte conferido: cartaz 1º de Maio com texto dentro da imagem; crédito da figura; texto correto"
+ },
+ "P6231-Q051": {
+  "motivo": "recorte conferido: foto da sonda Pioneer 4 com técnicos; crédito da figura; texto correto"
+ },
+ "P6162-Q018": {
+  "motivo": "recorte mostra 'Tempos Modernos'; extração tinha hifenização quebrada '*Tem-* *pos Modernos,*'",
+  "statement_sub": [
+   [
+    "\\*Tem-\\* \\*pos Modernos,\\*",
+    "*Tempos Modernos,*"
+   ]
+  ]
+ },
+ "P6160-Q033": {
+  "motivo": "recorte conferido: duas fotos (anêmona/caranguejo e bromélia em árvore, Figura 1 e 2); texto correto"
+ },
+ "P6162-Q021": {
+  "motivo": "recorte conferido: foto de jogadores da seleção ao lado do presidente Médici; texto correto"
+ },
+ "P6164-Q020": {
+  "motivo": "recorte conferido: capa da revista O Immigrante, 1908; texto correto"
+ },
+ "P6164-Q035": {
+  "motivo": "recorte conferido: duas microfotos de estômatos, antes e depois do tratamento; texto correto"
+ },
+ "P6165-Q019": {
+  "motivo": "recorte conferido: cartaz soviético com soldado e cão/lobo com suástica; texto correto"
+ },
+ "P6168-Q036": {
+  "motivo": "recorte conferido: esquema de célula com fagocitose e vacúolo residual; texto correto"
+ },
+ "P6170-Q023": {
+  "motivo": "recorte conferido: esquema de subducção/orogenia com legendas dentro da imagem; texto correto"
+ },
+ "P6173-Q022": {
+  "motivo": "recorte conferido: mapa-múndi com nomes dos oceanos; texto de Manuel Correia de Andrade vem depois; texto correto"
+ },
+ "P6179-Q051": {
+  "motivo": "recorte conferido: desenho de Têmis com balança; texto correto"
+ },
+ "P6183-Q057": {
+  "motivo": "recorte conferido: três esquemas de olho (situações 1, 2, 3); texto correto"
+ },
+ "P6187-Q053": {
+  "motivo": "recorte conferido: gangorra de 6 m apoiada no centro; texto correto"
+ },
+ "P6195-Q040": {
+  "motivo": "recorte conferido: foto de placa 'White Area / Blanke Gebied'; texto correto"
+ },
+ "P6196-Q050": {
+  "motivo": "recorte conferido: tirinha Peanuts com Charlie Brown e Snoopy; texto da tirinha fica na imagem; texto correto"
+ },
+ "P6203-Q050": {
+  "motivo": "recorte conferido: peça Obama 2008/2012 'Dare to doubt' Knack magazine; texto correto"
+ },
+ "P6208-Q044": {
+  "motivo": "recorte conferido: infográfico 'Ways to Cope With Negative Comments Online'; texto correto"
+ },
+ "P6213-Q040": {
+  "motivo": "recorte conferido: foto de botas militares em Brasília, 1968; texto correto"
+ },
+ "P6218-Q038": {
+  "motivo": "recorte conferido: capa da Time 'Torching the Amazon'; texto correto"
+ },
+ "P6226-Q023": {
+  "motivo": "recorte conferido: cartaz 'Mais borracha para a vitória'; texto correto"
+ },
+ "P6231-Q023": {
+  "motivo": "recorte conferido: gráfico de dependentes 1950-2100 (81,6; 49,9; 50,4; 86,0); texto correto"
+ },
+ "P6234-Q023": {
+  "motivo": "recorte conferido: outdoor 'A princesa esqueceu de assinar nossa carteira de trabalho'; texto correto"
+ },
+ "P6165-Q056": {
+  "motivo": "recorte mostra tabela de 10 pacientes (sigla, idade, índice X) desenhada como imagem; transcrita como tabela de texto",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "| sigla do paciente | idade completa | índice X |\n|---|---|---|\n| J.A.S. | 68 | 7 |\n| M.C. | 57 | 5 |\n| C.C.B. | 62 | 5 |\n| G.E. | 68 | 6 |\n| S.R.O.M. | 62 | 5 |\n| L.D.E. | 57 | 4 |\n| B.T. | 68 | 7 |\n| M.E.S. | 62 | 5 |\n| J.C. | 62 | 5 |\n| L.F.G. | 57 | 5 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6160-Q049": {
+  "motivo": "recorte conferido: as Tabelas 1 e 2 (nutrientes e composição do sanduíche) estão na imagem; enunciado e alternativas conferem; texto correto"
+ },
+ "P6162-Q026": {
+  "motivo": "recorte conferido: mapa do Brasil com regiões numeradas 1 a 5 e crédito (www.centrodametropole.org.br); texto correto"
+ },
+ "P6164-Q022": {
+  "motivo": "recorte conferido: charge com continentes e a África ao centro; crédito solto é fonte; texto correto"
+ },
+ "P6164-Q045": {
+  "motivo": "recorte conferido: estrutura do pantoprazol com setas vermelhas em N e O; rótulo 'pantoprazol' é título da figura; texto correto"
+ },
+ "P6165-Q022": {
+  "motivo": "recorte conferido: três figuras de aquíferos (poroso, fissural, cárstico), com rótulos na imagem; crédito abas.org; texto correto"
+ },
+ "P6168-Q048": {
+  "motivo": "recorte conferido: foto de rebocador e navio com ângulo θ e vetor T; crédito é fonte; texto correto"
+ },
+ "P6170-Q037": {
+  "motivo": "recorte conferido: foto de carne curada; crédito é fonte da figura; texto correto"
+ },
+ "P6173-Q023": {
+  "motivo": "recorte conferido: imagem do muro com paisagem (Banksy); crédito é fonte; texto correto"
+ },
+ "P6176-Q021": {
+  "motivo": "recorte conferido: mapa-múndi de usuários do Facebook com legenda na imagem; crédito é fonte; texto correto"
+ },
+ "P6179-Q059": {
+  "motivo": "recorte conferido: circuitos das configurações 1 e 2 com resistor AB, cursor e lâmpada; texto correto"
+ },
+ "P6183-Q058": {
+  "motivo": "recorte conferido: gráfico de três ondas senoidais y(cm) x x(cm); crédito é fonte; texto correto"
+ },
+ "P6191-Q024": {
+  "motivo": "recorte conferido: mapa do Brasil com população do Censo 2010 e legenda de círculos; 'Brasil, Censo 2010' é título; texto correto"
+ },
+ "P6195-Q056": {
+  "motivo": "recorte conferido: desenho da geladeira antiga de madeira; crédito é fonte; texto correto"
+ },
+ "P6200-Q028": {
+  "motivo": "recorte conferido: mapa dos 5 giros oceânicos; crédito é fonte; texto correto"
+ },
+ "P6208-Q050": {
+  "motivo": "recorte conferido: anúncio 'No One Should Suffer Harm Online' com botão Report Harmful Content; texto correto"
+ },
+ "P6213-Q056": {
+  "motivo": "recorte conferido: foto do vaso de Dewar; crédito é fonte; texto correto"
+ },
+ "P6222-Q035": {
+  "motivo": "recorte conferido: três mapas (França 1789, Império Francês 1812, França 1815) com títulos na imagem; texto correto"
+ },
+ "P6226-Q026": {
+  "motivo": "recorte conferido: mapa da América do Sul com área azul (Aquífero Guarani); texto correto"
+ },
+ "P6231-Q025": {
+  "motivo": "recorte conferido: três blocos I, II, III de limites de placas tectônicas; texto correto"
+ },
+ "P6234-Q025": {
+  "motivo": "recorte conferido: tirinha de André Dahmer com falas dentro dos quadrinhos; texto correto"
+ },
+ "P6165-Q038": {
+  "motivo": "símbolo ℓ lido na página 14 do PDF (Aℓ(OH)3 e HCℓ)",
+  "statement_sub": [
+   [
+    "A[-]?\\(OH\\)<sub>3</sub>",
+    "Aℓ(OH)<sub>3</sub>"
+   ],
+   [
+    "HC[-]?,",
+    "HCℓ,"
+   ]
+  ]
  }
 }
