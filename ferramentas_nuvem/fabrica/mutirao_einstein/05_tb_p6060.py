@@ -17,3 +17,10 @@ if '{{img:1}}' not in t['texto']:
     q=[x for x in qs if x['numero']==42][0]; q['fontes']=[]; q['enunciado']=q['enunciado'].replace('{{fonte:1}}','').replace('\n\n\n\n','\n\n').strip()
     json.dump(tbs,open(tbf,'w'),ensure_ascii=False,indent=1); json.dump(qs,open(qf,'w'),ensure_ascii=False,indent=1)
     print('tb P6060-T7 completado')
+# P6055 T5 (Hardy-Weinberg): a fonte do gráfico estava na questão 44
+D5=eins.pasta('P6055'); tf=D5+'/textos_base.json'; qf5=D5+'/questoes.json'
+T=json.load(open(tf)); t5=[x for x in T if x['id']=='P6055-T5'][0]
+if not t5['fontes']:
+    t5['fontes']=['(https://commons.wikimedia.org. Adaptado.)']; t5['texto']=t5['texto'].rstrip()+'\n\n{{fonte:1}}'
+    Q=json.load(open(qf5)); q=[x for x in Q if x['numero']==44][0]; q['fontes']=[]; q['enunciado']=q['enunciado'].replace('{{fonte:1}}','').replace('\n\n\n\n','\n\n')
+    json.dump(T,open(tf,'w'),ensure_ascii=False,indent=1); json.dump(Q,open(qf5,'w'),ensure_ascii=False,indent=1); print('P6055-T5 fonte ok')

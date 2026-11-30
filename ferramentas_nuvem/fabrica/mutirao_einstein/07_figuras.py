@@ -1,0 +1,43 @@
+import sys; sys.path[:0]=['/home/user/extracaoquestoes/ferramentas_nuvem/enem','/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_einstein']
+from eins import add,crop,fora
+ALL=r"(?s)\A.*\Z"
+def ok(o,m='figura conferida com o recorte: confere (o texto solto é a fonte/legenda da figura)'): add(o,motivo=m)
+ok('P6055-Q015'); ok('P6055-Q018','mapas conferidos com o recorte: títulos "África, 1830/1902" ficam acima de cada mapa')
+add('P6055-Q023',motivo='lacunas (traços) perdidas pelo extrator; reescritas pelo recorte',
+    statement_sub=[[ALL,"Analise a imagem.\n\n{{img:1}}\n\n(www.folha.uol.com.br)\n\nO evento geomorfológico retratado na imagem foi desencadeado por um ________ índice de chuva sazonal, que ________ o solo e criou um ambiente geológico instável, propício à ocorrência de um ________.\n\nAs lacunas do texto devem ser preenchidas por:"]])
+add('P6055-Q031',motivo='quadro (imagem) transcrito como tabela, lido no recorte',remove_imagens=[1],
+    statement_sub=[[ALL,"O quadro apresenta informações sobre quatro substâncias químicas, todas brancas, em pó.\n\n| Substância | Dissolve-se em água? | Reage com ácido clorídrico produzindo efervescência? |\n|---|---|---|\n| Carbonato de sódio | sim | sim |\n| Sulfato de sódio | sim | não |\n| Carbonato de bário | não | sim |\n| Sulfato de bário | não | não |\n\nUm professor forneceu aos seus alunos uma cópia desse quadro, amostras de duas dessas substâncias, sem qualquer identificação, e solicitou que os estudantes as identificassem.\n\nOs alunos notaram que uma das amostras se dissolveu em água e outra não e que apenas a substância insolúvel em água reagiu com ácido clorídrico, produzindo efervescência. Então, eles concluíram que as amostras recebidas eram de"]])
+ok('P6055-Q035')
+add('P6055-Q044',motivo='tabela (imagem) transcrita do recorte; "bom-bonas" é "bombonas"; a fonte (wikimedia) é do gráfico das questões 45-46 e foi para o texto-base',remove_imagens=[1],fontes=[],
+    statement_sub=[[ALL,"Fabiana é representante de vendas de um fabricante de glicerina. A tabela descreve as formas de fornecimento do produto, o preço e a comissão de Fabiana.\n\n| Tipo de embalagem | Quantidade | Preço | Comissão |\n|---|---|---|---|\n| Bombona pequena | 50 L | R$ 300,00 | R$ 18,00 |\n| Bombona grande | 200 L | R$ 950,00 | R$ 47,50 |\n| Container | 1 000 L | R$ 5.200,00 | R$ 260,00 |\n\nNa segunda quinzena de novembro, as vendas feitas por Fabiana totalizaram R$ 50.100,00, gerando uma comissão de R$ 2.565,00. Dado que, nessa quinzena, o número de bombonas grandes vendidas foi dez vezes o número de containers vendidos, a quantidade total de glicerina vendida nessa quinzena foi igual a"]])
+ok('P6055-Q048')
+TB='| β | sen β | cos β | tg β |\n|---|---|---|---|\n'+'\n'.join('| %dº | %s | %s | %s |'%(a,b,c,d) for a,b,c,d in [(10,'0,174','0,985','0,176'),(11,'0,191','0,982','0,194'),(12,'0,208','0,978','0,213'),(13,'0,225','0,974','0,230'),(14,'0,242','0,970','0,250'),(15,'0,259','0,966','0,268'),(16,'0,276','0,961','0,287'),(17,'0,292','0,956','0,306'),(18,'0,309','0,951','0,325'),(19,'0,326','0,946','0,344'),(20,'0,342','0,940','0,364'),(21,'0,358','0,934','0,384')])
+add('P6055-Q049',motivo='frase cortada ("em que β refe-") completada pelo recorte; tabela de seno/cosseno/tangente (imagem) transcrita; linhas soltas duplicadas removidas',remove_imagens=[1],
+    statement_sub=[[ALL,"Uma empresa desenvolveu um suporte para fixação de televisores (TVs) em paredes. O suporte pode ser utilizado em TVs de 32 até 55 polegadas e permite que o aparelho fique na vertical ou inclinado, conforme a ilustração, em que β refere-se ao ângulo máximo de inclinação.\n\n{{img:2}}\n\nConsidere os seguintes valores aproximados para seno, cosseno e tangente:\n\n"+TB+"\n\nA diferença entre o ângulo máximo de inclinação da TV de 32 polegadas e da TV de 55 polegadas é um valor entre"]])
+add('P6055-Q050',motivo='faltava a frase "Com base no gráfico, ..." (ficou junto da imagem); texto lido no recorte, gráfico antes da frase',
+    statement_sub=[[ALL,"O gráfico mostra a evolução e a projeção do custo (em dólares por kWh) e da densidade energética (em Wh por L) das baterias utilizadas em carros elétricos.\n\n{{img:1}}\n\n{{fonte:1}}\n\nCom base no gráfico, no ano de 2009, uma bateria de 30 kWh custava em torno de 28 000 dólares e tinha volume de 500 litros. Dado que 1 kWh é igual a 1 000 Wh, e de acordo com essa projeção, no ano de 2022, uma bateria de 30 kWh terá um custo e um volume iguais a"]])
+ok('P6060-Q018')
+add('P6060-Q021',motivo='título do mapa ("Pandemia H1N1") fica acima da figura; reposicionado',statement_sub=[[r"\{\{img:1\}\}\n\nPandemia H1N1\n\n\{\{fonte:1\}\}","Pandemia H1N1\n\n{{img:1}}\n\n{{fonte:1}}"]])
+add('P6060-Q042',motivo='conferido: a tabela e o gráfico da página 16 são do texto-base das questões 43–44 (recortados lá); a questão está completa')
+for o in ('P6064-Q015','P6064-Q023','P6064-Q029'): ok(o)
+for o in ('P6069-Q025','P6073-Q015','P6073-Q023','P6073-Q031'): ok(o)
+for o in ('P6078-Q015','P6078-Q019','P6078-Q020'): ok(o)
+add('P6078-Q035',motivo='rótulo solto "alifáticas" (legenda dentro do esquema) removido; lacunas (traços) recolocadas pelo recorte',
+    statement_sub=[[r"\n\nalifáticas(?=\n\n\{\{fonte:2\}\})",""],[r"reações de\n\ne os produtos formados são isômeros de \.","reações de ________ e os produtos formados são isômeros de ________."]])
+add('P6078-Q040',motivo='expoente negativo (10⁻⁶ e 10⁻²) com marcação quebrada; corrigido pelo recorte; figura e fonte conferidas',
+    texto_sub=[[r"10\*\*<sup>–</sup>\*\*<sup>6</sup>","10<sup>–6</sup>"],[r"10\*\*<sup>–</sup>\*\*<sup>2</sup>","10<sup>–2</sup>"]])
+for o in ('P6088-Q017','P6088-Q018','P6088-Q021'): ok(o)
+add('P6088-Q046',motivo='texto do enunciado cortado pelo extrator (θ, PQ, cos θ = 5/8) e alternativas lidos no recorte; figura mantida',remove_imagens=[2,3,4,5,6],
+    alternativas={'A':'18 cm','B':'15 cm','C':'16 cm','D':'\\(\\dfrac{95}{6}\\) cm','E':'\\(\\dfrac{50}{3}\\) cm'},
+    statement_sub=[[ALL,"No plano, as retas r e s são perpendiculares e se cruzam no ponto P, que pertence à circunferência δ. A reta r passa pelo centro O de δ e contém o ponto R de δ. A reta s forma um ângulo de medida θ com o segmento \\(\\overline{PQ}\\), em que Q é um ponto de δ, como na figura.\n\n{{img:1}}\n\nSabendo que \\(\\cos\\theta = \\dfrac{5}{8}\\) e que o raio de δ mede 12 cm, a distância entre os pontos R e Q é de"]])
+ok('P6096-Q015','conferido com o recorte: a imagem pequena é o botão "Purchase Your Tickets Now" do guia')
+add('P6096-Q025',motivo='título do mapa ("Antimeridiano de Greenwich") fica acima da figura; reposicionado',statement_sub=[[r"\{\{img:1\}\}\n\nAntimeridiano de Greenwich\n\n\{\{fonte:1\}\}","Antimeridiano de Greenwich\n\n{{img:1}}\n\n{{fonte:1}}"]])
+add('P6096-Q045',motivo='frase final do enunciado (tg α = 3/4, tg(x+y) e tg δ) estava junto da imagem e faltava; alternativas (frações) lidas no recorte; figura mantida',remove_imagens=[2,3,4,5,6],
+    alternativas={'A':'\\(\\dfrac{1}{4}\\)','B':'\\(\\dfrac{1}{3}\\)','C':'\\(\\dfrac{1}{5}\\)','D':'\\(\\dfrac{1}{6}\\)','E':'\\(\\dfrac{1}{7}\\)'},
+    statement_sub=[[ALL,"No plano, os triângulos retângulos ABC e CDE são tais que o ponto D está sobre o lado AB, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que \\(\\operatorname{tg}(\\alpha+\\beta)=1\\), \\(\\operatorname{tg}\\alpha=\\dfrac{3}{4}\\) e que, dados os ângulos x e y, \\(\\operatorname{tg}(x+y)=\\dfrac{\\operatorname{tg}x+\\operatorname{tg}y}{1-\\operatorname{tg}x\\cdot\\operatorname{tg}y}\\), o valor da tg δ vale:"]])
+add('P6101-Q006',motivo='hífen de quebra de linha desfeito: ritua-lizada → ritualizada',texto_sub=[['ritua-lizada','ritualizada']])
+for o in ('P6101-Q015','P6101-Q019','P6101-Q049'): ok(o)
+add('P6101-Q021',motivo='hífen de quebra de linha desfeito: aden-sando-a → adensando-a (os demais hífens conferidos)',texto_sub=[['aden-sando-a','adensando-a']])
+add('P6101-Q047',motivo='enunciado cortado (ficou junto da figura) completado pelo recorte; alternativas (frações com raiz) lidas no recorte; figura mantida',
+    alternativas={'A':'\\(2\\sqrt{5}\\)','B':'3','C':'\\(\\dfrac{9\\sqrt{5}}{10}\\)','D':'\\(\\dfrac{12\\sqrt{5}}{5}\\)','E':'\\(\\dfrac{6\\sqrt{5}}{5}\\)'},
+    statement_sub=[[ALL,"Um triângulo ABC possui os pontos E e D, respectivamente, sobre os lados \\(\\overline{AC}\\) e \\(\\overline{BC}\\). Sabe-se que AB = 3 cm, EC = 1 cm, ED = 2 cm, que o ângulo \\(C\\hat{E}D\\) é reto e que a medida do ângulo \\(B\\hat{A}C\\) é o dobro da medida do ângulo \\(C\\hat{D}E\\).\n\n{{img:1}}\n\nA medida, em cm, do lado \\(\\overline{BC}\\) desse triângulo é:"]])
