@@ -26,3 +26,5 @@ add('P7075-Q054',motivo='tabela de condições conferida com o recorte (T = 125 
 # gabarito oficial "N" = anulada (conferido no PDF oficial da prova): só confirmam a leitura
 add('P7048-Q012',motivo='gabarito oficial "12 - N" = anulada (PDF oficial, versão 3); questão conferida com o recorte (texto em inglês completo)')
 add('P7048-Q073',motivo='gabarito oficial "73 - N" = anulada (PDF oficial, versão 3); questão e figura conferidas com o recorte')
+addsub('P7057-Q077','fórmula T(t) = (T0 – TR)e^(–rt) + TR com marcação quebrada e "In" no lugar de "ln"; corrigidos pelo recorte',
+    (r"\*e\*\*\*<sup>–</sup>\*\*<sup>rt</sup>","*e*<sup>–rt</sup>"),(r"\(T<sub>0</sub> – T<sub>R</sub>\)\*e\*<sup>–rt</sup>","(T<sub>0</sub> – T<sub>R</sub>)*e*<sup>–rt</sup>"),("In 0,225","ln 0,225"))

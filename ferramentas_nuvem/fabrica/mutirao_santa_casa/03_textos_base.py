@@ -29,7 +29,10 @@ SON=("Leia o soneto de Luís de Camões para responder às questões de **08** a
 "(Luís de Camões. *Sonetos*, 1942.)\n\n<sup>1</sup> enlevada: atraída, fascinada.")
 assert 'Qual tem a borboleta' in q7['apos_alternativas']
 base('P7062',[8,9,10],SON,'texto-base (soneto de Camões) que ficou no fim da questão 7 (apos_alternativas), com versos separados em parágrafos; refeito com a métrica do soneto (4-4-3-3) e posto no começo das questões 8–10')
-addst('P7062-Q007','texto-base das questões 8–10 tirado do fim desta questão; a fonte e a nota do soneto (Camões) saíram daqui',apos_alternativas='',fontes=[q7['fontes'][0]])
+addst('P7062-Q007','texto-base das questões 8–10 tirado do fim desta questão; a fonte e a nota do soneto (Camões) saíram daqui',apos_alternativas='',fontes=[q7['fontes'][0]],
+     )
+addst('P7062-Q007','o segundo marcador de fonte ({{fonte:2}}, nota do soneto) saiu junto com o soneto',[r'\n\n\{\{fonte:2\}\}',''])
+#
 LAB=("Leia o soneto de Luís de Camões para responder às questões de **01** a **05**.\n\n"
 "Sete anos de pastor Jacó servia  \nLabão, pai de Raquel, serrana<sup>1</sup> bela;  \nMas não servia ao pai, servia a ela,  \nE a ela só por prêmio pretendia.\n\n"
 "Os dias, na esperança de um só dia,  \nPassava, contentando-se com vê-la;  \nPorém o pai, usando de cautela,  \nEm lugar de Raquel lhe dava Lia.\n\n"

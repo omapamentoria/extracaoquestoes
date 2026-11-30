@@ -1,6 +1,6 @@
 # Fábrica v2 — lote santa_casa
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:33 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 16:38 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -24,18 +24,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/santa_cas
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 800; confiança baixa (para confirmar): 15
+- classificadas: 800; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 1.3 s
-- casa: 4.9 s
+- gabarito: 1.5 s
+- casa: 4.7 s
 - separa: 0.1 s
-- classifica: 36.3 s
-- publica: 20.4 s
-- verifica: 4.0 s
+- classifica: 36.0 s
+- publica: 20.0 s
+- verifica: 3.1 s
 
 ## Verificação
 

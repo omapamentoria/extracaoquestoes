@@ -130,14 +130,19 @@
   ]
  },
  "P7062-Q007": {
-  "motivo": "hífen de quebra de linha desfeito: con-trarreformistas → contrarreformistas; texto-base das questões 8–10 tirado do fim desta questão; a fonte e a nota do soneto (Camões) saíram daqui",
+  "motivo": "hífen de quebra de linha desfeito: con-trarreformistas → contrarreformistas; texto-base das questões 8–10 tirado do fim desta questão; a fonte e a nota do soneto (Camões) saíram daqui; o segundo marcador de fonte ({{fonte:2}}, nota do soneto) saiu junto com o soneto",
   "texto_sub": [
    [
     "con-trarreformistas",
     "contrarreformistas"
    ]
   ],
-  "statement_sub": [],
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
   "apos_alternativas": "",
   "fontes": [
    "(Luís Augusto Fischer. *Literatura brasileira: modos de usar*, 2013. Adaptado.)"
@@ -774,6 +779,23 @@
  },
  "P7048-Q073": {
   "motivo": "gabarito oficial \"73 - N\" = anulada (PDF oficial, versão 3); questão e figura conferidas com o recorte"
+ },
+ "P7057-Q077": {
+  "motivo": "fórmula T(t) = (T0 – TR)e^(–rt) + TR com marcação quebrada e \"In\" no lugar de \"ln\"; corrigidos pelo recorte",
+  "texto_sub": [
+   [
+    "\\*e\\*\\*\\*<sup>–</sup>\\*\\*<sup>rt</sup>",
+    "*e*<sup>–rt</sup>"
+   ],
+   [
+    "\\(T<sub>0</sub> – T<sub>R</sub>\\)\\*e\\*<sup>–rt</sup>",
+    "(T<sub>0</sub> – T<sub>R</sub>)*e*<sup>–rt</sup>"
+   ],
+   [
+    "In 0,225",
+    "ln 0,225"
+   ]
+  ]
  },
  "P7039-Q062": {
   "motivo": "vetores F e F_AB lidos no recorte (F_AB era a imagem 2, pequena)",
@@ -2231,6 +2253,71 @@
    [
     "kosmo-polites",
     "kosmopolites"
+   ]
+  ]
+ },
+ "P7053-Q056": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "O alceno analisado\\n\\nisomeria",
+    "O alceno analisado ________ isomeria"
+   ],
+   [
+    "fórmula molecular é  \\n\\.",
+    "fórmula molecular é ________."
+   ]
+  ]
+ },
+ "P7062-Q043": {
+  "motivo": "3 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (3 termos cada)",
+  "statement_sub": [
+   [
+    "características em comum, como\\n\\n\\.",
+    "características em comum, como ________."
+   ],
+   [
+    "o escorpião apresenta  \\ne a lacraia apresenta\\n\\n\\.",
+    "o escorpião apresenta ________ e a lacraia apresenta ________."
+   ]
+  ]
+ },
+ "P7080-Q048": {
+  "motivo": "4 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (4 termos cada)",
+  "statement_sub": [
+   [
+    "a mulher não recebeu\\n\\nlogo após",
+    "a mulher não recebeu ________ logo após"
+   ],
+   [
+    "tipo sanguíneo\\n\\n\\. O segundo filho apresentou a doença porque os\\n\\nda mãe",
+    "tipo sanguíneo ________. O segundo filho apresentou a doença porque os ________ da mãe"
+   ],
+   [
+    "ocorrência da eritroblastose fetal é de\\n\\n\\.",
+    "ocorrência da eritroblastose fetal é de ________."
+   ]
+  ]
+ },
+ "P7086-Q051": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "O íon mais estável do neodímio apresenta\\n\\nelétrons",
+    "O íon mais estável do neodímio apresenta ________ elétrons"
+   ],
+   [
+    "classificados como  \\n\\.",
+    "classificados como ________."
+   ]
+  ]
+ },
+ "P7057-Q010": {
+  "motivo": "2 lacunas (traços) perdidas pelo extrator, recolocadas conforme as alternativas (2 termos cada)",
+  "statement_sub": [
+   [
+    "O\\n\\nera a apoteose do sentimento; o  \\né a anatomia",
+    "O ________ era a apoteose do sentimento; o ________ é a anatomia"
    ]
   ]
  }
