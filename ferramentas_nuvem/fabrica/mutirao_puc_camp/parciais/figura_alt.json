@@ -1,0 +1,456 @@
+{
+ "P6570-Q041": {
+  "motivo": "conferido com o recorte: estrutura da glicose e equação estão na imagem; 'Glicose' é a legenda da figura (fora da imagem), fica; removido o lixo depois da alternativa E (linha de traços e cabeçalho 'Instruções... 42 a 47' de outra questão)",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6577-Q032": {
+  "motivo": "conferido com o recorte: estrutura da tetraciclina na imagem; 'tetraciclina' é a legenda da figura e fica; enunciado, itens e alternativas conferem"
+ },
+ "P6581-Q011": {
+  "motivo": "conferido com o recorte: enunciado e alternativas conferem (a tabela periódica da página fica como imagem de apoio); tirado o cabeçalho de página 'PUCCAMP-10-Língua Portuguesa / QUÍMICA', desfeitas as quebras de hifenização (con-sidere, fa-velas) e restaurado o asterisco de itálico no início da pergunta",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=<u>Aten)",
+    ""
+   ],
+   [
+    "con-\\n\\nsidere",
+    "considere"
+   ],
+   [
+    "fa-velas",
+    "favelas"
+   ],
+   [
+    "(?<!\\*)Um saco de plástico biodegradável\\* pode",
+    "*Um saco de plástico biodegradável* pode"
+   ]
+  ]
+ },
+ "P6581-Q018": {
+  "motivo": "conferido com o recorte: as 4 estruturas (I a IV) estão inteiras nas imagens; I, II, III e IV são as legendas e ficam; enunciado e alternativas conferem"
+ },
+ "P6581-Q026": {
+  "motivo": "conferido com o recorte: figura da queratina inteira na imagem, sem rótulo solto; removida a linha de traços depois da alternativa E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6581-Q032": {
+  "motivo": "conferido com o recorte: equilíbrios I e II estão na imagem; o quadro 'Dados' (ao lado das alternativas) tinha entrado nas alternativas A e B: tirado de lá e posto depois das alternativas; removida a linha de traços; S2− corrigido",
+  "statement_sub": [
+   [
+    "pelos\\n\\nseguintes",
+    "pelos seguintes"
+   ],
+   [
+    "S<sup>2</sup><sup>−</sup>",
+    "S<sup>2−</sup>"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "\\s*Dados: Força de ácidos e bases: NH<sub>3</sub> = fraca",
+    ""
+   ],
+   "B": [
+    "\\s*HC = forte l",
+    ""
+   ],
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  },
+  "apos_alternativas": "Dados:\nForça de ácidos e bases:\nNH<sub>3</sub> = fraca\nHCl = forte"
+ },
+ "P6581-Q050": {
+  "motivo": "conferido com o recorte: estrutura do piruvato com a legenda 'Piruvato' dentro da imagem; enunciado, itens I a III e alternativas conferem; juntada a quebra de linha 'é o piruvato'",
+  "statement_sub": [
+   [
+    "é o\\n\\npiruvato",
+    "é o piruvato"
+   ]
+  ]
+ },
+ "P6585-Q029": {
+  "motivo": "conferido com o recorte: QUITINA está dentro da imagem 1 e QUITOSANA é a legenda da imagem 2 (fica como texto); corrigido o hífen quebrado na URL da fonte",
+  "statement_sub": [
+   [
+    "polimeros- biodegradaveis",
+    "polimeros-biodegradaveis"
+   ]
+  ]
+ },
+ "P6585-Q030": {
+  "motivo": "conferido com o recorte: o 'O' solto depois da imagem é parte do desenho do polímero (já está na imagem); removido; a linha dos reagentes ganhou as ligações do desenho (OCN—R—NCO + HO—R'—OH)",
+  "statement_sub": [
+   [
+    "(?<=\\{\\{img:1\\}\\}\\n\\n)O\\n\\n",
+    ""
+   ],
+   [
+    "OCN R NCO \\+ HO R' OH",
+    "OCN—R—NCO + HO—R'—OH"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6589-Q007": {
+  "motivo": "o recorte é a página de instruções + questão 1 (anúncio da FINEP); o enunciado começava com resto das instruções ('Aconselha-se atenção...', 'K'), a imagem 1 (capa de instruções) e o título de seção; removido tudo isso e a linha 'www.finep.gov.br' (já está na imagem do anúncio); enunciado e alternativas conferem com o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{img:1\\}\\}\\s*\\*\\*LÍNGUA PORTUGUESA\\*\\*\\s*",
+    ""
+   ],
+   [
+    "\\n\\nwww\\.finep\\.gov\\.br",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6589-Q019": {
+  "motivo": "conferido com o recorte: as duas pirâmides (I e II, números 1 a 8) estão inteiras na imagem; 'A pirâmide' é parte do enunciado; alternativas conferem",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6602-Q007": {
+  "motivo": "o recorte é a página de instruções + questão 1 (GO Outside, 'Mala com alça'); o enunciado começava com pedaços das instruções, a imagem 4 (página de instruções) e o título de seção; removido; a legenda '(Compras. p. 41)' já está na imagem 5; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{img:4\\}\\}\\s*\\*\\*LÍNGUA PORTUGUESA\\*\\*\\s*",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   4
+  ]
+ },
+ "P6602-Q011": {
+  "motivo": "conferido com o recorte: pergunta e alternativas I a V conferem, estrutura do ácido norstíctico (com I a V) está na imagem 3; removida a tabela periódica (imagens 1 e 2 e o texto desfeito dela) e o título 'ESPECÍFICAS', que não fazem parte da questão",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?_{5,}\\s*\\*\\*ESPECÍFICAS\\*\\*\\s*",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6602-Q032": {
+  "motivo": "conferido com o recorte: reação com glicose-6-fosfato e glicose está na imagem; as legendas 'glicose-6-fosfato' e 'glicose' ficam como texto; removida a linha de traços depois da E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6602-Q047": {
+  "motivo": "conferido com o recorte: estrutura da lactose na imagem, 'Lactose' é a legenda da figura e fica; itens I a III e alternativas conferem; removida a linha de traços depois da E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6664-Q022": {
+  "motivo": "conferido com o recorte: gráfico H1 a H4 inteiro na imagem; a fonte '(Disponível: https://black-smoker.com)' fica como texto; alternativas conferem"
+ },
+ "P6664-Q023": {
+  "motivo": "conferido com o recorte: cladograma OT/VT inteiro na imagem; a figura descartada depois da alternativa E é a tabela periódica da página, que não faz parte da questão; correto"
+ },
+ "P6664-Q030": {
+  "motivo": "conferido com o recorte: as 5 alternativas eram imagens de equações; transcritas em texto; '>' de 'c > 1' estava solto no enunciado e foi recolocado",
+  "statement_sub": [
+   [
+    "com\\s+>\\s+c 1\\.",
+    "com c > 1."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(y = \\sqrt{3}x + \\sqrt{3}\\)"
+   ],
+   [
+    "B",
+    "\\(y = \\sqrt{3}x - \\sqrt{3}\\)"
+   ],
+   [
+    "C",
+    "\\(y = \\sqrt{2}x - \\sqrt{2}\\)"
+   ],
+   [
+    "D",
+    "\\(y = \\sqrt{2}x + \\sqrt{2}\\)"
+   ],
+   [
+    "E",
+    "\\(y = \\sqrt{3}x - \\sqrt{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6686-Q018": {
+  "motivo": "texto lido por OCR estava incompleto (faltavam trechos e o item '2.'); enunciado reescrito lendo o recorte; as 5 alternativas escritas lendo o recorte (o 'pos-sibilidade' da A foi juntado); removida a imagem 1 (restos recortados das alternativas) e o rodapé 'História — Geografia'",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Some Benefits of Coffee**\n\n*Coffee is a beloved beverage known for its ability to fine-tune your focus and boost your energy levels.*\n\n*In addition to its energizing effects, coffee has been linked to a long list of potential health benefits, giving you all the more reason to get brewing. Here are a couple of them.*\n\n1. Coffee may be linked to a lower risk of type 2 diabetes\n\n*Some research suggests that consuming coffee regularly could be associated with a decreased risk of developing type 2 diabetes over the long term.*\n\n*In fact, one review of 30 studies found that each cup of coffee people consumed per day was linked to a 6% lower risk of developing type 2 diabetes.*\n\n*This is thought to be due to coffee's ability to preserve the function of the beta cells in your pancreas, which are responsible for producing insulin to regulate blood sugar levels.*\n\n*Plus, it's rich in antioxidants and may affect insulin sensitivity, inflammation, and metabolism – all of which are involved in the development of type 2 diabetes.*\n\n2. Coffee could support brain health\n\n*Although studies have turned up mixed results, some research suggests that coffee may help protect against certain neurodegenerative disorders, including Alzheimer's disease and Parkinson's disease.*\n\n*According to one review of 13 studies, people who regularly consumed caffeine had a significantly lower risk of developing Parkinson's disease. What's more, caffeine consumption also slowed the progression of Parkinson's disease over time.*\n\n*Another review of 11 observational studies in more than 29,000 people also found that the more coffee people consumed, the lower their risk of Alzheimer's disease.*\n\n*Additionally, several studies have demonstrated that moderate coffee consumption could be associated with a lower risk of dementia and cognitive decline.*\n\n(Adapted from **https://www.healthline.com**)\n\nDe acordo com o texto,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "trinta estudos publicados em revista especializada revelaram que o consumo diário de café pode diminuir em 6% a possibilidade de desenvolver diabetes tipo 2."
+   ],
+   [
+    "B",
+    "os antioxidantes contidos no café podem afetar as células beta do pâncreas aumentando a produção de insulina."
+   ],
+   [
+    "C",
+    "alguns estudos comprovaram que o café pode retardar a progressão do mal de Parkinson no longo prazo."
+   ],
+   [
+    "D",
+    "quanto mais café a pessoa consumir, menor o risco de desenvolver doenças neurodegenerativas."
+   ],
+   [
+    "E",
+    "estudos empíricos com mais de 29.000 sujeitos atestaram que o café é um poderoso estimulante para combater a fadiga."
+   ]
+  ]
+ },
+ "P6698-Q049": {
+  "motivo": "o enunciado começava no meio do texto 1 (faltavam a frase de abertura, o título e os 3 primeiros parágrafos); reescrito lendo o recorte, com o gráfico (imagem 1) mantido no lugar; '2' é o número do texto 2, não rótulo solto; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere às informações **1** e **2**, sobre o trabalho informal no Brasil na atualidade.\n\n**1**\n\n***CLT 80 anos: modernização como justificativa para redução de direitos.***\n\n*De estabilidade para trabalhadores com 10 anos de serviço para a criação do Fundo de Garantia do Tempo de Serviço (FGTS). De horas extras pagas no salário para banco de horas. De carteira assinada com garantias trabalhistas para contrato por demanda. Essas foram algumas das alterações da Consolidação das Leis do Trabalho (CLT) ao longo do tempo.*\n\n*São celebrados os 80 anos da CLT. A legislação foi criada pelo Decreto-Lei nº 5.452 de 1943 e sancionada pelo presidente Getúlio Vargas, durante o Estado Novo. A CLT unificou a legislação trabalhista existente no país até então.*\n\n*[...] Especialistas analisam a legislação trabalhista do país e ressaltam a deterioração de direitos com a Reforma Trabalhista de 2017, apontada como uma das mais drásticas da história.*\n\n*Na avaliação da socióloga Maria Aparecida Bridi, pesquisadora da Rede de Estudos e Monitoramento da Reforma Trabalhista (Remir), a modernização é “falsa”. “Retiraram-se direitos, fragilizaram-se direitos, buscou-se enfraquecer. A legislação trabalhista, a CLT, tem esse papel contra a exploração, colocando limites na exploração do trabalho. E houve uma fragilização dessa legislação. Você retoma uma situação de exploração sem limite, reduzindo conquistas que foram arduamente conquistadas pela classe trabalhadora ao longo de todo esse tempo”, avalia.*\n\n*No contexto das políticas de privatização e abertura de mercados, as alterações incluíram a demissão sem justa causa, eliminando mecanismos de inibição de demissão imotivada; uma legislação para favorecer cooperativas profissionais ou de prestação de serviços que permitiu trabalhadores desempenharem funções sem vínculo empregatício; introdução do banco de horas como alternativa ao pagamento de horas extras; e a remuneração com a participação nos lucros e resultados.*\n\n(AGÊNCIA BRASIL. CLT 80 anos: modernização como justificativa para redução de direitos. Disponível em: **https://agenciabrasil.ebc.com.br**)\n\n**2**\n\n{{img:1}}\n\n(Disponível em: **https://www.fundobrasil.org.br.** p. 32)\n\nA partir da análise das informações **1** e **2** sobre a reforma trabalhista:"
+   ]
+  ]
+ },
+ "P6704E-Q005": {
+  "motivo": "conferido com o recorte: diagrama na imagem (rótulos 1, 2, 3 dentro dela); os números romanos I, II e III estavam soltos depois de cada afirmação: recolocados no começo de cada item, e expoente 10^-2 juntado",
+  "statement_sub": [
+   [
+    "\\. ressublima em pressões menores que 10<sup>−</sup><sup>2</sup> atm, na temperatura de −190 °C\\.\\s*\\nI\\n",
+    "I. ressublima em pressões menores que 10<sup>−2</sup> atm, na temperatura de −190 °C.\n"
+   ],
+   [
+    "\\. é um sólido em temperatura abaixo de −220 ºC, em qualquer pressão\\.\\s*\\nII\\n",
+    "II. é um sólido em temperatura abaixo de −220 ºC, em qualquer pressão.\n"
+   ],
+   [
+    "\\. se apresenta como líquido, ao nível do mar, na faixa de temperatura de −180 a −170 ºC\\.\\s*\\nIII\\n",
+    "III. se apresenta como líquido, ao nível do mar, na faixa de temperatura de −180 a −170 ºC.\n"
+   ]
+  ]
+ },
+ "P6570-Q018": {
+  "motivo": "o enunciado trazia a questão 21 inteira, os cabeçalhos das questões 18-21 e 22-25 e a imagem do macaco-prego; reescrito só com a questão 18 lida no recorte, precedida do texto-base das questões 18 a 21 (o texto do cabeçalho 22-25 e a imagem 1 pertencem às questões 22 a 25 e saem daqui); alternativas conferem, tirada a linha de traços depois da E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Instruções:</u> Para responder às questões de números 18 a 21 considere o texto abaixo.\n\n*Uma espécie de lagarto libera, de algumas glândulas, uma secreção que exala compostos (feromônios) atraentes para outros indivíduos da espécie.*\n\n(Adaptado de **Pesquisa Fapesp**. n. 135. Maio 2007. p. 37)\n\nEssa espécie de lagarto ocorre desde a América Central até o sul da América do Sul. As diferentes populações são consideradas como pertencentes à mesma espécie porque"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6589-Q008": {
+  "motivo": "o recorte mostra só a questão 8; o enunciado trazia as questões 2 a 7 e os textos-base delas misturados; reduzido ao trecho citado e à pergunta, como no recorte (alternativas conferem; tirada a linha de traços depois da E)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*...o fato de ser calvo jamais tivera efeito negativo sobre o seu trabalho, o que era uma absoluta verdade.*\n\nConsiderando o acima transcrito, é correto afirmar que"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6597-Q008": {
+  "motivo": "o recorte mostra só a questão 8; o enunciado trazia as questões 2 a 7 e textos-base misturados; reduzido à pergunta 'Considerado o bloco 2, é correto afirmar:' (alternativas conferem com o recorte)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerado o bloco **2**, é correto afirmar:"
+   ]
+  ]
+ },
+ "P6657-Q012": {
+  "motivo": "o enunciado trazia o fim da questão 10 e a questão 11 inteira (com alternativas) antes da pergunta; removido, fica só a pergunta da questão 12 lida no recorte; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=Clarice Lispector e João Guimarães Rosa, no conto)",
+    ""
+   ]
+  ]
+ },
+ "P6698-Q009": {
+  "motivo": "o enunciado trazia as questões 7 e 8 antes da pergunta; removido, fica só a pergunta da questão 9 lida no recorte; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=Como um típico reflexo cultural)",
+    ""
+   ]
+  ]
+ },
+ "P6698E-Q009": {
+  "motivo": "alternativas lidas no recorte (A condensação − C2H6; B adição − C2H6; C condensação − C2H4; D adição − C2H4; E adição − C2H2); no texto extraído a coluna do monômero estava desfeita e A/C repetiam a fórmula",
+  "alternativas_lista": [
+   [
+    "A",
+    "condensação − C<sub>2</sub>H<sub>6</sub>"
+   ],
+   [
+    "B",
+    "adição − C<sub>2</sub>H<sub>6</sub>"
+   ],
+   [
+    "C",
+    "condensação − C<sub>2</sub>H<sub>4</sub>"
+   ],
+   [
+    "D",
+    "adição − C<sub>2</sub>H<sub>4</sub>"
+   ],
+   [
+    "E",
+    "adição − C<sub>2</sub>H<sub>2</sub>"
+   ]
+  ]
+ },
+ "P6701-Q011": {
+  "motivo": "o enunciado trazia as questões 9 e 10 antes da pergunta; removido, fica só a pergunta da questão 11 lida no recorte; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=Ao comentar a obra ficcional de Érico)",
+    ""
+   ]
+  ]
+ },
+ "P6704-Q011": {
+  "motivo": "o enunciado trazia o fim da questão 9 e a questão 10 antes do trecho de Macunaíma; removido, fica só a questão 11 lida no recorte; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=\\[\\.\\.\\.\\] \\*e eu fiquei)",
+    ""
+   ]
+  ]
+ },
+ "P6704-Q023": {
+  "motivo": "enunciado e alternativas lidos no recorte (frações e expoente estavam desfeitos); alternativas A 9/5, B 16/9, C 5/3, D 14/9, E 4/3",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam f(x) = −\\(\\frac{3}{4}\\)x<sup>2</sup> + 18x − 60 uma função quadrática e log<sub>n</sub>m o logaritmo do valor máximo de f(x) na base igual ao valor de x para o qual f(x) é máximo. Adotando log 2 = 0,30 e log 3 = 0,48, o valor de log<sub>n</sub>m é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{9}{5}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{16}{9}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{5}{3}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{14}{9}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{4}{3}\\)"
+   ]
+  ]
+ },
+ "_fora": {
+  "P6570-Q019": "o enunciado traz, colado depois da pergunta, o cabeçalho das questões 20 e 21 com a estrutura do cis-9-tricoseno desenhada (texto desfeito: faltam as ligações e o trecho entre CH e (CH2)); precisa de recorte novo da figura para ser movida para as questões 20/21; a tabela da questão está em 6 imagens (cabeçalho + 5 linhas)",
+  "P6577-Q039": "o esquema taxonômico está partido: a imagem traz só Hydroida/Campanulariidae/Aequoreidae e o resto (Cnidaria, Hydrozoa, Obelia, Aequorea, nomes das espécies) ficou como texto solto, com Aequorea/Obelia em ordem trocada em relação ao desenho; precisa de recorte novo do esquema inteiro",
+  "P6581-Q036": "o enunciado perdeu o fim do cabeçalho 'Atenção: Para responder às questões de números 36 a 38, con-' (a linha seguinte e o texto-base não aparecem no recorte, que só tem a questão 36); a tabela de alternativas (peixes/homem, I e II) está em imagem sem alternativas em texto; precisa de recorte novo da página para conferir o texto-base",
+  "P6589-Q012": "a imagem traz só a linha da equação II ('(II)'), e o '(I)' da primeira equação ficou como texto solto depois da imagem; precisa de recorte novo das duas equações com os rótulos (I) e (II)",
+  "P6597-Q006": "o recorte é a página de instruções da prova (item 06 das instruções), não é questão: sem enunciado nem alternativas; descartar a pendência",
+  "P6698-Q002": "o recorte é a capa do livrete (instruções e dados do candidato), não é questão; descartar a pendência",
+  "P6577-Q040": "alternativas são desenhos: a alternativa C (esteroide) não tem imagem nenhuma, a imagem 1 (B) vem com um 'O' solto embaixo e a imagem 2 junta D e E num recorte só; só A é texto simples; precisa de recortes novos de B, C, D e E",
+  "P6589-Q047": "figura do nylon 66 cortada: a imagem 2 traz o polietileno e só o começo do nylon (corta em '(CH'), e o resto do nylon ficou como texto desfeito ('H O', 'O <sub>2</sub>)<sub>6</sub> N C (CH2)4 C', 'n'); o enunciado também começa com um pedaço longo do texto-base; precisa de recorte novo da figura (polietileno, acrílico, nylon 66, PVC)",
+  "P6593-Q011": "figuras partidas: a vitamina C (imagem 1) perdeu o 'CH2OH' e o 'H' (ficaram como texto solto), a glicose (imagem 3) perdeu a legenda, e o etanol IV não tem imagem (só texto desfeito 'H H / H C C O H / H H'); precisa de recorte novo das 4 estruturas"
+ },
+ "P6589-Q024": {
+  "motivo": "conferido com o recorte: estrutura da fenilalanina na imagem, 'fenilalanina' é a legenda (fica como texto); itens I a III e alternativas conferem; removida a linha de traços depois da E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6589-Q036": {
+  "motivo": "conferido com o recorte: levodopa e dopamina inteiras na imagem; 'Levodopa / Dopamina' são as legendas (fora da imagem) e ficam; alternativas conferem; removida a linha de traços depois da E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6589-Q045": {
+  "motivo": "conferido com o recorte: glicose e frutose na imagem 1 (legendas 'glicose / frutose' ficam como texto), sacarose e lactose com legenda dentro da imagem 2; alternativas conferem; removida a linha de traços depois da E",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ }
+}
