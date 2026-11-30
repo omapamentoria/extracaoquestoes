@@ -20,7 +20,8 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## A fazer (trabalho do Claude)
 
-- ENEM 2000–2008: publicado (PR #30, 554 de 567); faltam 13 questões (ver `_fora` em `ferramentas_nuvem/fabrica/correcoes/enem2000a2008.json`).
+- ENEM 2000–2008: 567 de 567 publicadas (PR #30 + PR #32 com as 13 que faltavam). Falta o Matheus aprovar o PR #33 (campos `prova_completa*` das 6 provas que ficaram inteiras).
+- Regra nova de gabarito de fonte não oficial (duas fontes concordando): o Matheus aprovou em 28/11, mas ainda não está no `CLAUDE.md`; ele precisa confirmar para eu gravar lá.
 - Questão 1042: resolvida (gabarito D, de volta à prova completa, PR #31).
 - Questões 2261 e 2477 (ENEM 2014, banco antigo): não são das provas do Drive novo (outra aplicação ou dia).
 - Simulados marcados como prova oficial no banco: conferir e corrigir.

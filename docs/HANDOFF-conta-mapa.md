@@ -478,6 +478,11 @@ e consolida o HANDOFF. Catálogo do Drive novo por ano em `_banco/catalogo_drive
   Pendentes: 2010 regular (sem gabarito oficial nos Drives), id 1042 (gabarito do arquivo B, conta dá D: Matheus decide),
   PPL 2019 (fora do Drive novo), ENEM 2000–2008. Custo: ~US$ 93 por 44 provas (~US$ 2/prova): caro demais para o Drive
   inteiro; o Matheus pediu outra estratégia (script faz tudo; só questões com alerta vão para modelo barato).
+- **Lote 1b (ENEM 2000–2008, 13 faltantes, 30/11):** as 13 questões que o extrator não achava (2000 Q4; 2001 Q60; 2002 Q55;
+  2006 Q20, Q60–63; 2007 Q19, Q21, Q53; 2008 Q41, Q57) foram transcritas lendo a página do PDF, gabarito = oficial da prova
+  amarela (leitor independente). PR #32 (13 novas, parte 37, ids 190000–190012, 8 com figura): merge feito (mudança
+  pequena). PR #33 (campos `prova_completa*` em 365 questões antigas das 6 provas que ficaram inteiras): **espera o
+  Matheus**. 0 gabaritos corrigidos. Para novos lotes, o `roda_lote.py` precisa de `opencv-python-headless` e `scikit-learn`.
 
 **Pendências desta frente:**
 - As questões novas estão sem comentário ("Comentário em produção"): falta o lote do Gemini.
