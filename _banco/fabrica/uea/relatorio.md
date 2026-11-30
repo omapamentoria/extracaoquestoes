@@ -1,6 +1,6 @@
 # Fábrica v2 — lote uea
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 14:31 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 14:38 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -46,11 +46,11 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/uea/`. Mu
 - baixa: 0.2 s
 - extrai: 0.0 s
 - gabarito: 2.6 s
-- casa: 10.0 s
+- casa: 9.8 s
 - separa: 0.2 s
-- classifica: 47.3 s
-- publica: 26.5 s
-- verifica: 6.1 s
+- classifica: 45.5 s
+- publica: 26.4 s
+- verifica: 5.4 s
 
 ## Verificação
 
