@@ -124,7 +124,7 @@
   ]
  },
  "P9803-Q015": {
-  "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF: hífen no fim da linha e palavra juntada não existe com hífen); palavra juntada",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E",
   "texto_sub": [
    [
     "(?<![\\w-])cha-mareis(?![\\w-])",
@@ -137,6 +137,52 @@
    [
     "(?<![\\w-])desli-zava(?![\\w-])",
     "deslizava"
+   ],
+   [
+    "Breton \\\\\\(\\\\frac\\{detonava\\}\\{liberação\\}\\\\\\) o equilíbrio, o realismo \\(“hostil a todo impulso de\\n\\nintelectual e moral”",
+    "Breton <u>detonava</u> o equilíbrio, o realismo (“hostil a todo impulso de liberação intelectual e moral”"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9803/img/Q015_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9803/img/Q015_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9803/img/Q015_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9803/img/Q015_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9803/img/Q015_altE.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n*",
+    ""
    ]
   ]
  },
@@ -186,13 +232,57 @@
   ]
  },
  "P9737-Q020": {
-  "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF: hífen no fim da linha e palavra juntada não existe com hífen); palavra juntada",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E, e o enunciado refeito lendo o recorte; o texto do quadro estava partido no meio (alternativa D dentro do texto) e foi reunido",
   "texto_sub": [
    [
     "(?<![\\w-])agi-gantados(?![\\w-])",
     "agigantados"
    ]
-  ]
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O quadro não se presta a uma leitura convencional, no sentido de esmiuçar os detalhes da composição em busca de nuances visuais. Na tela, há apenas formas brutas, essenciais, as quais remetem ao estado natural, primitivo. Os contornos inchados das plantas, os pés agigantados das figuras, o seio que atende ao inexorável apelo da gravidade: tudo é raiz. O embasamento que vem do fundo, do passado, daquilo que vegeta no substrato do ser. As cabecinhas, sem faces, servem apenas de contraponto. Estes não são seres pensantes, produtos da cultura e do refinamento. Tampouco são construídos; antes nascem, brotam como plantas, sorvendo a energia vital do sol de limão. À palheta nacionalista de verde planta, amarelo sol e azul e branco céu, a pintora acrescenta o ocre avermelhado de uma pele que mais parece argila. A mensagem é clara: essa é nossa essência brasileira – sol, terra, vegetação. É isto que somos, em cores vivas e sem a intervenção erudita das fórmulas pictóricas tradicionais.\n\n{{fonte:1}}\n\nTal comentário aplica-se à seguinte obra de Tarsila do Amaral (1886-1973):"
+   ]
+  ],
+  "fontes": [
+   "(Rafael Cardoso. *A arte brasileira em 25 quadros*, 2008. Adaptado.)"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2017/P9737/img/Q020_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2017/P9737/img/Q020_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2017/P9737/img/Q020_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2017/P9737/img/Q020_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2017/P9737/img/Q020_altE.png"
+  ],
+  "apos_alternativas": ""
  },
  "P9737-Q034": {
   "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF: hífen no fim da linha e palavra juntada não existe com hífen); palavra juntada",
@@ -1358,7 +1448,53 @@
   "motivo": "quebra de linha no meio de palavra (hífen é só da quebra, conferido no PDF); palavra juntada"
  },
  "P9762-Q020": {
-  "motivo": "hífens conferidos no PDF (cada hífen do texto está no meio da linha ou é de pronome/composto); nenhuma palavra partida pela quebra de linha"
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E, e o enunciado refeito lendo o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Perspectiva. Técnica de representação, numa superfície plana, do espaço tridimensional, baseado no uso de certos fenômenos ópticos, como a diminuição aparente no tamanho dos objetos e a convergência das linhas paralelas à medida que se distanciam do observador.\n\n{{fonte:1}}\n\nVerificam-se distorções e ambiguidades em relação à técnica da perspectiva na seguinte obra:"
+   ]
+  ],
+  "fontes": [
+   "(Ian Chilvers (org.). *Dicionário Oxford de arte*, 2007.)"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2020/P9762/img/Q020_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2020/P9762/img/Q020_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2020/P9762/img/Q020_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2020/P9762/img/Q020_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2020/P9762/img/Q020_altE.png"
+  ],
+  "apos_alternativas": ""
  },
  "P9762-Q030": {
   "texto_sub": [
@@ -1508,14 +1644,46 @@
  "P9753-Q019": {
   "statement_sub": [
    [
-    "\\A",
-    "Entre 11 de fevereiro e 03 de junho de 2018, o Museu de Arte Moderna de Nova Iorque (MoMA) abrigou a primeira exposição nos Estados Unidos dedicada à pintora brasileira Tarsila do Amaral. Leia a apresentação de uma das pinturas expostas para responder às questões **19** e **20**.\n\nThe painting *Sleep* (1928) is a dreamlike representation of tropical landscape, with this major motif of her repetitive figure that disappears in the background.\n\nThis painting is an example of Tarsila’s venture into surrealism. Elements such as repetition, random association, and dreamlike figures are typical of surrealism that we can see as main elements of this composition. She was never a truly surrealist painter, but she was totally aware of surrealism’s legacy.\n\n{{fonte:1}}\n\n"
+    "(?s)\\A.*\\Z",
+    "A apresentação refere-se à pintura:"
    ]
   ],
-  "fontes": [
-   "(www.moma.org. Adaptado.)"
+  "fontes": [],
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E, e o enunciado refeito lendo o recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
   ],
-  "motivo": "texto-base acrescentado (lido no recorte da página): pertence a esta questão (a questão tinha ficado sem ele; o texto estava colado depois das alternativas da questão anterior)"
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q019_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q019_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q019_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q019_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q019_altE.png"
+  ],
+  "apos_alternativas": ""
  },
  "P9753-Q020": {
   "statement_sub": [
@@ -2296,5 +2464,235 @@
  },
  "_fora": {
   "P9776-Q020": "as alternativas B a E são quatro pinturas que não aparecem na página do PDF (só a A, de Lichtenstein, aparece): não dá para copiar fielmente; fica fora até haver a imagem"
+ },
+ "P9744-Q020": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na Europa, os artistas continuam a explorar caminhos traçados pelos primeiros pintores abstratos. Mas a abstração desses artistas não é geométrica: sua pintura não representa nenhuma realidade, tampouco procura reproduzir formas precisas. Cada artista inventa sua própria linguagem. Cores, formas e luz são exploradas, desenvolvidas e invadem as telas. Traços vivos e dinâmicos... Para cada um, uma abstração, um lirismo.\n\n{{fonte:1}}\n\nO comentário do historiador Christian Demilly aplica-se à obra reproduzida em:"
+   ]
+  ],
+  "fontes": [
+   "(Christian Demilly. *Arte em movimentos e* *outras correntes do século XX*, 2016. Adaptado.)"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q020_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q020_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q020_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q020_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q020_altE.png"
+  ],
+  "apos_alternativas": "",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E, e o enunciado refeito lendo o recorte"
+ },
+ "P9744-Q054": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Hajime Narukawa, arquiteto japonês, desenvolveu uma projeção cartográfica mediante a modelagem de poliedros. Denominada de *Authagraph*, a sua proposta permite a representação da superfície terrestre em um plano retangular sem lacunas, mantendo de modo substancial a área e a forma de todos os oceanos e continentes, incluindo a Antártida, que foi negligenciada em muitos mapas.\n\n{{fonte:1}}\n\nConsiderando conhecimentos sobre cartografia, assinale a alternativa que apresenta o planisfério elaborado com base na projeção descrita no excerto."
+   ]
+  ],
+  "fontes": [
+   "(www.authagraph.com. Adaptado.)"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q054_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q054_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q054_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q054_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2018/P9744/img/Q054_altE.png"
+  ],
+  "apos_alternativas": "",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E, e o enunciado refeito lendo o recorte"
+ },
+ "P9809-Q003": {
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9809/img/Q003_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9809/img/Q003_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9809/img/Q003_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9809/img/Q003_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2025/P9809/img/Q003_altE.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": "",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E; a figura solta no meio do enunciado era uma das alternativas"
+ },
+ "P9829-Q017": {
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2027/P9829/img/Q017_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2027/P9829/img/Q017_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2027/P9829/img/Q017_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2027/P9829/img/Q017_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2027/P9829/img/Q017_altE.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": "",
+  "motivo": "alternativas são figuras (uma por letra, em duas colunas): o extrator as perdeu ou misturou; cada uma recortada da página (com a legenda), na ordem A–E (gráficos climáticos com o crédito)"
+ },
+ "P9753-Q078": {
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q078_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q078_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q078_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q078_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2019/P9753/img/Q078_altE.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "motivo": "as cinco alternativas são desenhos (vaso com a planta e as linhas de campo), um por letra: recortados da página, na ordem A–E"
+ },
+ "P9737-Q082": {
+  "alternativas": {
+   "B": "\\(\\frac{4\\,·k_{0}\\,·\\,Q}{r}\\) e \\(\\frac{k_{0}\\,·\\,Q}{r^{2}}\\)",
+   "C": "zero e zero"
+  },
+  "motivo": "alternativa C (\"zero e zero\") tinha ido parar dentro da B: refeitas B e C lendo o recorte"
+ },
+ "P9803-Q013": {
+  "texto_sub": [
+   [
+    "Breton \\\\\\(\\\\frac\\{detonava\\}\\{liberação\\}\\\\\\) o equilíbrio, o realismo \\(“hostil a todo impulso de\\n\\nintelectual e moral”",
+    "Breton <u>detonava</u> o equilíbrio, o realismo (“hostil a todo impulso de liberação intelectual e moral”"
+   ]
+  ],
+  "motivo": "texto-base: palavra sublinhada (\"detonava\") tinha virado fórmula e uma palavra (\"liberação\") saiu do lugar; refeito lendo a página"
+ },
+ "P9803-Q014": {
+  "texto_sub": [
+   [
+    "Breton \\\\\\(\\\\frac\\{detonava\\}\\{liberação\\}\\\\\\) o equilíbrio, o realismo \\(“hostil a todo impulso de\\n\\nintelectual e moral”",
+    "Breton <u>detonava</u> o equilíbrio, o realismo (“hostil a todo impulso de liberação intelectual e moral”"
+   ]
+  ],
+  "motivo": "texto-base: palavra sublinhada (\"detonava\") tinha virado fórmula e uma palavra (\"liberação\") saiu do lugar; refeito lendo a página"
  }
 }
