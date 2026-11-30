@@ -1,0 +1,629 @@
+{
+ "P6570-Q004": {
+  "motivo": "conferido com o recorte; na alternativa D os travessos e o itálico de \"chão, casa, quarto\" corrigidos",
+  "alternativas": {
+   "D": "narrador em primeira pessoa ocupa-se prioritariamente com a caracterização do espaço – como se nota pela ocorrência de palavras como *alpendre*, *chão, casa, quarto* –, entendendo-o como determinante do estado psicológico da personagem."
+  }
+ },
+ "P6570-Q013": {
+  "motivo": "o \"Dado: Número de Avogadro\" estava grudado na alternativa A e o sublinhado da E sobrava; (cid:16) do texto-base lido como travessão",
+  "statement_sub": [
+   [
+    "\\n\\nDado:$",
+    ""
+   ],
+   [
+    "estreitos\\* \\(cid:16\\) \\*e principalmente",
+    "estreitos* – *e principalmente"
+   ],
+   [
+    "\\(A\\)\\* \\(cid:16\\)\\*combinado",
+    "(A)* – *combinado"
+   ],
+   [
+    "\\(B\\)\\* \\(cid:16\\) \\*passível",
+    "(B)* – *passível"
+   ],
+   [
+    "\\(C\\)\\* \\(cid:16\\)\\*cálcio",
+    "(C)* – *cálcio"
+   ]
+  ],
+  "alternativas": {
+   "A": "7,2 × 10<sup>20</sup>",
+   "E": "2,4 × 10<sup>25</sup>"
+  },
+  "apos_alternativas": "Dado:\nNúmero de Avogadro = 6,0 × 10<sup>23</sup>"
+ },
+ "P6570-Q014": {
+  "motivo": "recorte lido: Ca2+ com expoente corrigido; alternativas conferem",
+  "statement_sub": [
+   [
+    "Ca<sup>2</sup><sup>\\+</sup>",
+    "Ca<sup>2+</sup>"
+   ]
+  ]
+ },
+ "P6570-Q016": {
+  "motivo": "(cid:16) do texto-base lido como sinal de menos (−15 °C); numerais romanos e alternativas conferem com o recorte",
+  "statement_sub": [
+   [
+    "\\(cid:16\\)\\*15 <sup>o</sup>C",
+    "*−15 °C"
+   ]
+  ]
+ },
+ "P6570-Q022": {
+  "motivo": "equação lida do recorte: FeCO3(s) + 2H+(aq) ⇌ Fe2+(aq) + H2CO3(aq) ⇌ Fe2+(aq) + H2O(ℓ) + CO2(g)",
+  "statement_sub": [
+   [
+    "(?s)FeCO \\(s\\).*?(?=\\n\\nNesse sistema)",
+    "\\(\\mathrm{FeCO_3(s) + 2H^+(aq) \\rightleftharpoons Fe^{2+}(aq) + H_2CO_3(aq) \\rightleftharpoons Fe^{2+}(aq) + H_2O(\\ell) + CO_2(g)}\\)"
+   ]
+  ],
+  "alternativas": {
+   "E": "os íons H<sup>+</sup> são neutralizados."
+  }
+ },
+ "P6570-Q027": {
+  "motivo": "o \"Dado: Massa molar do CO\" estava grudado na alternativa A; conferido com o recorte",
+  "statement_sub": [
+   [
+    "CO<sub>2</sub>\\n\\nformado",
+    "CO<sub>2</sub> formado"
+   ]
+  ],
+  "alternativas": {
+   "A": "10 e 20"
+  },
+  "apos_alternativas": "Dado:\nMassa molar do CO = 28 g/mol"
+ },
+ "P6570-Q031": {
+  "motivo": "nuclídeo 14C (A=14, Z=6) e partículas β− lidos do recorte; legenda Z/A estava grudada na alternativa A",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "\\({}^{14}_{6}\\mathrm{C}\\) é um emissor de partículas \\(\\beta^{-}\\). Após a emissão de uma partícula \\(\\beta^{-}\\), o nuclídeo resultante terá"
+   ]
+  ],
+  "alternativas": {
+   "A": "Z = 5 e A = 14"
+  },
+  "apos_alternativas": "Z = número atômico\nA = número de massa"
+ },
+ "P6570-Q032": {
+  "motivo": "ℓ de HCℓ e KCℓ lido do recorte; (cid:16) do texto-base lido como travessão",
+  "statement_sub": [
+   [
+    "receptor\\* \\(cid:16\\) \\*sistema",
+    "receptor* – *sistema"
+   ],
+   [
+    "radar\\* \\(cid:16\\) \\*para",
+    "radar* – *para"
+   ]
+  ],
+  "alternativas": {
+   "C": "covalentes apolares, como HCℓ.",
+   "D": "iônicas, como KCℓ."
+  }
+ },
+ "P6570-Q033": {
+  "motivo": "Dados (potenciais) e alternativas com E° lidos do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\n\\nDados:.*$",
+    "\n\nDados:\nPotenciais padrão de eletrodo, E° (Volt):\n\n\\(\\mathrm{NiO_2(s) + 2H_2O + 2e^- \\rightarrow Ni(OH)_2(s) + 2\\,OH^-}\\)  +0,49\n\n\\(\\mathrm{Cd(OH)_2(s) + 2e^- \\rightarrow Cd(s) + 2OH^-(aq)}\\)  −0,76"
+   ]
+  ],
+  "alternativas": {
+   "A": "NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s) → Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s); E° = −1,25 V",
+   "B": "NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s) → Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s); E° = +1,25 V",
+   "C": "NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s) → Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s); E° = +2,50 V",
+   "D": "Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s) → NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s); E° = +1,25 V",
+   "E": "Ni(OH)<sub>2</sub> (s) + Cd(OH)<sub>2</sub> (s) → NiO<sub>2</sub> (s) + 2H<sub>2</sub>O (ℓ) + Cd (s); E° = −2,50 V"
+  }
+ },
+ "P6570-Q042": {
+  "motivo": "o \"Dado: Massa molar da glicose\" estava grudado na alternativa A; conferido com o recorte",
+  "statement_sub": [
+   [
+    "\\n\\nDado:$",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "570 kJ",
+   "E": "5,7 kJ"
+  },
+  "apos_alternativas": "Dado:\nMassa molar da glicose = 180 g/mol"
+ },
+ "P6570-Q043": {
+  "motivo": "lacunas I, II, III lidas do recorte; alternativa D estava quebrada",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A fotossíntese compreende uma etapa fotoquímica (reações de claro), com liberação de <u>&nbsp;&nbsp;I&nbsp;&nbsp;</u>, e uma etapa química (reações de escuro) em que ocorre liberação de <u>&nbsp;&nbsp;II&nbsp;&nbsp;</u>. Estas etapas ocorrem <u>&nbsp;&nbsp;III&nbsp;&nbsp;</u>.\n\nPara completar corretamente o texto I, II e III devem ser substituídos, respectivamente, por"
+   ]
+  ],
+  "alternativas": {
+   "D": "glicose - O<sub>2</sub> - nas membranas e nos tilacóides."
+  }
+ },
+ "P6585-Q040": {
+  "motivo": "equação lida do recorte (Ca2+ + 2HCO3− ⇌ CaCO3 + H2O + CO2); Dados estavam espalhados pelas alternativas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O calcário pode se formar por reações químicas, como na equação representada a seguir:\n\n\\(\\mathrm{Ca^{2+}(aq) + 2\\,HCO_3^-(aq) \\rightleftharpoons CaCO_3(s) + H_2O(\\ell) + CO_2(g)}\\)\n\nAssim, para cada 1,0 g de CaCO<sub>3</sub> que se forma deve reagir uma quantidade, em mol, de íons bicarbonato, \\(\\mathrm{HCO_3^-}\\), correspondente a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,01"
+   ],
+   [
+    "B",
+    "0,02"
+   ],
+   [
+    "C",
+    "0,03"
+   ],
+   [
+    "D",
+    "0,04"
+   ],
+   [
+    "E",
+    "0,05"
+   ]
+  ],
+  "apos_alternativas": "Dados: Massas molares (g mol<sup>−1</sup>)\n\\(\\mathrm{HCO_3^-} = 61\\)\n\\(\\mathrm{CaCO_3} = 100\\)"
+ },
+ "P6657-Q025": {
+  "motivo": "ℓ de CaCℓ2, NaCℓ, KCℓ e KCℓO3 lido do recorte",
+  "alternativas": {
+   "A": "CaCℓ<sub>2</sub> e NaNO<sub>2</sub>",
+   "B": "NaNO<sub>2</sub> e NaCℓ",
+   "C": "NaCℓ e KCℓO<sub>3</sub>",
+   "D": "CaCℓ<sub>2</sub>, NaNO<sub>2</sub> e KCℓ",
+   "E": "KCℓ, KCℓO<sub>3</sub> e NaCℓ"
+  }
+ },
+ "P6657-Q028": {
+  "motivo": "lacunas I a V lidas do recorte (reação, compartimentos, proporção); linhas de pontilhado do extrator removidas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considere a seguir o esquema de uma pilha lítio-iodo, usada em marcapasso.\n\n{{img:1}}\n\nComo a reação de **I** ocorre no compartimento 1 e a de **II** no compartimento 2, o fluxo dos elétrons nesse sistema segue do compartimento **III** para o **IV**. A proporção, em mol, do Li (lítio) e do I<sub>2</sub> (iodo) nessa reação é de **V**.\n\nCompletam as lacunas I, II, III, IV e V, correta e respectivamente:"
+   ]
+  ]
+ },
+ "P6664-Q019": {
+  "motivo": "ℓ de NaCℓ lido do recorte",
+  "alternativas": {
+   "A": "em água do mar, absorvem NaCℓ ativamente pelas brânquias e produzem urina hipotônica.",
+   "B": "em água do mar, secretam NaCℓ ativamente pelas brânquias e produzem urina abundante.",
+   "D": "em água doce, secretam NaCℓ ativamente pelas brânquias e produzem urina hipertônica.",
+   "E": "em água doce, absorvem NaCℓ ativamente pelas brânquias e produzem urina hipotônica."
+  }
+ },
+ "P6664-Q024": {
+  "motivo": "lacunas I a IV lidas do recorte; ℓ de CaCℓ lido do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A formação de íons cálcio ocorre por **I** de elétrons do átomo de cálcio no estado fundamental. Nesse processo forma-se um **II** de carga **III**. Esses íons, quando se unem a íons cloreto, formam o composto de **IV**.\n\nAs lacunas são preenchidas correta e respectivamente por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "ganho − cátion − 2+ − CaCℓ<sub>2</sub>",
+   "B": "perda − ânion − 2+ − CaCℓ<sub>2</sub>",
+   "C": "perda − cátion − 2+ − CaCℓ<sub>2</sub>",
+   "D": "ganho − ânion − + − CaCℓ",
+   "E": "ganho − cátion − + − CaCℓ"
+  }
+ },
+ "P6664-Q027": {
+  "motivo": "equação lida do recorte: Au + 3NO3− + 4Cℓ− + 6H+ → AuCℓ4− + 3NO2 + 3H2O",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n− \\+  \\n.*?\\n\\n3  \\n4(?=\\n\\nAs variações)",
+    "\n\n\\(\\mathrm{Au(s) + 3NO_3^-(aq) + 4C\\ell^-(aq) + 6H^+(aq) \\rightarrow AuC\\ell_4^-(aq) + 3NO_2(g) + 3\\,H_2O(\\ell)}\\)"
+   ]
+  ]
+ },
+ "P6664-Q036": {
+  "motivo": "resistência 0,50 Ω lida do recorte",
+  "statement_sub": [
+   [
+    "\\(cid:525\\)",
+    "Ω"
+   ]
+  ]
+ },
+ "P6686-Q013": {
+  "motivo": "trecho crítico em itálico e título em negrito conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*Dentro de uma tendência gasta, como o regionalismo, conseguiu fazer um livro de valor universal, em que os elementos pitorescos são meros condutores de um senso profundo dos grandes problemas do homem.*\n\nO trecho crítico acima refere-se ao romance **Grande sertão: veredas**, de Guimarães Rosa, e pode ser acrescentado desta outra observação crítica:"
+   ]
+  ]
+ },
+ "P6686-Q015": {
+  "motivo": "conferido com o recorte; concerning e alternativas em itálico",
+  "statement_sub": [
+   [
+    "concerning",
+    "*concerning*"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "*relating.*"
+   ],
+   [
+    "B",
+    "*worrying.*"
+   ],
+   [
+    "C",
+    "*regarding.*"
+   ],
+   [
+    "D",
+    "*interesting.*"
+   ],
+   [
+    "E",
+    "*neglecting.*"
+   ]
+  ]
+ },
+ "P6686-Q021": {
+  "motivo": "conferido com o recorte: confere (século XX)"
+ },
+ "P6686-Q023": {
+  "motivo": "região R e alternativas (frações) lidas do recorte; imagem era recorte das alternativas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considere a região R do plano cartesiano formada pelos pontos de coordenadas (x,y) satisfazendo \\(x+y\\le 1;\\ 0\\le x\\le \\frac{3}{4};\\ y\\ge 0\\).\n\nA área da região R é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{64}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{15}{32}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{1}{18}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{1}{16}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{1}{24}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6686-Q024": {
+  "motivo": "conferido com o recorte: confere"
+ },
+ "P6686-Q025": {
+  "motivo": "expressão com coeficientes binomiais lida do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O valor de n tal que \\(\\binom{n}{2}-\\binom{n-1}{2}+\\binom{n-2}{2}-\\binom{n-3}{2}=86\\) é:"
+   ]
+  ]
+ },
+ "P6686-Q027": {
+  "motivo": "alternativas com unidade \"s\" lidas do recorte (11,0 s; 17,6 s; 110 s; 176 s; 1 100 s)",
+  "alternativas_lista": [
+   [
+    "A",
+    "11,0 s"
+   ],
+   [
+    "B",
+    "17,6 s"
+   ],
+   [
+    "C",
+    "110 s"
+   ],
+   [
+    "D",
+    "176 s"
+   ],
+   [
+    "E",
+    "1 100 s"
+   ]
+  ]
+ },
+ "P6686-Q028": {
+  "motivo": "lacunas I e II lidas do recorte (a imagem 2 era só o recorte da frase); alternativas S – R etc.",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Em 1609, Kepler publicou sua obra *Astronomia nova ... de motibus stellae Martis* (Nova Astronomia... Sobre o Movimento da Estrela Marte), na qual, a partir das medidas precisas que possuía dos movimentos de Marte, enunciou duas leis do movimento planetário que hoje levam seu nome. A primeira afirma que as órbitas dos planetas são elípticas e a segunda que o raio vetor que une o Sol a um determinado planeta varre áreas iguais em iguais intervalos de tempo. Embora Kepler tenha enunciado suas leis para os planetas, elas são válidas também para os corpos menores do Sistema Solar, que na época de Kepler não eram conhecidos.\n\nConsidere um asteroide que descreve a órbita representada na figura, na qual o ponto S representa o foco e o ponto U representa o centro da elipse.\n\n{{img:1}}\n\nDe acordo com as leis de Kepler, o Sol está localizado no ponto **I** e o asteroide apresenta maior velocidade escalar em relação ao Sol quando passa pelo ponto **II**.\n\nAs lacunas **I** e **II** da frase acima são preenchidas, correta e respectivamente, por:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "S – R"
+   ],
+   [
+    "B",
+    "S – V"
+   ],
+   [
+    "C",
+    "T – X"
+   ],
+   [
+    "D",
+    "U – R"
+   ],
+   [
+    "E",
+    "U – X"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6686-Q030": {
+  "motivo": "alternativas lidas do recorte (valores com unidade N)",
+  "alternativas_lista": [
+   [
+    "A",
+    "zero e 0,40 N."
+   ],
+   [
+    "B",
+    "0,40 N e zero."
+   ],
+   [
+    "C",
+    "0,20 N e 0,40 N."
+   ],
+   [
+    "D",
+    "0,20 N e 0,20 N."
+   ],
+   [
+    "E",
+    "0,20 N e zero."
+   ]
+  ]
+ },
+ "P6686-Q031": {
+  "motivo": "cabeçalho de página removido; genótipos em itálico conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A coloração do pelo de camundongos é determinada por 2 genes. No gene C, o alelo *C* determina pigmentação e o genótipo *cc* resulta em albinismo; o gene B determina a cor: os genótipos *BB* e *Bb* resultam na cor preta e o genótipo *bb*, na cor marrom. Em um cruzamento entre casais de camundongos heterozigotos para os dois lócus, espera-se encontrar, em 160 indivíduos da prole, animais pretos, marrons e albinos, respectivamente, nas seguintes proporções:"
+   ]
+  ]
+ },
+ "P6686-Q036": {
+  "motivo": "alternativas e Dados (Na+ + e− → Na, E° = −2,71 V; K+ + e− → K, E° = −2,93 V) lidos do recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "−5,64 V"
+   ],
+   [
+    "B",
+    "+5,64 V"
+   ],
+   [
+    "C",
+    "+1,64 V"
+   ],
+   [
+    "D",
+    "−0,22 V"
+   ],
+   [
+    "E",
+    "+0,22 V"
+   ]
+  ],
+  "apos_alternativas": "Dados:\n\\(\\mathrm{Na^+ + e^- \\rightarrow Na}\\)  \\(E^\\circ = -2{,}71\\ \\mathrm{V}\\)\n\\(\\mathrm{K^+ + e^- \\rightarrow K}\\)  \\(E^\\circ = -2{,}93\\ \\mathrm{V}\\)"
+ },
+ "P6686-Q038": {
+  "motivo": "fórmulas do dicromato e semirreação lidas do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A DQO, Demanda Química de Oxigênio, é um dos parâmetros para avaliação da qualidade de uma água relacionados com a química de oxidação-redução. Usualmente o íon dicromato, \\(\\mathrm{Cr_2O_7^{2-}}\\), na forma de um de seus sais, como o \\(\\mathrm{Na_2Cr_2O_7}\\), é dissolvido em ácido sulfúrico, resultando em um poderoso agente oxidante. Esta solução preparada é usada no lugar do \\(\\mathrm{O_2}\\) para oxidar a matéria orgânica presente na amostra. A semirreação de redução do íon dicromato durante a oxidação da matéria orgânica pode ser representada por\n\n\\(\\mathrm{Cr_2O_7^{2-} + 14H^+ + x\\,e^- \\rightarrow 2Cr^{3+} + 7H_2O}\\)\n\nNessa semirreação, o número que **x** está representando é:"
+   ]
+  ]
+ },
+ "P6686-Q039": {
+  "motivo": "alternativas com valores corretos lidas do recorte (8,3; 4,2; 2,1; 83; 42 mL); Dados (massas molares) passados de imagem para texto; URL corrigida",
+  "statement_sub": [
+   [
+    "https:/lwww\\.scielo\\.br",
+    "https://www.scielo.br"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "8,3 mL"
+   ],
+   [
+    "B",
+    "4,2 mL"
+   ],
+   [
+    "C",
+    "2,1 mL"
+   ],
+   [
+    "D",
+    "83 mL"
+   ],
+   [
+    "E",
+    "42 mL"
+   ]
+  ],
+  "apos_alternativas": "Dados:\nMassas molares (g/mol)\nH = 1,0; C = 12,0; N = 14,0; O = 16,0; Na = 23,0",
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6695-Q020": {
+  "motivo": "conferido com o recorte: confere"
+ },
+ "P6695-Q024": {
+  "motivo": "alternativas lidas do recorte (20%, 30%, 25%, 40%, 15%); resto de texto solto \"35) 2 11,5\" removido; imagem 2 era recorte da alternativa C",
+  "statement_sub": [
+   [
+    "\\n\\n35\\) 2 11,5",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "20%"
+   ],
+   [
+    "B",
+    "30%"
+   ],
+   [
+    "C",
+    "25%"
+   ],
+   [
+    "D",
+    "40%"
+   ],
+   [
+    "E",
+    "15%"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6695-Q026": {
+  "motivo": "alternativas (frações com π) lidas do recorte; imagem 2 era recorte das alternativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{29\\pi}{8}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{15\\pi}{4}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{9\\pi}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{21\\pi}{4}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{11\\pi}{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6695-Q027": {
+  "motivo": "alternativas com π e raiz lidas do recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(81\\pi+162\\sqrt{3}\\)"
+   ],
+   [
+    "B",
+    "\\(162\\pi+81\\sqrt{3}\\)"
+   ],
+   [
+    "C",
+    "\\(328\\pi+243\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(243\\pi+648\\sqrt{3}\\)"
+   ],
+   [
+    "E",
+    "\\(648\\pi+243\\sqrt{3}\\)"
+   ]
+  ]
+ },
+ "P6695-Q028": {
+  "motivo": "sistema de equações e conjuntos-solução lidos do recorte; imagem 1 era recorte da alternativa D",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O conjunto que contém todas as soluções do sistema de equações \\(\\begin{cases}\\mathrm{sen}^2 x+\\cos^2 x=1\\\\ \\mathrm{sen}\\,x+\\cos x=1\\end{cases}\\), com \\(0\\le x\\le 2\\pi\\), e somente elas, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\{0,\\ 2\\pi\\}\\)"
+   ],
+   [
+    "B",
+    "\\(\\left\\{0,\\ \\frac{3\\pi}{2},\\ 2\\pi\\right\\}\\)"
+   ],
+   [
+    "C",
+    "\\(\\left\\{0,\\ \\frac{\\pi}{2},\\ 2\\pi\\right\\}\\)"
+   ],
+   [
+    "D",
+    "\\(\\left\\{\\frac{\\pi}{2},\\ \\frac{3\\pi}{2}\\right\\}\\)"
+   ],
+   [
+    "E",
+    "\\(\\left\\{0,\\ \\frac{\\pi}{2},\\ \\frac{3\\pi}{2},\\ 2\\pi\\right\\}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "_fora": {
+  "P6602-Q035": "as alternativas são fórmulas estruturais desenhadas (ácido fórmico, formaldeído, metanol, propanona), sem texto no PDF nem imagem extraída; não é possível representá-las como texto com segurança",
+  "P6686-Q001": "não é questão: é a instrução nº 1 da capa do livrete (\"Confira seus dados, escreva seu nome...\"), sem enunciado de prova nem alternativas",
+  "P6686-Q014": "a lacuna I fica no texto-base (fora do recorte) e o texto extraído por OCR está com as linhas embaralhadas e frases faltando; não é possível reconstituí-lo com certeza (alternativas conferem: reports, reported, have reported, are being reported, are going to report)",
+  "P6695-Q014": "a lacuna I fica no texto-base (fora do recorte), cujo texto OCR está com blocos fora de ordem e a imagem da lacuna não é legível sem a página inteira; não é possível reconstituir com certeza (alternativas conferem: better, the better, the best, worse, the worse)"
+ }
+}
