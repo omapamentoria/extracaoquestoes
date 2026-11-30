@@ -447,5 +447,14 @@
  },
  "P6127-Q055": {
   "motivo": "gabarito oficial é \"N\" (anulada), lido da tabela do PDF; a questão fica publicada como anulada"
+ },
+ "P6107-Q010": {
+  "motivo": "lacuna (linha em branco) entre \"amizades\" e \"”.\" lida na página 5 do PDF; aspas e itálico refeitos",
+  "statement_sub": [
+   [
+    "(?s)\\A\\*“Na era do\\* Facebook\\*, é fácil se confundir sobre amizades\\*\\n\\n\\*”\\*\\.",
+    "“Na era do *Facebook*, é fácil se confundir sobre amizades ________”."
+   ]
+  ]
  }
 }

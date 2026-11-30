@@ -35,12 +35,8 @@
   }
  },
  "P6139-Q080": {
-  "motivo": "Recorte: tg α = 10/9 e tg β = 1/2 (frações perdidas no texto; os marcadores {{fonte}} são resíduos); alternativa E trazia a palavra 'redação' de cabeçalho da página seguinte; o texto depois da E é o enunciado/textos da Redação (não há questão 81 no banco), não pertence à questão.",
+  "motivo": "Recorte: tg α = 10/9 e tg β = 1/2 (frações perdidas no texto); alternativa E trazia a palavra 'redação' (cabeçalho da página seguinte); o texto depois da E é o enunciado e os textos da Redação (não há questão 81 no banco), não pertence à questão.",
   "statement_sub": [
-   [
-    "\\{\\{fonte:1\\}\\}\\s*\\{\\{fonte:2\\}\\}\\s*\\{\\{fonte:3\\}\\}\\s*",
-    ""
-   ],
    [
     "tg α = e tg β = ,",
     "tg \\(\\alpha\\) = \\(\\frac{10}{9}\\) e tg \\(\\beta\\) = \\(\\frac{1}{2}\\),"
@@ -65,5 +61,154 @@
  },
  "P9990-Q063": {
   "motivo": "conferido com o recorte: confere; '(https://tinyurl.com)' é o crédito da foto."
+ },
+ "P6111-Q067": {
+  "motivo": "Recorte: período T = 2π√(M_A/k_A) (raiz e π perdidos e frase embaralhada); alternativas A, C, E eram imagens: T, 4·T, 2·T.",
+  "statement_sub": [
+   [
+    "(?s)movimento\\s*T = 2\\..*?\\(cid:31\\)",
+    "movimento harmônico simples (MHS) de período \\(T = 2\\pi\\sqrt{\\frac{M_{A}}{k_{A}}}\\)."
+   ],
+   [
+    "e a mola\\s*por outra",
+    "e a mola por outra"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(T\\)",
+   "C": "\\(4 \\cdot T\\)",
+   "E": "\\(2 \\cdot T\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P6119-Q052": {
+  "motivo": "Recorte: a seta de reação (→) entre os reagentes e os produtos não saiu no texto; expoente do íon na alternativa A é –1 (negrito quebrado); 'grupo —NH2' com travessão.",
+  "statement_sub": [
+   [
+    "7CO\\(NH<sub>2</sub>\\)<sub>2</sub> 3CeO<sub>2</sub>",
+    "7CO(NH<sub>2</sub>)<sub>2</sub> \\(\\longrightarrow\\) 3CeO<sub>2</sub>"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "\\(NO<sub>3</sub>\\)<sub>3</sub>\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "(NO<sub>3</sub>)<sub>3</sub><sup>–1</sup>"
+   ],
+   "D": [
+    "grupo –– NH",
+    "grupo — NH"
+   ]
+  }
+ },
+ "P6119-Q062": {
+  "motivo": "Recorte: a força é o vetor F (seta sobre F) nas três ocorrências, que sumiram do texto; 'mó-/dulo' separado por quebra.",
+  "statement_sub": [
+   [
+    "uma força , paralela",
+    "uma força \\(\\vec{F}\\), paralela"
+   ],
+   [
+    "intensidade da força , a partir",
+    "intensidade da força \\(\\vec{F}\\), a partir"
+   ],
+   [
+    "mó-\\s*dulo da força no intervalo",
+    "módulo da força \\(\\vec{F}\\) no intervalo"
+   ]
+  ]
+ },
+ "P6119-Q063": {
+  "motivo": "Recorte: força média \\(\\vec{F}_m\\) (vetor com índice m) estava incompleta no texto.",
+  "statement_sub": [
+   [
+    "\\(\\s*<sub>m</sub>\\)",
+    "(\\(\\vec{F}_{m}\\))"
+   ]
+  ]
+ },
+ "P6119-Q070": {
+  "motivo": "Recorte: campo magnético é o vetor B (seta sobre B) nas duas ocorrências, que sumiram do texto.",
+  "statement_sub": [
+   [
+    "uniforme , com direção",
+    "uniforme \\(\\vec{B}\\), com direção"
+   ],
+   [
+    "no campo , para manter",
+    "no campo \\(\\vec{B}\\), para manter"
+   ]
+  ]
+ },
+ "P6125-Q070": {
+  "motivo": "Recorte: campo magnético é o vetor B; alternativas A–E eram imagens (fórmulas de k) e foram transcritas do recorte.",
+  "statement_sub": [
+   [
+    "uni-\\s*forme perpendicular",
+    "uniforme \\(\\vec{B}\\) perpendicular"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(k = \\frac{B \\cdot E \\cdot L}{R \\cdot \\Delta h}\\)",
+   "B": "\\(k = \\frac{R \\cdot L}{B \\cdot E \\cdot \\Delta h}\\)",
+   "C": "\\(k = \\frac{B \\cdot E \\cdot \\Delta h}{R \\cdot L}\\)",
+   "D": "\\(k = \\frac{B \\cdot E}{R \\cdot L}\\)",
+   "E": "\\(k = \\frac{R \\cdot L}{B \\cdot E}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6127-Q058": {
+  "motivo": "Recorte: seta de reação (→) entre os reagentes e C6H12O6 não saiu no texto.",
+  "statement_sub": [
+   [
+    "6H<sub>2</sub>O \\(\\*g\\*\\) C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+    "6H<sub>2</sub>O (*g*) \\(\\longrightarrow\\) C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>"
+   ]
+  ]
+ },
+ "P6130-Q070": {
+  "motivo": "Recorte: velocidade é o vetor v e o campo é o vetor B; a imagem 1 (pequeno 'B' com seta) estava solta no começo do enunciado e é o símbolo do campo na frase; símbolos de v e B transcritos.",
+  "statement_sub": [
+   [
+    "^\\{\\{img:1\\}\\}\\s*",
+    ""
+   ],
+   [
+    "com\\s*velocidade horizontal , em",
+    "com velocidade horizontal \\(\\vec{v}\\), em"
+   ],
+   [
+    "campo magnético , uniforme",
+    "campo magnético \\(\\vec{B}\\), uniforme"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6132-Q080": {
+  "motivo": "Recorte: a sequência de 8 comandos do texto confere com o recorte; a alternativa E é o desenho (imagem 7) e a palavra 'redação' é cabeçalho da página seguinte; o texto depois da E é a Redação (não é questão do banco), apagado.",
+  "alternativas": {
+   "E": "{{img:7}}"
+  },
+  "apos_alternativas": ""
+ },
+ "P6137-Q075": {
+  "motivo": "Recorte: tg α = 3/4 (fração perdida no texto).",
+  "statement_sub": [
+   [
+    "tg α = , a área",
+    "tg \\(\\alpha\\) = \\(\\frac{3}{4}\\), a área"
+   ]
+  ]
  }
 }
