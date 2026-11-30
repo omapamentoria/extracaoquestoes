@@ -21,7 +21,7 @@ CASOS={
 }
 # Figuras do texto-base que o extrator não pegou: recorte da página do PDF (pdftoppm -r 150 -x -y -W -H), colocado no fim do texto, antes das fontes.
 # (prova, questão de origem) -> [(página do PDF, x, y, largura, altura)]
-EXTRA={('P6170',39):[(13,60,235,530,370)]}
+EXTRA={('P6170',39):[(13,60,235,580,355)]}
 REDACAO={'P6164':[60],'P6165':[60],'P6168':[60],'P6170':[60],'P6234':[40]}
 HDR=re.compile(r'(?:Leia|Considere|Examine|Observe|Read)[^\n]*?quest[õo]es?[^\n]*')
 PDFS={'P6170':'FASM_2015.pdf'}

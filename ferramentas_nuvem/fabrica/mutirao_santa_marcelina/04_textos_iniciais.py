@@ -52,7 +52,7 @@ novo('P6168','ini','Leia o texto para responder às questões de números **01**
 novo('P6183','ini','Leia o poema de Raimundo Correia (1859-1911) para responder às questões de números **01** a **03**.',1,3,2,(34,55,293,300),modo='verso',fonte='(*Melhores poemas*, 2001.)')
 # ---- tiras / charges / gráfico (imagem recortada da página)
 novo('P6164','ini','Examine a tira *Calvin e Haroldo* para responder às questões de números **01** e **02**.',1,2,imgs=[(3,(34,72,290,399),'TB04_P6164_tira')],fonte='(www.kdimagens.com. Adaptado.)')
-novo('P6213','ini','Examine a tirinha de André Dahmer para responder às questões de números **01** e **02**.',1,2,imgs=[(3,(34,59,291,290),'TB04_P6213_tirinha')],fonte='(www.instagram.com)')
+novo('P6213','ini','Examine a tirinha de André Dahmer para responder às questões de números **01** e **02**.',1,2,imgs=[(3,(34,59,291,328),'TB04_P6213_tirinha')],fonte='(www.instagram.com)')
 novo('P6231','ini','Considere a charge de Adão Iturrusgarai, publicada no perfil @adaoiturrusgarai do Instagram em 09.02.2026, para responder às questões de números **01** a **03**.',1,3,imgs=[(2,(49,82,276,326),'TB04_P6231_charge')])
 novo('P6170','ini','Leia o trecho do conto “Teoria do medalhão”, de Machado de Assis, para responder às questões de números **01** a **03**.',1,3,3,(34,58,293,285),fonte='(*Contos: uma antologia*, 1998.)',subs=[('Pitt*','Pitt\\*'),('\n\n* William','\n\n\\* William')])
 

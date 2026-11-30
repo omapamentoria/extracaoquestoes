@@ -140,8 +140,14 @@
   ]
  },
  "P6234-Q040": {
-  "motivo": "texto após a alternativa E ('REDAÇÃO' e textos da proposta) não pertence à questão; figura do circuito está na imagem 1 (valores 1200, 300, 600, 400, 200 Ω)",
-  "apos_alternativas": ""
+  "motivo": "texto após a alternativa E ('REDAÇÃO' e textos da proposta) não pertence à questão; figura do circuito está na imagem 1 (valores 1200, 300, 600, 400, 200 Ω) | \"REDAÇÃO\" (título da próxima seção) colado na alternativa E",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*$",
+    ""
+   ]
+  }
  },
  "P6165-Q055": {
   "motivo": "formulas do enunciado lidas no recorte (raiz quadrada de 2 e raiz cubica de 2); img1 e essas formulas em imagem",
@@ -1508,9 +1514,10 @@
   }
  },
  "P6162-Q043": {
-  "motivo": "recorte: alternativa E é '3,33.'; o rodapé 'FSTM1202/001-ConhecGerais' é código de página, não faz parte da questão",
+  "motivo": "recorte: alternativa E é '3,33.'; o rodapé 'FSTM1202/001-ConhecGerais' é código de página, não faz parte da questão | alternativa D trazia a fórmula/rodapé \"FSTM1202/001-ConhecGerais\" (código de página) colado",
   "alternativas": {
-   "E": "3,33."
+   "E": "3,33.",
+   "D": "1,11."
   },
   "apos_alternativas": ""
  },
@@ -1760,7 +1767,9 @@
    ]
   ]
  },
- "_fora": {},
+ "_fora": {
+  "P6176-Q026": "o gabarito oficial desta questão traz duas respostas aceitas ('26 – B/D', Gabarito II 2016, Versão 1): uma questão com dois gabaritos não pode ser publicada com uma letra só. Matheus decide (B, D ou anulada)."
+ },
  "P6164-Q002": {
   "motivo": "recorte conferido; enunciado e alternativas conferem. O texto depois da alternativa E e texto-base (letra \"Salve a parteira\") das questoes 03 a 05, nao desta questao; removida da alternativa E a frase de abertura do proximo texto-base",
   "apos_alternativas": "",
