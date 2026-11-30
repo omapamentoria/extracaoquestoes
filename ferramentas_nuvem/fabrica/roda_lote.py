@@ -248,8 +248,9 @@ def classifica():
             if L_.strip() and not L_.startswith("#"):
                 o_,sub_=L_.split()
                 if o_ in cl: REL["classif_corrigidas"]+=cl[o_]["subassunto"]!=sub_; cl[o_].update(subassunto=sub_,baixa=False,conferida=True)
-    for v_ in cl.values():
-        if v_["baixa"]: v_["baixa"]=False; v_["conferida"]=True   # as demais de confiança baixa foram revistas e o vizinho estava certo
+    if os.path.exists(cf):   # so com o arquivo de conferencia: as demais de confianca baixa foram revistas e o vizinho estava certo
+        for v_ in cl.values():
+            if v_["baixa"]: v_["baixa"]=False; v_["conferida"]=True
     json.dump(cl,open(f"{OUTD}/classificacao.json","w"),ensure_ascii=False,indent=0)
 
 # ---------------------------------------------------------------- 7. publica
