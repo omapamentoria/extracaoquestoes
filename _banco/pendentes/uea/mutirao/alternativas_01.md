@@ -1,4 +1,4 @@
-# Mutirão uea — alternativas (15 questões)
+# Mutirão uea — alternativas (28 questões)
 
 As alternativas não foram separadas direito. Escreva as 5 (alternativas_lista) lendo o recorte.
 
@@ -10,6 +10,259 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
+
+## P7852-Q009
+- recorte: `_banco/pendentes/uea/P7852-Q009.png`
+- motivos: alternativas dentro do enunciado
+
+```
+erse ocupada y a formarse para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana”.
+
+Assinale a alternativa em que o trecho está corretamente reescrito em discurso direto.
+
+(A) Una vez a salvo, empezó a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvisteis algún tiempo cuidando de una anciana.
+
+(B) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(C) Una vez a salvo, empezaste a hacer cursos para
+
+mantenerse ocupada y a formarse para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+(D) Una vez a salvo, empezó a hacer cursos para
+
+mantener ocupada y a formar para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(E) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+**Questão 12**
+
+El tema central del texto tiene como definición “tráfico que consiste en vender seres humanos como esclavos”. En el texto, dicho tema central lo representa la palabra
+
+(A) “tarjeta”.
+
+(B) “rescate”.
+
+(C) “excusa”.
+
+(D) “trata”.
+
+(E) “paliza”.
+
+De acordo com o primeiro parágrafo do texto,
+  (A) 20% da Amazônia está ocupada por habitações.
+  (B) nos últimos 50 anos, a floresta amazônica sofreu intensa urbanização.
+  (C) o desmatamento em áreas que pertencem aos indígenas é menor.
+  (D) a conservação das florestas deve ser responsabilidade dos povos indígenas.
+  (E) os povos indígenas ocupam uma área 2,5 vezes maior que há 50 anos.
+```
+
+## P7852-Q010
+- recorte: `_banco/pendentes/uea/P7852-Q010.png`
+- motivos: alternativas dentro do enunciado
+
+```
+n tiempo cuidando de una anciana”.
+
+Assinale a alternativa em que o trecho está corretamente reescrito em discurso direto.
+
+(A) Una vez a salvo, empezó a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvisteis algún tiempo cuidando de una anciana.
+
+(B) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(C) Una vez a salvo, empezaste a hacer cursos para
+
+mantenerse ocupada y a formarse para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+(D) Una vez a salvo, empezó a hacer cursos para
+
+mantener ocupada y a formar para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(E) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+**Questão 12**
+
+El tema central del texto tiene como definición “tráfico que consiste en vender seres humanos como esclavos”. En el texto, dicho tema central lo representa la palabra
+
+(A) “tarjeta”.
+
+(B) “rescate”.
+
+(C) “excusa”.
+
+(D) “trata”.
+
+(E) “paliza”.
+
+No trecho do primeiro parágrafo “they are **more likely** to conserve the forest”, a expressão em destaque tem sentido equivalente, em português, a
+  (A) maior probabilidade.
+  (B) gostam mais.
+  (C) preferem mais.
+  (D) maior obrigação.
+  (E) maior necessidade.
+```
+
+## P7852-Q011
+- recorte: `_banco/pendentes/uea/P7852-Q011.png`
+- motivos: alternativas dentro do enunciado
+
+```
+para mantenerse ocupada y a formarse para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana”.
+
+Assinale a alternativa em que o trecho está corretamente reescrito em discurso direto.
+
+(A) Una vez a salvo, empezó a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvisteis algún tiempo cuidando de una anciana.
+
+(B) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(C) Una vez a salvo, empezaste a hacer cursos para
+
+mantenerse ocupada y a formarse para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+(D) Una vez a salvo, empezó a hacer cursos para
+
+mantener ocupada y a formar para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(E) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+**Questão 12**
+
+El tema central del texto tiene como definición “tráfico que consiste en vender seres humanos como esclavos”. En el texto, dicho tema central lo representa la palabra
+
+(A) “tarjeta”.
+
+(B) “rescate”.
+
+(C) “excusa”.
+
+(D) “trata”.
+
+(E) “paliza”.
+
+A bancada de políticos ruralistas
+  (A) defende que as terras deveriam ser aproveitadas para a agricultura em vez da pecuária.
+  (B) acredita que o crescimento econômico depende da continuidade da reforma agrária.
+  (C) argumenta que a preservação da floresta deve ficar sob responsabilidade da FUNAI.
+  (D) pretende, junto com a FUNAI, rever o processo de demarcação de terras indígenas.
+  (E) é desfavorável à demarcação de territórios indígenas adicionais.
+```
+
+## P7852-Q012
+- recorte: `_banco/pendentes/uea/P7852-Q012.png`
+- motivos: alternativas dentro do enunciado
+
+```
+n tiempo cuidando de una anciana”.
+
+Assinale a alternativa em que o trecho está corretamente reescrito em discurso direto.
+
+(A) Una vez a salvo, empezó a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvisteis algún tiempo cuidando de una anciana.
+
+(B) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(C) Una vez a salvo, empezaste a hacer cursos para
+
+mantenerse ocupada y a formarse para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+(D) Una vez a salvo, empezó a hacer cursos para
+
+mantener ocupada y a formar para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(E) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+**Questão 12**
+
+El tema central del texto tiene como definición “tráfico que consiste en vender seres humanos como esclavos”. En el texto, dicho tema central lo representa la palabra
+
+(A) “tarjeta”.
+
+(B) “rescate”.
+
+(C) “excusa”.
+
+(D) “trata”.
+
+(E) “paliza”.
+
+No trecho do segundo parágrafo “the land **ought to** be used for farming”, o termo em destaque pode ser substituído, sem alteração de sentido, por
+  (A) used to.
+  (B) have to.
+  (C) will.
+  (D) should.
+  (E) may.
+```
+
+## P7852-Q013
+- recorte: `_banco/pendentes/uea/P7852-Q013.png`
+- motivos: alternativas dentro do enunciado
+
+```
+o. Estudié para auxiliar de geriatría y estuvisteis algún tiempo cuidando de una anciana.
+
+(B) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudió para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(C) Una vez a salvo, empezaste a hacer cursos para
+
+mantenerse ocupada y a formarse para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+(D) Una vez a salvo, empezó a hacer cursos para
+
+mantener ocupada y a formar para poder tener un trabajo. Estudié para auxiliar de geriatría y estuvo algún tiempo cuidando de una anciana.
+
+(E) Una vez a salvo, empecé a hacer cursos para
+
+mantenerme ocupada y a formarme para poder tener un trabajo. Estudié para auxiliar de geriatría y estuve algún tiempo cuidando de una anciana.
+
+**Questão 12**
+
+El tema central del texto tiene como definición “tráfico que consiste en vender seres humanos como esclavos”. En el texto, dicho tema central lo representa la palabra
+
+(A) “tarjeta”.
+
+(B) “rescate”.
+
+(C) “excusa”.
+
+(D) “trata”.
+
+(E) “paliza”.
+
+Às vezes se denomina “Crescente Fértil” a importante região que forma um arco de território desde o Delta do Nilo através da Palestina e do Levante, estende-se a leste ao longo das colinas da Anatólia e termina nas montanhas situadas entre o Irã e o Mar Cáspio, incluindo os vales fluviais da Mesopotâmia.
+
+{{fonte:2}}
+
+O excerto descreve um espaço geográfico e histórico em que
+  (A) permaneceram precários os contatos entre as comunidades, como nas do centro da África, e as atividades econômicas, com a coleta.
+  (B) desapareceram as fontes históricas escritas, como os códigos de leis, e registros arqueológicos, como as peças de cerâmica.
+  (C) constituíram-se os padrões culturais europeus, como o teatro trágico, e as organizações políticas populares, como a democracia.
+  (D) ocorreram mudanças culturais significativas, como a invenção da escrita, e políticas, como a formação de Estados.
+  (E) predominaram a uniformidade cultural, com o emprego de um só idioma, e longo período de paz social, com a ausência de guerras.
+```
 
 ## P7857-Q009
 - recorte: `_banco/pendentes/uea/P7857-Q009.png`
@@ -1045,6 +1298,478 @@ Com base no excerto e em conhecimentos sobre a Grécia Antiga, a educação fís
 {{img:1}}
 
 Conforme a definição proposta pelo autor, é um exemplo de “arte abstrata” o seguinte quadro:
+  (A) {{img:2}}
+  (B) {{img:3}}
+```
+
+## P7893-Q008
+- recorte: `_banco/pendentes/uea/P7893-Q008.png`
+- motivos: 3 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
+
+```
+(D)
+
+{{fonte:1}}
+
+Das pinturas reproduzidas nas alternativas, aquela que remete ao ideário do Barroco é:
+  (A) (E)
+
+{{img:1}}
+
+{{img:2}}
+  (B) {{img:3}}
+  (C) Leia o texto para responder às questões de **09** a **12**.
+
+Amazon deforestation, once reduced, comes back Forest loss is detrimental to the earth’s climate. The clearing of woodlands and the fires that accompany it generate one-tenth of all global warming emissions, according to the Union of Conce
+```
+
+## P7893-Q009
+- recorte: `_banco/pendentes/uea/P7893-Q009.png`
+- motivos: alternativas dentro do enunciado
+
+```
+es del texto y los usos adecuados de las estructuras “muy”, “mucho” y sus variaciones, se puede afirmar correctamente que
+
+(A) el deseo de sacarse una selfie en lugares riesgosos
+
+es muy peligroso.
+
+(B) mucha gente muere en el afán de sacarse una selfie
+
+mucho buena en lugares peligrosos.
+
+(C) los hombres se sienten muy más atraídos por sacarse
+
+selfies en lugares peligrosos.
+
+(D) el incremento de los casos de muertes por selfie
+
+preocupa muy a las autoridades.
+
+(E) es mucho preocupante que cada vez más gente se
+
+saque selfies en lugares riesgosos.
+
+**Questão 11**
+
+O trecho “Los hombres tienen más propensión a este tipo de accidentes” está corretamente reescrito, usando-se o verbo “ser”, em:
+
+(A) Los hombres fuiste más propensos a este tipo de
+
+accidentes.
+
+(B) Los hombres fue más propensos a este tipo de
+
+accidentes.
+
+(C) Los hombres son más propensos a este tipo de
+
+accidentes.
+
+(D) Los hombres sois más propensos a este tipo de
+
+accidentes.
+
+(E) Los hombres eres más propensos a este tipo de
+
+accidentes.
+
+**Questão 12**
+
+O texto
+
+(A) incentiva os usuários de aparelhos celulares a tirarem
+
+mais selfies.
+
+(B) relata casos em que o mau uso da tecnologia põe a
+
+vida das pessoas em risco.
+
+(C) adverte que selfies expõem os usuários de celulares
+
+a algumas doenças.
+
+(D) explica por que as mulheres morrem mais que os
+
+homens ao usarem indevidamente a tecnologia.
+
+(E) demonstra que o número de selfies tende a diminuir
+
+futuramente.
+
+A perda das florestas é nociva para o clima porque
+  (A) promoverá o desmatamento de 15% das florestas intactas existentes no mundo.
+  (B) desloca as comunidades indígenas que protegem o ambiente.
+  (C) afetará a biodiversidade, já ameaçada pelo agronegócio.
+  (D) contribuirá efetivamente para a mudança climática.
+  (E) emite mais da metade dos gases que causam o efeito estufa.
+```
+
+## P7893-Q010
+- recorte: `_banco/pendentes/uea/P7893-Q010.png`
+- motivos: alternativas dentro do enunciado
+
+```
+ sus variaciones, se puede afirmar correctamente que
+
+(A) el deseo de sacarse una selfie en lugares riesgosos
+
+es muy peligroso.
+
+(B) mucha gente muere en el afán de sacarse una selfie
+
+mucho buena en lugares peligrosos.
+
+(C) los hombres se sienten muy más atraídos por sacarse
+
+selfies en lugares peligrosos.
+
+(D) el incremento de los casos de muertes por selfie
+
+preocupa muy a las autoridades.
+
+(E) es mucho preocupante que cada vez más gente se
+
+saque selfies en lugares riesgosos.
+
+**Questão 11**
+
+O trecho “Los hombres tienen más propensión a este tipo de accidentes” está corretamente reescrito, usando-se o verbo “ser”, em:
+
+(A) Los hombres fuiste más propensos a este tipo de
+
+accidentes.
+
+(B) Los hombres fue más propensos a este tipo de
+
+accidentes.
+
+(C) Los hombres son más propensos a este tipo de
+
+accidentes.
+
+(D) Los hombres sois más propensos a este tipo de
+
+accidentes.
+
+(E) Los hombres eres más propensos a este tipo de
+
+accidentes.
+
+**Questão 12**
+
+O texto
+
+(A) incentiva os usuários de aparelhos celulares a tirarem
+
+mais selfies.
+
+(B) relata casos em que o mau uso da tecnologia põe a
+
+vida das pessoas em risco.
+
+(C) adverte que selfies expõem os usuários de celulares
+
+a algumas doenças.
+
+(D) explica por que as mulheres morrem mais que os
+
+homens ao usarem indevidamente a tecnologia.
+
+(E) demonstra que o número de selfies tende a diminuir
+
+futuramente.
+
+No trecho do primeiro parágrafo “**the earth’s** climate”, os termos em negrito podem ser corretamente substituídos por
+  (A) its.
+  (B) he’s.
+  (C) it’s.
+  (D) their.
+  (E) it.
+```
+
+## P7893-Q011
+- recorte: `_banco/pendentes/uea/P7893-Q011.png`
+- motivos: alternativas dentro do enunciado
+
+```
+”, “mucho” y sus variaciones, se puede afirmar correctamente que
+
+(A) el deseo de sacarse una selfie en lugares riesgosos
+
+es muy peligroso.
+
+(B) mucha gente muere en el afán de sacarse una selfie
+
+mucho buena en lugares peligrosos.
+
+(C) los hombres se sienten muy más atraídos por sacarse
+
+selfies en lugares peligrosos.
+
+(D) el incremento de los casos de muertes por selfie
+
+preocupa muy a las autoridades.
+
+(E) es mucho preocupante que cada vez más gente se
+
+saque selfies en lugares riesgosos.
+
+**Questão 11**
+
+O trecho “Los hombres tienen más propensión a este tipo de accidentes” está corretamente reescrito, usando-se o verbo “ser”, em:
+
+(A) Los hombres fuiste más propensos a este tipo de
+
+accidentes.
+
+(B) Los hombres fue más propensos a este tipo de
+
+accidentes.
+
+(C) Los hombres son más propensos a este tipo de
+
+accidentes.
+
+(D) Los hombres sois más propensos a este tipo de
+
+accidentes.
+
+(E) Los hombres eres más propensos a este tipo de
+
+accidentes.
+
+**Questão 12**
+
+O texto
+
+(A) incentiva os usuários de aparelhos celulares a tirarem
+
+mais selfies.
+
+(B) relata casos em que o mau uso da tecnologia põe a
+
+vida das pessoas em risco.
+
+(C) adverte que selfies expõem os usuários de celulares
+
+a algumas doenças.
+
+(D) explica por que as mulheres morrem mais que os
+
+homens ao usarem indevidamente a tecnologia.
+
+(E) demonstra que o número de selfies tende a diminuir
+
+futuramente.
+
+No trecho do segundo parágrafo “**The rest** has been cleared”, os termos em destaque referem-se, no texto,
+  (A) aos trechos da floresta que sofreram queimadas.
+  (B) aos ecossistemas.
+  (C) às florestas já desmatadas.
+  (D) às comunidades indígenas.
+  (E) a 15% das florestas que sobraram.
+```
+
+## P7893-Q012
+- recorte: `_banco/pendentes/uea/P7893-Q012.png`
+- motivos: alternativas dentro do enunciado
+
+```
+ente que
+
+(A) el deseo de sacarse una selfie en lugares riesgosos
+
+es muy peligroso.
+
+(B) mucha gente muere en el afán de sacarse una selfie
+
+mucho buena en lugares peligrosos.
+
+(C) los hombres se sienten muy más atraídos por sacarse
+
+selfies en lugares peligrosos.
+
+(D) el incremento de los casos de muertes por selfie
+
+preocupa muy a las autoridades.
+
+(E) es mucho preocupante que cada vez más gente se
+
+saque selfies en lugares riesgosos.
+
+**Questão 11**
+
+O trecho “Los hombres tienen más propensión a este tipo de accidentes” está corretamente reescrito, usando-se o verbo “ser”, em:
+
+(A) Los hombres fuiste más propensos a este tipo de
+
+accidentes.
+
+(B) Los hombres fue más propensos a este tipo de
+
+accidentes.
+
+(C) Los hombres son más propensos a este tipo de
+
+accidentes.
+
+(D) Los hombres sois más propensos a este tipo de
+
+accidentes.
+
+(E) Los hombres eres más propensos a este tipo de
+
+accidentes.
+
+**Questão 12**
+
+O texto
+
+(A) incentiva os usuários de aparelhos celulares a tirarem
+
+mais selfies.
+
+(B) relata casos em que o mau uso da tecnologia põe a
+
+vida das pessoas em risco.
+
+(C) adverte que selfies expõem os usuários de celulares
+
+a algumas doenças.
+
+(D) explica por que as mulheres morrem mais que os
+
+homens ao usarem indevidamente a tecnologia.
+
+(E) demonstra que o número de selfies tende a diminuir
+
+futuramente.
+
+No trecho do terceiro parágrafo “Behind the **rise** in deforestation is a strategy by multinational food companies”, o termo em destaque equivale, em português, a
+  (A) controle.
+  (B) aumento.
+  (C) declínio.
+  (D) punição.
+  (E) análise.
+```
+
+## P7893-Q013
+- recorte: `_banco/pendentes/uea/P7893-Q013.png`
+- motivos: alternativas dentro do enunciado
+
+```
+ de muertes por selfie
+
+preocupa muy a las autoridades.
+
+(E) es mucho preocupante que cada vez más gente se
+
+saque selfies en lugares riesgosos.
+
+**Questão 11**
+
+O trecho “Los hombres tienen más propensión a este tipo de accidentes” está corretamente reescrito, usando-se o verbo “ser”, em:
+
+(A) Los hombres fuiste más propensos a este tipo de
+
+accidentes.
+
+(B) Los hombres fue más propensos a este tipo de
+
+accidentes.
+
+(C) Los hombres son más propensos a este tipo de
+
+accidentes.
+
+(D) Los hombres sois más propensos a este tipo de
+
+accidentes.
+
+(E) Los hombres eres más propensos a este tipo de
+
+accidentes.
+
+**Questão 12**
+
+O texto
+
+(A) incentiva os usuários de aparelhos celulares a tirarem
+
+mais selfies.
+
+(B) relata casos em que o mau uso da tecnologia põe a
+
+vida das pessoas em risco.
+
+(C) adverte que selfies expõem os usuários de celulares
+
+a algumas doenças.
+
+(D) explica por que as mulheres morrem mais que os
+
+homens ao usarem indevidamente a tecnologia.
+
+(E) demonstra que o número de selfies tende a diminuir
+
+futuramente.
+
+Bem antes da chegada dos europeus à América, a Amazônia era coalhada de índios que sabiam muito bem usar a floresta em benefício próprio. Perto de sítios arqueológicos há uma maior concentração e diversidade de árvores selecionadas e usadas pelos índios. As diferenças são tão marcantes que é possível usar a composição da flora como assinatura para localizar assentamentos humanos antigos.
+
+{{fonte:2}}
+
+A argumentação presente no excerto descreve um processo
+  (A) de adaptação das sociedades humanas ao meio natural sem transformá-lo de modo algum.
+  (B) de utilização de método de pesquisa composto pela aproximação de fontes diversas.
+  (C) de impossibilidade de se estudar civilizações pré-colombianas devido à ausência de registros históricos.
+  (D) de desequilíbrios ambientais provocados por culturas tribais munidas de ferramentas de metal.
+  (E) de emprego de uma única fonte histórica como meio possível para o entendimento das sociedades indígenas.
+```
+
+## P7895-Q044
+- recorte: `_banco/pendentes/uea/P7895-Q044.png`
+- motivos: alternativa vazia; alternativa vazia
+
+```
+A base ABCD de um paralelepípedo reto-retângulo ABCDEFGH é paralela a um plano α que não tem pontos em comum com o paralelepípedo.
+
+{{img:1}}
+
+Projetando-se a aresta AE e os segmentos BG e FH sobre o plano α, obtém-se
+  (A) 
+  (B) {{img:2}}
+  (C) 
+  (D) {{img:3}}
+  (E) {{img:4}}
+```
+
+## P7904-Q048
+- recorte: `_banco/pendentes/uea/P7904-Q048.png`
+- motivos: 2 alternativas encontradas (esperado 5); texto curto solto junto da imagem (“(D)”): pode ser rótulo da figura — conferir; alternativas fora do padrão A–E
+
+```
+**QuEsT ãO 48**
+
+(C)
+
+A águia-pescadora é uma ave de rapina do Amazonas que captura peixes em voos rasantes. Capturado um peixe, leva-o  
+direto ao ninho a fim de alimentar seus filhotes. Para que o  
+corpo do peixe não atrapalhe seu voo, ela posiciona a cabeça  
+do peixe para frente, tornando mínima a resistência do ar.
+
+{{img:1}}
+
+(D)
+
+{{fonte:1}}
+
+Suponha que, em uma dessas capturas, o peixe tenha escapado das garras de uma águia-pescadora, enquanto ela realizava um voo horizontal. Desconsiderando a resistência  
+do ar, a trajetória da queda do peixe até sua chegada ao chão,  
+após se soltar das garras da águia-pescadora, está representada em:
+
+(E)
   (A) {{img:2}}
   (B) {{img:3}}
 ```

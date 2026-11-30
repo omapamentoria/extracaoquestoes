@@ -1,4 +1,4 @@
-# Mutirão uea — símbolo (6 questões)
+# Mutirão uea — símbolo (15 questões)
 
 Há símbolo desenhado ou sem tradução no texto. Leia o recorte e escreva o símbolo certo (fórmula em KaTeX entre \( \)).
 
@@ -10,6 +10,59 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
+
+## P7853-Q036
+- recorte: `_banco/pendentes/uea/P7853-Q036.png`
+- motivos: PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; há texto depois das alternativas (“**T 1** **exTo** Os avanços da medicina ajudam a a”): conferir se é desta questão; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
+
+```
+Leia o poema de Thiago de Mello para responder às questões de **34** a **36**.
+
+Milagre que dói
+
+De que me vale a mordida  
+inútil da indignação  
+perante a fome que fere  
+a vida da multidão  
+de deserdados do mundo?
+
+De que me vale a palavra  
+queimando no coração  
+que há tempo se ergue em clamor  
+contra o que mancha a beleza  
+e degrada a dignidade  
+de um homem que é meu irmão?
+
+São oitocentos milhões,  
+estatística sinistra,  
+no mundo inteiro, que vivem  
+sem saber gosto de pão.
+
+**Porque** mais perto de mim,  
+me queima o fogo da fome  
+das crianças barrigudinhas  
+de amebas, magras, banguelas  
+e **contudo** vivem, nadam  
+e brincam. Só de milagre  
+da verde mão da floresta.
+
+*Viajando o Amazonas, 96*.
+
+{{fonte:1}}
+
+{{fonte:2}}
+
+{{fonte:3}}
+
+{{fonte:4}}
+
+O verso em que a dor do eu lírico diante do sofrimento do próximo está expressa em linguagem figurada é:
+  (A) “sem saber gosto de pão.” (3<u><sup>a</sup></u> estrofe)
+  (B) “a vida da multidão” (1<sup>a</sup> estrofe)
+  (C) “São oitocentos milhões,” (3<sup>a</sup> estrofe)
+  (D) “me queima o fogo da fome” (4<sup>a</sup> estrofe)
+  (E) “da verde mão da floresta.” (4<u><sup>a</sup></u> estrofe) **ReDAÇ ão**
+```
 
 ## P7866-Q044
 - recorte: `_banco/pendentes/uea/P7866-Q044.png`
@@ -47,6 +100,48 @@ triângulos EDF e BFE é , o perímetro do retângulo ABCD é
   (C) 72 cm.
   (D) 64 cm.
   (E) 76 cm.
+```
+
+## P7878-Q049
+- recorte: `_banco/pendentes/uea/P7878-Q049.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “é” e “.” na linha “curso do período da noite é . A diferença entre o número de” — transcrever lendo a; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+Uma faculdade oferece dois cursos de especialização, um no
+
+período da manhã e o outro no período da noite. O número
+
+de alunos inscritos nesses dois cursos juntos totaliza 84 alu-
+
+nos, sendo que a razão entre o número de alunos inscritos no
+
+curso do período da manhã e o número de alunos inscritos no
+
+curso do período da noite é . A diferença entre o número de
+
+alunos inscritos nesses dois cursos é
+  (A) 50.
+  (B) 44.
+  (C) 36.
+  (D) 32.
+  (E) 48.
+```
+
+## P7878-Q083
+- recorte: `_banco/pendentes/uea/P7878-Q083.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “C” e “C” na linha “C C” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “C” e “C” na linha “C C” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “C” e “C” na linha “C C” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “C” e “C” na linha “C C” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; 1 alternativas encontradas (esperado 5); alternativas fora do padrão A–E
+
+```
+O polietileno é um polímero sintético produzido a partir de um hidrocarboneto. A fórmula estrutural desse hidrocarboneto é:
+  (A) H Cl C C H H
+
+(C) H H C C H H
+
+(D) H CH<sub>3</sub> C C H H
+
+(E) F F C C F F
+
+{{img:1}}
 ```
 
 ## P7883-Q013
@@ -127,4 +222,149 @@ a razão do número de copos com água para o número de copos com café seria:
   (C) 
   (D) {{img:2}}
   (E) {{img:3}}
+```
+
+## P7889-Q021
+- recorte: `_banco/pendentes/uea/P7889-Q021.png`
+- motivos: PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(s)” e “2Fe” na linha “6FeO (s) + 2CO 2 (s) 2Fe 3 O 4 (s) + 2CO (g) Δ H 0 = – 76 kJ” — transcrever le; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “(g)” e “3Fe” na linha “2Fe 3 O 4 (s) + CO 2 (g) 3Fe 2 O 3 (s) + CO (g) Δ H 0 = + 58 kJ” — transcrever; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+A obtenção do ferro metálico (Fe) pode ser feita a partir da reação de seu óxido (FeO) com o monóxido de carbono (CO), formando dióxido de carbono (CO<sub>2</sub>), de acordo com a equação:
+
+FeO (s) + CO (g)  
+Fe (s) + CO<sub>2</sub> (g)
+
+A seguir, são apresentadas as equações termoquímicas 1, 2 e 3, que envolvem óxidos de ferro.
+
+Equação 1:
+
+6FeO (s) + 2CO<sub>2</sub> (s) 2Fe<sub>3</sub>O<sub>4</sub> (s) + 2CO (g) ΔH<sup>0</sup> = – 76 kJ
+
+Equação 2:
+
+6Fe (s) + 9CO<sub>2</sub> (g) ΔH<sup>0</sup> = – 84 kJ 3Fe<sub>2</sub>O<sub>3</sub> (s) + 9CO (g)
+
+Equação 3:
+
+2Fe<sub>3</sub>O<sub>4</sub> (s) + CO<sub>2</sub> (g) 3Fe<sub>2</sub>O<sub>3</sub> (s) + CO (g) ΔH<sup>0</sup> = + 58 kJ
+
+A variação de entalpia relacionada à reação entre o FeO e o CO para a formação de 1 mol de Fe e a classificação termoquímica dessa reação são
+  (A) + 17 kJ e endotérmica.
+  (B) + 204 kJ e endotérmica.
+  (C) – 51 kJ e exotérmica.
+  (D) – 17 kJ e exotérmica.
+  (E) – 204 kJ e exotérmica.
+```
+
+## P7891-Q005
+- recorte: `_banco/pendentes/uea/P7891-Q005.png`
+- motivos: PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ ” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “Considere a função f(x) = 2 ⋅ sen  \(\; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ ” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ ” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; caractere estranho no texto; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
+
+```
+   
+Considere a função f(x) = 2 ⋅ sen  \(\frac{b\,⋅\,x}{3}\) , em que b é uma
+
+   
+  constante real, com 0 ≤ x ≤ 2π. Sabendo que f \(\frac{3π}{4}\) = 2,
+
+   
+   
+o valor de b é
+  (A) 0.
+  (B) - 2.
+  (C) - 1.
+  (D) 2.
+  (E) 1.
+```
+
+## P7891-Q007
+- recorte: `_banco/pendentes/uea/P7891-Q007.png`
+- motivos: PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “utilizam a função linear M(H) = (H - 10; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; caractere estranho no texto; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
+
+```
+Para calcular a massa corporal ideal do corpo humano, em função da altura e do sexo biológico, alguns pesquisadores
+
+  
+  
+utilizam a função linear M(H) = (H - 100) -  \(\frac{H\,-\,150}{k}\) , em que
+
+  
+
+
+M(H) é a massa corporal ideal, em quilogramas (kg), H é altura em centímetros, com 60 < H < 190, e k é uma constante, sendo k = 2 para o sexo feminino e k = 4 para o sexo masculino. Uma pessoa do sexo feminino, que apresenta 60 kg de massa corporal, utilizou essa função e constatou que estava 4 kg acima do valor de massa corporal ideal. A altura dessa pessoa, em metros, é
+  (A) 1,78.
+  (B) 1,70.
+  (C) 1,60.
+  (D) 1,56.
+  (E) 1,62.
+```
+
+## P7904-Q038
+- recorte: `_banco/pendentes/uea/P7904-Q038.png`
+- motivos: PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “Considere uma função f:  →  definida ; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; caractere estranho no texto; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
+
+```
+**QuEsT ãO 38**
+
+Considere uma função f:  →  definida por f(x) = 2x – 3, e seja k um número real tal que f(k) = 8. O valor de 8k é igual a
+  (A) 13.
+  (B) 16.
+  (C) 25.
+  (D) 32.
+  (E) 44.
+```
+
+## P7904-Q042
+- recorte: `_banco/pendentes/uea/P7904-Q042.png`
+- motivos: PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ 3 ℓ” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ℓ  ℓ” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ 0,5 ℓ + 13,5 se ℓ > 7” — transcrever ; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; caractere estranho no texto; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
+
+```
+**QuEsT ãO 42**
+
+Uma empresa comercializa determinado composto líquido. O valor V(ℓ), em reais, que essa empresa cobra por ℓ litros desse produto é calculado a partir da seguinte função V definida por partes:
+
+se 0 ≤ ℓ ≤ 3  
+3ℓ  
+  
+V ) = 2 + 3  
+(  
+se 3 < ≤ 7  
+ℓ  ℓ  
+ℓ  
+
+
+0,5ℓ + 13,5 se ℓ > 7
+
+Na manhã de determinado dia, um funcionário dessa empresa efetuou a venda desse produto para três clientes, sendo que um dos clientes comprou 10 litros do produto, outro cliente comprou 6 litros, e o terceiro cliente comprou 2,5 litros. O total que foi cobrado desses clientes com essas três vendas foi
+  (A) R$ 40,00.
+  (B) R$ 40,50.
+  (C) R$ 41,00.
+  (D) R$ 42,00.
+  (E) R$ 42,50.
+```
+
+## P7905-Q042
+- recorte: `_banco/pendentes/uea/P7905-Q042.png`
+- motivos: PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ a 11 a 12 ” — transcrever lendo a im; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “A = ” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem; PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ a 21 a 22 ” — transcrever lendo a im; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; caractere estranho no texto; símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)
+
+```
+**QuEsT ãO 42**
+
+Considere a representação de uma matriz A de ordem 2.
+
+a<sub>11</sub> a<sub>12</sub> 
+
+A =   
+
+
+a<sub>21</sub> a<sub>22</sub> 
+
+Cada elemento dessa matriz está em determinada linha i e em determinada coluna j, de maneira que a lei de formação dos elementos de A é dada por a<sub>ij</sub> = 3i – j<sup>2</sup>.
+
+Nessas condições, representando o maior elemento de A por x e o menor elemento de A por y, o valor de x – y é igual a
+  (A) 3.
+  (B) 4.
+  (C) 5.
+  (D) 6.
+  (E) 7.
 ```

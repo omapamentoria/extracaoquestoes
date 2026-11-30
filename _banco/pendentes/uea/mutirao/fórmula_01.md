@@ -1,4 +1,4 @@
-# Mutirão uea — fórmula (14 questões)
+# Mutirão uea — fórmula (30 questões)
 
 Uma imagem pequena no meio do texto pode ser fórmula ou símbolo. Se for, troque {{img:N}} pela fórmula em KaTeX e liste N em remove_imagens.
 
@@ -10,6 +10,171 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
  "_casa": {"<origem>": [<id no banco>, "motivo"]}}
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
+
+## P7852-Q049
+- recorte: `_banco/pendentes/uea/P7852-Q049.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 6 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas B, E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+{{img:1}}
+
+Um projeto de preservação ambiental está sendo analisado pela Secretaria de Meio Ambiente e, para ser implantado, deve ser aprovado pelos setores técnico e financeiro
+
+a dessa secretaria. Ecologistas estimam em
+
+probabilidade de o projeto ser aprovado pelo setor técnico.
+
+Caso isso aconteça, a probabilidade de ser aprovado pelo setor financeiro é . Nessas condições, a probabilidade
+
+de que o projeto seja implantado é de
+  (A) {{img:2}}
+  (B) {{img:3}}
+  (C) {{img:4}}
+  (D) {{img:5}}
+  (E) {{img:6}}
+```
+
+## P7852-Q050
+- recorte: `_banco/pendentes/uea/P7852-Q050.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+{{img:1}}
+
+Em um programa de reabilitação pós-cirurgia, um paciente fez caminhadas diárias durante 10 dias seguidos. Sabe-se que a cada dia ele caminhava 160 metros a mais que no dia imediatamente anterior, e que no primeiro dia ele percorreu da distância percorrida no décimo dia. Desse modo, no sétimo dia esse paciente percorreu
+  (A) 1,12 km.
+  (B) 1,04 km.
+  (C) 1,2 km.
+  (D) 0,92 km.
+  (E) 2,0 km.
+```
+
+## P7852-Q051
+- recorte: `_banco/pendentes/uea/P7852-Q051.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 6 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas A, C são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+{{img:1}}
+
+Dadas as matrizes ção obtida pelo det(A + B) = 0 tem, como soma de suas raízes,
+  (A) {{img:2}}
+  (B) {{img:3}}
+  (C) {{img:4}}
+  (D) {{img:5}}
+  (E) {{img:6}}
+```
+
+## P7852-Q056
+- recorte: `_banco/pendentes/uea/P7852-Q056.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas A, C, D são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; alternativa vazia; alternativa vazia
+
+```
+A tabela mostra as extensões aproximadas, em quilômetros, de alguns rios brasileiros.
+
+{{img:1}}
+
+A razão entre a média aritmética e a mediana das extensões dadas é
+  (A) {{img:2}}
+  (B) {{img:3}}
+  (C) {{img:4}}
+  (D) {{img:5}}
+  (E) 
+```
+
+## P7852-Q058
+- recorte: `_banco/pendentes/uea/P7852-Q058.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas B, E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página; alternativa vazia; alternativa vazia
+
+```
+{{img:1}}
+
+Sabe-se que a, b e c representam as raízes da equação x<sup>3</sup> – 4x<sup>2</sup> + x + 6 = 0. Sendo a = 3, o valor da operação
+  (A) 
+  (B) {{img:2}}
+  (C) {{img:3}}
+  (D) 
+  (E) {{img:4}}
+```
+
+## P7852-Q060
+- recorte: `_banco/pendentes/uea/P7852-Q060.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 6 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas A, B, C, D, E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+{{img:1}}
+
+Na figura, a reta r intercepta o plano α em P e forma com ele um ângulo de 30º.
+  (A) {{img:2}}
+  (B) {{img:3}}
+  (C) {{img:4}}
+  (D) {{img:5}}
+  (E) {{img:6}}
+```
+
+## P7852-Q066
+- recorte: `_banco/pendentes/uea/P7852-Q066.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas B, C são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+Leia o texto para responder às questões **66** e **67**.
+
+Uma amostra de massa constante de gás ideal sofre a transformação cíclica ABCA representada no diagrama. A etapa AB é isobárica, BC é isovolumétrica e CA é isotérmica.
+
+{{img:1}}
+
+Para ocorrer a etapa AB, o gás recebe de uma fonte quente uma quantidade Q<sub>AB</sub> de calor. Nas etapas BC e CA, o gás cede para uma fonte fria as quantidades Q<sub>BC</sub> e Q<sub>CA</sub> de calor. Em cada ciclo realizado as forças exercidas pelo gás realizam um trabalho mecânico W.
+
+Uma relação correta entre as variáveis de estado P, V e T associadas aos estados A, B e C é
+  (A) {{img:2}}
+  (B) {{img:3}}
+  (C) {{img:4}}
+  (D) {{img:5}}
+  (E) {{img:6}}
+```
+
+## P7852-Q070
+- recorte: `_banco/pendentes/uea/P7852-Q070.png`
+- motivos: imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+Considere duas esferas idênticas A e B, isoladas, eletrizadas com cargas q<sub>A</sub> = 10 μC e q<sub>B</sub> = – 2 μC, fixas e separadas por uma distância d. Nessa situação, a força de atração entre elas tem intensidade igual a F<sub>1</sub>.
+
+{{img:1}}
+
+Essas esferas são colocadas em contato e imediatamente separadas. Agora com cargas q’<sub>A</sub> e q’<sub>B</sub>, estão fixas a uma distância 2d uma da outra e repelem-se com uma força de intensidade igual a F<sub>2</sub>.
+
+{{img:2}}
+
+{{img:3}}
+
+Nessas condições, a razão → é igual a
+  (A) 0,4.
+  (B) 0,2.
+  (C) 0,8.
+  (D) 0,6.
+  (E) 0,5.
+```
+
+## P7852-Q076
+- recorte: `_banco/pendentes/uea/P7852-Q076.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas B, E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+Leia o texto para responder às questões de **76** a **79**.
+
+Iodofórmio (CHI<sub>3</sub>) é uma substância utilizada como antisséptico, especialmente na odontologia para tratamento de canais dentários. Apresenta-se como um sólido amarelo, pouco solúvel em água (solubilidade a 20 ºC = 0,1 g/L). O iodofórmio pode ser obtido em laboratório por meio da reação química, não completamente balanceada, representada por:
+
+C<sub>2</sub>H<sub>5</sub>OH (*aq*) + **x**I<sub>2</sub> (*aq*) + 2NaOH (*aq*)
+
+2CHI<sub>3</sub> (*s*) + 2NaI (*aq*) + **y**H<sub>2</sub>O (l)
+
+A fórmula estrutural do iodofórmio é
+  (A) {{img:1}}
+  (B) {{img:2}}
+  (C) {{img:3}}
+  (D) {{img:4}}
+  (E) {{img:5}}
+```
 
 ## P7857-Q051
 - recorte: `_banco/pendentes/uea/P7857-Q051.png`
@@ -133,6 +298,43 @@ Baseando-se nas informações do gráfico, pode-se afirmar
   (E) {{img:6}}
 ```
 
+## P7858-Q022
+- recorte: `_banco/pendentes/uea/P7858-Q022.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+Para evitar a corrosão do casco dos navios, eletrodos de zinco são colocados em contato com o ferro presente no aço, como ilustrado na figura.
+
+{{img:1}}
+
+{{fonte:1}}
+
+Considere os potenciais de redução:
+
+Zn<sup>2+</sup> + 2e<sup>–</sup>  
+Znº  
+Eº = –0,76 V
+
+Fe<sup>2+</sup> + 2e<sup>–</sup>  
+Feº  
+Eº = –0,44 V
+
+{{img:2}}
+
+H<sub>2</sub>O + O<sub>2</sub> + 2e<sup>–</sup>
+
+2OH<sup>–</sup>
+
+Eº = +0,40 V
+
+Essa técnica, conhecida como proteção catódica, é eficiente porque
+  (A) o zinco diminui a área de contato do aço com a água, reduzindo a velocidade de corrosão.
+  (B) o zinco atua como redutor, funcionando como cátodo no processo e mantendo o ferro reduzido.
+  (C) o zinco, por ter menor potencial de redução que o ferro, sofre oxidação em seu lugar.
+  (D) o zinco reage espontaneamente com o ferro, uma vez que a ddp dessa reação é positiva.
+  (E) o ferro atua como cátodo, sofrendo redução e provo­ cando a oxidação do zinco.
+```
+
 ## P7862-Q052
 - recorte: `_banco/pendentes/uea/P7862-Q052.png`
 - motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 6 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas A, C, D, E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
@@ -205,6 +407,49 @@ Considerando que a distância entre os pontos A e B, onde as extremidades da cor
   (E) 
 ```
 
+## P7863-Q018
+- recorte: `_banco/pendentes/uea/P7863-Q018.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+A corrosão do ferro com formação de ferrugem, uma camada castanho avermelhada que se forma na superfície do metal, é uma reação de oxirredução. A equação que representa a reação global de formação de ferrugem é:
+
+{{img:1}}
+
+2Fe (*s*) + O<sub>2</sub> (*g*) + nH<sub>2</sub>O (ℓ)  
+Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O (*s*)
+
+A tabela fornece os potenciais­padrão de redução (Eº) de algumas semirreações, a 25 ºC.
+
+{{img:2}}
+
+Com base nas informações fornecidas, pode­se afirmar que:
+  (A) o gás oxigênio sofre oxidação, atuando como oxidante na reação de formação do Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O.
+  (B) o número de oxidação do ferro se mantém na formação do Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O.
+  (C) o ferro sofre oxidação, atuando como redutor na for­ mação do Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O.
+  (D) por ser menos reativo, o magnésio pode proteger o ferro da formação da ferrugem.
+  (E) cada átomo do gás oxigênio perde dois elétrons na rea­ ção de formação do Fe<sub>2</sub>O<sub>3</sub>·nH<sub>2</sub>O.
+```
+
+## P7863-Q022
+- recorte: `_banco/pendentes/uea/P7863-Q022.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+A reação a seguir, em equilíbrio químico, representa uma das etapas da produção do ácido sulfúrico, que pode ser usado na produção de fertilizantes e no refino do petróleo.
+
+{{img:1}}
+
+SO<sub>2</sub> (*g*) + O<sub>2</sub> (*g*) ⇌ SO<sub>3</sub> (*g*) + calor
+
+Nesse equilíbrio químico,
+  (A) o aumento da temperatura sobre o sistema acarretaria um aumento da concentração de trióxido de enxofre.
+  (B) a redução da concentração de oxigênio gasoso favorece­ ria a formação de trióxido de enxofre.
+  (C) a redução da pressão sobre o sistema favoreceria a for­ mação dos gases reagentes.
+  (D) o resfriamento do sistema acarretaria um aumento da concentração de dióxido de enxofre.
+  (E) a presença de um catalisador aumentaria o tempo neces­ sário para o sistema atingir o estado de equilíbrio.
+```
+
 ## P7866-Q052
 - recorte: `_banco/pendentes/uea/P7866-Q052.png`
 - motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
@@ -263,6 +508,19 @@ A força de reação correspondente à força, , aplicada sobre o livro aponta
   (E) para baixo e está aplicada na mesa.
 ```
 
+## P7878-Q052
+- recorte: `_banco/pendentes/uea/P7878-Q052.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas A, B, C, D, E são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+Em uma urna foram colocadas 30 bolas do mesmo tipo, cada uma delas com listras de duas cores. Dessas 30 bolas, 12 possuem listras azuis e amarelas; 10 possuem listras azuis e vermelhas; e as demais possuem listras vermelhas e amarelas. Retirando-se aleatoriamente uma bola dessa urna, a probabilidade de que uma das suas listras seja vermelha é
+  (A) {{img:1}}
+  (B) {{img:2}}
+  (C) {{img:3}}
+  (D) {{img:4}}
+  (E) {{img:5}}
+```
+
 ## P7884-Q057
 - recorte: `_banco/pendentes/uea/P7884-Q057.png`
 - motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; PENDENTE: há um trecho desenhado (sem texto no PDF) entre “=” e “,” na linha “Sabendo que sen α = , a medida do segmento \(\overline{AE}\) é” — transcrever lend; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
@@ -284,4 +542,49 @@ Sabendo que sen α = , a medida do segmento \(\overline{AE}\) é
   (C) 12 cm.
   (D) 15 cm.
   (E) 8 cm.
+```
+
+## P7893-Q048
+- recorte: `_banco/pendentes/uea/P7893-Q048.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+Uma esfera de aço é abandonada, a partir do repouso, em diferentes situações. Assinale a alternativa na qual a força resultante sobre essa esfera será diferente de zero.
+  (A) {{img:1}}
+  (B) {{img:2}}
+  (C) {{img:3}}
+  (D) {{img:4}}
+  (E) {{img:5}}
+```
+
+## P7895-Q041
+- recorte: `_banco/pendentes/uea/P7895-Q041.png`
+- motivos: imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 3 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 4 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; imagem 5 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição; alternativas C, D são texto desenhado no PDF (sem camada de texto): recortadas como imagem — precisam ser transcritas; PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página
+
+```
+Julia possui um cofre com 12 fichas de formatos idênticos, cada ficha com um número impresso em uma das faces, sendo 4 delas com o número 10, outras 4 com o número 25 e as 4 restantes com o número 50. Duas fichas serão retiradas ao mesmo tempo e aleatoriamente desse cofre. A probabilidade de a soma dos números impressos nas faces das fichas sorteadas ser maior do que 50 é
+  (A) {{img:1}}
+  (B) {{img:2}}
+  (C) {{img:3}}
+  (D) {{img:4}}
+  (E) {{img:5}}
+```
+
+## P7895-Q043
+- recorte: `_banco/pendentes/uea/P7895-Q043.png`
+- motivos: imagem 2 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição
+
+```
+Considere dois planos paralelos α e β. Sejam P e Q dois pontos distintos tais que:
+
+{{img:1}}
+
+Desse modo, pode-se afirmar que
+  (A) a reta PQ é paralela ao plano α.
+  (B) o ponto P pertence ao plano α.
+  (C) a reta PQ não está contida no plano β.
+  (D) P ∉ β.
+  (E) ∩ β = Q.
+
+{{img:2}}
 ```

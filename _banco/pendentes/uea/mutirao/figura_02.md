@@ -11,6 +11,274 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
 
+## P7866-Q013
+- recorte: `_banco/pendentes/uea/P7866-Q013.png`
+- motivos: texto curto solto junto da imagem (“(https://unperiodico.unal.edu.co)”): pode ser rótulo da figura — conferir
+
+```
+Analise as pinturas rupestres da Serrania de la Lindosa, na Amazônia colombiana, datadas de 12 600 a 11 800 a.C.
+
+{{img:1}}
+
+(https://unperiodico.unal.edu.co)
+
+Os arqueólogos estimaram a idade dessas pinturas a partir da presença, nas representações, de animais da Idade do Gelo, como o mastodonte, a palaeolama e a preguiça gigante. Acrescentando as representações de rituais xamânicos, dança, caça, hábitos alimentares, a análise do conjunto das pinturas rupestres demonstra
+  (A) a dificuldade de fixação dos agrupamentos humanos complexos no grande vazio geográfico, devido à carência de meios de sobrevivência.
+  (B) a dependência social da economia de coleta natural, em prejuízo do desenvolvimento de formas culturais diversas.
+  (C) a possibilidade de apreensão de aspectos de organizações sociais no espaço amazônico, graças à precisão das composições figurativas.
+  (D) a redução contínua do número de habitantes desses amplos territórios, segundo os relatos dos primeiros colonizadores europeus da Amazônia.
+  (E) a excelência dos desenhos coloridos das mais antigas sociedades do perímetro amazônico, em oposição à ausência de arte nas tribos amazônicas coloniais.
+```
+
+## P7866-Q037
+- recorte: `_banco/pendentes/uea/P7866-Q037.png`
+- motivos: texto curto solto junto da imagem (“(https://blog.biologiatotal.com.br)”): pode ser rótulo da figura — conferir
+
+```
+A figura ilustra dois tipos de células, uma eucariótica e outra procariótica.
+
+{{img:1}}
+
+(https://blog.biologiatotal.com.br)
+
+Com relação às atividades comuns que ocorrem nesses dois tipos de células, afirma-se que, em ambas,
+  (A) a produção de ATP ocorre nas organelas.
+  (B) a duplicação do DNA ocorre no nucléolo.
+  (C) a secreção ocorre por meio de vesículas.
+  (D) a digestão ocorre por meio de vacúolos.
+  (E) a síntese de proteínas ocorre no citoplasma.
+```
+
+## P7866-Q041
+- recorte: `_banco/pendentes/uea/P7866-Q041.png`
+- motivos: texto curto solto junto da imagem (“(https://www.todamateria.com.br)”): pode ser rótulo da figura — conferir
+
+```
+A figura ilustra os componentes do sangue humano.
+
+{{img:1}}
+
+(https://www.todamateria.com.br)
+
+O sangue desempenha diversas funções no organismo humano, tais como o transporte de diversas substâncias, a defesa do organismo, a reparação de tecidos lesionados e a condução de calor.
+
+Com relação aos componentes do sangue e suas respectivas funções, afirma-se que
+  (A) os glóbulos vermelhos realizam o processo de coagulação.
+  (B) os glóbulos vermelhos transportam os nutrientes minerais, como o cálcio e o ferro.
+  (C) o plasma é o principal veículo de transporte de gás oxigênio.
+  (D) os glóbulos brancos atuam no reconhecimento de corpos estranhos invasores.
+  (E) as plaquetas produzem as proteínas de defesa, os anticorpos.
+```
+
+## P7868-Q003
+- recorte: `_banco/pendentes/uea/P7868-Q003.png`
+- motivos: texto curto solto junto da imagem (“(https://brasilescola.uol.com.br)”): pode ser rótulo da figura — conferir
+
+```
+A figura ilustra alguns adipócitos, um tipo de célula do tecido adiposo.
+
+{{img:1}}
+
+(https://brasilescola.uol.com.br)
+
+Os adipócitos são células caracterizadas pela grande quantidade de gordura presente no citoplasma. Essa característica faz com que o tecido do qual fazem parte tenha uma importante função fisiológica no grupo dos mamíferos aquáticos. A referida função deste tecido está relacionada
+  (A) à manutenção da estabilidade da temperatura corporal.
+  (B) ao armazenamento de aminoácidos e carboidratos.
+  (C) à eficiência do processo circulatório sistêmico.
+  (D) ao metabolismo autotrófico do organismo.
+  (E) à perda de calor pelo contato direto com a água.
+```
+
+## P7868-Q005
+- recorte: `_banco/pendentes/uea/P7868-Q005.png`
+- motivos: texto curto solto junto da imagem (“(https://brasilescola.uol.com.br)”): pode ser rótulo da figura — conferir
+
+```
+Analise a ilustração do processo de trocas gasosas em um alvéolo pulmonar.
+
+{{img:1}}
+
+(https://brasilescola.uol.com.br)
+
+Para que o processo de ventilação pulmonar ocorra, diversos músculos respiratórios atuam na contração e relaxamento, expandindo e contraindo toda a caixa torácica, de modo que
+  (A) o gás carbônico é difundido ativamente para fora dos alvéolos.
+  (B) o gás carbônico é bombeado ativamente para dentro do alvéolos.
+  (C) o gás oxigênio é impulsionado passivamente para fora dos capilares.
+  (D) o gás oxigênio é difundido passivamente para dentro dos capilares.
+  (E) o gás oxigênio é bombeado ativamente para fora dos alvéolos.
+```
+
+## P7868-Q012
+- recorte: `_banco/pendentes/uea/P7868-Q012.png`
+- motivos: texto curto solto junto da imagem (“(https://cimvi.sc.gov.br)”): pode ser rótulo da figura — conferir
+
+```
+Bromélias são plantas que colonizam intensamente galhos de árvores, conforme mostra a imagem.
+
+{{img:1}}
+
+(https://cimvi.sc.gov.br)
+
+A relação ecológica existente entre bromélias e árvores é caracterizada
+  (A) pelo prejuízo referente à escassez hídrica sofrido pelas bromélias.
+  (B) pelo benefício de proteção obtido pela árvore.
+  (C) pelo benefício de maior luminosidade obtido pelas bromélias.
+  (D) pelo prejuízo referente ao parasitismo sofrido pela árvore.
+  (E) por não apresentar prejuízo nem benefício para os vegetais envolvidos.
+```
+
+## P7871-Q001
+- recorte: `_banco/pendentes/uea/P7871-Q001.png`
+- motivos: texto curto solto junto da imagem (“(https://i.pinimg.com)”): pode ser rótulo da figura — conferir
+
+```
+Leia a tirinha.
+
+{{img:1}}
+
+(https://i.pinimg.com)
+
+Contribui para o efeito de humor da tirinha
+  (A) a dupla negação na frase da mulher, no segundo quadrinho.
+  (B) o uso irônico da palavra “sim” para indicar forte discordância, no segundo quadrinho.
+  (C) o sentido atribuído pela criança ao verbo “arrumar”, no segundo quadrinho.
+  (D) a ironia contida no pedido de desculpas da criança, no terceiro quadrinho.
+  (E) o emprego do verbo “arrumar” no imperativo afirmativo, no primeiro quadrinho.
+```
+
+## P7871-Q019
+- recorte: `_banco/pendentes/uea/P7871-Q019.png`
+- motivos: texto curto solto junto da imagem (“(https://correiodaamazonia.com)”): pode ser rótulo da figura — conferir
+
+```
+Observe a fotografia do Teatro Amazonas, inaugurado em 1896 na cidade de Manaus.
+
+{{img:1}}
+
+(https://correiodaamazonia.com)
+
+A construção do Teatro Amazonas está relacionada
+  (A) ao crescimento da economia algodoeira e à heterogeneidade do estilo arquitetônico neobarroco.
+  (B) ao auge da exploração da borracha e à execução de obras urbanas grandiosas durante a *Belle Époque* brasileira.
+  (C) à expansão das fazendas de cacau na região e à difusão do ideário pré-modernista na Amazônia.
+  (D) ao desenvolvimento urbano e à retomada de elementos da arquitetura greco-romana sem adaptações locais.
+  (E) ao projeto da Primeira República de integrar o país e ao resgate da arquitetura colonial.
+```
+
+## P7871-Q021
+- recorte: `_banco/pendentes/uea/P7871-Q021.png`
+- motivos: texto curto solto junto da imagem (“(https://thevintageposter.com)”): pode ser rótulo da figura — conferir
+
+```
+Observe o cartaz, ilustrado por Roman Cieslewicz em 1968.
+
+{{img:1}}
+
+(https://thevintageposter.com)
+
+O cartaz faz referência
+  (A) à guerra comercial entre grandes editoras de revistas em quadrinho e de audiovisuais durante a Guerra do Vietnã.
+  (B) ao combate ideológico entre o liberalismo e a social-democracia durante a Segunda Guerra Mundial.
+  (C) ao poder igualável das duas superpotências do período histórico chamado de Guerra Fria.
+  (D) à desconstrução do discurso estadunidense de proteção à liberdade por críticos ao envolvimento do país na Guerra da Coreia.
+  (E) à crítica marxista à ideologia capitalista difundida pela indústria de cultura de massa.
+```
+
+## P7871-Q033
+- recorte: `_banco/pendentes/uea/P7871-Q033.png`
+- motivos: texto curto solto junto da imagem (“(https://enciclopedia.itaucultural.org.b”): pode ser rótulo da figura — conferir
+
+```
+Examine a tela *O Casamento,* de Tarsila do Amaral, de 1940.
+
+{{img:1}}
+
+(https://enciclopedia.itaucultural.org.br)
+
+Considerando a formação étnico-cultural da população brasileira, a tela retrata um processo de
+  (A) miscigenação, que promoveu a unidade cultural entre indígenas, negros e brancos e permitiu a implementação do ciclo colonial da borracha na região Amazônica.
+  (B) mestiçagem, que viabilizou a formação de cafuzos e de mamelucos e consolidou hábitos e costumes de um modo de vida.
+  (C) mestiçagem, que estabeleceu a negação dos valores tribais dos povos originários pelos brancos e propiciou, até os dias de hoje, a convivência tolerante entre as pessoas.
+  (D) mestiçagem, que propiciou o respeito cultural de diversos grupos sociais e assegurou, até os dias de hoje, a harmonia e a democracia racial no país.
+  (E) miscigenação, que deu origem a inúmeros povos com características físicas próprias e marcou o fim da ancestralidade cultural.
+```
+
+## P7871-Q037
+- recorte: `_banco/pendentes/uea/P7871-Q037.png`
+- motivos: texto curto solto junto da imagem (“(www.todamateria.com.br)”): pode ser rótulo da figura — conferir
+
+```
+A figura ilustra o mecanismo de funcionamento da bomba de sódio (Na<sup>+</sup>) e potássio (K<sup>+</sup>) localizada na membrana celular.
+
+{{img:1}}
+
+(www.todamateria.com.br)
+
+As moléculas de ATP (adenosina trifosfato), que atuam na bomba de sódio e potássio, são responsáveis, nesse mecanismo, pela
+  (A) assimilação de energia contida nos íons Na<sup>+</sup>.
+  (B) assimilação de energia contida nas proteínas da membrana.
+  (C) liberação de energia contida na ligação entre fosfatos.
+  (D) liberação de energia contida nas moléculas de fosfolipídeos.
+  (E) liberação de energia contida nos íons K<sup>+</sup>.
+```
+
+## P7871-Q040
+- recorte: `_banco/pendentes/uea/P7871-Q040.png`
+- motivos: texto curto solto junto da imagem (“(www.sobiologia.com.br)”): pode ser rótulo da figura — conferir
+
+```
+A figura representa uma pirâmide ecológica de energia.
+
+{{img:1}}
+
+(www.sobiologia.com.br)
+
+As pirâmides de energia, diferentemente das pirâmides de número e de biomassa, não podem ser representadas de forma invertida, uma vez que a energia
+  (A) comporta-se de maneira cíclica nos ecossistemas.
+  (B) é produzida pelos microrganismos ao longo da cadeia alimentar.
+  (C) é constantemente reciclada em cada nível trófico.
+  (D) é acumulada nos tecidos dos predadores do topo da cadeia.
+  (E) obedece a um fluxo unidirecional, com perdas a cada nível trófico.
+```
+
+## P7871-Q043
+- recorte: `_banco/pendentes/uea/P7871-Q043.png`
+- motivos: texto curto solto junto da imagem (“(www.agravidez.com)”): pode ser rótulo da figura — conferir
+
+```
+A figura mostra um embrião animal no estágio de mórula.
+
+{{img:1}}
+
+(www.agravidez.com)
+
+Cada subunidade da mórula é uma célula denominada blastômero, caracterizada
+  (A) pela presença da blastocele.
+  (B) pela presença do celoma.
+  (C) por ser indiferenciada e totipotente.
+  (D) por ser diferenciada e pluripotente.
+  (E) pela presença do alantoide.
+```
+
+## P7871-Q045
+- recorte: `_banco/pendentes/uea/P7871-Q045.png`
+- motivos: texto curto solto junto da imagem (“(https://canal.cecierj.edu.br)”): pode ser rótulo da figura — conferir
+
+```
+A figura ilustra um cnidócito, célula característica dos integrantes do Filo Cnidaria.
+
+{{img:1}}
+
+(https://canal.cecierj.edu.br)
+
+As queimaduras causadas pelas águas-vivas em humanos estão diretamente relacionadas ao mecanismo de funcionamento do cnidócito, em função
+  (A) da penetração na pele de um filamento proteico repleto de toxinas e enzimas.
+  (B) da inibição do funcionamento das glândulas sudoríparas e sebáceas da pele.
+  (C) da liberação, sobre a pele, do ácido clorídrico produzido na cavidade gástrica do cnidócito.
+  (D) da liberação, sobre a pele, de espículas calcárias presentes no interior do cnidócito.
+  (E) do bloqueio da transmissão do impulso nervoso pelos nervos da pele.
+```
+
 ## P7871-Q061
 - recorte: `_banco/pendentes/uea/P7871-Q061.png`
 - motivos: texto curto solto junto da imagem (“(www.voceselembra.com)”): pode ser rótulo da figura — conferir
@@ -272,374 +540,76 @@ No livro *A ilusão do fausto*, a autora Edineia Mascarenhas Dias faz considera�
   (E) à convivência harmoniosa entre a elite urbana e as classes sociais mais pobres. **redação**
 ```
 
-## P7883-Q001
-- recorte: `_banco/pendentes/uea/P7883-Q001.png`
-- motivos: texto curto solto junto da imagem (“(www.mundovestibular.com.br)”): pode ser rótulo da figura — conferir
+## P7878-Q014
+- recorte: `_banco/pendentes/uea/P7878-Q014.png`
+- motivos: texto curto solto junto da imagem (“(https://gabrielzago.wordpress.com.)”): pode ser rótulo da figura — conferir
 
 ```
-A figura ilustra uma célula bacteriana e seus componentes estruturais.
-
 {{img:1}}
 
-(www.mundovestibular.com.br)
+(https://gabrielzago.wordpress.com.)
 
-Tendo em vista os componentes estruturais indicados, a função principal
-  (A) da membrana plasmática é a permeabilidade seletiva.
-  (B) do ribossomo é a digestão intracelular.
-  (C) do flagelo é a conjugação bacteriana.
-  (D) da parede celular é a locomoção.
-  (E) do nucleoide é a produção de energia.
+No contexto da Primeira República brasileira, a charge retrata
+  (A) a política do café com leite e o populismo.
+  (B) o coronelismo e o voto de cabresto.
+  (C) a valorização do voto universal masculino.
+  (D) a comissão de verificação de poderes.
+  (E) o curral eleitoral e a política dos governadores.
 ```
 
-## P7883-Q004
-- recorte: `_banco/pendentes/uea/P7883-Q004.png`
-- motivos: texto curto solto junto da imagem (“(http://educacao.globo.com)”): pode ser rótulo da figura — conferir
+## P7878-Q027
+- recorte: `_banco/pendentes/uea/P7878-Q027.png`
+- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto; palavra dividida no fim da linha com hífen incerto — conferir
 
 ```
-Examine o esquema que ilustra, em um ecossistema, a energia do Sol captada pelas plantas e que, a partir delas, é transformada e transferida aos demais seres vivos por meio das cadeias alimentares.
+Analise o mapa, elaborado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), que indica a distribuição georreferenciada dos domicílios durante a operação censitária de 2022, no estado Amazonas.
 
 {{img:1}}
-
-(http://educacao.globo.com)
-
-A matéria é transferida entre os organismos e o ambiente, passando por processos como alimentação, excreção e decomposição.
-
-De acordo com o comportamento da energia e da matéria ao longo das cadeias alimentares, espera-se que
-  (A) a matéria seja totalmente eliminada no final da cadeia.
-  (B) a energia solar seja reciclada da mesma forma que a matéria.
-  (C) a energia circule indefinidamente entre os seres vivos.
-  (D) a energia flua e se dissipe, enquanto a matéria seja reciclada.
-  (E) a matéria seja perdida constantemente como calor.
-```
-
-## P7883-Q009
-- recorte: `_banco/pendentes/uea/P7883-Q009.png`
-- motivos: texto curto solto junto da imagem (“(www.todamateria.com.br)”): pode ser rótulo da figura — conferir
-
-```
-A sequência de imagens mostra o movimento peristáltico, processo responsável pelo transporte do bolo alimentar ao longo do esôfago. Esse processo é fundamental para a digestão, pois garante que o alimento chegue ao estômago mesmo quando estamos deitados.
-
-{{img:1}}
-
-(www.todamateria.com.br)
-
-Com relação ao processo ilustrado, tem-se que o movimento peristáltico
-  (A) depende da ação de músculos esqueléticos e tem seu início na cavidade bucal.
-  (B) ocorre por meio de contrações voluntárias e tem seu início no estômago.
-  (C) ocorre nos intestinos para intensificar a absorção de nutrientes.
-  (D) ocorre por meio de contrações involuntárias controladas pelo sistema nervoso.
-  (E) depende da secreção constante de hormônios pancreáticos.
-```
-
-## P7883-Q019
-- recorte: `_banco/pendentes/uea/P7883-Q019.png`
-- motivos: imagem 1 tem texto dentro (fórmula, esquema ou tabela) — conferir se não deveria ser texto
-
-```
-Em uma aula de química, para estudar os fatores que influenciam a rapidez da reação, foram preparados cinco experimentos, 1, 2, 3, 4, 5, contendo uma mistura de carbonato de cálcio sólido (CaCO<sub>3</sub>) e solução de ácido clorídrico (HCl), conforme ilustrado nas figuras e descrito na tabela a seguir.
-
-{{img:1}}
-
-Foi monitorado o tempo necessário para a reação completa do carbonato de cálcio, que ocorreu de acordo com a equação:
-
-CaCO<sub>3</sub> (s) + 2HCl (aq)
-
-CaCl<sub>2</sub> (aq) + CO<sub>2</sub> (g) + H<sub>2</sub>O (l)
-
-O experimento em que a massa de carbonato de cálcio reagiu completamente no menor intervalo de tempo corresponde ao número
-  (A) 3.
-  (B) 2.
-  (C) 4.
-  (D) 1.
-  (E) 5.
-```
-
-## P7883-Q024
-- recorte: `_banco/pendentes/uea/P7883-Q024.png`
-- motivos: figura na pág. 9 depois da alternativa E foi descartada (não faz parte da questão) — conferir
-
-```
-Analise a fórmula estrutural da molécula de um princípio ativo empregado em medicamentos analgésicos e anti-inflamatórios.
-
-{{img:1}}
-
-Nessa molécula estão presentes os grupos funcionais oxigenados característicos das funções orgânicas
-  (A) cetona e álcool.
-  (B) éter e ácido carboxílico.
-  (C) cetona e ácido carboxílico.
-  (D) éter e álcool.
-  (E) éster e ácido carboxílico. Considere a tirinha de Eduardo Arruda, publicada no perfil @eduardobarruda do Instagram em 25.01.2025, para responder às questões **25** e **26**.
-```
-
-## P7883-Q036
-- recorte: `_banco/pendentes/uea/P7883-Q036.png`
-- motivos: figura na pág. 12 depois da alternativa E foi descartada (não faz parte da questão) — conferir; figura na pág. 13 depois da alternativa E foi descartada (não faz parte da questão) — conferir; há texto depois das alternativas (“(Gilmar Fraga. https://gauchazh.clicrbs.com.br) **”): conferir se é desta questão
-
-```
-“Começou a suspeitar de outro jovem funcionário cujo <u>traba-</u> <u>lho era levar o dinheiro ao banco.”</u> (3<u><sup>o</sup></u> parágrafo)
 
 {{fonte:1}}
 
-{{fonte:2}}
-
-{{fonte:3}}
-
-Suponha que o trecho sublinhado seja substituído por “era destinada a tarefa de levar o dinheiro ao banco”. Para manter a correção gramatical, na nova frase a palavra “cujo” deve ser substituída por:
-  (A) de quem.
-  (B) à qual.
-  (C) o qual.
-  (D) do qual.
-  (E) a quem. **redação**
+No estado do Amazonas, a ocupação dos domicílios está concentrada
+  (A) na Zona Franca de Manaus, instalada na área metropolitana, na região de Lábrea.
+  (B) no entorno dos corredores logísticos, junto à rede rodo-ferroviária, na região do Madeira-Mamoré.
+  (C) em áreas da floresta de terra firme, voltadas à exploração de madeira, na região de Tefé.
+  (D) próxima ao curso dos rios, com destaque para o trecho do rio Amazonas, na região de Parintins.
+  (E) na zona de expansão da fronteira agrícola, ao sul do estado, na região de São Gabriel da Cachoeira.
 ```
 
-## P7884-Q017
-- recorte: `_banco/pendentes/uea/P7884-Q017.png`
-- motivos: texto curto solto junto da imagem (“(https://memorialdademocracia.com.br)”): pode ser rótulo da figura — conferir
+## P7878-Q038
+- recorte: `_banco/pendentes/uea/P7878-Q038.png`
+- motivos: texto curto solto junto da imagem (“(https://nutrinews.com)”): pode ser rótulo da figura — conferir
 
 ```
-A fotografia mostra o presidente Getúlio Vargas anunciando a Consolidação das Leis Trabalhistas (CLT), em 1<u><sup>o</sup></u> de maio de 1943, no Rio de Janeiro.
+A figura ilustra um enterócito, célula intestinal com diferenciações da membrana plasmática.
 
 {{img:1}}
 
-(https://memorialdademocracia.com.br)
+(https://nutrinews.com)
 
-A CLT estabeleceu
-  (A) a duração da jornada de trabalho de oito horas diárias.
-  (B) a extensão de direitos básicos aos trabalhadores rurais.
-  (C) a adoção do seguro desemprego para trabalhadores temporários.
-  (D) a regulamentação do trabalho intermitente.
-  (E) a ampliação de direitos aos trabalhadores domésticos.
+As diferenciações da membrana plasmática apresentadas na figura permitem
+  (A) eliminação de substâncias por exocitose.
+  (B) retenção de partículas no meio externo às células.
+  (C) maior superfície de absorção de substâncias.
+  (D) maior coesão entre as células.
+  (E) maior resistência física das células.
 ```
 
-## P7884-Q022
-- recorte: `_banco/pendentes/uea/P7884-Q022.png`
-- motivos: texto curto solto junto da imagem (“(https://aca.org.br)”): pode ser rótulo da figura — conferir
+## P7878-Q042
+- recorte: `_banco/pendentes/uea/P7878-Q042.png`
+- motivos: texto curto solto junto da imagem (“(https://brasilflorestal.org)”): pode ser rótulo da figura — conferir
 
 ```
-Analise a fotografia do prédio da Alfândega, localizado no centro da cidade de Manaus no estado do Amazonas. Ele foi inaugurado em 1907 e hoje faz parte do Conjunto Arquitetônico do Porto de Manaus, tombado como patrimônio histórico nacional em 1987.
-
 {{img:1}}
 
-(https://aca.org.br)
+(https://brasilflorestal.org)
 
-O prédio da Alfândega de Manaus é um exemplo de patrimônio
-  (A) arqueológico.
-  (B) material.
-  (C) imaterial.
-  (D) natural.
-  (E) mundial.
-```
+A imagem mostra uma área cujo papel é crucial na preservação da biodiversidade e na manutenção dos ecossistemas saudáveis. Seu papel é conectar áreas naturais fragmentadas, proporcionar caminhos para o fluxo genético das espécies, facilitar a migração de animais e permitir a dispersão de sementes.
 
-## P7884-Q029
-- recorte: `_banco/pendentes/uea/P7884-Q029.png`
-- motivos: texto curto solto junto da imagem (“Amazonas, por hectare”): pode ser rótulo da figura — conferir
-
-```
-{{img:2}}
-
-Analise os mapas referentes ao período entre setembro de 2022 e setembro de 2023.
-
-Perda de água na superfície dos municípios do estado do
-
-Amazonas, por hectare
-
-{{img:1}}
-
-Áreas dos municípios do estado do Amazonas em
-
-situação de emergência pela perda de água na superfície
-
-{{fonte:1}}
-
-No estado do Amazonas, a perda de água na superfície tem como consequência o impacto
-  (A) econômico, pois leva à substituição do manejo na pecuária de corte extensiva por intensiva.
-  (B) logístico, pois dificulta o escoamento das mercadorias pela contração na circulação hidroviária.
-  (C) ambiental, pois aumenta o processo de evapotranspiração da floresta pelo excesso de calor.
-  (D) social, pois aumenta a oferta e o consumo de alimentos produzidos pela agricultura familiar.
-  (E) político, pois provoca o aumento da migração da capital Manaus para o interior do estado.
-```
-
-## P7884-Q036
-- recorte: `_banco/pendentes/uea/P7884-Q036.png`
-- motivos: figura na pág. 14 depois da alternativa E foi descartada (não faz parte da questão) — conferir; há texto depois das alternativas (“Cinco componentes celulares internos, 1, 2, 3, 4 e”): conferir se é desta questão
-
-```
-A crise de 2008 revelou as fragilidades do sistema financeiro global. Nesse contexto, uma instituição financeira foi fundada oficialmente em 2014 na reestruturação da ordem econômica global, defendendo maior representatividade dos países para promover alternativas ao financiamento global. Essa instituição tem o propósito de impulsionar o crescimento econômico e o desenvolvimento sustentável entre os países do Sul Global.
-
-{{fonte:1}}
-
-{{fonte:2}}
-
-O excerto caracteriza
-  (A) o Banco Interamericano de Desenvolvimento (BID).
-  (B) o Novo Banco de Desenvolvimento (NBD).
-  (C) o Fundo Amazônia.
-  (D) o Banco do G20.
-  (E) o Banco de Desenvolvimento da China (BDC). Analise a fotografia de uma célula acinosa pancreática, obtida por microscopia eletrônica, para responder às questões **37** e **38**.
-```
-
-## P7884-Q041
-- recorte: `_banco/pendentes/uea/P7884-Q041.png`
-- motivos: texto curto solto junto da imagem (“(https://flores.culturamix.com)”): pode ser rótulo da figura — conferir
-
-```
-A figura mostra uma planta que, a partir da assimilação da energia luminosa do Sol, realiza o processo de fotossíntese. Esse processo depende da absorção de gás carbônico e de água, para que ocorra a liberação de gás oxigênio e a produção de compostos orgânicos que formam os tecidos e órgãos da planta.
-
-{{img:1}}
-
-(https://flores.culturamix.com)
-
-Tendo por base os reagentes e os produtos da fotossíntese, afirma-se que
-  (A) o gás carbônico corresponde ao reagente que gera o produto gás oxigênio.
-  (B) o gás carbônico corresponde ao reagente que é a fonte de carbono para formar a glicose.
-  (C) a glicose corresponde a um reagente inorgânico importante da fotossíntese.
-  (D) a água corresponde ao produto orgânico que é usado no crescimento da planta.
-  (E) o gás oxigênio corresponde ao produto orgânico abundante em energia química.
-```
-
-## P7884-Q046
-- recorte: `_banco/pendentes/uea/P7884-Q046.png`
-- motivos: texto curto solto junto da imagem (“(www.yourgenome.org)”): pode ser rótulo da figura — conferir
-
-```
-Examine os três tipos de RNA (ácido ribonucleico): o RNAm, RNAr e o RNAt.
-
-{{img:1}}
-
-(www.yourgenome.org)
-
-Os três diferentes tipos de RNA atuam de forma coordenada durante o processo metabólico de tradução, no qual
-  (A) o RNAr codifica diretamente a sequência de aminoácidos que compõem a proteína.
-  (B) o RNAt leva um aminoácido até o ribossomo, de acordo com a sequência de códons do RNAm.
-  (C) o RNAm carrega nucleotídeos até as moléculas de DNA no núcleo celular.
-  (D) o RNAt atua como molde para a produção da proteína, carregando a sequência de códons.
-  (E) o RNAr leva a informação genética do DNA para o citoplasma.
-```
-
-## P7884-Q062
-- recorte: `_banco/pendentes/uea/P7884-Q062.png`
-- motivos: texto curto solto junto da imagem (“(www.enelgreenpower.com)”): pode ser rótulo da figura — conferir
-
-```
-Para a Física, a energia é uma grandeza que não pode ser criada ou destruída, embora possa ser transformada entre suas diversas modalidades. Essa capacidade de transição possibilitou que o ser humano construísse usinas, como a apresentada na figura.
-
-{{img:1}}
-
-(www.enelgreenpower.com)
-
-Nessa usina eólica, o objetivo é transformar a energia
-  (A) térmica em energia mecânica.
-  (B) química em energia mecânica.
-  (C) mecânica em energia térmica.
-  (D) mecânica em energia elétrica.
-  (E) química em energia elétrica.
-```
-
-## P7884-Q069
-- recorte: `_banco/pendentes/uea/P7884-Q069.png`
-- motivos: texto curto solto junto da imagem (“(https://coolscienceexperimentshq.com.)”): pode ser rótulo da figura — conferir
-
-```
-O balão de festas mostrado na foto atrai os cabelos de uma criança porque está eletrizado com carga elétrica negativa, após ter sido atritado contra um pedaço de lã.
-
-{{img:1}}
-
-(https://coolscienceexperimentshq.com.)
-
-Considerando que, inicialmente, o balão estava eletricamente neutro, a sua eletrização a partir do atrito contra o pedaço de lã ocorreu devido ao deslocamento de
-  (A) prótons e elétrons do balão para o pedaço de lã.
-  (B) elétrons do balão para o pedaço de lã.
-  (C) elétrons do pedaço de lã para o balão.
-  (D) prótons do balão para o pedaço de lã.
-  (E) prótons do pedaço de lã para o balão.
-```
-
-## P7884-Q070
-- recorte: `_banco/pendentes/uea/P7884-Q070.png`
-- motivos: texto curto solto junto da imagem (“(www.iazamoveisdemadeira.com.br)”): pode ser rótulo da figura — conferir
-
-```
-Analise a foto que mostra um sofá colocado à frente de uma estante.
-
-{{img:1}}
-
-(www.iazamoveisdemadeira.com.br)
-
-Nessa foto, não é possível enxergar a parte da estante que está encoberta pelo sofá. Isso ocorre porque, nessa situação,
-  (A) a luz se propaga em linha reta.
-  (B) a luz se propaga no sentido do sofá para a estante.
-  (C) a luz emitida pela parte encoberta da estante é desviada pela luz emitida pelo sofá.
-  (D) a parte encoberta da estante absorve a luz emitida pelo sofá.
-  (E) a parte encoberta da estante não emite luz.
-```
-
-## P7884-Q084
-- recorte: `_banco/pendentes/uea/P7884-Q084.png`
-- motivos: texto curto solto junto da imagem (“(https://sbradioterapia.com.br)”): pode ser rótulo da figura — conferir
-
-```
-A cientista Marie Curie foi pioneira nos estudos a respeito da radioatividade e recebeu dois prêmios Nobel por suas contribuições para a ciência.
-
-{{img:1}}
-
-(https://sbradioterapia.com.br)
-
-Um dos elementos químicos descobertos por ela foi nomeado em homenagem ao seu país natal. Trata-se do elemento
-  (A) germânio.
-  (B) frâncio.
-  (C) polônio.
-  (D) amerício.
-  (E) índio.
-```
-
-## P7892-Q005
-- recorte: `_banco/pendentes/uea/P7892-Q005.png`
-- motivos: figura na pág. 4 depois da alternativa E foi descartada (não faz parte da questão) — conferir; há texto depois das alternativas (““Arte abstrata” designa pinturas ou esculturas que”): conferir se é desta questão
-
-```
-urmurou:
-
-— Aqui serve.
-
-Dispôs os manos nas esperas, botou fogo no bosque e ficou também amoitado esperando que saísse algum viado mateiro pra ele caçar. Porém não tinha nenhum viado lá e quando queimada acabou, jacaré saiu? pois nem viado ma-teiro nem viado catingueiro, saíram só dois ratos chamusca-dos. Então o herói caçou os ratos chamuscados, comeu-os e sem chamar os manos voltou pra pensão.
-
-Lá chegado ajuntou os vizinhos, criados a patroa cunhãs datilógrafas estudantes empregados-públicos, muitos empregados-públicos! todos esses vizinhos e contou pra eles que tinha ido caçar na feira do Arouche e matara dois...
-
-5 — ...mateiros, não eram viados mateiros não, dois viados catingueiros que comi com os manos. Até vinha trazendo um naco pra vocês mas porém escorreguei na esquina, caí der-rubei o embrulho e cachorro comeu tudo.
-
-Toda a gente se sarapantou com o sucedido e desconfiaram do herói. Quando Maanape e Jiguê voltaram, os vizinhos foram perguntar pra eles si era verdade que Macunaíma ca-çara dois catingueiros na feira do Arouche. Os manos ficaram muito enquizilados<sup>1</sup> porque não sabiam mentir e exclamaram irritadíssimos:
-
-— Mas que catingueiros esses! O herói nunca matou
-
-viado! Não tinha nenhum viado na caçada não! Gato miador, pouco caçador, gente! Em vez foram dois ratos chamusca-dos que Macunaíma pegou e comeu.
-
-{{fonte:1}}
-
-{{fonte:2}}
-
-No romance *Macunaíma*, a “mata virgem” onde o protagonista nasceu contrasta com a urbanidade representada, sobretudo,
-  (A) pela cidade de Manaus.
-  (B) pela Europa.
-  (C) pelo espaço mítico.
-  (D) pela cidade de São Paulo.
-  (E) pelos rios que cortam o país. Para responder às questões de **06** a **08**, leia um trecho do (C) livro *Isto é arte?, de* Will Gompertz*.*
-```
-
-## P7892-Q018
-- recorte: `_banco/pendentes/uea/P7892-Q018.png`
-- motivos: texto curto solto junto da imagem (“(https://artvee.com)”): pode ser rótulo da figura — conferir
-
-```
-Analise a obra *A Tomada da Bastilha*, de Charles Thévenin, produzida em 1793.
-
-{{img:1}}
-
-(https://artvee.com)
-
-O evento representado na obra ocorreu em 14 de julho de 1789 e tornou-se o principal símbolo da Revolução Francesa, sobretudo porque
-  (A) marcou o início da monarquia parlamentar com a aprovação da Constituição.
-  (B) inaugurou a fase mais violenta da revolução sob o domínio dos jacobinos.
-  (C) promoveu a proclamação da primeira república do país.
-  (D) constituiu um movimento popular contra a opressão do monarca.
-  (E) consolidou a vitória dos franceses contra os austríacos e prussianos.
+A imagem e o texto referem-se
+  (A) aos fatores abióticos.
+  (B) aos corredores ecológicos.
+  (C) aos ecótonos naturais.
+  (D) aos nichos ecológicos.
+  (E) à monocultura florestal.
 ```

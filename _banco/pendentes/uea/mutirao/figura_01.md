@@ -11,6 +11,126 @@ Formato da resposta (um objeto JSON; junte ao `ferramentas_nuvem/fabrica/correco
 ```
 Regras: cópia fiel do recorte, nada inventado. Na dúvida, `_fora` com o motivo. Nunca mude o gabarito.
 
+## P7852-Q022
+- recorte: `_banco/pendentes/uea/P7852-Q022.png`
+- motivos: texto curto solto junto da imagem (“(“Israel Palestina”. www.zupi.com.br)”): pode ser rótulo da figura — conferir
+
+```
+Observe o cartaz.
+
+{{img:1}}
+
+(“Israel Palestina”. www.zupi.com.br)
+
+Yossi Lemel é um artista que mora em Jerusalém, Estado de Israel. O cartaz representa
+  (A) o esquecimento das agressões do passado em nome de um entendimento definitivo entre árabes e judeus.
+  (B) os estigmas historicamente profundos das violências nas relações entre palestinos e judeus.
+  (C) a assinatura de paz definitiva entre judeus e palestinos depois de anos de negociações e concessões mútuas.
+  (D) a irrelevância das lutas e dos conflitos na Palestina para o cenário histórico internacional.
+  (E) a possibilidade atual de um acordo histórico na Palestina após um longo período sem confrontos militares na região.
+```
+
+## P7852-Q028
+- recorte: `_banco/pendentes/uea/P7852-Q028.png`
+- motivos: texto curto solto junto da imagem (“Zonas climáticas”): pode ser rótulo da figura — conferir
+
+```
+Zonas climáticas
+
+{{img:1}}
+
+{{fonte:1}}
+
+Considerando o mapa, é correto afirmar que os gráficos pluviométricos característicos das cidades de Macapá e Belo Horizonte são, respectivamente:
+  (A) {{img:2}}
+  (B) {{img:3}}
+  (C) {{img:4}}
+  (D) {{img:5}}
+  (E) {{img:6}}
+```
+
+## P7852-Q034
+- recorte: `_banco/pendentes/uea/P7852-Q034.png`
+- motivos: texto curto solto junto da imagem (“(https://cardapiopedagogico.blogspot.com”): pode ser rótulo da figura — conferir
+
+```
+Examine a charge que faz referência à construção da usina hidrelétrica de Belo Monte, no estado do Pará.
+
+{{img:1}}
+
+(https://cardapiopedagogico.blogspot.com.br)
+
+A charge aborda uma questão de ordem
+  (A) econômica, que exige novas ferramentas e maiores investimentos para o equilíbrio da relação sociedade- -natureza.
+  (B) política, revelando as qualidades na comunicação e no acolhimento da população diante de grandes obras infraestruturais.
+  (C) territorial, indicando prejuízos na fauna e na flora brasileira pela modernização de técnicas construtivas.
+  (D) estratégica, que inviabiliza as práticas despojadas e as soluções tradicionais para a construção do espaço.
+  (E) social, que compromete as bases culturais e os meios de sobrevivência de comunidades tradicionais.
+```
+
+## P7853-Q001
+- recorte: `_banco/pendentes/uea/P7853-Q001.png`
+- motivos: texto curto solto junto da imagem (“(http://brasil.elpais.com)”): pode ser rótulo da figura — conferir
+
+```
+A imagem mostra a cópula entre um macho e uma fêmea de sapos de espécies diferentes.
+
+{{img:1}}
+
+(http://brasil.elpais.com)
+
+O animal maior é uma fêmea de *Bufo bufo* e o menor é um macho de *Bufotes balearicus*, espécies evolutivamente separadas há 30 milhões de anos. Por conta das recentes mudanças climáticas, a distribuição geográfica dessas espécies voltou a se sobrepor.
+
+A reprodução entre essas espécies resultou em girinos híbridos que não completaram o processo de metamorfose em decorrência de malformações.
+
+Tais informações indicam que as duas espécies de sapos
+  (A) apresentam processo incompleto de especiação.
+  (B) pertencem à mesma subespécie.
+  (C) apresentam isolamento reprodutivo pós-zigótico.
+  (D) apresentam isolamento reprodutivo pré-zigótico.
+  (E) pertencem ao mesmo gênero.
+```
+
+## P7853-Q003
+- recorte: `_banco/pendentes/uea/P7853-Q003.png`
+- motivos: texto curto solto junto da imagem (“(http://marconi2csa.blogspot.com.br)”): pode ser rótulo da figura — conferir
+
+```
+Considere a ilustração de uma anáfase II da meiose, etapa característica da espermatogênese animal.
+
+{{img:1}}
+
+(http://marconi2csa.blogspot.com.br)
+
+O número de cromossomos ilustrados na célula permite afirmar corretamente que, após o término da meiose, as células formadas serão
+  (A) 2 espermatócitos I diploides com 8 cromossomos.
+  (B) 4 espermátides haploides com 4 cromossomos.
+  (C) 4 espermatócitos II haploides com 2 cromossomos.
+  (D) 2 espermátides haploides com 8 cromossomos.
+  (E) 4 espermatócitos diploides com 4 cromossomos.
+```
+
+## P7853-Q010
+- recorte: `_banco/pendentes/uea/P7853-Q010.png`
+- motivos: texto curto solto junto da imagem (“(https://confins.revues.org)”): pode ser rótulo da figura — conferir
+
+```
+Analise a ilustração de um modelo de sistema agroflorestal.
+
+{{img:1}}
+
+(https://confins.revues.org)
+
+O sistema agroflorestal caracteriza-se pelo consorciamento de culturas arbóreas, arbustivas e herbáceas visando à produção agrícola.
+
+Em tal consorciamento é fundamental a utilização de culturas com diferentes portes e ciclos produtivos, de modo semelhante ao que ocorre em um processo de
+  (A) eutrofização.
+  (B) sucessão ecológica.
+  (C) magnificação trófica.
+  (D) interação mutualística.
+  (E) competição interespecífica.
+```
+
 ## P7857-Q013
 - recorte: `_banco/pendentes/uea/P7857-Q013.png`
 - motivos: texto curto solto junto da imagem (“(http://ideflorbio.pa.gov.br)”): pode ser rótulo da figura — conferir; alternativas dentro do enunciado
@@ -261,6 +381,37 @@ A molécula de dilapiol apresenta em sua estrutura o grupo funcional
   (E) éter.
 ```
 
+## P7858-Q001
+- recorte: `_banco/pendentes/uea/P7858-Q001.png`
+- motivos: imagem 1 pode estar cortada (o desenho continua fora do recorte) — conferir
+
+```
+Analise os nomes populares e científicos de alguns répteis brasileiros.
+
+{{img:1}}
+
+Jararaca  
+*Bothrops fonsecai*  
+Jararaca  
+*Bothrops insularis*  
+Jabuti  
+*Chelonoidis carbonaria*  
+Jabuti  
+*Chelonoidis denticulata* Jacaré  
+*Caiman latirostris*  
+Jacaré  
+*Caiman yacare*  
+Jacaré  
+*Paleosuchus palpebrosus*
+
+Com base nas regras taxonômicas de nomenclatura dos seres vivos, os animais citados na tabela pertencem a
+  (A) quatro gêneros e oito espécies.
+  (B) três famílias e quatro espécies.
+  (C) quatro famílias e oito espécies.
+  (D) três gêneros e quatro espécies.
+  (E) três gêneros e oito espécies.
+```
+
 ## P7862-Q014
 - recorte: `_banco/pendentes/uea/P7862-Q014.png`
 - motivos: texto curto solto junto da imagem (“(www.historiadelarte.us)”): pode ser rótulo da figura — conferir
@@ -415,6 +566,96 @@ Considere que se pretenda produzir uma imagem de um objeto real, com as mesmas c
   (E) divergente, tal que |f| < |d| < |2f|.
 ```
 
+## P7863-Q009
+- recorte: `_banco/pendentes/uea/P7863-Q009.png`
+- motivos: texto curto solto junto da imagem (“(www.pexels.com)”): pode ser rótulo da figura — conferir
+
+```
+A fotografia mostra uma estrela­do­mar.
+
+{{img:1}}
+
+(www.pexels.com)
+
+Este animal, pertencente ao filo dos equinodermos, caracte­ riza­se por apresentar
+  (A) tentáculos, simetria bilateral e exoesqueleto córneo.
+  (B) ausência de estruturas locomotoras, simetria bilateral e endoesqueleto ósseo.
+  (C) nadadeiras, simetria radial e ausência de esqueleto.
+  (D) pés ambulacrários, simetria radial e endoesqueleto calcário.
+  (E) pé ventral rastejante, assimetria e exoesqueleto quitinoso.
+```
+
+## P7863-Q016
+- recorte: `_banco/pendentes/uea/P7863-Q016.png`
+- motivos: imagem 1 pode estar cortada (o desenho continua fora do recorte) — conferir; texto curto solto junto da imagem (“Carboidratos  
+12 g”): pode ser rótulo da figura — conferir
+
+```
+Bebidas isotônicas são soluções não gaseificadas, com baixa quantidade de carboidratos e de concentração osmó­ tica semelhante aos fluidos do corpo humano. Considere um isotônico cujo rótulo apresenta as seguintes informações:
+
+{{img:1}}
+
+Carboidratos  
+12 g
+
+Açúcares  
+12 g
+
+Sódio  
+92 mg
+
+Potássio  
+24 mg
+
+Cloreto  
+84 mg
+
+Considerando uma porção de isotônico, assinale a alternativa que apresenta as espécies químicas sódio, potássio e cloreto em ordem crescente de concentração expressa em mol/L.
+  (A) potássio > sódio > cloreto
+  (B) sódio < cloreto < potássio
+  (C) potássio < cloreto > sódio
+  (D) cloreto < sódio < potássio
+  (E) potássio < cloreto < sódio
+```
+
+## P7863-Q019
+- recorte: `_banco/pendentes/uea/P7863-Q019.png`
+- motivos: texto curto solto junto da imagem (“fluoxetina”): pode ser rótulo da figura — conferir
+
+```
+Analise a fórmula estrutural da fluoxetina, composto cuja fun­ ção é aumentar os níveis de serotonina no cérebro, ajudando a controlar os sintomas da depressão.
+
+{{img:1}}
+
+fluoxetina
+
+Observa­se nesse composto as classes funcionais
+  (A) amida, aldeído e cetona.
+  (B) amina, éter e haleto.
+  (C) amina, éster e haleto.
+  (D) amida, éster e cetona.
+  (E) amina, aldeído e éter.
+```
+
+## P7863-Q020
+- recorte: `_banco/pendentes/uea/P7863-Q020.png`
+- motivos: texto curto solto junto da imagem (“vitamina B5”): pode ser rótulo da figura — conferir
+
+```
+A vitamina B5, também conhecida como ácido pantotênico, é um nutriente essencial para o metabolismo energético. Obtida através da alimentação, essa vitamina é solúvel em água, o que significa que nosso corpo não é capaz de estocá­la. Por esse motivo, é importante manter uma dieta equilibrada que contenha alimentos ricos em vitamina B5, pois esse nutriente deve ser consumido quase diariamente.
+
+{{img:1}}
+
+vitamina B5
+
+A análise da fórmula estrutural permite concluir que a vita­ mina B5
+  (A) é lipossolúvel e se dissolve em água.
+  (B) apresenta uma cadeia normal, homogênea e saturada.
+  (C) apresenta em sua cadeia cinco carbonos primários e três carbonos secundários.
+  (D) possui carbono quiral, apresentando isomeria óptica.
+  (E) possui fórmula molecular C<sub>9</sub>H<sub>14</sub>NO<sub>5</sub>.
+```
+
 ## P7866-Q001
 - recorte: `_banco/pendentes/uea/P7866-Q001.png`
 - motivos: texto curto solto junto da imagem (“(www.folha.uol.com.br)”): pode ser rótulo da figura — conferir
@@ -432,215 +673,4 @@ Segundo a tirinha, os três personagens
   (C) simbolizam estereótipos de seres humanos pouco originais, que, em diferentes épocas, apenas seguem os hábitos da maioria.
   (D) representam, cada um em seu tempo, características que os distinguem da maioria das pessoas.
   (E) formam uma sequência evolutiva, na qual os mais recentes são consequência dos mais antigos.
-```
-
-## P7866-Q013
-- recorte: `_banco/pendentes/uea/P7866-Q013.png`
-- motivos: texto curto solto junto da imagem (“(https://unperiodico.unal.edu.co)”): pode ser rótulo da figura — conferir
-
-```
-Analise as pinturas rupestres da Serrania de la Lindosa, na Amazônia colombiana, datadas de 12 600 a 11 800 a.C.
-
-{{img:1}}
-
-(https://unperiodico.unal.edu.co)
-
-Os arqueólogos estimaram a idade dessas pinturas a partir da presença, nas representações, de animais da Idade do Gelo, como o mastodonte, a palaeolama e a preguiça gigante. Acrescentando as representações de rituais xamânicos, dança, caça, hábitos alimentares, a análise do conjunto das pinturas rupestres demonstra
-  (A) a dificuldade de fixação dos agrupamentos humanos complexos no grande vazio geográfico, devido à carência de meios de sobrevivência.
-  (B) a dependência social da economia de coleta natural, em prejuízo do desenvolvimento de formas culturais diversas.
-  (C) a possibilidade de apreensão de aspectos de organizações sociais no espaço amazônico, graças à precisão das composições figurativas.
-  (D) a redução contínua do número de habitantes desses amplos territórios, segundo os relatos dos primeiros colonizadores europeus da Amazônia.
-  (E) a excelência dos desenhos coloridos das mais antigas sociedades do perímetro amazônico, em oposição à ausência de arte nas tribos amazônicas coloniais.
-```
-
-## P7866-Q037
-- recorte: `_banco/pendentes/uea/P7866-Q037.png`
-- motivos: texto curto solto junto da imagem (“(https://blog.biologiatotal.com.br)”): pode ser rótulo da figura — conferir
-
-```
-A figura ilustra dois tipos de células, uma eucariótica e outra procariótica.
-
-{{img:1}}
-
-(https://blog.biologiatotal.com.br)
-
-Com relação às atividades comuns que ocorrem nesses dois tipos de células, afirma-se que, em ambas,
-  (A) a produção de ATP ocorre nas organelas.
-  (B) a duplicação do DNA ocorre no nucléolo.
-  (C) a secreção ocorre por meio de vesículas.
-  (D) a digestão ocorre por meio de vacúolos.
-  (E) a síntese de proteínas ocorre no citoplasma.
-```
-
-## P7866-Q041
-- recorte: `_banco/pendentes/uea/P7866-Q041.png`
-- motivos: texto curto solto junto da imagem (“(https://www.todamateria.com.br)”): pode ser rótulo da figura — conferir
-
-```
-A figura ilustra os componentes do sangue humano.
-
-{{img:1}}
-
-(https://www.todamateria.com.br)
-
-O sangue desempenha diversas funções no organismo humano, tais como o transporte de diversas substâncias, a defesa do organismo, a reparação de tecidos lesionados e a condução de calor.
-
-Com relação aos componentes do sangue e suas respectivas funções, afirma-se que
-  (A) os glóbulos vermelhos realizam o processo de coagulação.
-  (B) os glóbulos vermelhos transportam os nutrientes minerais, como o cálcio e o ferro.
-  (C) o plasma é o principal veículo de transporte de gás oxigênio.
-  (D) os glóbulos brancos atuam no reconhecimento de corpos estranhos invasores.
-  (E) as plaquetas produzem as proteínas de defesa, os anticorpos.
-```
-
-## P7871-Q001
-- recorte: `_banco/pendentes/uea/P7871-Q001.png`
-- motivos: texto curto solto junto da imagem (“(https://i.pinimg.com)”): pode ser rótulo da figura — conferir
-
-```
-Leia a tirinha.
-
-{{img:1}}
-
-(https://i.pinimg.com)
-
-Contribui para o efeito de humor da tirinha
-  (A) a dupla negação na frase da mulher, no segundo quadrinho.
-  (B) o uso irônico da palavra “sim” para indicar forte discordância, no segundo quadrinho.
-  (C) o sentido atribuído pela criança ao verbo “arrumar”, no segundo quadrinho.
-  (D) a ironia contida no pedido de desculpas da criança, no terceiro quadrinho.
-  (E) o emprego do verbo “arrumar” no imperativo afirmativo, no primeiro quadrinho.
-```
-
-## P7871-Q019
-- recorte: `_banco/pendentes/uea/P7871-Q019.png`
-- motivos: texto curto solto junto da imagem (“(https://correiodaamazonia.com)”): pode ser rótulo da figura — conferir
-
-```
-Observe a fotografia do Teatro Amazonas, inaugurado em 1896 na cidade de Manaus.
-
-{{img:1}}
-
-(https://correiodaamazonia.com)
-
-A construção do Teatro Amazonas está relacionada
-  (A) ao crescimento da economia algodoeira e à heterogeneidade do estilo arquitetônico neobarroco.
-  (B) ao auge da exploração da borracha e à execução de obras urbanas grandiosas durante a *Belle Époque* brasileira.
-  (C) à expansão das fazendas de cacau na região e à difusão do ideário pré-modernista na Amazônia.
-  (D) ao desenvolvimento urbano e à retomada de elementos da arquitetura greco-romana sem adaptações locais.
-  (E) ao projeto da Primeira República de integrar o país e ao resgate da arquitetura colonial.
-```
-
-## P7871-Q021
-- recorte: `_banco/pendentes/uea/P7871-Q021.png`
-- motivos: texto curto solto junto da imagem (“(https://thevintageposter.com)”): pode ser rótulo da figura — conferir
-
-```
-Observe o cartaz, ilustrado por Roman Cieslewicz em 1968.
-
-{{img:1}}
-
-(https://thevintageposter.com)
-
-O cartaz faz referência
-  (A) à guerra comercial entre grandes editoras de revistas em quadrinho e de audiovisuais durante a Guerra do Vietnã.
-  (B) ao combate ideológico entre o liberalismo e a social-democracia durante a Segunda Guerra Mundial.
-  (C) ao poder igualável das duas superpotências do período histórico chamado de Guerra Fria.
-  (D) à desconstrução do discurso estadunidense de proteção à liberdade por críticos ao envolvimento do país na Guerra da Coreia.
-  (E) à crítica marxista à ideologia capitalista difundida pela indústria de cultura de massa.
-```
-
-## P7871-Q033
-- recorte: `_banco/pendentes/uea/P7871-Q033.png`
-- motivos: texto curto solto junto da imagem (“(https://enciclopedia.itaucultural.org.b”): pode ser rótulo da figura — conferir
-
-```
-Examine a tela *O Casamento,* de Tarsila do Amaral, de 1940.
-
-{{img:1}}
-
-(https://enciclopedia.itaucultural.org.br)
-
-Considerando a formação étnico-cultural da população brasileira, a tela retrata um processo de
-  (A) miscigenação, que promoveu a unidade cultural entre indígenas, negros e brancos e permitiu a implementação do ciclo colonial da borracha na região Amazônica.
-  (B) mestiçagem, que viabilizou a formação de cafuzos e de mamelucos e consolidou hábitos e costumes de um modo de vida.
-  (C) mestiçagem, que estabeleceu a negação dos valores tribais dos povos originários pelos brancos e propiciou, até os dias de hoje, a convivência tolerante entre as pessoas.
-  (D) mestiçagem, que propiciou o respeito cultural de diversos grupos sociais e assegurou, até os dias de hoje, a harmonia e a democracia racial no país.
-  (E) miscigenação, que deu origem a inúmeros povos com características físicas próprias e marcou o fim da ancestralidade cultural.
-```
-
-## P7871-Q037
-- recorte: `_banco/pendentes/uea/P7871-Q037.png`
-- motivos: texto curto solto junto da imagem (“(www.todamateria.com.br)”): pode ser rótulo da figura — conferir
-
-```
-A figura ilustra o mecanismo de funcionamento da bomba de sódio (Na<sup>+</sup>) e potássio (K<sup>+</sup>) localizada na membrana celular.
-
-{{img:1}}
-
-(www.todamateria.com.br)
-
-As moléculas de ATP (adenosina trifosfato), que atuam na bomba de sódio e potássio, são responsáveis, nesse mecanismo, pela
-  (A) assimilação de energia contida nos íons Na<sup>+</sup>.
-  (B) assimilação de energia contida nas proteínas da membrana.
-  (C) liberação de energia contida na ligação entre fosfatos.
-  (D) liberação de energia contida nas moléculas de fosfolipídeos.
-  (E) liberação de energia contida nos íons K<sup>+</sup>.
-```
-
-## P7871-Q040
-- recorte: `_banco/pendentes/uea/P7871-Q040.png`
-- motivos: texto curto solto junto da imagem (“(www.sobiologia.com.br)”): pode ser rótulo da figura — conferir
-
-```
-A figura representa uma pirâmide ecológica de energia.
-
-{{img:1}}
-
-(www.sobiologia.com.br)
-
-As pirâmides de energia, diferentemente das pirâmides de número e de biomassa, não podem ser representadas de forma invertida, uma vez que a energia
-  (A) comporta-se de maneira cíclica nos ecossistemas.
-  (B) é produzida pelos microrganismos ao longo da cadeia alimentar.
-  (C) é constantemente reciclada em cada nível trófico.
-  (D) é acumulada nos tecidos dos predadores do topo da cadeia.
-  (E) obedece a um fluxo unidirecional, com perdas a cada nível trófico.
-```
-
-## P7871-Q043
-- recorte: `_banco/pendentes/uea/P7871-Q043.png`
-- motivos: texto curto solto junto da imagem (“(www.agravidez.com)”): pode ser rótulo da figura — conferir
-
-```
-A figura mostra um embrião animal no estágio de mórula.
-
-{{img:1}}
-
-(www.agravidez.com)
-
-Cada subunidade da mórula é uma célula denominada blastômero, caracterizada
-  (A) pela presença da blastocele.
-  (B) pela presença do celoma.
-  (C) por ser indiferenciada e totipotente.
-  (D) por ser diferenciada e pluripotente.
-  (E) pela presença do alantoide.
-```
-
-## P7871-Q045
-- recorte: `_banco/pendentes/uea/P7871-Q045.png`
-- motivos: texto curto solto junto da imagem (“(https://canal.cecierj.edu.br)”): pode ser rótulo da figura — conferir
-
-```
-A figura ilustra um cnidócito, célula característica dos integrantes do Filo Cnidaria.
-
-{{img:1}}
-
-(https://canal.cecierj.edu.br)
-
-As queimaduras causadas pelas águas-vivas em humanos estão diretamente relacionadas ao mecanismo de funcionamento do cnidócito, em função
-  (A) da penetração na pele de um filamento proteico repleto de toxinas e enzimas.
-  (B) da inibição do funcionamento das glândulas sudoríparas e sebáceas da pele.
-  (C) da liberação, sobre a pele, do ácido clorídrico produzido na cavidade gástrica do cnidócito.
-  (D) da liberação, sobre a pele, de espículas calcárias presentes no interior do cnidócito.
-  (E) do bloqueio da transmissão do impulso nervoso pelos nervos da pele.
 ```
