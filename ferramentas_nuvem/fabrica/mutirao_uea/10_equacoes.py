@@ -37,3 +37,10 @@ for t in d:
         novo=("Cu<sup>2+</sup> (aq) + 2e**<sup>–</sup>** → Cu (s)  \nE<sup>0</sup> = + 0,34 V\n\nAg<sup>+</sup> (aq) + 1e**<sup>–</sup>** → Ag (s)  \nE<sup>0</sup> = + 0,80 V")
         t['enunciado']=t['enunciado'][:a]+novo+t['enunciado'][b:]; print('P7884-Q076 refeita')
 json.dump(d,open(F,'w'),ensure_ascii=False,indent=1)
+# P7862-Q079: seta e ΔH grudados na linha seguinte
+F=glob.glob(f'{R}/_banco/questoes/UEA/*/P7862/questoes.json')[0]; d=json.load(open(F))
+for t in d:
+    a="(ℓ)\n\nCaCℓ<sub>2</sub> (*aq*) ∆H = − 82,7 kJ/mol Nesse processo,"
+    if t['id']=='P7862-Q079' and a in t['enunciado']:
+        t['enunciado']=t['enunciado'].replace(a,"(ℓ) → CaCℓ<sub>2</sub> (*aq*)  ∆H = − 82,7 kJ/mol\n\nNesse processo,"); print('P7862-Q079 refeita')
+json.dump(d,open(F,'w'),ensure_ascii=False,indent=1)
