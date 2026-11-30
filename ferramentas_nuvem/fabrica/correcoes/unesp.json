@@ -1091,6 +1091,30 @@
   "P9788-Q029": [
    120230,
    "questão já no banco (mesmas alternativas, mesmo gabarito); o texto muda só porque o texto-base foi acrescentado/refeito; mantém id, comentário e classificação"
+  ],
+  "P9776-Q021": [
+   120031,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado; mantém id, comentário e classificação"
+  ],
+  "P9776-Q022": [
+   120032,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado; mantém id, comentário e classificação"
+  ],
+  "P9776-Q023": [
+   120033,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado; mantém id, comentário e classificação"
+  ],
+  "P9776-Q024": [
+   120034,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado; mantém id, comentário e classificação"
+  ],
+  "P9776-Q025": [
+   120035,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado; mantém id, comentário e classificação"
+  ],
+  "P9776-Q026": [
+   120036,
+   "questão já no banco: o texto muda só porque o texto-base foi acrescentado; mantém id, comentário e classificação"
   ]
  },
  "P9771-Q002": {
@@ -2106,18 +2130,29 @@
  },
  "P9776-Q027": {
   "apos_alternativas": "",
-  "fontes": [],
-  "motivo": "texto-base das questões seguintes estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence (conferido no recorte da página)",
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "motivo": "texto-base das questões seguintes estava colado depois das alternativas desta questão: retirado daqui e levado às questões a que pertence (conferido no recorte da página); texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
   "alt_sub": {
    "E": [
     "(?s) Examine os mapas.*$",
     ""
    ]
   },
-  "statement_sub": [],
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
   "remove_imagens": [
    1,
    2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
   ]
  },
  "P9776-Q028": {
@@ -2516,9 +2551,7 @@
   },
   "motivo": "alternativa E: a imagem estava cortada e sem a moldura; recortada inteira da página (as outras quatro conferidas)"
  },
- "_fora": {
-  "P9776-Q020": "as alternativas B a E são quatro pinturas que não aparecem na página do PDF (só a A, de Lichtenstein, aparece): não dá para copiar fielmente; fica fora até haver a imagem"
- },
+ "_fora": {},
  "P9744-Q020": {
   "statement_sub": [
    [
@@ -4170,5 +4203,156 @@
    ]
   ],
   "motivo": "lacunas numeradas (1 e 2) do texto marcadas com sublinhado"
+ },
+ "P9776-Q020": {
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/Q020_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/Q020_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/Q020_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/Q020_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/Q020_altE.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": "",
+  "fontes": [
+   "(Ian Chilvers e John Glaves-Smith (orgs.). *Oxford Dictionary of Modern and Contemporary Art*, 2009. Adaptado.)"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n*",
+    ""
+   ],
+   [
+    "\\{\\{fonte:3\\}\\}\\n*",
+    ""
+   ]
+  ],
+  "motivo": "as cinco alternativas (pinturas) estão todas na página 7; o extrator só pegou a A e perdeu as outras: cada uma recortada da página com a legenda, na ordem A–E; o texto da 21 a 27, que estava colado depois da E, foi levado às questões 21 a 27"
+ },
+ "P9776-Q021": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
+  ],
+  "motivo": "texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
+  "atualiza_texto": true
+ },
+ "P9776-Q022": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
+  ],
+  "motivo": "texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
+  "atualiza_texto": true
+ },
+ "P9776-Q023": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
+  ],
+  "motivo": "texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
+  "atualiza_texto": true
+ },
+ "P9776-Q024": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
+  ],
+  "motivo": "texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
+  "atualiza_texto": true
+ },
+ "P9776-Q025": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
+  ],
+  "motivo": "texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
+  "atualiza_texto": true
+ },
+ "P9776-Q026": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine os gráficos e leia o texto para responder às questões de **21** a **27**.\n\nEducated Americans live longer, as others die younger\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nA 25-year-old American with a university degree can expect to live almost a decade longer than a contemporary who dropped out of high school. Although researchers have long known that the rich live longer than the poor, this education gap is less well documented — and is especially marked in rich countries. And whereas the average American’s expected span has been flat in recent years — and, strikingly, even fell between 2015 and 2017 — that of the one-third with a bachelor’s degree has continued to lengthen.\n\nThis disparity in life expectancy is growing, according to new research published in the Proceedings of the National Academy of Sciences. Using data from nearly 50m death certificates filed between 1990 and 2018, Anne Case and Angus Deaton of Princeton University analysed differences in life expectancy by sex, race, ethnicity and education. They found that the lifespans of those with and without a bachelor’s degree started to diverge in the 1990s and 2000s. This gap grew even wider in the 2010s as the life expectancy of degree-holders continued to rise while that of other Americans got shorter.\n\nWhat is the link between schooling and longevity? Some argue that better-educated people develop healthier lifestyles: each additional year of study reduces the chances of being a smoker and of being overweight. The better-educated earn more, which in turn is associated with greater health. Ms Case and Mr Deaton argue that changes in labour markets, including the rise of automation and increased demand for highly-educated workers, coupled with the rising costs of employer-provided health care, have depressed the supply of well-paid jobs for those without a degree. This may be contributing to higher rates of alcohol and drug use, suicide and other “deaths of despair”.\n\n{{fonte:2}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(Anne Case and Angus Deaton. “Life expectancy in adulthood is falling for those without a BA degree, but as educational gaps have widened, racial gaps have narrowed”. *PNAS*, 2021. Adaptado.)",
+   "(www.economist.com,17.03.2021. Adaptado.)"
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/Unesp/2022/P9776/img/T20_graficos.png"
+  ],
+  "motivo": "texto-base (gráficos e artigo) acrescentado: pertence às questões 21 a 27 (estava colado depois da alternativa E da questão 20)",
+  "atualiza_texto": true
  }
 }
