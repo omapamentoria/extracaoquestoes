@@ -10,6 +10,7 @@ def carrega(caminhos):
 def _sub1(a,b,t,o):
     # exatamente 1 trecho nao vazio (um regex que termina em .*\\Z casa tambem o vazio no fim: nao conta)
     ms=[m for m in re.finditer(a,t) if m.group(0)]
+    if not ms and (a in (r"\A",r"\Z") or (t=="" and a==r"(?s)\A.*\Z")): ms=[re.search(a,t)]   # enunciado vazio (questao nao extraida): o texto inteiro entra
     assert len(ms)==1,(o,a)
     m=ms[0]; return t[:m.start()]+b+t[m.end():]
 def aplica(r,corr):

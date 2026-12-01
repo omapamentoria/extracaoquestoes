@@ -1,0 +1,599 @@
+{
+ "P7030-Q001": {
+  "motivo": "lista dos 17 tipos estava desenhada em caixa e só 2 itens foram extraídos (e foi parar no crédito); refeita conforme o PDF, sem o marcador de fonte (que continha a lista embaralhada)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Pokémon é uma franquia japonesa de jogos na qual os jogadores têm o objetivo de capturar diferentes espécies de criaturas. Elas são divididas em gerações, que representam diferentes regiões dos jogos da franquia. A primeira dessas gerações têm 151 pokémons, que são divididos em 17 tipos de acordo com a listagem a seguir.**\n\nI. Venenoso: 33  \nII. Água: 32  \nIII. Normal: 22  \nIV. Voador: 19  \nV. Planta: 14  \nVI. Psíquico: 14  \nVII. Terra: 14  \nVIII. Inseto: 12  \nIX. Fogo: 12  \nX. Pedra: 11  \nXI. Elétrico: 9  \nXII. Lutador: 8  \nXIII. Fada: 5  \nXIV. Gelo: 5  \nXV. Dragão: 3  \nXVI. Fantasma: 3  \nXVII. Metálico: 2\n\n**Alguns pokémons têm apenas uma tipagem, enquanto outros têm tipagem dupla (são de dois tipos ao mesmo tempo).**\n\n**De acordo com os dados apresentados, quantos pokémons da primeira geração têm apenas uma tipagem?**"
+   ]
+  ]
+ },
+ "P7030-Q002": {
+  "motivo": "texto com quebras e 'Continua >>>' colado; alternativas ausentes; refeito conforme PDF (págs. 2-3)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Iadava, rei da província de Telengana, no sul da Índia, não estava bem. Tinha acabado de perder um filho no campo de batalha, e agora passava seus dias remoendo a tristeza. Um jovem, então, foi ao palácio e pediu uma audiência.**\n\n**– Meu nome é Lahur Sessa. Inventei um jogo que pode trazer novas alegrias ao nosso rei.**\n\n**Ele trazia um tabuleiro quadrado, dividido em 64 casas. Mais 32 peças, representando soldados, cavalaria, torres de defesa… Era o xadrez. O soberano viu, jogou e… adorou. Ficou tão contente que ofereceu a Sessa o que ele quisesse como recompensa: ouro, terras, um palácio.**\n\n**– Basta pedir – disse o rei. – Dou minha palavra.**\n\n**O jovem disse que não lhe interessava nenhum desses luxos. Bastavam-lhe grãos de trigo.**\n\n**– Um grão pela primeira casa do tabuleiro, dois pela segunda, quatro pela terceira… Vai dobrando até chegar à casa número 64. Só isso, meu rei.**\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n**O total de grãos a serem recebidos por Lahur Sessa de acordo com a solicitação realizada no texto pode ser determinado pela expressão**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2^{63}\\).",
+   "B": "\\(2^{7} - 1\\).",
+   "C": "\\(2^{5} + 1\\).",
+   "D": "\\(2^{64} - 1\\).",
+   "E": "\\(2^{5} \\cdot (2^{63} + 1)\\)."
+  }
+ },
+ "P7030-Q003": {
+  "motivo": "enunciado e tabela ok; alternativas ausentes, lidas na pág. 3",
+  "alternativas": {
+   "A": "–13.",
+   "B": "–10.",
+   "C": "–6.",
+   "D": "–5.",
+   "E": "0."
+  }
+ },
+ "P7030-Q004": {
+  "motivo": "enunciado ok; alternativas ausentes, lidas na pág. 4",
+  "alternativas": {
+   "A": "4.860,0.",
+   "B": "4.861,8.",
+   "C": "24.300,0.",
+   "D": "24.307,2.",
+   "E": "24.309,0."
+  }
+ },
+ "P7030-Q005": {
+  "motivo": "alternativas com índices lidas na pág. 4; imagem 1 era só o ícone da seção (removida)",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(A_{30,7}\\).",
+   "B": "\\(C_{30,7}\\).",
+   "C": "\\(A_{5,2} \\cdot A_{10,3} \\cdot A_{15,2}\\).",
+   "D": "\\(C_{5,2} \\cdot C_{10,3} \\cdot C_{15,2}\\).",
+   "E": "\\(A_{7,2} \\cdot A_{13,3} \\cdot A_{17,2}\\)."
+  }
+ },
+ "P7030-Q007": {
+  "motivo": "figura conferida; sobrou 'D) galactosiltransferase.' no fim do enunciado (removido); alternativas lidas na pág. 5",
+  "statement_sub": [
+   [
+    "\\n\\nD\\) galactosiltransferase\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "L-fucose.",
+   "B": "D-galactose.",
+   "C": "fucosiltransferase.",
+   "D": "galactosiltransferase.",
+   "E": "N-acetilgalactosaminiltransferase."
+  }
+ },
+ "P7030-Q009": {
+  "motivo": "quebra de linha no meio do texto e 'D) ...' sobrando no fim do enunciado (removidos); alternativas lidas na pág. 6",
+  "statement_sub": [
+   [
+    "proteínas\\*\\*  \\n\\*\\*e possibilita",
+    "proteínas e possibilita"
+   ],
+   [
+    "pois\\*\\*  \\nD\\) estimula a multiplicação de mitocôndrias\\.\\s*\\Z",
+    "pois**"
+   ]
+  ],
+  "alternativas": {
+   "A": "impede a produção de ácido láctico.",
+   "B": "garante a concentração ideal de cálcio.",
+   "C": "aumenta a força da contração muscular.",
+   "D": "estimula a multiplicação de mitocôndrias.",
+   "E": "permite o armazenamento de gás oxigênio."
+  }
+ },
+ "P7030-Q010": {
+  "motivo": "texto conferido (junta trecho em itálico partido); alternativas lidas na pág. 6",
+  "statement_sub": [
+   [
+    "de\\* \\*Itatiba",
+    "de Itatiba"
+   ]
+  ],
+  "alternativas": {
+   "A": "reduz a pressão do sangue arterial.",
+   "B": "estabiliza a saturação de \\(\\mathrm{O_2}\\) no sangue.",
+   "C": "amplifica a área de absorção pulmonar.",
+   "D": "eleva a afinidade da hemoglobina por \\(\\mathrm{O_2}\\).",
+   "E": "incrementa a força dos batimentos cardíacos."
+  }
+ },
+ "P7030-Q011": {
+  "motivo": "notação científica estava sem expoente (1014, 108); corrigida conforme PDF; alternativas lidas na pág. 7",
+  "statement_sub": [
+   [
+    "1,29 \\. 1014 Hz",
+    "\\(1{,}29 \\cdot 10^{14}\\) Hz"
+   ],
+   [
+    "2 \\. 108 m/s",
+    "\\(2 \\cdot 10^{8}\\) m/s"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(0{,}8 \\cdot 10^{-3}\\) mm.",
+   "B": "\\(1{,}2 \\cdot 10^{-3}\\) mm.",
+   "C": "\\(1{,}55 \\cdot 10^{-3}\\) mm.",
+   "D": "\\(2{,}0 \\cdot 10^{-3}\\) mm.",
+   "E": "\\(15{,}5 \\cdot 10^{-3}\\) mm."
+  }
+ },
+ "P7030-Q013": {
+  "motivo": "enunciado conferido; alternativas lidas na pág. 7",
+  "alternativas": {
+   "A": "1 min e 24 s.",
+   "B": "1 min e 55 s.",
+   "C": "5 min e 36 s.",
+   "D": "5 min e 57 s.",
+   "E": "7 min e 21 s."
+  }
+ },
+ "P7030-Q016": {
+  "motivo": "enunciado conferido (ΔN ok); alternativas lidas na pág. 9",
+  "alternativas": {
+   "A": "calcogênios e dos gases nobres.",
+   "B": "halogênios e dos metais alcalinos.",
+   "C": "gases nobres e dos metais alcalinos.",
+   "D": "metais de transição e dos halogênios.",
+   "E": "metais alcalino-terrosos e dos calcogênios."
+  }
+ },
+ "P7030-Q018": {
+  "motivo": "enunciado conferido; alternativas lidas na pág. 10",
+  "alternativas": {
+   "A": "33,5.",
+   "B": "67,0.",
+   "C": "70,4.",
+   "D": "134,1.",
+   "E": "209,0."
+  }
+ },
+ "P7030-Q023": {
+  "motivo": "textos I e II conferidos; alternativas lidas na pág. 12",
+  "alternativas": {
+   "A": "altitude e da latitude.",
+   "B": "umidade e do relevo.",
+   "C": "albedo e da vegetação.",
+   "D": "longitude e da horizontalidade.",
+   "E": "maritimidade e da continentalidade."
+  }
+ },
+ "P7030-Q026": {
+  "motivo": "'D) cooperação.' sobrando no fim do enunciado (removido), 'Brasil,Argentina' separado; alternativas lidas na pág. 14",
+  "statement_sub": [
+   [
+    "Brasil,Argentina",
+    "Brasil, Argentina"
+   ],
+   [
+    "\\n\\nD\\) cooperação\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "autossuficiência.",
+   "B": "competitividade.",
+   "C": "equivalência.",
+   "D": "cooperação.",
+   "E": "unificação."
+  }
+ },
+ "P7030-Q028": {
+  "motivo": "enunciado conferido; alternativas lidas na pág. 15",
+  "alternativas": {
+   "A": "conservação dos ritos pagãos.",
+   "B": "ampliação do cristianismo católico.",
+   "C": "ruralização da sociedade europeia.",
+   "D": "eliminação de elementos germânicos.",
+   "E": "intensificação das disputas nacionalistas."
+  }
+ },
+ "P7030-Q030": {
+  "motivo": "enunciado com quebra de linha indevida; alternativas lidas na pág. 16",
+  "statement_sub": [
+   [
+    "prática\\*\\*  \\n\\*\\*religiosa uma",
+    "prática religiosa uma"
+   ]
+  ],
+  "alternativas": {
+   "A": "repulsa às decisões eclesiásticas.",
+   "B": "crítica às condutas políticas vigentes.",
+   "C": "contestação ao poderio militar instituído.",
+   "D": "oposição à crença messiânica romana.",
+   "E": "apologia aos comportamentos pagãos oficiais."
+  }
+ },
+ "P7030-Q034": {
+  "motivo": "enunciado conferido; alternativas lidas na pág. 18",
+  "alternativas": {
+   "A": "tradicional.",
+   "B": "normativa.",
+   "C": "legal.",
+   "D": "racional.",
+   "E": "carismática."
+  }
+ },
+ "P7030-Q035": {
+  "motivo": "imagem 1 incluía o enunciado e as alternativas dentro do recorte; imagem 2 era o cartaz da Q36 (removida); infográfico recortado novamente do PDF (pág. 18); créditos mantidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n**As informações articuladas no infográfico se associam ao ideal de um sistema de governo**"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7030/img/L_P7030_Q035_infografico.png.png"
+  ],
+  "alternativas": {
+   "A": "totalitário.",
+   "B": "absolutista.",
+   "C": "republicano.",
+   "D": "timocrático.",
+   "E": "autoritário."
+  }
+ },
+ "P7030-Q038": {
+  "motivo": "recorte original com créditos apagados/cortados; cartum recortado novamente do PDF (pág. 20); crédito completo escrito conforme o PDF (marcadores de fonte estavam truncados); alternativas lidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n©GrantSnider\n\nKINDLEY, Jeffrey. A Portrait of the Cartoonist as a Young Philosopher: An Interview with Grant Snider. **Los Angeles Review of books**, 16 jul. 2017. Disponível em: https://lareviewofbooks.org/article/a-portrait-of-the-cartoonist-as-a-young-philosopher-an-interview-with-grant-snider/. Acesso em: 12 ago. 2025.\n\n**No cartum, a mensagem transmitida pelo autor está associada à ideia de**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7030/img/L_P7030_Q038_cartum.png.png"
+  ],
+  "alternativas": {
+   "A": "cooperação como forma de alcançar objetivos.",
+   "B": "criatividade como meio de superar obstáculos.",
+   "C": "violência como solução rápida para problemas.",
+   "D": "persistência como estratégia mais eficaz.",
+   "E": "paciência como virtude essencial na vida."
+  }
+ },
+ "P7030-Q039": {
+  "motivo": "texto em inglês conferido (junta 'fail- safe'); alternativas lidas na pág. 21",
+  "statement_sub": [
+   [
+    "fail- safe",
+    "fail-safe"
+   ]
+  ],
+  "alternativas": {
+   "A": "rapidez na correção de textos.",
+   "B": "economia na produção escrita.",
+   "C": "precisão nas regras gramaticais.",
+   "D": "autonomia no uso da linguagem.",
+   "E": "facilidade no acesso à informação."
+  }
+ },
+ "P7030-Q042": {
+  "motivo": "enunciado embaralhado (Texto I/II trocados, texto do Texto II ausente, alternativas A e E sumidas); refeito conforme PDF pág. 22; pintura recortada de novo (o recorte original trazia texto e tarjas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**TEXTO I**\n\n{{imgx:1}}\n\nWATTS, George Frederic. **Esperança**. 1886. Óleo sobre tela, 111,8 × 142,2 cm. Tate Britain, Londres.\n\n**TEXTO II**\n\n***Esperança*** **retrata uma mulher vendada, sentada, curvada sobre um globo, inclinando o pescoço para ouvir atentamente a lira, que está completamente desfiada, exceto por uma corda. A atmosfera é de solidão e serenidade. Ela está sozinha, com os olhos vendados para o mundo, isolada, mas ainda agarrada à beleza da música suave. Ela ousa ter esperança na última corda restante.**\n\n{{fonte:1}}\n\n**Na obra apresentada, a filiação à estética simbolista manifesta-se na**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7030/img/L_P7030_Q042_esperanca.png"
+  ],
+  "alternativas": {
+   "A": "presença de ênfase crítica ao modo de vida moderno.",
+   "B": "descrição objetiva da problemática da violência.",
+   "C": "representação realista de uma figura feminina.",
+   "D": "retratação histórica de um episódio marcante.",
+   "E": "personificação de um conceito abstrato."
+  },
+  "apos_alternativas": ""
+ },
+ "P7030-Q044": {
+  "motivo": "recorte original trazia pedaço do enunciado/alternativas; cartaz recortado de novo do PDF (pág. 23); 'utilizou- se' corrigido; alternativas lidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n**Para reforçar a ideia central do texto, utilizou-se o recurso da intertextualidade ao se fazer referência à**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7030/img/L_P7030_Q044_cartaz.png"
+  ],
+  "alternativas": {
+   "A": "restrição federal ao uso de aparelhos celulares nas escolas brasileiras.",
+   "B": "discussão jurídica sobre a difusão de *fake news* entre adolescentes.",
+   "C": "ressignificação religiosa do papel das crenças nas redes sociais.",
+   "D": "crítica atual ao baixo interesse popular pelo teatro contemporâneo.",
+   "E": "concepção mística ligada à dicotomia moral da conduta humana."
+  }
+ },
+ "P7030-Q049": {
+  "motivo": "emoji de rosto (imagem 1) pertence ao meio da frase “Uai [emoji] deu erro”; reposicionado conforme PDF pág. 27; alternativas conferidas",
+  "statement_sub": [
+   [
+    "famoso\\*\\*\\n\\n\\{\\{img:1\\}\\}\\n\\n\\*\\*“Uai deu erro”",
+    "famoso “Uai {{img:1}} deu erro”"
+   ]
+  ]
+ },
+ "P7030-Q050": {
+  "motivo": "poema e alternativas estavam embaralhados e com textos da redação (págs. 29-30) colados; refeito conforme PDF pág. 28; imagem 1 (da proposta de redação) removida; crédito do poema escrito por extenso",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Era isso mesmo**\n\n**Era isso mesmo —**  \n**O que tu dizias,**  \n**E já nem falo**  \n**Do que tu fazias...**\n\n**Era isso mesmo...**  \n**Eras outra já,**  \n**Eras má deveras,**  \n**A quem chamei má...**\n\n**Eu não era o mesmo**  \n**Para ti, bem sei.**  \n**Eu não mudaria,**  \n**Não — nem mudarei...**\n\n**Julgas que outro é outro.**  \n**Não: somos iguais.**\n\nPESSOA, Fernando. **Poesias inéditas (1930-1935)**. (Nota prévia de Jorge Nemésio.) Lisboa: Ática, 1955 (imp. 1990). p. 175. Disponível em: http://arquivopessoa.net/. Acesso em: 12 ago. 2025.\n\n**O principal recurso de progressão textual que contribui para a construção de sentido do poema é o(a)**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "uso do futuro do pretérito como tempo verbal base, que mantém a coesão da narratividade.",
+   "B": "comparação de perspectivas líricas, que explora a pluralidade semântica do eu lírico.",
+   "C": "paralelismo sintático e metafórico, que aborda a temática emocional com coerência.",
+   "D": "estruturação de versos e estrofes em cadeia, que organiza a dinâmica dos eventos.",
+   "E": "repetição de termos e estruturas similares, que marca a tensão na reflexão poética."
+  },
+  "apos_alternativas": ""
+ },
+ "P7034-Q001": {
+  "motivo": "conferido no PDF (pág. 2): textos I e II e alternativas corretos"
+ },
+ "P7034-Q002": {
+  "motivo": "fração 1/12 (imagem 1) estava no topo; recolocada no texto como fórmula; quebra de linha indevida junta",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "ou\\*\\*\\n\\n\\*\\*“um doze",
+    "ou “um doze"
+   ],
+   [
+    "corresponde a de um pé",
+    "corresponde a \\(\\dfrac{1}{12}\\) de um pé"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7034-Q004": {
+  "motivo": "alternativas com raízes (imagens 3 e 4 eram só os símbolos de raiz) refeitas em fórmula conforme PDF pág. 4; figuras 1 e 2 conferidas",
+  "remove_imagens": [
+   3,
+   4
+  ],
+  "alternativas": {
+   "A": "5.",
+   "B": "10.",
+   "C": "\\(10\\sqrt{3}\\).",
+   "D": "\\(5\\sqrt[3]{7}\\).",
+   "E": "\\(10\\sqrt[3]{7}\\)."
+  }
+ },
+ "P7034-Q005": {
+  "motivo": "enunciado conferido (pág. 4); corrigido 'carga.Ao' sem espaço",
+  "statement_sub": [
+   [
+    "carga\\.Ao",
+    "carga. Ao"
+   ]
+  ]
+ },
+ "P7034-Q006": {
+  "motivo": "enunciado conferido; alternativas A–E lidas na pág. 5 (estavam em duas colunas)",
+  "alternativas": {
+   "A": "competição.",
+   "B": "inquilinismo.",
+   "C": "mutualismo.",
+   "D": "parasitismo.",
+   "E": "predação."
+  }
+ },
+ "P7034-Q007": {
+  "motivo": "recorte original trazia a etiqueta 'Questão 07' e o filete da questão anterior; heredograma recortado de novo (pág. 5); alternativas A–E lidas (duas colunas)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2027/P7034/img/L_P7034_Q007_heredograma.png"
+  ],
+  "alternativas": {
+   "A": "12%.",
+   "B": "25%.",
+   "C": "37%.",
+   "D": "50%.",
+   "E": "75%."
+  }
+ },
+ "P7034-Q010": {
+  "motivo": "enunciado conferido (pág. 7); alternativas A–E lidas (duas colunas)",
+  "alternativas": {
+   "A": "otimizar a produção de ATP.",
+   "B": "reduzir a taxa de transpiração.",
+   "C": "limitar a capacidade fotossintética.",
+   "D": "aumentar a concentração de auxina nas raízes.",
+   "E": "intensificar a absorção de sais minerais do solo."
+  }
+ },
+ "P7034-Q011": {
+  "motivo": "'D) 54,0 W.' sobrando no fim do enunciado (removido); alternativas A–E lidas na pág. 7",
+  "statement_sub": [
+   [
+    "\\n\\nD\\) 54,0 W\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "13,5 W.",
+   "B": "18,0 W.",
+   "C": "27,0 W.",
+   "D": "54,0 W.",
+   "E": "108,0 W."
+  }
+ },
+ "P7034-Q012": {
+  "motivo": "notação científica sem expoente/símbolo de multiplicação e '⋅' solto; enunciado refeito conforme PDF pág. 7; alternativas A–E lidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Uma agência espacial monitora a reentrada de uma cápsula na Terra após uma breve viagem. Esse monitoramento precisa ser feito com cuidado, pois o atrito atmosférico converte energia em calor suficiente para derreter ou mesmo evaporar o material da cápsula em reentrada, mesmo que seja um metal resistente. Para dissipar esse calor, ela entra de volta na atmosfera em um ângulo raso, prolongando o tempo de permanência nas camadas superiores, mais rarefeitas. A agência verifica que essa cápsula de \\(4{,}0 \\cdot 10^{3}\\) kg, inicia a reentrada na Terra a \\(7{,}5 \\cdot 10^{3}\\) m/s. Ao atingir uma região da atmosfera situada 80 km abaixo, sua velocidade passa a ser de \\(1{,}5 \\cdot 10^{3}\\) m/s.**\n\nConsidere g = 10m/s².\n\n**No trecho proposto, o módulo da energia mecânica transformada em calor por forças dissipativas corresponde, aproximadamente, a**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(3{,}2 \\cdot 10^{9}\\) J.",
+   "B": "\\(4{,}5 \\cdot 10^{9}\\) J.",
+   "C": "\\(1{,}11 \\cdot 10^{11}\\) J.",
+   "D": "\\(1{,}13 \\cdot 10^{11}\\) J.",
+   "E": "\\(1{,}16 \\cdot 10^{11}\\) J."
+  }
+ },
+ "P7034-Q013": {
+  "motivo": "enunciado conferido (pág. 8); alternativas A–E lidas (duas colunas)",
+  "alternativas": {
+   "A": "condução, convecção e radiação.",
+   "B": "convecção, condução e radiação.",
+   "C": "radiação, condução e convecção.",
+   "D": "condução, radiação e convecção.",
+   "E": "convecção, radiação e condução."
+  }
+ },
+ "P7034-Q014": {
+  "motivo": "'D) 600 m.' sobrando no fim do enunciado (removido); alternativas A–E lidas na pág. 8",
+  "statement_sub": [
+   [
+    "\\n\\nD\\) 600 m\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "10 m.",
+   "B": "300 m.",
+   "C": "400 m.",
+   "D": "600 m.",
+   "E": "1.200 m."
+  }
+ },
+ "P7034-Q017": {
+  "motivo": "o recorte original trazia o enunciado dentro da imagem e o texto 'Em 1911...' faltava no enunciado; texto escrito e figura recortada de novo (pág. 9); alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Em 1911, Ernest Rutherford realizou o experimento de espalhamento de partículas alfa (α) ao bombardear uma fina lâmina de ouro. A maioria das partículas atravessou a lâmina sem desvio, enquanto algumas sofreram pequenos desvios e uma fração muito pequena foi desviada em grandes ângulos ou refletida, como ilustrado na imagem a seguir. Esses resultados contradisseram o modelo de Thomson e revelaram uma nova estrutura atômica.**\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n**Os resultados do experimento evidenciaram a existência de**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2027/P7034/img/L_P7034_Q017_rutherford.png"
+  ]
+ },
+ "P7034-Q025": {
+  "motivo": "enunciado vazio: texto-base e pergunta escritos conforme PDF pág. 14; alternativas conferidas",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Como uma nova greve dos caminhoneiros pode impactar o Brasil?**\n\n**Sem caminhões circulando, o fluxo logístico trava. Alimentos perecíveis, como carnes, leite e verduras, tendem a sumir das prateleiras em até 72 horas. Além disso, produtores rurais enfrentam prejuízos enormes [...], provocando uma alta imediata nos preços de itens básicos. O setor industrial sofre um choque duplo: falta de matéria-prima para produzir e falta de transporte para entregar o que já está pronto.**\n\n"
+   ],
+   [
+    "\\Z",
+    "\n\n**O cenário previsto no texto evidencia o seguinte aspecto sobre o setor produtivo brasileiro:**"
+   ]
+  ]
+ },
+ "P7034-Q026": {
+  "motivo": "o texto-base estava dentro da imagem 1 (removida) e a pergunta faltava; escritos conforme PDF pág. 14; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**A expressão “países emergentes” costuma designar nações com crescimento econômico acelerado, industrialização em curso e papel relevante em cadeias produtivas globais, embora ainda enfrentem desigualdades internas e dependência externa. BRICS e Mercosul são exemplos de mecanismos criados por esses países para ganhar voz em decisões internacionais, negociar melhores condições comerciais e disputar narrativas num mundo em transição.**\n\n{{fonte:1}}\n\n**A presença do Brasil nos mecanismos de cooperação mencionados no texto favorece a posição geopolítica do país ao**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7034-Q027": {
+  "motivo": "pirâmide etária conferida (figura completa); alternativas A–E lidas na pág. 15 (duas colunas)",
+  "alternativas": {
+   "A": "implementar projetos para equidade de gênero.",
+   "B": "promover reformas no sistema previdenciário.",
+   "C": "fortalecer investimentos na educação básica.",
+   "D": "criar programas para atração de imigrantes.",
+   "E": "elaborar medidas de incentivo à natalidade."
+  }
+ },
+ "P7034-Q028": {
+  "motivo": "enunciado conferido (pág. 15); alternativas A–E lidas (duas colunas)",
+  "alternativas": {
+   "A": "darwinismo social.",
+   "B": "paradigma positivista.",
+   "C": "universalismo iluminista.",
+   "D": "determinismo geográfico.",
+   "E": "revanchismo nacionalista."
+  }
+ },
+ "P7034-Q029": {
+  "motivo": "enunciado conferido (pág. 16); alternativas A–E lidas (duas colunas)",
+  "alternativas": {
+   "A": "reduzir a intervenção estatal.",
+   "B": "enfraquecer as tramas golpistas.",
+   "C": "fomentar os discursos totalitários.",
+   "D": "ampliar os diálogos internacionais.",
+   "E": "fortalecer as propostas democráticas."
+  }
+ },
+ "P7034-Q035": {
+  "motivo": "conferido no PDF (pág. 18): texto, crédito e alternativas corretos; figura descartada na pág. 19 não pertence à questão"
+ },
+ "P7034-Q050": {
+  "motivo": "restavam créditos 2–6 e textos da redação colados à alternativa E e em 'apos_alternativas'; enunciado mantém só o texto e o crédito 1 (pág. 28); alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**As rosas, quando são vermelhas, transmitem uma mensagem de amor. Os pombos, quando voam livres, são um símbolo de paz. As leis, quando obedecidas, são justiça e ordem social. Os três juntos – o amor, a paz e a justiça – fazem com que uma sociedade seja civilizada. Quando as rosas murcham por falta de irrigação, quando as aves não voam porque os caçadores as matam e quando os contraventores burlam as leis com impunidade ocorre o que os mexicanos chamam de desmadre [desordem, caos].**\n\n{{fonte:1}}\n\n**A respeito dos elementos linguísticos que contribuem para a construção de sentido do texto, observa-se que a**"
+   ]
+  ],
+  "alternativas": {
+   "A": "predominância de orações subordinadas causais esclarece conceitos desconhecidos para o leitor.",
+   "B": "repetição da conjunção “quando” cria um paralelismo entre o plano ideal e a degradação da realidade.",
+   "C": "presença de orações coordenadas expõe a relação de dependência entre os eventos e seus desfechos.",
+   "D": "aplicação da conjunção “porque” revela uma opinião do autor sobre a subversão de papéis na natureza.",
+   "E": "função da conjunção aditiva “e” se fundamenta na ideia de manutenção da ordem social por meio de leis."
+  },
+  "apos_alternativas": ""
+ }
+}

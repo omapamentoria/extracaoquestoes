@@ -337,5 +337,276 @@
    "E": "de divergências filosóficas sobre a evolução das espécies."
   },
   "apos_alternativas": ""
+ },
+ "P7032-Q002": {
+  "motivo": "lido no PDF págs. 2–3: enunciado refeito (sem \"Continua >>>\"); as 5 alternativas são gráficos: recortei cada um do PDF (A–E) e removi as imagens antigas (cortadas/misturadas, com cabeçalho da Q03)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Tesouro Direto: retornos estacionam em patamares elevados; comprar?**\n\n**[...] Os juros oferecidos pelos títulos públicos aos investidores que comprarem [...] estão estacionados desde ontem. [...] As taxas e preços dos títulos são inversamente proporcionais. [...] Quando as taxas sobem, portanto, apesar de ser uma boa notícia para quem vai investir, já que assegura rentabilidade maior se mantiver a aplicação até o vencimento, o valor de mercado dos papéis diminui, o que implica em perda temporária para quem possui os títulos na carteira.**\n\n{{fonte:1}}\n\n**O gráfico que representa a variação dos preços dos títulos públicos (P) em função da taxa de juros (i) oferecida aos investidores é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q002_altA.png.png",
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q002_altB.png.png",
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q002_altC.png.png",
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q002_altD.png.png",
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q002_altE.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7032-Q003": {
+  "motivo": "lido no PDF pág. 3: bullet do ataque unido, alternativas A–E separadas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Pokémon TCG Pocket é um jogo de cartas para dispositivos móveis da franquia Pokémon. Nele, cada carta de pokémon tem um ataque que pode ser utilizado pelos jogadores para causar dano e nocautear as cartas pokémon de seus adversários. Por exemplo, o ataque do pokémon Miltank chama-se Frenesi Rolante e é descrito como:**\n\n**● Frenesi Rolante 10 (até esse Pokémon sair do Campo Ativo, o ataque Frenesi Rolante causará +30 pontos de dano. Esse efeito acumula).**\n\n**De acordo com as regras do jogo, a descrição significa que o ataque Frenesi Rolante causa 10 pontos de dano em sua primeira utilização e, a cada utilização seguinte, causa 30 pontos de dano a mais do que na utilização anterior.**\n\n**Sabe-se que uma carta pokémon atacada é nocauteada se o dano causado pelo ataque for superior ou igual aos pontos de saúde restantes no pokémon atacado. Caso não seja nocauteada, a carta tem os pontos de dano do ataque subtraídos dos seus pontos de saúde. Assim, o ataque Frenesi Rolante precisa ser utilizado algumas vezes para nocautear, por exemplo, um pokémon adversário com 110 pontos de saúde.**\n\n**Quantas vezes o ataque descrito no texto deve ser usado para nocautear o pokémon adversário exemplificado?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "3.",
+   "C": "4.",
+   "D": "5.",
+   "E": "11."
+  },
+  "apos_alternativas": ""
+ },
+ "P7032-Q004": {
+  "motivo": "lido no PDF pág. 4: figura do calçadão mantida (img 1); alternativas eram fórmulas em imagem, passadas para KaTeX; imagens 2–6 removidas; frase final \"Dessa forma, a equação fornecida pelo software foi\" adicionada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Para a elaboração do projeto de pavimentação de um calçadão à beira-mar, um arquiteto posicionou a foto de parte desse calçadão em um sistema ortogonal de coordenadas cartesianas, utilizando um software adequado para esse propósito, como indica a imagem a seguir.**\n\n{{img:1}}\n\n**O arquiteto idealizou que o calçadão deve ser ladrilhado em seções utilizando, alternadamente, azulejos pretos e brancos, de modo que a divisão entre duas seções adjacentes seja representada por uma função da forma y = tg(m · x + n), com x > 0 medido em centímetros. Ao solicitar ao software que a distância entre o início de duas seções ladrilhadas em uma mesma cor fosse de 40 cm, o sistema forneceu a equação adequada com os menores valores reais positivos possíveis para os parâmetros m e n que tornam o eixo y uma reta assíntota ao gráfico da função.**\n\n**Dessa forma, a equação fornecida pelo *software* foi**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = \\operatorname{tg}\\left(\\dfrac{\\pi}{10}x + \\dfrac{\\pi}{2}\\right)\\).",
+   "B": "\\(y = \\operatorname{tg}\\left(\\dfrac{\\pi}{20}x + \\dfrac{\\pi}{2}\\right)\\).",
+   "C": "\\(y = \\operatorname{tg}\\left(\\dfrac{\\pi}{40}x + \\dfrac{\\pi}{2}\\right)\\).",
+   "D": "\\(y = \\operatorname{tg}\\left(\\dfrac{\\pi}{20}x + 20\\right)\\).",
+   "E": "\\(y = \\operatorname{tg}\\left(\\dfrac{\\pi}{40}x + 40\\right)\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": ""
+ },
+ "P7032-Q001": {
+  "motivo": "conferido no PDF pág. 2: texto e alternativas corretos; só corrigido \"mantera\" para \"manter a\"",
+  "statement_sub": [
+   [
+    "mantera harmonia",
+    "manter a harmonia"
+   ]
+  ]
+ },
+ "P7032-Q008": {
+  "motivo": "lido no PDF págs. 6–7: tabela mantida como imagem; removido \"Continua >>>\"; alternativas A–E separadas",
+  "statement_sub": [
+   [
+    "Continua >>> ",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "ciprofloxacino.",
+   "B": "penicilina.",
+   "C": "rifampicina.",
+   "D": "tetraciclina.",
+   "E": "vancomicina."
+  }
+ },
+ "P7032-Q013": {
+  "motivo": "conferido no PDF pág. 8: enunciado ok; alternativas A–E separadas",
+  "alternativas": {
+   "A": "5,7 m/s.",
+   "B": "6,4 m/s.",
+   "C": "8,2 m/s.",
+   "D": "9,1 m/s.",
+   "E": "33,3 m/s."
+  }
+ },
+ "P7032-Q014": {
+  "motivo": "conferido no PDF pág. 9: enunciado ok; alternativas A–E separadas",
+  "alternativas": {
+   "A": "120 W.",
+   "B": "240 W.",
+   "C": "360 W.",
+   "D": "480 W.",
+   "E": "720 W."
+  }
+ },
+ "P7032-Q016": {
+  "motivo": "conferido no PDF pág. 10: enunciado ok; alternativas A–E separadas",
+  "alternativas": {
+   "A": "CH<sub>4</sub>.",
+   "B": "CO<sub>2</sub>.",
+   "C": "H<sub>2</sub>O.",
+   "D": "MgCl<sub>2</sub>.",
+   "E": "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>."
+  }
+ },
+ "P7032-Q020": {
+  "motivo": "conferido no PDF pág. 11: enunciado ok (\"físico- químicos\" unido); removido da alternativa E o cabeçalho da seção da pág. 12",
+  "statement_sub": [
+   [
+    "físico- químicos",
+    "físico-químicos"
+   ]
+  ],
+  "alternativas": {
+   "E": "451,6 kg, assegurando a desinfecção do efluente."
+  },
+  "apos_alternativas": ""
+ },
+ "P7032-Q026": {
+  "motivo": "conferido no PDF pág. 14: enunciado ok; removido \"Questão\" do fim da alternativa E e o texto da Q27 que estava em apos_alternativas",
+  "alternativas": {
+   "E": "enfraquecimento das indústrias maquiladoras."
+  },
+  "apos_alternativas": ""
+ },
+ "P7032-Q027": {
+  "motivo": "questão não extraída; lida no PDF pág. 15 (texto-base em quadro, enunciado e alternativas A–E); crédito impresso copiado como texto",
+  "statement_sub": [
+   [
+    "\\A",
+    "A mancha vem comendo pela beira  \nO óleo já tomou a cabeceira do rio  \nE avança  \nA mancha que vazou do casco do navio  \nColando as asas da ave praieira  \nA mancha vem vindo  \nVem mais rápido que lancha  \nAfogando peixe, encalhando prancha  \nA mancha que mancha,  \nQue mancha de óleo e vergonha  \nQue mancha a jangada, que mancha a areia  \n[...]\n\nLENINE. A mancha. *In*: Labiata. Rio de Janeiro: Lado B/Universal Music, 2008.\n\n**A construção poética da canção permite associar, respectivamente, um aspecto ambiental e outro social, que são a**"
+   ]
+  ],
+  "alternativas": {
+   "A": "poluição de rios urbanos e a segregação espacial.",
+   "B": "degradação da paisagem e a responsabilização humana.",
+   "C": "erosão da zona costeira e a expansão da ocupação litorânea.",
+   "D": "alteração térmica das águas e a redução do consumo urbano.",
+   "E": "extinção de espécies aquáticas e o deslocamento populacional."
+  }
+ },
+ "P7032-Q035": {
+  "motivo": "conferido no PDF pág. 18: texto e alternativas corretos (figura descartada na pág. 19 é da Q36)"
+ },
+ "P7032-Q037": {
+  "motivo": "conferido no PDF pág. 19: enunciado ok; removido \"Questão\" da alternativa E e a letra da canção (que é o texto-base da Q38) de apos_alternativas",
+  "alternativas": {
+   "E": "crença em sentimentos profundos como garantia de vínculo amoroso."
+  },
+  "apos_alternativas": ""
+ },
+ "P7032-Q038": {
+  "motivo": "questão não extraída; lida no PDF pág. 20 (letra de canção em quadro, enunciado e alternativas A–E); crédito impresso copiado como texto",
+  "statement_sub": [
+   [
+    "\\A",
+    "I was born by the river in a little tent  \nOh and just like the river I've been running ever since  \nIt's been a long, a long time coming  \nBut I know a change gonna come, oh yes it will\n\nIt's been too hard living but I'm afraid to die  \nCause I don't know what's up there beyond the sky  \nIt's been a long, a long time coming  \nBut I know a change gonna come, oh yes it will\n\nI go to the movie and I go downtown  \nSomebody keep telling me don't hang around  \nIt's been a long, a long time coming  \nBut I know a change gonna come, oh yes it will\n\nCOOKE, Sam. A Change Is Gonna Come. In: COOKE, Sam. Keep Movin' On. Los Angeles: RCA Victor, 1964.\n\n**Ao retratar a experiência do eu lírico, a canção revela vivências que**"
+   ]
+  ],
+  "alternativas": {
+   "A": "expressam desigualdades sociais e raciais que restringem a liberdade individual.",
+   "B": "descrevem práticas cotidianas que exibem riscos para indivíduos vulneráveis.",
+   "C": "apresentam costumes urbanos ligados ao lazer em diferentes espaços.",
+   "D": "destacam vivências positivas compartilhadas entre diferentes grupos.",
+   "E": "valorizam trajetórias individuais marcadas por conquistas pessoais."
+  }
+ },
+ "P7032-Q041": {
+  "motivo": "lido no PDF pág. 21: parágrafos do trecho reunidos (estavam quebrados em linhas), alternativas sem \"Questão\", removido poema da Q42 de apos_alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**— Têm ao menos alguma influência os Pinheiros?**\n\n**— Nenhuma — respondeu Camacho fechando violentamente a caixa de fósforos que ia abrir. — Há um réu de polícia entre eles, e há outro que até foi aprendiz de barbeiro. Matriculou-se, é verdade, na Faculdade do Recife, creio que em 1855, por morte do padrinho que lhe deixou alguma cousa, mas tal é o escândalo da carreira desse homem que, logo depois de receber o diploma de bacharel, entrou na assembléia provincial. É uma besta; é tão bacharel como eu sou papa.**\n\n**Entenderam-se sobre as modificações políticas da folha. Camacho lembrou ao Rubião que a candidatura deste naufragara por causa justamente da oposição dos chefes. De alguns, emendou logo. Rubião concordou; assim Iho tinha dito o amigo em tempo, e a lembrança avivou o ressentimento do desastre.**\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n**O romance apresentado ilustra aspectos da sociedade brasileira do século XIX, marcada pelo(a)**"
+   ]
+  ],
+  "alternativas": {
+   "E": "desprezo pela ascensão pública, desestabilizada pela oposição de líderes de influência social superior."
+  },
+  "apos_alternativas": ""
+ },
+ "P7032-Q042": {
+  "motivo": "questão não extraída; lida no PDF pág. 22 (poema em quadro, enunciado e alternativas A–E); crédito impresso copiado como texto",
+  "statement_sub": [
+   [
+    "\\A",
+    "Tenho 39 anos.  \nMeus dentes têm cerca de 7 anos a menos,  \nMeus seios têm cerca de 12 anos a menos.  \nBem mais recentes são meus cabelos  \ne minhas unhas.  \nPela manhã como um pão.  \nEle tem uma história de 2 dias,  \nAo sair do meu apartamento,  \nque tem cerca de 40 anos,  \nvestindo uma calça jeans de 4 anos  \ne uma camiseta de não mais que 3,  \ntroco com meu vizinho  \npalavras de cerca de 800 anos  \ne piso sem querer numa poça  \ncom 2 horas de história  \ndesfazendo uma imagem  \nque viveu  \nalguns segundos.\n\nMARQUES, Ana Martins. História. *In*: MARQUES, Ana Martins. **Risque esta palavra**. São Paulo: Companhia das Letras, 2021. p. 13. Disponível em: https://recantodopoeta.com/8-poemas-de-ana-martins-marques/. Acesso em: 8 abr. 2026.\n\n**Um dos valores preservados pelo poema e que corrobora a mensagem transmitida é o(a)**"
+   ]
+  ],
+  "alternativas": {
+   "A": "sensibilidade diante da instabilidade das emoções.",
+   "B": "fugacidade das relações sociais e pessoais.",
+   "C": "distanciamento do sujeito do fato cotidiano.",
+   "D": "desconexão objetiva de tempo e matéria.",
+   "E": "consciência da transitoriedade da vida."
+  }
+ },
+ "P7032-Q048": {
+  "motivo": "lido no PDF pág. 26: charge recortada de novo só com a figura (a imagem antiga trazia parte do crédito cortada); alternativa E sem \"Questão\"; removida a letra da canção da Q49 de apos_alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n**No texto, a crítica social busca evidenciar a**"
+   ]
+  ],
+  "alternativas": {
+   "E": "necessidade de expansão econômica das populações locais em contradição com a preservação ambiental."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q048_fig.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7032-Q049": {
+  "motivo": "questão não extraída; lida no PDF pág. 27 (letra de canção em quadro, enunciado e alternativas A–E); crédito impresso copiado como texto",
+  "statement_sub": [
+   [
+    "\\A",
+    "Mas é claro que o Sol vai voltar amanhã  \nMais uma vez, eu sei  \nEscuridão já vi pior, de endoidecer gente sã  \nEspera que o Sol já vem\n\nMAIS UMA VEZ. Intérprete: 14 Bis. Compositores: Renato Russo e Flávio Venturini. *In*: Sete. Intérprete: 14 Bis. Rio de Janeiro: EMI-Odeon, 1987.\n\n**Na letra da canção, o recurso expressivo utilizado para reforçar a mensagem de esperança do eu lírico consiste na**"
+   ]
+  ],
+  "alternativas": {
+   "A": "oposição metafórica entre situações de vida.",
+   "B": "descrição objetiva de fenômenos astronômicos.",
+   "C": "exploração da passagem cronológica do tempo.",
+   "D": "utilização de personificação para destacar um estado.",
+   "E": "repetição de termos para garantir precisão da informação."
+  }
+ },
+ "P7032-Q050": {
+  "motivo": "lido no PDF págs. 27–28: cartaz recortado de novo só com a figura (a imagem antiga trazia o cabeçalho \"Questão 50\" e \"Continua >>>\"); imagem 2 (aviso \"IMPORTANTE\") e textos da Redação removidos de alternativa E; enunciado ok",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n{{fonte:3}}\n\n**Uma característica do texto anterior, considerando sua finalidade comunicativa e sua forma de construção, é o(a)**"
+   ]
+  ],
+  "alternativas": {
+   "E": "emprego de verbo no imperativo para orientar o comportamento do interlocutor."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2026/P7032/img/Q050_fig.png.png"
+  ],
+  "apos_alternativas": ""
  }
 }
