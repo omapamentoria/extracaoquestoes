@@ -1,6 +1,6 @@
 # Fábrica v2 — lote uece
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:25 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:26 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -24,9 +24,9 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/uece/`. M
 - gabarito: 0.6 s
 - casa: 1.7 s
 - separa: 0.0 s
-- classifica: 20.5 s
-- publica: 3.1 s
-- verifica: 3.9 s
+- classifica: 20.6 s
+- publica: 3.5 s
+- verifica: 3.6 s
 
 ## Verificação
 
