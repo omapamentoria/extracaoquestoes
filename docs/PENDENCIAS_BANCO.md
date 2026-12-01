@@ -127,3 +127,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 3 provas completas (2022–2024) + 2021 com 64/65 (Q34 cortada no PDF, sem prova_completa); 10 gabaritos do banco antigo corrigidos (comentários a refazer em `final/comentarios_a_refazer_2026-12_ufgd.json`).
 
 - **UFMS (PR #84, 01/12):** publicada parcial (5 provas). Fora: vestibular 2021 e PASSE (2019-21 2ª/3ª, 2022-24 1ª) por falta de gabarito oficial; digitais 2024/2026 não feitas. Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+
+## UFLA (PAS) — 01/12/2026
+- 7 provas objetivas completas (413 questões, parte 90, ids 1210000+), PR no Banco `claude/fabrica-ufla`. Sem pendências de gabarito/figura. Fora por decisão: redações. Classificação automática por matéria (subassunto pelo vizinho; 345 de confiança baixa, não conferidas uma a uma).
