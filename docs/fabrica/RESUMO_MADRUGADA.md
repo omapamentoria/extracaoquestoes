@@ -8,3 +8,4 @@
 - 01/12 06h20 UTC: UNICID #68 mergeada (3 provas, 180 q). Abertas FUVEST (74), UFJF (75), UFU (76-77). Próxima da fila: UNEMAT, UEL, UFRGS, UERJ.
 - 01/12 06h25 UTC: UNILUS #69 mergeada (3 provas 2025–2027, 120 q; parcial: 2021 sem prova no Drive, 2022 escaneada).
 - 01/12 06h30 UTC: UNIFACEF #71 mergeada (5 provas, 400 q; 2024 não existe no Drive). Aberta UNEMAT (78). Próximas: UEL, UFRGS, UERJ.
+- 01/12 06h30 UTC: UNICEUB #72 mergeada (5 provas, 270 q). Aberta UEL (79-80). Próximas: UFRGS, UERJ.
