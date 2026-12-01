@@ -301,7 +301,7 @@ def separa():
             json.dump({"origem":o,"prova":pid,"arquivo":CAT[pid]["caminho"],"paginas":None,"motivos":[{"tipo":"não extraída","texto":"o extrator não achou o cabeçalho desta questão no PDF"}],
                        "recorte":None,"statement":"","alternativas":[],"apos_alternativas":"","imagens":[],"gabarito":None},open(f"{PEND}/{o}.json","w"),ensure_ascii=False,indent=1)
         # int_*.json para o publica.py: pendentes de fora; prova_completa so com a prova inteira pronta
-        d["pendentes"]=sorted(st["pendentes"]); d["prova_completa"]=not st["pendentes"]
+        d["pendentes"]=sorted(st["pendentes"]); d["prova_completa"]=not [o_ for o_ in st["pendentes"] if not str(CORR.get("_fora",{}).get(o_,"")).startswith("francês")]   # francês fora por decisão: não impede a prova completa
         json.dump(d,open(f"{TMP}/int_{pid}.json","w"),ensure_ascii=False)
 
 # ---------------------------------------------------------------- 6. classifica as novas (vizinho mais parecido)
