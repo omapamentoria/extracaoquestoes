@@ -1,0 +1,29 @@
+{
+ "P8599-Q001": {
+  "motivo": "conferido no recorte: 'TEXTO BASE' era só rótulo de rodapé"
+ },
+ "P8599-Q041": {
+  "motivo": "a imagem pequena era a seta da reação (→): trocada por '→' no texto da equação; rodapé removido da alternativa D",
+  "statement_sub": [
+   [
+    "\\ \\(g\\)\\ P<sub>4</sub>O<sub>10</sub>\\ \\(s\\)\\\n\\\n\\{\\{img:1\\}\\}",
+    " (g) → P<sub>4</sub>O<sub>10</sub> (s)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8599-Q053": {
+  "motivo": "título do gráfico que faltava incluído ('Custo médio de envio de um contêiner...' + '(em dólares)'); gráfico inteiro; rodapé da questão seguinte removido da alternativa D",
+  "statement_sub": [
+   [
+    "\\(em\\ dólares\\)\\\n\\\n\\{\\{img:1\\}\\}",
+    "**CUSTO MÉDIO DE ENVIO DE UM CONTÊINER EM ROTAS MARÍTIMAS INTERNACIONAIS**  \n(em dólares)\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "D": "durabilidade do produto"
+  }
+ }
+}

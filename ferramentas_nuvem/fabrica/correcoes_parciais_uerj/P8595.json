@@ -1,0 +1,148 @@
+{
+ "P8595-Q001": {
+  "motivo": "conferido no recorte: 'TEXTO BASE' era só rótulo de rodapé; frase partida em dois parágrafos ('chamar' / '“humanidade”') juntada",
+  "statement_sub": [
+   [
+    "chamar\\\n\\\n“humanidade”",
+    "chamar “humanidade”"
+   ]
+  ]
+ },
+ "P8595-Q020": {
+  "motivo": "fórmulas lidas no recorte: 0 ≤ α < π/2, cos α = 4/5, sen(2π − α); alternativas A e B (frações) refeitas; rodapé 'MATEMÁTICA' removido da D",
+  "alternativas": {
+   "D": "\\(\\frac{–1}{2}\\)",
+   "A": "\\(\\frac{3}{5}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{–3}{5}\\)"
+  },
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o ângulo central α do círculo trigonométrico a seguir:\n\n{{img:1}}\n\nAdmitindo que \\(0 \\le \\alpha < \\frac{\\pi}{2}\\) e \\(\\cos \\alpha = \\frac{4}{5}\\), o valor de \\(\\operatorname{sen}(2\\pi - \\alpha)\\) é igual a:"
+   ]
+  ]
+ },
+ "P8595-Q022": {
+  "motivo": "letras soltas dos vértices removidas (já estão dentro das figuras); alternativas lidas no recorte: 1/6, 1/5, 1/4, 1/3 (D estava vazia)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cubo de base ABCD, com arestas laterais AE, BF, CG e DH, foi seccionado por um plano BDG, como indica o esquema:\n\n{{img:1}}\n\nCom a secção do cubo, formou-se o sólido S, de vértices BCDG, representado a seguir:\n\n{{img:2}}\n\nSabendo que o cubo tem aresta 1, o volume do sólido S é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{6}\\)",
+   "B": "\\(\\frac{1}{5}\\)",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{3}\\)"
+  }
+ },
+ "P8595-Q023": {
+  "motivo": "equação lida no recorte: x + x/3 + x/9 + ... = 18, x ∈ ℝ; cabeçalho 'MATEMÁTICA' solto removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a seguinte equação:\n\n\\(x + \\frac{x}{3} + \\frac{x}{9} + \\ldots = 18,\\ x \\in \\mathbb{R}\\)\n\nSabendo que o primeiro membro dessa equação é a soma dos termos de uma progressão geométrica infinita, o valor de x é igual a:"
+   ]
+  ]
+ },
+ "P8595-Q037": {
+  "motivo": "tabela conferida com o recorte (4 aparelhos, potências e tensões batem); rodapé 'FÍSICA' removido da alternativa D",
+  "alternativas": {
+   "D": "chuveiro elétrico"
+  }
+ },
+ "P8595-Q039": {
+  "motivo": "figura do escorrega estava sem a marcação de altura ('2,0 m' e linhas pontilhadas): refeita a partir do recorte; rótulo solto removido; rodapé removido da D",
+  "alternativas": {
+   "D": "8,0"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q039_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\n2,0\\ m",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P8595-Q053": {
+  "motivo": "climogramas A–D refeitos como imagens a partir do recorte (a extração tinha só 3 figuras e alternativa A com lixo); estrofes da letra separadas; '(B)' solto removido",
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x4.png"
+  ],
+  "statement_sub": [
+   [
+    "\\\n\\\n\\(B\\)",
+    ""
+   ],
+   [
+    "era\\ carnaval\\ No\\ fogo",
+    "era carnaval\n\nNo fogo"
+   ],
+   [
+    "até\\ melhorar\\ \\ \\\nChoveu",
+    "até melhorar\n\nChoveu"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ]
+  ]
+ },
+ "P8595-Q058": {
+  "motivo": "conferido no recorte: gráfico (img1) e legenda (img2) inteiros, título acima e fonte depois"
+ },
+ "P8595-Q060": {
+  "motivo": "imagens desencontradas: a foto vinha com o início do texto dentro da imagem e a tabela periódica/logos de outra página; foto recortada só com a legenda, texto do 1º parágrafo transcrito e juntado ao seguinte; rodapé da tabela removido da alternativa D",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q060_x1.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nhabitacionais",
+    "{{imgx:1}}\n\nQuando Carlos Lacerda assumiu a função de primeiro governador do estado da Guanabara, em 1960, as favelas estavam em expansão na cidade. Durante seu governo, iniciou-se a política de remoção, ou seja, o processo de transferência de algumas favelas para lugares distantes, o que gerou muito descontentamento e protestos. Surgiram conjuntos habitacionais"
+   ],
+   [
+    "assentada\\\n\\\nna\\ Vila",
+    "assentada na Vila"
+   ]
+  ],
+  "alternativas": {
+   "D": "hierarquização da distribuição demográfica – modernização de redes rodoviárias"
+  }
+ }
+}

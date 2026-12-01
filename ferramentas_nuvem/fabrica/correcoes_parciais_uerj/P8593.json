@@ -1,0 +1,76 @@
+{
+ "P8593-Q001": {
+  "motivo": "conferido no recorte: Q001 completa; 'texto base' era só rótulo de rodapé da página"
+ },
+ "P8593-Q025": {
+  "motivo": "parágrafo partido no meio da frase ('sobre' / 'uma') juntado; hífens (choca-se, chocando-se) conferidos no recorte; rodapé 'biologia' removido da alternativa D",
+  "alternativas": {
+   "D": "\\(\\frac{7}{12}\\)"
+  },
+  "statement_sub": [
+   [
+    "sobre\\\n\\\numa\\ superfície",
+    "sobre uma superfície"
+   ]
+  ]
+ },
+ "P8593-Q041": {
+  "motivo": "tabela das densidades e as 4 alternativas (pares de tubos de ensaio) refeitas a partir do recorte; frase final do enunciado ('Tendo em vista...') que faltava incluída",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x4.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x5.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para uma experiência de misturas, há três líquidos disponíveis em um laboratório: X, Y e Z. Em dois recipientes transparentes, foram adicionados volumes iguais de dois desses líquidos, à temperatura ambiente. Observe a tabela:\n\n{{imgx:1}}\n\nTendo em vista as propriedades dos líquidos, as misturas heterogêneas possíveis são as representadas em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}"
+  }
+ },
+ "P8593-Q050": {
+  "motivo": "conferido no recorte: mapa inteiro (título, legendas); crédito na fonte depois da figura; rodapé 'geografia' removido da alternativa D",
+  "alternativas": {
+   "D": "britânico"
+  }
+ },
+ "P8593-Q052": {
+  "motivo": "conferido no recorte: figura com os dois mapas inteiros (máxima e mínima anual); rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "latitude e continentalidade"
+  }
+ },
+ "P8593-Q053": {
+  "motivo": "marcador de imagem quebrado ('{img:1}}') consertado; título 'ETNIAS NO AFEGANISTÃO' posto acima do mapa; texto-base com maiúsculas corrigidas (estava em versaletes); rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "Vietnã"
+  },
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "ETNIAS NO AFEGANISTÃO\n\n{{img:1}}\n\nAqui está um mapa do Afeganistão. A primeira pergunta que ele suscita é: por que o Afeganistão existe? O país contém cerca de uma dúzia de grupos étnicos, cuja distribuição é mostrada aqui de forma simplificada. Devem-se ter em mente também as divisões tribais afegãs, que se subdividem em numerosos clãs e grupos familiares menores.\n\n{{fonte:1}}\n\nA partir do mapa e do texto, depreende-se a dificuldade de construção de uma identidade nacional em contextos socioespaciais como o afegão. Entretanto, há um país asiático, com diversidade semelhante, que logrou preservar sua unidade territorial e seu regime democrático desde sua independência.  \nEsse país asiático é:"
+   ]
+  ]
+ },
+ "P8593-Q059": {
+  "motivo": "conferido no recorte: figura com as duas fotos e legendas inteira; fonte depois dela; rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "garantir investimentos estrangeiros"
+  }
+ }
+}

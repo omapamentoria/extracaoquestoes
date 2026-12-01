@@ -1,0 +1,62 @@
+{
+ "P8585-Q001": {
+  "motivo": "texto-base (letra da canção) e Q001 conferidos no recorte; 'TEXTO BASE' era só rodapé da página, removido da alternativa D",
+  "alternativas": {
+   "D": "descontinuidade"
+  }
+ },
+ "P8585-Q007": {
+  "motivo": "potências das alternativas conferidas no recorte (10 elevado a 3, 4, 5, 6); rodapé removido; gabarito não alterado",
+  "alternativas": {
+   "A": "10<sup>3</sup>",
+   "B": "10<sup>4</sup>",
+   "C": "10<sup>5</sup>",
+   "D": "10<sup>6</sup>"
+  },
+  "statement_sub": [
+   [
+    "o\\ que\\ não\\ é\\\n\\\npercebido",
+    "o que não é percebido"
+   ]
+  ]
+ },
+ "P8585-Q010": {
+  "motivo": "figura (prisma com raios e ângulo θ) está inteira e na posição certa; rodapé 'LINGUAGENS' removido da alternativa D",
+  "alternativas": {
+   "D": "120º"
+  }
+ },
+ "P8585-Q029": {
+  "motivo": "tabela cortada no extrator (faltava Kuwait 3,0/3,4): refeita a partir do recorte, com título; rótulo solto removido",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8585_img/P8585-Q029_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nDe acordo com a projeção apresentada na tabela, no período de 2011 a 2020, o país com maior aumento percentual na produção de petróleo seria o Iraque.\n\nO segundo país com maior aumento percentual seria:"
+   ]
+  ]
+ },
+ "P8585-Q037": {
+  "motivo": "figura do gel de eletroforese estava só com um pedaço (barras de legenda); refeita a partir do recorte, com os rótulos Mãe/Pai/Filhos dentro",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8585_img/P8585-Q037_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "Mãe\\ Pai\\ \\ \\\nFilho\\ 1\\ \\ \\\nFilho\\ 2\\ \\ \\\nFilho\\ 3\\ \\ \\\nFilho\\ 4\\\n\\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P8585-Q041": {
+  "motivo": "conferido no recorte: gráfico inteiro; 'tempo (s)' é o título do eixo x, que fica logo abaixo da figura"
+ }
+}

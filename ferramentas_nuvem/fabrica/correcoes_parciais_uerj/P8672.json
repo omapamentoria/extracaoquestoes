@@ -1,0 +1,122 @@
+{
+ "P8672-Q001": {
+  "motivo": "conferido no recorte: fotografia inteira e Q001 completa; 'TEXTO BASE' era só rótulo de rodapé"
+ },
+ "P8672-Q029": {
+  "motivo": "raiz lida no recorte: √5 = 2,24 (estava com símbolo sem tradução); rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "11%"
+  },
+  "statement_sub": [
+   [
+    "Utilizando\\ \\\\\\(\\\\overline\\{\\(cid:151\\)5\\}\\\\\\)\\ =\\ 2,24",
+    "Utilizando \\(\\sqrt{5}\\) = 2,24"
+   ]
+  ]
+ },
+ "P8672-Q031": {
+  "motivo": "símbolos lidos no recorte: arco ACB, segmentos OA e OB, ângulo AÔB e π = 3,14; rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "175,6"
+  },
+  "statement_sub": [
+   [
+    "setor\\\n\\\n\\^\\ circular\\ definido\\ pelo\\ arco\\ ACB,\\ com\\ raio\\ OA\\ =\\ OB\\ =\\ 20\\ m\\.\\ O\\ menor\\ ângulo\\ desse\\ arco,\\ AOB,\\ mede",
+    "setor circular definido pelo arco \\(\\overset{\\frown}{ACB}\\), com raio \\(\\overline{OA} = \\overline{OB}\\) = 20 m. O menor ângulo desse arco, \\(A\\hat{O}B\\), mede"
+   ],
+   [
+    "Utilizando\\ \\(cid:83\\)\\ =\\ 3,14",
+    "Utilizando \\(\\pi\\) = 3,14"
+   ]
+  ]
+ },
+ "P8672-Q032": {
+  "motivo": "figura dos três quadrados refeita a partir do recorte, com os rótulos 2 cm, 4 cm e 7 cm dentro (o '7 cm' estava solto no texto)",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8672_img/P8672-Q032_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\n7\\ cm",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P8672-Q033": {
+  "motivo": "símbolos lidos no recorte: ângulos com acento circunflexo = 60°, 24√3 e alternativas 10√3, 12√3, 15√3, 16√3; rodapé removido",
+  "alternativas": {
+   "A": "10\\(\\sqrt{3}\\)",
+   "B": "12\\(\\sqrt{3}\\)",
+   "C": "15\\(\\sqrt{3}\\)",
+   "D": "16\\(\\sqrt{3}\\)"
+  },
+  "statement_sub": [
+   [
+    "\\^\\ \\^\\ \\^\\ \\^\\ \\^\\ \\^\\ \\ \\\nA\\ =\\ B\\ =\\ C\\ =\\ D\\ =\\ E\\ =\\ F\\ =\\ 60°\\.",
+    "\\(\\hat{A} = \\hat{B} = \\hat{C} = \\hat{D} = \\hat{E} = \\hat{F} = 60^\\circ\\)."
+   ],
+   [
+    "24\\\\\\(\\\\overline\\{\\(cid:151\\)3\\}\\\\\\)\\ cm",
+    "24\\(\\sqrt{3}\\) cm"
+   ]
+  ]
+ },
+ "P8672-Q039": {
+  "motivo": "símbolo (cid:74) lido no recorte como γ (coeficiente de dilatação volumétrica): alternativas refeitas",
+  "alternativas": {
+   "A": "\\(\\gamma_{C} = \\gamma_{B} = \\gamma_{A}\\)",
+   "B": "\\(\\gamma_{C} < \\gamma_{B} < \\gamma_{A}\\)",
+   "C": "\\(\\gamma_{C} > \\gamma_{B} > \\gamma_{A}\\)",
+   "D": "\\(\\gamma_{C} < \\gamma_{B} = \\gamma_{A}\\)"
+  }
+ },
+ "P8672-Q040": {
+  "motivo": "equação reordenada (NaClO + 2 HCl → NaCl + Cl2 + H2O: a seta estava solta no começo); frase partida em dois parágrafos juntada; rodapé removido",
+  "statement_sub": [
+   [
+    "→\\ \\ \\\nNaClO\\ \\(aq\\)\\ \\+\\ 2\\ HCl\\ \\(aq\\)\\ NaCl",
+    "NaClO (aq) + 2 HCl (aq) → NaCl"
+   ],
+   [
+    "\\(l\\)\\\n\\\nPara\\ demonstrar",
+    "(ℓ)\n\nPara demonstrar"
+   ],
+   [
+    "aula\\ de\\\n\\\nnatação",
+    "aula de natação"
+   ]
+  ]
+ },
+ "P8672-Q050": {
+  "motivo": "figuras com títulos e créditos (Debret 1835 / Gê Viana 2020) refeitas como uma imagem recortada da página; itálico da série 'Atualizações traumáticas de Debret' corrigido",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8672_img/P8672-Q050_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\*\\*EXECUÇÃO\\ DA\\ PUNIÇÃO\\*\\*\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n\\{\\{img:2\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "\\*Atualizações\\ traumáticas\\*\\ \\*de\\ Debret\\*",
+    "*Atualizações traumáticas de Debret*"
+   ]
+  ]
+ },
+ "P8672-Q056": {
+  "motivo": "dois quadros (reportagem e artigo de opinião) estavam com as colunas embaralhadas: texto reescrito na ordem certa, lendo o recorte; tabela 'Horas trabalhadas semanais' (img1) conferida; 'justi!car'/'tra!cados' (ligatura fi) corrigidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Reportagem**\n\n**BRASILEIRO TRABALHA MENOS QUE A MÉDIA MUNDIAL**\n\nEm comparação com o resto do mundo, o brasileiro não trabalha muito. Nem pode ser considerado particularmente esforçado. Veja os *rankings* a seguir:\n\n{{img:1}}\n\nAdaptado de folha.uol.com.br, 21/02/2026.\n\n**Artigo de opinião**\n\n**O BRASILEIRO É PREGUIÇOSO?**\n\nPara o estudo que fundamenta a reportagem publicada na *Folha de S. Paulo*, em 21/02/2026, o que explicaria o “desvio brasileiro” por menos trabalho seria, nota-se, uma “questão cultural”, isto é, “uma preferência por mais quantidade de lazer”. Da literatura à colonização, o mito da preguiça do brasileiro foi historicamente cunhado para justificar a exploração do trabalho alheio ou dela zombar. Massacrados, povos indígenas foram gradualmente substituídos no Brasil por africanos e seus descendentes não por uma inaptidão daqueles ao trabalho escravo, mas por ser mais conveniente controlar africanos traficados ao Brasil do que povos originários.\n\nNas entrelinhas da objetividade econométrica, encontra-se escondido o reavivamento acrítico do mito colonial da preguiça em pleno século XXI. Deixo aos economistas e técnicos a crítica aos números: brasileiro trabalha mais do que países desenvolvidos europeus, mais do que os E.U.A., mais do que o esperado contando determinantes institucionais. E a pesquisa ignora tempo de deslocamento, que, em São Paulo, chega a mais de duas horas. Quando deixamos os números falarem sem contexto, o que nos resta é o mito, não a verdade.\n\n{{fonte:1}}\n\nO *ranking* retirado da reportagem despertou críticas e reações, como a de Thiago Amparo, no artigo de opinião, que chamou a atenção para duas narrativas recorrentes na história brasileira.  \nEssas narrativas são:"
+   ]
+  ]
+ }
+}

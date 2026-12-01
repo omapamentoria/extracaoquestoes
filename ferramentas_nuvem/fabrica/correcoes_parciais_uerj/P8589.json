@@ -1,0 +1,35 @@
+{
+ "P8589-Q001": {
+  "motivo": "conferido no recorte: enunciado e alternativas completos; 'TEXTO BASE' era só rótulo de rodapé da página"
+ },
+ "P8589-Q009": {
+  "motivo": "conferido no recorte: mapa inteiro com legenda e título; fontes depois da figura; rodapé 'LINGUAGENS' removido da alternativa D",
+  "alternativas": {
+   "D": "acentuada fragmentação fundiária da propriedade rural"
+  }
+ },
+ "P8589-Q041": {
+  "motivo": "conferido no recorte: glicose (img1) + hemoglobina ⇌ glicada + H2O (img2) na ordem certa; rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "aldeído"
+  }
+ },
+ "P8589-Q050": {
+  "motivo": "conferido no recorte: charge inteira; 'digital.bbm.usp.br' é o crédito, que fica logo abaixo da imagem (posição certa)"
+ },
+ "P8589-Q053": {
+  "motivo": "figura estava cortada (sem títulos e legendas): refeita a partir do recorte da página (duas imagens com títulos e créditos)",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8589_img/P8589-Q053_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\n\\{\\{fonte:1\\}\\}\\\n\\\n",
+    "{{imgx:1}}\n\n"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "P8598-Q001": {
+  "motivo": "conferido no recorte: 'TEXTO BASE' era só rótulo de rodapé da página"
+ },
+ "P8598-Q004": {
+  "motivo": "enunciado estava contaminado com o começo da questão 5 (parágrafo 'O próprio conceito de tempo...' e alternativa A com texto de outra questão): removido; alternativas A–D refeitas com as 4 fotos na ordem certa (A=img2 Lapa, B=img1 Brasília, C=img3, D=img4, conferido nas imagens)",
+  "statement_sub": [
+   [
+    "\\*\\*\\*O\\ próprio\\ conceito\\ de\\ tempo\\ passou\\ por\\ revoluções\\.\\ Até\\ o\\ começo\\ do\\ século\\ 20,\\ a\\ física\\ o\\*\\*\\*\\\n\\\n",
+    ""
+   ],
+   [
+    "\\\n\\\n\\(B\\)",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:2}}"
+   ],
+   [
+    "B",
+    "{{img:1}}"
+   ],
+   [
+    "C",
+    "{{img:3}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ]
+  ]
+ },
+ "P8598-Q032": {
+  "motivo": "gráfico conferido; '5' solto no fim do enunciado (é o rótulo do eixo, já dentro da figura) removido; alternativas lidas no recorte: 5/2, 3, 7/2, 4; rodapé removido",
+  "statement_sub": [
+   [
+    "cujo\\ valor\\ é:\\\n\\\n5",
+    "cujo valor é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{5}{2}\\)",
+   "B": "3",
+   "C": "\\(\\frac{7}{2}\\)",
+   "D": "4"
+  }
+ },
+ "P8598-Q047": {
+  "motivo": "a imagem tinha o título e o texto ao lado dentro dela: foto recortada só com crédito, título e parágrafos transcritos na ordem; alternativa D limpa (tinha começo da questão seguinte)",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q047_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nIanomâmi\\.\\ Talvez\\ você\\ nunca\\ tenha\\ ouvido\\ falar\\ nesse\\ nome\\.\\ Pois\\ saiba\\ que\\\n\\\na\\ proteger",
+    "**NÃO DEIXEM ACABAR COM OS IANOMÂMIS**\n\n{{imgx:1}}\n\nIanomâmi. Talvez você nunca tenha ouvido falar nesse nome. Pois saiba que é o nome genérico de cerca de 8 400 brasileiros, gente boa que vive em 203 cabanas, no interior da floresta tropical, bem na fronteira com a Venezuela. Formam 14% da população de Roraima e encontram-se ainda no Amazonas.\n\nOs ianomâmis correm no momento um grande risco e estão precisando de você. Cabe a você interessar-se pelo projeto de um grupo de antropólogos, juristas, médicos e jornalistas, que visa a proteger"
+   ]
+  ],
+  "alternativas": {
+   "D": "lucratividade de empresas privadas"
+  }
+ },
+ "P8598-Q050": {
+  "motivo": "começo do texto-base ('Segundo as projeções da ONU, a população mundial') que faltava incluído; título 'MEGACIDADES NO MUNDO' fica acima do mapa (posição certa), mapa e legenda inteiros",
+  "statement_sub": [
+   [
+    "\\A",
+    "Segundo as projeções da Organização das Nações Unidas (ONU), a população mundial "
+   ]
+  ]
+ },
+ "P8598-Q051": {
+  "motivo": "conferido no recorte: cartaz inteiro, crédito 'memorialdademocracia.com.br' logo abaixo; alternativa D limpa (tinha título da questão seguinte)",
+  "alternativas": {
+   "D": "supervisão administrativa da mão de obra, de treinamentos e da terceirização"
+  }
+ },
+ "P8598-Q054": {
+  "motivo": "começo do texto ('Há quem desdenhe das imagens...') que faltava incluído; alternativas A–D refeitas como imagens recortadas da página (cada pintura com sua legenda); lixo na alternativa A removido",
+  "statement_sub": [
+   [
+    "\\A",
+    "Há quem desdenhe das imagens e das representações visuais. Há quem alegue que elas não "
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x4.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ]
+  ]
+ }
+}
