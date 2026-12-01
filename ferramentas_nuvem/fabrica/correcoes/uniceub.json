@@ -1,0 +1,631 @@
+{
+ "P7380-Q054": {
+  "motivo": "a proposta de redação (REDAÇÃO, textos 1 a 3, fontes e título) veio depois da alternativa E e as fontes dela no começo/meio do enunciado; retirada (redação não é questão objetiva); conferido no recorte",
+  "fontes": [],
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*(?i:redação)\\*\\*\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P7384-Q054": {
+  "motivo": "a proposta de redação (REDAÇÃO, textos 1 a 3, fontes e título) veio depois da alternativa E e as fontes dela no começo/meio do enunciado; retirada (redação não é questão objetiva); conferido no recorte",
+  "fontes": [],
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*(?i:redação)\\*\\*\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P7386-Q054": {
+  "motivo": "a proposta de redação (REDAÇÃO, textos 1 a 3, fontes e título) veio depois da alternativa E e as fontes dela no começo/meio do enunciado; retirada (redação não é questão objetiva); conferido no recorte",
+  "fontes": [],
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*(?i:redação)\\*\\*\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P7388-Q054": {
+  "motivo": "a proposta de redação (REDAÇÃO, textos 1 a 3, fontes e título) veio depois da alternativa E e as fontes dela no começo/meio do enunciado; retirada (redação não é questão objetiva); conferido no recorte",
+  "fontes": [],
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)(?:\\n\\n\\{\\{fonte:\\d+\\}\\})+(?=\\n\\nSabendo que a área)",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*(?i:redação)\\*\\*\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P7382-Q054": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano, a circunferência λ<sub>B</sub> é tangente às circunferências λ<sub>A</sub> e λ<sub>C</sub>, sendo o raio dessas três circunferências igual a 2 cm. A circunferência λ<sub>D</sub> é tangente às circunferências λ<sub>A</sub> e λ<sub>C</sub>, e a distância entre os centros das circunferências λ<sub>B</sub> e λ<sub>D</sub> é 6 cm. Os centros dessas quatro circunferências determinam o quadrilátero ABCD, e a diagonal AC do quadrilátero ABCD é tangente à circunferência λ<sub>B</sub>, conforme mostra a figura a seguir.\n\n{{img:1}}\n\nO raio da circunferência λ<sub>D</sub> mede"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(4(\\sqrt{3}-1)\\) cm",
+   "B": "\\(2(\\sqrt{7}-1)\\) cm",
+   "C": "\\(2(4-\\sqrt{6})\\) cm",
+   "D": "\\(2(3-\\sqrt{3})\\) cm",
+   "E": "\\(4(\\sqrt{7}-2)\\) cm"
+  },
+  "motivo": "enunciado (índices A, B, C, D das circunferências misturados no texto) e alternativas (raízes desenhadas) lidos no recorte; a proposta de redação (depois da alternativa E) retirada",
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P7380-Q001": {
+  "apos_alternativas": "",
+  "motivo": "texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 2–4' grudado nela) levado para as questões 002/003/004",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": []
+ },
+ "P7380-Q002": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *Úrsula* (1859), da escritora maranhense Maria Firmina dos Reis, para responder às questões de **02** a **04**. No trecho, a personagem Mãe Susana, negra escravizada, revela a seu filho como foi capturada na África e enviada ao Brasil.\n\n*Vou contar-te o meu cativeiro.*\n\n*Tinha chegado o tempo da colheita, e o milho e o inhame* *e o amendoim eram em abundância nas nossas roças. Era* *um destes dias em que a natureza parece entregar-se toda* *a brandos folgares, era uma manhã risonha, e bela, como* *o rosto de um infante, entretanto eu tinha um peso enorme* *no coração. Sim, eu estava triste, e não sabia a que atribuir* *minha tristeza. Era a primeira vez que me afligia tão incom-* *preensível pesar. Minha filha sorria-se para mim, era ela gen-* *tilzinha, e em sua inocência semelhava um anjo. Desgraçada* *de mim! Deixei-a nos braços de minha mãe, e fui-me à roça* *colher milho. Ah, nunca mais devia eu vê-la.*\n\n*Ainda não tinha vencido cem braças do caminho, quan-* *do um assobio, que repercutiu nas matas, me veio orientar* *acerca do perigo eminente que aí me aguardava. E logo dois* *homens apareceram, e amarraram-me com cordas. Era uma* *prisioneira — era uma escrava! Foi embalde*<sup>1</sup> *que supliquei* *em nome de minha filha, que me restituíssem a liberdade:* *os bárbaros sorriam-se das minhas lágrimas, e olhavam-me* *sem compaixão. Julguei enlouquecer, julguei morrer, mas* *não me foi possível... A sorte me reservava ainda longos* *combates. Quando me arrancaram daqueles lugares, onde* *tudo me ficava — pátria, esposo, mãe e filha, e liberdade!* *Meu Deus, o que se passou no fundo da minha alma, só vós* *o pudestes avaliar!*\n\n*Meteram-me a mim e a mais trezentos companheiros* *de infortúnio e de cativeiro no estreito e infecto porão de um* *navio. Trinta dias de cruéis tormentos, e de falta absoluta* *de tudo quanto é mais necessário à vida passamos nessa* *sepultura, até que abordamos às praias brasileiras. Para* *caber a mercadoria humana no porão fomos amarrados em* *pé, e, para que não houvesse receio de revolta, acorren-* *tados como os animais ferozes das nossas matas, que se* *levam para recreio dos potentados da Europa: davam-nos* *a água imunda, podre e dada com mesquinhez, a comida* *má e ainda mais porca; vimos morrer ao nosso lado muitos* *companheiros à falta de ar, de alimento e de água. É horrí-* *vel lembrar que criaturas humanas tratem a seus semelhan-* *tes assim, e que não lhes doa a consciência de levá-los à* *sepultura asfixiados e famintos!*\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7380-Q001) posto no começo da questão; hífen de quebra de linha; hífens de quebra de linha do trecho de Úrsula (incom-preensível etc.) juntados; linhas do trecho unidas",
+  "fontes": [
+   "(*Úrsula*, 2018.) <sup>1</sup> embalde: em vão."
+  ],
+  "alt_sub": {
+   "C": [
+    "sobrevalo\\-rizar",
+    "sobrevalorizar"
+   ]
+  },
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\*\\s\\*(?=[a-zà-ú])",
+    ""
+   ],
+   [
+    "(?<=\\S)\\*\\s\\*(?=\\S)",
+    " "
+   ]
+  ]
+ },
+ "P7380-Q003": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *Úrsula* (1859), da escritora maranhense Maria Firmina dos Reis, para responder às questões de **02** a **04**. No trecho, a personagem Mãe Susana, negra escravizada, revela a seu filho como foi capturada na África e enviada ao Brasil.\n\n*Vou contar-te o meu cativeiro.*\n\n*Tinha chegado o tempo da colheita, e o milho e o inhame* *e o amendoim eram em abundância nas nossas roças. Era* *um destes dias em que a natureza parece entregar-se toda* *a brandos folgares, era uma manhã risonha, e bela, como* *o rosto de um infante, entretanto eu tinha um peso enorme* *no coração. Sim, eu estava triste, e não sabia a que atribuir* *minha tristeza. Era a primeira vez que me afligia tão incom-* *preensível pesar. Minha filha sorria-se para mim, era ela gen-* *tilzinha, e em sua inocência semelhava um anjo. Desgraçada* *de mim! Deixei-a nos braços de minha mãe, e fui-me à roça* *colher milho. Ah, nunca mais devia eu vê-la.*\n\n*Ainda não tinha vencido cem braças do caminho, quan-* *do um assobio, que repercutiu nas matas, me veio orientar* *acerca do perigo eminente que aí me aguardava. E logo dois* *homens apareceram, e amarraram-me com cordas. Era uma* *prisioneira — era uma escrava! Foi embalde*<sup>1</sup> *que supliquei* *em nome de minha filha, que me restituíssem a liberdade:* *os bárbaros sorriam-se das minhas lágrimas, e olhavam-me* *sem compaixão. Julguei enlouquecer, julguei morrer, mas* *não me foi possível... A sorte me reservava ainda longos* *combates. Quando me arrancaram daqueles lugares, onde* *tudo me ficava — pátria, esposo, mãe e filha, e liberdade!* *Meu Deus, o que se passou no fundo da minha alma, só vós* *o pudestes avaliar!*\n\n*Meteram-me a mim e a mais trezentos companheiros* *de infortúnio e de cativeiro no estreito e infecto porão de um* *navio. Trinta dias de cruéis tormentos, e de falta absoluta* *de tudo quanto é mais necessário à vida passamos nessa* *sepultura, até que abordamos às praias brasileiras. Para* *caber a mercadoria humana no porão fomos amarrados em* *pé, e, para que não houvesse receio de revolta, acorren-* *tados como os animais ferozes das nossas matas, que se* *levam para recreio dos potentados da Europa: davam-nos* *a água imunda, podre e dada com mesquinhez, a comida* *má e ainda mais porca; vimos morrer ao nosso lado muitos* *companheiros à falta de ar, de alimento e de água. É horrí-* *vel lembrar que criaturas humanas tratem a seus semelhan-* *tes assim, e que não lhes doa a consciência de levá-los à* *sepultura asfixiados e famintos!*\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7380-Q001) posto no começo da questão; hífens de quebra de linha do trecho de Úrsula (incom-preensível etc.) juntados; linhas do trecho unidas",
+  "fontes": [
+   "(*Úrsula*, 2018.) <sup>1</sup> embalde: em vão."
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\*\\s\\*(?=[a-zà-ú])",
+    ""
+   ],
+   [
+    "(?<=\\S)\\*\\s\\*(?=\\S)",
+    " "
+   ]
+  ]
+ },
+ "P7380-Q004": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *Úrsula* (1859), da escritora maranhense Maria Firmina dos Reis, para responder às questões de **02** a **04**. No trecho, a personagem Mãe Susana, negra escravizada, revela a seu filho como foi capturada na África e enviada ao Brasil.\n\n*Vou contar-te o meu cativeiro.*\n\n*Tinha chegado o tempo da colheita, e o milho e o inhame* *e o amendoim eram em abundância nas nossas roças. Era* *um destes dias em que a natureza parece entregar-se toda* *a brandos folgares, era uma manhã risonha, e bela, como* *o rosto de um infante, entretanto eu tinha um peso enorme* *no coração. Sim, eu estava triste, e não sabia a que atribuir* *minha tristeza. Era a primeira vez que me afligia tão incom-* *preensível pesar. Minha filha sorria-se para mim, era ela gen-* *tilzinha, e em sua inocência semelhava um anjo. Desgraçada* *de mim! Deixei-a nos braços de minha mãe, e fui-me à roça* *colher milho. Ah, nunca mais devia eu vê-la.*\n\n*Ainda não tinha vencido cem braças do caminho, quan-* *do um assobio, que repercutiu nas matas, me veio orientar* *acerca do perigo eminente que aí me aguardava. E logo dois* *homens apareceram, e amarraram-me com cordas. Era uma* *prisioneira — era uma escrava! Foi embalde*<sup>1</sup> *que supliquei* *em nome de minha filha, que me restituíssem a liberdade:* *os bárbaros sorriam-se das minhas lágrimas, e olhavam-me* *sem compaixão. Julguei enlouquecer, julguei morrer, mas* *não me foi possível... A sorte me reservava ainda longos* *combates. Quando me arrancaram daqueles lugares, onde* *tudo me ficava — pátria, esposo, mãe e filha, e liberdade!* *Meu Deus, o que se passou no fundo da minha alma, só vós* *o pudestes avaliar!*\n\n*Meteram-me a mim e a mais trezentos companheiros* *de infortúnio e de cativeiro no estreito e infecto porão de um* *navio. Trinta dias de cruéis tormentos, e de falta absoluta* *de tudo quanto é mais necessário à vida passamos nessa* *sepultura, até que abordamos às praias brasileiras. Para* *caber a mercadoria humana no porão fomos amarrados em* *pé, e, para que não houvesse receio de revolta, acorren-* *tados como os animais ferozes das nossas matas, que se* *levam para recreio dos potentados da Europa: davam-nos* *a água imunda, podre e dada com mesquinhez, a comida* *má e ainda mais porca; vimos morrer ao nosso lado muitos* *companheiros à falta de ar, de alimento e de água. É horrí-* *vel lembrar que criaturas humanas tratem a seus semelhan-* *tes assim, e que não lhes doa a consciência de levá-los à* *sepultura asfixiados e famintos!*\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7380-Q001) posto no começo da questão; hífens de quebra de linha do trecho de Úrsula (incom-preensível etc.) juntados; linhas do trecho unidas",
+  "fontes": [
+   "(*Úrsula*, 2018.) <sup>1</sup> embalde: em vão."
+  ],
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\*\\s\\*(?=[a-zà-ú])",
+    ""
+   ],
+   [
+    "(?<=\\S)\\*\\s\\*(?=\\S)",
+    " "
+   ]
+  ]
+ },
+ "P7386-Q001": {
+  "apos_alternativas": "",
+  "motivo": "texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 2–6' grudado nela) levado para as questões 002/003/004/005/006",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": []
+ },
+ "P7386-Q002": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *O Karaíba: Uma história do* *pré-Brasil*, de Daniel Munduruku, para responder às questões de **02** a **06**.\n\n1 O sol nem tinha dado cores à floresta quando Perna Solta pulou de sua rede. Não conseguia dormir havia muitos dias por causa dos burburinhos que se ouvia na aldeia. Havia medo e revolta espalhados pelo ar, e ele não compreendia direito o que se passava.\n\nSaiu da casa logo após atiçar o fogo que estava ficando fraco e deixando seus outros habitantes com frio. Havia chovido na noite anterior, e uma brisa violenta tinha se abatido sobre as casas, gerando nas pessoas espanto e temor. Mesmo a pequena Yrá, sua irmã mais jovem, que sempre teve espírito de bravura, ficou recolhida no colo da mãe, mirando o horizonte com olhos arregalados. O que estaria por acontecer?\n\nO jovem foi até a beira do rio que banha sua aldeia e aco-corou-se, enquanto percebia que o alvoroço da noite anterior estava refletido também nas calmas águas daquele parente. Mesmo assim, fitou o rio e deixou que seus pensamentos voltassem para um passado próximo, a fim de que refrescas-sem sua memória e lhe ajudassem a entender o que estava acontecendo.\n\nLembrou do velho Karaíba, que havia passado por sua aldeia há pouco tempo e tinha dito coisas assustadoras que aconteceriam dentro em breve. Entre elas, disse que aquele mundo conhecido por todos acabaria e tudo seria destruído pela passagem de um grande monstro vindo de outros cantos. 5 Ele disse: “Minhas visões trazem sinais terríveis. Não sobrarão nem vestígios de nossa passagem sobre esta terra onde nossos pais viveram. O monstro virá e destruirá nossa memória e nossos caminhos. Tudo será revirado: as águas, a terra, os animais, as plantas, os lugares sagrados. Tudo.”\n\nForam palavras fortes, que abalaram a comunidade, e muitos acreditavam que a tempestade dos últimos dias tinha sido o sinal desses acontecimentos.\n\nPerna Solta nunca tinha visto seu povo chorar que não fosse por luto ou ritual. Nunca havia presenciado fortes guerreiros amedrontados. O que haveria mesmo de acontecer? Estariam preparados para um tempo novo que começaria amanhã?\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7386-Q001) posto no começo da questão",
+  "fontes": [
+   "(*O Karaíba: Uma história do pré-Brasil*, 2018.)"
+  ]
+ },
+ "P7386-Q003": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *O Karaíba: Uma história do* *pré-Brasil*, de Daniel Munduruku, para responder às questões de **02** a **06**.\n\n1 O sol nem tinha dado cores à floresta quando Perna Solta pulou de sua rede. Não conseguia dormir havia muitos dias por causa dos burburinhos que se ouvia na aldeia. Havia medo e revolta espalhados pelo ar, e ele não compreendia direito o que se passava.\n\nSaiu da casa logo após atiçar o fogo que estava ficando fraco e deixando seus outros habitantes com frio. Havia chovido na noite anterior, e uma brisa violenta tinha se abatido sobre as casas, gerando nas pessoas espanto e temor. Mesmo a pequena Yrá, sua irmã mais jovem, que sempre teve espírito de bravura, ficou recolhida no colo da mãe, mirando o horizonte com olhos arregalados. O que estaria por acontecer?\n\nO jovem foi até a beira do rio que banha sua aldeia e aco-corou-se, enquanto percebia que o alvoroço da noite anterior estava refletido também nas calmas águas daquele parente. Mesmo assim, fitou o rio e deixou que seus pensamentos voltassem para um passado próximo, a fim de que refrescas-sem sua memória e lhe ajudassem a entender o que estava acontecendo.\n\nLembrou do velho Karaíba, que havia passado por sua aldeia há pouco tempo e tinha dito coisas assustadoras que aconteceriam dentro em breve. Entre elas, disse que aquele mundo conhecido por todos acabaria e tudo seria destruído pela passagem de um grande monstro vindo de outros cantos. 5 Ele disse: “Minhas visões trazem sinais terríveis. Não sobrarão nem vestígios de nossa passagem sobre esta terra onde nossos pais viveram. O monstro virá e destruirá nossa memória e nossos caminhos. Tudo será revirado: as águas, a terra, os animais, as plantas, os lugares sagrados. Tudo.”\n\nForam palavras fortes, que abalaram a comunidade, e muitos acreditavam que a tempestade dos últimos dias tinha sido o sinal desses acontecimentos.\n\nPerna Solta nunca tinha visto seu povo chorar que não fosse por luto ou ritual. Nunca havia presenciado fortes guerreiros amedrontados. O que haveria mesmo de acontecer? Estariam preparados para um tempo novo que começaria amanhã?\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7386-Q001) posto no começo da questão",
+  "fontes": [
+   "(*O Karaíba: Uma história do pré-Brasil*, 2018.)"
+  ]
+ },
+ "P7386-Q004": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *O Karaíba: Uma história do* *pré-Brasil*, de Daniel Munduruku, para responder às questões de **02** a **06**.\n\n1 O sol nem tinha dado cores à floresta quando Perna Solta pulou de sua rede. Não conseguia dormir havia muitos dias por causa dos burburinhos que se ouvia na aldeia. Havia medo e revolta espalhados pelo ar, e ele não compreendia direito o que se passava.\n\nSaiu da casa logo após atiçar o fogo que estava ficando fraco e deixando seus outros habitantes com frio. Havia chovido na noite anterior, e uma brisa violenta tinha se abatido sobre as casas, gerando nas pessoas espanto e temor. Mesmo a pequena Yrá, sua irmã mais jovem, que sempre teve espírito de bravura, ficou recolhida no colo da mãe, mirando o horizonte com olhos arregalados. O que estaria por acontecer?\n\nO jovem foi até a beira do rio que banha sua aldeia e aco-corou-se, enquanto percebia que o alvoroço da noite anterior estava refletido também nas calmas águas daquele parente. Mesmo assim, fitou o rio e deixou que seus pensamentos voltassem para um passado próximo, a fim de que refrescas-sem sua memória e lhe ajudassem a entender o que estava acontecendo.\n\nLembrou do velho Karaíba, que havia passado por sua aldeia há pouco tempo e tinha dito coisas assustadoras que aconteceriam dentro em breve. Entre elas, disse que aquele mundo conhecido por todos acabaria e tudo seria destruído pela passagem de um grande monstro vindo de outros cantos. 5 Ele disse: “Minhas visões trazem sinais terríveis. Não sobrarão nem vestígios de nossa passagem sobre esta terra onde nossos pais viveram. O monstro virá e destruirá nossa memória e nossos caminhos. Tudo será revirado: as águas, a terra, os animais, as plantas, os lugares sagrados. Tudo.”\n\nForam palavras fortes, que abalaram a comunidade, e muitos acreditavam que a tempestade dos últimos dias tinha sido o sinal desses acontecimentos.\n\nPerna Solta nunca tinha visto seu povo chorar que não fosse por luto ou ritual. Nunca havia presenciado fortes guerreiros amedrontados. O que haveria mesmo de acontecer? Estariam preparados para um tempo novo que começaria amanhã?\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7386-Q001) posto no começo da questão",
+  "fontes": [
+   "(*O Karaíba: Uma história do pré-Brasil*, 2018.)"
+  ]
+ },
+ "P7386-Q005": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *O Karaíba: Uma história do* *pré-Brasil*, de Daniel Munduruku, para responder às questões de **02** a **06**.\n\n1 O sol nem tinha dado cores à floresta quando Perna Solta pulou de sua rede. Não conseguia dormir havia muitos dias por causa dos burburinhos que se ouvia na aldeia. Havia medo e revolta espalhados pelo ar, e ele não compreendia direito o que se passava.\n\nSaiu da casa logo após atiçar o fogo que estava ficando fraco e deixando seus outros habitantes com frio. Havia chovido na noite anterior, e uma brisa violenta tinha se abatido sobre as casas, gerando nas pessoas espanto e temor. Mesmo a pequena Yrá, sua irmã mais jovem, que sempre teve espírito de bravura, ficou recolhida no colo da mãe, mirando o horizonte com olhos arregalados. O que estaria por acontecer?\n\nO jovem foi até a beira do rio que banha sua aldeia e aco-corou-se, enquanto percebia que o alvoroço da noite anterior estava refletido também nas calmas águas daquele parente. Mesmo assim, fitou o rio e deixou que seus pensamentos voltassem para um passado próximo, a fim de que refrescas-sem sua memória e lhe ajudassem a entender o que estava acontecendo.\n\nLembrou do velho Karaíba, que havia passado por sua aldeia há pouco tempo e tinha dito coisas assustadoras que aconteceriam dentro em breve. Entre elas, disse que aquele mundo conhecido por todos acabaria e tudo seria destruído pela passagem de um grande monstro vindo de outros cantos. 5 Ele disse: “Minhas visões trazem sinais terríveis. Não sobrarão nem vestígios de nossa passagem sobre esta terra onde nossos pais viveram. O monstro virá e destruirá nossa memória e nossos caminhos. Tudo será revirado: as águas, a terra, os animais, as plantas, os lugares sagrados. Tudo.”\n\nForam palavras fortes, que abalaram a comunidade, e muitos acreditavam que a tempestade dos últimos dias tinha sido o sinal desses acontecimentos.\n\nPerna Solta nunca tinha visto seu povo chorar que não fosse por luto ou ritual. Nunca havia presenciado fortes guerreiros amedrontados. O que haveria mesmo de acontecer? Estariam preparados para um tempo novo que começaria amanhã?\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7386-Q001) posto no começo da questão",
+  "fontes": [
+   "(*O Karaíba: Uma história do pré-Brasil*, 2018.)"
+  ]
+ },
+ "P7386-Q006": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *O Karaíba: Uma história do* *pré-Brasil*, de Daniel Munduruku, para responder às questões de **02** a **06**.\n\n1 O sol nem tinha dado cores à floresta quando Perna Solta pulou de sua rede. Não conseguia dormir havia muitos dias por causa dos burburinhos que se ouvia na aldeia. Havia medo e revolta espalhados pelo ar, e ele não compreendia direito o que se passava.\n\nSaiu da casa logo após atiçar o fogo que estava ficando fraco e deixando seus outros habitantes com frio. Havia chovido na noite anterior, e uma brisa violenta tinha se abatido sobre as casas, gerando nas pessoas espanto e temor. Mesmo a pequena Yrá, sua irmã mais jovem, que sempre teve espírito de bravura, ficou recolhida no colo da mãe, mirando o horizonte com olhos arregalados. O que estaria por acontecer?\n\nO jovem foi até a beira do rio que banha sua aldeia e aco-corou-se, enquanto percebia que o alvoroço da noite anterior estava refletido também nas calmas águas daquele parente. Mesmo assim, fitou o rio e deixou que seus pensamentos voltassem para um passado próximo, a fim de que refrescas-sem sua memória e lhe ajudassem a entender o que estava acontecendo.\n\nLembrou do velho Karaíba, que havia passado por sua aldeia há pouco tempo e tinha dito coisas assustadoras que aconteceriam dentro em breve. Entre elas, disse que aquele mundo conhecido por todos acabaria e tudo seria destruído pela passagem de um grande monstro vindo de outros cantos. 5 Ele disse: “Minhas visões trazem sinais terríveis. Não sobrarão nem vestígios de nossa passagem sobre esta terra onde nossos pais viveram. O monstro virá e destruirá nossa memória e nossos caminhos. Tudo será revirado: as águas, a terra, os animais, as plantas, os lugares sagrados. Tudo.”\n\nForam palavras fortes, que abalaram a comunidade, e muitos acreditavam que a tempestade dos últimos dias tinha sido o sinal desses acontecimentos.\n\nPerna Solta nunca tinha visto seu povo chorar que não fosse por luto ou ritual. Nunca havia presenciado fortes guerreiros amedrontados. O que haveria mesmo de acontecer? Estariam preparados para um tempo novo que começaria amanhã?\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7386-Q001) posto no começo da questão",
+  "fontes": [
+   "(*O Karaíba: Uma história do pré-Brasil*, 2018.)"
+  ]
+ },
+ "P7380-Q043": {
+  "motivo": "texto-base do freezer: o vetor F (imagem pequena solta no meio da frase) trocado por KaTeX, como na Q42",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:1\\}\\}\\n\\n(?=aplicando-se uma força ao puxador)",
+    " "
+   ],
+   [
+    "aplicando-se uma força ao puxador",
+    "aplicando-se uma força \\(\\vec{F}\\) ao puxador"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7382-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a frase da apresentadora de televisão Oprah Winfrey.\n\n{{img:1}}\n\n(https://scrolldroll.com)\n\nDe acordo com Oprah Winfrey, deve-se:"
+   ]
+  ],
+  "alternativas": {
+   "A": "ignorar as feridas e focar no futuro.",
+   "B": "transformar as feridas em sabedoria.",
+   "C": "reconhecer a inevitabilidade dos conflitos.",
+   "D": "buscar incessantemente a sabedoria.",
+   "E": "evitar conflitos e agir com sabedoria."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "motivo": "a tirinha Garfield (texto-base das questões 13 e 14, coluna da direita) e o cabeçalho dela estavam misturados à questão 12; retirados e levados às questões 13 e 14; conferido no recorte",
+  "fontes": []
+ },
+ "P7382-Q013": {
+  "motivo": "texto-base (tirinha Garfield, que o extrator ligou à Q12) posto no começo da questão",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tirinha do cartunista Jim Davis para responder às questões **13** e **14**.\n\n{{imgx:1}}\n\n(*Garfield at large*, 2012. Adaptado.)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UniCEUB/2025/P7382/img/Q012_img2.png"
+  ]
+ },
+ "P7382-Q014": {
+  "motivo": "texto-base (tirinha Garfield, que o extrator ligou à Q12) posto no começo da questão",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tirinha do cartunista Jim Davis para responder às questões **13** e **14**.\n\n{{imgx:1}}\n\n(*Garfield at large*, 2012. Adaptado.)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UniCEUB/2025/P7382/img/Q012_img2.png"
+  ]
+ },
+ "P7380-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a tabela em que são apresentadas quatro misturas com os respectivos processos de separação a que foram submetidas.\n\n| Misturas | Processos de separação |\n|---|---|\n| 1. Água e acetona | Destilação fracionada |\n| 2. Água e óleo de cozinha | Decantação |\n| 3. Areia e sal de cozinha | Flotação |\n| 4. Ferro e alumínio | Separação magnética |\n\nLevando-se em conta as misturas apresentadas na tabela, os processos corretos de separação foram empregados somente nas misturas"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "tabela (linhas 1 e 4 tinham ficado dentro da imagem e as 2 e 3 soltas) transcrita do recorte; imagem retirada"
+ },
+ "P7380-Q018": {
+  "motivo": "conferido no recorte: tabela \"Desembarque de africanos escravizados no Brasil\" mantida como imagem (conferida); nada a mudar"
+ },
+ "P7380-Q036": {
+  "motivo": "conferido no recorte: estrutura da penicilina G (figura) e legenda \"penicilina G\"; nada a mudar"
+ },
+ "P7380-Q042": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto para responder às questões **42** e **43**.\n\nUm estabelecimento adquire um freezer novo, que possui uma porta de massa desprezível e abertura horizontal, cujas dimensões estão apresentadas na figura 1. O freezer é ligado pela primeira vez, estando o ar em seu interior nas mesmas condições do ambiente do estabelecimento: 27 ºC a 1,00 × 10<sup>5</sup> Pa. Alguns minutos após ter sido ligado e hermeticamente fechado, o freezer é aberto pela primeira vez aplicando-se uma força \\(\\vec{F}\\) ao puxador da porta, perpendicularmente à superfície da mesma, conforme a figura 2.\n\n{{img:2}}\n\n{{img:3}}\n\nA aplicação da força foi necessária, pois, devido à queda de temperatura do ar no interior do freezer, sua pressão havia atingido o valor de 0,99 × 10<sup>5</sup> Pa.\n\nSabendo que a diferença de pressão, ΔP, entre o ambiente do estabelecimento e o interior do freezer é responsável por uma força \\(\\vec{F}_P\\) (= ΔP × A), aplicada ao centro da porta, e desconsiderando quaisquer outros efeitos, o valor mínimo de \\(\\vec{F}\\) para que a porta possa ser aberta deve ser de"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   4
+  ],
+  "motivo": "símbolos de vetor (F⃗, F⃗P) desenhados no meio do texto transcritos em KaTeX; as figuras 1 e 2 mantidas; lido no recorte"
+ },
+ "P7380-Q051": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere que dois números possuem dois algarismos em comum se dois algarismos de um número também são algarismos do outro número. Por exemplo, 13 e 31 são números com dois algarismos em comum. Considere que dois números possuem um algarismo em comum se apenas um dos algarismos de um número também for algarismo do outro número. Por exemplo, 23 e 31 são números com um algarismo em comum. Alfredo escolheu, de maneira aleatória, um número do conjunto {13, 17, 19, 23}. Marcelo escolheu, de maneira aleatória, um número do conjunto {31, 37, 41, 43, 47}.\n\nQual a probabilidade de os números escolhidos por esses garotos terem um algarismo em comum?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{3}\\)",
+   "B": "\\(\\dfrac{3}{4}\\)",
+   "C": "\\(\\dfrac{4}{5}\\)",
+   "D": "\\(\\dfrac{2}{3}\\)",
+   "E": "\\(\\dfrac{3}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas) lidas no recorte; conferido: 12 pares de 20 = 3/5"
+ },
+ "P7380-Q053": {
+  "motivo": "a malha quadriculada com a planificação (figura) tinha virado uma tabela vazia; trocada pelo recorte da figura na página 17",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\|.*\\|\\n\\n(?=O volume desse prisma)",
+    "\n\n{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UniCEUB/2025/P7380/img/X_Q053_fig.png"
+  ]
+ },
+ "P7380-Q031": {
+  "motivo": "hífen de quebra de linha",
+  "statement_sub": [
+   [
+    "colecistec\\-tomia",
+    "colecistectomia"
+   ]
+  ]
+ },
+ "P7382-Q023": {
+  "motivo": "conferido no recorte: climogramas (figura) e \"(https://pt.climate-data.org)\" é a fonte da figura; nada a mudar"
+ },
+ "P7382-Q028": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela a seguir mostra as informações nutricionais encontradas em uma embalagem de leite de vaca comercializado por uma empresa de laticínios.\n\n| Porção: 200 ml (1 copo) | | | |\n|---|---|---|---|\n| Valor energético (kcal) | 61 | Proteínas (g) | 6 |\n| Carboidratos (g) | 9,3 | Gorduras totais (g) | 0 |\n| Açúcares totais (g) | 9,3 | Gorduras saturadas (g) | 0 |\n| Açúcares adicionados (g) | 0 | Gorduras trans (g) | 0 |\n| Lactose (g) | 0 | Fibras alimentares (g) | 0 |\n| Glicose (g) | 4,7 | Sódio (mg) | 130 |\n| Galactose (g) | 4,7 | Cálcio (mg) | 210 |\n\nEssas informações nutricionais na embalagem permitem concluir que, no processamento industrial desse leite, houve"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "tabela cortada na imagem e com restos soltos no texto; transcrita do recorte; imagem retirada"
+ },
+ "P7382-Q036": {
+  "motivo": "conferido no recorte: tabela de potenciais-padrão (semirreações com setas e valores) mantida como imagem; nada a mudar"
+ },
+ "P7382-Q040": {
+  "alternativas": {
+   "A": "\\(K_c = \\dfrac{[\\mathrm{Ni(CO)_4}]}{[\\mathrm{CO}]^4\\cdot[\\mathrm{Ni}]}\\)",
+   "B": "\\(K_c = [\\mathrm{Ni(CO)_4}]\\cdot[\\mathrm{CO}]^4\\)",
+   "C": "\\(K_c = \\dfrac{[\\mathrm{Ni(CO)_4}]}{[\\mathrm{CO}]^4}\\)",
+   "D": "\\(K_c = \\dfrac{[\\mathrm{CO}]}{[\\mathrm{Ni(CO)_4}]}\\)",
+   "E": "\\(K_c = [\\mathrm{Ni}]\\)"
+  },
+  "motivo": "alternativas (Kc com frações e símbolos desenhados) lidas no recorte"
+ },
+ "P7382-Q046": {
+  "motivo": "hífen de quebra de linha; figura conferida",
+  "statement_sub": [
+   [
+    "desliza\\-da",
+    "deslizada"
+   ]
+  ]
+ },
+ "P7382-Q049": {
+  "motivo": "hífen de quebra de linha",
+  "statement_sub": [
+   [
+    "pre\\-miará",
+    "premiará"
+   ]
+  ]
+ },
+ "P7384-Q019": {
+  "motivo": "hífen de quebra de linha",
+  "statement_sub": [
+   [
+    "cons\\-titucionalistas",
+    "constitucionalistas"
+   ]
+  ]
+ },
+ "P7384-Q021": {
+  "motivo": "hífen de quebra de linha (cidade de Cabedelo, PB)",
+  "statement_sub": [
+   [
+    "Cabede\\-lo",
+    "Cabedelo"
+   ]
+  ]
+ },
+ "P7384-Q028": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra a sequência de bases nitrogenadas dos íntrons e éxons que compõem a fita molde de um gene, enquanto a tabela apresenta o código genético com as correspondências estabelecidas entre os códons e os respectivos aminoácidos.\n\nFigura\n\n{{img:1}}\n\nTabela (segunda base nas colunas U, C, A e G)\n\n| Primeira base | U | C | A | G | Terceira base |\n|---|---|---|---|---|---|\n| U | Fen | Ser | Tir | Cis | U |\n|  | Fen | Ser | Tir | Cis | C |\n|  | Leu | Ser | Parada | Parada | A |\n|  | Leu | Ser | Parada | Trp | G |\n| C | Leu | Pro | His | Arg | U |\n|  | Leu | Pro | His | Arg | C |\n|  | Leu | Pro | Gln | Arg | A |\n|  | Leu | Pro | Gln | Arg | G |\n| A | Ile | Tre | Asn | Ser | U |\n|  | Ile | Tre | Asn | Ser | C |\n|  | Ile | Tre | Lis | Arg | A |\n|  | Met | Tre | Lis | Arg | G |\n| G | Val | Ala | Asp | Gli | U |\n|  | Val | Ala | Asp | Gli | C |\n|  | Val | Ala | Glu | Gli | A |\n|  | Val | Ala | Glu | Gli | G |\n\nA sequência de aminoácidos que compõe a proteína expressa por esse gene é:"
+   ]
+  ],
+  "motivo": "a tabela do código genético (códons × aminoácidos) não tinha sido extraída; transcrita do recorte (linhas conferidas); figura das bases (éxon/íntron) mantida como imagem"
+ },
+ "P7384-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao longo da evolução biológica, uma espécie ancestral pode originar duas novas espécies, com características e adaptações relacionadas a ambientes distintos daquele em que o ancestral viveu. O surgimento de novas espécies por alopatria decorre de fenômenos naturais físicos e biológicos que constam na seguinte tabela:\n\n| Letras | Fenômenos naturais |\n|---|---|\n| K | Interrupção do fluxo gênico. |\n| L | Isolamento reprodutivo entre os grupos. |\n| M | Mutações genéticas aleatórias em cada grupo. |\n| N | Isolamento geográfico de grupos da mesma espécie. |\n| O | Seleção natural de novos fenótipos. |\n\nAs letras que representam a ordem cronológica em que esses fenômenos naturais ocorrem ao longo da especiação alopátrica são:"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "tabela com linhas fora do lugar (L, M, O em imagens) transcrita inteira do recorte; hífen de quebra de linha (alopa-tria) corrigido"
+ },
+ "P7384-Q040": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sulfato de amônio, (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, é um composto comumente presente na composição de fertilizantes químicos. Bastante solúvel em água, pode ser transportado pela chuva, agravando a contaminação de rios, lagos e do lençol freático. O sulfato de amônio é formado pela reação entre o ácido sulfúrico (H<sub>2</sub>SO<sub>4</sub>), um ácido forte, e o hidróxido de amônio (NH<sub>4</sub>OH), uma base fraca. Essas substâncias apresentam diferentes níveis de reatividade e impactos ambientais, e por isso é fundamental compreender suas características para avaliar de maneira mais precisa a origem e os efeitos do sulfato de amônio.\n\nSegundo as informações apresentadas no texto, o sulfato de amônio modifica o pH da água porque"
+   ]
+  ],
+  "alternativas": {
+   "A": "o íon sulfato (SO<sub>4</sub><sup>2–</sup>) presente nesse composto hidrolisa, produzindo um ácido fraco.",
+   "B": "leva à formação de base forte e elevação no pH.",
+   "C": "diminui a concentração de íons H<sup>+</sup>.",
+   "D": "o íon amônio (NH<sub>4</sub><sup>+</sup>) presente nesse composto sofre hidrólise, reduzindo o pH.",
+   "E": "os íons presentes nesse composto hidrolisam, neutralizando o pH."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "os íons SO4 2– e NH4 + (desenhados) tinham caído para fora do lugar (alternativas A e D embaralhadas com o enunciado); lido no recorte"
+ },
+ "P7384-Q050": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma escada de 10 m de comprimento está encostada em uma parede vertical formando um ângulo de 60º com o chão.\n\n{{img:1}}\n\nSe o pé dessa escada escorregar até o ângulo formado com o chão passar a ser de 30º, o topo dessa escada terá escorregado"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(5(\\sqrt{3}+1)\\) m",
+   "B": "\\(5\\sqrt{3}-1\\) m",
+   "C": "\\(5(\\sqrt{3}-1)\\) m",
+   "D": "\\(5\\sqrt{3}+1\\) m",
+   "E": "\\(5\\sqrt{3}-2\\) m"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (raízes desenhadas) lidas no recorte; conferido: 10·sen60° − 10·sen30° = 5(√3 − 1)"
+ },
+ "P7384-Q052": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um professor de matemática empilha 64 cubos brancos idênticos do tipo C<sub>1</sub>, formando assim o cubo C<sub>2</sub>, conforme mostra a figura. Todas faces do cubo C<sub>2</sub> serão pintadas na cor azul. Posteriormente o cubo C<sub>2</sub> será desmontado e todos os cubos menores serão colocados em uma urna.\n\n{{img:1}}\n\nNessas condições, a probabilidade de se sortear aleatoriamente um cubo que tenha pelo menos quatro faces da mesma cor é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{31}{32}\\)",
+   "B": "\\(\\dfrac{29}{32}\\)",
+   "C": "\\(\\dfrac{15}{16}\\)",
+   "D": "\\(\\dfrac{27}{32}\\)",
+   "E": "\\(\\dfrac{7}{8}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (frações desenhadas) lidas no recorte; conferido: 56 de 64 cubos = 7/8"
+ },
+ "P7386-Q018": {
+  "motivo": "conferido no recorte: tabela de produção e lucros do café mantida como imagem; nada a mudar"
+ },
+ "P7386-Q021": {
+  "motivo": "conferido no recorte: gráfico do Censo 2022 e fonte \"(https://censo2022.ibge.gov.br)\"; nada a mudar"
+ },
+ "P7386-Q027": {
+  "motivo": "hífen de quebra de linha",
+  "statement_sub": [
+   [
+    "paraple\\-gia",
+    "paraplegia"
+   ]
+  ]
+ },
+ "P7386-Q029": {
+  "motivo": "hífen de quebra de linha",
+  "statement_sub": [
+   [
+    "cons\\-taram",
+    "constataram"
+   ]
+  ]
+ },
+ "P7386-Q033": {
+  "motivo": "conferido no recorte: quadro (Brotos laterais × Plantas 1, 2 e 3) igual à página; nada a mudar"
+ },
+ "P7386-Q042": {
+  "motivo": "hífen de quebra de linha; figura conferida",
+  "statement_sub": [
+   [
+    "hidros\\-táticos",
+    "hidrostáticos"
+   ]
+  ]
+ },
+ "P7388-Q016": {
+  "motivo": "hífen de quebra de linha",
+  "statement_sub": [
+   [
+    "cor\\-pulento",
+    "corpulento"
+   ]
+  ]
+ },
+ "P7388-Q018": {
+  "motivo": "conferido no recorte: gravura \"Join, or Die\" (Benjamin Franklin, 1754) e fonte \"(https://tile.loc.gov)\"; nada a mudar"
+ },
+ "P7388-Q022": {
+  "motivo": "hífen de quebra de linha; pirâmide etária (figura) conferida",
+  "alt_sub": {
+   "D": [
+    "na\\-talistas",
+    "natalistas"
+   ]
+  }
+ },
+ "P7382-Q022": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\*\\s\\*(?=[a-zà-ú])",
+    ""
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (globali-zação)"
+ },
+ "P7382-Q039": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\n\\n(?=[a-zà-ú])",
+    ""
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (palavra partida entre parágrafos)"
+ },
+ "P7388-Q002": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\n\\n(?=[a-zà-ú])",
+    ""
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (palavra partida entre parágrafos)"
+ },
+ "P7388-Q034": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\n\\n(?=[a-zà-ú])",
+    ""
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (palavra partida entre parágrafos)"
+ },
+ "P7388-Q050": {
+  "texto_sub": [
+   [
+    "(?<=[a-zà-ú])-\\n\\n(?=[a-zà-ú])",
+    ""
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (palavra partida entre parágrafos)"
+ }
+}
