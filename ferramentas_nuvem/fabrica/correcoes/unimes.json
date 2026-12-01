@@ -724,5 +724,137 @@
  },
  "P7316-Q002": {
   "motivo": "texto-base das questões 03–09 (Quincas Borba) estava depois da alternativa E: virou texto-base (05_textos_base.py)"
+ },
+ "P9886-Q012": {
+  "motivo": "enunciado (\"Sendo AH = BH e AB = 4√2 cm, a área do triângulo ABC é igual a\") e alternativas com raízes desenhadas lidos no recorte; figura mantida",
+  "statement_sub": [
+   [
+    "\\n\\nigual a\\Z",
+    "\\n\\nSendo AH = BH e \\\\(AB = 4\\\\sqrt{2}\\\\) cm, a área do triângulo ABC é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(8(\\sqrt{3}+1)\\) cm²",
+   "B": "\\(16(\\sqrt{3}+2)\\) cm²",
+   "C": "\\(8(\\sqrt{2}+1)\\) cm²",
+   "D": "\\(2(4\\sqrt{3}+1)\\) cm²",
+   "E": "\\(4(\\sqrt{3}+\\sqrt{2})\\) cm²"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9886-Q016": {
+  "motivo": "frações 1/4 e 1/5 (imagens soltas no início) devolvidas ao enunciado, lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No desenvolvimento de um projeto, um cilindro circular reto sofreu alterações em suas medidas originais, sendo que a medida do raio foi aumentada em \\(\\dfrac{1}{4}\\) e a medida da altura foi diminuída em \\(\\dfrac{1}{5}\\). Com as alterações, o volume desse cilindro sofreu, em relação ao volume original, um"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P9886-Q017": {
+  "motivo": "funções f(x) = −3x/2 + b e g(x) = px² − 5x + 4, ponto P(5/2, −5/4) e alternativas lidos no recorte; gráfico mantido (imagem 2)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Representados em um sistema de coordenadas cartesianas ortogonais, os gráficos das funções \\(f(x) = -\\dfrac{3}{2}x + b\\) e \\(g(x) = px^2 - 5x + 4\\) se intersectam em vários pontos, sendo um deles o ponto P(x, y), situado no eixo de simetria da função g(x).\n\n{{img:2}}\n\nSendo as coordenadas do ponto \\(P\\left(\\dfrac{5}{2}, -\\dfrac{5}{4}\\right)\\), a lei da função linear é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(f(x) = -\\dfrac{3}{2}x + \\dfrac{5}{2}\\)",
+   "B": "\\(f(x) = -\\dfrac{3}{2}x - \\dfrac{5}{4}\\)",
+   "C": "\\(f(x) = -\\dfrac{3}{2}x - \\dfrac{2}{5}\\)",
+   "D": "\\(f(x) = -\\dfrac{3}{2}x + \\dfrac{2}{5}\\)",
+   "E": "\\(f(x) = -\\dfrac{3}{2}x + \\dfrac{5}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P9886-Q020": {
+  "motivo": "distância 6√29/29 (imagem 1) devolvida ao enunciado, lida no recorte; quebra de parágrafo no meio da frase desfeita",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "distância de\\n\\nda origem",
+    "distância de \\\\(\\\\dfrac{6\\\\sqrt{29}}{29}\\\\) da origem"
+   ],
+   [
+    "eixo das\\n\\nabscissas",
+    "eixo das abscissas"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9886-Q031": {
+  "motivo": "hífens conferidos no texto do PDF: \"disease-harbouring\" é da palavra"
+ },
+ "P9886-Q035": {
+  "motivo": "linha com site é a fonte da tirinha; conferido"
+ },
+ "P9886-Q038": {
+  "motivo": "linha com site é a fonte da figura; expoentes 10^–4 (marcas ** soltas) corrigidos conforme o recorte",
+  "texto_sub": [
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>4</sup>",
+    "10<sup>–4</sup>"
+   ]
+  ]
+ },
+ "P9886-Q039": {
+  "motivo": "a malha com os espelhos e os pontos I–VI é desenho vetorial (o extrator montou uma tabela vazia); recortada da página 13 do PDF como figura",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seis pontos, I, II, III, IV, V e VI, estão alinhados sobre uma malha quadriculada. Dois espelhos são posicionados, um de cada vez, nos locais indicados na figura.\n\n{{imgx:1}}\n\nUm observador se coloca sobre o ponto IV. Por reflexão, esse observador vê o campo visual gerado pelo maior espelho. Trocados os espelhos, ele vê o campo visual gerado pelo espelho menor. Dos pontos indicados, são comuns dentro de ambos os campos visuais"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unimes_img/P9886_Q039_malha.png"
+  ]
+ },
+ "P9886-Q040": {
+  "motivo": "proposta de Redação (texto da prova, não é da questão) estava colada depois da alternativa E e as fontes dela ficaram no enunciado: removidas (conferido no recorte)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[^*]*\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(?:\\n\\n)?\\{\\{fonte:\\d+\\}\\}(?:\\n\\n\\{\\{fonte:\\d+\\}\\})*",
+    ""
+   ]
+  ]
+ },
+ "P9886-Q002": {
+  "motivo": "trecho \"terreno perigoso ... tempo humano,\" virou fórmula por engano (extrator); enunciado refeito conforme o PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Mas um primeiro passo para sairmos desse terreno perigoso é distinguir entre o tempo da natureza e o tempo humano, tanto o psicológico como o social.” (1<sup>o</sup> parágrafo)\n\nConsiderando o contexto, por “terreno perigoso” deve-se entender:"
+   ]
+  ]
  }
 }

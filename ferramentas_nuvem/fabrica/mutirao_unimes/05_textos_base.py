@@ -34,6 +34,8 @@ c=extrai(pdf('P7288'),3,(34,25,291,800),'verso').split('\n\n')[1:-1]
 novo('P7288','m05_sabias','Leia o poema de Fagundes Varela para responder às questões de **01** a **03**.','\n\n'.join(c),'(*Obras completas*, 1962.)',1,3,3)
 c=extrai(pdf('P7316'),3,(34,25,291,245),'verso').split('\n\n')[1:-1]
 novo('P7316','m05_teimosia','Leia o poema “Teimosia”, do autor Sérgio Vaz, para responder às questões **01** e **02**.','\n\n'.join(c),'(https://pensador.com)',1,2,3)
+c=extrai('/home/user/extracaoquestoes/DRIVE NOVO/Privadas/UNIMES/2021/UNIMES_2021_prova_II.pdf',3,(34,25,291,800)).split('\n\n')[1:-1]
+novo('P9886','m05_tempo','Leia o trecho inicial do ensaio “Tempo, tempo, tempo”, de Sergio Paulo Rouanet, para responder às questões de **01** a **04**.','\n\n'.join(c),'(https://artepensamento.com.br. Adaptado.)',1,4,3)
 # --- apos_alternativas -> texto-base
 def apos(p,n):
     D,qs,tbs=carrega(p); return [x for x in qs if x['numero']==n][0]['apos_alternativas'].strip()

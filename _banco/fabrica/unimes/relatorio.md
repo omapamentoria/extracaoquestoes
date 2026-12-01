@@ -1,6 +1,6 @@
 # Fábrica v2 — lote unimes
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:52 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:58 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -12,8 +12,9 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:52 (sem IA)
 | P7306 | UNIMES 2024-1 PROVA II aplicada em 28-10-23.pdf | verde | 40 | 40 | 0 | 40 | 0 (0) | 0 | sim |
 | P7312 | prova II - objetiva | verde | 40 | 40 | 0 | 40 | 0 (0) | 0 | sim |
 | P7316 | prova II - objetiva | verde | 40 | 40 | 0 | 40 | 0 (0) | 0 | sim |
+| P9886 | UNIMES_2021_prova_II.pdf | verde | 40 | 40 | 0 | 40 | 0 (0) | 0 | sim |
 
-**Total:** 320 prontas sem IA, 0 pendentes, 320 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
+**Total:** 360 prontas sem IA, 0 pendentes, 360 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
@@ -22,18 +23,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/unimes/`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 320; confiança baixa (para confirmar): 34
+- classificadas: 360; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 0.9 s
-- casa: 4.7 s
+- gabarito: 1.3 s
+- casa: 5.4 s
 - separa: 0.1 s
-- classifica: 26.7 s
-- publica: 9.7 s
-- verifica: 3.8 s
+- classifica: 31.8 s
+- publica: 11.7 s
+- verifica: 4.0 s
 
 ## Verificação
 
@@ -46,4 +47,5 @@ OK P7303 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam []
 OK P7306 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7312 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7316 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P9886 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 ```
