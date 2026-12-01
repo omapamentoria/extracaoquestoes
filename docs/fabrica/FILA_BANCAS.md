@@ -48,7 +48,7 @@ Rodando: UNISA (59/610000), UNIMES (58/590000), Fameca (50), Humanitas (51, PR #
 - Manter 8 sessões de banca trabalhando ao mesmo tempo; sessão que fica esperando o Matheus não segura a fila.
 - Banca 100% nas provas resolvíveis: merge direto. Prova que não dá para completar (gabarito, figura, escaneada, francês) fica FORA e vai para `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md` (numerada, com pergunta e recomendação). Nunca publicar o incerto.
 - Resumo do que foi feito: `docs/fabrica/RESUMO_MADRUGADA.md`.
-- Próximo livre: PARTE=73, ID_BASE=870000 (UNICID 71, UNIFACEF 72; UNIFIMES 64, UNIP 65, FEMA 66, FAMINAS 67, FASEH 68, UNIFUNEC 69, UNILUS 70).
+- Próximo livre: PARTE=74, ID_BASE=890000 (UNICEUB 73; UNICID 71, UNIFACEF 72; UNIFIMES 64, UNIP 65, FEMA 66, FAMINAS 67, FASEH 68, UNIFUNEC 69, UNILUS 70).
 
 ## Regra de retomada (Matheus, 01/12)
 - Banca publicada SEM todas as provas = "PUBLICADA PARCIAL". Cada item em PENDENCIAS_PARA_MATHEUS.md traz: banca, quais provas entraram, quais ficaram fora, motivo, PR, e o ID da sessão da banca.
