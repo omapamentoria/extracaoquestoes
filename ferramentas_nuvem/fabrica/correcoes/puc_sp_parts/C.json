@@ -1,0 +1,696 @@
+{
+ "P6999-Q005": {
+  "motivo": "figura inicial era so recorte de pagina; texto e alternativas refeitos do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• Em um certo ecossistema, roedores e formigas alimentam-se de sementes e, portanto, são potenciais competidores. Porém, enquanto os roedores preferem sementes grandes, as formigas têm predileção por sementes pequenas. Sabe-se, também, que nesse ecossistema as plantas de sementes grandes competem com as plantas de sementes pequenas por recursos do solo, havendo, nessa relação, uma nítida vantagem das primeiras sobre as segundas. Se os roedores forem removidos do ecossistema, espera-se que haja, em longo prazo,"
+   ]
+  ],
+  "alternativas": {
+   "A": "redução do número de plantas de sementes grandes.",
+   "B": "aumento do número de plantas de sementes pequenas.",
+   "C": "redução do número de formigas.",
+   "D": "aumento contínuo da população de formigas."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6999-Q007": {
+  "motivo": "tirinha conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• A “casa” que os animais representados na tirinha possuem é fabricada naturalmente"
+   ]
+  ]
+ },
+ "P6999-Q008": {
+  "motivo": "caixa de texto conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• O texto acima fica correto se as letras <u>**A**</u>, <u>**B**</u> e <u>**C**</u> forem substituídas, respectivamente, por"
+   ]
+  ]
+ },
+ "P6999-Q011": {
+  "motivo": "figura recortada com legenda; texto completo e unidades refeitos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• **Radiação cósmica de fundo em micro-ondas (CMB** em inglês), predição da teoria do Big Bang, é uma forma de radiação eletromagnética que preenche todo o universo, cuja descoberta experimental se deve a Arno Penzias e Robert Wilson. Em qualquer posição do céu, o espectro da radiação de fundo é muito próximo ao de um corpo negro ideal, cujo espectro tem uma frequência de pico de 160 GHz. Considerando a CMB distribuída isotropicamente pelo Universo, com velocidade de propagação de \\(3\\times10^{5}\\) km.s\\(^{-1}\\), determine o número inteiro aproximado de ondas dessa radiação por centímetro linear do Universo.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "1",
+   "B": "5",
+   "C": "7",
+   "D": "9"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q011_fig.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q012": {
+  "motivo": "enunciado, figura (modelo de Bohr) e alternativas lidos no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• Um átomo de hidrogênio gasoso, no seu estado fundamental, tem energia de -13,6eV. Determine a energia necessária, em eV (elétron-volt), que ele deve absorver para que sofra uma transição para o próximo estado de excitação permitido pelo modelo atômico de Bohr.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "-3,4",
+   "B": "-17,0",
+   "C": "17,0",
+   "D": "10,2"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q012_fig.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q013": {
+  "motivo": "enunciado completo, foto do filtro e alternativas lidos no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• Os filtros de “barro”, na verdade não são de barro, mas sim de cerâmica à base de argila. Esses filtros possuem pequenos poros que permitem a passagem lenta da água, do reservatório para a superfície externa, ocorrendo então a transformação da água do estado líquido para o estado de vapor. Essa transformação ocorre a partir do calor que a água da superfície externa absorve do filtro e da água em seu interior. A retirada do calor diminui gradualmente a temperatura da água que está dentro do filtro, tornando-a agradável para consumo.\n\nNum dia de temperatura muito elevada e umidade do ar muito baixa, uma dona de casa enche com água seu filtro cerâmico à base de argila, que estava totalmente vazio, até a capacidade máxima de 6 litros. Decorrido certo intervalo de tempo, verifica-se que houve uma diminuição no volume total, devido à passagem de m gramas de água pelos poros da parede do filtro para o meio externo. Como consequência, ocorreu uma variação de temperatura de 5 kelvin na massa de água restante. Nessas condições, determine a massa de água m, aproximada, em gramas, que evaporou.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "11",
+   "B": "55",
+   "C": "66",
+   "D": "108"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q013_fig.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q014": {
+  "motivo": "enunciado, diagrama P-V e alternativas lidos no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• O diagrama abaixo mostra um ciclo realizado por 1 mol de um gás monoatômico ideal.\n\nDetermine, em porcentagem, o rendimento de uma máquina de Carnot que operasse entre as mesmas fontes térmicas desse ciclo.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "24",
+   "B": "35",
+   "C": "65",
+   "D": "76"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q014_fig.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q020": {
+  "motivo": "questao nao extraida: enunciado e alternativas copiados do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• O Relatório da World Wild Foundation, denominado *A soja e o Cerrado: a joia esquecida do Brasil*, lançado em 2011, ressalta o considerável aumento mundial do uso da soja e os impactos que essa cultura tem trazido para o ambiente em determinados pontos do planeta.\n\nNo Brasil, com relação a essa cultura praticada no Cerrado, qual das alternativas abaixo contêm apenas afirmações corretas:\n\nI- A partir da década de 1970, a extensa área que compõe o Cerrado começou a ser desmatada e preparada para o desenvolvimento da atividade agropecuária. A expansão da fronteira agrícola é uma das principais causas da degradação ambiental nessa área.\n\nII- Podem ser citados como impactos ambientais advindos da cultura da soja no cerrado: contaminação por agrotóxicos nas águas, alimentos e animais, erosão e risco à sobrevivência de espécies animais e vegetais em função da perda de habitat.\n\nIII – O processo de modernização da agricultura no Brasil aconteceu somente no Cerrado, o que mostra que a introdução da monocultura da soja em outros biomas seria uma escolha acertada do ponto de vista econômico e ambiental."
+   ]
+  ],
+  "alternativas": {
+   "A": "Estão corretas as alternativas I e III.",
+   "B": "Estão corretas as alternativas II e III.",
+   "C": "Estão corretas as alternativas I e II.",
+   "D": "Estão corretas as alternativas I, II e III."
+  }
+ },
+ "P6999-Q021": {
+  "motivo": "figura do banco era pagina inteira; caixa recortada do PDF; texto e alternativas refeitos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nOs impactos no território brasileiro, com relação à inserção de Brasília na reestruturação do espaço geográfico nacional, podem ser analisados a partir de três diferentes escalas geográficas: a local, a regional e a nacional.\n\n• Assinale a alternativa que contém impactos de escala geográfica nacional."
+   ]
+  ],
+  "alternativas": {
+   "A": "Houve uma melhoria das vias de circulação com os planos viários que se seguiram após a construção da nova capital federal, mas eles não influenciaram no projeto de integração nacional que era, de longa data, um anseio do país.",
+   "B": "A transferência da capital federal para Brasília, implicou uma reordenação da estrutura viária do país. Tal ação possibilitou que houvesse um notável avanço de eixos de circulação, ligando Amazônia e Centro-Oeste por hidrovias.",
+   "C": "A transferência da capital federal para o Centro-Oeste incorporou novas áreas produtivas ao processo econômico, mas não de forma a valorizá-las, especialmente nas áreas de fronteira, como bem podemos conferir observando o avanço em direção à Amazônia.",
+   "D": "Compreender a transferência da capital federal para o Centro-Oeste do país, diz respeito ao entendimento da construção de uma política pública de caráter nacional que tivesse como eixo central reordenar o território a partir da agricultura comercial de ponta."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q021_box.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q022": {
+  "motivo": "caixa e fonte conferidas; cabecalho removido; palavras coladas na alt. B corrigidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\n• Esse processo resultou em uma paisagem com as seguintes características:"
+   ]
+  ],
+  "alternativas": {
+   "B": "A bacia amazônica é composta por um mosaico de vegetações que estão em áreas de baixa pluviosidade ao longo de todo o ano. O planalto da Amazônia oriental possui modelados de formas de topos convexos ou planos que são marcados por cursos d’água intermitentes;"
+  }
+ },
+ "P6999-Q023": {
+  "motivo": "caixa conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\n• Entre as alternativas abaixo, assinale a que melhor explica as declarações do presidente chinês."
+   ]
+  ]
+ },
+ "P6999-Q024": {
+  "motivo": "caixa recortada do PDF (a do banco era pedaco da pagina); alternativas completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n• A autora, ao tratar dos *enclaves fortificados*, refere-se, em especial"
+   ]
+  ],
+  "alternativas": {
+   "A": "às áreas de lazer que são acessíveis apenas mediante pagamento.",
+   "B": "às áreas das metrópoles que são denominadas de aglomerados de exclusão.",
+   "C": "aos condomínios residenciais de alto padrão.",
+   "D": "aos espaços destinados ao consumo de modo geral."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q024_box.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q025": {
+  "motivo": "caixa conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• Qual das alternativas abaixo define corretamente o conceito de *hotspot*:"
+   ]
+  ]
+ },
+ "P6999-Q027": {
+  "motivo": "mapa conferido; img 2 era faixa de titulo da proxima materia; alt. D limpa",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\n• Sobre os muros contemporâneos, é importante lembrar que, depois da queda do Muro de Berlim, restavam apenas 11 deles no mundo. Atualmente, a cifra subiu para 70. O mapa mostra alguns deles. Tendo em vista o mapa e seus conhecimentos sobre o assunto, podemos afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "D": "São barreiras construídas pelos Estados na perspectiva de que serão elas as responsáveis por evitar a entrada de imigrantes, traficantes ou inimigos."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q028": {
+  "motivo": "caixa conferida; alt. D tinha texto de outra questao; imgs 2 e 3 sao da Q29",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\n• A partir do texto, pode-se afirmar que Tucídides"
+   ]
+  ],
+  "alternativas": {
+   "D": "pesquisou as Guerras Médicas, conflito entre gregos e persas, e concluiu que a vitória grega deveu-se à superioridade política das cidades-Estado sobre o poder imperial."
+  },
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q029": {
+  "motivo": "questao nao extraida: duas caixas recortadas do PDF; enunciado e alternativas copiados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{imgx:2}}\n\n• Uma das explicações possíveis para que os medievalistas obtenham informações indiretas sobre as mulheres e encontrem os camponeses “disfarçados” é que:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Os documentos feitos pelas mulheres, embora abundantes, não tratam de muitos aspectos da vida cotidiana e os camponeses só faziam registros ligados à produção.",
+   "B": "As mulheres e os camponeses eram desconsiderados numa sociedade que valorizava a guerra, e na qual apenas a nobreza laica produzia os registros do cotidiano.",
+   "C": "Os documentos dessa época foram produzidos por clérigos, que monopolizavam a escrita, e deixaram registrada a visão que possuíam sobre a sociedade da época.",
+   "D": "As mulheres da Igreja viviam separadas do mundo, não tinham informações sobre a vida cotidiana de outras mulheres nem dos camponeses para registrar."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q029_box1.png.png",
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q029_box2.png.png"
+  ]
+ },
+ "P6999-Q030": {
+  "motivo": "caixa conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• O texto considera que o regime monárquico na Europa moderna"
+   ]
+  ]
+ },
+ "P6999-Q031": {
+  "motivo": "caixa conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• Assinale a alternativa que apresenta corretamente a relação entre as definições legais e os seus desdobramentos:"
+   ]
+  ]
+ },
+ "P6999-Q032": {
+  "motivo": "imagem (duas caixas + enunciado) conferida; enunciado como texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• Os textos permitem afirmar que os quilombos no Brasil"
+   ]
+  ]
+ },
+ "P6999-Q038": {
+  "motivo": "texto-base (drones) transcrito do PDF, foto mantida; alternativa D separada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Leia o texto abaixo e responda as questões 37 e 38**\n\n{{img:1}}\n\nA New Zealand pizza chain aims to become the world's first company to offer a commercial drone delivery service, a milestone in the once-unthinkable quest to save time and money with an air-borne supply chain dispensing with people. Domino's Pizza Enterprises Ltd conducted a demonstration pizza delivery by drone in the New Zealand city of Auckland on Thursday, and afterwards said it aimed to be the first company to launch a regular drone service, late this year, despite the fact that Domino's Chief Executive Officer Don Meij had said in a statement \"We've always said that it doesn't make sense to have a 2-tonne machine delivering a 2-kilogram order.\"\n\nEven though Domino’s Pizza used in its test drones provided by U.S.-headquarted Australian drone company Flirtey, Philip Solaris, director of a New Zealand based drone company called X-craft Enterprises, said that while New Zealand has accommodating regulations on drones, Domino’s would be held back by a rule requiring drones to be kept in sight at all times, and added “I can't truly see how commercially viable that idea is because you would have to literally have somebody walking along to keep it in the line of sight, watching it at all times.” Other than that, he warned that “Domino’s service would still need to overcome random hazards (like) power lines, moving vehicles, children in the backyard playing”.\n\nhttp://www.reuters.com/article/us-newzealand-drones-food-idUSKCN1100H0  \nAcessado 12/01/2017. Adaptado para fins educacionais.\n\n• No texto, o grupo de palavras “a rule requiring drones to be kept in sight at all times”, no segundo parágrafo, seria melhor representado em português pelas palavras:"
+   ]
+  ],
+  "alternativas": {
+   "A": "... uma regra que requer que drones sejam vigiados o tempo todo.",
+   "B": "... há uma regra que regulamenta o uso de drones a qualquer hora.",
+   "C": "... uma regra que requer que todos os movimentos dos drones sejam vigiados.",
+   "D": "... requerendo-se drones, eles devem estar sob vigilância o tempo todo."
+  }
+ },
+ "P6999-Q039": {
+  "motivo": "anuncio recortado do PDF (o do banco tinha tarjas brancas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n• A afirmação feita sobre a cadeira do anúncio permite inferir que:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q039_ad.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q040": {
+  "motivo": "caixa das noticias transcrita; fotos A-D recortadas do PDF; alternativas A-D separadas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• As sentenças abaixo apresentam notícias e as fotos as ilustram. Escolha a alternativa que apresenta a relação correta entre as notícias e as fotos.\n\n*1. The newly renovated bathrooms at Bryant Park, which The Times has described as the “Tiffany’s of public restrooms,” reopened last month after a $280,000 makeover.*\n\n*2. The internal investigator at Rikers Island was placed on modified duty in response to accusations that he had spied on city investigators.*\n\n*3. A witness gives an account of what happened when a homeless man fell onto the subway tracks.*\n\n*4. The water crises on Long Island has resulted in “dead rivers, closed beaches, harmful algal blooms.”*\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "1A 2B 3C 4D",
+   "B": "3A 2B 4C 1D",
+   "C": "1C 2D 3B 4A",
+   "D": "1D 2C 3A 4B"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q040_fotos.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q041": {
+  "motivo": "cartao recortado do PDF; alternativas A e D completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n• The headline that better suits the text and the photo above is:"
+   ]
+  ],
+  "alternativas": {
+   "A": "10% discount for families not checking phones through dinner.",
+   "D": "don’t miss the deal: 10% discount on mobile phones."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q041_card.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q043": {
+  "motivo": "imagens e caixa conferidas; alt. A com espacos corrigidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Russia covered up a nuclear disaster in Kazakhstan in the 1950s that was FOUR TIMES worse than Chernobyl reveals secret report**\n\n{{img:1}}\n\n{{img:2}}\n\n{{fonte:1}}\n\n• As informações contidas na notícia permitem afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Há evidências de que um relatório a respeito do fato foi escondido do público e da imprensa pelos próprios diretores da usina."
+  }
+ },
+ "P6999-Q044": {
+  "motivo": "texto e alternativas copiados do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n• De acordo com o texto,"
+   ]
+  ],
+  "alternativas": {
+   "A": "as duas casas, construídas no início de 1900, estão sendo vendidas por U$1,00 por precisarem de reformas estruturais de grande vulto.",
+   "B": "o baixo valor das casas surpreende por estarem localizadas em área nobre de Oakland.",
+   "C": "o anúncio das duas casas à venda por U$1,00 cada é uma pegadinha.",
+   "D": "quem comprar as casas terá apenas até 30 de abril para ocupá-las."
+  }
+ },
+ "P6999-Q045": {
+  "motivo": "texto conferido; alt. D completa; img 2 era faixa de titulo da proxima materia",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Anna Karenina**\n\n{{img:1}}\n\n• A situação descrita neste trecho do romance"
+   ]
+  ],
+  "alternativas": {
+   "D": "apresenta o caos familiar que se instala após uma revelação de adultério."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q052": {
+  "motivo": "enunciado com formulas em KaTeX; alternativas lidas no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções \\(f(x) = \\dfrac{x^{2}}{2} + b\\) e \\(g(x) = x + k\\), com b e k, números reais.\n\n• Sabendo que \\(f(g(-5)) = g(-2)\\) e que \\(g(f(-2)) = 12\\), o valor de \\(f(-4)\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(g(g(0))\\)",
+   "B": "\\(f(g(-3))\\)",
+   "C": "\\(2\\cdot f(2)\\)",
+   "D": "\\(5 + g(1)\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q053": {
+  "motivo": "enunciado e alternativas lidos no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• Um bloco maciço de madeira na forma de um prisma reto de base retangular medindo 18 cm por 24 cm e com 30 cm de altura, foi totalmente dividido em cubinhos iguais e de maior aresta possível. Supondo que não tenha ocorrido perda alguma no corte do bloco, o volume de um cubinho é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(64\\ \\text{cm}^{3}\\).",
+   "B": "\\(125\\ \\text{cm}^{3}\\).",
+   "C": "\\(216\\ \\text{cm}^{3}\\).",
+   "D": "\\(343\\ \\text{cm}^{3}\\)."
+  },
+  "apos_alternativas": ""
+ },
+ "P6999-Q054": {
+  "motivo": "enunciado e alternativas com formulas em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os números complexos \\(z_{1} = -1 - i\\), \\(z_{2} = k + i\\), com k um número real positivo e \\(z_{3} = z_{1}\\cdot z_{2}\\)\n\n• Sabendo que \\(|z_{3}| = \\sqrt{10}\\), é correto afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(|z_{1} + z_{2}| = \\sqrt{7}\\)",
+   "B": "\\(\\dfrac{z_{2}}{z_{3}} = \\dfrac{-1+i}{2}\\)",
+   "C": "O argumento de \\(z_{2}\\) é 225°.",
+   "D": "\\(z_{3}\\cdot z_{2} = -1 + 2i\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q057": {
+  "motivo": "enunciado conferido; alternativa D faltava",
+  "alternativas": {
+   "A": "I e II.",
+   "B": "II e IV.",
+   "C": "I e IV.",
+   "D": "III e IV."
+  }
+ },
+ "P6999-Q058": {
+  "motivo": "estrutura do mentol recortada do PDF; formula molecular em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Mentol ocorre em várias espécies de hortelã e é utilizado em balas, doces e produtos higiênicos.\n\n{{imgx:1}}\n\n• Observe a estrutura do mentol e assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "A fórmula molecular do mentol é \\(\\mathrm{C_{10}H_{19}O}\\).",
+   "B": "O mentol possui 3 carbonos secundários.",
+   "C": "Possui um radical isopropil.",
+   "D": "Possui a função orgânica fenol."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q058_mentol.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q059": {
+  "motivo": "enunciado e formulas lidos no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• O cinamaldeído ou óleo de canela é obtido através da destilação da casca da planta *Cinnamomum zeylanicum*. O cinamaldeído tem composição percentual de 81,82% de carbono, 6,06% de hidrogênio e 12,12% de oxigênio. Com base nesses dados, qual a fórmula mínina desse composto?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\mathrm{C_{9}HO_{2}}\\)",
+   "B": "\\(\\mathrm{C_{3}H_{4}O}\\)",
+   "C": "\\(\\mathrm{C_{9}H_{8}O}\\)",
+   "D": "\\(\\mathrm{C_{8}H_{9}O}\\)"
+  }
+ },
+ "P6999-Q060": {
+  "motivo": "dados (semirreacoes) em KaTeX; alternativas lidas no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dados:\n\n\\(\\mathrm{Cu^{2+}_{(aq)} + 2e^{-} \\longrightarrow Cu_{(s)}}\\)   \\(E^{0}_{red} = +0{,}34\\ \\mathrm{V}\\)\n\n\\(\\mathrm{Al^{3+}_{(aq)} + 3e^{-} \\longrightarrow Al_{(s)}}\\)   \\(E^{0}_{red} = -1{,}68\\ \\mathrm{V}\\)\n\n• Considerando uma pilha formada pelos eletrodos de alumínio e cobre, qual será o valor de \\(\\Delta E^{0}\\) da pilha?"
+   ]
+  ],
+  "alternativas": {
+   "A": "+ 4,38 V",
+   "B": "+ 2,02 V",
+   "C": "- 2,36 V",
+   "D": "- 1,34 V"
+  },
+  "apos_alternativas": ""
+ },
+ "P6999-Q061": {
+  "motivo": "equacao em KaTeX; tabela de alternativas transcrita como texto (imagens de linhas da tabela removidas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• Dada a reação química balanceada, identifique a espécie que sofre redução, a espécie que sofre oxidação, o agente redutor e o agente oxidante e assinale a alternativa que apresenta a associação correta.\n\n\\(\\mathrm{3\\,Cu_{(s)} + 8\\,HNO_{3(aq)} \\longrightarrow 3\\,Cu(NO_{3})_{2(aq)} + 2\\,NO_{(g)} + 4\\,H_{2}O_{(l)}}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "Sofre redução: \\(\\mathrm{HNO_{3}}\\); sofre oxidação: Cu; agente redutor: \\(\\mathrm{HNO_{3}}\\); agente oxidante: Cu.",
+   "B": "Sofre redução: Cu; sofre oxidação: \\(\\mathrm{HNO_{3}}\\); agente redutor: Cu; agente oxidante: \\(\\mathrm{HNO_{3}}\\).",
+   "C": "Sofre redução: Cu; sofre oxidação: \\(\\mathrm{HNO_{3}}\\); agente redutor: \\(\\mathrm{HNO_{3}}\\); agente oxidante: Cu.",
+   "D": "Sofre redução: \\(\\mathrm{HNO_{3}}\\); sofre oxidação: Cu; agente redutor: Cu; agente oxidante: \\(\\mathrm{HNO_{3}}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6999-Q063": {
+  "motivo": "reacoes conferidas (imagem mantida); alt. A estava no enunciado; img 2 era faixa de titulo",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe as reações abaixo:\n\n{{img:1}}\n\n• X, Y e Z correspondem ao valor de energia necessária para remover um ou mais elétrons de um átomo isolado no estado gasoso. A alternativa que apresenta corretamente o nome dessa propriedade periódica e os valores de X, Y e Z, respectivamente, é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "eletroafinidade; 578kJ, 1820kJ e 2750kJ.",
+   "B": "energia de ionização; 2750kJ, 1820kJ e 578kJ.",
+   "C": "energia de ionização; 578kJ, 1820kJ e 2750kJ.",
+   "D": "eletroafinidade; 2750kJ, 1820kJ e 578kJ."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q064": {
+  "motivo": "caixa conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• O trecho acima é do romance A Cidade e as Serras, de Eça de Queirós. Do personagem Jacinto, aí referido e do conhecimento que se possa ter dele ao longo da obra, não é correto afirmar que"
+   ]
+  ]
+ },
+ "P6999-Q065": {
+  "motivo": "caixa conferida; cabecalho removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• O trecho acima, do romance Iracema, refere a morte da personagem, cuja causa deu-se"
+   ]
+  ]
+ },
+ "P6999-Q067": {
+  "motivo": "caixa conferida; alternativas A-D separadas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n• Este trecho é retirado do capítulo que exemplifica bem a personalidade e o caráter do narrador. Assim, considerando o episódio como um todo, no ato final da recompensa, Brás Cubas"
+   ]
+  ],
+  "alternativas": {
+   "A": "foi extremamente generoso e deu ao almocreve três moedas de ouro das cinco que trazia consigo.",
+   "B": "ofertou-lhe apenas um cruzado em prata e considerou que havia pagado bem o gesto de seu salvador.",
+   "C": "reduziu a recompensa para apenas uma moeda de ouro, pois afinal o almocreve era um pobre diabo.",
+   "D": "deu-lhe umas moedas de cobre e considerou-se pródigo, pois entendeu que não houve mérito algum no gesto do almocreve e que ele fora apenas um instrumento da Providência."
+  }
+ },
+ "P6999-Q069": {
+  "motivo": "questao nao extraida: poema recortado do PDF; enunciado e alternativas copiados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n• O poema acima é de Carlos Drummond de Andrade e integra a obra **Claro Enigma**. Da leitura dele **não se pode concluir** que"
+   ]
+  ],
+  "alternativas": {
+   "A": "é um poema de extração filosófica, pois se apoia em indagação sobre a existência e as complicações do amor.",
+   "B": "constrói-se com citações/referências tanto de obras da poesia brasileira quanto do que há de melhor na poesia portuguesa.",
+   "C": "afirma que o amor se manifesta em linguagem clara e objetiva e deixa suas marcas apenas sobre os corpos líquidos de forma indelével e definitiva.",
+   "D": "é um texto que se estrutura em forma fixa, com rimas e métrica convencionais, nos moldes da poesia clássica."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q069_poema.png.png"
+  ]
+ },
+ "P6999-Q070": {
+  "motivo": "enunciado e alternativas lidos no PDF; texto da Q69 que sobrava removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "• Carlos Drummond de Andrade escreveu a obra Claro Enigma. Sobre ela é correto afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "os temas aí expostos referem-se, apenas, às cintilações e fulgurâncias da luz.",
+   "B": "a obscuridade e as imprecisões luminosas não têm espaço nessa obra de Drummond.",
+   "C": "o oxímoro é a figura de retórica que dá suporte à obra e se manifesta claramente em vários de seus poemas, como Oficina Irritada e Sonetilho do falso Fernando Pessoa.",
+   "D": "a estrutura do poema preserva a forma livre da composição poética e há um desprezo total às formas fixas e clássicas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P6999-Q072": {
+  "motivo": "trecho de Sarapalha recortado do PDF; texto-base da Lingua Portuguesa (outras questoes) removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n• O trecho acima integra o conto *Sarapalha* e faz parte da obra **Sagarana** de João Guimarães Rosa. Dessa narrativa como um todo, **é errado afirmar** que"
+   ]
+  ],
+  "alternativas": {
+   "A": "apresenta duas narrativas, uma em tempo presente e outra, em tempo passado, a qual assume dimensão mítica na cabeça delirante de Primo Ribeiro.",
+   "B": "enfoca a solidão, o abandono e a decadência de duas personagens acometidas de maleita e que passam os dias em diálogo sobre suas condições físicas e sentimentais.",
+   "C": "gera um conflito entre dois primos, quando um deles revela ter gostado muito de Luisa, mulher do outro, que o abandonara por um boiadeiro.",
+   "D": "usa predominantemente discurso indireto livre, que faz aflorar o pensamento íntimo da personagem e despreza o diálogo objetivo e direto por sua incapacidade de interlocução."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P6999/img/Q072_trecho.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7026-Q011": {
+  "motivo": "Texto 1 (postagem do Facebook) recortado do PDF; alternativas A-D separadas",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}",
+    "{{imgx:1}}\n\n{{fonte:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "símbolos matemáticos.",
+   "B": "ponto de exclamação.",
+   "C": "sinal gráfico de um ponteiro.",
+   "D": "destaques na cor amarela."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2024/P7026/img/Q011_post.png.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7026-Q019": {
+  "motivo": "texto conferido; alternativas estavam coladas no enunciado e foram separadas",
+  "statement_sub": [
+   [
+    "(?s)\\n\\nA\\)“Pratique.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "“Pratique atividade física”.",
+   "B": "“afastar doenças”.",
+   "C": "“Melhora o humor”.",
+   "D": "“cuidar da saúde”."
+  },
+  "apos_alternativas": ""
+ },
+ "P7026-Q020": {
+  "motivo": "conferido no PDF: tira, texto e alternativas corretos"
+ },
+ "_fora": {}
+}
