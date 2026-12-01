@@ -1,6 +1,6 @@
 # Fábrica v2 — lote famema
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:08 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:10 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -21,24 +21,24 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/famema/`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 249; confiança baixa (para confirmar): 10
+- classificadas: 249; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
-- baixa: 0.9 s
+- baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 1.5 s
-- casa: 8.3 s
+- gabarito: 1.2 s
+- casa: 4.7 s
 - separa: 0.0 s
-- classifica: 29.6 s
-- publica: 10.8 s
-- verifica: 4.1 s
+- classifica: 22.6 s
+- publica: 8.6 s
+- verifica: 4.3 s
 
 ## Verificação
 
 ```
 OK P7769 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-FALHA P7771 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(550176, 'E', None), (550177, 'A', None), (550178, 'C', None), (550179, 'anulada', None), (550180, 'B', None)] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P7771 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7774 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7780 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 OK P7786 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
