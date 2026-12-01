@@ -54,3 +54,8 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - Faixa: parte 53, ids 490000+. Ajustes de catálogo em `_banco/catalogo_drive2/puc_sp_ajustes.json`. Extrator corrigido para "• Questão N •", "Questão (01)" e "1." no alto da página.
 - Primeira rodada (25 provas): ~600 prontas, ~650 pendentes (símbolo, figura, texto depois das alternativas), 4 provas vermelhas (P6999, P7005, P7011, P7026: gabarito). Não lidas pelo extrator: P6969, P6971, P6975, P6987 (2008, 2009, verão 2010, verão 2013).
 - Verão 2018 (P7005): questões 68 e 69 têm duas letras aceitas (A/D): ficam fora até o Matheus decidir. P7024 (verão 2024) tem fonte ilegível: precisa de OCR.
+
+## PUC-Campinas Medicina (30/11–01/12/2026, sessão fábrica-puc-campinas): PRONTA, PR #53 espera o Matheus aprovar
+- **18 provas objetivas de Medicina completas, 770 questões novas** (ids 510000–510769, parte 54, ramo `claude/fabrica-puc-campinas`): Prova Específica 2008–2013 (8 provas, 50 questões; 2010 e 2011 têm 1º e 2º semestre), Prova Geral de Medicina 2021–2024 (4 × 40) e Prova Geral (dia 1, 50) + Específica (dia 2, 20) de 2025, 2026 e 2027. 0 pendentes, 0 gabaritos corrigidos, 0 anuladas. Classificação das 770 conferida à mão (431 trocadas). Sem comentário (lote do Gemini).
+- **Fora, esperando decisão do Matheus:** (a) Prova Geral "todos os cursos" de 2008 a 2020 (objetiva de 50 questões feita também pelos candidatos de Medicina; ~16 provas; falta gabarito do 2009 julho) e a Prova Geral/Específica de Direito, Arquitetura e demais cursos (2021–2024 são provas gerais de 40 questões); (b) Específica de Medicina 2014–2024 e Redação: discursivas.
+

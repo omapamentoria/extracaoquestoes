@@ -1,6 +1,6 @@
 # Fábrica v2 — lote puc_camp
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:03 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:06 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -38,12 +38,12 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/puc_camp/
 
 - baixa: 0.2 s
 - extrai: 0.0 s
-- gabarito: 9.4 s
-- casa: 9.8 s
-- separa: 0.1 s
-- classifica: 43.6 s
-- publica: 14.1 s
-- verifica: 9.4 s
+- gabarito: 9.1 s
+- casa: 10.0 s
+- separa: 0.2 s
+- classifica: 42.1 s
+- publica: 13.8 s
+- verifica: 9.2 s
 
 ## Verificação
 

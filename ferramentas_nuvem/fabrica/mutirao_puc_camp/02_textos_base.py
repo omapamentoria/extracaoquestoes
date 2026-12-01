@@ -24,12 +24,30 @@ if m:
     texto=m.group(1).strip(); q14['alternativas'][-1]['texto']=e[:m.start()].rstrip()
     tbs.append({'id':'P6585-TX15','texto':texto,'questoes':[],'fontes':[]})
 grava(D,qs,tbs)
+# (a5) textos-base que so existem dentro do enunciado reescrito da primeira questao da faixa (o texto-base do extrator era lixo ou estava na questao errada):
+# cria o texto-base a partir dele (ate o marcador) e a ligacao por faixa (b) leva a todas as questoes
+CORR0=json.load(open(R+'/ferramentas_nuvem/fabrica/correcoes/puc_camp.json'))
+for pid,novo,orig,marca in [('P6570','P6570-TX18','P6570-Q018','(Adaptado de **Pesquisa Fapesp**. n. 135. Maio 2007. p. 37)'),
+                            ('P6589','P6589-TX47','P6589-Q047','(**Revista Geo** n. 20, p. 19)'),
+                            ('P6602','P6602-TX07','P6602-Q008','p.76)')]:
+    D,qs,tbs=abre(pid); ep=CORR0[orig]['enunciado_proprio']; base=ep[:ep.index(marca)+len(marca)]
+    for t in tbs:
+        if t['id']==novo: t['texto']=base; break
+    else: tbs.append({'id':novo,'texto':base,'questoes':[],'fontes':[]})
+    grava(D,qs,tbs)
 # (a3) glifo sem traducao "(cid:16)" dentro de textos-base = travessao/menos (lido no recorte pelo mutirao); "-15 °C" em P6570-T6
 for f in glob.glob(B+'/*/P6*/textos_base.json'):
     tbs=json.load(open(f)); mud=False
     for t in tbs:
         x=t['texto']
         x=x.replace('(cid:16)*15 <sup>o</sup>C','*−15 <sup>o</sup>C').replace('(cid:16)','–')
+        if x!=t['texto']: t['texto']=x; mud=True
+    if mud: json.dump(tbs,open(f,'w'),ensure_ascii=False,indent=1)
+# (a3b) cabecalho de pagina e linhas de separacao dentro dos textos-base
+for f in glob.glob(B+'/*/P6*/textos_base.json'):
+    tbs=json.load(open(f)); mud=False
+    for t in tbs:
+        x=re.sub(r'PUCCAMP-\d\d-Língua Portuguesa[ \t]*\n*','',t['texto']); x=re.sub(r'\*\*ESPECÍFICAS\*\*[ \t]*\n*','',x); x=re.sub(r'(^|\n)[ \t]*_{6,}[ \t]*(?=\n|$)','',x); x=re.sub(r'\n{3,}','\n\n',x).strip()
         if x!=t['texto']: t['texto']=x; mud=True
     if mud: json.dump(tbs,open(f,'w'),ensure_ascii=False,indent=1)
 # (a4) sobras de pagina antes do cabecalho do texto-base ("éster. éter.", "JEAN ANIME", "**QUÍMICA**"): tira o que vem antes de "Atenção/Instruções"
