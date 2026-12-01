@@ -14,3 +14,4 @@
 - 01/12 07h35 UTC: UFJF #74 mergeada PARCIAL (13 provas PISM, 260 q). Fora: 2023 PISM 1 d1/d2, PISM 2 d1, 2024 PISM 3 d1, 2022 PISM 3 d2, PISM 3 d2 exatas/saúde/humanas 2024.
 - 01/12 07h35 UTC: UFU #76 e UNEMAT #75 conferidos mas NÃO mesclados: corrigem 58 e 16 gabaritos do banco antigo (acima de 10); aguardam aprovação do Matheus.
 - 01/12 08h UTC: UEL #78 conferido (12 provas, 700 q; parcial: 2011, 2013, 2019, 2023-1, 2024, 2025 fora). Pedi à sessão unificar 2026 em uma prova só com idioma; merge depois do ajuste.
+- 01/12 08h05 UTC: UEL #78 mergeada PARCIAL (11 provas, 645 q + 147 soltas; fora: 2011, 2013, 2019, 2023-1, 2024, 2025). 2026 unificada com idioma.
