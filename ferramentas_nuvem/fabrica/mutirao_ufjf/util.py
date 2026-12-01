@@ -35,3 +35,22 @@ def prosa(pid,pagina,ini,fim,incl_fim=True,lim=0.8):
         if len(out[-1].split("\n")[-1])<lim*mx or re.match(r"[-–] |\(?Fonte",l): out.append(l)
         else: out[-1]+=" "+l
     return "\n\n".join(out)
+def recorte_tb(pid,pagina,ini,fim,sufixo):
+    """recorta da pagina (1-based) a faixa entre o texto 'ini' (topo) e 'fim' (base, inclusive) e devolve a lista 'imagens' do texto-base."""
+    import fitz,warnings; warnings.filterwarnings("ignore")
+    pg=fitz.open(R+"/_norm/"+pid+".pdf")[pagina-1]; a=pg.search_for(ini)[0]; b=pg.search_for(fim)[0]
+    r=fitz.Rect(20,a.y0-3,pg.rect.width-20,b.y1+4); D=os.path.dirname(prova(pid)[0]); os.makedirs(D+"/img",exist_ok=True)
+    pg.get_pixmap(clip=r,dpi=150).save(D+f"/img/T{sufixo}_img1.png"); return [{"id":1,"arquivo":f"img/T{sufixo}_img1.png","pagina":pagina,"bbox":[round(x,1) for x in (r.x0,r.y0,r.x1,r.y1)]}]
+def tb_recortes(pid,suf,titulo,cortes,faixa,extra=""):
+    """texto-base feito de recortes de pagina. cortes = [(pagina,y0,y1),...]; usa segmenta.recorta."""
+    from segmenta import recorta
+    imgs=[]; corpo=[]
+    for k,(pg,y0,y1) in enumerate(cortes,1):
+        r=recorta(pid,{"pag":pg,"y0":y0,"y1":y1},f"T{suf}_img{k}"); r["id"]=k; imgs.append(r); corpo.append("{{img:%d}}"%k)
+    texto_base(pid,suf,(f"**{titulo}**\n\n" if titulo else "")+"\n\n".join(corpo)+(("\n\n"+extra) if extra else ""),faixa,sorted({c[0] for c in cortes}),imgs)
+def limpa_q(pid,nums,fontes=True):
+    qf,qs,por=prova(pid)
+    for n in nums:
+        q=por[n]; q["apos_alternativas"]=""
+        if fontes: q["fontes"]=[]; q["enunciado"]=re.sub(r"\{\{fonte:\d+\}\}\n*","",q["enunciado"])
+    salva(qf,qs)
