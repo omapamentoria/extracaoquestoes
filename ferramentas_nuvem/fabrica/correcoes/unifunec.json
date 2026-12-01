@@ -1,0 +1,551 @@
+{
+ "P7249-Q004": {
+  "motivo": "versos do poema juntos (a quebra de verso virou parágrafo); conferido pelo PDF",
+  "statement_sub": [
+   [
+    "letra,\\n\\numa letra somente",
+    "letra,  \numa letra somente"
+   ]
+  ]
+ },
+ "P7254-Q010": {
+  "motivo": "duas lacunas (linhas em branco) que o extrator perdeu: \"em ____, romance ____ de Graciliano Ramos\" (conferido no recorte)",
+  "statement_sub": [
+   [
+    "em\\n\\n, romance +\\nde Graciliano",
+    "em ______, romance ______ de Graciliano"
+   ]
+  ]
+ },
+ "P7254-Q038": {
+  "motivo": "três lacunas (linhas em branco) que o extrator perdeu, recolocadas (conferido no recorte)",
+  "statement_sub": [
+   [
+    "é\\n\\ndo que o valor",
+    "é ______ do que o valor"
+   ],
+   [
+    "sinal\\n\\n\\. Seja",
+    "sinal ______. Seja"
+   ],
+   [
+    "sempre +\\n\\.\\n\\nAs lacunas",
+    "sempre ______.\n\nAs lacunas"
+   ]
+  ]
+ },
+ "P7259-Q039": {
+  "motivo": "três lacunas (linhas em branco) que o extrator perdeu, recolocadas (conferido no recorte)",
+  "statement_sub": [
+   [
+    "ondas\\n\\n, o comprimento de onda das ondas\\n\\ne a frequência do trem de ondas +\\n\\.",
+    "ondas ______, o comprimento de onda das ondas ______ e a frequência do trem de ondas ______."
+   ]
+  ]
+ },
+ "P7264-Q038": {
+  "motivo": "três lacunas (linhas em branco) que o extrator perdeu, recolocadas (conferido no recorte)",
+  "statement_sub": [
+   [
+    "ser\\n\\nque o coeficiente",
+    "ser ______ que o coeficiente"
+   ],
+   [
+    "mostra-se\\n\\nque a variação",
+    "mostra-se ______ que a variação"
+   ],
+   [
+    "pela\\n\\nda variação",
+    "pela ______ da variação"
+   ]
+  ]
+ },
+ "P7249-Q013": {
+  "motivo": "frações desenhadas lidas no recorte (1/5, 1/4; 2/5, 3/20, 3/5, 1/4, 3/4); resultado 3/5 conferido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A probabilidade de determinado jogador chegar atrasado ao treino é de \\(\\dfrac{1}{5}\\) e a probabilidade de esse treino começar no horário marcado é de \\(\\dfrac{1}{4}\\). Sabendo que esses dois eventos são independentes entre si, a probabilidade de esse jogador não chegar atrasado ao treino e de o treino não ter começado no horário marcado é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{5}\\)",
+   "B": "\\(\\dfrac{3}{20}\\)",
+   "C": "\\(\\dfrac{3}{5}\\)",
+   "D": "\\(\\dfrac{1}{4}\\)",
+   "E": "\\(\\dfrac{3}{4}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7249-Q015": {
+  "motivo": "segmento AB com traço em cima (desenhado) lido no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reta r, que passa pelos pontos A(3, 3) e B(1, -1), é perpendicular à reta s pelo ponto M, que é ponto médio do segmento \\(\\overline{AB}\\). A equação da reta s é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7249-Q016": {
+  "motivo": "trecho e alternativas desenhados (AC com traço, QF = 8/3 cm; 1/3, 1/2, 4/3, 3/2, 2/3 cm²) lidos no recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABC, com AB = 8 cm, AC = 10 cm, e o quadrado BDEF de lado 4 cm, com os pontos D e F sobre os lados do triângulo ABC, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que os pontos P e Q estão sobre o lado \\(\\overline{AC}\\) e que QF = \\(\\dfrac{8}{3}\\) cm, a área do triângulo PQE é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{3}\\) cm<sup>2</sup>",
+   "B": "\\(\\dfrac{1}{2}\\) cm<sup>2</sup>",
+   "C": "\\(\\dfrac{4}{3}\\) cm<sup>2</sup>",
+   "D": "\\(\\dfrac{3}{2}\\) cm<sup>2</sup>",
+   "E": "\\(\\dfrac{2}{3}\\) cm<sup>2</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7249-Q017": {
+  "motivo": "ponto A(0, 1/2) desenhado lido no recorte; trecho \"o\" que faltava recolocado; hífen de quebra (coordena-das) desfeito",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico da função f(x) = 2<sup>2x-k</sup> passa pelo ponto A\\(\\left(0,\\dfrac{1}{2}\\right)\\) e o gráfico da função g(x) = x<sup>2</sup> – bx + k passa pelo ponto B(3, 4).\n\nSabendo que b e k são números reais, as coordenadas do vértice da parábola descrita pela função g(x) são"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7249-Q018": {
+  "motivo": "fração 1/4 desenhada lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cilindro circular reto cuja medida do raio da base é \\(\\dfrac{1}{4}\\) da medida de sua altura tem 108π cm<sup>3</sup> de volume. A área da base desse cilindro é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7249-Q019": {
+  "motivo": "ângulo, segmentos com traço, tg α = 3/4, BD = 3 cm, CD e alternativas com raiz lidos no recorte; texto final da pergunta que faltava recolocado; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os triângulos retângulos ABC e DBC, com AC = 15 cm, o ângulo \\(\\widehat{CAB}\\) = α e os segmentos \\(\\overline{AD}\\) e \\(\\overline{BC}\\) congruentes entre si, conforme mostra a figura.\n\n{{img:3}}\n\nSabendo que tg α = \\(\\dfrac{3}{4}\\) e que BD = 3 cm, a medida do segmento \\(\\overline{CD}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(9\\sqrt{10}\\) cm",
+   "B": "\\(3\\sqrt{10}\\) cm",
+   "C": "\\(10\\sqrt{3}\\) cm",
+   "D": "\\(9\\sqrt{3}\\) cm",
+   "E": "\\(4\\sqrt{10}\\) cm"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P7249-Q023": {
+  "motivo": "rótulos \"Climograma I\" e \"Climograma II\" são títulos das figuras, no lugar certo (conferido no recorte); fonte mantida"
+ },
+ "P7249-Q031": {
+  "motivo": "\"(www.hagardunor.net)\" é a fonte da tirinha, no lugar certo (conferido no recorte)"
+ },
+ "P7249-Q036": {
+  "motivo": "coeficiente de atrito √3 desenhado lido no recorte; imagem pequena removida",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "é , essa",
+    "é \\(\\sqrt{3}\\), essa"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7249-Q040": {
+  "motivo": "proposta de Redação (textos, fontes e título) colada depois da alternativa E removida: não é da questão (conferido no PDF); figura da questão mantida",
+  "statement_sub": [
+   [
+    "(?s)(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*(?:reda.{1,3}o|t\\s*\\d.*?)\\*\\*.*$",
+    ""
+   ]
+  }
+ },
+ "P7252-Q005": {
+  "motivo": "texto do conto (Q6-8) tirado da questão e ligado às suas questões por 01_textos_base.py; hífen \"abri-mo-lo\" era do extrator: o PDF traz \"abrimo-lo\"",
+  "texto_sub": [
+   [
+    "abri-mo-lo",
+    "abrimo-lo"
+   ]
+  ]
+ },
+ "P7252-Q018": {
+  "motivo": "alternativas desenhadas (3/25, 3/65, 3/13, 1/3, 3/5) lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{25}\\)",
+   "B": "\\(\\dfrac{3}{65}\\)",
+   "C": "\\(\\dfrac{3}{13}\\)",
+   "D": "\\(\\dfrac{1}{3}\\)",
+   "E": "\\(\\dfrac{3}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7252-Q020": {
+  "motivo": "trecho final desenhado (valem 18 mm, π = 22/7) e alternativas (mm³) lidos no recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A cápsula de um comprimido é formada por um cilindro circular reto disposto entre duas semiesferas de volumes iguais e tem a projeção plana como mostra a figura.\n\n{{img:1}}\n\nA projeção é formada por um retângulo de área 144 mm<sup>2</sup> disposto entre dois semicírculos de áreas iguais, cujos diâmetros coincidem com os dois lados de menor medida do retângulo. Nessas condições, se as medidas dos dois maiores lados do retângulo valem 18 mm, então o volume total da cápsula do comprimido, adotando \\(\\pi=\\dfrac{22}{7}\\), é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{5104}{21}\\) mm<sup>3</sup>",
+   "B": "\\(\\dfrac{20416}{21}\\) mm<sup>3</sup>",
+   "C": "\\(\\dfrac{1120}{3}\\) mm<sup>3</sup>",
+   "D": "\\(\\dfrac{3520}{3}\\) mm<sup>3</sup>",
+   "E": "\\(\\dfrac{232}{3}\\) mm<sup>3</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7252-Q040": {
+  "motivo": "proposta de Redação (textos, fontes e título) colada depois da alternativa E removida: não é da questão (conferido no PDF); figura da questão mantida",
+  "statement_sub": [
+   [
+    "(?s)(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*(?:reda.{1,3}o|t\\s*\\d.*?)\\*\\*.*$",
+    ""
+   ]
+  }
+ },
+ "P7254-Q004": {
+  "motivo": "letra da canção \"Cálice\" (Q5-7) tirada da Q4 e ligada às suas questões por 01_textos_base.py; conferido pelo PDF"
+ },
+ "P7254-Q011": {
+  "motivo": "\"(www.bbc.com)\" é a fonte do gráfico, no lugar certo; gráfico mantido como imagem (conferido no recorte)"
+ },
+ "P7254-Q012": {
+  "motivo": "segmentos com traço em cima e texto em volta da figura lidos no recorte; frases fora de ordem refeitas; figura (logotipo) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o logotipo do Unifunec.\n\n{{img:1}}\n\nSabe-se que os segmentos de reta \\(\\overline{AD}\\), \\(\\overline{BE}\\) e \\(\\overline{CF}\\) são paralelos entre si, que os pontos B e E pertencem aos segmentos de reta \\(\\overline{AC}\\) e \\(\\overline{DF}\\), respectivamente, em que AB = 2 cm, BC = 3 cm e DF = 4 cm.\n\nA medida do segmento \\(\\overline{DE}\\) é:"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P7254-Q013": {
+  "motivo": "hífen de quebra de linha desfeito (desoges-trel → desogestrel; o PDF traz \"desogestrel\")",
+  "texto_sub": [
+   [
+    "desoges-trel",
+    "desogestrel"
+   ]
+  ]
+ },
+ "P7254-Q014": {
+  "motivo": "lados com traço, ângulo DÂB = 60° e √3 = 1,7 lidos no recorte; frases fora de ordem refeitas; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma cabine de papelão usada em uma votação está representada na figura. A região da mesa que fica escondida pelo papelão está hachurada e tem o formato de um trapézio isósceles, com o lado \\(\\overline{AD}\\) paralelo ao lado \\(\\overline{BC}\\). Os vértices do trapézio estão representados na figura pelos pontos A, B, C e D.\n\n{{img:3}}\n\nSabe-se que AB = 40 cm, BC = 35 cm e o ângulo \\(\\widehat{DAB}\\) = 60°. Adotando \\(\\sqrt{3}\\) = 1,7, a área do trapézio ABCD é de, aproximadamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "P7254-Q015": {
+  "motivo": "função desenhada lida no recorte: f(x) = T + 5 cos(π(x − 15)/12)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A temperatura da cidade de São Paulo em um determinado dia variou conforme a função\n\n\\(f(x) = T + 5\\cos\\left(\\dfrac{\\pi (x-15)}{12}\\right)\\)\n\nem que x representa o horário, variando de 0 a 24, e T é a temperatura média em graus Celsius. Sabe-se que a maior temperatura nesse dia foi de 27 ºC.\n\nO horário em que a temperatura máxima foi atingida e o valor de T são, respectivamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7254-Q019": {
+  "motivo": "alternativas desenhadas (5/36, 4/36, 3/36, 7/36, 6/36) lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{36}\\)",
+   "B": "\\(\\dfrac{4}{36}\\)",
+   "C": "\\(\\dfrac{3}{36}\\)",
+   "D": "\\(\\dfrac{7}{36}\\)",
+   "E": "\\(\\dfrac{6}{36}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7254-Q040": {
+  "motivo": "proposta de Redação (textos, fontes e título) colada depois da alternativa E removida: não é da questão (conferido no PDF); figura da questão mantida",
+  "statement_sub": [
+   [
+    "(?s)(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*(?:reda.{1,3}o|t\\s*\\d.*?)\\*\\*.*$",
+    ""
+   ]
+  }
+ },
+ "P7259-Q003": {
+  "motivo": "poema \"Pneumotórax\" (Q4-5) tirado da Q3 e ligado às suas questões por 01_textos_base.py (fonte incluída); conferido pelo PDF"
+ },
+ "P7259-Q014": {
+  "motivo": "raiz desenhada lida no recorte: C(9, 8 − √8)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, considere os pontos A(0, 8), C(9, 8 – \\(\\sqrt{8}\\)) e o ponto B sobre o eixo x, de maneira que o triângulo ABC é isósceles, com AB = AC.\n\n{{img:2}}\n\nA área do triângulo com vértices em A, B e na origem O(0, 0) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7259-Q016": {
+  "motivo": "\"fora de escala\" é legenda do gráfico, no lugar certo (conferido no recorte)"
+ },
+ "P7259-Q017": {
+  "motivo": "frações 1/3 e 1/4 e alternativas desenhadas (1/3, 2/3, 5/7, 5/12, 7/11) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma família de 22 irmãos, dois a dois com idades diferentes, Carlos foi o décimo terceiro irmão a nascer. Considerando apenas os irmãos mais novos do que Carlos, a probabilidade de ele escolher, aleatoriamente, uma mulher é igual a \\(\\dfrac{1}{3}\\). Considerando apenas os irmãos mais velhos do que Carlos, a probabilidade de ele escolher, aleatoriamente, uma mulher é igual a \\(\\dfrac{1}{4}\\).\n\nA probabilidade de Carlos escolher, aleatoriamente, entre seus irmãos, um homem é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{3}\\)",
+   "B": "\\(\\dfrac{2}{3}\\)",
+   "C": "\\(\\dfrac{5}{7}\\)",
+   "D": "\\(\\dfrac{5}{12}\\)",
+   "E": "\\(\\dfrac{7}{11}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7259-Q018": {
+  "motivo": "trecho final da pergunta (AH = 12 cm, tg α = 4/7, tg β = 1/3) desenhado, lido no recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano, F e H pertencem aos lados de um retângulo ABCD e G pertence ao segmento \\(\\overline{DF}\\), de modo que os segmentos \\(\\overline{GH}\\) e \\(\\overline{DH}\\) são perpendiculares, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que AH = 12 cm, tg α = \\(\\dfrac{4}{7}\\) e tg β = \\(\\dfrac{1}{3}\\), a área do triângulo AFG é"
+   ]
+  ]
+ },
+ "P7259-Q020": {
+  "motivo": "figura (quadrado com Q e T) e alternativa A não foram extraídas: figura recortada da página 7 (img/Q020_fig.png) e alternativas conferidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um quadrado ABCD foi dividido em um triângulo, um retângulo, um quadrado Q de lado 6 cm e um trapézio T de 130 cm<sup>2</sup> de área, conforme mostra a figura.\n\n{{imgx:1}}\n\nA área do quadrado ABCD é"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UNIFUNEC/2026/P7259/img/Q020_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "169 cm<sup>2</sup>."
+   ],
+   [
+    "B",
+    "289 cm<sup>2</sup>."
+   ],
+   [
+    "C",
+    "225 cm<sup>2</sup>."
+   ],
+   [
+    "D",
+    "256 cm<sup>2</sup>."
+   ],
+   [
+    "E",
+    "196 cm<sup>2</sup>."
+   ]
+  ]
+ },
+ "P7259-Q028": {
+  "motivo": "tabela mantida como imagem (dados da tabela só existem na figura); fonte no lugar certo (conferido no recorte)"
+ },
+ "P7259-Q029": {
+  "motivo": "\"(https://memoria.bn.gov.br)\" é a fonte da imagem, no lugar certo (conferido no recorte)"
+ },
+ "P7259-Q035": {
+  "motivo": "\"(www.health.gov.au)\" é a fonte do cartaz, no lugar certo (conferido no recorte)"
+ },
+ "P7259-Q037": {
+  "motivo": "alternativas desenhadas (3/4, 1/4, 1/3, 2/3, 1/2, × 10³) lidas no recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\) × 10<sup>3</sup>",
+   "B": "\\(\\dfrac{1}{4}\\) × 10<sup>3</sup>",
+   "C": "\\(\\dfrac{1}{3}\\) × 10<sup>3</sup>",
+   "D": "\\(\\dfrac{2}{3}\\) × 10<sup>3</sup>",
+   "E": "\\(\\dfrac{1}{2}\\) × 10<sup>3</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7259-Q040": {
+  "motivo": "proposta de Redação (textos, fontes e título) colada depois da alternativa E removida: não é da questão (conferido no PDF); figura da questão mantida",
+  "statement_sub": [
+   [
+    "(?s)(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*(?:reda.{1,3}o|t\\s*\\d.*?)\\*\\*.*$",
+    ""
+   ]
+  }
+ },
+ "P7264-Q007": {
+  "motivo": "soneto de Gregório de Matos (Q8-10) tirado da Q7 e ligado às suas questões por 01_textos_base.py; alternativas B e E refeitas pelo recorte: sublinhado \"que confundem quantidade de informação com qualidade\" (o extrator trocou por uma fração) e \"sono .\" → \"sono.\"",
+  "alt_sub": {
+   "B": [
+    "aqueles \\\\\\(\\\\frac\\{que\\}\\{são\\}\\\\\\) <u>confundem quantidade de informação com qualidade</u> os mais",
+    "aqueles <u>que confundem quantidade de informação com qualidade</u> são os mais"
+   ],
+   "E": [
+    "sono \\.”",
+    "sono.”"
+   ]
+  }
+ },
+ "P7264-Q013": {
+  "motivo": "ângulos BÂC e ADE (símbolo de ângulo que o PDF não traduz) e segmentos com traço lidos no recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABC, reto em B, com o ângulo \\(\\widehat{BAC}\\) = α, o triângulo retângulo AED, reto em E, com o ponto E sobre o lado \\(\\overline{AB}\\), o ângulo \\(\\widehat{ADE}\\) = α, DE = 16 cm, e o prolongamento do lado \\(\\overline{DE}\\) intersectando o lado \\(\\overline{AC}\\) no ponto F, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que os lados \\(\\overline{AB}\\) e \\(\\overline{AD}\\) têm a mesma medida e que cos α = \\(\\dfrac{4}{5}\\), a área do quadrilátero BCFE é igual a"
+   ]
+  ]
+ },
+ "P7264-Q015": {
+  "motivo": "função g(x) = 2^(x/2) desenhada (parênteses grandes e expoente em fração) lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um plano cartesiano, os gráficos das funções f(x) = 2x + b e g(x) = \\(2^{\\left(\\frac{x}{2}\\right)}\\), em que b é uma constante real, se intersectam no ponto P(2, 2). O valor de g(b) é igual a:"
+   ]
+  ]
+ },
+ "P7264-Q024": {
+  "motivo": "esquema da economia circular mantido como imagem (texto só existe na figura); fonte no lugar certo (conferido no recorte)"
+ },
+ "P7264-Q025": {
+  "motivo": "\"(https://atlasescolar.ibge.gov.br)\" é a fonte do mapa, no lugar certo (conferido no recorte)"
+ },
+ "P7264-Q035": {
+  "motivo": "\"(Rohan Chakravarty. www.greenhumour.com)\" é a fonte do cartum, no lugar certo (conferido no recorte)"
+ },
+ "P7264-Q040": {
+  "motivo": "proposta de Redação (textos, fontes e título) colada depois da alternativa E removida: não é da questão (conferido no PDF); figura da questão mantida",
+  "statement_sub": [
+   [
+    "(?s)(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*(?:reda.{1,3}o|t\\s*\\d.*?)\\*\\*.*$",
+    ""
+   ]
+  }
+ }
+}

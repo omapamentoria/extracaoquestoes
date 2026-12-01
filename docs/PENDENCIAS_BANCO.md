@@ -83,3 +83,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - Lições: o `roda_lote` só classifica questão sem classificação (trocas depois da publicação: `03_aplica_classif.py`); PDF de 2026.2 usa hífen suave (U+00AD): com espaço depois = quebra, sem espaço = hífen real; lacunas viram quebra de parágrafo; alternativas desenhadas (setas, frações, raízes) e ângulos/frações pequenos somem do texto; a proposta de redação vem colada na Q60.
 ## FASEH (fábrica v2, 01/12/2026) — PR #64 no Banco-de-questoes (sem merge)
 - 3 provas objetivas (Prova II, 2024–2026), 120/120 publicadas e completas, sem pendências. Prova I (discursivas + redação) fora por decisão.
+
+## UNIFUNEC Medicina (fábrica v2, 01/12/2026) — PR #65 no Banco-de-questoes (sem merge)
+- 5 provas da Prova II objetiva (2023–2027, 40 questões), 200/200 publicadas e completas, 0 pendentes, gabarito = oficial (0 corrigidos, 0 anuladas). Pendência: 2022 não tem Prova II no Drive (só discursiva).
