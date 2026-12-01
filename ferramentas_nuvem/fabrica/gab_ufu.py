@@ -49,9 +49,13 @@ def idioma_bloco(qs):
     t=" ".join((q.get("enunciado","")+" "+" ".join(a.get("texto","") for a in q.get("alternativas",[]))).lower() for q in qs)
     w=re.findall(r"[a-záéíóúñü]+",t); es=sum(w.count(x) for x in ES); en=sum(w.count(x) for x in EN)
     return "espanhol" if es>en else "inglês"
+PRE={"P9415":("espanhol",47,47),"P9396":("espanhol",22,30)}   # pid: (idioma, de, ate) das questões de língua que o extrator não marcou
 def aplica(qs,pid,gpid,gpdf,tipo=1,dia=None):
     """marca idioma e id (-ESP/-ING) nas questões de língua estrangeira (numeros repetidos) e devolve o mapa do oficial {(numero,idioma|None): letra}"""
     g=le_g(gpid,gpdf,tipo,dia); ls=langs_unicas(gpdf)
+    for q in qs:   # língua que o extrator deixou sem idioma (conferido à mão no PDF)
+        pre=PRE.get(pid)
+        if pre and not q.get("idioma") and pre[1]<=q["numero"]<=pre[2]: q["idioma"]=pre[0]
     vis=collections.Counter(); blocos=collections.defaultdict(list)
     for q in qs:
         n=q["numero"]; vis[n]+=1; blocos[(n,vis[n])].append(q)
@@ -71,5 +75,6 @@ def aplica(qs,pid,gpid,gpdf,tipo=1,dia=None):
             if o is not None: q["gabarito"]=None if o=="anulada" else o; q["anulada"]=(o=="anulada"); q["alertas"]=[w for w in q.get("alertas",[]) if w!="sem gabarito"]
         else:
             o=g.get((n,1)); out[(n,None)]=o
+            if q.get("gabarito") is None and not q.get("anulada") and o not in (None,"anulada"): q["gabarito"]=o; q["alertas"]=[w for w in q.get("alertas",[]) if w!="sem gabarito"]   # extrator não leu a letra (ex.: letra só desenhada no PDF, conferida à mão em MANUAL)
             if o=="anulada": q["gabarito"]=None; q["anulada"]=True; q["alertas"]=[w for w in q.get("alertas",[]) if w!="sem gabarito"]
     return out,lang_do_bloco,ls
