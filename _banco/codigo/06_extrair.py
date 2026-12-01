@@ -928,6 +928,31 @@ for pg in paginas:
                 if m_["ws"]: m_["x0"] = min(w["x0"] for w in m_["ws"]); m_["x1"] = max(w["x1"] for w in m_["ws"])
                 else: pg["linhas"].remove(m_)
                 break
+    # UERJ 2021: numero grande ("0" "6", em palavras separadas) ACIMA do rotulo "Questão": o numero sobe/desce para dentro do rotulo
+    if QUESTAO_EMPILHADA_FINA:
+        for l in list(pg["linhas"]):
+            if not l["ws"]: continue
+            qw_ = [w for w in l["ws"] if re.fullmatch(r"(?i)quest[ãa]o", w["text"])]
+            if qw_:   # numero grande na MESMA linha, antes do rotulo ("05" "Questão ..."): passa para depois do rotulo
+                qw_ = qw_[0]; dg_ = sorted([w for w in l["ws"] if re.fullmatch(r"\d", w["text"]) or re.fullmatch(r"\d{2,3}", w["text"])], key=lambda w: w["x0"])
+                dg_ = [w for w in dg_ if w["size"] >= 2 * qw_["size"] and w["x1"] <= qw_["x0"] + 2]
+                if dg_ and qw_["x0"] - dg_[-1]["x1"] < 3 * qw_["size"] + 40:
+                    nw = dict(dg_[0]); nw["text"] = "".join(w["text"] for w in dg_); nw["x1"] = dg_[-1]["x1"]
+                    rest_ = [w for w in l["ws"] if w not in dg_ and w is not qw_]
+                    l["ws"] = [qw_, nw] + sorted(rest_, key=lambda w: w["x0"]); l["x0"] = min(w["x0"] for w in l["ws"])
+                    continue
+            q0_ = min(l["ws"], key=lambda w: w["x0"])
+            if not re.fullmatch(r"(?i)quest[ãa]o", q0_["text"]): continue
+            if any(re.fullmatch(r"0*\d{1,3}", w["text"]) for w in l["ws"] if w is not q0_ and w["x0"] - q0_["x1"] < 2 * q0_["size"]): continue
+            for m_ in pg["linhas"]:
+                if m_ is l or not m_["ws"] or not (0 <= l["top"] - m_["bottom"] < 3 * l["size"] or 0 <= l["top"] - m_["top"] < 6 * l["size"]) or m_["top"] > l["top"]: continue
+                dg = sorted(m_["ws"], key=lambda w: w["x0"])
+                if not all(re.fullmatch(r"\d", w["text"]) and w["size"] >= 2 * q0_["size"] for w in dg) or not (1 <= len(dg) <= 3): continue
+                if not (q0_["x0"] - 15 <= dg[0]["x0"] <= q0_["x1"] + 15): continue
+                nw = dict(dg[0]); nw["text"] = "".join(w["text"] for w in dg); nw["x1"] = dg[-1]["x1"]
+                l["ws"].insert(l["ws"].index(q0_) + 1, nw)
+                pg["linhas"].remove(m_)
+                break
     # tirinha/quadrinho em imagem embutida com o texto dos baloes numa fonte que o resto da pagina nao usa (Comic Sans):
     # o texto dos baloes e da figura (fica na imagem, nao vira texto nem parte a figura em duas). Texto escondido
     # debaixo da imagem ("QUESTAO 06" coberto pela tirinha) sai junto.

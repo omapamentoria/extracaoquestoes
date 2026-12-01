@@ -15,7 +15,7 @@ def le(pdf,cor=None):
     g={}
     for t in ints:
         par=None
-        mesmos=[l for l in letras if abs(l["top"]-t["top"])<3 and 0<=l["x0"]-t["x1"]<40 and not any(abs(i["top"]-t["top"])<3 and t["x1"]<i["x0"]<l["x0"] for i in ints)]
+        mesmos=[l for l in letras if abs(l["top"]-t["top"])<3 and 0<=l["x0"]-t["x1"]<75 and not any(abs(i["top"]-t["top"])<3 and t["x1"]<i["x0"]<l["x0"] for i in ints)]
         if mesmos: par=min(mesmos,key=lambda l:l["x0"]-t["x1"]); formato="par"
         else:
             abaixo=[l for l in letras if 4<l["top"]-t["top"]<26 and abs(l["cx"]-t["cx"])<9]
