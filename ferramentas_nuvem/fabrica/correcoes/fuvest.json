@@ -303,31 +303,7 @@
    ]
   ]
  },
- "_fora": {
-  "P7678-Q016": "todas as alternativas (estruturas químicas) estão em uma única imagem sem recorte por alternativa; extrator não separou A-E",
-  "P7678-Q019": "alternativas (esquemas de ligação de hidrogênio) só existem na imagem única da tabela; sem recorte por alternativa",
-  "P7678-Q021": "alternativas A/B (estruturas químicas) só existem na imagem única da tabela; sem recorte por alternativa",
-  "P7678-Q041": "alternativas são árvores filogenéticas, só existem em imagem única sem recorte por alternativa",
-  "P7678-Q067": "alternativas (esquemas de circulação dos ventos) só existem em imagem única da tabela; sem recorte por alternativa",
-  "P7678-Q068": "recorte contém só o gráfico; enunciado e alternativas não aparecem (texto da pergunta não está no recorte nem no extraído)",
-  "P7683-Q049": "alternativas (heredogramas) só existem em imagem única da tabela; sem recorte por alternativa",
-  "P7683-Q057": "alternativas (cinco gráficos) só existem em imagem única; sem recorte por alternativa",
-  "P7683-Q058": "alternativas (setas/vetores) só existem em imagem única; sem recorte por alternativa",
-  "P7683-Q078": "alternativas (fórmulas estruturais) só existem em imagem única; sem recorte por alternativa",
-  "P7693-Q003": "alternativas (gráficos) só existem em imagens avulsas (4 imagens para 5 alternativas), sem separar A–E; sem recorte por alternativa",
-  "P7693-Q035": "alternativas (estruturas de Lewis) só em imagens avulsas misturadas (5 imagens fora de ordem, rótulos D/E dentro de A/B); sem recorte por alternativa",
-  "P7693-Q039": "alternativas (fórmulas estruturais do peptídeo) estão só no recorte e não foram extraídas; sem imagem por alternativa",
-  "P7693-Q041": "alternativas (5 gráficos) só em imagens avulsas misturadas com rótulos; sem recorte por alternativa",
-  "P7693-Q049": "alternativas (gráficos) só em imagens avulsas (3 imagens para 5 alternativas, rótulos D/E misturados); sem recorte por alternativa",
-  "P7693-Q056": "alternativas (gráficos) só em imagens avulsas com rótulos D/E misturados no enunciado; sem recorte por alternativa",
-  "P7697-Q008": "alternativas A-E são linhas de uma única figura sem letras (img1) e o extrator deixou as 5 alternativas vazias; não há como separar sem inventar",
-  "P7697-Q010": "alternativa A (estrutura) não foi extraída como imagem (só B-E existem) e a equação img1 está fora de ordem no enunciado",
-  "P7709-Q006": "alternativas A, B, C e E são pirâmides etárias que não foram extraídas como imagem (só a D existe) e a lista de alternativas veio incompleta",
-  "P7709-Q023": "alternativas A-E são estruturas desenhadas (cátion/neutro, com e sem carga) que não foram extraídas como imagem; texto das alternativas vazio",
-  "P7709-Q059": "alternativas A-E são reações desenhadas (estruturas químicas) que não foram extraídas como imagem; lista de alternativas vazia",
-  "P7719-Q069": "alternativas A-E são cinco gráficos empilhados numa única imagem sem letras, com a lista de alternativas vazia; não dá para separar sem risco",
-  "P7738-Q071": "alternativa E (imagem) não foi extraída corretamente: a alternativa A recebeu img1 e img5, e img5 é um recorte sujo com o rótulo '(E)' e parte da questão 72; as imagens das alternativas não separam com segurança"
- },
+ "_fora": {},
  "P7678-Q023": {
   "motivo": "item III com razão de pontos restaurado; quebras de linha corrigidas",
   "statement_sub": [
@@ -2764,6 +2740,931 @@
   "P7697-Q074": [
    115990,
    "mesma questão do banco antigo (mesmo número e prova); só o quadro \"Note e adote\" foi para depois das alternativas"
+  ]
+ },
+ "P7678-Q016": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (estruturas químicas, rótulo a) apagado do recorte); enunciado reordenado",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q016_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q016_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q016_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q016_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q016_E.png"
+  ],
+  "remove_imagens": [
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um aldeído pode ser transformado em um aminoácido pela sequência de reações:\n\n{{img:1}}\n\nO aminoácido N-metil-fenilalanina pode ser obtido pela mesma sequência reacional, empregando-se, em lugar do cloreto de amônio (\\(\\mathrm{NH_4C\\ell}\\)), o reagente \\(\\mathrm{CH_3NH_3C\\ell}\\).\n\n{{img:2}}\n\nNessa transformação, o aldeído que deve ser empregado é"
+   ]
+  ]
+ },
+ "P7678-Q019": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cada linha da tabela, sem a coluna das letras); o cabeçalho da tabela (adenina - timina | guanina - citosina) vai como legenda",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}\n\n(à esquerda, adenina - timina; à direita, guanina - citosina)"
+   ],
+   [
+    "B",
+    "{{imgx:2}}\n\n(à esquerda, adenina - timina; à direita, guanina - citosina)"
+   ],
+   [
+    "C",
+    "{{imgx:3}}\n\n(à esquerda, adenina - timina; à direita, guanina - citosina)"
+   ],
+   [
+    "D",
+    "{{imgx:4}}\n\n(à esquerda, adenina - timina; à direita, guanina - citosina)"
+   ],
+   [
+    "E",
+    "{{imgx:5}}\n\n(à esquerda, adenina - timina; à direita, guanina - citosina)"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q019_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q019_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q019_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q019_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q019_E.png"
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A estrutura do DNA é formada por duas cadeias contendo açúcares e fosfatos, as quais se ligam por meio das chamadas bases nitrogenadas, formando a dupla hélice. As bases timina, adenina, citosina e guanina, que formam o DNA, interagem por ligações de hidrogênio, duas a duas em uma ordem determinada. Assim, a timina, de uma das cadeias, interage com a adenina, presente na outra cadeia, e a citosina, de uma cadeia, interage com a guanina da outra cadeia.\n\nConsidere as seguintes bases nitrogenadas:\n\n{{img:1}}\n\nAs interações por ligação de hidrogênio entre adenina e timina e entre guanina e citosina, que existem no DNA, estão representadas corretamente em:"
+   ]
+  ]
+ },
+ "P7678-Q021": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cada linha da tabela com o cabeçalho A | B, sem a coluna das letras); enunciado reunido na ordem certa",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q021_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q021_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q021_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q021_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q021_E.png"
+  ],
+  "remove_imagens": [
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Fenol e metanal (aldeído fórmico), em presença de um catalisador, reagem formando um polímero que apresenta alta resistência térmica. No início desse processo, pode-se formar um composto com um grupo \\(-\\mathrm{CH_2OH}\\) ligado no carbono 2 ou no carbono 4 do anel aromático. O esquema a seguir apresenta as duas etapas iniciais do processo de polimerização para a reação no carbono 2 do fenol.\n\n{{img:1}}\n\nConsidere que, na próxima etapa desse processo de polimerização, a reação com o metanal ocorra no átomo de carbono 4 de um dos anéis de (I). Assim, no esquema\n\n{{img:2}}\n\n**A** e **B** podem ser, respectivamente,"
+   ]
+  ]
+ },
+ "P7678-Q041": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (árvores filogenéticas; o \"a\" final de cada rótulo \"Archaea\" já vem levemente cortado no próprio PDF)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q041_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q041_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q041_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q041_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q041_E.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Atualmente, os seres vivos são classificados em três domínios: Bacteria, Archaea e Eukarya. Todos os eucariotos estão incluídos no domínio Eukarya, e os procariotos estão distribuídos entre os domínios Bacteria e Archaea. Estudos do DNA ribossômico mostraram que os procariotos do domínio Archaea compartilham, com os eucariotos, sequências de bases nitrogenadas, que não estão presentes nos procariotos do domínio Bacteria. Esses resultados apoiam as relações evolutivas representadas na árvore"
+   ]
+  ]
+ },
+ "P7678-Q067": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cada linha da tabela com o cabeçalho HS | HN, sem a coluna das letras); texto-base reunido num parágrafo (itálico)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q067_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q067_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q067_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q067_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7678_Q067_E.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*O vento é o movimento do ar em relação à superfície terrestre. Ele se deve à existência de gradientes de pressão atmosférica, e sua distribuição é representada pelas isóbaras (linhas com o mesmo valor de pressão atmosférica). O vento também sofre influências do movimento de rotação da Terra, podendo-se destacar, entre outras, a força de desvio conhecida por efeito Coriolis. Esse efeito atua sobre os ventos deslocando sua trajetória ao longo das isóbaras, conforme os hemisférios do planeta.*\n\nA. Tubelis & F. J. L. Nascimento, **Meteorologia Descritiva**:\n\n{{fonte:1}}\n\nCom base no texto e em seus conhecimentos, em relação aos centros de alta pressão (**A**), pode-se representar corretamente a circulação dos ventos nos Hemisférios Sul (**HS**) e Norte (**HN**), conforme o esquema indicado em:"
+   ]
+  ]
+ },
+ "P7678-Q068": {
+  "motivo": "o recorte só tinha o gráfico; o enunciado e as alternativas (texto, na mesma página 20, ao lado do gráfico) foram transcritos do PDF; gráfico mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nSobre as 20 aglomerações urbanas mais populosas do mundo, conforme gráfico ao lado, é correto afirmar:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "A maioria delas se encontra na Ásia, e, dentre estas, predominam as localizadas em países com economias desenvolvidas ou em desenvolvimento."
+   ],
+   [
+    "B",
+    "Mais de 50% delas encontram-se em países desenvolvidos, com alto PIB e alta distribuição de renda."
+   ],
+   [
+    "C",
+    "50% delas estão localizadas na América Latina, em países subdesenvolvidos e pouco industrializados."
+   ],
+   [
+    "D",
+    "25% delas estão em países da Europa Oriental, em que há boa distribuição de renda e serviços públicos essenciais gratuitos."
+   ],
+   [
+    "E",
+    "O segundo maior número dessas aglomerações encontra-se em países da África, as quais se caracterizam por baixo IDH."
+   ]
+  ]
+ },
+ "P7683-Q049": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (heredogramas; cada linha da tabela, sem a coluna das letras); símbolos ■ e ● do enunciado transcritos",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q049_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q049_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q049_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q049_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q049_E.png"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nos heredogramas apresentados nas alternativas, ocorrem pessoas que têm alterações na formação do esmalte dos dentes (■ e ●).\n\nOs heredogramas em que as alterações do esmalte dos dentes têm herança ligada ao cromossomo X, dominante e recessiva, estão representados, respectivamente, em"
+   ]
+  ]
+ },
+ "P7683-Q057": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cinco gráficos, rótulo da letra apagado); enunciado com fórmulas refeitas",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q057_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q057_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q057_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q057_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q057_E.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um elevador sobe verticalmente com velocidade constante \\(v_0\\), e, em um dado instante de tempo \\(t_0\\), um parafuso desprende-se do teto. O gráfico que melhor representa, em função do tempo \\(t\\), o módulo da velocidade \\(v\\) desse parafuso em relação ao chão do elevador é\n\nNote e adote:\n\nOs gráficos se referem ao movimento do parafuso antes que ele atinja o chão do elevador."
+   ]
+  ]
+ },
+ "P7683-Q058": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (setas/vetores); enunciado com fórmulas refeitas",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q058_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q058_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q058_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q058_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q058_E.png"
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura foi obtida em uma câmara de nuvens, equipamento que registra trajetórias deixadas por partículas eletricamente carregadas. Na figura, são mostradas as trajetórias dos produtos do decaimento de um isótopo do hélio (\\(^{6}_{2}\\mathrm{He}\\)) em repouso: um elétron (\\(e^{-}\\)) e um isótopo de lítio (\\(^{6}_{3}\\mathrm{Li}\\)), bem como suas respectivas quantidades de movimento linear, no instante do decaimento, representadas, em escala, pelas setas. Uma terceira partícula, denominada antineutrino (\\(\\bar{\\nu}\\), carga zero), é também produzida nesse processo.\n\n{{img:1}}\n\nO vetor que melhor representa a direção e o sentido da quantidade de movimento do antineutrino é"
+   ]
+  ]
+ },
+ "P7683-Q078": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (fórmulas estruturais; cada célula da tabela, sem a coluna das letras)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q078_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q078_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q078_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q078_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7683_Q078_E.png"
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A dopamina é um neurotransmissor importante em processos cerebrais. Uma das etapas de sua produção no organismo humano é a descarboxilação enzimática da L-Dopa, como esquematizado:\n\n{{img:1}}\n\nSendo assim, a fórmula estrutural da dopamina é:"
+   ]
+  ]
+ },
+ "P7693-Q003": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (gráficos, rótulo da letra fora do recorte)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q003_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q003_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q003_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q003_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q003_E.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7693-Q035": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (estruturas de Lewis; ordem A–E conferida na página)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q035_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q035_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q035_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q035_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q035_E.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7693-Q039": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cada alternativa recortada com o texto \"N combinações e\" + a fórmula, sem o rótulo); a caixa \"Note e adote\" (lisina, glicina, fenilalanina) separada e posta no enunciado",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q039_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q039_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q039_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q039_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q039_E.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q039_nota.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:6}}"
+   ]
+  ]
+ },
+ "P7693-Q041": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cinco gráficos); \"Note e adote\" e símbolos □ e ● do enunciado transcritos; imagem do enunciado (gráfico + tabela) mantida",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q041_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q041_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q041_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q041_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q041_E.png"
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico a seguir indica a temperatura de ebulição de bromoalcanos (\\(\\mathrm{C_nH_{2n+1}Br}\\)) para diferentes tamanhos de cadeia carbônica.\n\n{{img:1}}\n\nConsiderando as propriedades periódicas dos halogênios, a alternativa que descreve adequadamente o comportamento expresso no gráfico de temperaturas de ebulição *versus* tamanho de cadeia carbônica para \\(\\mathrm{C_nH_{2n+1}F}\\) (□) e \\(\\mathrm{C_nH_{2n+1}I}\\) (●) é:\n\nNote e adote:\n\nP.E. = ponto de ebulição"
+   ]
+  ]
+ },
+ "P7693-Q049": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (gráficos, rótulo da letra fora do recorte)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q049_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q049_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q049_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q049_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q049_E.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P7693-Q056": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (gráficos de dispersão); enunciado com fórmulas refeitas e rótulo \"(D)\" solto retirado",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q056_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q056_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q056_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q056_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7693_Q056_E.png"
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico mostra a evolução diária, em certo intervalo de tempo não especificado na abscissa, de dois índices econômicos, normalizados para que suas médias, no mesmo período, sejam ambas iguais a 1. O valor do índice 1 no dia \\(i\\) é \\(x_i\\) e o valor do índice 2 no dia \\(i\\) é \\(y_i\\). O gráfico ilustra como cada um dos índices \\(x_i\\) e \\(y_i\\) varia em função de \\(i\\), mostrando os pontos \\((i, x_i)\\) (pontos escuros) e \\((i, y_i)\\) (pontos claros).\n\n{{img:1}}\n\nPara entender melhor a relação entre os dois índices, um novo gráfico foi feito com os pares \\((x_i, y_i)\\), isto é, com o índice 1 na abscissa contra o índice 2 na ordenada. O resultado foi:"
+   ]
+  ]
+ },
+ "P7697-Q008": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cada linha da figura, com os cabeçalhos \"Antes/Após a colisão\", sem a letra); \"Note e adote\" posto no enunciado",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q008_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q008_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q008_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q008_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q008_E.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os movimentos das moléculas antes e depois de uma reação química obedecem aos princípios físicos de colisões. Para tanto, cada átomo é representado como um corpo pontual com uma certa massa, ocupando uma posição no espaço e com uma determinada velocidade (representada na forma vetorial). Costumeiramente, os corpos pontuais são representados como esferas com diâmetros proporcionais à massa atômica. As colisões ocorrem conservando a quantidade de movimento.\n\nConsiderando um referencial no qual as moléculas neutras encontram-se paradas antes e após a colisão, a alternativa que melhor representa o arranjo de íons e moléculas instantes antes e instantes depois de uma colisão que leva à reação\n\n\\(\\mathrm{F^-} + \\mathrm{H_3CC\\ell} \\rightarrow \\mathrm{CH_3F} + \\mathrm{C\\ell^-}\\)\n\né\n\nNote e adote:\n\nMassas atômicas: H = 1 u.m.a., C = 12 u.m.a., F = 19 u.m.a. e Cℓ = 35 u.m.a.\n\nConsidere que apenas o isótopo de cloro Cℓ = 35 u.m.a. participa da reação."
+   ]
+  ]
+ },
+ "P7697-Q010": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (estruturas químicas, incluindo a A que faltava); enunciado reordenado (a equação vai logo após \"equação química\")",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q010_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q010_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q010_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q010_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7697_Q010_E.png"
+  ],
+  "remove_imagens": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reação de cetonas com hidrazinas, representada pela equação química\n\n{{img:1}}\n\npode ser explorada para a quantificação de compostos cetônicos gerados, por exemplo, pela respiração humana. Para tanto, uma hidrazina específica, a 2,4-dinitrofenilhidrazina, é utilizada como reagente, gerando um produto que possui cor intensa.\n\n{{img:2}}\n\nConsidere que a 2,4-dinitrofenilhidrazina seja utilizada para quantificar o seguinte composto:\n\n{{img:3}}\n\nNesse caso, a estrutura do composto colorido formado será:"
+   ]
+  ]
+ },
+ "P7709-Q006": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (pirâmides etárias A–E; A–C na página 3 e D–E na 4)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q006_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q006_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q006_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q006_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q006_E.png"
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico a seguir apresenta o registro histórico e a projeção do total de mortes e nascimentos em certa região do mundo em dado período:\n\n{{img:1}}\n\nA partir disso, assinale a pirâmide etária que melhor representa as informações projetadas para o ano de 2050:"
+   ]
+  ]
+ },
+ "P7709-Q023": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (estruturas de Lewis, cada linha da tabela, sem a coluna das letras)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q023_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q023_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q023_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q023_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q023_E.png"
+  ]
+ },
+ "P7709-Q059": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (reações desenhadas, cada linha da tabela, sem a coluna das letras)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q059_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q059_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q059_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q059_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7709_Q059_E.png"
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os cães podem ser treinados para identificar certas substâncias, dentre elas, a cocaína. Contudo, no treinamento, os cães não precisam ser expostos à cocaína para aprenderem a reconhecer o seu odor. O treinamento pode ser realizado com o benzoato de metila, um éster de odor pungente, produto volátil da degradação da cocaína.\n\n{{img:1}}\n\nConsiderando o exposto, qual das reações representadas poderia gerar o mesmo éster capaz de atrair um cão treinado para a identificação de cocaína?"
+   ]
+  ]
+ },
+ "P7719-Q069": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (cinco gráficos empilhados na imagem única, cada célula da tabela recortada sem a coluna das letras); função do enunciado refeita em KaTeX lendo a página",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7719_Q069_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7719_Q069_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7719_Q069_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7719_Q069_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7719_Q069_E.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano \\(Oxy\\), o gráfico que melhor representa a função \\(f(x) = |x^2 + 5x - 6| - 5x + 6\\) é dado por"
+   ]
+  ]
+ },
+ "P7738-Q071": {
+  "motivo": "alternativas eram figuras que o extrator não separou por letra: cada uma recortada da página do PDF (sem o rótulo da letra) (pares de obras; a E estava suja com o rótulo e parte da questão)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7738_Q071_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7738_Q071_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7738_Q071_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7738_Q071_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fuvest_img/P7738_Q071_E.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
   ]
  }
 }

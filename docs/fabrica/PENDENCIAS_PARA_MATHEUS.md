@@ -12,3 +12,12 @@
 7. **FAMINAS 2018 e 2019: o gabarito do Drive é o "GABARITO PRELIMINAR".** Publiquei com ele (duas leituras iguais, tipo 01 branca, 0 anuladas). O definitivo após recursos fica no site da Consulplan (Medicina UNIFAMINAS e Faminas-BH, "Gabaritos Oficiais (Após Recursos)"); não consegui baixá-lo daqui. Recomendação: se puder, confira se alguma questão foi anulada depois dos recursos; se houver, é só trocar o gabarito para "anulada" (e, em outro gabarito, apagar o comentário).
 - **UNILUS 2022 (P7268, 28 págs) fora:** PDF escaneado (15 MB, sem texto), com o gabarito "Tipo 2" (P7266). Recomendação: fazer depois, por transcrição (sessão pesada), se o Matheus quiser essa prova.
 - **UNILUS 2021 fora:** o Drive só tem o gabarito (P7265); não há o caderno da prova. Recomendação: pedir o PDF da prova de 2021 ao Matheus.
+
+## FUVEST 1ª fase — PUBLICADA PARCIAL (sessão 01LaGmkTphMcHDkMuH1ZbVEz, PR #73 no Banco, parte 74, ids 890000+)
+- **Entraram (7 provas completas, `FUVEST ANO 1ª fase - dia 1`):** 2016, 2017, 2019, 2020, 2023, 2025 (90 questões) e 2027 (80). Gabarito oficial da versão da prova (V/X/V1), 0 divergências.
+- **Ficaram fora (por prova):**
+  - 2015, 2018, 2021: PDF com fonte desenhada (`(cid:3)`) ou página-imagem; o extrator só gera lixo (80–90 pendentes cada).
+  - 2022 e 2024: texto bom, mas o extrator não acha as questões 1–25 / 1–27 (ordem das questões na página não é crescente). 14 e 48 questões prontas foram publicadas, sem `prova_completa`.
+  - 2026: espaços saem como `(cid:172)` (dá para trocar por espaço) e as questões 51–90 não são achadas.
+  - Simulados FUVEST (2026, 1º e 2º de 2027): não rodados nesta sessão.
+- **Recomendação:** retomar esta sessão com um leitor próprio por coluna/número (pdfplumber) para 2022, 2024 e 2026 (texto no PDF); 2015/2018/2021 só com OCR ou transcrição pesada. Ferramentas: `ferramentas_nuvem/fabrica/gab_fuvest.py` (gabarito por versão), `correcoes/fuvest.json`.
