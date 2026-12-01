@@ -144,6 +144,15 @@ def gabarito():
             UFU_MAP,_lb,_ls=gab_ufu.aplica(qs,pid,g,R+"/"+CAT[g]["caminho"],gab_ufu.TIPO.get(pid,1),CAT[pid].get("dia"))
             P[pid]["idiomas_ufu"]={"blocos":{str(k):v for k,v in _lb.items()},"ordem_no_gabarito":_ls}
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+        import gab_unemat
+        if CAT[pid].get("vestibular")=="UNEMAT":   # UNEMAT 2013+: tabela Questão/Gabarito; língua estrangeira = número repetido (idioma pela ordem dos rótulos). Leitura A grava, leitura B (pdfplumber) confere
+            gun=gab_unemat.le(R+"/"+CAT[g]["caminho"],cor,pid)
+            for x in qs:
+                o=gun.get((x["numero"],x.get("idioma"))) or gun.get((x["numero"],None))
+                if o is not None:
+                    x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
+                    x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
         if pid in gab_famema.TIPO:   # Famema 2022 (FGV): tabela por curso e tipo; leitura A grava, leitura B (por posicao) confere
             gf=gab_famema.le(R+"/"+CAT[g]["caminho"],bloco=gab_famema.TIPO[pid])
             for x in qs:
@@ -152,7 +161,7 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
-        for nome,le in ((("gab_puc_sp",lambda p,c:gab_puc_sp.le(p,c,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((("gab_famema",lambda p,c:gab_famema.le_b(p,gab_famema.TIPO[pid])),) if pid in gab_famema.TIPO else ())+((("gab_puc",lambda p,c:gab_puc.le(p,c,pid)),) if pid in gab_puc._spec() else ())+((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+((("gab_fuvest",lambda p,c:gab_fuvest.le(p,gab_fuvest.VERSAO[pid])),) if pid in gab_fuvest.VERSAO else ())+((("gab_fcm",gab_fcm.le),) if LOTE=="fcm_mg" else ())+((("gab_uece2",gab_uece.le2),) if CAT[pid].get("vestibular")=="UECE" else ())+((("gab_faminas_b",gab_faminas.le_b),) if CAT[pid].get("vestibular")=="FAMINAS" else ())+((("gab_ufu",lambda p,c:UFU_MAP),) if UFU_MAP is not None else ())+((("gab_ufjf",gab_ufjf.le),("gab_ufjf_b",gab_ufjf.le_b)) if CAT[pid].get("vestibular")=="UFJF" else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
+        for nome,le in ((("gab_puc_sp",lambda p,c:gab_puc_sp.le(p,c,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((("gab_famema",lambda p,c:gab_famema.le_b(p,gab_famema.TIPO[pid])),) if pid in gab_famema.TIPO else ())+((("gab_puc",lambda p,c:gab_puc.le(p,c,pid)),) if pid in gab_puc._spec() else ())+((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+((("gab_fuvest",lambda p,c:gab_fuvest.le(p,gab_fuvest.VERSAO[pid])),) if pid in gab_fuvest.VERSAO else ())+((("gab_fcm",gab_fcm.le),) if LOTE=="fcm_mg" else ())+((("gab_uece2",gab_uece.le2),) if CAT[pid].get("vestibular")=="UECE" else ())+((("gab_faminas_b",gab_faminas.le_b),) if CAT[pid].get("vestibular")=="FAMINAS" else ())+((("gab_unemat_b",lambda p,c:gab_unemat.le_b(p,c,pid)),) if CAT[pid].get("vestibular")=="UNEMAT" else ())+((("gab_ufu",lambda p,c:UFU_MAP),) if UFU_MAP is not None else ())+((("gab_ufjf",gab_ufjf.le),("gab_ufjf_b",gab_ufjf.le_b)) if CAT[pid].get("vestibular")=="UFJF" else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
             try: gg=le(R+"/"+CAT[g]["caminho"],cor)
             except (SystemExit,Exception) as e: continue
             dif=[]

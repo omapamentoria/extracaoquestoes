@@ -26,6 +26,8 @@ def run(pid):
     import gab_upe
     if c.get("vestibular")=="PUC-SP":   # PUC-SP: leitor proprio do gabarito (duas letras = anulada, decisao do Matheus)
         import gab_puc_sp; g=gab_puc_sp.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,restart=(pid=="P7026"))
+    elif c.get("vestibular")=="UNEMAT":
+        import gab_unemat; g=gab_unemat.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,pid)
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     n=0
     for num,t in T.items():
