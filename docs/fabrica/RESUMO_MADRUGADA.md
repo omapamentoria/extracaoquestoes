@@ -6,3 +6,4 @@
 - 01/12 03h UTC: FAMINAS (#67, 2 provas 2018–2019, 110 questões; PARCIAL: 2017 fora) mergeada; aberta UNICEUB (parte 73).
 - 01/12 06h UTC: mergeadas UNIFIMES #66 (13 provas, 520 q), FEMA #63 (4 provas, 240 q), UNIP #62 (3 provas, 150 q), UECE #49 (4 provas, 372 q, sem francês). UECE #57 em conflito: sessão refazendo. Sessões UNICEUB, UNIFACEF, UNICID, UNILUS caíram por limite às 03h14 UTC; retomadas às 06h18.
 - 01/12 06h20 UTC: UNICID #68 mergeada (3 provas, 180 q). Abertas FUVEST (74), UFJF (75), UFU (76-77). Próxima da fila: UNEMAT, UEL, UFRGS, UERJ.
+- 01/12 06h25 UTC: UNILUS #69 mergeada (3 provas 2025–2027, 120 q; parcial: 2021 sem prova no Drive, 2022 escaneada).
