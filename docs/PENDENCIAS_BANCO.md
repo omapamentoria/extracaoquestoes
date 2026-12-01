@@ -109,3 +109,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 - **UFJF (PISM):** 13 provas objetivas completas no PR #74 (260 questões, ids 910000+, parte 75). Fora: 2023 PISM 1 dias 1 e 2, 2023 PISM 2 dia 1, 2024 PISM 3 dia 1, 2022 PISM 3 dia 2, áreas exatas/saúde do PISM 3 dia 2 (ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md).
 - UNEMAT: 2006–2012 (24 provas) ainda fora do banco; ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md. PR #75 (2013–2016, 2022–2024) aguardando o Matheus.
+- **UFU (1ª fase):** 21 provas completas no PR #76 (parte 76, ids 930000+), aguardando aprovação (58 gabaritos corrigidos). Fora: dia 2 de 2009–2013, 2014 (sem gabarito), 2019 dia 2, 2026; ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
