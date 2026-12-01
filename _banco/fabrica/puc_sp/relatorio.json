@@ -302,7 +302,6 @@
     "P6995-Q009",
     "P6995-Q012",
     "P6995-Q014",
-    "P6995-Q016",
     "P6995-Q017",
     "P6995-Q024",
     "P6995-Q026",
@@ -349,6 +348,10 @@
      "símbolo",
      "símbolo",
      "transcrição"
+    ],
+    "P6995-Q016": [
+     "texto depois das alternativas",
+     "gabarito"
     ],
     "P6995-Q018": [
      "alternativas",
@@ -1013,7 +1016,6 @@
     "P6999-Q002",
     "P6999-Q003",
     "P6999-Q004",
-    "P6999-Q005",
     "P6999-Q006",
     "P6999-Q009",
     "P6999-Q010",
@@ -1022,9 +1024,7 @@
     "P6999-Q017",
     "P6999-Q018",
     "P6999-Q019",
-    "P6999-Q023",
     "P6999-Q026",
-    "P6999-Q027",
     "P6999-Q033",
     "P6999-Q034",
     "P6999-Q035",
@@ -1058,6 +1058,11 @@
    "do_banco_antigo": 0,
    "gab_corrigido": [],
    "pendentes": {
+    "P6999-Q005": [
+     "figura",
+     "figura",
+     "gabarito"
+    ],
     "P6999-Q007": [
      "figura"
     ],
@@ -1068,9 +1073,14 @@
      "hífen"
     ],
     "P6999-Q012": [
+     "outro",
      "alternativas"
     ],
     "P6999-Q013": [
+     "figura",
+     "figura",
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P6999-Q014": [
@@ -1089,6 +1099,10 @@
     "P6999-Q022": [
      "figura"
     ],
+    "P6999-Q023": [
+     "figura",
+     "gabarito"
+    ],
     "P6999-Q024": [
      "alternativas",
      "figura",
@@ -1096,6 +1110,10 @@
     ],
     "P6999-Q025": [
      "figura"
+    ],
+    "P6999-Q027": [
+     "figura",
+     "gabarito"
     ],
     "P6999-Q028": [
      "figura"
@@ -1263,7 +1281,6 @@
     "P7005-Q065",
     "P7005-Q066",
     "P7005-Q067",
-    "P7005-Q069",
     "P7005-Q070",
     "P7005-Q071",
     "P7005-Q073",
@@ -1304,6 +1321,8 @@
      "texto depois das alternativas"
     ],
     "P7005-Q013": [
+     "figura",
+     "gabarito",
      "alternativas",
      "figura"
     ],
@@ -1327,6 +1346,8 @@
      "alternativas"
     ],
     "P7005-Q024": [
+     "tabela",
+     "gabarito",
      "alternativas"
     ],
     "P7005-Q025": [
@@ -1414,6 +1435,12 @@
     "P7005-Q063": [
      "figura"
     ],
+    "P7005-Q069": [
+     "símbolo",
+     "transcrição",
+     "texto depois das alternativas",
+     "gabarito"
+    ],
     "P7005-Q072": [
      "fórmula",
      "símbolo",
@@ -1477,39 +1504,54 @@
    "gab_corrigido": [],
    "pendentes": {
     "P7003-Q001": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7003-Q002": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q003": [
      "figura"
     ],
     "P7003-Q004": [
+     "outro",
      "alternativas",
      "enunciado"
     ],
     "P7003-Q005": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q006": [
+     "outro",
      "alternativas",
      "enunciado"
     ],
     "P7003-Q007": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7003-Q008": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q009": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7003-Q010": [
+     "outro",
      "alternativas",
      "enunciado"
     ],
     "P7003-Q011": [
+     "figura",
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7003-Q012": [
@@ -1520,9 +1562,11 @@
      "transcrição"
     ],
     "P7003-Q013": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q014": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q015": [
@@ -1530,9 +1574,14 @@
      "fórmula"
     ],
     "P7003-Q016": [
+     "figura",
+     "figura",
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7003-Q017": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q018": [
@@ -1542,12 +1591,15 @@
      "figura"
     ],
     "P7003-Q021": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q022": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q023": [
+     "outro",
      "alternativas"
     ],
     "P7003-Q026": [
@@ -1599,6 +1651,10 @@
      "texto depois das alternativas"
     ],
     "P7003-Q052": [
+     "símbolo",
+     "hífen",
+     "transcrição",
+     "gabarito",
      "alternativas"
     ],
     "P7003-Q053": [
@@ -1767,21 +1823,30 @@
      "transcrição"
     ],
     "P7009-Q010": [
+     "outro",
      "alternativas"
     ],
     "P7009-Q011": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7009-Q013": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7009-Q014": [
+     "outro",
      "alternativas"
     ],
     "P7009-Q016": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7009-Q017": [
+     "outro",
      "alternativas"
     ],
     "P7009-Q020": [
@@ -1946,42 +2011,58 @@
      "figura"
     ],
     "P7007-Q004": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q005": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q006": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7007-Q007": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q008": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q009": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7007-Q010": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q011": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q014": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q015": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q016": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q017": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q018": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7007-Q020": [
@@ -1991,18 +2072,23 @@
      "figura"
     ],
     "P7007-Q023": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q025": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q026": [
+     "outro",
      "alternativas"
     ],
     "P7007-Q027": [
      "figura"
     ],
     "P7007-Q028": [
+     "figura",
+     "gabarito",
      "alternativas"
     ],
     "P7007-Q029": [
@@ -2010,9 +2096,13 @@
      "enunciado"
     ],
     "P7007-Q030": [
+     "figura",
+     "gabarito",
      "alternativas"
     ],
     "P7007-Q031": [
+     "figura",
+     "gabarito",
      "alternativas"
     ],
     "P7007-Q032": [
@@ -2040,6 +2130,8 @@
      "texto depois das alternativas"
     ],
     "P7007-Q055": [
+     "figura",
+     "gabarito",
      "alternativas"
     ],
     "P7007-Q058": [
@@ -2063,6 +2155,9 @@
      "texto depois das alternativas"
     ],
     "P7007-Q072": [
+     "figura",
+     "figura",
+     "gabarito",
      "alternativas"
     ],
     "P7007-Q073": [
@@ -2151,57 +2246,82 @@
      "figura"
     ],
     "P7011-Q004": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q005": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q006": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7011-Q007": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q008": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q010": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7011-Q011": [
      "alternativas"
     ],
     "P7011-Q013": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q014": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q016": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7011-Q017": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q019": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7011-Q020": [
+     "figura",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7011-Q022": [
      "figura"
     ],
     "P7011-Q023": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7011-Q024": [
+     "outro",
      "alternativas"
     ],
     "P7011-Q026": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7011-Q027": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7011-Q030": [
@@ -2238,6 +2358,10 @@
      "texto depois das alternativas"
     ],
     "P7011-Q054": [
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "gabarito",
      "alternativas",
      "figura"
     ],
@@ -2474,6 +2598,16 @@
      "alternativas"
     ],
     "P7024-Q012": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "gabarito",
      "símbolo"
     ],
     "P7024-Q013": [
@@ -2643,6 +2777,11 @@
      "símbolo"
     ],
     "P7024-Q026": [
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "figura",
+     "outro",
      "símbolo",
      "alternativas"
     ],
@@ -3002,8 +3141,7 @@
     "P7026-Q015",
     "P7026-Q016",
     "P7026-Q017",
-    "P7026-Q018",
-    "P7026-Q020"
+    "P7026-Q018"
    ],
    "novas": 20,
    "casadas": 0,
@@ -3011,10 +3149,19 @@
    "gab_corrigido": [],
    "pendentes": {
     "P7026-Q011": [
+     "alternativas",
+     "gabarito",
      "alternativas"
     ],
     "P7026-Q019": [
+     "transcrição",
+     "alternativas",
+     "gabarito",
      "alternativas"
+    ],
+    "P7026-Q020": [
+     "figura",
+     "gabarito"
     ]
    }
   },
@@ -3070,51 +3217,136 @@
    "gab_corrigido": [],
    "pendentes": {
     "P7027-Q001": [
+     "gabarito",
+     "outro",
+     "outro",
+     "outro",
+     "outro",
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q007": [
      "alternativas"
     ],
     "P7027-Q009": [
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "gabarito",
      "alternativas"
     ],
     "P7027-Q010": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "gabarito",
      "alternativas"
     ],
     "P7027-Q014": [
      "alternativas"
     ],
     "P7027-Q018": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "gabarito",
      "alternativas"
     ],
     "P7027-Q020": [
      "figura"
     ],
     "P7027-Q022": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q024": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
      "alternativas"
     ],
     "P7027-Q026": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q027": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
      "alternativas"
     ],
     "P7027-Q028": [
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q029": [
      "texto depois das alternativas"
     ],
     "P7027-Q031": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q032": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q034": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q035": [
@@ -3124,6 +3356,13 @@
      "texto depois das alternativas"
     ],
     "P7027-Q041": [
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "símbolo",
+     "transcrição",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7027-Q050": [
@@ -3360,33 +3599,60 @@
      "alternativas"
     ],
     "P7030-Q023": [
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q026": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q028": [
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q030": [
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q034": [
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q035": [
+     "fórmula",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q038": [
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q039": [
+     "outro",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q042": [
+     "figura",
+     "outro",
      "alternativas"
     ],
     "P7030-Q044": [
+     "figura",
+     "outro",
+     "outro",
      "alternativas"
     ],
     "P7030-Q049": [
@@ -3484,6 +3750,8 @@
      "alternativas"
     ],
     "P7034-Q012": [
+     "alternativas",
+     "gabarito",
      "alternativas"
     ],
     "P7034-Q013": [
@@ -3539,7 +3807,7 @@
   },
   "P6991-Q002": {
    "subassunto": "A068-01",
-   "confianca": 0.61,
+   "confianca": 0.62,
    "sim1": 1.0,
    "vizinho": 490358,
    "baixa": false
@@ -3560,7 +3828,7 @@
   },
   "P6991-Q005": {
    "subassunto": "A088-02",
-   "confianca": 0.75,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490361,
    "baixa": false
@@ -3602,14 +3870,14 @@
   },
   "P6991-Q013": {
    "subassunto": "A006-09",
-   "confianca": 0.75,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490367,
    "baixa": false
   },
   "P6991-Q014": {
    "subassunto": "A011-01",
-   "confianca": 0.58,
+   "confianca": 0.63,
    "sim1": 1.0,
    "vizinho": 490368,
    "baixa": false
@@ -3651,7 +3919,7 @@
   },
   "P6991-Q027": {
    "subassunto": "A038-01",
-   "confianca": 0.63,
+   "confianca": 0.62,
    "sim1": 1.0,
    "vizinho": 490374,
    "baixa": false
@@ -3665,14 +3933,14 @@
   },
   "P6991-Q029": {
    "subassunto": "A039-02",
-   "confianca": 0.71,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490376,
    "baixa": false
   },
   "P6991-Q031": {
    "subassunto": "A049-03",
-   "confianca": 0.9,
+   "confianca": 0.91,
    "sim1": 1.0,
    "vizinho": 490377,
    "baixa": false
@@ -3686,7 +3954,7 @@
   },
   "P6991-Q033": {
    "subassunto": "A052-03",
-   "confianca": 0.84,
+   "confianca": 0.83,
    "sim1": 1.0,
    "vizinho": 490379,
    "baixa": false
@@ -3700,21 +3968,21 @@
   },
   "P6991-Q036": {
    "subassunto": "A067-02",
-   "confianca": 0.69,
+   "confianca": 0.73,
    "sim1": 1.0,
    "vizinho": 490381,
    "baixa": false
   },
   "P6991-Q037": {
    "subassunto": "A065-01",
-   "confianca": 0.76,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490382,
    "baixa": false
   },
   "P6991-Q038": {
    "subassunto": "A085-01",
-   "confianca": 0.72,
+   "confianca": 0.71,
    "sim1": 1.0,
    "vizinho": 490383,
    "baixa": false
@@ -3756,7 +4024,7 @@
   },
   "P6988-Q001": {
    "subassunto": "A085-01",
-   "confianca": 0.68,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490389,
    "baixa": false
@@ -3770,7 +4038,7 @@
   },
   "P6988-Q004": {
    "subassunto": "A088-02",
-   "confianca": 0.8,
+   "confianca": 0.81,
    "sim1": 1.0,
    "vizinho": 490391,
    "baixa": false
@@ -3784,7 +4052,7 @@
   },
   "P6988-Q011": {
    "subassunto": "A001-03",
-   "confianca": 0.56,
+   "confianca": 0.57,
    "sim1": 1.0,
    "vizinho": 490393,
    "baixa": false
@@ -3805,7 +4073,7 @@
   },
   "P6988-Q022": {
    "subassunto": "A031-01",
-   "confianca": 0.62,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490396,
    "baixa": false
@@ -3826,7 +4094,7 @@
   },
   "P6988-Q029": {
    "subassunto": "A039-03",
-   "confianca": 0.95,
+   "confianca": 0.91,
    "sim1": 1.0,
    "vizinho": 490399,
    "baixa": false
@@ -3847,14 +4115,14 @@
   },
   "P6988-Q034": {
    "subassunto": "A054-05",
-   "confianca": 0.78,
+   "confianca": 0.74,
    "sim1": 1.0,
    "vizinho": 490402,
    "baixa": false
   },
   "P6988-Q038": {
    "subassunto": "A063-01",
-   "confianca": 0.64,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490403,
    "baixa": false
@@ -3882,7 +4150,7 @@
   },
   "P6995-Q002": {
    "subassunto": "A088-04",
-   "confianca": 0.68,
+   "confianca": 0.71,
    "sim1": 1.0,
    "vizinho": 490305,
    "baixa": false
@@ -3896,7 +4164,7 @@
   },
   "P6995-Q006": {
    "subassunto": "A099-01",
-   "confianca": 0.8,
+   "confianca": 0.83,
    "sim1": 1.0,
    "vizinho": 490307,
    "baixa": false
@@ -3924,21 +4192,14 @@
   },
   "P6995-Q014": {
    "subassunto": "A009-01",
-   "confianca": 0.71,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490311,
    "baixa": false
   },
-  "P6995-Q016": {
-   "subassunto": "A021-01",
-   "confianca": 0.58,
-   "sim1": 0.23,
-   "vizinho": 310327,
-   "baixa": true
-  },
   "P6995-Q017": {
    "subassunto": "A019-01",
-   "confianca": 0.66,
+   "confianca": 0.6,
    "sim1": 1.0,
    "vizinho": 490312,
    "baixa": false
@@ -3952,7 +4213,7 @@
   },
   "P6995-Q026": {
    "subassunto": "A043-01",
-   "confianca": 0.71,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490314,
    "baixa": false
@@ -3994,7 +4255,7 @@
   },
   "P6995-Q039": {
    "subassunto": "A064-02",
-   "confianca": 0.69,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490320,
    "baixa": false
@@ -4050,7 +4311,7 @@
   },
   "P6993-Q006": {
    "subassunto": "A099-01",
-   "confianca": 0.77,
+   "confianca": 0.78,
    "sim1": 1.0,
    "vizinho": 490328,
    "baixa": false
@@ -4092,14 +4353,14 @@
   },
   "P6993-Q012": {
    "subassunto": "A004-02",
-   "confianca": 0.53,
+   "confianca": 0.52,
    "sim1": 1.0,
    "vizinho": 490334,
    "baixa": false
   },
   "P6993-Q013": {
    "subassunto": "A006-09",
-   "confianca": 0.69,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490335,
    "baixa": false
@@ -4127,7 +4388,7 @@
   },
   "P6993-Q019": {
    "subassunto": "A019-04",
-   "confianca": 0.68,
+   "confianca": 0.67,
    "sim1": 1.0,
    "vizinho": 490339,
    "baixa": false
@@ -4141,14 +4402,14 @@
   },
   "P6993-Q026": {
    "subassunto": "A037-04",
-   "confianca": 0.75,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490341,
    "baixa": false
   },
   "P6993-Q027": {
    "subassunto": "A041-02",
-   "confianca": 0.86,
+   "confianca": 0.85,
    "sim1": 1.0,
    "vizinho": 490342,
    "baixa": false
@@ -4190,7 +4451,7 @@
   },
   "P6993-Q034": {
    "subassunto": "A054-05",
-   "confianca": 0.69,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490348,
    "baixa": false
@@ -4211,7 +4472,7 @@
   },
   "P6993-Q038": {
    "subassunto": "A064-01",
-   "confianca": 0.77,
+   "confianca": 0.73,
    "sim1": 1.0,
    "vizinho": 490351,
    "baixa": false
@@ -4225,7 +4486,7 @@
   },
   "P6993-Q041": {
    "subassunto": "A085-01",
-   "confianca": 0.61,
+   "confianca": 0.66,
    "sim1": 1.0,
    "vizinho": 490353,
    "baixa": false
@@ -4260,7 +4521,7 @@
   },
   "P6997-Q002": {
    "subassunto": "A085-01",
-   "confianca": 0.65,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490262,
    "baixa": false
@@ -4274,14 +4535,14 @@
   },
   "P6997-Q005": {
    "subassunto": "A100-02",
-   "confianca": 0.65,
+   "confianca": 0.66,
    "sim1": 1.0,
    "vizinho": 490264,
    "baixa": false
   },
   "P6997-Q006": {
    "subassunto": "A085-01",
-   "confianca": 0.61,
+   "confianca": 0.6,
    "sim1": 1.0,
    "vizinho": 490265,
    "baixa": false
@@ -4309,14 +4570,14 @@
   },
   "P6997-Q011": {
    "subassunto": "A099-01",
-   "confianca": 0.69,
+   "confianca": 0.65,
    "sim1": 1.0,
    "vizinho": 490269,
    "baixa": false
   },
   "P6997-Q012": {
    "subassunto": "A095-02",
-   "confianca": 0.96,
+   "confianca": 0.95,
    "sim1": 1.0,
    "vizinho": 490270,
    "baixa": false
@@ -4351,7 +4612,7 @@
   },
   "P6997-Q020": {
    "subassunto": "A087-03",
-   "confianca": 0.66,
+   "confianca": 0.67,
    "sim1": 1.0,
    "vizinho": 490275,
    "baixa": false
@@ -4372,14 +4633,14 @@
   },
   "P6997-Q028": {
    "subassunto": "A049-03",
-   "confianca": 0.85,
+   "confianca": 0.89,
    "sim1": 1.0,
    "vizinho": 490278,
    "baixa": false
   },
   "P6997-Q029": {
    "subassunto": "A051-01",
-   "confianca": 0.8,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490279,
    "baixa": false
@@ -4456,7 +4717,7 @@
   },
   "P6997-Q048": {
    "subassunto": "A006-09",
-   "confianca": 0.87,
+   "confianca": 0.93,
    "sim1": 1.0,
    "vizinho": 490290,
    "baixa": false
@@ -4484,7 +4745,7 @@
   },
   "P6997-Q057": {
    "subassunto": "A014-03",
-   "confianca": 0.64,
+   "confianca": 0.63,
    "sim1": 1.0,
    "vizinho": 490294,
    "baixa": false
@@ -4512,7 +4773,7 @@
   },
   "P6997-Q063": {
    "subassunto": "A018-03",
-   "confianca": 0.89,
+   "confianca": 0.83,
    "sim1": 1.0,
    "vizinho": 490298,
    "baixa": false
@@ -4526,7 +4787,7 @@
   },
   "P6997-Q065": {
    "subassunto": "A045-01",
-   "confianca": 0.82,
+   "confianca": 0.83,
    "sim1": 1.0,
    "vizinho": 490300,
    "baixa": false
@@ -4568,21 +4829,21 @@
   },
   "P7001-Q005": {
    "subassunto": "A041-02",
-   "confianca": 0.66,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490223,
    "baixa": false
   },
   "P7001-Q007": {
    "subassunto": "A036-01",
-   "confianca": 0.64,
+   "confianca": 0.63,
    "sim1": 1.0,
    "vizinho": 490224,
    "baixa": false
   },
   "P7001-Q008": {
    "subassunto": "A047-01",
-   "confianca": 0.84,
+   "confianca": 0.85,
    "sim1": 1.0,
    "vizinho": 490225,
    "baixa": false
@@ -4624,14 +4885,14 @@
   },
   "P7001-Q017": {
    "subassunto": "A019-02",
-   "confianca": 0.76,
+   "confianca": 0.81,
    "sim1": 1.0,
    "vizinho": 490231,
    "baixa": false
   },
   "P7001-Q019": {
    "subassunto": "A060-01",
-   "confianca": 0.73,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490232,
    "baixa": false
@@ -4652,7 +4913,7 @@
   },
   "P7001-Q027": {
    "subassunto": "A061-06",
-   "confianca": 0.7,
+   "confianca": 0.65,
    "sim1": 1.0,
    "vizinho": 490235,
    "baixa": false
@@ -4666,14 +4927,14 @@
   },
   "P7001-Q030": {
    "subassunto": "A051-02",
-   "confianca": 0.89,
+   "confianca": 0.85,
    "sim1": 1.0,
    "vizinho": 490237,
    "baixa": false
   },
   "P7001-Q032": {
    "subassunto": "A055-02",
-   "confianca": 0.67,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490238,
    "baixa": false
@@ -4701,14 +4962,14 @@
   },
   "P7001-Q039": {
    "subassunto": "A063-01",
-   "confianca": 0.92,
+   "confianca": 0.86,
    "sim1": 1.0,
    "vizinho": 490242,
    "baixa": false
   },
   "P7001-Q044": {
    "subassunto": "A100-01",
-   "confianca": 0.95,
+   "confianca": 1.0,
    "sim1": 1.0,
    "vizinho": 490243,
    "baixa": false
@@ -4757,21 +5018,21 @@
   },
   "P7001-Q053": {
    "subassunto": "A004-03",
-   "confianca": 0.72,
+   "confianca": 0.71,
    "sim1": 1.0,
    "vizinho": 490250,
    "baixa": false
   },
   "P7001-Q060": {
    "subassunto": "A033-05",
-   "confianca": 0.67,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490251,
    "baixa": false
   },
   "P7001-Q066": {
    "subassunto": "A088-03",
-   "confianca": 0.7,
+   "confianca": 0.71,
    "sim1": 1.0,
    "vizinho": 490252,
    "baixa": false
@@ -4806,7 +5067,7 @@
   },
   "P7001-Q075": {
    "subassunto": "A082-01",
-   "confianca": 0.7,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490257,
    "baixa": false
@@ -4841,9 +5102,9 @@
   },
   "P6999-Q002": {
    "subassunto": "A037-03",
-   "confianca": 0.57,
-   "sim1": 0.28,
-   "vizinho": 120278,
+   "confianca": 0.77,
+   "sim1": 1.0,
+   "vizinho": 490662,
    "baixa": false
   },
   "P6999-Q003": {
@@ -4859,13 +5120,6 @@
    "sim1": 1.0,
    "vizinho": 490538,
    "baixa": false
-  },
-  "P6999-Q005": {
-   "subassunto": "A047-01",
-   "confianca": 0.23,
-   "sim1": 0.13,
-   "vizinho": 5425,
-   "baixa": true
   },
   "P6999-Q006": {
    "subassunto": "A041-02",
@@ -4883,35 +5137,35 @@
   },
   "P6999-Q010": {
    "subassunto": "A014-02",
-   "confianca": 0.74,
+   "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490541,
    "baixa": false
   },
   "P6999-Q015": {
    "subassunto": "A018-03",
-   "confianca": 0.7,
+   "confianca": 0.65,
    "sim1": 1.0,
    "vizinho": 490542,
    "baixa": false
   },
   "P6999-Q016": {
    "subassunto": "A019-02",
-   "confianca": 0.22,
-   "sim1": 0.13,
-   "vizinho": 210943,
-   "baixa": true
+   "confianca": 0.69,
+   "sim1": 1.0,
+   "vizinho": 490664,
+   "baixa": false
   },
   "P6999-Q017": {
    "subassunto": "A017-02",
-   "confianca": 0.48,
-   "sim1": 0.13,
-   "vizinho": 490543,
-   "baixa": true
+   "confianca": 0.74,
+   "sim1": 1.0,
+   "vizinho": 490665,
+   "baixa": false
   },
   "P6999-Q018": {
    "subassunto": "A019-03",
-   "confianca": 0.6,
+   "confianca": 0.61,
    "sim1": 1.0,
    "vizinho": 490543,
    "baixa": false
@@ -4923,25 +5177,11 @@
    "vizinho": 490544,
    "baixa": false
   },
-  "P6999-Q023": {
-   "subassunto": "A067-02",
-   "confianca": 0.36,
-   "sim1": 0.15,
-   "vizinho": 102015,
-   "baixa": true
-  },
   "P6999-Q026": {
    "subassunto": "A063-02",
    "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490545,
-   "baixa": false
-  },
-  "P6999-Q027": {
-   "subassunto": "A067-04",
-   "confianca": 0.35,
-   "sim1": 0.25,
-   "vizinho": 106548,
    "baixa": false
   },
   "P6999-Q033": {
@@ -4953,24 +5193,24 @@
   },
   "P6999-Q034": {
    "subassunto": "A058-02",
-   "confianca": 0.58,
-   "sim1": 0.16,
-   "vizinho": 490547,
-   "baixa": true
+   "confianca": 0.71,
+   "sim1": 1.0,
+   "vizinho": 490668,
+   "baixa": false
   },
   "P6999-Q035": {
    "subassunto": "A058-04",
-   "confianca": 0.8,
+   "confianca": 0.64,
    "sim1": 1.0,
    "vizinho": 490547,
    "baixa": false
   },
   "P6999-Q036": {
    "subassunto": "A083-01",
-   "confianca": 0.22,
-   "sim1": 0.21,
-   "vizinho": 490547,
-   "baixa": true
+   "confianca": 0.59,
+   "sim1": 1.0,
+   "vizinho": 490669,
+   "baixa": false
   },
   "P6999-Q037": {
    "subassunto": "A100-01",
@@ -5009,7 +5249,7 @@
   },
   "P6999-Q049": {
    "subassunto": "A010-01",
-   "confianca": 0.61,
+   "confianca": 0.6,
    "sim1": 1.0,
    "vizinho": 490553,
    "baixa": false
@@ -5023,14 +5263,14 @@
   },
   "P6999-Q051": {
    "subassunto": "A006-09",
-   "confianca": 0.79,
+   "confianca": 0.85,
    "sim1": 1.0,
    "vizinho": 490555,
    "baixa": false
   },
   "P6999-Q055": {
    "subassunto": "A032-04",
-   "confianca": 0.66,
+   "confianca": 0.67,
    "sim1": 1.0,
    "vizinho": 490556,
    "baixa": false
@@ -5051,7 +5291,7 @@
   },
   "P6999-Q066": {
    "subassunto": "A087-01",
-   "confianca": 0.75,
+   "confianca": 0.71,
    "sim1": 1.0,
    "vizinho": 490559,
    "baixa": false
@@ -5065,21 +5305,21 @@
   },
   "P6999-Q071": {
    "subassunto": "A096-04",
-   "confianca": 0.72,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490561,
    "baixa": false
   },
   "P6999-Q073": {
    "subassunto": "A086-01",
-   "confianca": 0.6,
+   "confianca": 0.58,
    "sim1": 1.0,
    "vizinho": 490562,
    "baixa": false
   },
   "P6999-Q074": {
    "subassunto": "A101-03",
-   "confianca": 0.62,
+   "confianca": 0.63,
    "sim1": 1.0,
    "vizinho": 490563,
    "baixa": false
@@ -5093,14 +5333,14 @@
   },
   "P6999-Q076": {
    "subassunto": "A087-03",
-   "confianca": 0.61,
+   "confianca": 0.63,
    "sim1": 1.0,
    "vizinho": 490565,
    "baixa": false
   },
   "P6999-Q077": {
    "subassunto": "A088-02",
-   "confianca": 0.64,
+   "confianca": 0.6,
    "sim1": 1.0,
    "vizinho": 490566,
    "baixa": false
@@ -5135,7 +5375,7 @@
   },
   "P7005-Q004": {
    "subassunto": "A037-04",
-   "confianca": 0.68,
+   "confianca": 0.67,
    "sim1": 1.0,
    "vizinho": 490571,
    "baixa": false
@@ -5149,7 +5389,7 @@
   },
   "P7005-Q006": {
    "subassunto": "A045-08",
-   "confianca": 0.65,
+   "confianca": 0.64,
    "sim1": 1.0,
    "vizinho": 490573,
    "baixa": false
@@ -5163,7 +5403,7 @@
   },
   "P7005-Q010": {
    "subassunto": "A021-03",
-   "confianca": 0.68,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490575,
    "baixa": false
@@ -5177,14 +5417,14 @@
   },
   "P7005-Q012": {
    "subassunto": "A015-02",
-   "confianca": 0.71,
+   "confianca": 0.65,
    "sim1": 1.0,
    "vizinho": 490577,
    "baixa": false
   },
   "P7005-Q017": {
    "subassunto": "A020-02",
-   "confianca": 0.88,
+   "confianca": 0.87,
    "sim1": 1.0,
    "vizinho": 490578,
    "baixa": false
@@ -5205,7 +5445,7 @@
   },
   "P7005-Q022": {
    "subassunto": "A026-03",
-   "confianca": 0.8,
+   "confianca": 0.81,
    "sim1": 1.0,
    "vizinho": 490581,
    "baixa": false
@@ -5226,7 +5466,7 @@
   },
   "P7005-Q034": {
    "subassunto": "A007-03",
-   "confianca": 0.71,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490584,
    "baixa": false
@@ -5261,7 +5501,7 @@
   },
   "P7005-Q043": {
    "subassunto": "A061-04",
-   "confianca": 0.68,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490589,
    "baixa": false
@@ -5275,7 +5515,7 @@
   },
   "P7005-Q045": {
    "subassunto": "A060-01",
-   "confianca": 1.0,
+   "confianca": 0.94,
    "sim1": 1.0,
    "vizinho": 490591,
    "baixa": false
@@ -5359,7 +5599,7 @@
   },
   "P7005-Q062": {
    "subassunto": "A039-02",
-   "confianca": 0.72,
+   "confianca": 0.67,
    "sim1": 1.0,
    "vizinho": 490603,
    "baixa": false
@@ -5392,13 +5632,6 @@
    "vizinho": 490607,
    "baixa": false
   },
-  "P7005-Q069": {
-   "subassunto": "A096-04",
-   "confianca": 0.64,
-   "sim1": 0.15,
-   "vizinho": 115910,
-   "baixa": true
-  },
   "P7005-Q070": {
    "subassunto": "A099-01",
    "confianca": 0.72,
@@ -5408,21 +5641,21 @@
   },
   "P7005-Q071": {
    "subassunto": "A096-04",
-   "confianca": 0.81,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490609,
    "baixa": false
   },
   "P7005-Q073": {
    "subassunto": "A085-01",
-   "confianca": 0.67,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490610,
    "baixa": false
   },
   "P7005-Q074": {
    "subassunto": "A073-02",
-   "confianca": 0.69,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490611,
    "baixa": false
@@ -5436,14 +5669,14 @@
   },
   "P7005-Q076": {
    "subassunto": "A101-03",
-   "confianca": 0.58,
+   "confianca": 0.62,
    "sim1": 1.0,
    "vizinho": 490613,
    "baixa": false
   },
   "P7005-Q077": {
    "subassunto": "A085-01",
-   "confianca": 0.69,
+   "confianca": 0.66,
    "sim1": 1.0,
    "vizinho": 490614,
    "baixa": false
@@ -5457,7 +5690,7 @@
   },
   "P7005-Q079": {
    "subassunto": "A054-07",
-   "confianca": 0.65,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490616,
    "baixa": false
@@ -5478,7 +5711,7 @@
   },
   "P7003-Q019": {
    "subassunto": "A008-03",
-   "confianca": 0.82,
+   "confianca": 0.81,
    "sim1": 1.0,
    "vizinho": 490196,
    "baixa": false
@@ -5506,14 +5739,14 @@
   },
   "P7003-Q028": {
    "subassunto": "A002-03",
-   "confianca": 0.77,
+   "confianca": 0.78,
    "sim1": 1.0,
    "vizinho": 490200,
    "baixa": false
   },
   "P7003-Q033": {
    "subassunto": "A002-02",
-   "confianca": 0.8,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490201,
    "baixa": false
@@ -5534,7 +5767,7 @@
   },
   "P7003-Q039": {
    "subassunto": "A002-03",
-   "confianca": 0.81,
+   "confianca": 0.82,
    "sim1": 1.0,
    "vizinho": 490204,
    "baixa": false
@@ -5562,7 +5795,7 @@
   },
   "P7003-Q047": {
    "subassunto": "A006-08",
-   "confianca": 0.74,
+   "confianca": 0.73,
    "sim1": 0.93,
    "vizinho": 490208,
    "baixa": false
@@ -5597,7 +5830,7 @@
   },
   "P7003-Q065": {
    "subassunto": "A007-04",
-   "confianca": 0.62,
+   "confianca": 0.61,
    "sim1": 0.99,
    "vizinho": 490213,
    "baixa": false
@@ -5605,13 +5838,13 @@
   "P7003-Q067": {
    "subassunto": "A007-01",
    "confianca": 0.66,
-   "sim1": 0.95,
+   "sim1": 0.96,
    "vizinho": 490214,
    "baixa": false
   },
   "P7003-Q068": {
    "subassunto": "A012-01",
-   "confianca": 0.76,
+   "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490215,
    "baixa": false
@@ -5632,8 +5865,8 @@
   },
   "P7003-Q073": {
    "subassunto": "A002-02",
-   "confianca": 0.65,
-   "sim1": 0.99,
+   "confianca": 0.68,
+   "sim1": 0.98,
    "vizinho": 490218,
    "baixa": false
   },
@@ -5646,14 +5879,14 @@
   },
   "P7003-Q078": {
    "subassunto": "A003-06",
-   "confianca": 0.56,
+   "confianca": 0.57,
    "sim1": 1.0,
    "vizinho": 490220,
    "baixa": false
   },
   "P7003-Q080": {
    "subassunto": "A002-03",
-   "confianca": 0.77,
+   "confianca": 0.79,
    "sim1": 0.96,
    "vizinho": 490221,
    "baixa": false
@@ -5674,7 +5907,7 @@
   },
   "P7009-Q009": {
    "subassunto": "A009-01",
-   "confianca": 1.0,
+   "confianca": 0.94,
    "sim1": 1.0,
    "vizinho": 490116,
    "baixa": false
@@ -5709,7 +5942,7 @@
   },
   "P7009-Q021": {
    "subassunto": "A002-02",
-   "confianca": 0.68,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490121,
    "baixa": false
@@ -5751,7 +5984,7 @@
   },
   "P7009-Q031": {
    "subassunto": "A012-03",
-   "confianca": 0.75,
+   "confianca": 0.78,
    "sim1": 1.0,
    "vizinho": 490127,
    "baixa": false
@@ -5779,7 +6012,7 @@
   },
   "P7009-Q037": {
    "subassunto": "A004-04",
-   "confianca": 0.77,
+   "confianca": 0.78,
    "sim1": 0.95,
    "vizinho": 490131,
    "baixa": false
@@ -5787,7 +6020,7 @@
   "P7009-Q038": {
    "subassunto": "A002-03",
    "confianca": 0.88,
-   "sim1": 0.99,
+   "sim1": 0.98,
    "vizinho": 490132,
    "baixa": false
   },
@@ -5800,14 +6033,14 @@
   },
   "P7009-Q040": {
    "subassunto": "A012-03",
-   "confianca": 0.77,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490134,
    "baixa": false
   },
   "P7009-Q042": {
    "subassunto": "A012-01",
-   "confianca": 0.8,
+   "confianca": 0.79,
    "sim1": 1.0,
    "vizinho": 490135,
    "baixa": false
@@ -5842,7 +6075,7 @@
   },
   "P7009-Q050": {
    "subassunto": "A002-03",
-   "confianca": 0.83,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490140,
    "baixa": false
@@ -5856,7 +6089,7 @@
   },
   "P7009-Q052": {
    "subassunto": "A002-04",
-   "confianca": 0.77,
+   "confianca": 0.76,
    "sim1": 0.99,
    "vizinho": 490142,
    "baixa": false
@@ -5891,14 +6124,14 @@
   },
   "P7009-Q064": {
    "subassunto": "A011-01",
-   "confianca": 0.76,
+   "confianca": 0.75,
    "sim1": 0.96,
    "vizinho": 490147,
    "baixa": false
   },
   "P7009-Q065": {
    "subassunto": "A005-01",
-   "confianca": 0.79,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490148,
    "baixa": false
@@ -5913,7 +6146,7 @@
   "P7009-Q070": {
    "subassunto": "A001-05",
    "confianca": 0.71,
-   "sim1": 0.93,
+   "sim1": 0.94,
    "vizinho": 490150,
    "baixa": false
   },
@@ -5933,7 +6166,7 @@
   },
   "P7009-Q075": {
    "subassunto": "A012-01",
-   "confianca": 0.74,
+   "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490153,
    "baixa": false
@@ -5947,7 +6180,7 @@
   },
   "P7009-Q077": {
    "subassunto": "A002-03",
-   "confianca": 0.71,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490155,
    "baixa": false
@@ -5968,7 +6201,7 @@
   },
   "P7009-Q081": {
    "subassunto": "A001-01",
-   "confianca": 0.59,
+   "confianca": 0.6,
    "sim1": 1.0,
    "vizinho": 490158,
    "baixa": false
@@ -5989,14 +6222,14 @@
   },
   "P7007-Q012": {
    "subassunto": "A007-03",
-   "confianca": 0.75,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490161,
    "baixa": false
   },
   "P7007-Q013": {
    "subassunto": "A004-04",
-   "confianca": 0.79,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490162,
    "baixa": false
@@ -6010,7 +6243,7 @@
   },
   "P7007-Q022": {
    "subassunto": "A002-03",
-   "confianca": 0.73,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490164,
    "baixa": false
@@ -6025,13 +6258,13 @@
   "P7007-Q034": {
    "subassunto": "A012-04",
    "confianca": 0.76,
-   "sim1": 0.94,
+   "sim1": 0.95,
    "vizinho": 490166,
    "baixa": false
   },
   "P7007-Q035": {
    "subassunto": "A001-01",
-   "confianca": 0.8,
+   "confianca": 0.81,
    "sim1": 1.0,
    "vizinho": 490167,
    "baixa": false
@@ -6052,7 +6285,7 @@
   },
   "P7007-Q040": {
    "subassunto": "A001-05",
-   "confianca": 0.75,
+   "confianca": 0.76,
    "sim1": 0.99,
    "vizinho": 490170,
    "baixa": false
@@ -6129,14 +6362,14 @@
   },
   "P7007-Q056": {
    "subassunto": "A011-02",
-   "confianca": 0.71,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490181,
    "baixa": false
   },
   "P7007-Q057": {
    "subassunto": "A001-03",
-   "confianca": 0.7,
+   "confianca": 0.71,
    "sim1": 1.0,
    "vizinho": 490182,
    "baixa": false
@@ -6150,21 +6383,21 @@
   },
   "P7007-Q060": {
    "subassunto": "A002-03",
-   "confianca": 0.91,
+   "confianca": 0.9,
    "sim1": 1.0,
    "vizinho": 490184,
    "baixa": false
   },
   "P7007-Q066": {
    "subassunto": "A001-01",
-   "confianca": 0.67,
+   "confianca": 0.66,
    "sim1": 1.0,
    "vizinho": 490185,
    "baixa": false
   },
   "P7007-Q067": {
    "subassunto": "A007-04",
-   "confianca": 0.66,
+   "confianca": 0.65,
    "sim1": 0.96,
    "vizinho": 490186,
    "baixa": false
@@ -6199,7 +6432,7 @@
   },
   "P7007-Q075": {
    "subassunto": "A001-04",
-   "confianca": 0.7,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490191,
    "baixa": false
@@ -6213,7 +6446,7 @@
   },
   "P7007-Q078": {
    "subassunto": "A002-02",
-   "confianca": 0.64,
+   "confianca": 0.67,
    "sim1": 1.0,
    "vizinho": 490193,
    "baixa": false
@@ -6227,7 +6460,7 @@
   },
   "P7007-Q081": {
    "subassunto": "A002-03",
-   "confianca": 0.81,
+   "confianca": 0.83,
    "sim1": 1.0,
    "vizinho": 490195,
    "baixa": false
@@ -6241,7 +6474,7 @@
   },
   "P7011-Q009": {
    "subassunto": "A007-04",
-   "confianca": 0.59,
+   "confianca": 0.65,
    "sim1": 1.0,
    "vizinho": 490620,
    "baixa": false
@@ -6255,7 +6488,7 @@
   },
   "P7011-Q015": {
    "subassunto": "A005-01",
-   "confianca": 0.7,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490622,
    "baixa": false
@@ -6269,7 +6502,7 @@
   },
   "P7011-Q021": {
    "subassunto": "A001-01",
-   "confianca": 0.8,
+   "confianca": 0.79,
    "sim1": 1.0,
    "vizinho": 490624,
    "baixa": false
@@ -6283,7 +6516,7 @@
   },
   "P7011-Q028": {
    "subassunto": "A001-02",
-   "confianca": 0.71,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490626,
    "baixa": false
@@ -6291,20 +6524,20 @@
   "P7011-Q029": {
    "subassunto": "A002-02",
    "confianca": 0.75,
-   "sim1": 0.97,
+   "sim1": 0.98,
    "vizinho": 490627,
    "baixa": false
   },
   "P7011-Q033": {
    "subassunto": "A006-08",
-   "confianca": 0.77,
+   "confianca": 0.78,
    "sim1": 0.98,
    "vizinho": 490628,
    "baixa": false
   },
   "P7011-Q040": {
    "subassunto": "A002-03",
-   "confianca": 0.85,
+   "confianca": 0.82,
    "sim1": 0.99,
    "vizinho": 490629,
    "baixa": false
@@ -6318,7 +6551,7 @@
   },
   "P7011-Q042": {
    "subassunto": "A001-01",
-   "confianca": 0.84,
+   "confianca": 0.82,
    "sim1": 0.99,
    "vizinho": 490631,
    "baixa": false
@@ -6346,8 +6579,8 @@
   },
   "P7011-Q046": {
    "subassunto": "A002-03",
-   "confianca": 0.74,
-   "sim1": 0.98,
+   "confianca": 0.75,
+   "sim1": 0.99,
    "vizinho": 490635,
    "baixa": false
   },
@@ -6381,7 +6614,7 @@
   },
   "P7011-Q053": {
    "subassunto": "A002-04",
-   "confianca": 0.81,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490640,
    "baixa": false
@@ -6389,7 +6622,7 @@
   "P7011-Q060": {
    "subassunto": "A001-02",
    "confianca": 0.9,
-   "sim1": 0.86,
+   "sim1": 0.88,
    "vizinho": 490641,
    "baixa": false
   },
@@ -6430,7 +6663,7 @@
   },
   "P7011-Q074": {
    "subassunto": "A001-01",
-   "confianca": 0.76,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490647,
    "baixa": false
@@ -6458,7 +6691,7 @@
   },
   "P7026-Q001": {
    "subassunto": "A082-02",
-   "confianca": 0.73,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490651,
    "baixa": false
@@ -6500,14 +6733,14 @@
   },
   "P7026-Q007": {
    "subassunto": "A062-02",
-   "confianca": 0.79,
+   "confianca": 0.78,
    "sim1": 0.98,
    "vizinho": 490657,
    "baixa": false
   },
   "P7026-Q008": {
    "subassunto": "A062-02",
-   "confianca": 0.95,
+   "confianca": 0.94,
    "sim1": 1.0,
    "vizinho": 490658,
    "baixa": false
@@ -6528,59 +6761,52 @@
   },
   "P7026-Q012": {
    "subassunto": "A085-01",
-   "confianca": 0.59,
-   "sim1": 0.09,
-   "vizinho": 106172,
-   "baixa": true
+   "confianca": 0.95,
+   "sim1": 1.0,
+   "vizinho": 490671,
+   "baixa": false
   },
   "P7026-Q013": {
    "subassunto": "A085-01",
-   "confianca": 0.4,
-   "sim1": 0.1,
-   "vizinho": 113318,
-   "baixa": true
+   "confianca": 0.95,
+   "sim1": 1.0,
+   "vizinho": 490672,
+   "baixa": false
   },
   "P7026-Q014": {
    "subassunto": "A085-01",
-   "confianca": 0.5,
-   "sim1": 0.09,
-   "vizinho": 5569,
-   "baixa": true
+   "confianca": 0.95,
+   "sim1": 1.0,
+   "vizinho": 490673,
+   "baixa": false
   },
   "P7026-Q015": {
    "subassunto": "A085-01",
-   "confianca": 0.5,
-   "sim1": 0.08,
-   "vizinho": 106172,
-   "baixa": true
+   "confianca": 0.96,
+   "sim1": 1.0,
+   "vizinho": 490674,
+   "baixa": false
   },
   "P7026-Q016": {
    "subassunto": "A087-01",
-   "confianca": 0.6,
-   "sim1": 0.15,
-   "vizinho": 490110,
-   "baixa": true
+   "confianca": 0.71,
+   "sim1": 1.0,
+   "vizinho": 490675,
+   "baixa": false
   },
   "P7026-Q017": {
    "subassunto": "A086-03",
-   "confianca": 0.43,
-   "sim1": 0.14,
-   "vizinho": 490408,
-   "baixa": true
+   "confianca": 0.69,
+   "sim1": 1.0,
+   "vizinho": 490676,
+   "baixa": false
   },
   "P7026-Q018": {
    "subassunto": "A113-01",
-   "confianca": 0.42,
-   "sim1": 0.12,
-   "vizinho": 112212,
-   "baixa": true
-  },
-  "P7026-Q020": {
-   "subassunto": "A085-01",
-   "confianca": 0.69,
-   "sim1": 0.1,
-   "vizinho": 109841,
-   "baixa": true
+   "confianca": 0.73,
+   "sim1": 1.0,
+   "vizinho": 490677,
+   "baixa": false
   },
   "P7027-Q002": {
    "subassunto": "A009-01",
@@ -6626,17 +6852,17 @@
   },
   "P7027-Q011": {
    "subassunto": "A006-09",
-   "confianca": 0.69,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490006,
    "baixa": false
   },
   "P7027-Q012": {
    "subassunto": "A002-02",
-   "confianca": 0.36,
-   "sim1": 0.15,
-   "vizinho": 102482,
-   "baixa": true
+   "confianca": 0.72,
+   "sim1": 1.0,
+   "vizinho": 490679,
+   "baixa": false
   },
   "P7027-Q013": {
    "subassunto": "A004-03",
@@ -6647,7 +6873,7 @@
   },
   "P7027-Q015": {
    "subassunto": "A003-05",
-   "confianca": 0.55,
+   "confianca": 0.59,
    "sim1": 1.0,
    "vizinho": 490008,
    "baixa": false
@@ -6668,7 +6894,7 @@
   },
   "P7027-Q019": {
    "subassunto": "A007-04",
-   "confianca": 0.76,
+   "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490011,
    "baixa": false
@@ -6696,7 +6922,7 @@
   },
   "P7027-Q033": {
    "subassunto": "A011-01",
-   "confianca": 0.81,
+   "confianca": 0.82,
    "sim1": 1.0,
    "vizinho": 490015,
    "baixa": false
@@ -6710,7 +6936,7 @@
   },
   "P7027-Q037": {
    "subassunto": "A100-01",
-   "confianca": 0.83,
+   "confianca": 0.82,
    "sim1": 1.0,
    "vizinho": 490017,
    "baixa": false
@@ -6731,7 +6957,7 @@
   },
   "P7027-Q042": {
    "subassunto": "A086-01",
-   "confianca": 0.73,
+   "confianca": 0.74,
    "sim1": 1.0,
    "vizinho": 490020,
    "baixa": false
@@ -6752,7 +6978,7 @@
   },
   "P7027-Q045": {
    "subassunto": "A087-02",
-   "confianca": 0.81,
+   "confianca": 0.84,
    "sim1": 1.0,
    "vizinho": 490023,
    "baixa": false
@@ -6766,7 +6992,7 @@
   },
   "P7027-Q047": {
    "subassunto": "A085-01",
-   "confianca": 1.0,
+   "confianca": 0.96,
    "sim1": 1.0,
    "vizinho": 490025,
    "baixa": false
@@ -6787,7 +7013,7 @@
   },
   "P7032-Q005": {
    "subassunto": "A011-02",
-   "confianca": 0.68,
+   "confianca": 0.69,
    "sim1": 1.0,
    "vizinho": 490053,
    "baixa": false
@@ -6829,10 +7055,10 @@
   },
   "P7032-Q012": {
    "subassunto": "A045-02",
-   "confianca": 0.68,
-   "sim1": 0.23,
-   "vizinho": 110011,
-   "baixa": true
+   "confianca": 0.85,
+   "sim1": 1.0,
+   "vizinho": 490680,
+   "baixa": false
   },
   "P7032-Q015": {
    "subassunto": "A018-03",
@@ -6864,7 +7090,7 @@
   },
   "P7032-Q021": {
    "subassunto": "A025-01",
-   "confianca": 0.76,
+   "confianca": 0.78,
    "sim1": 1.0,
    "vizinho": 490063,
    "baixa": false
@@ -6878,7 +7104,7 @@
   },
   "P7032-Q023": {
    "subassunto": "A047-07",
-   "confianca": 0.71,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490065,
    "baixa": false
@@ -6892,7 +7118,7 @@
   },
   "P7032-Q025": {
    "subassunto": "A047-07",
-   "confianca": 0.75,
+   "confianca": 0.72,
    "sim1": 1.0,
    "vizinho": 490067,
    "baixa": false
@@ -6906,14 +7132,14 @@
   },
   "P7032-Q029": {
    "subassunto": "A038-02",
-   "confianca": 0.79,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490069,
    "baixa": false
   },
   "P7032-Q030": {
    "subassunto": "A039-02",
-   "confianca": 0.83,
+   "confianca": 0.82,
    "sim1": 1.0,
    "vizinho": 490070,
    "baixa": false
@@ -6941,7 +7167,7 @@
   },
   "P7032-Q034": {
    "subassunto": "A026-01",
-   "confianca": 0.81,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490074,
    "baixa": false
@@ -6983,14 +7209,14 @@
   },
   "P7032-Q045": {
    "subassunto": "A087-01",
-   "confianca": 0.75,
+   "confianca": 0.74,
    "sim1": 1.0,
    "vizinho": 490080,
    "baixa": false
   },
   "P7032-Q046": {
    "subassunto": "A090-01",
-   "confianca": 0.8,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490081,
    "baixa": false
@@ -7018,21 +7244,21 @@
   },
   "P7030-Q012": {
    "subassunto": "A008-02",
-   "confianca": 0.26,
-   "sim1": 0.1,
-   "vizinho": 103463,
-   "baixa": true
+   "confianca": 0.73,
+   "sim1": 1.0,
+   "vizinho": 490681,
+   "baixa": false
   },
   "P7030-Q014": {
    "subassunto": "A002-02",
-   "confianca": 0.72,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490030,
    "baixa": false
   },
   "P7030-Q015": {
    "subassunto": "A010-01",
-   "confianca": 0.73,
+   "confianca": 0.68,
    "sim1": 1.0,
    "vizinho": 490031,
    "baixa": false
@@ -7088,7 +7314,7 @@
   },
   "P7030-Q027": {
    "subassunto": "A006-01",
-   "confianca": 0.77,
+   "confianca": 0.76,
    "sim1": 1.0,
    "vizinho": 490039,
    "baixa": false
@@ -7116,28 +7342,28 @@
   },
   "P7030-Q033": {
    "subassunto": "A004-05",
-   "confianca": 0.82,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490043,
    "baixa": false
   },
   "P7030-Q036": {
    "subassunto": "A085-01",
-   "confianca": 0.63,
+   "confianca": 0.62,
    "sim1": 1.0,
    "vizinho": 490044,
    "baixa": false
   },
   "P7030-Q037": {
    "subassunto": "A085-01",
-   "confianca": 0.74,
+   "confianca": 0.79,
    "sim1": 1.0,
    "vizinho": 490045,
    "baixa": false
   },
   "P7030-Q040": {
    "subassunto": "A096-05",
-   "confianca": 0.76,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490046,
    "baixa": false
@@ -7151,14 +7377,14 @@
   },
   "P7030-Q043": {
    "subassunto": "A096-04",
-   "confianca": 0.78,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490048,
    "baixa": false
   },
   "P7030-Q045": {
    "subassunto": "A089-02",
-   "confianca": 0.97,
+   "confianca": 1.0,
    "sim1": 1.0,
    "vizinho": 490049,
    "baixa": false
@@ -7200,14 +7426,14 @@
   },
   "P7034-Q009": {
    "subassunto": "A045-08",
-   "confianca": 0.74,
+   "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490085,
    "baixa": false
   },
   "P7034-Q015": {
    "subassunto": "A019-01",
-   "confianca": 0.75,
+   "confianca": 0.74,
    "sim1": 1.0,
    "vizinho": 490086,
    "baixa": false
@@ -7235,7 +7461,7 @@
   },
   "P7034-Q020": {
    "subassunto": "A030-04",
-   "confianca": 0.71,
+   "confianca": 0.7,
    "sim1": 1.0,
    "vizinho": 490090,
    "baixa": false
@@ -7249,14 +7475,14 @@
   },
   "P7034-Q022": {
    "subassunto": "A033-03",
-   "confianca": 0.79,
+   "confianca": 0.8,
    "sim1": 1.0,
    "vizinho": 490092,
    "baixa": false
   },
   "P7034-Q023": {
    "subassunto": "A039-06",
-   "confianca": 0.78,
+   "confianca": 0.79,
    "sim1": 1.0,
    "vizinho": 490093,
    "baixa": false
@@ -7347,7 +7573,7 @@
   },
   "P7034-Q042": {
    "subassunto": "A095-01",
-   "confianca": 0.92,
+   "confianca": 0.88,
    "sim1": 1.0,
    "vizinho": 490106,
    "baixa": false
@@ -7361,7 +7587,7 @@
   },
   "P7034-Q044": {
    "subassunto": "A095-02",
-   "confianca": 0.74,
+   "confianca": 0.75,
    "sim1": 1.0,
    "vizinho": 490108,
    "baixa": false
@@ -7396,46 +7622,46 @@
   },
   "P7034-Q049": {
    "subassunto": "A087-03",
-   "confianca": 0.81,
+   "confianca": 0.77,
    "sim1": 1.0,
    "vizinho": 490113,
    "baixa": false
   }
  },
  "classif_corrigidas": 0,
- "publica": "reextraídas: []\nver à mão: []\n{'pendentes (não publicadas)': 545, 'título de área retirado': 0, 'novas (id já usado numa rodada anterior)': 532, 'novas': 553} ids novos [490357] … [490113]\n",
- "grava_classif": "classificadas 21 de 682 | sem: [] | área diferente da prova: []",
- "verifica": "OK P6991 publicadas 32/32 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6988 publicadas 18/18 (pendentes fora 27) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P6995 publicadas 19/19 (pendentes fora 26) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(490661, 'anulada', 'D')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6993 publicadas 34/34 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6997 publicadas 44/44 (pendentes fora 37) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7001 publicadas 39/39 (pendentes fora 42) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6999 publicadas 43/43 (pendentes fora 38) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P7005 publicadas 49/49 (pendentes fora 32) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(490670, 'anulada', 'A')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7003 publicadas 26/26 (pendentes fora 55) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7009 publicadas 45/45 (pendentes fora 36) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7007 publicadas 37/37 (pendentes fora 44) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7011 publicadas 32/32 (pendentes fora 49) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7024 publicadas 0/0 (pendentes fora 50) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P7026 publicadas 18/18 (pendentes fora 2) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(490671, 'C', None), (490672, 'D', None), (490673, 'C', None), (490674, 'C', None), (490675, 'D', None)] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7027 publicadas 29/29 (pendentes fora 21) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7032 publicadas 31/31 (pendentes fora 19) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7030 publicadas 26/26 (pendentes fora 24) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7034 publicadas 31/31 (pendentes fora 19) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
+ "publica": "reextraídas: []\nver à mão: []\n{'pendentes (não publicadas)': 551, 'título de área retirado': 0, 'novas (id já usado numa rodada anterior)': 547, 'novas': 547} ids novos [490357] … [490113]\n",
+ "verifica": "OK P6991 publicadas 32/32 (pendentes fora 13) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6988 publicadas 18/18 (pendentes fora 27) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P6995 publicadas 19/18 (pendentes fora 27) | prova completa não ok | faltam [] | sobram ['P6995-Q016'] | repetidas [] | gabarito ≠ oficial [(490661, 'anulada', 'D')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6993 publicadas 34/34 (pendentes fora 11) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6997 publicadas 44/44 (pendentes fora 37) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7001 publicadas 39/39 (pendentes fora 42) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P6999 publicadas 43/40 (pendentes fora 41) | prova completa não ok | faltam [] | sobram ['P6999-Q005', 'P6999-Q023', 'P6999-Q027'] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P7005 publicadas 49/48 (pendentes fora 33) | prova completa não ok | faltam [] | sobram ['P7005-Q069'] | repetidas [] | gabarito ≠ oficial [(490670, 'anulada', 'A')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7003 publicadas 26/26 (pendentes fora 55) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7009 publicadas 45/45 (pendentes fora 36) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7007 publicadas 37/37 (pendentes fora 44) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7011 publicadas 32/32 (pendentes fora 49) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7024 publicadas 0/0 (pendentes fora 50) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P7026 publicadas 18/17 (pendentes fora 3) | prova completa não ok | faltam [] | sobram ['P7026-Q020'] | repetidas [] | gabarito ≠ oficial [(490671, 'C', None), (490672, 'D', None), (490673, 'C', None), (490674, 'C', None), (490675, 'D', None)] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7027 publicadas 29/29 (pendentes fora 21) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7032 publicadas 31/31 (pendentes fora 19) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7030 publicadas 26/26 (pendentes fora 24) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7034 publicadas 31/31 (pendentes fora 19) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
  "verifica_ok": false,
  "tempo_s": {
-  "baixa": 0.1,
-  "extrai": 0.0,
-  "gabarito": 2.3,
-  "casa": 10.5,
-  "separa": 54.8,
-  "classifica": 30.0,
-  "publica": 15.4,
-  "verifica": 6.1
+  "baixa": 9.0,
+  "extrai": 0.5,
+  "gabarito": 4.7,
+  "casa": 17.1,
+  "separa": 83.4,
+  "classifica": 43.8,
+  "publica": 35.9,
+  "verifica": 7.3
  },
  "totais": {
-  "prontas": 553,
-  "pendentes": 545,
+  "prontas": 547,
+  "pendentes": 551,
   "novas": 1081,
   "casadas": 0,
   "do_banco_antigo": 0,
   "gab_corrigido": 0
  },
  "pendentes_por_tipo": {
-  "alternativas": 165,
-  "figura": 121,
-  "texto depois das alternativas": 78,
-  "símbolo": 66,
-  "transcrição": 37,
-  "fórmula": 32,
+  "figura": 147,
+  "símbolo": 81,
+  "texto depois das alternativas": 79,
+  "alternativas": 75,
+  "outro": 54,
+  "transcrição": 38,
+  "fórmula": 33,
   "não extraída": 21,
   "hífen": 11,
   "enunciado": 7,
-  "outro": 4,
-  "tabela": 3
+  "tabela": 4,
+  "gabarito": 1
  }
 }

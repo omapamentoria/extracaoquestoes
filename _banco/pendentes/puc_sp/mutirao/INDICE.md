@@ -1,0 +1,28 @@
+# Lotes do mutirão — puc_sp
+
+- `figura_01.md`: figura, 30 questões
+- `figura_02.md`: figura, 30 questões
+- `figura_03.md`: figura, 30 questões
+- `figura_04.md`: figura, 30 questões
+- `figura_05.md`: figura, 27 questões
+- `símbolo_01.md`: símbolo, 30 questões
+- `símbolo_02.md`: símbolo, 30 questões
+- `símbolo_03.md`: símbolo, 21 questões
+- `texto_depois_das_alternativas_01.md`: texto depois das alternativas, 30 questões
+- `texto_depois_das_alternativas_02.md`: texto depois das alternativas, 30 questões
+- `texto_depois_das_alternativas_03.md`: texto depois das alternativas, 19 questões
+- `gabarito_01.md`: gabarito, 30 questões
+- `gabarito_02.md`: gabarito, 26 questões
+- `outro_01.md`: outro, 30 questões
+- `outro_02.md`: outro, 24 questões
+- `transcrição_01.md`: transcrição, 30 questões
+- `transcrição_02.md`: transcrição, 8 questões
+- `alternativas_01.md`: alternativas, 30 questões
+- `alternativas_02.md`: alternativas, 5 questões
+- `fórmula_01.md`: fórmula, 30 questões
+- `fórmula_02.md`: fórmula, 3 questões
+- `não_extraída_01.md`: não extraída, 21 questões
+- `hífen_01.md`: hífen, 11 questões
+- `enunciado_01.md`: enunciado, 7 questões
+- `tabela_01.md`: tabela, 4 questões
+- `classificacao.md`: classificação, 112 questões
