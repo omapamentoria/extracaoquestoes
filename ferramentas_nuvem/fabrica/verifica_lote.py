@@ -14,7 +14,8 @@ for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/
 def oficial(pid,nums):
     c=CAT[pid]; g=R+"/"+CAT[(c["gabarito_ids"] or "P9572").split()[0]]["caminho"]; melhor={}
     import gab_puc_sp
-    for le in ((((lambda p,c_:gab_puc_sp.le(p,c_,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((lambda p,c_:gab_famema.le_b(p,gab_famema.TIPO[pid]),) if pid in gab_famema.TIPO else ())+((lambda p,c_:gab_puc.le(p,c_,pid),) if pid in gab_puc._spec() else ())+((lambda p,c_:gab_unicamp.le_pid(pid,p),) if pid in gab_unicamp.VERSAO else ())+((gab_uece.le2,) if CAT[pid].get("vestibular")=="UECE" else ())+((gab_fcm.le,) if CAT[pid].get("vestibular")=="FCM-MG" else ())+((gab_faminas.le,) if CAT[pid].get("vestibular")=="FAMINAS" else ())+(gab_upe.le,gab_enem.le,gab_generico.le)):
+    import gab_fuvest
+    for le in (((lambda p,c_:gab_fuvest.le(p,gab_fuvest.VERSAO[pid]),) if pid in gab_fuvest.VERSAO else ())+((((lambda p,c_:gab_puc_sp.le(p,c_,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((lambda p,c_:gab_famema.le_b(p,gab_famema.TIPO[pid]),) if pid in gab_famema.TIPO else ())+((lambda p,c_:gab_puc.le(p,c_,pid),) if pid in gab_puc._spec() else ())+((lambda p,c_:gab_unicamp.le_pid(pid,p),) if pid in gab_unicamp.VERSAO else ())+((gab_uece.le2,) if CAT[pid].get("vestibular")=="UECE" else ())+((gab_fcm.le,) if CAT[pid].get("vestibular")=="FCM-MG" else ())+((gab_faminas.le,) if CAT[pid].get("vestibular")=="FAMINAS" else ())+(gab_upe.le,gab_enem.le,gab_generico.le))):
         try: gg=le(g,c.get("caderno") or None)
         except (SystemExit,Exception): continue
         if sum(k in gg or (k[0],None) in gg for k in nums)>sum(k in melhor or (k[0],None) in melhor for k in nums): melhor=gg
