@@ -14,6 +14,25 @@ def _sub1(a,b,t,o):
     assert len(ms)==1,(o,a)
     m=ms[0]; return t[:m.start()]+b+t[m.end():]
 def aplica(r,corr):
+    _aplica_q(r,corr)
+    if corr.get("_junta_linhas_global"):   # linha partida no meio da frase ("\n\n" no lugar do espaco): junta quando o de cima nao fecha frase e o de baixo comeca minusculo
+        j=lambda t:re.sub(r"(?<=[^\n.!?:;\u201d\")\]>}|*_ ])\n\n(?=[a-z\u00e0-\u00fa])"," ",t or "")
+        r["statement"]=j(r["statement"]); r["apos_alternativas"]=j(r.get("apos_alternativas",""))
+    if corr.get("_remove_banner_imgs"): _tira_banners(r)
+def _tira_banners(r):
+    """cabecalho 'QUESTAO NN' (faixa larga e baixa) que o extrator pega como imagem: sai (opt-in: correcoes/<lote>.json "_remove_banner_imgs": true)"""
+    from PIL import Image
+    src=r.get("imagens_src") or []
+    def eh(p):
+        w,h=Image.open(p).size; return w>=1000 and 120<=h<=150 and w/h>7
+    ban=[k for k,p in enumerate(src,1) if isinstance(p,str) and eh(p)]
+    if not ban: return
+    fica=[k for k in range(1,len(src)+1) if k not in ban]; nova={str(k):str(j) for j,k in enumerate(fica,1)}
+    r["imagens_src"]=[src[k-1] for k in fica]
+    ren=lambda t:re.sub(r"\{\{img:(\d+)\}\}",lambda m:"{{img:%s}}"%nova[m.group(1)] if m.group(1) in nova else "",t or "")
+    r["statement"]=re.sub(r"\n{3,}","\n\n",ren(r["statement"])).strip(); r["apos_alternativas"]=ren(r.get("apos_alternativas",""))
+    for x in r["alternativas"]: x["texto"]=ren(x["texto"]).strip()
+def _aplica_q(r,corr):
     c=corr.get(r["origem_texto"])
     if not c: return
     for a,b in c.get("statement_sub",[]):
