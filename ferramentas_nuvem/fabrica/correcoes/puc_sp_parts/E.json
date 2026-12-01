@@ -1,0 +1,981 @@
+{
+ "P7003-Q001": {
+  "motivo": "conferido no PDF; fórmulas do quadro transcritas em texto; imagem era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O matemático Al-Karkhî escreveu um trabalho sobre álgebra, no qual descreve uma técnica de encontrar números racionais x, y, z, não nulos, tais que \\(x^3 + y^3 = z^2\\). Nesse trabalho ele utiliza \\(x = \\dfrac{n^2}{1+m^3}\\), \\(y = mx\\) e \\(z = nx\\), com **m** e **n** números racionais quaisquer, não nulos.\n\n{{fonte:1}}\n\n**Adotando m = 2 e sabendo que x + y = z, o valor de (x + y)<sup>z</sup> é um número**"
+   ]
+  ],
+  "alternativas": {
+   "A": "par.",
+   "B": "primo.",
+   "C": "quadrado perfeito.",
+   "D": "múltiplo de 3."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q002": {
+  "motivo": "conferido no PDF; figura recortada da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As coordenadas do vértice (V) da parábola descrita pela função f(x) = x<sup>2</sup> − 4x + 3 também pertencem à reta r, que é perpendicular à reta s, conforme mostra a figura.\n\n{{imgx:1}}\n\n**Sabendo que o ponto A pertence à intersecção da reta s com o eixo das ordenadas, então, a soma das coordenadas do ponto B, que pertence à intersecção da reta s com o eixo das abscissas, é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "6.",
+   "B": "5.",
+   "C": "4.",
+   "D": "3."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q002_fig.png"
+  ]
+ },
+ "P7003-Q003": {
+  "motivo": "conferido no PDF; imagem 1 era só a faixa lateral amarela da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa coloca, em seu celular, uma senha de 4 dígitos, todos diferentes de zero, de modo que o primeiro e o quarto dígitos sejam iguais, e o segundo dígito seja o dobro do terceiro. **Sabendo que o segundo e o terceiro dígitos são sempre diferentes do primeiro, então o número de possibilidades que essa pessoa tem de montar essa senha é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "36.",
+   "B": "32.",
+   "C": "28.",
+   "D": "24."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q004": {
+  "motivo": "questão não extraída; transcrita do PDF (pág. 3)",
+  "statement_sub": [
+   [
+    "\\A",
+    "Considere as funções \\(f(x) = 2^{x+k}\\) e \\(g(x) = x^2 + m\\), com k e m números inteiros.\n\n**Se f(1) = − 2 + g(2) e f(0) = g(0), o valor de f(g(f(-1))) é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "4.",
+   "B": "8.",
+   "C": "12.",
+   "D": "16."
+  }
+ },
+ "P7003-Q005": {
+  "motivo": "conferido no PDF; fórmulas em KaTeX; figura recortada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o retângulo ABCD, com AB = a, e o triângulo EFG, com \\(EG = \\dfrac{a}{2}\\), \\(FC = \\dfrac{a}{6}\\), \\(FG = 2\\sqrt{17}\\) e \\(DG = \\dfrac{a}{3}\\), conforme mostra a figura.\n\n{{imgx:1}}\n\n**Sabendo que os pontos A, E, F estão alinhados e que os pontos F e G pertencem, respectivamente, aos lados \\(\\overline{BC}\\) e \\(\\overline{CD}\\), a área do triângulo EFG, em unidades de área, é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "12.",
+   "B": "24.",
+   "C": "36.",
+   "D": "48."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q005_fig.png"
+  ]
+ },
+ "P7003-Q006": {
+  "motivo": "questão não extraída; transcrita do PDF (pág. 3)",
+  "statement_sub": [
+   [
+    "\\A",
+    "As notas das provas de matemática de André, Bia e Carol formam, nessa ordem, uma progressão geométrica de razão 1,5. **Sabendo que a média aritmética dessas três notas foi 4,75, então, a maior nota foi**"
+   ]
+  ],
+  "alternativas": {
+   "A": "8,25.",
+   "B": "7,50.",
+   "C": "6,75.",
+   "D": "6,50."
+  }
+ },
+ "P7003-Q007": {
+  "motivo": "conferido no PDF; fórmula transcrita em texto (imagem era recorte da página inteira)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A altura de um cone reto mede o dobro do raio de sua base. Se a área lateral desse cone é \\(9\\sqrt{5}\\,\\pi\\ \\text{cm}^2\\), **o volume do cone é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "18 \\(\\pi\\) cm<sup>3</sup>.",
+   "B": "27 \\(\\pi\\) cm<sup>3</sup>.",
+   "C": "36 \\(\\pi\\) cm<sup>3</sup>.",
+   "D": "45 \\(\\pi\\) cm<sup>3</sup>."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q008": {
+  "motivo": "conferido no PDF; enunciado e alternativas completos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No encerramento de um torneio esportivo, o nome de cada uma das 25 equipes participantes foi escrito em um pedaço de papel e depositado em uma urna para um sorteio. **Sabendo que participaram desse torneio 7 equipes do colégio A, 9 equipes do colégio B e 9 equipes do colégio C, então, retirando-se aleatoriamente 2 papéis dessa urna, um após o outro, sem reposição, a probabilidade de serem de colégios diferentes é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "31%.",
+   "B": "46%.",
+   "C": "53%.",
+   "D": "69%."
+  }
+ },
+ "P7003-Q009": {
+  "motivo": "conferido no PDF; fórmulas em KaTeX (expoentes conferidos)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As raízes da equação polinomial \\(x^3 - x = 0\\) também são raízes do polinômio \\(p(x) = x^4 - 2x^3 - x^2 + kx\\). **O resto da divisão de p(x) por (x + 2) é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "30.",
+   "B": "24.",
+   "C": "12.",
+   "D": "8."
+  }
+ },
+ "P7003-Q010": {
+  "motivo": "enunciado e figuras (lâmpada, pão e tabela nutricional) recortados do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Determine o tempo aproximado que a lâmpada superled bolinha pode permanecer acesa, ininterruptamente, com a utilização da energia contida em 3 fatias de pão**. Para os cálculos, utilize as informações contidas nas imagens ilustrativas. Despreze qualquer tipo de perda.\n\n{{imgx:1}}\n\n{{imgx:2}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "127s",
+   "B": "254s",
+   "C": "35min",
+   "D": "71h"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q010_lampada.png",
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q010_pao.png"
+  ]
+ },
+ "P7003-Q011": {
+  "motivo": "conferido no PDF; fotografia recortada com a fonte; imagem 1 era recorte de página inteira",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observando a figura abaixo, podemos notar duas imagens distintas e simultâneas do mesmo peixe através de faces adjacentes de um aquário como, por exemplo, do peixe branco. **Isso é possível devido ao fenômeno óptico conhecido como:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "Interferência",
+   "B": "Iridescência",
+   "C": "Refração",
+   "D": "Difração"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q011_aquario.png"
+  ]
+ },
+ "P7003-Q012": {
+  "motivo": "conferido no PDF: texto, tabela (recortada) e alternativas com índices R_V, R_W, T_V, T_W",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere uma região do espaço que possua um campo magnético uniforme. Nela são lançadas duas partículas, V e W, com velocidades iniciais perpendiculares à direção das linhas de indução do campo. Admita que as partículas fiquem sob ação exclusiva das forças magnéticas. **Com base nos dados da tabela, referentes às partículas, assinale a alternativa que relaciona CORRETAMENTE seus raios (R) e períodos (T)**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(R_W = 3R_V\\) e \\(T_V = 3T_W\\)",
+   "B": "\\(R_W = 2R_V\\) e \\(T_W = 3T_V\\)",
+   "C": "\\(R_V = 2R_W\\) e \\(T_W = 6T_V\\)",
+   "D": "\\(R_V = 3R_W\\) e \\(T_V = 6T_W\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q012_tabela.png"
+  ]
+ },
+ "P7003-Q013": {
+  "motivo": "conferido no PDF; figura do chuveiro/aquecedor recortada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa toma um banho de 20 minutos de duração, consumindo 300kg de água que escoam, a uma taxa constante, no interior de um aquecedor elétrico de fluxo contínuo que opera em regime estacionário durante todo o banho. **Desprezando qualquer tipo de perda, determine a variação de temperatura, na escala fahrenheit, sofrida pela massa de água, desde a entrada até a saída do aquecedor, sabendo que ele possui um resistor de resistência elétrica igual a 40Ω que é percorrido por uma corrente elétrica de 25A.**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "25",
+   "B": "37",
+   "C": "45",
+   "D": "77"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q013_chuveiro.png"
+  ]
+ },
+ "P7003-Q014": {
+  "motivo": "conferido no PDF; alternativas (fórmulas) transcritas em KaTeX; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um objeto de peso **P**, quando totalmente imerso no ar, cuja massa específica é dada por **μ<sub>AR</sub>**, fica submetido a um empuxo cujo módulo é dado por **E<sub>AR</sub>**. Esse mesmo objeto, quando colocado no interior de um recipiente totalmente preenchido por um certo líquido, passa a flutuar completamente submerso. **A expressão algébrica que permite calcular a massa específica do líquido (μ<sub>liq</sub>), contido no recipiente, é a contida na alternativa:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\mu_{LIQ} = \\dfrac{P \\cdot \\mu_{AR}}{E_{AR}}\\)",
+   "B": "\\(\\mu_{LIQ} = \\dfrac{E_{AR} \\cdot \\mu_{AR}}{P}\\)",
+   "C": "\\(\\mu_{LIQ} = \\dfrac{E_{AR} \\cdot P}{\\mu_{AR}}\\)",
+   "D": "\\(\\mu_{LIQ} = E_{AR} \\cdot \\mu_{AR} \\cdot P\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q015": {
+  "motivo": "conferido no PDF; figura recortada inteira (inclui E1, v, E2, E e 1 m)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere uma região do espaço onde existe um campo elétrico uniforme de intensidade 10N/C e onde temos duas minúsculas esferinhas metálicas inicialmente separadas de 1 metro. Uma das esferas (**E<sub>1</sub>**), de massa 1mg e eletrizada com carga elétrica de módulo igual a 1μC, é lançada na mesma direção e sentido das linhas do campo elétrico, com velocidade de módulo igual a 4m/s, indo colidir frontalmente com a outra esferinha (**E<sub>2</sub>**), idêntica à primeira, inicialmente neutra e estacionária. A colisão, que é frontal e unidirecional, cujo coeficiente de restituição é de 0,7, provoca a eletrização da segunda esferinha, devido ao breve contato entre elas. **Desprezando o efeito do campo gravitacional e a resistência do ar, calcule o módulo da velocidade aproximada, em unidades do SI, adquirida pela segunda esferinha, após ela ter se deslocado 5,5m.**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "5",
+   "B": "6",
+   "C": "8",
+   "D": "9"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q015_fig.png"
+  ]
+ },
+ "P7003-Q016": {
+  "motivo": "conferido no PDF; figura recortada; fonte como texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma garotinha está brincando de pular na cama elástica. Ao longo de seu salto mais alto, desde o momento em que seus pés abandonaram a cama elástica e atingiram a altura máxima de 1,8m, em relação ao nível da cama e retornou ao exato ponto de partida, ela deu um grito de alegria, em que o som estridente, de tom puro, tinha uma frequência de 350Hz. **Determine, em hertz, a diferença aproximada entre a maior e a menor frequência dos sons percebidos pelos pais, que permanecem muito próximos à cama elástica e em repouso em relação a ela. Adote a velocidade do som no ar igual a 340m/s. Despreze todas as formas de atrito.**\n\n{{imgx:1}}\n\nFonte: <https://pt.depositphotos.com/vector-images/trampolim.html> (editado)"
+   ]
+  ],
+  "alternativas": {
+   "A": "0",
+   "B": "12",
+   "C": "24",
+   "D": "36"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q016_fig.png"
+  ]
+ },
+ "P7003-Q017": {
+  "motivo": "conferido no PDF; enunciado, dados, figura e fonte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dois ciclistas percorrem uma longa trajetória retilínea e horizontal de tal modo que estão sempre alinhados, conforme indica a figura. Num dado instante t<sub>1</sub>, sabe-se que o módulo da força resultante sobre o ciclista 1 é constante e vale 30N e que o módulo da força resultante sobre o ciclista 2, também constante, vale 40N.\n\nNesse mesmo instante, o módulo da velocidade do ciclista 1 é 5 vezes maior do que o módulo da velocidade do ciclista 2 e o módulo da velocidade relativa do ciclista 1 em relação ao ciclista 2 vale 43,2km/h. **Determine, no instante t = t<sub>1</sub>+10s, o módulo aproximado, em unidades do SI, da velocidade do centro de massa do sistema de corpos constituído pelos 2 ciclistas e suas respectivas bicicletas.**\n\n**Dados:**\nmassa do ciclista 1 + bicicleta 1 = 100kg\nmassa do ciclista 2 + bicicleta 2 = 80kg\n\n{{imgx:1}}\n\nFonte: <https://pt.123rf.com/photo_50708411.html>"
+   ]
+  ],
+  "alternativas": {
+   "A": "10,3",
+   "B": "13,6",
+   "C": "14,3",
+   "D": "15,4"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q017_fig.png"
+  ]
+ },
+ "P7003-Q018": {
+  "motivo": "conferido no PDF; figura+quadro Dados recortados; alternativa D limpa (sobrava texto de outra questão); imagens 1 e 2 eram recortes de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Determine os valores aproximados para os coeficientes de atrito estático entre as superfícies dos blocos A e B, representado por** \\(\\mu_1\\)**, e entre as superfícies do bloco B e do plano inclinado, representado por** \\(\\mu_2\\)**, respectivamente, para que não haja qualquer movimento relativo entre os blocos e entre eles e o plano inclinado**. Considere ideais a polia e o fio que une os blocos B e C.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,56 e 0,83",
+   "B": "0,63 e 0,50",
+   "C": "0,50 e 0,63",
+   "D": "0,56 e 0,93"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q018_fig.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7003-Q020": {
+  "motivo": "conferido no PDF; fórmula estrutural recortada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Tamiflu ou fosfato de oseltamivir, utilizado para o tratamento da gripe, é produzido do composto ativo do anis-estrelado, também conhecido como *ácido shikimico*. Esse ácido é um potente antiviral. Sua fórmula estrutural está representada abaixo.\n\n{{imgx:1}}\n\n**Sobre esse composto, é CORRETO afirmar que**"
+   ]
+  ],
+  "alternativas": {
+   "A": "é um composto aromático.",
+   "B": "possui apenas carbonos secundários e terciários.",
+   "C": "possui cadeia carbônica homocíclica.",
+   "D": "possui cadeia carbônica ramificada."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q020_fig.png"
+  ]
+ },
+ "P7003-Q021": {
+  "motivo": "conferido no PDF; enunciado e alternativas completos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**A reação entre ácido etanoico e propan-2-ol, na presença de ácido sulfúrico, produz**"
+   ]
+  ],
+  "alternativas": {
+   "A": "propanoato de etila.",
+   "B": "ácido etanóico de propila.",
+   "C": "ácido pentanóico.",
+   "D": "etanoato de isopropila."
+  }
+ },
+ "P7003-Q022": {
+  "motivo": "conferido no PDF; enunciado com lista e alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A seguir estão listadas algumas características de uma classe de compostos:\n\n- Apresentam caráter covalente;\n- São compostos binários;\n- Reagem com água produzindo ácidos;\n- Reagem com base produzindo sal e água.\n\n**Qual é a classe de compostos representados por essas características?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Óxidos ácidos.",
+   "B": "Óxidos neutros.",
+   "C": "Óxidos básicos.",
+   "D": "Peróxidos."
+  }
+ },
+ "P7003-Q023": {
+  "motivo": "conferido no PDF; equação química transcrita em texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a reação abaixo, que representa a adição de uma solução de permanganato de potássio em uma solução de ácido clorídrico.\n\nKMnO<sub>4(aq)</sub> + HCl<sub>(aq)</sub> → KCl<sub>(aq)</sub> + MnCl<sub>2(aq)</sub> + Cl<sub>2(g)</sub> + H<sub>2</sub>O<sub>(l)</sub>\n\n**O coeficiente estequiométrico do ácido clorídrico da reação balanceada é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "7.",
+   "B": "13.",
+   "C": "16.",
+   "D": "40."
+  }
+ },
+ "P7003-Q026": {
+  "motivo": "conferido no PDF; gráfico mantido (imagem 1); expressão Δ[H2O2]/Δt em texto (imagem 2 removida); fonte e alternativa B limpas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A velocidade de uma reação pode ser medida pela concentração de um reagente ou de um produto em diferentes instantes de tempo. Para isso é necessário procurar uma propriedade mensurável, ou de um reagente ou de um produto. Por exemplo, é possível medir a decomposição do peróxido de hidrogênio recolhendo e medindo o volume de gás liberado. A velocidade média da reação leva em conta a estequiometria da reação. Assim, a velocidade da reação média é a mesma, sendo calculada através do consumo de um reagente, ou da formação de um produto. Observe o gráfico abaixo que representa a decomposição do peróxido de hidrogênio.\n\n{{img:1}}\n\nFonte: Adaptada de **Química**<sup>3</sup>: **introdução à química inorgânica, orgânica e físico-química:** volume 1. Andrew Burrows... [et al]. Rio de Janeiro: LTC, 2012.\n\n**Considerando a reação de decomposição do peróxido de hidrogênio e o gráfico representado ao lado, avalie as afirmativas apresentadas abaixo e assinale a alternativa CORRETA.**\n\n**I.** A curva em verde representa o consumo de peróxido de hidrogênio.\n\n**II.** A curva em azul representa a produção de oxigênio.\n\n**III.** A velocidade média de decomposição da água oxigenada pode ser representada por: **-** \\(\\Delta[\\mathrm{H_2O_2}]/\\Delta t\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "As afirmativas I e II estão corretas.",
+   "B": "As afirmativas I e III estão corretas.",
+   "C": "As afirmativas I, II e III estão corretas.",
+   "D": "Apenas a afirmativa I está correta."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7003-Q029": {
+  "motivo": "conferido no PDF; texto do quadro transcrito (imagem 1 era recorte de página)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia atentamente o texto a seguir\n\n“A araucária (*Araucaria angustifolia*) é uma árvore nativa do Brasil e ocorre geralmente em regiões com altitude acima de 900 metros, nos estados de Minas Gerais, Rio de Janeiro até o Rio Grande do Sul. [...] Durante a fase adulta, a árvore pode chegar a 25 metros de altura e dá frutos, chamados de pinha. Esses frutos são comestíveis e geralmente caem em julho, no auge do inverno.”\n\n{{fonte:1}}\n\nO texto comete um **EQUÍVOCO** ao considerar que a araucária"
+   ]
+  ],
+  "alternativas": {
+   "A": "ocorre em estados das regiões sul e sudeste do Brasil.",
+   "B": "atinge porte arbóreo na fase adulta.",
+   "C": "é uma planta capaz de produzir frutos.",
+   "D": "cresce em regiões com altitude acima de 900 metros."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q030": {
+  "motivo": "conferido no PDF; esquema recortado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise atentamente o esquema a seguir:\n\n{{imgx:1}}\n\nNo esquema, os algarismos I, II, III e IV representam sistemas do corpo humano. **Assinale a alternativa que estabelece a associação INCORRETA entre o algarismo e um processo ocorrido no respectivo sistema.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "I – peristaltismo.",
+   "B": "II – hematose.",
+   "C": "III – transporte.",
+   "D": "IV – termorregulação."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q030_esq.png"
+  ]
+ },
+ "P7003-Q031": {
+  "motivo": "conferido no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em humanos, o alelo dominante **D** determina Rh positivo, enquanto o alelo recessivo é responsável pelo Rh negativo. Suponha que em determinada população, que se encontra em equilíbrio de Hardy-Weinberg, a frequência do alelo **d** seja 0,3. **Nesse caso, considerando que a população seja composta por 10.000 indivíduos, o número de pessoas com Rh positivo será**"
+   ]
+  ],
+  "alternativas": {
+   "A": "9.100",
+   "B": "7.000",
+   "C": "6.520",
+   "D": "3.000"
+  }
+ },
+ "P7003-Q032": {
+  "motivo": "conferido no PDF; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A fibrose cística é uma doença hereditária em que, na pessoa afetada, as secreções de glândulas exócrinas apresentam-se anormalmente espessas, menos diluídas que o normal. Isso se deve ao fato de que a mutação leva a problemas na síntese de uma proteína de membrana (CFTR), responsável, nessas células, pelo transporte de cloretos do meio intracelular para o extracelular. **Nesse caso, é CORRETO afirmar que uma das consequências da referida mutação é tornar o meio intracelular**"
+   ]
+  ],
+  "alternativas": {
+   "A": "pobre em cloreto, em relação ao meio extracelular.",
+   "B": "isotônico, em relação ao meio extracelular.",
+   "C": "hipertônico, em relação ao meio extracelular.",
+   "D": "hipotônico, em relação ao meio extracelular."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q034": {
+  "motivo": "conferido no PDF; imagem 1 era só a faixa amarela da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na década de 1920, o embriologista alemão Walther Vogt utilizou corantes não tóxicos de cores diferentes para tingir as células de diferentes regiões da blástula de um embrião de sapo. Como as moléculas dos corantes eram repassadas por mitose às células-filhas, o pesquisador conseguiu identificar de quais regiões da blástula se originavam os folhetos embrionários da gástrula. Suponha que as células da endoderme, da mesoderme e da ectoderme contenham corantes das cores amarela, vermelha e azul respectivamente, e que seja possível identificar a presença do corante mesmo nas células de um embrião completamente formado. **Sendo assim, nesse embrião seriam encontradas células tingidas de**"
+   ]
+  ],
+  "alternativas": {
+   "A": "amarelo no cérebro, vermelho no coração e azul no epitélio intestinal.",
+   "B": "amarelo na parede estomacal, vermelho nos músculos e azul na medula espinal.",
+   "C": "amarelo na parede da bexiga urinária, vermelho no cerebelo e azul no esqueleto.",
+   "D": "amarelo na epiderme, vermelho nos alvéolos pulmonares e azul nos vasos sanguíneos."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q035": {
+  "motivo": "conferido no PDF; gráfico recortado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico abaixo mostra a variação do número de espécies vegetais ao longo do tempo em uma determinada área, antes e após uma erupção vulcânica ocorrida em 1980.\n\n{{imgx:1}}\n\n**Nessa comunidade vegetal, encontra-se um maior número de espécies pioneiras no momento indicado no gráfico pela letra**"
+   ]
+  ],
+  "alternativas": {
+   "A": "A",
+   "B": "B",
+   "C": "C",
+   "D": "D"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q035_graf.png"
+  ]
+ },
+ "P7003-Q036": {
+  "motivo": "conferido no PDF; alternativa D limpa; imagem 1 era a faixa amarela",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as seguintes sentenças:\n\nI. O apêndice vermiforme não tem serventia, logo, deixará de existir nas futuras gerações.\n\nII. Mastigar alimentos amolecidos pelo cozimento enfraquece certos dentes, os quais desaparecerão com o passar do tempo.\n\n**Essas sentenças têm em comum o fato de que empregam a lógica evolutiva**"
+   ]
+  ],
+  "alternativas": {
+   "A": "da seleção natural darwinista.",
+   "B": "da recombinação genética neodarwinista.",
+   "C": "da aleatoriedade mutacional neodarwinista.",
+   "D": "do uso e desuso lamarckista."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7003-Q041": {
+  "motivo": "questão não extraída; transcrita do PDF (pág. 15)",
+  "statement_sub": [
+   [
+    "\\A",
+    "Ao longo da história verificamos inúmeros exemplos de pessoas ou grupos político-sociais que, uma vez no poder, criam mecanismos legais para se manterem no governo. De acordo com esse princípio, analise as afirmações a seguir:\n\n**I.** Girondinos, durante o processo revolucionário francês, criam o Diretório e instauram o voto censitário, além de impedirem a reforma agrária defendida pelos Jacobinos.\n\n**II.** Oliver Cromwell, líder da Revolução Puritana, ao enfrentar a Holanda entre 1652 e 1654, se auto intitula Lorde Protetor da Inglaterra, Irlanda e Escócia, impondo seu cargo como vitalício e hereditário.\n\n**III.** Durante a República Romana, o Senado manteve a proibição do casamento entre patrícios e plebeus até a aprovação da Lei Canuleia.\n\n**São CORRETAS as afirmações**"
+   ]
+  ],
+  "alternativas": {
+   "A": "I e II apenas.",
+   "B": "II e III apenas.",
+   "C": "I e III apenas.",
+   "D": "I, II e III."
+  }
+ },
+ "P7003-Q042": {
+  "motivo": "conferido no PDF; citação transcrita por inteiro; alternativas completas; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Em um mundo convulsionado, o governo português adotou a política de tentar barrar as ideias de mudança. Em Lisboa, tornou-se célebre a figura do chefe de polícia, Pina Manique, responsável pela instauração de um clima de terror na cidade. Ele proibiu livros franceses, reuniões de todo o tipo, perseguindo tudo o que lembrasse as ideias revolucionárias. O que valia para Portugal, valia em dobro para o Brasil, como a proibição de montar tipografias e importar livros.”\n\nCALDEIRA, Jorge. **Viagem pela história do Brasil.** São Paulo: Companhia das Letras, 1998\n\nO trecho acima trata das consequências dos ideais da Revolução Francesa para Portugal e o Brasil, como exemplo do que ocorreu internamente nas monarquias absolutistas após 1789. **Assim, podemos AFIRMAR que a Revolução Francesa e seus ideais**"
+   ]
+  ],
+  "alternativas": {
+   "A": "tiveram impacto direto nas sociedades vizinhas à França, sobretudo na Inglaterra, onde as Revoluções Puritana e Gloriosa puderam acontecer, graças ao exemplo francês.",
+   "B": "permitiram que as ideias iluministas penetrassem em todos os países europeus, contribuindo para a derrubada do Antigo Regime em todo o continente, a exemplo do que ocorreu em Portugal e no Império Russo.",
+   "C": "contribuíram para fortalecer pensamentos de igualdade política e liberdade econômica, motivando movimentos de independência em colônias dos países europeus, mas também despertando ações contrarrevolucionárias nas monarquias europeias.",
+   "D": "fizeram ascender ao poder Napoleão Bonaparte que, com apoio dos Jacobinos, pôde formar seu império e levar os ideais revolucionários por toda Europa por meio do Código Napoleônico."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q044": {
+  "motivo": "conferido no PDF; manchete e texto completos; alternativas completas; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Em primeiro amistoso desde 1947, Estados Unidos vence Cuba em Havana”\n\n{{fonte:1}}\n\nA manchete de 07 de outubro de 2016, do site ESPN Brasil, dá destaque para a notícia da primeira partida de futebol masculino entre as seleções dos EUA e de Cuba, em 69 anos, pois permite refletir sobre as complexas relações entre Cuba e Estados Unidos no século XX.\n\n**Sobre as relações entre os dois países no século XX, podemos AFIRMAR que**"
+   ]
+  ],
+  "alternativas": {
+   "A": "o conflito militar entre os dois países, causado pela Crise dos Mísseis de 1962, motivou os EUA a criarem um bloqueio econômico à Ilha que dura até hoje.",
+   "B": "a aceitação da Emenda Platt na Carta Constitucional Cubana, no início do século XX, permitia a permanência constante e, por tempo indeterminado, de tropas estadunidenses na Ilha, para garantir a independência conquistada da Espanha em 1898, reafirmando a política do Big Stick.",
+   "C": "os irmãos Castro, líderes do Movimento 26 de Julho, aliados ao argentino Ernesto Guevara, derrotaram o governo de Fulgêncio Batista, aliado norte-americano, e depois aliaram-se à URSS.",
+   "D": "com o fim da URSS, em 1991, Cuba iniciou um processo de abertura comercial e política, e de aproximação dos Estados Unidos de George Bush."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q046": {
+  "motivo": "conferido no PDF; quebra de linha indevida corrigida; imagem 1 era a faixa amarela",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Copa do Mundo de futebol 2018, organizada pela FIFA, será realizada na Rússia, país de dimensões continentais. Devido a sua grande extensão leste-oeste, a Rússia poderia ter 11 fusos horários, mas oficialmente possui apenas 9 zonas horárias. A final da Copa acontecerá no dia 15 de julho às 18:00h, hora local, no estádio Luzhniki, antigo estádio nacional Lênin, na cidade de Moscou, que está no fuso horário +3 em relação ao meridiano de Greenwich. **Em qual horário a partida que decidirá o campeão se iniciará na cidade de São Paulo? Caso o jogo acontecesse no mês de janeiro de 2018, qual seria o horário para o início do jogo final da Copa, em São Paulo?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "em julho – 12:00h; em janeiro – 13:00h",
+   "B": "em julho – 12:00h; em janeiro – 11:00h",
+   "C": "em julho – 15:00h; em janeiro – 14:00h",
+   "D": "em julho – 13:00h; em janeiro – 12:00h"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q048": {
+  "motivo": "conferido no PDF; dois gráficos recortados; alternativas com espaços corrigidos; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{imgx:2}}\n\n“A fome é a expressão biológica de males sociológicos”, frase de Josué de Castro, médico pernambucano que estudou a questão da fome no Brasil em seu livro de 1964 – “Geografia da fome”.\n\n**Após a interpretação dos gráficos e contando com o auxílio da frase de Josué de Castro, assinale a alternativa que melhor justifica o tema fome:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "O aumento dos famintos tem uma relação direta e dependente com o aumento da população absoluta no mundo, fortalecendo a teoria de Thomas Malthus, que defende a abstinência sexual, para evitar o aumento populacional e, por consequência, evitar o aumento da fome.",
+   "B": "O cruzamento dos gráficos apresenta, no primeiro momento, certa contradição, pois o aumento do número de famintos é acompanhado pelo aumento da produção de grãos, que serviriam para a alimentação dos famintos. Mas isso não acontece, evidenciando um caráter perverso no âmbito social.",
+   "C": "A falta de infraestrutura, guerras e conflitos internos dificulta a assistência e ajuda dos países ricos aos mais necessitados, sendo esses os principais motivos para o aumento da insegurança alimentar no planeta. A superação dos problemas citados assegurará a eliminação da fome em nível global.",
+   "D": "A produção de grãos não se relaciona diretamente com o consumo humano, pois é direcionada, principalmente, para ração e produção de energia. O problema da fome está relacionado, sobretudo aos desastres naturais e grandes períodos de seca ao redor do mundo, diminuindo, significativamente, a produção de alimentos."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q048_graf1.png",
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q048_graf2.png"
+  ]
+ },
+ "P7003-Q050": {
+  "motivo": "conferido no PDF; alternativa D limpa (sobrava a questão 51 inteira) e espaço corrigido em \"maior bioma\"",
+  "statement_sub": [
+   [
+    "maiorbioma",
+    "maior bioma"
+   ]
+  ],
+  "alternativas": {
+   "A": "O desmate do Cerrado tem uma relação direta com o avanço da pecuária leiteira, atividade que cresce em um ritmo muito acelerado no Centro-Oeste brasileiro, transformando Goiás no 1º produtor de leite e derivados, ultrapassando Minas Gerais em 2017.",
+   "B": "O Cerrado conta hoje com algo em torno de 48% de sua cobertura original. O agronegócio, com destaque para o plantio da soja, carrega a bandeira do “campo moderno” e avança sobre a fronteira agrícola, transformando matas nativas em imensos desertos verdes.",
+   "C": "O solo que sustenta a imensa diversidade fitobotânica do cerrado é de grande fertilidade, chamado de massapê e tem origem na decomposição do gnaisse. O massapê é utilizado, sobretudo, para o plantio da laranja e da soja.",
+   "D": "O clima tropical úmido predomina no bioma Cerrado e, por apresentar chuvas bem distribuídas durante o ano, com índice pluviométrico de 1800mm/ano, se apresenta com uma vocação agrícola natural, importante para o plantio da soja. Essa característica faz do Centro-Oeste brasileiro, área com predomínio do cerrado, a região ideal para o cultivo da oleaginosa citada."
+  },
+  "apos_alternativas": ""
+ },
+ "P7003-Q051": {
+  "motivo": "questão não extraída; transcrita do PDF (pág. 19)",
+  "statement_sub": [
+   [
+    "\\A",
+    "Entre os dias 18 e 23 de março de 2018, Brasília recebeu a 8ª edição do Fórum Mundial da Água (FMA), evento que acontece a cada 3 anos e visa discutir e apresentar soluções e acordos para a questão da água. 172 países estiveram representados por meio de lideranças locais e mais de 120 mil pessoas circularam pelas áreas destinadas aos encontros. Paralelo ao FMA, entre os dias 17 e 22 de março, também em Brasília, houve encontros realizados pelo Fórum Alternativo Mundial da Água (FAMA), organização contraria ao FMA. Em relação à temática da Água e sobre o que foi dito acima, julgue as afirmativas abaixo.\n\n**I.** O FMA é uma iniciativa liderada pela ONU e de países que necessitam, urgentemente, de água potável para sua população local, como Índia, Indonésia e Arábia Saudita.\n\n**II.** O FAMA critica o FMA, pois acredita que esses encontros são uma forma de facilitar a mercantilização da água, transformando-a em uma mercadoria cada vez mais valiosa, devido ao avanço de sua escassez.\n\n**III.** As indústrias e o consumo doméstico são os grandes responsáveis pela maioria da água doce consumida no planeta. Os encontros destacados no texto buscam soluções sustentáveis para esse problema.\n\n**IV.** Um dos temas mais polêmicos relacionados à questão da água é a chamada “água virtual”, isto é, a quantidade de água necessária para a finalização de um produto e que, normalmente, não é levada em conta de maneira justa, no preço final de uma mercadoria. Os grandes exportadores de carne e madeira, por exemplo, exigem uma revisão de preços desses itens, pois defendem a tese de que junto à carne ou madeira exportada, milhões de litros de água, de forma indireta, também são exportados.\n\n**Assinale a alternativa CORRETA:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "II e IV estão corretas.",
+   "B": "I e III estão corretas.",
+   "C": "I e IV estão corretas.",
+   "D": "Todas estão corretas."
+  }
+ },
+ "P7003-Q052": {
+  "motivo": "conferido no PDF; notícia transcrita; mapa mantido (imagem 1); alternativas separadas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Brasil tem maior número de assassinatos no campo desde 2003; Pará lidera o ranking de mortes**\n\nA violência no campo no Brasil é a maior desde 2003, segundo o relatório da Comissão Pastoral da Terra (CPT), divulgado nesta segunda-feira (16). Em 2017, foram 70 assassinatos, um aumento de 15% em relação ao número de 2016. O Pará liderou o ranking de violência, com 21 assassinatos no ano passado.\n\nDos 70 assassinatos em 2017, 28 ocorreram em massacres, o que corresponde a 40% do total. Desde 1985 a 2017, foram registrados 46 massacres no país com 220 vítimas. No período, o Pará registrou 26 massacres, que vitimaram 125 pessoas.\n\nFonte notícia: <https://g1.globo.com/pa/para/noticia/para-lidera-o-ranking-de-mortes-no-campo-com-125-assassinatos.ghtml>\n\n{{img:1}}\n\n**Ao compararmos a notícia ao lado, datada de março de 2018, com o mapa, que apresenta o período de 1985-1996, podemos CONCLUIR que:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "A violência no campo está disseminada em todo o território brasileiro de maneira bastante uniforme, desde o final do século passado. Os massacres ocorridos corroboram com a ideia da precariedade ou ausência do poder público nas áreas citadas.",
+   "B": "O texto evidencia os massacres, que são ações planejadas entre marginais, ligados ao narcotráfico, devido à rota da cocaína que passa, principalmente, pelo estado do Pará.",
+   "C": "Existe uma evidente contradição entre o texto e o mapa, apesar de tratarem do mesmo tema – a violência no campo. O texto destaca o Pará como estado mais violento, mas o mapa mostra uma distribuição mais igualitária dos assassinatos no campo.",
+   "D": "O mapa e o texto se complementam e mostram que a situação de violência continua existindo no campo e concentrada, principalmente, no norte do país, destacando o estado do Pará, desde 1985 até 2017."
+  }
+ },
+ "P7003-Q053": {
+  "motivo": "conferido no PDF: texto, mapa e fonte corretos; só faltavam espaços na alternativa D",
+  "alternativas": {
+   "D": "O número 7 no mapa, identifica a Síria, país que perdeu mais de 5,6 milhões de pessoas que buscaram abrigo em outros países, na condição de refugiados. O Egito é o país que mais recebeu refugiados sírios, sobretudo, pela proximidade física e a vertente religiosa similar entre os países."
+  }
+ },
+ "P7003-Q054": {
+  "motivo": "conferido no PDF; removido {{fonte:2}} (era a fonte do texto de Inglês), alternativa D limpa, apos_alternativas apagado (texto-base da questão 55) e imagem 1 (foto do texto de Inglês) removida",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "As ciclofaixas e ciclovias implantadas em São Paulo foram e são objetos de discussão entre urbanistas, geógrafos, poder público e público em geral, devido a exemplos de sucesso e fracasso ocorridos. Mesmo com o tema ainda em forte debate, a notícia sinaliza para um avanço na utilização das bicicletas como meio de transporte urbano eficiente.",
+   "B": "O projeto evidenciado na notícia será um fracasso evidente, sobretudo, pela grande possibilidade de furto das bicicletas e da necessidade do uso de um aplicativo via celular, pois a maioria do público alvo ainda não está habituada ao uso de smartphones.",
+   "C": "O gigantismo da cidade de São Paulo inviabiliza a utilização da bicicleta como modal eficiente no transporte da população. Tentativas como a descrita na notícia já foram testadas em outras cidades com mais de 4 milhões de habitantes e sempre foram fracassadas.",
+   "D": "A bicicleta é uma alternativa somente para países subdesenvolvidos, como Cuba, China e Vietnam. Nos países mais desenvolvidos, opções de transporte público coletivo e motorizado inviabilizam o uso da bicicleta como meio de deslocamento para o trabalho. Nos países desenvolvidos o uso da bicicleta tem um caráter, sobretudo, para lazer e esporte."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7003-Q056": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\nNo primeiro parágrafo, o verbo **must** é repetidamente utilizado e indica"
+   ]
+  ],
+  "alternativas": {
+   "A": "a possibilidade de educação formal para todas as crianças americanas com necessidades especiais.",
+   "B": "uma sugestão para a criação de escolas mais exigentes e de melhor qualidade para crianças com deficiências.",
+   "C": "a necessidade de leis que garantam uma educação ‘ambiciosa’ para todas as crianças americanas.",
+   "D": "a exigência imposta a escolas americanas para que elevem o nível e condições de aprendizagem de crianças com necessidades especiais."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q057": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; ",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\nNo primeiro parágrafo, a palavra **instead** pode ser CORRETAMENTE traduzida por"
+   ]
+  ],
+  "alternativas": {
+   "A": "portanto.",
+   "B": "além disso.",
+   "C": "ao invés disso.",
+   "D": "contudo."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q058": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; ",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\n**We understand from paragraph 2 that, concerning the ‘merely more than de minimis’ education programs for the disabled, John G Roberts believes such programs**"
+   ]
+  ],
+  "alternativas": {
+   "A": "have been improving very little year after year, unfortunately.",
+   "B": "offer too little comparing to the education these children deserve.",
+   "C": "have proved a good alternative for children with special needs.",
+   "D": "should be extended until children are old enough to leave school."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q060": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; ",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\n**De acordo com os parágrafos 4 a 6, algumas das ações tomadas pelos pais de Endrew, em razão de sua insatisfação com a escola pública em que o filho estudava, foram:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "verificar porque Endrew não mostrava o progresso esperado, reclamar informalmente junto à escola, solicitar o fechamento da instituição.",
+   "B": "discordar do plano de estudo individualizado oferecido a Endrew, matricular o menino em uma escola particular, acompanhar cotidianamente o progresso do filho na nova escola.",
+   "C": "tirar Endrew da escola, matricular o menino em uma outra escola governamental, solicitar o reembolso pelos gastos resultantes da mudança de instituições.",
+   "D": "tirar Endrew da escola, matricular o menino em uma escola particular, solicitar do estado o reembolso pelos gastos com a nova escola."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q061": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; ",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\nIn the fragment from paragraph 6 “the judge also **sided with** the school district”, the expression in bold means the same as"
+   ]
+  ],
+  "alternativas": {
+   "A": "opposed.",
+   "B": "supported.",
+   "C": "reprimanded.",
+   "D": "confronted."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q062": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; ",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\nNo excerto do sexto parágrafo “whether it requires ‘merely more than de minimis’, or something greater”, a palavra **it** se refere a"
+   ]
+  ],
+  "alternativas": {
+   "A": "Federal law.",
+   "B": "family.",
+   "C": "education.",
+   "D": "Supreme Court."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q063": {
+  "motivo": "texto-base (Lauren Camera) incluído no enunciado, conferido no PDF; imagem 1 era recorte de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Responda as questões 55 e 63** de acordo com o texto de Lauren Camera.\n\n**Supreme Court Expands Rights for Students with Disabilities**  \n*By Lauren Camera, Education Reporter - March 22, 2017. Adaptado.*\n\n{{imgx:1}}\n\nIn a unanimous decision with major implications for students with disabilities, the U.S. Supreme Court ruled Wednesday that schools must provide higher educational standards for children with special needs. Schools must do more than provide a ‘merely more than de minimis’ education for students with disabilities and instead must provide them with an opportunity to make \"appropriately ambitious\" progress in line with the federal education law.\n\n“When all is said and done,” wrote Chief Justice John G. Roberts, “a student offered an education program providing a ‘merely more than de minimis’ progress from year to year can hardly be said to have been offered an education at all.” He continued, citing a 1982 Supreme Court ruling on special education: “For children with disabilities, receiving an instruction that aims so low would be equivalent to ‘sitting idly... awaiting the time when they were old enough to drop out.’”\n\nThere are roughly 6.4 million students with disabilities between ages 3 to 21, representing roughly 13 percent of all students, according to Institute for Education Statistics. Each year 300,000 of those students leave school and just 65 percent of students with disabilities complete high school.\n\nThe case which culminated in the Supreme Court decision originated with an autistic boy in Colorado named Endrew. His parents pulled him out of school in 5th grade because they disagreed with his individualized education plan. Under federal law, the Individuals with Disabilities Education Act (IDEA), schools must work with families to develop individualized learning plans for students with disabilities.\n\nWhile Endrew had been making progress in the public schools, his parents felt his plan for that year simply replicated goals from years past. As a result, they enrolled him in a private school where, they argued, Endrew made academic and social progress.\n\nSeeking tuition reimbursement*, they filed a complaint with the state’s department of education in which they argued that Endrew had been denied a \"free appropriate public education\". The school district won the suit, and when his parents filed a lawsuit in federal district court, the judge also sided with the school district. In the Supreme Court case, Endrew and his family asked for clarification about the type of education benefits the federal law requires of schools, specifically, whether it requires ‘merely more than de minimis’, or something greater.\n\n“The IDEA demands more,” Roberts wrote in the opinion. “It requires an educational program reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances.”\n\n*reimbursement – a sum paid to cover money that has been spent or lost.\n\nIn: <https://www.usnews.com/news/education-news/articles/2017-03-22/supreme-court-expands-rights-for-students-with-disabilities> 30.03.2018\n\n**In relation to the issue raised about “the type of education benefits the federal law requires of schools” (paragraph 6) , Chief Justice John G. Roberts wrote that the IDEA requires that educational programs should**"
+   ]
+  ],
+  "alternativas": {
+   "A": "provide special benefits for students with special needs.",
+   "B": "take into consideration each child´s circumstances.",
+   "C": "be able to show at least a spark of progress of each student.",
+   "D": "carefully calculate each child´s individual opportunity of success."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q054_img1.png"
+  ]
+ },
+ "P7003-Q066": {
+  "motivo": "conferido no PDF; texto-base completo no enunciado; alternativa D limpa; apos_alternativas apagado (poema das questões 67-68)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, extraído do primeiro capítulo de **Memórias póstumas de Brás Cubas**, para responder a questão 66.\n\nAlgum tempo hesitei se devia abrir estas memórias pelo princípio ou pelo fim, isto é, se poria em primeiro lugar o meu nascimento ou a minha morte. Suposto o uso vulgar seja começar pelo nascimento, duas considerações me levaram a adotar diferente método: a primeira é que eu não sou propriamente um autor defunto, mas um defunto autor, para quem a campa foi outro berço; a segunda é que o escrito ficaria assim mais galante e mais novo. Moisés, que também contou a sua morte, não a pôs no introito, mas no cabo; diferença radical entre este livro e o Pentateuco.\n\nDito isto, expirei às duas horas da tarde de uma sexta-feira do mês de agosto de 1869, na minha bela chácara de Catumbi. Tinha uns sessenta e quatro anos, rijos e prósperos, era solteiro, possuía cerca de trezentos contos e fui acompanhado ao cemitério por onze amigos. Onze amigos! (...)\n\n(ASSIS, Machado. **Memórias póstumas de Brás Cubas.** São Paulo: Ateliê, 2001, p. 69)\n\n**Memórias póstumas de Brás Cubas**, obra inaugural do Realismo no Brasil, apresenta vários procedimentos literários que configuram o estilo de Machado de Assis. Dentre esses procedimentos, a leitura dos primeiros parágrafos do romance já permite identificar"
+   ]
+  ],
+  "alternativas": {
+   "A": "alinearidade na composição do enredo, visto que a personagem inicia o relato pelo final da história, transgredindo a sequência cronológica de sua biografia.",
+   "B": "imparcialidade no tratamento da matéria narrada, pois Brás Cubas é fiel à realidade de sua época e confere objetividade ao narrar os fatos.",
+   "C": "rigorosa reflexão sobre o ato de escrever, pois Brás Cubas revela ao leitor o desejo de conferir precisão e cientificidade ao seu texto.",
+   "D": "modéstia quanto às habilidades literárias do narrador, uma vez que Brás Cubas considera sua obra fruto de um “defunto autor”, e não de um autor verdadeiro."
+  },
+  "apos_alternativas": ""
+ },
+ "P7003-Q070": {
+  "motivo": "conferido no PDF; removidos {{fonte:1}} (citação de Vidas secas, que é da questão 71/72) e o texto da questão 71 em apos_alternativas; espaço duplo corrigido na alternativa A",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A respeito do romance **A cidade e as serras**, de Eça de Queirós, é CORRETO afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "a menção a problemas como a poluição do ar e das águas ilustra o olhar crítico do autor a respeito da vida nos grandes centros urbanos.",
+   "B": "o desrespeito às normas gramaticais aproxima a obra da prosa experimental, característica das vanguardas do início do século XX.",
+   "C": "o exagero na apresentação de vícios e defeitos das personagens é um dos traços estilísticos que situam a obra na prosa naturalista do século XIX.",
+   "D": "o relato objetivo e preciso do narrador é característico da prosa realista portuguesa, da qual o autor é um de seus principais representantes."
+  },
+  "apos_alternativas": ""
+ },
+ "P7003-Q072": {
+  "motivo": "texto-base (Vidas secas) incluído; alternativa D limpa; apos_alternativas apagado (texto 1 da Língua Portuguesa, que é de outra questão); imagem 1 (foto do texto 1) removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, de **Vidas secas**, para responder as **questões 71 e 72**:\n\nO mulungu do bebedouro cobria-se de arribações. Mau sinal, provavelmente o sertão ia pegar fogo. Vinham em bandos, arranchavam-se nas árvores da beira do rio, descansavam, bebiam e, como em redor não havia comida, seguiam viagem para o sul. O casal agoniado sonhava desgraças. O sol chupava os poços, e aquelas excomungadas levavam o resto da água, queriam matar o gado.\n\nSinha Vitória falou assim, mas Fabiano resmungou, franziu a testa, achando a frase extravagante. Aves matarem bois e cabras, que lembrança! (...).\n\n(RAMOS, Graciliano. **Vidas secas**. 99. ed. Rio de Janeiro: Record, p. 109)\n\nNo fragmento em questão, extraído do capítulo “O mundo coberto de penas”, de **Vidas secas**, é possível identificar"
+   ]
+  ],
+  "alternativas": {
+   "A": "o caráter digressivo do narrador-personagem, responsável por comentários como “Mau sinal, provavelmente o sertão ia pegar fogo”.",
+   "B": "a natureza experimental do estilo de Graciliano Ramos, evidenciada pelo emprego de neologismos como “mulungu”, “arribações” e “excomungadas”.",
+   "C": "o emprego do discurso indireto livre, traço formal característico do romance, como comprova o excerto “Aves matarem bois e cabras, que lembrança!”.",
+   "D": "a idealização das personagens, influência da estética romântica na prosa de Graciliano Ramos, como comprova o trecho “O casal agoniado sonhava desgraças”."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7003-Q074": {
+  "motivo": "texto 1 completo (com foto) incluído no enunciado, conferido no PDF; alternativas completas; imagem 1 (recorte de página) removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir servirão de base para a realização das nove **questões objetivas** de Língua Portuguesa e da **Redação**.\n\n**Texto 1**\n\n**Desafio da nossa época é lidar com a abundância**  \n*Leandro Narloch, Folha de S.Paulo - 25.abr.2018 às 9h06*\n\nA abundância, quem diria, se tornou um problema. A humanidade passou milênios tentando sobreviver à fome, ao desabrigo e à escassez: hoje precisa aprender a lidar com excesso.\n\nTemos alimentos demais, bugigangas demais, roupas, carros, embalagens, papéis, remédios, drogas, livros, filmes, eletrônicos e diversões demais. Ainda estamos aprendendo a viver no meio de tantas coisas.\n\n{{imgx:1}}\n\nArtista faz intervenção na avenida Paulista sobre consumismo  \nMarcus Leoni - 10.jan.2016/Folhapress\n\nÉ uma delícia de problema, é claro. Até o século 18, a teoria malthusiana fazia sentido. O crescimento da população levava à escassez de comida e assim à diminuição da poluição. Crises de fome ceifavam multidões todos os séculos.\n\nA Revolução Industrial nos fez escapar dessa armadilha. Produzindo mais com menos esforço, operamos um milagre: a população explodiu e a riqueza também. A fome, até então uma condição natural da humanidade, se tornou uma anomalia.\n\nLuxos que antes eram reservados a reis ou milionários (chás ou janelas com vidros e cortinas, por exemplo) entraram na casa de trabalhadores comuns.\n\nÉ claro que boa parte do mundo ainda enfrenta a fome e a escassez. Mas não é por falta de conhecimento que isso acontece. Pelo contrário, o caminho da prosperidade já está mais ou menos mapeado e pavimentado.\n\nA abundância é um tipo de problema chique, que todo mundo gostaria de ter. Como o da grã-fina que está cansada de passar as férias em Paris. Mas ainda assim é um problema.\n\nMuitas más notícias que os jornais publicam hoje são produtos da abundância: o trânsito, a obesidade, a poluição, o lixo, o tempo que crianças gastam em frente a telas. Não só crianças, mas os adultos — que em média tocam 2600 vezes no celular por dia.\n\nAs pessoas parecem meio perdidas entre tanto conforto e atrações que desviam a atenção. Se perdem em realizações imediatas de consumo, sem foco e força de vontade para perseguir grandes desejos ou objetivos mais ousados.\n\nSe o problema já é grave hoje, imagine no futuro. O autocontrole será cada vez mais necessário. Nossos filhos e netos terão que aprender desde cedo a se controlar diante do excesso de comida, de drogas, de opções de vida e de diversão.\n\nO mundo capitalista já resolveu o problema da escassez: precisa agora de uma educação para a abundância.\n\nLeandro Narloch - Jornalista, mestre em filosofia e autor do Guia Politicamente Incorreto da História do Brasil, entre outros. Disponível em: <https://www1.folha.uol.com.br/colunas/leandro-narloch/2018/04/desafio-da-nossa-epoca-e-lidar-com-a-abundancia.shtml>. Acesso em: 25 abr. 2018.\n\n**No terceiro parágrafo do texto 1, o autor alega que a teoria malthusiana fazia sentido até o século XVIII com base na ideia de**"
+   ]
+  ],
+  "alternativas": {
+   "A": "o crescimento demográfico gerar a falta de alimentos e a fome.",
+   "B": "a escassa cadeia produtiva alimentícia promover aumento populacional.",
+   "C": "a população mundial aumentar e, consequentemente, aumentar a quantidade de alimentos.",
+   "D": "o aumento populacional ser o responsável pelo aumento da poluição."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q072_img1.png"
+  ]
+ },
+ "P7003-Q075": {
+  "motivo": "texto 1 completo (com foto) incluído no enunciado, conferido no PDF; alternativas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir servirão de base para a realização das nove **questões objetivas** de Língua Portuguesa e da **Redação**.\n\n**Texto 1**\n\n**Desafio da nossa época é lidar com a abundância**  \n*Leandro Narloch, Folha de S.Paulo - 25.abr.2018 às 9h06*\n\nA abundância, quem diria, se tornou um problema. A humanidade passou milênios tentando sobreviver à fome, ao desabrigo e à escassez: hoje precisa aprender a lidar com excesso.\n\nTemos alimentos demais, bugigangas demais, roupas, carros, embalagens, papéis, remédios, drogas, livros, filmes, eletrônicos e diversões demais. Ainda estamos aprendendo a viver no meio de tantas coisas.\n\n{{imgx:1}}\n\nArtista faz intervenção na avenida Paulista sobre consumismo  \nMarcus Leoni - 10.jan.2016/Folhapress\n\nÉ uma delícia de problema, é claro. Até o século 18, a teoria malthusiana fazia sentido. O crescimento da população levava à escassez de comida e assim à diminuição da poluição. Crises de fome ceifavam multidões todos os séculos.\n\nA Revolução Industrial nos fez escapar dessa armadilha. Produzindo mais com menos esforço, operamos um milagre: a população explodiu e a riqueza também. A fome, até então uma condição natural da humanidade, se tornou uma anomalia.\n\nLuxos que antes eram reservados a reis ou milionários (chás ou janelas com vidros e cortinas, por exemplo) entraram na casa de trabalhadores comuns.\n\nÉ claro que boa parte do mundo ainda enfrenta a fome e a escassez. Mas não é por falta de conhecimento que isso acontece. Pelo contrário, o caminho da prosperidade já está mais ou menos mapeado e pavimentado.\n\nA abundância é um tipo de problema chique, que todo mundo gostaria de ter. Como o da grã-fina que está cansada de passar as férias em Paris. Mas ainda assim é um problema.\n\nMuitas más notícias que os jornais publicam hoje são produtos da abundância: o trânsito, a obesidade, a poluição, o lixo, o tempo que crianças gastam em frente a telas. Não só crianças, mas os adultos — que em média tocam 2600 vezes no celular por dia.\n\nAs pessoas parecem meio perdidas entre tanto conforto e atrações que desviam a atenção. Se perdem em realizações imediatas de consumo, sem foco e força de vontade para perseguir grandes desejos ou objetivos mais ousados.\n\nSe o problema já é grave hoje, imagine no futuro. O autocontrole será cada vez mais necessário. Nossos filhos e netos terão que aprender desde cedo a se controlar diante do excesso de comida, de drogas, de opções de vida e de diversão.\n\nO mundo capitalista já resolveu o problema da escassez: precisa agora de uma educação para a abundância.\n\nLeandro Narloch - Jornalista, mestre em filosofia e autor do Guia Politicamente Incorreto da História do Brasil, entre outros. Disponível em: <https://www1.folha.uol.com.br/colunas/leandro-narloch/2018/04/desafio-da-nossa-epoca-e-lidar-com-a-abundancia.shtml>. Acesso em: 25 abr. 2018.\n\n**Em “imagine no futuro”, a quem o autor do texto 1 se dirige no penúltimo parágrafo?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Ao cidadão adepto da teoria malthusiana.",
+   "B": "Ao leitor da coluna.",
+   "C": "À grã-fina cansada de ir a Paris.",
+   "D": "À população em descontrolado crescimento."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q072_img1.png"
+  ]
+ },
+ "P7003-Q077": {
+  "motivo": "questão não extraída; transcrita do PDF (pág. 29) com o texto 3 no enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Texto 3**\n\n**Consumo e desperdício: as duas faces das desigualdades**  \n*Ana Tereza Caceres Cortez - Professora adjunta do Departamento de Geografia*  \n*Instituto de Geociências e Ciências Exatas - IGCE/Unesp, Rio Claro*\n\nUm dos símbolos do sucesso das economias capitalistas modernas é a abundância dos bens de consumo, continuamente produzidos pelo sistema industrial. Essa fartura passou a receber uma conotação negativa, sendo objeto de críticas que consideram o *consumismo* um dos principais problemas das sociedades industriais modernas.\n\nConsumismo é o ato de consumir produtos ou serviços, muitas vezes, sem consciência. Há várias discussões a respeito do tema, entre elas o tipo de papel que a propaganda e a publicidade exercem nas pessoas, induzindo-as ao consumo, **mesmo que** não necessitem de um produto comprado. **Muitas vezes**, as pessoas compram produtos que não têm utilidade para elas, ou até mesmo coisas desnecessárias apenas por vontade de comprar, evidenciando até uma doença.\n\nSegundo o *Dicionário Houaiss*, consumismo é “ato, efeito, fato ou prática de consumir (‘comprar em demasia’)” e “consumo ilimitado de bens duráveis, especialmente artigos supérfluos”.\n\nO simples “consumo” é entendido como as aquisições racionais, controladas e seletivas baseadas em fatores sociais e ambientais e no respeito pelas gerações futuras. Já o consumismo pode ser definido como uma compulsão para consumir. Mas como fazer para não aderir ao perfil consumista? A fórmula clássica e aparentemente simples é distinguir o essencial do necessário e o necessário do supérfluo. **No entanto**, é muito difícil estabelecer o limite entre consumo e consumismo, **pois** a definição de necessidades básicas e supérfluas está intimamente ligada às características culturais da sociedade e do grupo a que pertencemos. O que é básico para uns pode ser supérfluo para outros e vice-versa.\n\nTrecho de CORTEZ, Ana Tereza Caceres. Consumo e desperdício: as duas faces das desigualdades. In: CORTEZ, A.T.C.; ORTIGOZA, S.A.G. (Org.). *Da produção ao consumo*: impactos socioambientais no espaço urbano. São Paulo: UNESP; São Paulo: Cultura Acadêmica, 2009. Disponível em: <http://books.scielo.org/id/n9brm/pdf/ortigoza-9788579830075-03.pdf>. Acesso em: 20 abr. 2018. [Adaptado]\n\nNo terceiro parágrafo do texto 3, são empregadas as seguintes notações especiais: itálico, aspas e parênteses. **Indique, respectivamente, as finalidades de tais usos.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Explicitar autoria, introduzir fala e indicar ironia.",
+   "B": "Assinalar título, fazer citação e apresentar explicação.",
+   "C": "Demarcar citação, apontar autoria e revelar exemplificação.",
+   "D": "Evidenciar título, externar explicação e sinalizar citação."
+  }
+ },
+ "P7003-Q079": {
+  "motivo": "texto 3 incluído no enunciado; alternativas completas; imagem 1 (recorte de página) removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 3**\n\n**Consumo e desperdício: as duas faces das desigualdades**  \n*Ana Tereza Caceres Cortez - Professora adjunta do Departamento de Geografia*  \n*Instituto de Geociências e Ciências Exatas - IGCE/Unesp, Rio Claro*\n\nUm dos símbolos do sucesso das economias capitalistas modernas é a abundância dos bens de consumo, continuamente produzidos pelo sistema industrial. Essa fartura passou a receber uma conotação negativa, sendo objeto de críticas que consideram o *consumismo* um dos principais problemas das sociedades industriais modernas.\n\nConsumismo é o ato de consumir produtos ou serviços, muitas vezes, sem consciência. Há várias discussões a respeito do tema, entre elas o tipo de papel que a propaganda e a publicidade exercem nas pessoas, induzindo-as ao consumo, **mesmo que** não necessitem de um produto comprado. **Muitas vezes**, as pessoas compram produtos que não têm utilidade para elas, ou até mesmo coisas desnecessárias apenas por vontade de comprar, evidenciando até uma doença.\n\nSegundo o *Dicionário Houaiss*, consumismo é “ato, efeito, fato ou prática de consumir (‘comprar em demasia’)” e “consumo ilimitado de bens duráveis, especialmente artigos supérfluos”.\n\nO simples “consumo” é entendido como as aquisições racionais, controladas e seletivas baseadas em fatores sociais e ambientais e no respeito pelas gerações futuras. Já o consumismo pode ser definido como uma compulsão para consumir. Mas como fazer para não aderir ao perfil consumista? A fórmula clássica e aparentemente simples é distinguir o essencial do necessário e o necessário do supérfluo. **No entanto**, é muito difícil estabelecer o limite entre consumo e consumismo, **pois** a definição de necessidades básicas e supérfluas está intimamente ligada às características culturais da sociedade e do grupo a que pertencemos. O que é básico para uns pode ser supérfluo para outros e vice-versa.\n\nTrecho de CORTEZ, Ana Tereza Caceres. Consumo e desperdício: as duas faces das desigualdades. In: CORTEZ, A.T.C.; ORTIGOZA, S.A.G. (Org.). *Da produção ao consumo*: impactos socioambientais no espaço urbano. São Paulo: UNESP; São Paulo: Cultura Acadêmica, 2009. Disponível em: <http://books.scielo.org/id/n9brm/pdf/ortigoza-9788579830075-03.pdf>. Acesso em: 20 abr. 2018. [Adaptado]\n\n**A pergunta retórica “Mas como fazer para não aderir ao perfil consumista?”, presente no último parágrafo do texto 3, tem função de**"
+   ]
+  ],
+  "alternativas": {
+   "A": "desencadear reflexão sobre algo que não se questiona, além de estimular uma resposta imediata do interlocutor, ou seja, fazer que o interlocutor responda à autora.",
+   "B": "demandar uma resposta retórica dos leitores, isto é, que eles se dirijam à autora com um discurso ornamentado com figuras de linguagem.",
+   "C": "criar interesse no leitor e levá-lo a refletir sobre algo que é inquestionável, ainda que não demande obtenção de resposta do leitor.",
+   "D": "introduzir um apelo à leitura e impor uma resposta imediata do interlocutor, que deverá atender ao que necessitam muitos brasileiros."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7003-Q081": {
+  "motivo": "textos 1, 2 e 3 incluídos no enunciado; imagem 1 (recorte de página) removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir servirão de base para a realização das nove **questões objetivas** de Língua Portuguesa e da **Redação**.\n\n**Texto 1**\n\n**Desafio da nossa época é lidar com a abundância**  \n*Leandro Narloch, Folha de S.Paulo - 25.abr.2018 às 9h06*\n\nA abundância, quem diria, se tornou um problema. A humanidade passou milênios tentando sobreviver à fome, ao desabrigo e à escassez: hoje precisa aprender a lidar com excesso.\n\nTemos alimentos demais, bugigangas demais, roupas, carros, embalagens, papéis, remédios, drogas, livros, filmes, eletrônicos e diversões demais. Ainda estamos aprendendo a viver no meio de tantas coisas.\n\n{{imgx:1}}\n\nArtista faz intervenção na avenida Paulista sobre consumismo  \nMarcus Leoni - 10.jan.2016/Folhapress\n\nÉ uma delícia de problema, é claro. Até o século 18, a teoria malthusiana fazia sentido. O crescimento da população levava à escassez de comida e assim à diminuição da poluição. Crises de fome ceifavam multidões todos os séculos.\n\nA Revolução Industrial nos fez escapar dessa armadilha. Produzindo mais com menos esforço, operamos um milagre: a população explodiu e a riqueza também. A fome, até então uma condição natural da humanidade, se tornou uma anomalia.\n\nLuxos que antes eram reservados a reis ou milionários (chás ou janelas com vidros e cortinas, por exemplo) entraram na casa de trabalhadores comuns.\n\nÉ claro que boa parte do mundo ainda enfrenta a fome e a escassez. Mas não é por falta de conhecimento que isso acontece. Pelo contrário, o caminho da prosperidade já está mais ou menos mapeado e pavimentado.\n\nA abundância é um tipo de problema chique, que todo mundo gostaria de ter. Como o da grã-fina que está cansada de passar as férias em Paris. Mas ainda assim é um problema.\n\nMuitas más notícias que os jornais publicam hoje são produtos da abundância: o trânsito, a obesidade, a poluição, o lixo, o tempo que crianças gastam em frente a telas. Não só crianças, mas os adultos — que em média tocam 2600 vezes no celular por dia.\n\nAs pessoas parecem meio perdidas entre tanto conforto e atrações que desviam a atenção. Se perdem em realizações imediatas de consumo, sem foco e força de vontade para perseguir grandes desejos ou objetivos mais ousados.\n\nSe o problema já é grave hoje, imagine no futuro. O autocontrole será cada vez mais necessário. Nossos filhos e netos terão que aprender desde cedo a se controlar diante do excesso de comida, de drogas, de opções de vida e de diversão.\n\nO mundo capitalista já resolveu o problema da escassez: precisa agora de uma educação para a abundância.\n\nLeandro Narloch - Jornalista, mestre em filosofia e autor do Guia Politicamente Incorreto da História do Brasil, entre outros. Disponível em: <https://www1.folha.uol.com.br/colunas/leandro-narloch/2018/04/desafio-da-nossa-epoca-e-lidar-com-a-abundancia.shtml>. Acesso em: 25 abr. 2018.\n\n**Texto 2**\n\n{{imgx:2}}\n\nTexto de Gilmar Machado, publicado em 8 jan. 2018. Disponível em: <https://www.humorpolitico.com.br/tag/meio-ambiente/>. Acesso em: 12 mar. 2018.\n\n**Texto 3**\n\n**Consumo e desperdício: as duas faces das desigualdades**  \n*Ana Tereza Caceres Cortez - Professora adjunta do Departamento de Geografia*  \n*Instituto de Geociências e Ciências Exatas - IGCE/Unesp, Rio Claro*\n\nUm dos símbolos do sucesso das economias capitalistas modernas é a abundância dos bens de consumo, continuamente produzidos pelo sistema industrial. Essa fartura passou a receber uma conotação negativa, sendo objeto de críticas que consideram o *consumismo* um dos principais problemas das sociedades industriais modernas.\n\nConsumismo é o ato de consumir produtos ou serviços, muitas vezes, sem consciência. Há várias discussões a respeito do tema, entre elas o tipo de papel que a propaganda e a publicidade exercem nas pessoas, induzindo-as ao consumo, **mesmo que** não necessitem de um produto comprado. **Muitas vezes**, as pessoas compram produtos que não têm utilidade para elas, ou até mesmo coisas desnecessárias apenas por vontade de comprar, evidenciando até uma doença.\n\nSegundo o *Dicionário Houaiss*, consumismo é “ato, efeito, fato ou prática de consumir (‘comprar em demasia’)” e “consumo ilimitado de bens duráveis, especialmente artigos supérfluos”.\n\nO simples “consumo” é entendido como as aquisições racionais, controladas e seletivas baseadas em fatores sociais e ambientais e no respeito pelas gerações futuras. Já o consumismo pode ser definido como uma compulsão para consumir. Mas como fazer para não aderir ao perfil consumista? A fórmula clássica e aparentemente simples é distinguir o essencial do necessário e o necessário do supérfluo. **No entanto**, é muito difícil estabelecer o limite entre consumo e consumismo, **pois** a definição de necessidades básicas e supérfluas está intimamente ligada às características culturais da sociedade e do grupo a que pertencemos. O que é básico para uns pode ser supérfluo para outros e vice-versa.\n\nTrecho de CORTEZ, Ana Tereza Caceres. Consumo e desperdício: as duas faces das desigualdades. In: CORTEZ, A.T.C.; ORTIGOZA, S.A.G. (Org.). *Da produção ao consumo*: impactos socioambientais no espaço urbano. São Paulo: UNESP; São Paulo: Cultura Acadêmica, 2009. Disponível em: <http://books.scielo.org/id/n9brm/pdf/ortigoza-9788579830075-03.pdf>. Acesso em: 20 abr. 2018. [Adaptado]\n\n**A perspectiva temática comum nos três textos diz respeito**"
+   ]
+  ],
+  "alternativas": {
+   "A": "ao consumismo ser um mal que vem para o bem.",
+   "B": "à presença da teoria malthusiana, que perdura até os dias atuais.",
+   "C": "à abundância do consumo e sua conotação positiva.",
+   "D": "às consequências decorrentes de hábitos consumistas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2018/P7003/img/Q072_img1.png",
+   "_banco/questoes/PUC-SP/2018/P7003/img/T6_img1.png"
+  ]
+ }
+}
