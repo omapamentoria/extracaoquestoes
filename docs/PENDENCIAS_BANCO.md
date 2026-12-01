@@ -50,6 +50,8 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - Plataforma: o Lovable ainda não usa os campos `prova_completa*` ("fazer a prova inteira").
 - Catálogo do Drive novo: 1.030 provas vermelhas (sem gabarito, escaneadas, gabarito em formato que o script não lê) e
   169 discursivas, para depois das verdes e amarelas (`_banco/catalogo_drive2/resumo/`).
+<<<<<<< Updated upstream
+=======
 
 ## PUC-Campinas Medicina (30/11–01/12/2026, sessão fábrica-puc-campinas): PRONTA, PR #53 espera o Matheus aprovar
 - **18 provas objetivas de Medicina completas, 770 questões novas** (ids 510000–510769, parte 54, ramo `claude/fabrica-puc-campinas`): Prova Específica 2008–2013 (8 provas, 50 questões; 2010 e 2011 têm 1º e 2º semestre), Prova Geral de Medicina 2021–2024 (4 × 40) e Prova Geral (dia 1, 50) + Específica (dia 2, 20) de 2025, 2026 e 2027. 0 pendentes, 0 gabaritos corrigidos, 0 anuladas. Classificação das 770 conferida à mão (431 trocadas). Sem comentário (lote do Gemini).
@@ -97,3 +99,7 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UNICID (01/12):** nenhuma pendência nas provas objetivas 2017–2019 (Prova II, 180 questões). Prova I (discursiva) fora por decisão do Matheus. Classificação: sugestão do vizinho + 18 trocas à mão; subassuntos de Português/Inglês não conferidos um a um.
 
 - **UNILUS (01/12):** 3 provas objetivas (2025–2027) completas, 120 questões, sem pendências. Fora: 2022 (escaneada) e 2021 (só gabarito, sem prova); ver `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
+## UNIFACEF Medicina (fábrica v2, parte 72, ids 850000–850399) — PR #71 no Banco-de-questoes (sem merge)
+- 5 provas objetivas de Conhecimentos Gerais (2022, 2023, 2025, 2026, 2027; 80 questões), 400/400 publicadas e completas (`UNIFACEF 2025 regular - dia 1`), todas novas, gabarito = oficial (Versão da própria prova; 0 corrigidos, 0 anuladas). Sem pendências. Fora: redação. Não há prova de 2024 no Drive.
+- Ferramentas em `ferramentas_nuvem/fabrica/mutirao_unifacef/` (`roda_todos.sh`; o 2022 vem num PDF só com prova+gabarito: a página 29 virou `_banco/gabaritos_extra/unifacef_2022_gabarito.pdf`, P7389G, porque o leitor pegava tabelas de cores no meio da prova).
+>>>>>>> d8dd77c4 (UNIFACEF: ferramentas, correções, catálogo e docs (PR #71 no Banco))

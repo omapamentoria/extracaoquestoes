@@ -1,7 +1,7 @@
 [
  {
   "id": "P7389",
-  "status": "apoio (usado com a prova)",
+  "status": "a extrair",
   "grupo": "UniFACEF",
   "vestibular": "UniFACEF",
   "topo": "Privadas",
@@ -9,8 +9,8 @@
   "dia": "",
   "fase_etapa": "",
   "caderno": "",
-  "papel": "gabarito",
-  "gabarito_ids": "",
+  "papel": "prova",
+  "gabarito_ids": "P7389G",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
@@ -262,5 +262,33 @@
   "gabarito_confere": "sim",
   "cor_triagem": "verde",
   "triagem_motivos": []
+ },
+ {
+  "id": "P7389G",
+  "status": "apoio (usado com a prova)",
+  "grupo": "UniFACEF",
+  "vestibular": "UniFACEF",
+  "topo": "Privadas",
+  "ano": "2022",
+  "dia": "",
+  "fase_etapa": "",
+  "caderno": "",
+  "papel": "gabarito",
+  "gabarito_ids": "",
+  "resolucao_ids": "",
+  "padrao_ids": "",
+  "duplicata_de": "",
+  "paginas": 1,
+  "tamanho_mb": 0.83,
+  "origem": "DRIVE2",
+  "drive_id": "",
+  "conjunto": "página 29 do PDF P7389 (gabarito oficial, Versão 1)",
+  "arquivo": "UNIFACEF 2023-1-CENTRO UNIV. DE FRANCA - aplicada em 09-10-22 GABARITO.pdf",
+  "caminho": "_banco/gabaritos_extra/unifacef_2022_gabarito.pdf",
+  "md5": "d62a8d1b3a582aa3c1ff18756f4cf8ba",
+  "texto": "ok",
+  "paginas_sem_texto": 0,
+  "questoes_faixa": "1-80",
+  "questoes_estimadas": 80
  }
 ]
