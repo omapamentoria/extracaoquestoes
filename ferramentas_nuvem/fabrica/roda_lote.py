@@ -308,6 +308,13 @@ def classifica():
     V=TfidfVectorizer(strip_accents="unicode",ngram_range=(1,2),min_df=2,max_df=0.5,sublinear_tf=True,max_features=400000)
     X=V.fit_transform([txt(q["statement"],q["alternativas"]) for q in base]); X=normalize(X)
     areas=[q.get("area_codigo") for q in base]
+    mats=[q.get("materia_codigo") for q in base]
+    def ufjf_materia(pid,num):   # UFJF/PISM: a materia de cada questao vem dos titulos do gabarito oficial (4 materias de 5 questoes)
+        import subprocess as _sp
+        g=gab_id(pid); t=_sp.run(["pdftotext","-layout",R+"/"+CAT[g]["caminho"],"-"],capture_output=True,text=True).stdout
+        N={"língua portuguesa":"portugues","literaturas":"literatura","matemática":"matematica","química":"quimica","física":"fisica","biologia":"biologia","geografia":"geografia","história":"historia"}
+        seq=[N[m.lower()] for m in re.findall(r"(?i)língua portuguesa|literaturas|matemática|química|física|biologia|geografia|história",t)][:4]
+        return seq[(num-1)//5] if len(seq)==4 and 1<=num<=20 else None
     REL["classificacao"]=cl={}
     for pid in PIDS:
         if P[pid]["estado"]!="verde": continue
@@ -317,6 +324,9 @@ def classifica():
             ar=next((v for k,v in AREA.items() if k in (r.get("area_prova") or "").upper()),None)
             v=normalize(V.transform([txt(r["statement"],r["alternativas"])])); sims=(X@v.T).toarray().ravel()
             if ar: sims=sims*[a==ar for a in areas]
+            if CAT[r["origem_texto"].split("-")[0]].get("vestibular")=="UFJF":
+                _m=ufjf_materia(r["origem_texto"].split("-")[0],int(r["origem_texto"][-3:]))
+                if _m: sims=sims*[m==_m for m in mats]
             top=sims.argsort()[::-1][:10]; voto=collections.Counter()
             for i in top: voto[base[i]["subassunto_codigo"]]+=sims[i]
             sub,peso=voto.most_common(1)[0]; conf=round(peso/max(1e-9,sum(voto.values())),2)

@@ -21,3 +21,10 @@
   - 2026: espaços saem como `(cid:172)` (dá para trocar por espaço) e as questões 51–90 não são achadas.
   - Simulados FUVEST (2026, 1º e 2º de 2027): não rodados nesta sessão.
 - **Recomendação:** retomar esta sessão com um leitor próprio por coluna/número (pdfplumber) para 2022, 2024 e 2026 (texto no PDF); 2015/2018/2021 só com OCR ou transcrição pesada. Ferramentas: `ferramentas_nuvem/fabrica/gab_fuvest.py` (gabarito por versão), `correcoes/fuvest.json`.
+
+## UFJF (PISM) — PUBLICADA PARCIAL
+- **Entraram (13 provas, 260 questões, PR #74 no Banco, ids 910000–910259, parte 75):** PISM 1 (2022 dias 1 e 2; 2024 dias 1 e 2), PISM 2 (2022 dias 1 e 2; 2023 dia 2; 2024 dias 1 e 2), PISM 3 (2022 dia 1; 2023 dia 1; 2023 dia 2 economia e humanas; 2024 dia 2 economia). Uma questão anulada (2023 PISM 3 dia 2, Q16: alternativas C e D iguais; gabarito oficial "anulada").
+- **Ficaram fora:** (a) 2023 PISM 1 dia 1 e dia 2 (P8771, P8756; caderno amarelo/escaneado leve), 2023 PISM 2 dia 1 (P8773) e 2024 PISM 3 dia 1 (P8786–P8789): as bolinhas das alternativas não foram todas reconhecidas; (b) 2022 PISM 3 dia 2 (P8751–P8754): gabarito com "D/E" (duas letras) na Q2 e a prova ainda não foi extraída; (c) PISM 3 dia 2 das áreas exatas/saúde (2023, 2024) e humanas 2024: a Física das Q1–5 muda por área e o gabarito oficial é um só, então não dá para conferir; (d) P8796 (parcial, 5 questões); (e) Prova II, discursivas e redação (decisão do Matheus).
+- **Como foi feito:** `ferramentas_nuvem/fabrica/gab_ufjf.py` (gabarito em duas leituras), `mutirao_ufjf/prep_ufjf.py` (troca as bolinhas A–E por texto) e scripts `mutirao_ufjf/01..23`.
+- **PR:** https://github.com/omapamentoria/Banco-de-questoes/pull/74 (sem merge). **Sessão:** session_01LaGmkU66oyQEQxSZv8FVXR (não arquivar; pode ser retomada).
+- **Recomendação:** publicar as 13 provas agora; retomar depois (a) e (b), que repetem o mesmo trabalho.
