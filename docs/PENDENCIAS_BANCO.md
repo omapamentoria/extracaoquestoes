@@ -93,3 +93,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **Feito:** FAMINAS 2018 e 2019 (Medicina, tipo 01 branca): 110 questões (ids 750000–750109), PR no Banco (sem merge). Gabarito = tabela preliminar do Drive (definitivo após recursos não conferido). Sem comentários (lote do Gemini).
 - **Fora:** FAMINAS 2017 (sem gabarito oficial) e a redação de 2017. Ver `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
 
+
+- **UNICID (01/12):** nenhuma pendência nas provas objetivas 2017–2019 (Prova II, 180 questões). Prova I (discursiva) fora por decisão do Matheus. Classificação: sugestão do vizinho + 18 trocas à mão; subassuntos de Português/Inglês não conferidos um a um.

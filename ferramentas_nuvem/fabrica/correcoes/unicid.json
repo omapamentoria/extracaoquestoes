@@ -1,0 +1,472 @@
+{
+ "P7179-Q004": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a crônica de Clarice Lispector para responder às questões de **04** a **06**.\n\nEssa incapacidade de atingir, de entender, é que faz com que eu, por instinto de... de quê? procure um modo de falar que me leve mais depressa ao entendimento. Esse modo, esse “estilo” (!), já foi chamado de várias coisas, mas não do que realmente e apenas é: uma procura humilde. Nunca tive um só problema de expressão, meu problema é muito mais grave: é o de concepção. Quando falo em “humildade”, refiro-me à humildade no sentido cristão (como ideal a poder ser alcançado ou não); refiro-me à humildade que vem da plena consciência de se ser realmente incapaz. E refiro-me à humildade como técnica. Virgem Maria, até eu mesma me assustei com minha falta de pudor; mas é que não é. Humildade como técnica é o seguinte: só se aproximando com humildade da coisa é que ela não escapa totalmente. Descobri este tipo de humildade, o que não deixa de ser uma forma engraçada de orgulho. Orgulho não é pecado, pelo menos não grave: orgulho é coisa infantil em que se cai como se cai em gulodice. Só que orgulho tem a enorme desvantagem de ser um erro grave, com todo o atraso que erro dá à vida, faz perder muito tempo.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(*Para não esquecer*, 1999.)"
+  ],
+  "motivo": "texto-base da crônica (Q4–6) que o extrator deixou depois da alternativa E da Q3, levado para as Q4–6; a fonte \"(Para não esquecer, 1999.)\" é dela"
+ },
+ "P7179-Q005": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a crônica de Clarice Lispector para responder às questões de **04** a **06**.\n\nEssa incapacidade de atingir, de entender, é que faz com que eu, por instinto de... de quê? procure um modo de falar que me leve mais depressa ao entendimento. Esse modo, esse “estilo” (!), já foi chamado de várias coisas, mas não do que realmente e apenas é: uma procura humilde. Nunca tive um só problema de expressão, meu problema é muito mais grave: é o de concepção. Quando falo em “humildade”, refiro-me à humildade no sentido cristão (como ideal a poder ser alcançado ou não); refiro-me à humildade que vem da plena consciência de se ser realmente incapaz. E refiro-me à humildade como técnica. Virgem Maria, até eu mesma me assustei com minha falta de pudor; mas é que não é. Humildade como técnica é o seguinte: só se aproximando com humildade da coisa é que ela não escapa totalmente. Descobri este tipo de humildade, o que não deixa de ser uma forma engraçada de orgulho. Orgulho não é pecado, pelo menos não grave: orgulho é coisa infantil em que se cai como se cai em gulodice. Só que orgulho tem a enorme desvantagem de ser um erro grave, com todo o atraso que erro dá à vida, faz perder muito tempo.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(*Para não esquecer*, 1999.)"
+  ],
+  "motivo": "texto-base da crônica (Q4–6) que o extrator deixou depois da alternativa E da Q3, levado para as Q4–6; a fonte \"(Para não esquecer, 1999.)\" é dela"
+ },
+ "P7179-Q006": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a crônica de Clarice Lispector para responder às questões de **04** a **06**.\n\nEssa incapacidade de atingir, de entender, é que faz com que eu, por instinto de... de quê? procure um modo de falar que me leve mais depressa ao entendimento. Esse modo, esse “estilo” (!), já foi chamado de várias coisas, mas não do que realmente e apenas é: uma procura humilde. Nunca tive um só problema de expressão, meu problema é muito mais grave: é o de concepção. Quando falo em “humildade”, refiro-me à humildade no sentido cristão (como ideal a poder ser alcançado ou não); refiro-me à humildade que vem da plena consciência de se ser realmente incapaz. E refiro-me à humildade como técnica. Virgem Maria, até eu mesma me assustei com minha falta de pudor; mas é que não é. Humildade como técnica é o seguinte: só se aproximando com humildade da coisa é que ela não escapa totalmente. Descobri este tipo de humildade, o que não deixa de ser uma forma engraçada de orgulho. Orgulho não é pecado, pelo menos não grave: orgulho é coisa infantil em que se cai como se cai em gulodice. Só que orgulho tem a enorme desvantagem de ser um erro grave, com todo o atraso que erro dá à vida, faz perder muito tempo.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(*Para não esquecer*, 1999.)"
+  ],
+  "motivo": "texto-base da crônica (Q4–6) que o extrator deixou depois da alternativa E da Q3, levado para as Q4–6; a fonte \"(Para não esquecer, 1999.)\" é dela"
+ },
+ "P7179-Q003": {
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "motivo": "a fonte \"(Para não esquecer, 1999.)\" que veio colada na Q3 é da crônica das Q4–6 (a citação do Manifesto antropófago não tem fonte na página); crônica levada às Q4–6; hífen de quebra de linha (reprocesse)",
+  "alt_sub": {
+   "D": [
+    "repro\\-cesse",
+    "reprocesse"
+   ]
+  }
+ },
+ "P7179-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico mostra duas funções trigonométricas, que possuem a mesma imagem em 0 rad, 2π rad e 4π rad.\n\n{{img:1}}\n\nAs funções que geram esses gráficos são corretamente expressas por"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y=\\operatorname{sen}(x)\\) e \\(y=3-\\cos\\left(x-\\frac{\\pi}{2}\\right)\\)",
+   "B": "\\(y=\\cos(x)\\) e \\(y=2-\\cos\\left(x+\\frac{\\pi}{2}\\right)\\)",
+   "C": "\\(y=\\operatorname{sen}(x)\\) e \\(y=3-\\operatorname{sen}\\left(x-\\frac{\\pi}{2}\\right)\\)",
+   "D": "\\(y=\\cos(x)\\) e \\(y=2-\\operatorname{sen}\\left(x+\\frac{\\pi}{2}\\right)\\)",
+   "E": "\\(y=\\cos(x)\\) e \\(y=1-\\operatorname{sen}\\left(x+\\frac{\\pi}{2}\\right)\\)"
+  },
+  "motivo": "fórmulas das alternativas (cid: do PDF) transcritas lendo o recorte da página; gráfico mantido como imagem; gabarito D conferido pela conta (y=2−sen(x+π/2)=2−cos x)"
+ },
+ "P7179-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura apresenta uma pirâmide de base quadrada cujas faces são triângulos isósceles congruentes.\n\n{{img:1}}\n\nSendo a medida das arestas da base igual a \\(4\\sqrt{2}\\) cm e a das arestas laterais igual a 5 cm, o volume da pirâmide, em cm<sup>3</sup>, é igual a"
+   ]
+  ],
+  "motivo": "raiz quadrada \"4√2\" que o PDF desenhou sem texto, lida no recorte; gabarito E conferido pela conta (h=3, V=32)"
+ },
+ "P7179-Q025": {
+  "motivo": "conferido no recorte: \"Atrapaniebla\" é o título da figura e \"(www.super.abril.com.br. Adaptado.)\" sua fonte; nada a mudar"
+ },
+ "P7179-Q026": {
+  "motivo": "hífen de quebra de linha (desagregados)",
+  "alt_sub": {
+   "D": [
+    "desagre\\-gados",
+    "desagregados"
+   ]
+  }
+ },
+ "P7179-Q039": {
+  "motivo": "conferido no recorte: as duas tabelas (população e taxa de crescimento) ficam como imagem legível e a fonte (José Geraldo Vinci de Moraes…) é a legenda; nada a mudar"
+ },
+ "P7179-Q052": {
+  "motivo": "hífen de quebra de linha (milimetrado); \"(http://perarduaadastra.eu)\" é a fonte da figura, conferido",
+  "statement_sub": [
+   [
+    "milime\\-trado",
+    "milimetrado"
+   ]
+  ]
+ },
+ "P7179-Q057": {
+  "motivo": "hífen de quebra de linha (timpânica); \"(http://tecnomedicaupc.blogspot.com.br)\" é a fonte da figura, conferido",
+  "statement_sub": [
+   [
+    "tim\\-pânica",
+    "timpânica"
+   ]
+  ]
+ },
+ "P7183-Q001": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de José Miguel Wisnik para responder às questões de **01** a **03**.\n\nNum recente debate com estudantes de letras, o crítico de arte e ficcionista Rodrigo Naves pôs lado a lado, numa boutade<sup>1</sup> cheia de razão, Pelé e Machado de Assis. De fato, se a formação da literatura brasileira desemboca em Machado, a do futebol brasileiro desemboca em Pelé. Quem ousaria compará-los? Quem dirá quem é superior? Driblarei a questão indo diretamente ao ponto: como foram possíveis um e outro? Ambos nos dão a impressão de render as condições que os geraram, como se pairassem acima delas. Render, aqui, significa submetê-las (a pobreza, o atraso, a situação periférica do país) levando-as a suas consequências máximas, e superando-as sem negá-las.\n\nA discrepância aparentemente aberrante entre o escritor e o jogador de futebol contém nela mesma o xis do problema: ambos são necessários para que se formule a trama de um país mal letrado e exorbitante, cuja destinação passa pelas reversões entre “alta” e “baixa” cultura, pelo confronto e pelo contraponto de raças, pela palavra e pelo corpo, e cuja “formação” não poderia se dar apenas na literatura: o ser brasileiro pede minimamente – para se expor em sua extensão e intensidade – a literatura, o futebol e a música popular. (Aliás, uma certa intangibilidade enigmática, comum aos dois, pode ser reconhecida também em João Gilberto.)\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(*Veneno remédio*, 2013. Adaptado.) <sup>1</sup> boutade: dito espirituoso, gracejo."
+  ],
+  "motivo": "texto-base de José Miguel Wisnik (Q1–3), que o extrator não ligou a nenhuma questão, posto no começo das Q1–3 (texto, nota 1 e fonte conferidos na página 3); hífen de quebra de linha (apagaram)",
+  "alt_sub": {
+   "B": [
+    "apa\\-garam",
+    "apagaram"
+   ]
+  }
+ },
+ "P7183-Q002": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de José Miguel Wisnik para responder às questões de **01** a **03**.\n\nNum recente debate com estudantes de letras, o crítico de arte e ficcionista Rodrigo Naves pôs lado a lado, numa boutade<sup>1</sup> cheia de razão, Pelé e Machado de Assis. De fato, se a formação da literatura brasileira desemboca em Machado, a do futebol brasileiro desemboca em Pelé. Quem ousaria compará-los? Quem dirá quem é superior? Driblarei a questão indo diretamente ao ponto: como foram possíveis um e outro? Ambos nos dão a impressão de render as condições que os geraram, como se pairassem acima delas. Render, aqui, significa submetê-las (a pobreza, o atraso, a situação periférica do país) levando-as a suas consequências máximas, e superando-as sem negá-las.\n\nA discrepância aparentemente aberrante entre o escritor e o jogador de futebol contém nela mesma o xis do problema: ambos são necessários para que se formule a trama de um país mal letrado e exorbitante, cuja destinação passa pelas reversões entre “alta” e “baixa” cultura, pelo confronto e pelo contraponto de raças, pela palavra e pelo corpo, e cuja “formação” não poderia se dar apenas na literatura: o ser brasileiro pede minimamente – para se expor em sua extensão e intensidade – a literatura, o futebol e a música popular. (Aliás, uma certa intangibilidade enigmática, comum aos dois, pode ser reconhecida também em João Gilberto.)\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(*Veneno remédio*, 2013. Adaptado.) <sup>1</sup> boutade: dito espirituoso, gracejo."
+  ],
+  "motivo": "texto-base de José Miguel Wisnik (Q1–3), que o extrator não ligou a nenhuma questão, posto no começo das Q1–3 (texto, nota 1 e fonte conferidos na página 3); hífen de quebra de linha (parassintética)",
+  "alt_sub": {
+   "C": [
+    "parassin\\-tética",
+    "parassintética"
+   ]
+  }
+ },
+ "P7183-Q003": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de José Miguel Wisnik para responder às questões de **01** a **03**.\n\nNum recente debate com estudantes de letras, o crítico de arte e ficcionista Rodrigo Naves pôs lado a lado, numa boutade<sup>1</sup> cheia de razão, Pelé e Machado de Assis. De fato, se a formação da literatura brasileira desemboca em Machado, a do futebol brasileiro desemboca em Pelé. Quem ousaria compará-los? Quem dirá quem é superior? Driblarei a questão indo diretamente ao ponto: como foram possíveis um e outro? Ambos nos dão a impressão de render as condições que os geraram, como se pairassem acima delas. Render, aqui, significa submetê-las (a pobreza, o atraso, a situação periférica do país) levando-as a suas consequências máximas, e superando-as sem negá-las.\n\nA discrepância aparentemente aberrante entre o escritor e o jogador de futebol contém nela mesma o xis do problema: ambos são necessários para que se formule a trama de um país mal letrado e exorbitante, cuja destinação passa pelas reversões entre “alta” e “baixa” cultura, pelo confronto e pelo contraponto de raças, pela palavra e pelo corpo, e cuja “formação” não poderia se dar apenas na literatura: o ser brasileiro pede minimamente – para se expor em sua extensão e intensidade – a literatura, o futebol e a música popular. (Aliás, uma certa intangibilidade enigmática, comum aos dois, pode ser reconhecida também em João Gilberto.)\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(*Veneno remédio*, 2013. Adaptado.) <sup>1</sup> boutade: dito espirituoso, gracejo."
+  ],
+  "motivo": "texto-base de José Miguel Wisnik (Q1–3), que o extrator não ligou a nenhuma questão, posto no começo das Q1–3 (texto, nota 1 e fonte conferidos na página 3)"
+ },
+ "P7183-Q007": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de João Batista Libânio para responder às questões **07** e **08**.\n\nA autonomia tornou-se o ponto inquestionável e irreversível da modernidade e pós-modernidade. Desde a idade mais pequena, a criança já se percebe como sujeito de desejos, vontades, decisões que quer que sejam respeitados pelos pais, professores e adultos em geral. Não aceitam que autoridade de fora, de qualquer natureza que seja, lhe fira a própria lei pessoal, isto é, a autonomia, que significa: *auto* (própria) + *nomos* (lei).\n\nTodos se sentem sujeitos e não suportam ser tratados como objetos. Princípio importante para criar imaginário de igualdade, de respeito, de direitos reivindicados. No entanto, falta a contrapartida de toda autonomia, de todo direito e respeito exigidos. Reconhecer a autonomia do outro, cumprir os próprios deveres em relação à sociedade e assumir a responsabilidade pelos próprios atos. Esse outro lado da moeda constitui-se o maior desafio da educação.\n\nEle só se torna possível se os educadores – pais e escola – mostrarem que autonomia sem responsabilidade dos próprios atos não passa de anarquia destrutiva da possibilidade do convívio humano, social e, no fundo, da própria autonomia. Autonomia só se autossustenta com responsabilidade.\n\nE há passo ainda mais difícil. O aprendizado da responsabilidade passa pelo limite. Se a pessoa não sabe impô-lo a si mesmo, alguém deve fazê-lo. Esse alguém são, em primeiro lugar, os pais. E, em seguida, a escola. O limite na escola chama-se disciplina. Portanto, sem disciplina não há responsabilidade. Sem responsabilidade não há autonomia humana e sociável. Do contrário, teríamos aquele mundo que o inglês Hobbes temia: cada ser humano será um lobo para o outro. Sem responsabilidade e limites, imperará a violência bruta, estúpida, sem lei nem grei. E a convivência se tornará cada vez mais difícil, o medo maior, a vida insuportável. Um pouco desse cenário se desenha nas grandes cidades. A reversão começa na família e na escola.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(http://domtotal.com, 18.07.2012.)"
+  ],
+  "motivo": "texto-base de João Batista Libânio (Q7–8) que o extrator deixou depois da alternativa E da Q6 (com o cabeçalho grudado nela), levado para as Q7–8"
+ },
+ "P7183-Q008": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de João Batista Libânio para responder às questões **07** e **08**.\n\nA autonomia tornou-se o ponto inquestionável e irreversível da modernidade e pós-modernidade. Desde a idade mais pequena, a criança já se percebe como sujeito de desejos, vontades, decisões que quer que sejam respeitados pelos pais, professores e adultos em geral. Não aceitam que autoridade de fora, de qualquer natureza que seja, lhe fira a própria lei pessoal, isto é, a autonomia, que significa: *auto* (própria) + *nomos* (lei).\n\nTodos se sentem sujeitos e não suportam ser tratados como objetos. Princípio importante para criar imaginário de igualdade, de respeito, de direitos reivindicados. No entanto, falta a contrapartida de toda autonomia, de todo direito e respeito exigidos. Reconhecer a autonomia do outro, cumprir os próprios deveres em relação à sociedade e assumir a responsabilidade pelos próprios atos. Esse outro lado da moeda constitui-se o maior desafio da educação.\n\nEle só se torna possível se os educadores – pais e escola – mostrarem que autonomia sem responsabilidade dos próprios atos não passa de anarquia destrutiva da possibilidade do convívio humano, social e, no fundo, da própria autonomia. Autonomia só se autossustenta com responsabilidade.\n\nE há passo ainda mais difícil. O aprendizado da responsabilidade passa pelo limite. Se a pessoa não sabe impô-lo a si mesmo, alguém deve fazê-lo. Esse alguém são, em primeiro lugar, os pais. E, em seguida, a escola. O limite na escola chama-se disciplina. Portanto, sem disciplina não há responsabilidade. Sem responsabilidade não há autonomia humana e sociável. Do contrário, teríamos aquele mundo que o inglês Hobbes temia: cada ser humano será um lobo para o outro. Sem responsabilidade e limites, imperará a violência bruta, estúpida, sem lei nem grei. E a convivência se tornará cada vez mais difícil, o medo maior, a vida insuportável. Um pouco desse cenário se desenha nas grandes cidades. A reversão começa na família e na escola.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "(http://domtotal.com, 18.07.2012.)"
+  ],
+  "motivo": "texto-base de João Batista Libânio (Q7–8) que o extrator deixou depois da alternativa E da Q6 (com o cabeçalho grudado nela), levado para as Q7–8"
+ },
+ "P7183-Q006": {
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "Trata-se de uma composição aos moldes dadaístas, já que não há coerência interna entre suas estrofes fragmentadas e demolidoras da lógica racionalista."
+  },
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "*(Poesia completa*, 2006.) <sup>1</sup> áporo: problema de difícil resolução; gênero de insetos cavadores; espécie rara de orquídea. <sup>2</sup> presto: que se faz com rapidez, ligeiro, prestes."
+  ],
+  "motivo": "hífen de quebra de linha (classicizante); a fonte \"(http://domtotal.com…)\" era do texto de Libânio e ficou com as Q7–8",
+  "alt_sub": {
+   "A": [
+    "classici\\-zante",
+    "classicizante"
+   ]
+  }
+ },
+ "P7183-Q037": {
+  "motivo": "hífen de quebra de linha (exortando)",
+  "statement_sub": [
+   [
+    "exor\\-tando",
+    "exortando"
+   ]
+  ]
+ },
+ "P7183-Q015": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma senha é formada pelos 6 elementos de uma matriz linha B = (b<sub>1j</sub>)<sub>1×6</sub>, ou seja, a senha é b<sub>11</sub>b<sub>12</sub>b<sub>13</sub>b<sub>14</sub>b<sub>15</sub>b<sub>16</sub>.\n\nA matriz B é formada a partir da matriz A = (a<sub>ij</sub>)<sub>2×6</sub> e da seguinte lei de formação:\n\n\\[b_{1j}=\\begin{cases}a_{1j} & \\text{se } a_{2j}>5\\\\ a_{1j}-a_{2j} & \\text{se } a_{2j}\\leqslant 5\\end{cases}\\]\n\nSendo a matriz \\(A=\\begin{bmatrix}1&8&0&7&5&4\\\\ 9&5&-1&6&-3&2\\end{bmatrix}\\), a senha formada pelos elementos da matriz B é"
+   ]
+  ],
+  "motivo": "lei de formação e matriz A (símbolos cid: do PDF) lidas no recorte; gabarito A (131782) conferido pela conta"
+ },
+ "P7183-Q036": {
+  "motivo": "conferido no recorte da página: \"(www.venarbol.net)\" é a fonte da imagem; nada a mudar"
+ },
+ "P7183-Q050": {
+  "motivo": "conferido no recorte da página: \"(https://s3.amazonaws.com)\" é a fonte da imagem; nada a mudar"
+ },
+ "P7183-Q053": {
+  "motivo": "conferido no recorte da página: \"(http://seriesdomomento.com.br)\" é a fonte da imagem; nada a mudar"
+ },
+ "P7183-Q058": {
+  "motivo": "conferido no recorte da página: \"(www.raymarine.com)\" é a fonte da imagem; nada a mudar"
+ },
+ "P7187-Q008": {
+  "statement_sub": [
+   [
+    "\\Apara responder às questões de \\*\\*08\\*\\* a \\*\\*10\\*\\*\\.",
+    "Leia o texto “Apologia grega à preguiça”, de Francis Wolff, para responder às questões de **08** a **10**."
+   ]
+  ],
+  "motivo": "cabeçalho \"Leia o texto “Apologia grega à preguiça”, de Francis Wolff,\" que ficou solto na página 4 recolocado antes de \"para responder às questões de 08 a 10\"; hífen de quebra de linha (exibicionistas)",
+  "texto_sub": [
+   [
+    "exibicio-nistas",
+    "exibicionistas"
+   ]
+  ]
+ },
+ "P7187-Q009": {
+  "statement_sub": [
+   [
+    "\\Apara responder às questões de \\*\\*08\\*\\* a \\*\\*10\\*\\*\\.",
+    "Leia o texto “Apologia grega à preguiça”, de Francis Wolff, para responder às questões de **08** a **10**."
+   ]
+  ],
+  "motivo": "cabeçalho \"Leia o texto “Apologia grega à preguiça”, de Francis Wolff,\" que ficou solto na página 4 recolocado antes de \"para responder às questões de 08 a 10\"; hífen de quebra de linha (exibicionistas)",
+  "texto_sub": [
+   [
+    "exibicio-nistas",
+    "exibicionistas"
+   ]
+  ]
+ },
+ "P7187-Q010": {
+  "statement_sub": [
+   [
+    "\\Apara responder às questões de \\*\\*08\\*\\* a \\*\\*10\\*\\*\\.",
+    "Leia o texto “Apologia grega à preguiça”, de Francis Wolff, para responder às questões de **08** a **10**."
+   ]
+  ],
+  "motivo": "cabeçalho \"Leia o texto “Apologia grega à preguiça”, de Francis Wolff,\" que ficou solto na página 4 recolocado antes de \"para responder às questões de 08 a 10\"; hífen de quebra de linha (exibicionistas)",
+  "texto_sub": [
+   [
+    "exibicio-nistas",
+    "exibicionistas"
+   ]
+  ]
+ },
+ "P7187-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um sistema de coordenadas ortogonais, sejam as retas r e s perpendiculares entre si no ponto P(2, 4). A reta r contém o ponto B, cujas ordenada e abscissa valem 0 e \\(i^2+i^4\\), respectivamente, sendo \\(i=\\sqrt{-1}\\). Desse modo, o ponto C em que a reta s corta o eixo horizontal é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "enunciado refeito lendo o recorte (a fórmula \"i = √−1\" estava como imagem e o texto saiu embaralhado); gabarito D conferido pela conta (B=(0,0), s: y=4−(x−2)/2, C=(10,0))"
+ },
+ "P7187-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja n o número de soluções reais da equação \\(2\\,\\operatorname{sen}^2(x)-5\\,\\operatorname{sen}(x)+2=0\\), para \\(x\\in[0,2\\pi]\\). Assim, n pertence ao intervalo"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\([\\sqrt{2}+1,\\ \\pi]\\)",
+   "B": "\\(\\left[\\sqrt{2}-1,\\ \\frac{\\sqrt{5}}{2}\\right]\\)",
+   "C": "\\(\\left[\\sqrt{3},\\ \\frac{\\pi^2}{3}\\right]\\)",
+   "D": "\\(\\left[0,\\ \\frac{\\pi}{2}\\right]\\)",
+   "E": "\\([\\sqrt{7},\\ \\pi^2]\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (intervalos com raízes e frações, desenhados no PDF) lidas no recorte; gabarito C conferido pela conta (n=2)"
+ },
+ "P7187-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um triângulo ABC está inscrito em uma semicircunferência. O lado AB do triângulo é um dos diâmetros dessa circunferência e os lados AC e BC medem, respectivamente, 6 cm e 8 cm. Nessas condições, a área do círculo formado por essa circunferência, em cm<sup>2</sup>, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{25\\pi}{2}\\)",
+   "B": "\\(\\frac{75\\pi}{2}\\)",
+   "C": "\\(30\\pi\\)",
+   "D": "\\(50\\pi\\)",
+   "E": "\\(25\\pi\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações com π, desenhadas no PDF) lidas no recorte; gabarito E conferido pela conta (diâmetro 10, área 25π)"
+ },
+ "P7187-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a matriz quadrada \\(A=(a_{ij})_{2\\times 2}\\), de ordem 2, tal que\n\n\\[a_{ij}=\\begin{cases}\\cos^2(i\\pi)+\\operatorname{sen}^2(j\\pi), & \\text{se } i=j\\\\ f(i,j), & \\text{se } i\\neq j\\end{cases}\\]\n\npara todo \\(i,j\\in\\{1,2\\}\\).\n\nSeja \\(f(i,j)=5|i-j|\\), em que \\(|x|\\) significa o valor absoluto de x.\n\nSendo \\(B=3A^{-1}\\), o determinante da matriz B vale"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\frac{3}{8}\\)",
+   "B": "\\(1\\)",
+   "C": "\\(-\\frac{8}{3}\\)",
+   "D": "\\(\\frac{3}{8}\\)",
+   "E": "\\(\\frac{8}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "definição da matriz e alternativas (desenhadas no PDF) lidas no recorte; gabarito A conferido pela conta (det A=−24, det B=9/(−24)=−3/8)"
+ },
+ "P7187-Q057": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra duas lentes delgadas, A e B, posicionadas paralelamente, de modo que seus eixos principais coincidam.\n\n{{img:1}}\n\nUm feixe de luz monocromática que incide na lente A, paralelamente ao eixo principal da lente, emerge na face oposta e se concentra no ponto P, que dista 2d do centro óptico da lente A e d do centro óptico da lente B. Em seguida, o feixe incide na lente B, emergindo na face oposta e se concentrando no ponto Q, distante d do centro óptico desta lente. A relação entre a distância focal da lente B e a distância focal da lente A, \\(\\frac{f_B}{f_A}\\), é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(1\\)",
+   "B": "\\(4\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(2\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "motivo": "fração f_B/f_A e alternativas desenhadas lidas no recorte (a figura das lentes, imagem 1, fica); gabarito E conferido pela conta (f_A=2d, f_B=d/2)"
+ },
+ "P7187-Q059": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas esferas metálicas idênticas, A e B, são boas condutoras e estão eletrizadas com cargas elétricas Q<sub>A</sub> = +q e Q<sub>B</sub> = –q. As esferas distam R uma da outra e a força eletrostática entre elas tem intensidade igual a F. As esferas são colocadas em contato e, em seguida, são retornadas à posição inicial. Considerando que a troca de cargas se deu apenas entre as esferas e até o equilíbrio eletrostático, a intensidade da força eletrostática entre as esferas nessa segunda situação é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{F}{2}\\)",
+   "B": "F",
+   "C": "\\(\\frac{3}{2}F\\)",
+   "D": "nula",
+   "E": "2F"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "alternativas (frações, desenhadas no PDF) lidas no recorte; gabarito D (nula) conferido pela conta"
+ },
+ "P7187-Q028": {
+  "motivo": "hífen de quebra de linha (hiperoxigenada)",
+  "alt_sub": {
+   "C": [
+    "hiperoxi\\-genada",
+    "hiperoxigenada"
+   ]
+  }
+ },
+ "P7187-Q030": {
+  "motivo": "conferido no recorte: \"Brasil, divisão regional\" é o título do mapa e \"(Paulo R. Fitz. Cartografia básica, 2008.)\" sua fonte; nada a mudar"
+ },
+ "P7179-Q007": {
+  "texto_sub": [
+   [
+    "conti-nuador",
+    "continuador"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (continuador)"
+ },
+ "P7179-Q008": {
+  "texto_sub": [
+   [
+    "conti-nuador",
+    "continuador"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (continuador)"
+ },
+ "P7187-Q004": {
+  "texto_sub": [
+   [
+    "acor-davam",
+    "acordavam"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (acordavam)"
+ },
+ "P7187-Q005": {
+  "texto_sub": [
+   [
+    "acor-davam",
+    "acordavam"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (acordavam)"
+ },
+ "P7187-Q006": {
+  "texto_sub": [
+   [
+    "acor-davam",
+    "acordavam"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (acordavam)"
+ },
+ "P7187-Q007": {
+  "texto_sub": [
+   [
+    "acor-davam",
+    "acordavam"
+   ]
+  ],
+  "motivo": "hífen de quebra de linha (acordavam)"
+ }
+}
