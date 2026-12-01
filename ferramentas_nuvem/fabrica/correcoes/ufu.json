@@ -1570,5 +1570,940 @@
    2,
    3
   ]
+ },
+ "_fora": {
+  "P9345-Q014": "figura do telescópio (esquema) veio cortada/fragmentada na extração (imagem 1 é lasca, imagem 2 só parte do desenho) e não está posicionada no enunciado; precisa recortar a figura da página",
+  "P9357-Q020": "questão anulada; alternativas são 4 gráficos (A–D) mas só 2 imagens foram recortadas (C e D faltam) e há lixo de rodapé; precisa recortar os 4 gráficos da página",
+  "P9381-Q017": "alternativas A-D são figuras desenhadas; as imagens extraídas vieram embaralhadas (uma imagem traz B e D juntas), não dá para atribuir com segurança",
+  "P9413-Q022": "a alternativa D (gráfico) não foi extraída como imagem (só 3 de 4 figuras); precisa de recorte manual da página"
+ },
+ "P9324-Q015": {
+  "motivo": "conferido com o recorte: alternativa A (fórmula) estava na posição da imagem 2; movida para A",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:2}}"
+  }
+ },
+ "P9324-Q026": {
+  "motivo": "conferido com o recorte: alternativas C e D estavam coladas",
+  "alternativas_lista": [
+   [
+    "A",
+    "Coreia do Sul"
+   ],
+   [
+    "B",
+    "Vietnã do Norte"
+   ],
+   [
+    "C",
+    "Coreia do Norte"
+   ],
+   [
+    "D",
+    "Irã"
+   ]
+  ]
+ },
+ "P9324-Q027": {
+  "motivo": "conferido com o recorte: 'Fonte: studium.ppg.br' é a fonte do mapa"
+ },
+ "P9333-Q020": {
+  "motivo": "conferido com o recorte: alternativas transcritas do recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(m = \\frac{kq^{2}z}{(d^{2}+z^{2})^{3/2}}\\)"
+   ],
+   [
+    "B",
+    "\\(m = \\frac{6kq^{2}z}{g(d^{2}+z^{2})^{3/2}}\\)"
+   ],
+   [
+    "C",
+    "\\(m = \\frac{6kq^{2}z}{g(d^{2}+z^{2})^{2}}\\)"
+   ],
+   [
+    "D",
+    "\\(m = \\frac{6kq^{2}z}{g(d^{2}+z^{2})^{3}}\\)"
+   ]
+  ]
+ },
+ "P9333-Q007": {
+  "motivo": "conferido com o recorte: imagem 1 são as três tabelas (DST, Reino, Tratamento), mantidas como imagem; alternativas conferem"
+ },
+ "P9333-Q010": {
+  "motivo": "conferido com o recorte: texto depois das alternativas é cabeçalho de Física e texto-base das questões 11-13, não pertence a esta questão",
+  "apos_alternativas": ""
+ },
+ "P9333-Q029": {
+  "motivo": "conferido com o recorte: 'Geografia' é só rodapé/cabeçalho de página; imagem é o quadro",
+  "apos_alternativas": ""
+ },
+ "P9333-Q030": {
+  "motivo": "conferido com o recorte: texto depois é cabeçalho e texto-base de Língua Portuguesa, não desta questão",
+  "apos_alternativas": ""
+ },
+ "P9339-Q002": {
+  "motivo": "conferido com o recorte: colunas I–V e A–E reorganizadas; alternativas são as associações",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as atividades celulares e as organelas apresentadas nas colunas abaixo.\n\nI - Digestão intracelular\n\nII - Síntese de proteínas\n\nIII - Acúmulo e eliminação de secreções\n\nIV - Participação na divisão celular\n\nV - Respiração celular\n\nA) Retículo endoplasmático granular\n\nB) Centríolos\n\nC) Mitocôndrias\n\nD) Lisossomos\n\nE) Complexo de Golgi\n\nAssinale a alternativa que corresponde à associação correta entre as duas colunas."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I-C; II-B; III-A; IV-E; V-D"
+   ],
+   [
+    "B",
+    "I-E; II-A; III-C; IV-D; V-B"
+   ],
+   [
+    "C",
+    "I-D; II-A; III-E; IV-B; V-C"
+   ],
+   [
+    "D",
+    "I-D; II-E; III-A; IV-B; V-C"
+   ]
+  ]
+ },
+ "P9339-Q010": {
+  "motivo": "conferido com o recorte: a árvore filogenética é a imagem; o que vem depois é o glossário de Física (outra prova/seção), não desta questão",
+  "apos_alternativas": ""
+ },
+ "P9339-Q017": {
+  "motivo": "conferido com o recorte: tabela de índices de refração transcrita corretamente"
+ },
+ "P9345-Q002": {
+  "motivo": "conferido com o recorte: colunas I–IV e a–d reorganizadas; alternativas A–D são as associações",
+  "statement_sub": [
+   [
+    "formas de contágio\\.",
+    "formas de contágio.\n\nI - ancilostomose\n\nII - doença de Chagas\n\nIII - ascaridíase\n\nIV - teníase\n\na) contato com fezes do barbeiro durante picada.\n\nb) ingestão de carne mal cozida contendo cisticercos.\n\nc) ingestão de ovos do verme nematelminto.\n\nd) penetração do verme nematódeo através da pele.\n\nAssinale a alternativa que apresenta a associação correta entre as colunas."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Id; IIa; IIIc; IVb"
+   ],
+   [
+    "B",
+    "Ic; IIa; IIId; IVb"
+   ],
+   [
+    "C",
+    "Id; IIb; IIIc; IVa"
+   ],
+   [
+    "D",
+    "Ic; IIb; IIId; IVa"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9345-Q017": {
+  "motivo": "conferido com o recorte: imagem é a tabela de temperaturas; 'Física' é só rodapé",
+  "apos_alternativas": ""
+ },
+ "P9345-Q022": {
+  "motivo": "conferido com o recorte: URL é a fonte da imagem (quadro de Tarsila); 'Geografia' no fim da alternativa D é rodapé",
+  "alt_sub": {
+   "D": [
+    "\\s*\\*\\*Geografia\\*\\*$",
+    ""
+   ]
+  }
+ },
+ "P9345-Q028": {
+  "motivo": "conferido com o recorte: 'Geografia' é rodapé; fonte é do mapa",
+  "apos_alternativas": ""
+ },
+ "P9345-Q030": {
+  "motivo": "conferido com o recorte: texto depois é cabeçalho e texto-base de Língua Portuguesa, não desta questão",
+  "apos_alternativas": ""
+ },
+ "P9345-Q040": {
+  "motivo": "conferido com o recorte: texto depois é cabeçalho e texto de Literatura, não desta questão",
+  "apos_alternativas": ""
+ },
+ "P9351-Q020": {
+  "motivo": "conferido com o recorte: imagem 2 é o quadro das condições; 'Física/GEOGRAFIA' é rodapé",
+  "apos_alternativas": ""
+ },
+ "P9351-Q030": {
+  "motivo": "conferido com o recorte: texto depois é cabeçalho e texto-base de Língua Portuguesa, não desta questão",
+  "apos_alternativas": ""
+ },
+ "P9357-Q005": {
+  "motivo": "conferido com o recorte: 'Biologia' é rodapé; 'Figura 1.' é rótulo da tirinha",
+  "apos_alternativas": ""
+ },
+ "P9357-Q006": {
+  "motivo": "conferido com o recorte: tabela de tipos sanguíneos e litros confere"
+ },
+ "P9357-Q008": {
+  "motivo": "conferido com o recorte: tabela de vitaminas confere; 'Biologia' é rodapé",
+  "apos_alternativas": ""
+ },
+ "P9357-Q017": {
+  "motivo": "conferido com o recorte: raízes quadradas transcritas (5√3 e √3)",
+  "alt_sub": {
+   "A": [
+    "(?s)\\A.*\\Z",
+    "5\\(\\sqrt{3}\\) m/s"
+   ],
+   "C": [
+    "(?s)\\A.*\\Z",
+    "\\(\\sqrt{3}\\) m/s"
+   ]
+  }
+ },
+ "P9357-Q019": {
+  "motivo": "conferido com o recorte: 'Isso ocorre, porque' é o fim do enunciado, não rótulo"
+ },
+ "P9357-Q030": {
+  "motivo": "conferido com o recorte: texto depois é cabeçalho e texto-base de Língua Portuguesa, não desta questão",
+  "apos_alternativas": ""
+ },
+ "P9357-Q038": {
+  "motivo": "conferido: texto depois é o Texto 4 das questões 39-40 (outra questão)",
+  "apos_alternativas": ""
+ },
+ "P9370-Q031": {
+  "motivo": "conferido com o recorte: tabela confere (Futebol 130/70/200; Basquete 70; Total mulheres 268)"
+ },
+ "P9370-Q035": {
+  "motivo": "conferido com o recorte: tabela de dados vinha vazia; transcrita",
+  "statement_sub": [
+   [
+    "(?s)Dados:\\n\\n\\|.*\\Z",
+    "Dados:\n\n| | | |\n|---|---|---|\n| \\((1+0{,}03)^{1} = 1{,}03\\) | \\((1+0{,}03)^{2} = 1{,}0609\\) | \\((1+0{,}03)^{3} = 1{,}0927\\) |\n| \\(\\frac{1}{(1+0{,}03)^{1}} = 0{,}9709\\) | \\(\\frac{1}{(1+0{,}03)^{2}} = 0{,}9426\\) | \\(\\frac{1}{(1+0{,}03)^{3}} = 0{,}9151\\) |"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9370-Q037": {
+  "motivo": "transcrito do recorte: enunciado e alternativas eram imagens de texto/fórmulas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação a um sistema de coordenadas \\(xOy\\) (\\(x\\) e \\(y\\) em metros), o triângulo \\(PQR\\) tem ângulo reto no vértice \\(R=(3,5)\\), base \\(PQ\\) paralela ao eixo \\(x\\) e está inscrito no círculo de centro \\(C=(1,1)\\). A área desse triângulo, em metros quadrados, é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "40."
+   ],
+   [
+    "B",
+    "\\(8\\sqrt{20}\\)."
+   ],
+   [
+    "C",
+    "\\(4\\sqrt{20}\\)."
+   ],
+   [
+    "D",
+    "80."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9370-Q038": {
+  "motivo": "transcrito do recorte: alternativas são frações (A estava vazia; imagem 2 era a alternativa A); figura do tanque mantida",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{9}{5}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{10}{5}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{54}{50}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{4}{5}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9370-Q039": {
+  "motivo": "transcrito do recorte: alternativas com raízes (A 2√3 e 3/2√3; B 2√3 e 4√3; C 3√3 e 6√3; D 3√3 e √3); 'Matemática' é rodapé",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(2\\sqrt{3}\\) e \\(\\frac{3}{2}\\sqrt{3}\\)."
+   ],
+   [
+    "B",
+    "\\(2\\sqrt{3}\\) e \\(4\\sqrt{3}\\)."
+   ],
+   [
+    "C",
+    "\\(3\\sqrt{3}\\) e \\(6\\sqrt{3}\\)."
+   ],
+   [
+    "D",
+    "\\(3\\sqrt{3}\\) e \\(\\sqrt{3}\\)."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9370-Q040": {
+  "motivo": "transcrito do recorte: alternativas eram imagens de texto; figura da piscina mantida",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(0{,}15\\pi + 14{,}88\\)"
+   ],
+   [
+    "B",
+    "\\(0{,}15\\pi + 10{,}08\\)"
+   ],
+   [
+    "C",
+    "\\(0{,}30\\pi + 10{,}08\\)"
+   ],
+   [
+    "D",
+    "\\(0{,}30\\pi + 14{,}88\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9370-Q041": {
+  "motivo": "conferido com o recorte: 'Fonte: ...' é a fonte da charge"
+ },
+ "P9370-Q045": {
+  "motivo": "conferido com o recorte: 'Fonte: ...' é a fonte da imagem"
+ },
+ "P9370-Q049": {
+  "motivo": "conferido com o recorte: 'Química' é rodapé; 'Fonte' é da tabela-imagem",
+  "apos_alternativas": ""
+ },
+ "P9368-Q008": {
+  "motivo": "conferido com o recorte: imagem é o quadro de genótipos (mantida); 'Biologia' no fim da alternativa D é rodapé",
+  "alt_sub": {
+   "D": [
+    "\\s*Biologia\\Z",
+    ""
+   ]
+  }
+ },
+ "P9368-Q019": {
+  "motivo": "conferido com o recorte: '(Amostra III)' é rótulo da figura; 'Física' é rodapé",
+  "apos_alternativas": ""
+ },
+ "P9374-Q001": {
+  "motivo": "conferido com o recorte: tabela confere; 'BIOLOGIA' é só título de seção"
+ },
+ "P9374-Q002": {
+  "motivo": "conferido com o recorte: tabela do hemograma confere"
+ },
+ "P9374-Q010": {
+  "motivo": "conferido com o recorte: a alternativa A (figura) estava na posição da imagem 1; movida para A; 'FÍSICA' é título de seção",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}",
+   "D": "{{img:4}}"
+  }
+ },
+ "P9374-Q036": {
+  "motivo": "conferido: texto depois é o texto-base das questões 37-38; 'O texto a seguir...' no fim da alternativa D sai",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*O texto a seguir é referência.*\\Z",
+    ""
+   ]
+  }
+ },
+ "P9374-Q040": {
+  "motivo": "conferido: texto depois é o texto-base das questões 41-42; '**LITERATURA**' no fim da alternativa D é título de seção",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*LITERATURA\\*\\*\\Z",
+    ""
+   ]
+  }
+ },
+ "P9376-Q023-ESP": {
+  "motivo": "conferido com o recorte: 'Entradas Café Quijano' é o título da página reproduzida (figura); texto e alternativas corretos"
+ },
+ "P9376-Q034": {
+  "motivo": "alternativas eram fração desenhada (imagem das 4 alternativas): transcritas em LaTeX conforme o recorte; aspas de 'natureza linear' corrigidas; imagem das alternativas removida",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ],
+   [
+    "―natureza linear‖",
+    "“natureza linear”"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{222}{36\\pi}\\)",
+   "B": "\\(\\dfrac{222}{9\\pi}\\)",
+   "C": "\\(\\dfrac{222000}{9\\pi}\\)",
+   "D": "\\(\\dfrac{222000}{36\\pi}\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9376-Q035": {
+  "motivo": "fórmulas do enunciado eram imagens pequenas: transcritas em LaTeX conforme o recorte; imagens removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o feixe de retas concorrentes no ponto \\(P(8,3)\\). Seja \\(r\\) a reta desse feixe que determina junto com os eixos cartesianos um triângulo retângulo (ângulo reto na origem) contido no quarto quadrante e área igual a 6 unidades de área.\n\nNa equação geral \\(ax + by + c = 0\\) da reta \\(r\\), a soma dos inteiros \\(a + b + c\\) é múltiplo de"
+   ]
+  ],
+  "alternativas": {
+   "D": "5."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P9376-Q036": {
+  "motivo": "alternativas eram frações desenhadas (imagem): transcritas em LaTeX conforme o recorte; gráfico mantido",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{17}{120}\\)",
+   "B": "\\(\\dfrac{11}{20}\\)",
+   "C": "\\(\\dfrac{7}{80}\\)",
+   "D": "\\(\\dfrac{1}{40}\\)"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9376-Q038": {
+  "motivo": "símbolos ABC e AD estavam em imagem/ausentes: transcritos conforme o recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dois irmãos herdaram um terreno que, conforme consta no registro de imóvel, pode ser representado pelo triângulo retângulo \\(ABC\\) da figura a seguir.\n\n{{img:1}}\n\nOs irmãos pretendem murar esse terreno e, ao mesmo tempo, dividi-lo por um muro, representado pelo segmento \\(AD\\), em dois terrenos triangulares de mesma área. O preço de construção do metro quadrado de muro foi orçado em R$90,00, e em toda extensão o muro terá 3 m de altura.\n\nA parte inteira do custo da construção do muro, em milhares de reais, é"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9376-Q040": {
+  "motivo": "símbolos, alternativas e fórmulas eram imagens pequenas: transcritos em LaTeX conforme o recorte; título QUÍMICA da próxima prova removido; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir, sem escala, apresenta informações parciais de um triângulo retângulo \\(ABC\\), sendo \\(CD\\) uma mediana e \\(\\gamma\\) um ângulo obtuso.\n\n{{img:3}}\n\nCom base nessas informações, determinam-se as medidas dos ângulos \\(\\delta\\) e \\(\\gamma\\) que possibilitam encontrar os ângulos internos do triângulo \\(ABC\\). Esses ângulos internos são:\n\nObservação: \\(\\sqrt{6}\\,\\sqrt{2} = 2\\sqrt{3}\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(A\\hat{C}B = 90°\\), \\(C\\hat{B}A = 15°\\) e \\(B\\hat{A}C = 75°\\).",
+   "B": "\\(A\\hat{C}B = 90°\\), \\(C\\hat{B}A = 10°\\) e \\(B\\hat{A}C = 80°\\).",
+   "C": "\\(A\\hat{C}B = 90°\\), \\(C\\hat{B}A = 20°\\) e \\(B\\hat{A}C = 70°\\).",
+   "D": "\\(A\\hat{C}B = 90°\\), \\(C\\hat{B}A = 30°\\) e \\(B\\hat{A}C = 60°\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "P9381-Q006": {
+  "motivo": "o quadro Grupo/Explicação foi refeito como tabela conforme o recorte (a imagem era o cabeçalho/quadro); texto conferido",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\n\\n\\*\\*Explicação\\*\\*\\n\\n.*?\\n\\n(?=Qual grupo)",
+    "| Grupo | Explicação |\n|---|---|\n| 1 | A força impulsionadora da seiva bruta é gerada pelo diâmetro diminuto dos tubos crivados presentes nos vasos do xilema. Isso exerce adesão e coesão entre as moléculas dos vasos, promovendo a ascensão da seiva. |\n| 2 | A produção de carboidratos nas folhas aumenta a concentração osmótica nesses órgãos que exercem a sucção da seiva bruta e a capilaridade no interior dos vasos do xilema. |\n| 3 | A ascensão da seiva bruta é impulsionada pela sucção exercida pelas folhas quando elas perdem água pela transpiração e pela coesão das moléculas de água no interior do xilema. |\n| 4 | Os solutos orgânicos acumulados no interior do xilema radicular desenvolvem uma grande pressão osmótica que mantém as forças de coesão entre as moléculas de água, impulsionando a seiva bruta até a copa das árvores. |\n\n"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9381-Q019": {
+  "motivo": "alternativas eram equações desenhadas (imagens): transcritas em LaTeX conforme o recorte; figura mantida",
+  "alternativas": {
+   "A": "\\(\\theta = 2h\\)",
+   "B": "\\(\\theta = \\dfrac{27h}{2}\\)",
+   "C": "\\(\\theta = 4h - 8\\)",
+   "D": "\\(\\theta = 5h^2 - 20\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9381-Q061": {
+  "motivo": "símbolos (1 cm, v, H) e alternativas eram imagens pequenas: transcritos conforme o recorte; figura do cone mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um recipiente cônico utilizado em experiências de química deve ter duas marcas horizontais circulares, uma situada a \\(1\\) centímetro do vértice do cone, marcando um certo volume \\(v\\), e outra marcando o dobro deste volume, situada a \\(H\\) centímetros do vértice, conforme figura.\n\n{{img:2}}\n\nNestas condições, a distância \\(H\\), em centímetros, é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt[3]{2}\\)",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(4/3\\)",
+   "D": "\\(3/2\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P9381-Q062": {
+  "motivo": "a imagem 1 é o trecho final do enunciado com a fórmula, a figura e os 'Dados' (continua o texto 'a distância horizontal'); estava colocada como alternativa A. Reposicionada no enunciado e alternativas transcritas em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)haste\\n\\nimprime",
+    "haste imprime"
+   ],
+   [
+    "horizontal\\Z",
+    "horizontal\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{2}\\)",
+   "B": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+   "C": "1",
+   "D": "\\(\\dfrac{1 + \\sqrt{3}}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P9381-Q063": {
+  "motivo": "fórmulas do enunciado eram imagens pequenas: transcritas em LaTeX conforme o recorte; título QUÍMICA removido da alternativa D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um indivíduo com uma grave doença teve a temperatura do corpo medida em intervalos curtos e igualmente espaçados de tempo, levando a equipe médica a deduzir que a temperatura corporal \\(T\\) do paciente, em cada instante \\(t\\), é bem aproximada pela função \\(T = 36 \\cdot 10^{t/100}\\), em que \\(t\\) é medido em horas, e \\(T\\) em graus Celsius. Quando a temperatura corporal deste paciente atingir os 40 °C, a equipe médica fará uma intervenção, administrando um remédio para baixar a temperatura. Nestas condições, quantas horas se passarão desde o instante \\(t = 0\\) até a administração do remédio?\n\nUtilize \\(\\log_{10} 9 = 0{,}95\\)."
+   ]
+  ],
+  "alternativas": {
+   "D": "8"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9381-Q077": {
+  "motivo": "removido o que não é da questão: alternativa E vazia, título REDAÇÃO, ORIENTAÇÃO GERAL e textos/figuras da redação (discursiva) e fontes 2 e 3; conferido com o recorte (4 alternativas A-D)",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "O Estado brasileiro sempre respeitou as diferenças culturais da população migrante, garantindo o acolhimento e o direito desta população."
+   ],
+   [
+    "B",
+    "A ideologia da democracia racial tem garantido a integração de migrantes e pobres no Brasil, dando continuidade a uma tradição do Estado brasileiro."
+   ],
+   [
+    "C",
+    "Os fluxos migratórios atuais no Brasil são tratados como um problema de segurança pública, o que explicita a influência do racismo científico."
+   ],
+   [
+    "D",
+    "A criminalização de determinados tipos raciais no Brasil fundamenta-se no princípio do respeito à diversidade cultural."
+   ]
+  ],
+  "apos_alternativas": "",
+  "fontes": [
+   "Disponível em: <http://diplomatique.org.br/intimidacao-racismo-e-violencia-contra-imigrantes-e-refugiados-no-brasil>. Acesso em: 20 abr. 2017."
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9388-Q009": {
+  "motivo": "tabela (imagem) transcrita conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a tabela.\n\n| Organelas Celulares | Função | Exemplos de células em que estão presentes |\n|---|---|---|\n| Retículo Endoplasmático Liso | Síntese e secreção de hormônios sexuais | 1 |\n| Retículo Endoplasmático Rugoso | Síntese de proteínas secretadas no sangue como, por exemplo, a insulina | 2 |\n| Mitocôndrias | Respiração celular | 3 |\n| Lisossomos | Digestão intracelular | 4 |\n\nAssinale a alternativa que corresponde, respectivamente, aos números 1, 2, 3 e 4."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9388-Q014": {
+  "motivo": "símbolos do campo magnético e da velocidade transcritos conforme o recorte; figura mantida",
+  "statement_sub": [
+   [
+    "\\(\\(cid:1828\\)\\)\\(cid:4652\\)\\(cid:1318\\) \\.",
+    "(\\(\\vec{B}\\))."
+   ],
+   [
+    "\\(v\\(cid:1318\\)\\)",
+    "(\\(\\vec{v}\\))"
+   ]
+  ]
+ },
+ "P9388-Q025": {
+  "motivo": "conferido com o recorte: tabela correta; corrigido 'constitui' para 'constituiu' conforme a prova",
+  "statement_sub": [
+   [
+    "NÃO se constitui ",
+    "NÃO se constituiu "
+   ]
+  ]
+ },
+ "P9388-Q027": {
+  "motivo": "conferido com o recorte: tabela e texto corretos"
+ },
+ "P9390-Q030-ESP": {
+  "motivo": "título 'LÍNGUA ESTRANGEIRA - INGLÊS' e imagem do cabeçalho da próxima prova removidos da alternativa D; texto conferido com o recorte",
+  "alternativas": {
+   "D": "envidia."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9390-Q030-ING": {
+  "motivo": "texto estava embaralhado (colunas): reordenado conforme o recorte; título MATEMÁTICA e imagem da próxima prova removidos da alternativa D; foto mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Über-Adaptable Airless Tires  \nBy Lisa Eadicicco\n\n{{img:1}}\n\nVision Concept\n\nIn the future, our cars will be smart, and our tires will be smarter. For starters, it’s airless, eliminating the need to worry about pounds per square inch. It’s also made from recycled materials in an effort to reduce waste. But the most impressive feature may be its 3-D-printed treads, which can be swapped in and out to accommodate various road conditions—without changing the tire itself. The challenge will be figuring out a way to do it quickly, says Terry Gettys, who helped lead the project, “because consumers are going to want their tires [ready to go] in just a few minutes.”\n\n{{fonte:1}}\n\nOne of the most innovative features of this new concept tire is that it"
+   ]
+  ],
+  "alternativas": {
+   "D": "can be physically adjusted to different driving contexts."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9390-Q031": {
+  "motivo": "símbolos (trapézio, segmentos, unidades) estavam ilegíveis: transcritos em LaTeX conforme o recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma área delimitada pelas Ruas 1 e 2 e pelas Avenidas A e B tem a forma de um trapézio \\(ADD'A'\\), com \\(AD = 90\\ m\\) e \\(A'D' = 135\\ m\\), como mostra o esquema da figura abaixo.\n\n{{img:1}}\n\nTal área foi dividida em terrenos \\(ABB'A'\\), \\(BCC'B'\\) e \\(CDD'C'\\), todos na forma trapezoidal, com bases paralelas às avenidas tais que \\(AB = 40\\ m\\), \\(BC = 30\\ m\\) e \\(CD = 20\\ m\\).\n\nDe acordo com essas informações, a diferença, em metros, \\(A'B' - C'D'\\) é igual a"
+   ]
+  ]
+ },
+ "P9390-Q033": {
+  "motivo": "funções estavam ilegíveis: transcritas em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Funções afins e quadráticas têm aplicações em alguns modelos simples, envolvendo os conceitos preço de venda e custo de produção de uma mercadoria, bem como a receita e o lucro obtidos com sua venda. Para uma empresa, é fundamental determinar o intervalo de produção em que a receita supera o custo de produção.\n\nSuponha que o custo de produção de uma mercadoria de certa empresa, em função da quantidade produzida \\(x\\), seja dado pela função \\(C(x) = 40x + 1400\\) (\\(c_0 = 1400\\) é denominado custo fixo de produção) e que o preço de venda seja \\(p(x) = -2x + 200\\), em que \\(x\\) é a quantidade demandada (vendida). Nesse caso, a receita \\(R\\) obtida com as vendas é função de \\(x\\), precisamente \\(R(x) = x \\cdot p(x)\\).\n\nAs quantidades produzidas e vendidas \\(x\\) para as quais essa empresa tem lucro \\(L(x) = R(x) - C(x)\\) positivo (receita supera o custo de produção) é"
+   ]
+  ]
+ },
+ "P9390-Q034": {
+  "motivo": "segmentos AO, AB e OP e alternativas transcritos em LaTeX conforme o recorte; figuras mantidas",
+  "statement_sub": [
+   [
+    "braço articulável \\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:1827\\)\\(cid:1841\\) é perpendicular a \\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:1827\\)\\(cid:1828\\) e \\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:1841\\)\\(cid:1842\\)\\.",
+    "braço articulável \\(\\overline{AO}\\) é perpendicular a \\(\\overline{AB}\\) e \\(\\overline{OP}\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(5\\sqrt{3}\\)",
+   "B": "\\(8\\sqrt{3}\\).",
+   "C": "\\(9\\sqrt{3}\\).",
+   "D": "\\(13\\sqrt{3}\\)."
+  }
+ },
+ "P9390-Q037": {
+  "motivo": "fórmula da função e símbolos transcritos em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a função definida por \\(y = f(x) = k \\cdot |x - 3|\\), em que \\(k\\) é um número natural constante, \\(x\\) uma variável assumindo valores reais e \\(|a|\\) representa o módulo do número real \\(a\\). Representando, no sistema de coordenadas cartesianas, o gráfico de \\(y = f(x)\\), tem-se que esse gráfico e os eixos coordenados delimitam um triângulo de área igual a 72cm².\n\nNas condições apresentadas, o valor de \\(k\\), em cm, é um número"
+   ]
+  ]
+ },
+ "P9390-Q038": {
+  "motivo": "polinômio e símbolos transcritos em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O polinômio \\(p(x)\\), na variável real \\(x\\), é obtido por meio da multiplicação sucessiva de termos de tipo \\((x - i)^i\\) para \\(i = 1, 2, ..., k\\). Desse modo, \\(p(x) = (x - 1)(x - 2)^2 ... (x - k)^k\\), sendo \\(k\\) um número natural constante.\n\nSe o grau de \\(p(x)\\) é igual a 210, logo \\(k\\) é um número"
+   ]
+  ]
+ },
+ "P9390-Q039": {
+  "motivo": "texto embaralhado e alternativas com texto fora de ordem: reorganizados conforme o recorte; figuras mantidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um recipiente, no formato de um cilindro circular reto de raio de base \\(r\\) cm, possui um líquido solvente em seu interior. A altura \\(h\\) desse solvente presente no recipiente é igual a \\(\\frac{16}{3}\\) cm, conforme ilustra a Figura 1.\n\n{{img:1}}\n\nFigura 1 (Ilustrativa e sem escalas)  \nFigura 2 (Ilustrativa e sem escalas)\n\nQuando uma peça maciça, no formato de uma esfera de raio igual a 3cm, é mergulhada nesse recipiente até encostar no fundo, observa-se que o solvente cobre exatamente a esfera, conforme ilustra a Figura 2.\n\nSegundo as condições apresentadas, o raio \\(r\\), em cm, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(4\\sqrt{3}\\).",
+   "B": "\\(2\\sqrt{7}\\).",
+   "C": "\\(5\\sqrt{2}\\).",
+   "D": "\\(3\\sqrt{6}\\)."
+  }
+ },
+ "P9390-Q040": {
+  "motivo": "inequação transcrita em LaTeX conforme o recorte; imagem da alternativa A estava no enunciado e foi movida para a alternativa A; título QUÍMICA removido da D; gráficos mantidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o plano munido de um sistema de coordenadas cartesianas \\(x0y\\). Seja H o conjunto dos pontos \\(P(x, y)\\) desse plano, cujas coordenadas cartesianas \\((x, y)\\) satisfazem:\n\n\\(\\log_3 (x - y) < (\\log_3 12) - 1\\)\n\nAssinale, dentre as alternativas que seguem, a que melhor representa graficamente o conjunto H."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}",
+   "B": "{{img:2}}",
+   "C": "{{img:3}}",
+   "D": "{{img:4}}"
+  }
+ },
+ "P9390-Q042": {
+  "motivo": "conferido com o recorte: a figura (imagem) e o texto estão corretos; juntada a linha da fonte que estava partida",
+  "statement_sub": [
+   [
+    "raios-\\n\\natomicos",
+    "raios-atomicos"
+   ]
+  ]
+ },
+ "P9394-Q004": {
+  "motivo": "conferido com o recorte: tabela correta"
+ },
+ "P9394-Q020": {
+  "motivo": "alternativas são figuras desenhadas (mantidas como imagem), conferidas com o recorte; título GEOGRAFIA da próxima prova removido da D",
+  "alternativas": {
+   "D": "{{img:4}}"
+  }
+ },
+ "P9413-Q003": {
+  "motivo": "conferido com o recorte: tabela do segmento e tabela do código genético (imagem) corretas"
+ },
+ "P9413-Q004": {
+  "motivo": "conferido com o recorte: tabela correta"
+ },
+ "P9413-Q007": {
+  "motivo": "conferido com o recorte: quadro e alternativas corretos"
+ },
+ "P9413-Q072": {
+  "motivo": "conferido com o recorte: tabela correta; título QUÍMICA da próxima prova removido",
+  "apos_alternativas": ""
+ },
+ "P9415-Q008": {
+  "motivo": "conferido com o recorte: quadro correto; título FILOSOFIA da próxima prova removido",
+  "apos_alternativas": ""
+ },
+ "P9415-Q046-ING": {
+  "motivo": "o texto depois das alternativas é da QUESTÃO 47 (AlterEgo), colada pelo extrator: removido junto com a foto e a fonte 2; título QUESTÃO removido da alternativa D; Q046 conferida com o recorte",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "D": "there is a considerable decrease of fast-food restaurants all over the world."
+  },
+  "apos_alternativas": "",
+  "fontes": [
+   "Disponível em: <https://www.researchgate.net>. Acesso em: 23 maio 2021."
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9415-Q066": {
+  "motivo": "símbolos e frações transcritos em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(a\\), \\(b\\) e \\(c\\) três algarismos do conjunto \\(\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}\\). Sabendo-se que \\(a\\), \\(b\\) e \\(c\\) estão, nessa ordem, em progressão aritmética crescente, \\(a + b + c = 18\\) e \\(a \\times b \\times c = 162\\), a fração geratriz da dízima periódica \\(0,abcabc\\ldots\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{52}{111}\\).",
+   "B": "\\(\\dfrac{63}{111}\\).",
+   "C": "\\(\\dfrac{107}{111}\\).",
+   "D": "\\(\\dfrac{41}{111}\\)."
+  }
+ },
+ "P9415-Q067": {
+  "motivo": "inequação e intervalos transcritos em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O conjunto solução, no intervalo \\([0, 2\\pi]\\), da inequação trigonométrica \\(\\cos(2x) + 3\\cos(x) + 2 \\leq 0\\), é dada por"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left[\\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}\\right]\\).",
+   "B": "\\(\\left[\\dfrac{2\\pi}{3}, \\pi\\right]\\).",
+   "C": "\\(\\left[\\dfrac{\\pi}{3}, \\dfrac{5\\pi}{3}\\right]\\).",
+   "D": "\\(\\left[0, \\dfrac{\\pi}{3}\\right] \\cup \\left[\\dfrac{5\\pi}{3}, 2\\pi\\right]\\)."
+  }
+ },
+ "P9415-Q068": {
+  "motivo": "símbolos e alternativas transcritos em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere um polinômio de grau 3, escrito na forma fatorada \\(p(x) = a(x - x_1)(x - x_2)(x - x_3)\\), onde \\(a\\) é uma constante real e \\(x_1\\), \\(x_2\\) e \\(x_3\\) são suas raízes. Suponha-se que \\(p(0) = a\\) e \\(p(1 + i) = 0\\), onde \\(i^2 = -1\\), então é correto afirmar que uma raiz de \\(p(x)\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "0",
+   "B": "\\(-\\dfrac{1}{2}\\)",
+   "C": "\\(\\dfrac{1}{2}\\)",
+   "D": "2"
+  }
+ },
+ "P9415-Q072": {
+  "motivo": "símbolos e alternativas transcritos em LaTeX conforme o recorte; figura mantida; título QUÍMICA removido",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cone reto está inscrito num cubo de lado \\(\\ell\\), de modo que a base do cone esteja contida numa face do cubo, e uma esfera de raio \\(R\\) está inscrita neste cone, como ilustra a figura abaixo.\n\n{{img:1}}\n\nA razão entre o raio \\(R\\) e o lado \\(\\ell\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{5}-1}{4}\\).",
+   "B": "\\(\\dfrac{\\sqrt{5}+1}{4}\\).",
+   "C": "\\((\\sqrt{5}-1)\\pi\\).",
+   "D": "\\((\\sqrt{5}+1)\\pi\\)."
+  }
+ },
+ "P9418-Q003": {
+  "motivo": "conferido com o recorte: tabela correta"
+ },
+ "P9418-Q007": {
+  "motivo": "conferido com o recorte: tabela correta"
+ },
+ "P9418-Q073": {
+  "motivo": "conferido com o recorte: o endereço de internet é a fonte da figura (imagem com infográfico); texto correto"
+ },
+ "P9418-Q074": {
+  "motivo": "conferido com o recorte: o endereço de internet é a fonte da figura; texto correto"
+ },
+ "P9418-Q079": {
+  "motivo": "conferido com o recorte: o endereço de internet é a fonte da figura; texto correto"
+ },
+ "P9447-Q007": {
+  "motivo": "conferido com o recorte: tabela correta; juntado 'abre-se' que estava partido na quebra de linha",
+  "statement_sub": [
+   [
+    "abre- se",
+    "abre-se"
+   ]
+  ]
+ },
+ "P9452-Q002": {
+  "motivo": "conferido com o recorte: tabela correta"
+ },
+ "P9452-Q007": {
+  "motivo": "quatro quadros (imagens com texto) transcritos como tabelas conforme o recorte; texto solto reorganizado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os quadros I, II, III e IV apresentam os principais eventos (secreção, digestão, absorção e motilidade) que ocorrem em cada seção do trato gastrointestinal humano, conforme o alimento vai seguindo através dele.\n\n| Quadro I – Cavidade Oral e Esôfago | |\n|---|---|\n| **Secreção** | Saliva (glândulas salivares). |\n| **Digestão** | Carboidratos. |\n| **Absorção** | Nenhuma. |\n| **Motilidade** | Mistura por segmentação. Movimento de massa para propulsão. |\n\n| Quadro II – Estômago | |\n|---|---|\n| **Secreção** | HCl. Pepsinogênio e lipase gástrica. Muco e bicarbonato. Gastrina. Histamina. |\n| **Digestão** | Proteínas. Gorduras (mínima). |\n| **Absorção** | Água. Íons, minerais, vitaminas. |\n| **Motilidade** | Mistura peristáltica e propulsão. |\n\n| Quadro III – Intestino Delgado | |\n|---|---|\n| **Secreção** | Enzimas. Muco. Hormônios: colecistocinina, secretina, peptídeo inibidor gástrico e outros. Enzinas e bicarbonato (pâncreas exócrino). Bile (fígado, estocada na vesícula biliar). |\n| **Digestão** | Polipeptídeos, carboidratos e proteínas. Exceto ácidos nucleicos. |\n| **Absorção** | Aminoácidos e pequenos peptídeos. Monossacarídeos. Ácidos graxos, monoacilgliceróis, colesterol. Bases nitrogenadas. Água. Íons, minerais, vitaminas. |\n| **Motilidade** | Mistura e propulsão principalmente por segmentação. Alguma peristalse. |\n\n| Quadro IV – Intestino Grosso | |\n|---|---|\n| **Secreção** | Muco e bicarbonato. Gastrina e histamina. |\n| **Digestão** | Nenhuma (exceto por bactérias). |\n| **Absorção** | Íons, minerais, vitaminas. Água. Pequenas moléculas orgânicas produzidas pelas bactérias intestinais. |\n| **Motilidade** | Mistura segmental. Movimento de massa para propulsão. |\n\nQuais os quadros que apresentam equívocos nos eventos de secreção, digestão, absorção e motilidade, respectivamente?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9452-Q024": {
+  "motivo": "alternativas são setas/símbolos desenhados (mantidos como imagem), conferidas com o recorte; título GEOGRAFIA removido da D",
+  "alternativas": {
+   "D": "{{img:5}}"
+  }
+ },
+ "P9452-Q065": {
+  "motivo": "conferido com o recorte: texto e alternativas corretos"
+ },
+ "P9452-Q066": {
+  "motivo": "símbolos transcritos em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma função polinomial de segundo grau possui duas raízes complexas \\(z_1\\) e \\(z_2\\) cuja diferença entre ela é igual a \\(4i\\) e cujo produto é igual a 13. Nessas condições, o módulo da soma dessas duas raízes \\(|z_1 + z_2|\\) é igual a"
+   ]
+  ]
  }
 }
