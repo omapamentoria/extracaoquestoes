@@ -90,6 +90,14 @@ for ij in INTS:
                            "prova_completa_cor":c["caderno"],"prova_completa_ordem":r["numero"]} if COMPLETA else {})}
     def limpa(r):
         aplica(r); esp(r)
+        if corr.get("_soft_hifen"):   # hífen suave (U+00AD) do PDF: COM espaço depois = quebra de linha (ênclise mantém o hífen), SEM espaço = hífen da palavra
+            _CL={"se","me","te","lhe","lhes","nos","vos","o","a","os","as","lo","la","los","las","no","na","nas"}
+            def _sh(t):
+                t=re.sub(r"([A-Za-zÀ-ÿ]+)\xad\s+([A-Za-zÀ-ÿ]+)",lambda m:m.group(1)+("-" if m.group(2).lower() in _CL else "")+m.group(2),t or "")
+                t=re.sub(r"([A-Za-zÀ-ÿ]+)\xad([A-Za-zÀ-ÿ]+)",lambda m:m.group(1)+"-"+m.group(2),t)
+                return t.replace("\xad","")
+            r["statement"]=_sh(r["statement"]); r["apos_alternativas"]=_sh(r.get("apos_alternativas",""))
+            for a in r["alternativas"]: a["texto"]=_sh(a["texto"])
         TIT=r"\s*\*\*(?:LINGUAGENS|CIÊNCIAS|MATEMÁTICA)[^*]{0,60}TECNOLOGIAS\s+Questões de \d+ a \d+\*\*"
         for a in r["alternativas"]:
             a["texto"],n=re.subn(TIT,"",a["texto"]); rel["título de área retirado"]+=n

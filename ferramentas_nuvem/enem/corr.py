@@ -17,9 +17,10 @@ def aplica(r,corr):
     if not c: return
     for a,b in c.get("statement_sub",[]):
         n=re.subn(a,lambda m,b=b:b if m.group(0) or not _ja else "",r["statement"]) if False else _sub1(a,b,r["statement"],r["origem_texto"]); r["statement"]=n
-    for L,(a,b) in c.get("alt_sub",{}).items():
-        for x in r["alternativas"]:
-            if x["letra"]==L: n=re.subn(a,lambda m,b=b:b,x["texto"]); assert n[1]==1,(r["origem_texto"],L); x["texto"]=n[0]
+    for L,_ps in c.get("alt_sub",{}).items():
+        for (a,b) in (_ps if _ps and isinstance(_ps[0],list) else [_ps]):   # um par [regex,texto] ou uma lista de pares (aplicados em sequência)
+            for x in r["alternativas"]:
+                if x["letra"]==L: n=re.subn(a,lambda m,b=b:b,x["texto"]); assert n[1]==1,(r["origem_texto"],L); x["texto"]=n[0]
     for a,b in c.get("texto_sub",[]):   # troca em todo o texto da questao (enunciado, alternativas, apos); se nao achar, ja estava certo
         n=0
         for campo in ("statement","apos_alternativas"):

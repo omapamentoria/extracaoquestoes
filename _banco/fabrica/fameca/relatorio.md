@@ -1,6 +1,6 @@
 # Fábrica v2 — lote fameca
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:50 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 21:00 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -33,12 +33,12 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/fameca/`.
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 3.2 s
-- casa: 8.1 s
+- gabarito: 3.3 s
+- casa: 8.2 s
 - separa: 0.2 s
-- classifica: 45.8 s
-- publica: 25.3 s
-- verifica: 5.8 s
+- classifica: 50.6 s
+- publica: 28.0 s
+- verifica: 6.7 s
 
 ## Verificação
 

@@ -58,7 +58,13 @@
   ]
  },
  "P6414-Q083": {
-  "motivo": "A alternativa E termina com 'Leia a tirinha Calvin e Haroldo, de Bill Watterson, para responder às questões de 84 a 86', que é o cabeçalho do bloco seguinte e não faz parte da alternativa (recorte: E = '...por combater algumas bactérias benéficas.')."
+  "motivo": "A alternativa E termina com 'Leia a tirinha Calvin e Haroldo, de Bill Watterson, para responder às questões de 84 a 86', que é o cabeçalho do bloco seguinte e não faz parte da alternativa (recorte: E = '...por combater algumas bactérias benéficas.'). | 2ª conferência: Página do texto-base: 'upper-respiratory-tract' tinha hífen de quebra de linha duplicado.",
+  "statement_sub": [
+   [
+    "respiratory- -tract",
+    "respiratory-tract"
+   ]
+  ]
  },
  "P6418-Q011": {
   "motivo": "O '7' solto antes da imagem é o último valor do eixo vertical do gráfico, que o extrator cortou da imagem; a figura foi recortada de novo, inteira, da página 5 do PDF (com o 7) e o '7' solto saiu do texto.",
@@ -139,7 +145,7 @@
   ]
  },
  "P6380-Q010": {
-  "motivo": "alternativas são frações lidas no recorte: A 2/31, B 13/20, C 3/62, D 1/8, E 1/24 (B, D e E estavam vazias ou como imagem)",
+  "motivo": "alternativas são frações lidas no recorte: A 2/31, B 13/20, C 3/62, D 1/8, E 1/24 (B, D e E estavam vazias ou como imagem) | 2ª conferência: Itens da lista cortados ('toque o / quadrado') reunidos.",
   "alternativas": {
    "A": "\\(\\frac{2}{31}\\)",
    "B": "\\(\\frac{13}{20}\\)",
@@ -152,6 +158,16 @@
    4,
    5,
    6
+  ],
+  "statement_sub": [
+   [
+    "toque o\\n\\nquadrado marcado na fila anterior em um lado ou em um vértice;",
+    "toque o quadrado marcado na fila anterior em um lado ou em um vértice;"
+   ],
+   [
+    "toque o\\n\\nquadrado marcado na fila anterior em um lado ou em um vértice\\.",
+    "toque o quadrado marcado na fila anterior em um lado ou em um vértice."
+   ]
   ]
  },
  "P6380-Q011": {
@@ -260,7 +276,7 @@
   ]
  },
  "P6389-Q011": {
-  "motivo": "intervalo [0, π/2] e soma 3/2 estavam em imagens soltas; alternativas lidas: A 7π/6, B 5π/6, C 2π/3, D π/2, E 4π/3",
+  "motivo": "intervalo [0, π/2] e soma 3/2 estavam em imagens soltas; alternativas lidas: A 7π/6, B 5π/6, C 2π/3, D π/2, E 4π/3 | 2ª conferência: Frases cortadas ('a, b e c / são', 'a soma / a + b + c') reunidas.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+",
@@ -273,6 +289,14 @@
    [
     "vale\\s*, é correto",
     "vale \\(\\frac{3}{2}\\), é correto"
+   ],
+   [
+    "a, b e c\\n\\nsão",
+    "a, b e c são"
+   ],
+   [
+    "a soma\\n\\na \\+ b \\+ c vale",
+    "a soma a + b + c vale"
    ]
   ],
   "alternativas": {
@@ -293,7 +317,7 @@
   ]
  },
  "P6389-Q043": {
-  "motivo": "fórmulas do enunciado (R = ρ·L/D² e lado D/2) estavam em imagens pequenas; lidas no recorte",
+  "motivo": "fórmulas do enunciado (R = ρ·L/D² e lado D/2) estavam em imagens pequenas; lidas no recorte | 2ª conferência: Frase cortada 'L e / secção' reunida.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:3\\}\\}\\s+",
@@ -306,6 +330,10 @@
    [
     "quadrada de lado e\\s+os quatro",
     "quadrada de lado \\(\\frac{D}{2}\\) e os quatro"
+   ],
+   [
+    "L e\\n\\nsecção",
+    "L e secção"
    ]
   ],
   "remove_imagens": [
@@ -373,7 +401,7 @@
   ]
  },
  "P6394-Q007": {
-  "motivo": "faltavam o símbolo ℝ e a fórmula P = (−1)^n·a_0/a_n (imagens 1 e 2)",
+  "motivo": "faltavam o símbolo ℝ e a fórmula P = (−1)^n·a_0/a_n (imagens 1 e 2) | 2ª conferência: Frases cortadas ('com / a_i', 'raí- / zes') reunidas; índice a_{n–1}x^{n–1} do polinômio estava quebrado em vários sub/sup.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+",
@@ -386,6 +414,18 @@
    [
     "dado por\\s+\\{\\{img:2\\}\\}\\s+\\. Com",
     "dado por \\(P=\\dfrac{(-1)^{n}\\cdot a_{0}}{a_{n}}\\). Com"
+   ],
+   [
+    "a<sub>n</sub> <sub>–</sub> <sub>1</sub>x<sup>n</sup> <sup>–</sup> <sup>1</sup>",
+    "a<sub>n – 1</sub>x<sup>n – 1</sup>"
+   ],
+   [
+    "a<sub>0</sub>, com\\n\\na<sub>i</sub>",
+    "a<sub>0</sub>, com a<sub>i</sub>"
+   ],
+   [
+    "raí-\\n\\nzes",
+    "raízes"
    ]
   ],
   "remove_imagens": [
@@ -444,7 +484,7 @@
   ]
  },
  "P6399-Q037": {
-  "motivo": "velocidade v/2 no ponto A estava em imagem pequena solta; alternativas lidas: A 5/8·v²/g, B 1/4·v²/g, C 1/2·v²/g, D 3/8·v²/g, E 3/4·v²/g",
+  "motivo": "velocidade v/2 no ponto A estava em imagem pequena solta; alternativas lidas: A 5/8·v²/g, B 1/4·v²/g, C 1/2·v²/g, D 3/8·v²/g, E 3/4·v²/g | 2ª conferência: Hífen suave + espaço em 'energia' e parágrafo cortado.",
   "statement_sub": [
    [
     "\\A\\{\\{img:2\\}\\}\\s+",
@@ -453,6 +493,14 @@
    [
     "tem velocidade quando passa pelo ponto A",
     "tem velocidade \\(\\frac{v}{2}\\) quando passa pelo ponto A"
+   ],
+   [
+    "ener­ gia",
+    "energia"
+   ],
+   [
+    "sabendo\\n\\nque a esfera",
+    "sabendo que a esfera"
    ]
   ],
   "alternativas": {
@@ -512,7 +560,7 @@
   ]
  },
  "P6404-Q003": {
-  "motivo": "faltavam no enunciado as probabilidades 2/3 e 1/3 e a expressão binomial C(n,k)·2^k/3^n; alternativas (intervalos) lidas: A [1/3,1/2[; B [2/3,3/4[; C ]3/4,4/5[; D [1/2,2/3[; E ]1/4,1/3[ (a E está cortada embaixo no recorte, denominadores 4 e 3 parcialmente visíveis)",
+  "motivo": "faltavam no enunciado as probabilidades 2/3 e 1/3 e a expressão binomial C(n,k)·2^k/3^n; alternativas (intervalos) lidas: A [1/3,1/2[; B [2/3,3/4[; C ]3/4,4/5[; D [1/2,2/3[; E ]1/4,1/3[ (a E está cortada embaixo no recorte, denominadores 4 e 3 parcialmente visíveis) | 2ª conferência: Parágrafo cortado 'pro-/babilidades'.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+",
@@ -525,6 +573,10 @@
    [
     "P\\(k brancas\\) = vale à",
     "P(k brancas) = \\(\\binom{n}{k}\\cdot\\frac{2^{k}}{3^{n}}\\) equivale à"
+   ],
+   [
+    "pro-\\n\\nbabilidades",
+    "probabilidades"
    ]
   ],
   "alternativas": {
@@ -544,7 +596,7 @@
   ]
  },
  "P6404-Q005": {
-  "motivo": "a definição por casos da matriz A (cos²(iπ)+sen²(iπ) se i=j; log10([tg 45°]^(i−j)) se i≠j) estava na imagem 1; alternativas lidas: A 1/2, B 2, C −1, D 0, E 1 (D e E estavam vazias)",
+  "motivo": "a definição por casos da matriz A (cos²(iπ)+sen²(iπ) se i=j; log10([tg 45°]^(i−j)) se i≠j) estava na imagem 1; alternativas lidas: A 1/2, B 2, C −1, D 0, E 1 (D e E estavam vazias) | 2ª conferência: Parágrafo cortado.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+",
@@ -553,6 +605,10 @@
    [
     "todo i, j ∈ \\{1, 2\\}, que, ∀",
     "todo i, j ∈ {1, 2}, \\(a_{ij}=\\begin{cases}\\cos^{2}(i\\pi)+\\operatorname{sen}^{2}(i\\pi), & \\text{se } i=j\\\\ \\log_{10}\\left(\\left[\\operatorname{tg}(45^{\\circ})\\right]^{i-j}\\right), & \\text{se } i\\neq j\\end{cases}\\). É dado que, ∀"
+   ],
+   [
+    "tal que, para\\n\\ntodo i",
+    "tal que, para todo i"
    ]
   ],
   "alternativas": {
@@ -791,7 +847,7 @@
   ]
  },
  "P6422-Q044": {
-  "motivo": "faltava a fórmula E_n = −m·e⁴/(n²·8·ε0²·h²) (imagem 1); alternativas lidas: A nE1, B (1/n)E1, C (1/n²)E1, D n²E1, E 2nE1",
+  "motivo": "faltava a fórmula E_n = −m·e⁴/(n²·8·ε0²·h²) (imagem 1); alternativas lidas: A nE1, B (1/n)E1, C (1/n²)E1, D n²E1, E 2nE1 | 2ª conferência: Pagina: 'n = 1 corres-/ponde' cortado; unido.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+",
@@ -800,6 +856,10 @@
    [
     "dada por\\s+, com n",
     "dada por \\(E_{n}=-\\dfrac{m\\cdot e^{4}}{n^{2}\\cdot 8\\cdot\\varepsilon_{0}^{2}\\cdot h^{2}}\\), com n"
+   ],
+   [
+    "corres-\\n\\nponde",
+    "corresponde"
    ]
   ],
   "alternativas": {
@@ -855,7 +915,7 @@
   ]
  },
  "P6427-Q037": {
-  "motivo": "vetores peso P e forças de sustentação F_D e F_E estavam perdidos no texto e nas alternativas (imagens pequenas 3, 5, 6, 7); reescritos com KaTeX; imagens 1, 2, 4 e 8 (partes do desenho do avião) ficam",
+  "motivo": "vetores peso P e forças de sustentação F_D e F_E estavam perdidos no texto e nas alternativas (imagens pequenas 3, 5, 6, 7); reescritos com KaTeX; imagens 1, 2, 4 e 8 (partes do desenho do avião) ficam | 2ª conferência: Paragrafo da primeira frase cortado em varias linhas; unido. Alternativas A, B, C truncadas (faltava 'F_E' e ponto); 'pode-se' com hifen.",
   "statement_sub": [
    [
     "aeronave,\\s+, e as forças",
@@ -864,6 +924,34 @@
    [
     "asas,\\s+e\\s+, de",
     "asas, \\(\\vec{F_D}\\) e \\(\\vec{F_E}\\), de"
+   ],
+   [
+    "(?<=e com)\\n\\n(?=velocidade)",
+    " "
+   ],
+   [
+    "(?<=e as forças)\\n\\n(?=de sustentação)",
+    " "
+   ],
+   [
+    "(?<=, de)\\n\\n(?=mesma)",
+    " "
+   ],
+   [
+    "(?<=que contém)\\n\\n(?=as asas)",
+    " "
+   ],
+   [
+    "(?<=únicas forças)\\n\\n(?=sobre a aeronave)",
+    " "
+   ],
+   [
+    "(?<=no instante)\\n\\n(?=mostrado)",
+    " "
+   ],
+   [
+    "pode­se$",
+    "pode-se"
    ]
   ],
   "alternativas": {
@@ -963,7 +1051,7 @@
   ]
  },
  "P6431-Q044": {
-  "motivo": "faltavam no enunciado os símbolos ⊗ (para dentro) e ⊙ (para fora); alternativas são desenhos (⊗, setas, ⊙) e continuam como imagens",
+  "motivo": "faltavam no enunciado os símbolos ⊗ (para dentro) e ⊙ (para fora); alternativas são desenhos (⊗, setas, ⊙) e continuam como imagens | 2ª conferência: Frase cortada ('contem os fios' / 'e a direita'); unida.",
   "statement_sub": [
    [
     "\\A\\{\\{img:2\\}\\}\\s+",
@@ -976,6 +1064,10 @@
    [
     "o símbolo\\s+representa um vetor perpendicular a essa folha e com sentido para fora",
     "o símbolo \\(\\odot\\) representa um vetor perpendicular a essa folha e com sentido para fora"
+   ],
+   [
+    "(?<=contém os fios)\\n\\n(?=e à direita)",
+    " "
    ]
   ],
   "remove_imagens": [
@@ -983,7 +1075,7 @@
   ]
  },
  "P6435-Q001": {
-  "motivo": "faltavam no enunciado as razões 11/14 e 11/15 (imagens 1 e 2)",
+  "motivo": "faltavam no enunciado as razões 11/14 e 11/15 (imagens 1 e 2) | 2ª conferência: Paragrafos cortados; unidos.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+",
@@ -996,6 +1088,14 @@
    [
     "foi \\. Na\\n\\nsegunda-feira",
     "foi \\(\\frac{11}{15}\\). Na\n\nsegunda-feira"
+   ],
+   [
+    "(?<=Na terça-feira,)\\n\\n(?=chegaram)",
+    " "
+   ],
+   [
+    "(?<=foi \\\\\\(\\\\frac\\{11\\}\\{15\\}\\\\\\)\\. Na)\\n\\n(?=segunda-feira)",
+    " "
    ]
   ],
   "remove_imagens": [
@@ -1004,7 +1104,7 @@
   ]
  },
  "P6435-Q004": {
-  "motivo": "faltava no enunciado a probabilidade 4/19 (imagem 1)",
+  "motivo": "faltava no enunciado a probabilidade 4/19 (imagem 1) | 2ª conferência: Paragrafo cortado; unido.",
   "statement_sub": [
    [
     "\\A\\{\\{img:1\\}\\}\\s+",
@@ -1013,6 +1113,10 @@
    [
     "é igual a a probabilidade",
     "é igual a \\(\\frac{4}{19}\\) a probabilidade"
+   ],
+   [
+    "(?<=ser da)\\n\\n(?=escola B)",
+    " "
    ]
   ],
   "remove_imagens": [
@@ -1084,11 +1188,15 @@
   ]
  },
  "P6385-Q044": {
-  "motivo": "fórmula lida no recorte: B_1 = μ · I_1/(2·π·d_1)",
+  "motivo": "fórmula lida no recorte: B_1 = μ · I_1/(2·π·d_1) | 2ª conferência: Frase cortada 'do fio / é dada' reunida.",
   "statement_sub": [
    [
     "B<sub>1</sub>\\ \\\\\\(\\\\frac\\{I_\\{1\\}\\}\\{2\\\\,•\\\\,\\(cid:30\\)\\\\,•\\\\,d_\\{1\\}\\}\\\\\\),\\ sendo\\ µ\\ uma\\ constante\\.\\\n\\\n\\(cid:28\\)\\ \\(cid:29\\)\\ •",
     "B<sub>1</sub> = µ · \\(\\frac{I_{1}}{2\\cdot\\pi\\cdot d_{1}}\\), sendo µ uma constante."
+   ],
+   [
+    "do fio\\n\\né dada",
+    "do fio é dada"
    ]
   ]
  },
@@ -1118,7 +1226,7 @@
   ]
  },
  "P6399-Q006": {
-  "motivo": "alternativas lidas no recorte (ampliado): A y(t)=3000/2t; B 3000·2^t; C 3000+2t; D 3000−2t; E 3000·2^(−t)",
+  "motivo": "alternativas lidas no recorte (ampliado): A y(t)=3000/2t; B 3000·2^t; C 3000+2t; D 3000−2t; E 3000·2^(−t) | 2ª conferência: Parágrafos cortados juntados.",
   "alternativas": {
    "A": "\\(y(t)=\\frac{3000}{2t}\\)",
    "B": "\\(y(t)=3000\\cdot 2^{t}\\)",
@@ -1132,14 +1240,32 @@
    3,
    4,
    5
+  ],
+  "statement_sub": [
+   [
+    "equação\\n\\n(?=log<sub>2017</sub> \\(3000\\))",
+    "equação "
+   ],
+   [
+    "existente\\n\\nentre y",
+    "existente entre y"
+   ]
   ]
  },
  "P6404-Q009": {
-  "motivo": "faltava V_ESF = (4/3)π³ — copiado como está impresso no recorte (aparece π³, sem o r); alternativas lidas: A ∛(2π); B ∛(4π/3); C 1/∛(2π); D 1/∛π; E ∛(3/4π)",
+  "motivo": "faltava V_ESF = (4/3)π³ — copiado como está impresso no recorte (aparece π³, sem o r); alternativas lidas: A ∛(2π); B ∛(4π/3); C 1/∛(2π); D 1/∛π; E ∛(3/4π) | 2ª conferência: Parágrafos cortados juntados.",
   "statement_sub": [
    [
     "\\{\\{img:1\\}\\}\\s+V<sub>ESF</sub> = ,",
     "V<sub>ESF</sub> = \\(\\frac{4}{3}\\pi^{3}\\),"
+   ],
+   [
+    "cubo e\\n\\n(?=V<sub>ESF)",
+    "cubo e "
+   ],
+   [
+    "dois\\n\\nsólidos",
+    "dois sólidos"
    ]
   ],
   "alternativas": {
@@ -1159,7 +1285,7 @@
   ]
  },
  "P6414-Q004": {
-  "motivo": "faltavam no enunciado as frações 2/3, 3/5 e 2/3",
+  "motivo": "faltavam no enunciado as frações 2/3, 3/5 e 2/3 | 2ª conferência: Parágrafos cortados juntados (typo 'probalilidade' é da própria prova, mantido).",
   "statement_sub": [
    [
     "Em uma turma, dos alunos",
@@ -1172,6 +1298,22 @@
    [
     "é de \\. Então",
     "é de \\(\\frac{2}{3}\\). Então"
+   ],
+   [
+    "também\\n\\n(?=jogam vôlei\\. Nessa)",
+    "também "
+   ],
+   [
+    "acaso,\\n\\n(?=a probalilidade)",
+    "acaso, "
+   ],
+   [
+    "vôlei\\n\\n(?=é de )",
+    "vôlei "
+   ],
+   [
+    "dos\\n\\n(?=que também jogam futebol é)",
+    "dos "
    ]
   ]
  },
@@ -1288,11 +1430,31 @@
   }
  },
  "P6427-Q001": {
-  "motivo": "faltava no enunciado a razão 4/9",
+  "motivo": "faltava no enunciado a razão 4/9 | 2ª conferência: Paragrafos cortados no meio das frases; unidos.",
   "statement_sub": [
    [
     "basquetebol é \\. Se apenas",
     "basquetebol é \\(\\frac{4}{9}\\). Se apenas"
+   ],
+   [
+    "(?<=futebol)\\n\\n(?=ou basquetebol)",
+    " "
+   ],
+   [
+    "(?<=uma das)\\n\\n(?=modalidades)",
+    " "
+   ],
+   [
+    "(?<=do futebol)\\n\\n(?=e do basquetebol)",
+    " "
+   ],
+   [
+    "(?<=dos alunos pratica)\\n\\n(?=as duas)",
+    " "
+   ],
+   [
+    "(?<=que pratica apenas)\\n\\n(?=basquetebol é)",
+    " "
    ]
   ]
  },
@@ -1624,31 +1786,63 @@
   ]
  },
  "P6422-Q072": {
-  "motivo": "Recorte conferido: hífen é só quebra de linha; des-/cansada = descansada",
+  "motivo": "Recorte conferido: hífen é só quebra de linha; des-/cansada = descansada | 2ª conferência: Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
   "statement_sub": [
    [
     "des-cansada",
     "descansada"
+   ],
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
    ]
   ]
  },
  "P6422-Q073": {
-  "motivo": "Recorte conferido: hífen é só quebra de linha; tre-/cos = trecos",
+  "motivo": "Recorte conferido: hífen é só quebra de linha; tre-/cos = trecos | 2ª conferência: Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
   "alt_sub": {
    "C": [
     "tre-cos",
     "trecos"
    ]
-  }
+  },
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
  },
  "P6422-Q081": {
-  "motivo": "Recorte conferido: hífen é só quebra de linha; randô-/micos = randômicos",
+  "motivo": "Recorte conferido: hífen é só quebra de linha; randô-/micos = randômicos | 2ª conferência: Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
   "alt_sub": {
    "B": [
     "randô-micos",
     "randômicos"
    ]
-  }
+  },
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
  },
  "P6431-Q041": {
   "motivo": "Recorte conferido: hífen é só quebra de linha; desenro-/lado = desenrolado",
@@ -1678,12 +1872,19 @@
   ]
  },
  "P6435-Q040": {
-  "motivo": "Recorte conferido: hífen é só quebra de linha; ra-/dioelétrico = radioelétrico",
+  "motivo": "Recorte conferido: hífen é só quebra de linha; ra-/dioelétrico = radioelétrico | 2ª conferência: Imagem traz so cabecalho + linha UHF (100-1000 mm), e as demais linhas ficaram soltas; tabela completa reconstruida conforme a pagina. | 2ª conferência: a imagem 1 (só o cabeçalho e a linha UHF) foi substituída pela tabela inteira",
   "statement_sub": [
    [
     "ra-dioelétrico",
     "radioelétrico"
+   ],
+   [
+    "\\{\\{img:1\\}\\}[\\s\\S]*?1 – 10 km(?=\\n\\nConsidere)",
+    "| Tipo de onda | Comprimento de onda |\n|---|---|\n| UHF: frequência ultra-alta | 100 – 1 000 mm |\n| VHF: frequência muito alta | 1 – 10 m |\n| HF: frequência alta | 10 – 100 m |\n| MF: frequência média | 100 – 1 000 m |\n| LF: frequência baixa | 1 – 10 km |"
    ]
+  ],
+  "remove_imagens": [
+   1
   ]
  },
  "P6435-Q049": {
@@ -1700,7 +1901,7 @@
   "apos_alternativas": ""
  },
  "P6380-Q057": {
-  "motivo": "No recorte, o enunciado diz Na2SO4 (aq) com o 4 subscrito e 'coeficientes' sem o 4 solto; o texto depois das alternativas é o início da questão 58/59 (tabela de elementos). A fonte (Ucko) é da tabela dessa outra questão.",
+  "motivo": "No recorte, o enunciado diz Na2SO4 (aq) com o 4 subscrito e 'coeficientes' sem o 4 solto; o texto depois das alternativas é o início da questão 58/59 (tabela de elementos). A fonte (Ucko) é da tabela dessa outra questão. | 2ª conferência: 'Sabendo­se' com hífen suave: restaurado 'Sabendo-se'.",
   "apos_alternativas": "",
   "statement_sub": [
    [
@@ -1710,6 +1911,10 @@
    [
     "coeficien\\W*<sup>4</sup>\\s*tes",
     "coeficientes"
+   ],
+   [
+    "Sabendo­se",
+    "Sabendo-se"
    ]
   ]
  },
@@ -1754,7 +1959,7 @@
   "apos_alternativas": ""
  },
  "P6385-Q071": {
-  "motivo": "No recorte as duas lacunas aparecem como linhas em branco ('relação de ____ entre o passado...' e 'cada vez mais ____ ao longo do poema'), perdidas na extração. O texto depois das alternativas é o conto 'O espelho' (72 a 74), cuja fonte também sai.",
+  "motivo": "No recorte as duas lacunas aparecem como linhas em branco ('relação de ____ entre o passado...' e 'cada vez mais ____ ao longo do poema'), perdidas na extração. O texto depois das alternativas é o conto 'O espelho' (72 a 74), cuja fonte também sai. | 2ª conferência: Lacunas já presentes e conferem com a página. Estrofe 1 do poema era um bloco único na página: versos reunidos.",
   "apos_alternativas": "",
   "statement_sub": [
    [
@@ -1764,6 +1969,10 @@
    [
     "cada vez mais  \\nao longo",
     "cada vez mais __________ ao longo"
+   ],
+   [
+    "virtude\\.\\n\\nMas há uma hora em que os bares se fecham\\n\\ne todas",
+    "virtude.  \nMas há uma hora em que os bares se fecham  \ne todas"
    ]
   ]
  },
@@ -2052,7 +2261,13 @@
   "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
  },
  "P6427-Q007": {
-  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir. | 2ª conferência: Primeira linha 'Sabendo que sen β = ..., a area do retan-' perdida; reposta.",
+  "statement_sub": [
+   [
+    "(?m)^gulo ABCD é",
+    "Sabendo que sen β = \\(\\frac{2\\sqrt{13}}{13}\\) e cos β = \\(\\frac{3\\sqrt{13}}{13}\\), a área do retângulo ABCD é"
+   ]
+  ]
  },
  "P6427-Q016": {
   "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
@@ -2151,6 +2366,697 @@
   ],
   "fontes": [
    "(*Armandinho cinco*, 2015.)"
+  ]
+ },
+ "_soft_hifen": true,
+ "P6380-Q040": {
+  "motivo": "Página confere; cabeçalho da tabela estava embaralhado (líquido / calor específico cal/(g·ºC) / temperatura inicial (ºC)); reordenado.",
+  "statement_sub": [
+   [
+    "calor específico  \\ntemperatura inicial líquido  \\ncal/\\(g ⋅ ºC\\)  \\n\\(ºC\\)  \\nA",
+    "líquido  \ncalor específico cal/(g ⋅ ºC)  \ntemperatura inicial (ºC)  \nA"
+   ]
+  ]
+ },
+ "P6380-Q042": {
+  "motivo": "Tabela com rótulos A-D depois dos valores: reordenado (letra, valor). Expoente 10^-19 com marcação ** quebrada corrigido; hífens suaves e 'Realiza-se' restaurados.",
+  "statement_sub": [
+   [
+    "– 2 × 10<sup>19</sup> ⋅ e\\n\\nA\\n\\n\\+ 6 × 10<sup>18</sup> ⋅ e  \\nB\\n\\n– 5 × 10<sup>18</sup> ⋅ e\\n\\nC\\n\\n– 7 × 10<sup>18</sup> ⋅ e\\n\\nD\\n\\n(?=Realiza)",
+    "A  \n– 2 × 10<sup>19</sup> ⋅ e\n\nB  \n+ 6 × 10<sup>18</sup> ⋅ e\n\nC  \n– 5 × 10<sup>18</sup> ⋅ e\n\nD  \n– 7 × 10<sup>18</sup> ⋅ e\n\n"
+   ],
+   [
+    "inicial­ mente",
+    "inicialmente"
+   ],
+   [
+    "indi­ cados",
+    "indicados"
+   ],
+   [
+    "Realiza­se",
+    "Realiza-se"
+   ],
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>19</sup>",
+    "10<sup>–19</sup>"
+   ]
+  ]
+ },
+ "P6380-Q056": {
+  "motivo": "Página confere; só hífens suaves nas alternativas A e D ('absor­ ção', 'ab­ sorção').",
+  "alt_sub": {
+   "A": [
+    [
+     "absor­ ção",
+     "absorção"
+    ]
+   ],
+   "D": [
+    [
+     "ab­ sorção",
+     "absorção"
+    ]
+   ]
+  }
+ },
+ "P6380-Q058": {
+  "motivo": "Página confere; hífen suave 'ele­ mentos' no texto-base corrigido.",
+  "statement_sub": [
+   [
+    "ele­ mentos",
+    "elementos"
+   ]
+  ]
+ },
+ "P6380-Q059": {
+  "motivo": "Página confere; hífen suave 'ele­ mentos' no texto-base corrigido.",
+  "statement_sub": [
+   [
+    "ele­ mentos",
+    "elementos"
+   ]
+  ]
+ },
+ "P6380-Q064": {
+  "motivo": "Página mostra 3 lacunas (a ___ que tem a função de ___ a energia de ativação, ___ a velocidade de reação); repostas e frase reunida. Também 'inalte-rados' do texto-base (quebra de linha).",
+  "statement_sub": [
+   [
+    "Na equação, a lipase refere­se a\\n\\nque tem a função de\\n\\na energia de ativação,\\n\\na velocidade de reação\\.",
+    "Na equação, a lipase refere-se a __________ que tem a função de __________ a energia de ativação, __________ a velocidade de reação."
+   ],
+   [
+    "inalte-\\* \\*rados",
+    "inalterados"
+   ]
+  ]
+ },
+ "P6385-Q039": {
+  "motivo": "Frase cortada: 'especí-' + 'ficos' reunida em 'específicos'.",
+  "statement_sub": [
+   [
+    "especí-\\n\\nficos",
+    "específicos"
+   ]
+  ]
+ },
+ "P6385-Q070": {
+  "motivo": "Na página a 1ª estrofe do poema é um bloco único; versos 'Mas há uma hora...' / 'e todas as virtudes...' estavam separados como parágrafos; passados a quebras de verso.",
+  "statement_sub": [
+   [
+    "virtude\\.\\n\\nMas há uma hora em que os bares se fecham\\n\\ne todas",
+    "virtude.  \nMas há uma hora em que os bares se fecham  \ne todas"
+   ]
+  ]
+ },
+ "P6385-Q074": {
+  "motivo": "Texto de Guimarães Rosa: 'crê- -se' (quebra de linha da página) corrigido para 'crê-se'.",
+  "statement_sub": [
+   [
+    "crê- -se",
+    "crê-se"
+   ]
+  ]
+ },
+ "P6389-Q004": {
+  "motivo": "Frase '(situação) / no tempo k' cortada: reunida.",
+  "statement_sub": [
+   [
+    "\\(situação\\)\\n\\nno tempo",
+    "(situação) no tempo"
+   ]
+  ]
+ },
+ "P6389-Q005": {
+  "motivo": "Página: 'Considere π = 3, √3 = 1,7 e que M(0, 10)...'; faltava √3 = 1,7 e a frase estava cortada.",
+  "statement_sub": [
+   [
+    "π = 3,\\n\\ne que M",
+    "π = 3, \\(\\sqrt{3}\\) = 1,7 e que M"
+   ]
+  ]
+ },
+ "P6394-Q071": {
+  "motivo": "Conto 'Sabina': linhas quebradas da página reunidas ('casemo-nos', 'que te lançou', 'para me não importar', 'se olha sem ver'); 'Amemo- -nos' -> 'Amemo-nos' (p. confere em Q072/Q073).",
+  "statement_sub": [
+   [
+    "case-\\n\\nmo-nos!",
+    "casemo-nos!"
+   ],
+   [
+    "entusiasmo que\\n\\nte lançou",
+    "entusiasmo que te lançou"
+   ],
+   [
+    "independente para me\\n\\nnão importar",
+    "independente para me não importar"
+   ],
+   [
+    "em que se olha\\n\\nsem ver",
+    "em que se olha sem ver"
+   ],
+   [
+    "Amemo- -nos, e deixemos",
+    "Amemo-nos, e deixemos"
+   ]
+  ]
+ },
+ "P6394-Q072": {
+  "motivo": "Conto 'Sabina': linhas quebradas da página reunidas ('casemo-nos', 'que te lançou', 'para me não importar', 'se olha sem ver'); 'Amemo- -nos' -> 'Amemo-nos' (p. confere em Q072/Q073).",
+  "statement_sub": [
+   [
+    "case-\\n\\nmo-nos!",
+    "casemo-nos!"
+   ],
+   [
+    "entusiasmo que\\n\\nte lançou",
+    "entusiasmo que te lançou"
+   ],
+   [
+    "independente para me\\n\\nnão importar",
+    "independente para me não importar"
+   ],
+   [
+    "em que se olha\\n\\nsem ver",
+    "em que se olha sem ver"
+   ],
+   [
+    "Amemo- -nos, e deixemos",
+    "Amemo-nos, e deixemos"
+   ]
+  ]
+ },
+ "P6394-Q073": {
+  "motivo": "Conto 'Sabina': linhas quebradas da página reunidas ('casemo-nos', 'que te lançou', 'para me não importar', 'se olha sem ver'); 'Amemo- -nos' -> 'Amemo-nos' (p. confere em Q072/Q073).",
+  "statement_sub": [
+   [
+    "case-\\n\\nmo-nos!",
+    "casemo-nos!"
+   ],
+   [
+    "entusiasmo que\\n\\nte lançou",
+    "entusiasmo que te lançou"
+   ],
+   [
+    "independente para me\\n\\nnão importar",
+    "independente para me não importar"
+   ],
+   [
+    "em que se olha\\n\\nsem ver",
+    "em que se olha sem ver"
+   ],
+   [
+    "Amemo- -nos, e deixemos",
+    "Amemo-nos, e deixemos"
+   ]
+  ]
+ },
+ "P6399-Q019": {
+  "motivo": "Página: parágrafos cortados na chave dicotômica e hífens do nome peixe-boi-da-amazônia (hífen suave no banco).",
+  "statement_sub": [
+   [
+    "\\*Dendrobates\\*\\n\\n(?=\\*tinctorius)",
+    "*Dendrobates* "
+   ],
+   [
+    "separados –\\n\\n(?=\\*Podocnemis)",
+    "separados – "
+   ],
+   [
+    "\\(siga\\n\\npara 4\\)",
+    "(siga para 4)"
+   ],
+   [
+    "peixe­boi­da­amazônia(?= pode)",
+    "peixe-boi-da-amazônia"
+   ],
+   [
+    "peixe­boi­da­amazônia(?= é)",
+    "peixe-boi-da-amazônia"
+   ]
+  ]
+ },
+ "P6408-Q015": {
+  "motivo": "Página mostra três lacunas na frase; o banco perdeu as linhas.",
+  "statement_sub": [
+   [
+    "(?<=números 1 e 2 são, respectivamente,)\\s+e\\s+, sendo que a organela 2 tem a função de\\s+\\.",
+    " __________ e __________, sendo que a organela 2 tem a função de __________."
+   ]
+  ]
+ },
+ "P6408-Q084": {
+  "motivo": "Página: 'pode ser substituído' (faltava 'pode'); termo sublinhado 'could' estava como fração.",
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{could\\}\\{pode\\}\\\\\\)",
+    "<u>could</u>"
+   ],
+   [
+    "sublinhado\\n\\nser substituído",
+    "sublinhado pode ser substituído"
+   ]
+  ]
+ },
+ "P6414-Q056": {
+  "motivo": "Parágrafo cortado ('combinado com o' / 'oxigênio;').",
+  "statement_sub": [
+   [
+    "combinado com o\\n\\noxigênio",
+    "combinado com o oxigênio"
+   ]
+  ]
+ },
+ "P6414-Q059": {
+  "motivo": "Página mostra três lacunas; o banco perdeu as linhas.",
+  "statement_sub": [
+   [
+    "atua como\\s+\\. O enxofre é\\s+a SO<sub>2</sub>, que pode ser neutralizado pelo\\s+, antes",
+    "atua como __________. O enxofre é __________ a SO<sub>2</sub>, que pode ser neutralizado pelo __________, antes"
+   ]
+  ]
+ },
+ "P6414-Q062": {
+  "motivo": "Parágrafos cortados juntados; asteriscos soltos nos expoentes negativos removidos (página: 10^-4, 10^-1, 10^-2, mol^-1, K^-1).",
+  "statement_sub": [
+   [
+    "recipiente\\n\\nfechado",
+    "recipiente fechado"
+   ],
+   [
+    "equilí-\\n\\nbrio",
+    "equilíbrio"
+   ],
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>4</sup>",
+    "10<sup>–4</sup>"
+   ],
+   [
+    "10 \\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "10<sup>–1</sup>"
+   ],
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>2</sup>",
+    "10<sup>–2</sup>"
+   ],
+   [
+    "mol\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "mol<sup>–1</sup>"
+   ],
+   [
+    "K\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "K<sup>–1</sup>"
+   ]
+  ]
+ },
+ "P6414-Q063": {
+  "motivo": "Parágrafos cortados juntados; seta da reação (⟶) perdida na equação.",
+  "statement_sub": [
+   [
+    "ácido\\n\\n(?=sulfúrico \\(H)",
+    "ácido "
+   ],
+   [
+    "alumí-\\n\\nnio metálico\\. A reação entre o metacaulim e o ácido sulfúrico\\n\\né representada",
+    "alumínio metálico. A reação entre o metacaulim e o ácido sulfúrico é representada"
+   ],
+   [
+    "(?<=3H<sub>2</sub>SO<sub>4</sub>)  \\n(?=Aℓ<sub>2</sub>\\(SO<sub>4</sub>\\)<sub>3</sub> \\+ 2SiO)",
+    " → "
+   ]
+  ]
+ },
+ "P6418-Q003": {
+  "motivo": "Pagina mostra texto corrido; paragrafos cortados em 'cuja'/'por' unidos.",
+  "statement_sub": [
+   [
+    "cuja\\n\\nsoma",
+    "cuja soma"
+   ],
+   [
+    "por\\n\\nx – 1",
+    "por x – 1"
+   ]
+  ]
+ },
+ "P6418-Q021": {
+  "motivo": "Pagina tem 4 lacunas (tinha __, havia __, necessarios __, apresenta __); repostas e paragrafos unidos.",
+  "statement_sub": [
+   [
+    "tinha\\n\\nnucleotídeos e",
+    "tinha __________ nucleotídeos e"
+   ],
+   [
+    "havia\\n\\nnucleotídeos\\.",
+    "havia __________ nucleotídeos."
+   ],
+   [
+    "necessários\\n\\nRNA",
+    "necessários __________ RNA"
+   ],
+   [
+    "apresenta  \\nanticódon",
+    "apresenta __________ anticódon"
+   ]
+  ]
+ },
+ "P6418-Q063": {
+  "motivo": "Pagina tem 4 lacunas (composto __, reacao do __, composto __, igual a __); repostas.",
+  "statement_sub": [
+   [
+    "o composto  \\n, formado pela reação do\\n\\ncom o",
+    "o composto __________, formado pela reação do __________ com o"
+   ],
+   [
+    "e o composto\\n\\n, no qual",
+    "e o composto __________, no qual"
+   ],
+   [
+    "igual a\\n\\n\\.",
+    "igual a __________."
+   ]
+  ]
+ },
+ "P6418-Q077": {
+  "motivo": "Pagina: 'tensões do ____, procurou'; lacuna reposta.",
+  "statement_sub": [
+   [
+    "tensões do\\n\\n, procurou",
+    "tensões do __________, procurou"
+   ]
+  ]
+ },
+ "P6422-Q005": {
+  "motivo": "Pagina: 'x, y, z e w' corrido; paragrafo unido. Alternativa E trazia '**4**' espurio (pagina: '14.').",
+  "statement_sub": [
+   [
+    "z e\\n\\nw são",
+    "z e w são"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    [
+     "14\\. \\*\\*4\\*\\*",
+     "14."
+    ]
+   ]
+  }
+ },
+ "P6422-Q015": {
+  "motivo": "Pagina tem 2 lacunas ('basico as __ e', 'pois __ as relacoes'); repostas.",
+  "statement_sub": [
+   [
+    "básico as\\n\\ne é",
+    "básico as __________ e é"
+   ],
+   [
+    "pois\\n\\nas relações",
+    "pois __________ as relações"
+   ]
+  ]
+ },
+ "P6422-Q061": {
+  "motivo": "Paragrafos cortados unidos (bacteriostaticos, seculo, de acordo com, formacao de); seta da reacao perdida reposta.",
+  "statement_sub": [
+   [
+    "bacteriostá-\\n\\nticos",
+    "bacteriostáticos"
+   ],
+   [
+    "sécu-\\n\\nlo",
+    "século"
+   ],
+   [
+    "de acordo\\n\\ncom",
+    "de acordo com"
+   ],
+   [
+    "\\(\\*g\\*\\)  \\nNH",
+    "(*g*) \\(\\longrightarrow\\) NH"
+   ],
+   [
+    "formação\\n\\nde 1 mol",
+    "formação de 1 mol"
+   ]
+  ]
+ },
+ "P6422-Q066": {
+  "motivo": "Pagina tem 2 lacunas (funcao organica __ e ... molecula __.); repostas.",
+  "statement_sub": [
+   [
+    "função orgânica\\n\\ne o subproduto",
+    "função orgânica __________ e o subproduto"
+   ],
+   [
+    "molécula  \\n\\.",
+    "molécula __________."
+   ]
+  ]
+ },
+ "P6422-Q068": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q069": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q070": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q071": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos. Sublinhado na pagina cobre 'que exige tudo'.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ],
+   [
+    "<u>que exige</u> tudo",
+    "<u>que exige tudo</u>"
+   ]
+  ]
+ },
+ "P6422-Q074": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q078": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q079": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q080": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q082": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido. Pagina sublinha so 'rather than' (aspas fora).",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ],
+   [
+    "<u>“rather than</u>",
+    "“<u>rather than</u>"
+   ]
+  ]
+ },
+ "P6422-Q083": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q084": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido. Alternativa A tinha 'high- -flying'; pagina: 'high-flying' (quebra de linha).",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    [
+     "high- -flying",
+     "high-flying"
+    ]
+   ]
+  }
+ },
+ "P6427-Q008": {
+  "motivo": "Pagina: primeira linha 'Sabendo que o perimetro do triangulo ABC e 400/9 cm, o maior' foi perdida; reposta.",
+  "statement_sub": [
+   [
+    "(?m)^lado do triângulo APQ mede",
+    "Sabendo que o perímetro do triângulo ABC é \\(\\frac{400}{9}\\) cm, o maior lado do triângulo APQ mede"
+   ]
+  ]
+ },
+ "P6427-Q031": {
+  "motivo": "Duas lacunas repostas; alternativa A estava truncada (pagina: '...emissoes de gases do efeito estufa').",
+  "statement_sub": [
+   [
+    "ocorre\\n\\n\\. Entretanto",
+    "ocorre __________. Entretanto"
+   ],
+   [
+    "como\\n\\n\\.",
+    "como __________."
+   ]
+  ]
+ },
+ "P6427-Q034": {
+  "motivo": "Alternativa B perdeu o ponto final (pagina: '...comprimento diminuir.')."
+ },
+ "P6427-Q036": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "intensidade no\\n\\ne a intensidade",
+    "intensidade no __________ e a intensidade"
+   ],
+   [
+    "é sempre\\n\\nintensidade",
+    "é sempre __________ intensidade"
+   ]
+  ]
+ },
+ "P6427-Q061": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "preponderantemente\\n\\ne, dentre",
+    "preponderantemente __________ e, dentre"
+   ],
+   [
+    "central é\\s+\\.(?=\\n\\nAs lacunas)",
+    "central é __________."
+   ]
+  ]
+ },
+ "P6427-Q064": {
+  "motivo": "Duas lacunas repostas; equacao: seta perdida entre os dois lados (pagina: '(l) -> 5SO4...') e simbolo ℓ.",
+  "statement_sub": [
+   [
+    "o agente oxidante é o\\n\\ne na forma",
+    "o agente oxidante é o __________ e na forma"
+   ],
+   [
+    "são envolvidos\\n\\nmol de elétrons",
+    "são envolvidos __________ mol de elétrons"
+   ],
+   [
+    "O \\(l\\)\\n\\n5SO",
+    "O (ℓ) → 5SO"
+   ]
+  ]
+ },
+ "P6431-Q065": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "conhecido como\\n\\n\\. Sabe-se que temperaturas mais\\n\\ndiminuem",
+    "conhecido como __________. Sabe-se que temperaturas mais __________ diminuem"
+   ]
+  ]
+ },
+ "P6435-Q015": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "germinam\\n\\ne cada um",
+    "germinam __________ e cada um"
+   ],
+   [
+    "formada por\\s+\\.(?=\\n\\nAs lacunas)",
+    "formada por __________."
+   ]
   ]
  }
 }
