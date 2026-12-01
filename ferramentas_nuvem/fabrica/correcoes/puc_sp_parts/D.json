@@ -1,0 +1,568 @@
+{
+ "P7001-Q001": {
+  "motivo": "Lido na pág. 2: removido texto da caixa de instruções que invadiu o enunciado; removida a imagem 2 (tabela da Q2). Gráfico mantido.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um experimento foi conduzido para verificar a influência de um hormônio da tireoide sobre o metabolismo celular. Para isso, foram obtidas células hepáticas (hepatócitos) de ratos cujos níveis sanguíneos do hormônio foram previamente classificados como baixos, normais ou elevados. Sob condições controladas, foi medida a taxa de consumo de oxigênio de cada um dos três grupos de células, e o resultado está representado no gráfico a seguir.\n\n{{img:1}}\n\nOs resultados desse experimento permitem concluir que, nos hepatócitos dos ratos estudados,"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q002": {
+  "motivo": "Questão não extraída; transcrita da pág. 3 (quadro refeito como tabela de texto).",
+  "statement_sub": [
+   [
+    "\\A",
+    "No quadro a seguir, são apresentadas informações sobre algumas espécies.\n\n| Nome comum | Espécie | Número de pares cromossômicos |\n|---|---|---|\n| Cebola | *Allium cepa* | 8 |\n| Cavalo | *Equus caballus* | 32 |\n| Jumento | *Equus asinus* | 31 |\n\nConsiderando essas informações, analise as afirmativas a seguir.\n\nI – O endosperma da semente de cebola tem, ao todo, 24 cromossomos.\n\nII – Cavalo e jumento são espécies diferentes, mas pertencem ao mesmo gênero.\n\nIII – Um híbrido entre égua e jumento apresentaria 63 cromossomos nas células somáticas.\n\nEstá correto o que se afirma em"
+   ]
+  ],
+  "alternativas": {
+   "A": "I e II, apenas.",
+   "B": "II e III, apenas.",
+   "C": "I e III, apenas.",
+   "D": "I, II e III."
+  }
+ },
+ "P7001-Q004": {
+  "motivo": "Pág. 4: enunciado é só texto; removidas imagem 1 (figura da Q3) e imagem 2 (faixa de título da Q5); alternativas da Q3 que vieram coladas na D foram apagadas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em vários grupos animais, a troca de gases respiratórios com o ambiente depende do trabalho conjunto realizado entre sistema respiratório e sistema circulatório.\n\nEnquanto o sistema respiratório se ocupa da aquisição e eliminação de gases realizadas diretamente entre o organismo e o ambiente, o sistema circulatório atua na distribuição desses gases pelo corpo. No entanto, existem animais cujo sistema circulatório é desprovido de funções respiratórias, como, por exemplo,"
+   ]
+  ],
+  "alternativas": {
+   "A": "os insetos.",
+   "B": "os peixes.",
+   "C": "os crustáceos.",
+   "D": "os anfíbios."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q006": {
+  "motivo": "Pág. 4: figura do tronco (img 2) estava dentro da alternativa C; movida para o enunciado, junto da fonte 2; alternativa C refeita.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os anéis de crescimento caulinar são utilizados para estimar a idade de espécies vegetais arbóreas que formam um desses anéis por ano, em condições de clima temperado. A largura desses anéis varia de acordo com as condições climáticas da primavera e do verão às quais a planta ficou exposta ao longo de sua vida: anéis estreitos indicam crescimento limitado diante de clima mais frio e seco, e anéis largos são formados em condições climáticas mais quentes e úmidas, que favorecem um maior crescimento em largura do caule. O gráfico a seguir mostra a variação da largura média desses anéis em coníferas de mais de 500 anos de idade.\n\n{{img:1}}\n\n{{fonte:1}}\n\n{{img:2}}\n\n{{fonte:2}}\n\nConsiderando as informações acima e o gráfico fornecido, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "C": "No início do século XVII, essas coníferas produziram mais vasos lenhosos que liberianos, possivelmente por influência de um clima mais frio e seco."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q009": {
+  "motivo": "Pág. 5: enunciado e alternativas corretos; removidas imagens 2 e 3 (faixa Física e detalhe da Q10); texto após alternativas apagado.",
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q014": {
+  "motivo": "Pág. 7: conferido; texto após alternativas era só crédito da foto (já na imagem); graus corrigidos para °C.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nUma xícara contém 30mL de café a 60°C. Qual a quantidade, em mL, de leite frio, cuja temperatura é de 10°C, que devemos despejar nessa xícara para obtermos uma mistura de café com leite a 40°C? Considere as trocas de calor apenas entre o café e o leite, seus calores específicos iguais e suas densidades iguais a 1g/cm<sup>3</sup>."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q015": {
+  "motivo": "Pág. 7: espaços faltando nas alternativas (de A para B...) e X cirílico corrigidos; texto conforme impresso.",
+  "alternativas": {
+   "A": "Campo magnético entrando na folha (X) e sentido da corrente elétrica de A para B no fio 1 e sentido de B para A no fio 2.",
+   "B": "Campo magnético saindo da folha (•) e sentido da corrente elétrica de A para B no fio 1 e sentido de B para A no fio 2.",
+   "C": "Campo magnético entrando na folha (X) e sentido da corrente elétrica de B para A no fio 1 e sentido de B para A no fio 2.",
+   "D": "Campo magnético saindo na folha (•) e sentido da corrente elétrica de B para A nos fios 1 e 2."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q018": {
+  "motivo": "Pág. 8: imagem 1 já traz as figuras e a tabela α/seno; removida imagem 2 (faixa Geografia).",
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q020": {
+  "motivo": "Pág. 9: conferido, texto e alternativas corretos; texto após alternativas apagado.",
+  "apos_alternativas": ""
+ },
+ "P7001-Q021": {
+  "motivo": "Pág. 10: alternativas A–D transcritas (estavam na Q23).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "\"Enquanto os Estados Unidos e outras nações estão sentindo as dificuldades econômicas causadas pela alta no preço da gasolina, o Brasil garantiu certo nível de autossuficiência graças a décadas de experimentos com etanol, que hoje pode abastecer carros e caminhões (...) esses esforços já beneficiaram e beneficiarão ainda mais o Brasil no futuro.\"\n\n(SADLIER, Darlene. *Brasil Imaginado - de 1500 até o presente*. São Paulo: Edusp, 2016. p. 348)\n\nSobre o fato descrito é certo dizer que"
+   ]
+  ],
+  "alternativas": {
+   "A": "com a descoberta do Pré-Sal o Brasil obteve autossuficiência com combustível fóssil e isso tornará obsoletos no futuro os investimentos em energia de origem vegetal.",
+   "B": "embora sejam avanços a tecnologia e a produção do etanol, não nos livraremos do combustível fóssil no futuro, pois o Brasil é carente de outras fontes de energia.",
+   "C": "a imaginação de um futuro promissor na produção de etanol esbarra num fator incontornável que é a carência de terras agrícolas no Brasil.",
+   "D": "os benefícios futuros do etanol vinculam-se ao seu caráter renovável, assim como à emissão de carbono mais atenuada em relação às fontes fósseis."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q022": {
+  "motivo": "Pág. 10: alternativas A–D transcritas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "\"Desde as décadas de 1960 e 1970, quando foi criada boa parte das Unidades de Conservação (UCs) do país, principalmente as indicadas para proteção integral, instalaram-se conflitos diversos com as comunidades [humanas] que originalmente ocupavam esses territórios há 200, 300 ou mais anos atrás.\"\n\n(SIMÕES, Eliane et al. *Planejamento Ambiental da Bacia Hidrográfica do Ubatumirim. Instrumento de justiça socioambiental*. São Paulo: Páginas & Letras, 2016. p. 15)\n\nAs políticas de proteção do ambiente, em grande escala, no Brasil, têm um curto período de existência, mas o suficiente para gerar vários conflitos e resistências. Tendo em vista esse cenário e o texto, pode-se afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "as Unidades de Conservação (UCs) representam uma política muito própria do Brasil, incomum em outras realidades e cuja eficácia ainda não foi comprovada.",
+   "B": "os conflitos com as comunidades preexistentes se devem ao fato de que estas têm um modo de vida predador e não se conformam com a proteção do ambiente.",
+   "C": "com seus modos de vida tradicionais, foram essas comunidades que mantiveram a vegetação nativa, daí não ser, para alguns, incompatível a sua permanência nas UCs.",
+   "D": "UCs de proteção integral não são incompatíveis com humanos em seu interior, pois se superou a ideia de que o homem não é natureza e isso levará à diminuição dos conflitos."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q023": {
+  "motivo": "Pág. 10: alternativas trocadas (eram as da Q21); refeitas com as A–D de migrações; espaço em 'texto. A esse' corrigido.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "\"Atualmente, os imigrantes marroquinos são um pouco menos de 700.000 na França. A França não é mais o país de predileção dos marroquinos, que se dirigem principalmente para a Espanha e a Itália. Uma imigração qualificada se desenvolve igualmente em direção aos Estados Unidos e ao Canadá.\"\n\n(Le monde - Hors-série. *L'Atlas de la France et des Français*. Paris: Le Monde, 2014. p. 144)\n\nAlguns traços da imigração contemporânea revelam-se nesse texto. A esse respeito pode ser dito que"
+   ]
+  ],
+  "alternativas": {
+   "A": "as migrações voltam-se aos países mais próximos, tendo em vista as maiores facilidades existentes com as novas políticas de vizinhança que avançam no mundo atual.",
+   "B": "elas adquirem escala planetária para além do regional e o foco deixa de ser apenas os antigos colonizadores, quer dizer, ganham um maior desembaraço geográfico.",
+   "C": "as migrações deixam de ser focadas nos países ricos e hoje elas são multidirecionais e praticadas principalmente por imigrantes com formação profissional sólida.",
+   "D": "são imigrações predominantemente legais e crescentes, visto que, no mundo global, elas são incentivadas por vários países como ação de desenvolvimento econômico."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q026": {
+  "motivo": "Pág. 11: texto-base unido (quebra de coluna) e parêntese final da fonte restaurado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia este trecho de entrevista para responder às questões **25** e **26**.\n\n\"Nada pode justificar os atentados, mas temos que entender por que esses franceses se tornaram terroristas, para não deixar outros de nossos filhos caírem nessa barbaridade. Estamos colocando R$ 1,5 trilhão na segurança antiterrorista, que é necessária, mas deveríamos investir também nos guetos, que abrigam quase só imigrantes e filhos de imigrantes nascidos na França. Há guetos com quatro mil apartamentos, onde se vive em condições horríveis. Essas construções foram um erro e temos que assumir isso.\"\n\n(Revista BRASILEIROS. Uma consulesa além dos brioches. São Paulo: Brasileiros Editora, n<sup>o</sup> 91, fevereiro/2015. p. 38)\n\nA consulesa também se refere e dá grande importância à questão dos guetos como componente dessa situação na França. Sobre isso pode-se dizer que"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q028": {
+  "motivo": "Pág. 12: texto-base reunido num só bloco; resto conferido.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*“Após chegarem, descarregam as mercadorias, dispondo-as em ordem na praia, e depois voltam às suas embarcações e fazem sinais de fumaça. Os nativos veem a fumaça e, aproximando-se do mar, colocam ao lado das mercadorias o ouro que oferecem em troca, retirando-se a seguir. Os fenícios retornam e examinam o que os nativos deixaram. Se julgarem que a quantidade do ouro corresponde ao valor das mercadorias, tomam-no e partem, do contrário regressam aos navios e aguardam.”*\n\nHeródoto. *História*. Brasília: UnB, 1988, p. 274. Adaptado.\n\nA partir do texto de Heródoto (século V a.C.) e de seus conhecimentos, é correto afirmar que a atividade dos fenícios"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q031": {
+  "motivo": "Pág. 13: texto-base reunido e fonte corrigida (Alencastro, 'guerra bacteriológica').",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto abaixo para responder às questões **30** e **31**\n\n*“O Descobrimento da América, no quadro da expansão marítima europeia, deu lugar à unificação microbiana do mundo. No troca-troca de vírus, bactérias e bacilos com a Europa, África e Ásia, os nativos da América levaram a pior. Dentre as doenças que maior mortandade causaram nos ameríndios estão as 'bexigas', isto é, a varíola, a varicela e a rubéola (vindas da Europa), a febre amarela (da África) e os tipos mais letais de malária (da Europa mediterrânica e da África). Já a América estava infectada pela hepatite, certos tipos de tuberculose, encefalite e pólio. Mas o melhor 'troco' patogênico que os ameríndios deram nos europeus foi a sífilis venérea, verdadeira vingança que os vencidos da América injetaram no sangue dos conquistadores. Traços do trauma provocado por essas doenças parecem ter-se cristalizado na mitologia indígena. Quatro entidades maléficas se destacavam na religião tupi no final do Quinhentos: Taguaigba ('Fantasma ruim'), Macacheira ou Mocácher ('O que faz a gente se perder'), Anhanga ('O que encesta a gente') e Curupira ('O coberto de pústulas'). É razoável supor que o curupira tenha surgido no imaginário tupi após o choque microbiano das primeiras décadas da descoberta.”*\n\nLuiz Felipe de Alencastro. “Índios perderam a guerra bacteriológica”. *Folha de S. Paulo*, 12.10.1991, p. 7. Adaptado.\n\nO texto sugere que o surgimento do Curupira, no imaginário tupi do final do século XVI, pode ser explicado como uma"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q034": {
+  "motivo": "Pág. 14: enunciado e alternativas estavam misturados; refeitos (itens a, b, c do manifesto no enunciado; A–D = organizações).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*“O 'Manifesto Programa' de janeiro de 1936, [...] objetiva, de uma maneira imediata, de conformidade com seus Estatutos:*\n\n*a) a formação de uma consciência nacional de grandeza da Pátria e dignidade do Homem e da sua Família;*\n\n*b) o desenvolvimento do gosto pelos estudos na mocidade brasileira, objetivando a criação de uma cultura nacional própria [...];*\n\n*c) a eugenia da Raça, pela prática metodizada do atletismo, da ginástica e dos esportes.”*\n\n*A Razão*, 18.11.1937. Fonte: http://memoria.bn.br\n\nO documento, publicado num jornal brasileiro em 1937, representa o ideário da"
+   ]
+  ],
+  "alternativas": {
+   "A": "Ação Libertadora Nacional, inspirada nas ideias socialistas.",
+   "B": "Aliança Nacional Libertadora, inspirada nas ideias comunistas.",
+   "C": "Ação Integralista Brasileira, inspirada nas ideias fascistas.",
+   "D": "Aliança Renovadora Nacional, inspirada nas ideias liberais."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q036": {
+  "motivo": "Pág. 15: a imagem 1 era a figura da Q37 (Bernard Shaw), removida; texto-base reunido.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*“Virou-se para Teoria. Este ainda não dormia. Sem Medo segredou-lhe:*\n\n*— O que conta é a ação. Os problemas do Movimento resolvem-se, fazendo a ação armada. A mobilização do povo de Cabinda faz-se desenvolvendo a ação. Os problemas pessoais resolvem-se na ação. Não uma ação à toa, uma ação por si. Mas a ação revolucionária. O que interessa é fazer a Revolução, mesmo que ela venha a ser traída.”*\n\nPepetela. *Mayombe*. São Paulo: Leya, 2013, p. 237.\n\nO trecho, extraído de um romance angolano, refere-se à luta do Movimento Popular de Libertação de Angola (MPLA), na década de 1970, pela independência de Angola. Nessa obra de ficção, aparecem diversos temas presentes nesse conflito. Entre eles,"
+   ]
+  ],
+  "alternativas": {
+   "D": "a aliança da guerrilha angolana com os fascistas portugueses, a ampla mobilização popular em favor da emancipação política, a unidade dos grupos em luta."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q037": {
+  "motivo": "Pág. 15: texto da Q38 (bebês finlandeses) tinha invadido o enunciado; refeito com a figura da citação de Shaw (a imagem já traz o crédito impresso) e alternativas A–D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\nA citação de Bernard Shaw permite concluir que, para ele,"
+   ]
+  ],
+  "alternativas": {
+   "A": "a comunicação efetiva é uma ilusão.",
+   "B": "a desvantagem da comunicação é que ela não acontece em qualquer lugar.",
+   "C": "a comunicação é o maior dos problemas nas relações humanas.",
+   "D": "a ilusão de que a comunicação aconteça é o problema."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q040": {
+  "motivo": "Pág. 16: conferido; texto após alternativas apagado.",
+  "apos_alternativas": ""
+ },
+ "P7001-Q041": {
+  "motivo": "Pág. 17: tirinha e alternativas corretas; apagado o texto da Q42 que tinha vindo depois das alternativas.",
+  "apos_alternativas": ""
+ },
+ "P7001-Q042": {
+  "motivo": "Pág. 17: enunciado e alternativas A–D transcritos (estavam na Q41); removida imagem 2 (recorte 'Please sign in to comment', da Q43).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**The company says it was a monster success**\n\nPeople Bought Thousands of Hammocks and Crockpots on Amazon Prime Day\n\n{{fonte:1}}\n\nBy Brad Tuttle July 13, 2016\n\n{{img:1}}\n\nMaybe Amazon heard all of the complaints about Prime Day from last year and really took them to heart. Some combination of more competitive pricing, a better selection of deals, more awareness among shoppers, and the fact that there are simply way more Amazon Prime members compared with a year ago appears to have made the second edition of Prime Day, held on July 12, a huge success in terms of generating sales.\n\nDe acordo com o texto,"
+   ]
+  ],
+  "alternativas": {
+   "A": "o primeiro “*prime day*” da Amazon foi um grande sucesso.",
+   "B": "Amazon não chegou a se preocupar realmente com as reclamações dos clientes a respeito do “*prime day*”.",
+   "C": "o “*prime day*” gerou uma explosão de acessos e poucas vendas.",
+   "D": "o grande número de filiados ao programa Amazon Prime contribuiu para o sucesso do segundo “*prime day*”."
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q043": {
+  "motivo": "Pág. 17: a imagem do comentário estava cortada (só 2 linhas); comentário transcrito por inteiro como texto; alternativas A–D separadas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**COMMENTS (4)** (Please sign in to comment)\n\n**orinoco womble said,** *22 days ago*\n\nGood things: Living in the dorms, far from parental supervision, you can get up to all sorts and they won't know if you don't tell em.\n\nPizza parlours and takeaways occupy a whole street near campus. You could eat pizza every night and your parents couldn't say a word (I realise I'm showing my age, I'm before the junkfood generation).\n\nYou get to make your own mistakes. No helicopter parents around. Some of those mistakes are a lot of fun at the time!\n\nEveryone around you likes your music or something even crazier. You can experiment with life.\n\nhttp://www.gocomics.com/JustinBoyed {{fonte:1}}\n\nO comentário ao lado foi postado após um artigo sobre"
+   ]
+  ],
+  "alternativas": {
+   "A": "o uso de helicópteros por pais para supervisionar jovens adultos que moram em universidades.",
+   "B": "algumas das novas experiências que a vida no campus universitário propicia.",
+   "C": "o saudável controle dos pais sobre a vida universitária dos filhos.",
+   "D": "o crescimento do comércio ao redor dos campi universitários."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q046": {
+  "motivo": "Pág. 18: fórmula da regra pitagórica escrita em KaTeX (imagem removida); enunciado e alternativas separados.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Atribui-se aos pitagóricos a regra para a determinação da tríade que fornece os três lados de um triângulo retângulo. Essa regra é dada por \\(\\left(\\dfrac{m^{2}-1}{2},\\ m,\\ \\dfrac{m^{2}+1}{2}\\right)\\) sendo \\(m\\) um número inteiro ímpar e \\(m \\geq 3\\).\n\n{{fonte:1}}\n\nConsidere um triângulo retângulo de hipotenusa \\(a\\) e catetos \\(b\\) e \\(c\\), com \\(b > c\\), cujos lados obedeçam a essa regra. Se \\(a + b + c = 90\\), o valor de \\(a \\cdot c\\), é"
+   ]
+  ],
+  "alternativas": {
+   "A": "327",
+   "B": "345",
+   "C": "369",
+   "D": "381"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q050": {
+  "motivo": "Pág. 19: enunciado refeito na ordem certa, segmento EF com barra em KaTeX.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere uma circunferência tangente aos eixos ortogonais cartesianos nos pontos A e B, com 10 cm de raio, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que os pontos E, F, C, D (k, 4) estão alinhados, a medida do segmento \\(\\overline{EF}\\) é"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q054": {
+  "motivo": "Pág. 20: enunciado estava dentro da alternativa A; refeito. Imagem 1 era a tabela periódica da pág. 21 (removida). Na prova o símbolo após os radicais é a letra grega pi (lido como p na fonte do PDF; o texto do PDF traz π).",
+  "statement_sub": [
+   [
+    "\\A",
+    "O volume de um cilindro de 8 cm de altura equivale a 75% do volume de uma esfera com 8 cm de diâmetro. A área lateral do cilindro, em cm<sup>2</sup>, é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(42\\sqrt{2}\\,\\pi\\)",
+   "B": "\\(36\\sqrt{3}\\,\\pi\\)",
+   "C": "\\(32\\sqrt{2}\\,\\pi\\)",
+   "D": "\\(24\\sqrt{3}\\,\\pi\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q055": {
+  "motivo": "Pág. 21: quadro de raios iônicos (imagem) refeito como texto nas alternativas (86, 114, 152 e 167 pm); enunciado limpo.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dado: 1 pm equivale a 10<sup>–12</sup> m\n\nO raio iônico é a grandeza que mede o tamanho dos íons. Conhecer o raio dos íons auxilia na análise da energia reticular dos cristais iônicos, na compreensão da seletividade dos canais iônicos das membranas celulares e na interação dos íons em sítios específicos de enzimas.\n\nConsiderando os íons Ca<sup>2+</sup>, Cℓ<sup>–</sup>, K<sup>+</sup> e Mg<sup>2+</sup>, a alternativa que melhor associa esses íons aos valores de raios iônicos é"
+   ]
+  ],
+  "alternativas": {
+   "A": "86 pm: Cℓ<sup>–</sup>; 114 pm: K<sup>+</sup>; 152 pm: Mg<sup>2+</sup>; 167 pm: Ca<sup>2+</sup>",
+   "B": "86 pm: Mg<sup>2+</sup>; 114 pm: Cℓ<sup>–</sup>; 152 pm: K<sup>+</sup>; 167 pm: Ca<sup>2+</sup>",
+   "C": "86 pm: Ca<sup>2+</sup>; 114 pm: K<sup>+</sup>; 152 pm: Mg<sup>2+</sup>; 167 pm: Cℓ<sup>–</sup>",
+   "D": "86 pm: Mg<sup>2+</sup>; 114 pm: Ca<sup>2+</sup>; 152 pm: K<sup>+</sup>; 167 pm: Cℓ<sup>–</sup>"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q056": {
+  "motivo": "Pág. 22: enunciado completo (inclui 'Desse modo, 50 mL...') e alternativas A–D (estavam na Q57).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dado: Volume de 1 mol de gás na CNTP é 22,4 L\n\nA água oxigenada é o nome dado à solução comercial de peróxido de hidrogênio (H<sub>2</sub>O<sub>2</sub>) em água. Em lojas de produtos químicos é possível adquirir frascos contendo água oxigenada 200 volumes. Essa concentração indica que a decomposição total do peróxido de hidrogênio contida em 1,0 L de solução produz 200 L de gás oxigênio medidos na CNTP.\n\nA reação de decomposição da água oxigenada é representada pela equação química a seguir\n\n2 H<sub>2</sub>O<sub>2</sub>(aq) → 2 H<sub>2</sub>O(ℓ) + O<sub>2</sub>(g)\n\nDesse modo, 50 mL dessa solução contém, aproximadamente,"
+   ]
+  ],
+  "alternativas": {
+   "A": "10 g de H<sub>2</sub>O<sub>2</sub>.",
+   "B": "20 g de H<sub>2</sub>O<sub>2</sub>.",
+   "C": "30 g de H<sub>2</sub>O<sub>2</sub>.",
+   "D": "40 g de H<sub>2</sub>O<sub>2</sub>."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q057": {
+  "motivo": "Pág. 22: enunciado refeito (tabela de energias de ligação = imagem 1; equação termoquímica e pergunta); alternativas A–D de energia de ligação.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dado:\n\n{{img:1}}\n\nA reação de hidrogenação do etileno ocorre com aquecimento, na presença de níquel em pó como catalisador. A equação termoquímica que representa o processo é\n\nC<sub>2</sub>H<sub>4</sub>(g) + H<sub>2</sub>(g) → C<sub>2</sub>H<sub>6</sub>(g)    ΔH<sup>θ</sup> = - 137 kJ.mol<sup>–1</sup>\n\nA partir dessas informações, pode-se deduzir que a energia de ligação da dupla ligação que ocorre entre os átomos de C no etileno é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "186 kJ.mol<sup>–1</sup>.",
+   "B": "599 kJ.mol<sup>–1</sup>.",
+   "C": "692 kJ.mol<sup>–1</sup>.",
+   "D": "736 kJ.mol<sup>–1</sup>."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q058": {
+  "motivo": "Pág. 22: conferido; espaços das afirmações corrigidos; texto após alternativas apagado. Tabela 'Dados' (imagem) tem α/β impressos em fonte simbólica.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nSão conhecidos alguns radioisótopos dos elementos polônio e rádio.\n\nEm um experimento, duas amostras de massas diferentes, uma de polônio-208 e outra de rádio-224, foram mantidas em uma caixa de chumbo por 18 anos. Ao final desse período, verificou-se que a massa de cada um desses radioisótopos presente no recipiente era igual a 0,025 mg.\n\nSobre esse experimento foram feitas algumas observações:\n\nI. A desintegração β do <sup>224</sup>Ra resulta no isótopo <sup>224</sup>Pa.\n\nII. A desintegração α do <sup>208</sup>Po resulta no isótopo <sup>204</sup>Pb.\n\nIII. A massa inicial de <sup>224</sup>Ra na caixa de chumbo era de 0,200 mg.\n\nIV. A massa inicial de <sup>208</sup>Po na caixa de chumbo era de 0,150 mg.\n\nEstão corretas apenas as afirmações:"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q059": {
+  "motivo": "Pág. 23: conferido; tabela cinética mantida como imagem; enunciado reorganizado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O fluoreto de nitrila (NO<sub>2</sub>F) é um composto explosivo que pode ser obtido a partir da reação do dióxido de nitrogênio (NO<sub>2</sub>) com gás flúor (F<sub>2</sub>), descrita pela equação.\n\n2 NO<sub>2</sub>(g) + F<sub>2</sub>(g) → 2 NO<sub>2</sub>F(g)\n\nA tabela a seguir sintetiza os dados experimentais obtidos de um estudo cinético da reação.\n\n{{img:1}}\n\nA expressão da equação da velocidade nas condições dos experimentos é"
+   ]
+  ]
+ },
+ "P7001-Q061": {
+  "motivo": "Pág. 23: afirmações separadas em linhas; gráfico mantido; texto após alternativas apagado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante uma transformação química as concentrações das substâncias participantes foram determinadas ao longo do tempo. O gráfico a seguir resume os dados obtidos ao longo do experimento.\n\n{{img:1}}\n\nA respeito do experimento, foram feitas algumas afirmações:\n\nI. A e B são reagentes e C é o produto da reação estudada.\n\nII. A reação química estudada é corretamente representada pela equação: B + 2 C → A\n\nIII. Não houve consumo completo dos reagentes, sendo atingido o equilíbrio químico.\n\nIV. A constante de equilíbrio dessa reação, no sentido da formação de A, nas condições do experimento é menor do que 1.\n\nEstão corretas apenas as afirmações:"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q062": {
+  "motivo": "Pág. 24: enunciado refeito (Dados, tabela de indicadores = imagem 1, procedimentos X, Y, Z); alternativas em forma de lista X/Y/Z; removida imagem 2 (tabela das alternativas) e texto da Q63 que sobrou.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dados:\n\nConstante de ionização (Ka) do H<sub>2</sub>CO<sub>3</sub> = 4 x 10<sup>–7</sup>\n\nConstante de ionização (Kb) do NH<sub>3</sub> = 2 x 10<sup>–5</sup>\n\nConstante de ionização (Kw) do H<sub>2</sub>O = 1 x 10<sup>–14</sup>\n\nOs indicadores ácido base são substâncias cuja cor se altera em uma faixa específica de pH. A tabela a seguir apresenta a faixa de viragem (mudança de cor) de alguns indicadores ácido base.\n\n{{img:1}}\n\nA partir da análise dessa tabela, um técnico executou um procedimento para distinguir algumas soluções.\n\nPara diferenciar uma solução de HCℓ de concentração 1,0 mol.L<sup>–1</sup> de uma solução de HCℓ de concentração 0,01 mol.L<sup>–1</sup> ele utilizou o indicador **X**. Para diferenciar uma solução de bicarbonato de sódio (NaHCO<sub>3</sub>) de concentração 0,01 mol.L<sup>–1</sup> de uma solução de cloreto de amônio (NH<sub>4</sub>Cℓ) de concentração 0,01 mol.L<sup>–1</sup> ele utilizou o indicador **Y**. Para diferenciar uma solução de amoníaco (NH<sub>3</sub>) de concentração 1,0 x 10<sup>–3</sup> mol.L<sup>–1</sup> de uma solução de hidróxido de sódio (NaOH) de concentração 0,1 mol.L<sup>–1</sup> ele utilizou o indicador **Z**.\n\nA alternativa que apresenta os indicadores **X**, **Y** e **Z** adequados para cada um dos procedimentos propostos pelo técnico é"
+   ]
+  ],
+  "alternativas": {
+   "A": "X: Violeta de metila; Y: Azul de bromotimol; Z: Amarelo de alizarina R",
+   "B": "X: Violeta de metila; Y: Fenolftaleína; Z: Azul de bromotimol",
+   "C": "X: Alaranjado de metila; Y: Azul de bromotimol; Z: Fenolftaleína",
+   "D": "X: Alaranjado de metila; Y: Violeta de metila; Z: Amarelo de alizarina R"
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q063": {
+  "motivo": "Pág. 25: estruturas desenhadas recortadas do PDF (imagem extra 1); tabela de Teb (imagem 1, com faixa Literatura) refeita como texto nas alternativas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As propriedades das substâncias moleculares estão relacionadas com o tamanho da molécula e a intensidade das interações intermoleculares. Considere as substâncias a seguir, e suas respectivas massas molares.\n\n{{imgx:1}}\n\nA alternativa que melhor associa as temperaturas de ebulição (Teb) com as substâncias é"
+   ]
+  ],
+  "alternativas": {
+   "A": "10 °C: dimetilpropano; 36 °C: pentano; 80 °C: butanona; 118 °C: butan-1-ol; 141 °C: ácido propanoico",
+   "B": "10 °C: ácido propanoico; 36 °C: dimetilpropano; 80 °C: pentano; 118 °C: butanona; 141 °C: butan-1-ol",
+   "C": "10 °C: dimetilpropano; 36 °C: pentano; 80 °C: butanona; 118 °C: ácido propanoico; 141 °C: butan-1-ol",
+   "D": "10 °C: pentano; 36 °C: dimetilpropano; 80 °C: butan-1-ol; 118 °C: butanona; 141 °C: ácido propanoico"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2017/P7001/img/Q063_estruturas.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q064": {
+  "motivo": "Questão não extraída; transcrita da pág. 25.",
+  "statement_sub": [
+   [
+    "\\A",
+    "Do romance **A Cidade e as Serras**, escrito por Eça de Queiroz, pode-se afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "é um romance pós-realista porque, marcado pela desilusão e pelo abandono dos ideais realistas, volta-se para outros valores como o nacionalismo e a vida pura do campo.",
+   "B": "é um romance romântico porque, valorizando os feitos de um herói nacional, destaca a natureza e a paisagem portuguesa em oposição à sedução da cidade e sua civilização tecnológica.",
+   "C": "é uma obra de análise crítica ao apego exagerado às tecnologias da época, entendidas como índice de felicidade e civilização, mas rejeitadas pelo protagonista Jacinto, ao longo do romance.",
+   "D": "é um romance de tese e psicológico, de viés subjetivo, uma vez que, narrado em primeira pessoa, esboça o mundo interior de Jacinto em oposição ao de José Fernandes."
+  }
+ },
+ "P7001-Q065": {
+  "motivo": "Pág. 25: a Q64 tinha invadido o enunciado e as alternativas; refeitos só com o texto da Q65.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*Não acabarei, porém, o capítulo, sem dizer que vi morrer no hospital da Ordem, adivinhem quem? ... a linda Marcela; e vi-a morrer no mesmo dia em que, visitando um cortiço, para distribuir esmolas, achei... Agora é que não são capazes de adivinhar... achei a flor da moita, Eugênia, a filha de Dona Eusébia e do Vilaça, tão coxa como a deixara, e ainda mais triste.*\n\nO trecho acima é do romance **Memórias Póstumas de Brás Cubas**, de Machado de Assis e refere personagens que tiveram relacionamentos amorosos na vida do narrador. Assim, indique a alternativa correta sobre tais relacionamentos."
+   ]
+  ],
+  "alternativas": {
+   "A": "Marcela fora, na adolescência, a protagonista de um amor tumultuado com Brás Cubas, mas interrompido pelo pai furioso que o envia a Coimbra para estudar Direito.",
+   "B": "Ambas exerceram grande poder de sedução sobre Brás Cubas, mas foram preteridas por Virgília, com quem Brás acabou se casando.",
+   "C": "Nenhuma delas afetou os sentimentos amorosos do narrador, pois este estava decidido a casar-se com Eulália, moça pretendida pela família para unir-se a ele.",
+   "D": "Eugênia, bonita e coxa, alimentou esperança de casamento com Brás Cubas e foi plenamente correspondida por ele que lhe dedicou amor sincero e incondicional."
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q067": {
+  "motivo": "Pág. 26: conferido; texto-base reunido num só bloco.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "*Desde então os guerreiros pitiguaras que passavam perto da cabana abandonada e ouviam ressoar a voz plangente da ave amiga, afastavam-se com a alma cheia de tristeza, do coqueiro onde cantava a jandaia. E foi assim que um dia veio a chamar-se Ceará o rio onde crescia o coqueiro, e os campos onde serpeja o rio.*\n\nO trecho acima integra o romance **Iracema**, de José de Alencar. Considerando a obra como um todo, o trecho em pauta se refere"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q069": {
+  "motivo": "Pág. 27: poema mantido como imagem (T3_img1); enunciado e alternativas conferidos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema para responder às questões **69** e **70**.\n\n{{img:1}}\n\nO poema acima, de Carlos Drummond de Andrade, está em **Claro Enigma**. Dele pode-se afirmar que"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q071": {
+  "motivo": "Pág. 27: trechos (A)–(D) dos contos passados do enunciado para as alternativas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dos enunciados abaixo, indique aquele cujo conteúdo não corresponde ao conto referido."
+   ]
+  ],
+  "alternativas": {
+   "A": "*Era o homem mais afamado dos dois sertões do rio: célebre do Jequitinhonha à Serra das Araras, (...), maior do que Antonio Dó ou Indalécio; o arranca-toco, o treme-treme, o come-brasa, o pega-à-unha, o fecha-treta, o tira-prosa, o parte-ferro, o rompe-racha, o rompe-e-arrasa: Seu Joãozinho Bem-Bem.* – **A hora e a vez de Augusto Matraga**.",
+   "B": "*Folgado, Sete-de-Ouros endireitou para a coberta. Farejou o cocho. Achou milho. Comeu. Então, rebolcou-se, com as espojadelas obrigatórias, dançando de patas no ar e esfregando as costas no chão. Comeu mais. Depois procurou um lugar qualquer, e se acomodou para dormir, entre a vaca mocha e a vaca malhada, que ruminavam, quase sem bulha, na escuridão.* – **Conversa de bois.**",
+   "C": "*E eu abusava, todos os domingos, porque, para ir domingar no mato das Três Águas, o melhor atalho renteava o terreirinho de frente da cafua do Mangalô, de quem eu zombava já por prática. Com isso eu me crescia, mais mandando, e o preto até que se ria, acho que achando mesmo graça em mim.* – **São Marcos**.",
+   "D": "*O sol cresce, amadurece. Mas eles estão esperando é a febre, mais o tremor. Primo Ribeiro parece um defunto - sarro de amarelo na cara chupada, olhos sujos, desbrilhados, e as mãos pendulando, compondo o equilíbrio, sempre a escorar dos lados a bambeza do corpo. (...) e trouxe para cá fora o caixinha de remédio, a cornicha de pó e mais o cobertor.* – **Sarapalha.**"
+  },
+  "apos_alternativas": ""
+ },
+ "P7001-Q072": {
+  "motivo": "Pág. 28: enunciado e alternativas conferidos; removidas imagens 1 e 2 (figuras do editorial/faixa) e texto do editorial que sobrou.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A obra **Sagarana,** de João Guimarães Rosa, foi publicada em 1946. Dela é correto afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "B": "compõe-se de nove novelas, entre as quais se sobressai “Corpo Fechado”, história de valentões e espertos, de violência e de mágica, protagonizada por Manuel Fulô."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q076": {
+  "motivo": "Pág. 28-31: textos-base (editorial 'Recado dado ao STF' e matéria de Luma Poletti) transcritos por inteiro; as imagens extraídas eram recortes cortados e foram removidas; lixo de texto após alternativas apagado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir serão a base das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Recado dado ao STF**\n\nEditorial\n\nFolha de S.Paulo, 13 set. 2016\n\nPoucas vezes a posse de um presidente do Supremo Tribunal Federal se revestiu de tanto simbolismo quanto a de Cármen Lúcia, cuja chegada ao comando do órgão de cúpula do Judiciário se consumou nesta segunda-feira (12).\n\nEm uma cerimônia simples, a ministra quebrou o protocolo já no início de seu discurso. Em vez de cumprimentar primeiro o presidente da República, Michel Temer (PMDB), Cármen Lúcia considerou que a maior autoridade presente era \"Sua Excelência, o povo\" – e, por isso, saudou antes de todos o \"cidadão brasileiro\".\n\nPartisse de outrem, o gesto talvez pudesse ser considerado mero populismo; vindo da nova presidente do STF, guarda coerência com outras iniciativas de valor simbólico semelhante, como abrir mão de carro oficial com motorista ou dispensar a festa em sua própria posse.\n\nComo se pudesse haver dúvidas a respeito disso, Cármen Lúcia deixa clara a intenção de, no próximo biênio, conduzir o STF com a mesma austeridade que pauta sua conduta pessoal. \"Privilégios são incompatíveis com a República\", disse a esta Folha no ano passado.\n\nÉ de imaginar, assim, que a nova presidente de fato reveja uma das principais bandeiras da agenda corporativista de seu antecessor, Ricardo Lewandowski: o indefensável aumento salarial para os ministros do Supremo.\n\nNão há de ser esse o único contraste entre as gestões. Espera-se que Cármen Lúcia moralize os gastos com diárias de viagens oficiais no STF, amplie a transparência e a previsibilidade das decisões do Judiciário e, acima de tudo, resgate o papel disciplinar do Conselho Nacional de Justiça, esvaziado sob a batuta de Lewandowski.\n\nDesfrutando de sólida reputação no meio jurídico, a ministra suscita altas expectativas ainda por outro motivo: ela relatou o processo do ex-deputado federal Natan Donadon, condenado por desvio de dinheiro público e primeiro político a ter sua prisão determinada pelo STF desde a promulgação da Constituição de 1988.\n\nDaí por que o ministro Celso de Mello se sentiu à vontade para, antes do discurso de Cármen Lúcia, proferir palavras durríssimas contra \"os marginais da República, cuja atuação criminosa tem o efeito deletério de subverter a dignidade da função política e da própria atividade governamental\".\n\nNo plenário do Supremo, diversos figurões da política investigados ou processados por crimes contra o patrimônio público apenas ouviam, constrangidos. Que o recado da gestão Cármen Lúcia possa ir além do plano simbólico.\n\n**De Caetano a Guimarães Rosa, veja as referências de Cármen Lúcia em seu discurso de posse**\n\nPOR LUMA POLETTI | 13/09/2016 10:00\n\nAo longo de seu discurso de posse, a ministra Cármen Lúcia, que assumiu a presidência do Supremo Tribunal Federal nesta segunda-feira (12), citou trechos de canções de Caetano Veloso, Titãs, além de versos de Cecília Meirelles, Carlos Drummond de Andrade, Paulo Mendes Campos e fez menção a Riobaldo, personagem de *Grande Sertão: Veredas*, clássico de Guimarães Rosa e uma das mais.\n\nA escolha das referências musicais da ministra dá pistas sobre sua visão acerca do atual momento sociopolítico. Citando o cantor e compositor Caetano Veloso, presente na sessão – que interpretou em voz e violão o hino nacional – Cármen Lúcia concordou que “alguma coisa está fora da ordem”.\n\n“Caetanos e não caetanos deste Brasil tão plural concluem em uníssono: alguma coisa está fora de ordem, fora da nova ordem mundial”, disse a ministra. “O que nos cumpre, a nós servidores públicos em especial, é questionar e achar resposta: de qual ordem está tudo fora…”, acrescentou.\n\nO cantor já se posicionou contra o governo do presidente Michel Temer, nos bastidores da cerimônia de abertura das Olimpíadas de 2016.\n\nA nova presidente do STF também citou a música “Comida”, da banda Titãs. “Cumpre-nos dedicar-nos de forma intransigente e integral a dar cobro ao que nos é determinado pela Constituição da República e que de nós é esperado pelo cidadão brasileiro, o qual quer saúde, educação, trabalho, sossego para andar em paz por ruas, estradas do país e trilhas livres para poder sonhar além do mais. Que, como na fala do poeta da música popular brasileira, ninguém quer só comida, quer também diversão e arte”.\n\nUm dos compositores da canção citada é Arnaldo Antunes, que também se posicionou contra o impeachment de Dilma Rousseff nas redes sociais.\n\n**Versos**\n\nCármen Lúcia também citou versos da escritora Cecília Meireles, ao dizer que “liberdade é um sonho que o mundo inteiro alimenta” – da obra *Romanceiro da Inconfidência*, lançada em 1953.\n\n“Se, no verso de Cecília Meireles, a liberdade é um sonho, que o mundo inteiro alimenta, parece-me ser a Justiça um sentimento, que a humanidade inteira acalenta”, discursou a ministra.\n\nMais adiante em seu discurso, Cármen Lúcia fez menção a um personagem do livro *Grande Sertão: Veredas*, do escritor mineiro (tal como a ministra) Guimarães Rosa. “Riobaldo afirmava que 'natureza da gente não cabe em nenhuma certeza'. Mas parece-me que a natureza da gente não se aguenta em tantas incertezas. Especialmente quando o incerto é a Justiça que se pede e que se espera do Estado”, disse a nova presidente do STF.\n\nEm seguida, outro escritor mineiro foi lembrado por Cármen Lúcia. “Em tempos cujo nome é tumulto escrito em pedra, como diria Drummond, os desafios são maiores. Ser difícil não significa ser impossível. De resto, não acho que para o ser humano exista, na vida, o impossível”, disse a ministra, em referência ao poema “Nosso tempo”, do escritor mineiro.\n\nA sucessora de Ricardo Lewandowski concluiu o discurso citando um terceiro escritor mineiro: Paulo Mendes Campos. “O Judiciário brasileiro sabe dos seus compromissos e de suas responsabilidades. Em tempo de dores multiplicadas, há que se multiplicarem também as esperanças, à maneira da lição de Paulo Mendes Campos”, disse Cármen Lúcia, em referência ao “Poema Didático”, de Paulo Mendes Campos.\n\nDisponível em: http://congressoemfoco.uol.com.br/noticias/de-caetano-a-guimaraes-rosa-veja-as-referencias-de-carmen-lucia-em-seu-discurso-de-posse/ . Acesso em: 26 set.2016. [Adaptado]\n\nAo final do editorial, a “Gestão Cármen Lúcia” refere-se"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q080": {
+  "motivo": "Pág. 28-31: textos-base (editorial 'Recado dado ao STF' e matéria de Luma Poletti) transcritos por inteiro; as imagens extraídas eram recortes cortados e foram removidas; lixo de texto após alternativas apagado. Q80 referente ao texto de Poletti.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir serão a base das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Recado dado ao STF**\n\nEditorial\n\nFolha de S.Paulo, 13 set. 2016\n\nPoucas vezes a posse de um presidente do Supremo Tribunal Federal se revestiu de tanto simbolismo quanto a de Cármen Lúcia, cuja chegada ao comando do órgão de cúpula do Judiciário se consumou nesta segunda-feira (12).\n\nEm uma cerimônia simples, a ministra quebrou o protocolo já no início de seu discurso. Em vez de cumprimentar primeiro o presidente da República, Michel Temer (PMDB), Cármen Lúcia considerou que a maior autoridade presente era \"Sua Excelência, o povo\" – e, por isso, saudou antes de todos o \"cidadão brasileiro\".\n\nPartisse de outrem, o gesto talvez pudesse ser considerado mero populismo; vindo da nova presidente do STF, guarda coerência com outras iniciativas de valor simbólico semelhante, como abrir mão de carro oficial com motorista ou dispensar a festa em sua própria posse.\n\nComo se pudesse haver dúvidas a respeito disso, Cármen Lúcia deixa clara a intenção de, no próximo biênio, conduzir o STF com a mesma austeridade que pauta sua conduta pessoal. \"Privilégios são incompatíveis com a República\", disse a esta Folha no ano passado.\n\nÉ de imaginar, assim, que a nova presidente de fato reveja uma das principais bandeiras da agenda corporativista de seu antecessor, Ricardo Lewandowski: o indefensável aumento salarial para os ministros do Supremo.\n\nNão há de ser esse o único contraste entre as gestões. Espera-se que Cármen Lúcia moralize os gastos com diárias de viagens oficiais no STF, amplie a transparência e a previsibilidade das decisões do Judiciário e, acima de tudo, resgate o papel disciplinar do Conselho Nacional de Justiça, esvaziado sob a batuta de Lewandowski.\n\nDesfrutando de sólida reputação no meio jurídico, a ministra suscita altas expectativas ainda por outro motivo: ela relatou o processo do ex-deputado federal Natan Donadon, condenado por desvio de dinheiro público e primeiro político a ter sua prisão determinada pelo STF desde a promulgação da Constituição de 1988.\n\nDaí por que o ministro Celso de Mello se sentiu à vontade para, antes do discurso de Cármen Lúcia, proferir palavras durríssimas contra \"os marginais da República, cuja atuação criminosa tem o efeito deletério de subverter a dignidade da função política e da própria atividade governamental\".\n\nNo plenário do Supremo, diversos figurões da política investigados ou processados por crimes contra o patrimônio público apenas ouviam, constrangidos. Que o recado da gestão Cármen Lúcia possa ir além do plano simbólico.\n\n**De Caetano a Guimarães Rosa, veja as referências de Cármen Lúcia em seu discurso de posse**\n\nPOR LUMA POLETTI | 13/09/2016 10:00\n\nAo longo de seu discurso de posse, a ministra Cármen Lúcia, que assumiu a presidência do Supremo Tribunal Federal nesta segunda-feira (12), citou trechos de canções de Caetano Veloso, Titãs, além de versos de Cecília Meirelles, Carlos Drummond de Andrade, Paulo Mendes Campos e fez menção a Riobaldo, personagem de *Grande Sertão: Veredas*, clássico de Guimarães Rosa e uma das mais.\n\nA escolha das referências musicais da ministra dá pistas sobre sua visão acerca do atual momento sociopolítico. Citando o cantor e compositor Caetano Veloso, presente na sessão – que interpretou em voz e violão o hino nacional – Cármen Lúcia concordou que “alguma coisa está fora da ordem”.\n\n“Caetanos e não caetanos deste Brasil tão plural concluem em uníssono: alguma coisa está fora de ordem, fora da nova ordem mundial”, disse a ministra. “O que nos cumpre, a nós servidores públicos em especial, é questionar e achar resposta: de qual ordem está tudo fora…”, acrescentou.\n\nO cantor já se posicionou contra o governo do presidente Michel Temer, nos bastidores da cerimônia de abertura das Olimpíadas de 2016.\n\nA nova presidente do STF também citou a música “Comida”, da banda Titãs. “Cumpre-nos dedicar-nos de forma intransigente e integral a dar cobro ao que nos é determinado pela Constituição da República e que de nós é esperado pelo cidadão brasileiro, o qual quer saúde, educação, trabalho, sossego para andar em paz por ruas, estradas do país e trilhas livres para poder sonhar além do mais. Que, como na fala do poeta da música popular brasileira, ninguém quer só comida, quer também diversão e arte”.\n\nUm dos compositores da canção citada é Arnaldo Antunes, que também se posicionou contra o impeachment de Dilma Rousseff nas redes sociais.\n\n**Versos**\n\nCármen Lúcia também citou versos da escritora Cecília Meireles, ao dizer que “liberdade é um sonho que o mundo inteiro alimenta” – da obra *Romanceiro da Inconfidência*, lançada em 1953.\n\n“Se, no verso de Cecília Meireles, a liberdade é um sonho, que o mundo inteiro alimenta, parece-me ser a Justiça um sentimento, que a humanidade inteira acalenta”, discursou a ministra.\n\nMais adiante em seu discurso, Cármen Lúcia fez menção a um personagem do livro *Grande Sertão: Veredas*, do escritor mineiro (tal como a ministra) Guimarães Rosa. “Riobaldo afirmava que 'natureza da gente não cabe em nenhuma certeza'. Mas parece-me que a natureza da gente não se aguenta em tantas incertezas. Especialmente quando o incerto é a Justiça que se pede e que se espera do Estado”, disse a nova presidente do STF.\n\nEm seguida, outro escritor mineiro foi lembrado por Cármen Lúcia. “Em tempos cujo nome é tumulto escrito em pedra, como diria Drummond, os desafios são maiores. Ser difícil não significa ser impossível. De resto, não acho que para o ser humano exista, na vida, o impossível”, disse a ministra, em referência ao poema “Nosso tempo”, do escritor mineiro.\n\nA sucessora de Ricardo Lewandowski concluiu o discurso citando um terceiro escritor mineiro: Paulo Mendes Campos. “O Judiciário brasileiro sabe dos seus compromissos e de suas responsabilidades. Em tempo de dores multiplicadas, há que se multiplicarem também as esperanças, à maneira da lição de Paulo Mendes Campos”, disse Cármen Lúcia, em referência ao “Poema Didático”, de Paulo Mendes Campos.\n\nDisponível em: http://congressoemfoco.uol.com.br/noticias/de-caetano-a-guimaraes-rosa-veja-as-referencias-de-carmen-lucia-em-seu-discurso-de-posse/ . Acesso em: 26 set.2016. [Adaptado]\n\nAssinale a passagem do texto de Luma Poletti em que Cármen Lúcia caracteriza sua função."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7001-Q081": {
+  "motivo": "Pág. 28-31: textos-base (editorial 'Recado dado ao STF' e matéria de Luma Poletti) transcritos por inteiro; as imagens extraídas eram recortes cortados e foram removidas; lixo de texto após alternativas apagado. Removida imagem 1 (foto da proposta de redação, que não pertence à questão).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir serão a base das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Recado dado ao STF**\n\nEditorial\n\nFolha de S.Paulo, 13 set. 2016\n\nPoucas vezes a posse de um presidente do Supremo Tribunal Federal se revestiu de tanto simbolismo quanto a de Cármen Lúcia, cuja chegada ao comando do órgão de cúpula do Judiciário se consumou nesta segunda-feira (12).\n\nEm uma cerimônia simples, a ministra quebrou o protocolo já no início de seu discurso. Em vez de cumprimentar primeiro o presidente da República, Michel Temer (PMDB), Cármen Lúcia considerou que a maior autoridade presente era \"Sua Excelência, o povo\" – e, por isso, saudou antes de todos o \"cidadão brasileiro\".\n\nPartisse de outrem, o gesto talvez pudesse ser considerado mero populismo; vindo da nova presidente do STF, guarda coerência com outras iniciativas de valor simbólico semelhante, como abrir mão de carro oficial com motorista ou dispensar a festa em sua própria posse.\n\nComo se pudesse haver dúvidas a respeito disso, Cármen Lúcia deixa clara a intenção de, no próximo biênio, conduzir o STF com a mesma austeridade que pauta sua conduta pessoal. \"Privilégios são incompatíveis com a República\", disse a esta Folha no ano passado.\n\nÉ de imaginar, assim, que a nova presidente de fato reveja uma das principais bandeiras da agenda corporativista de seu antecessor, Ricardo Lewandowski: o indefensável aumento salarial para os ministros do Supremo.\n\nNão há de ser esse o único contraste entre as gestões. Espera-se que Cármen Lúcia moralize os gastos com diárias de viagens oficiais no STF, amplie a transparência e a previsibilidade das decisões do Judiciário e, acima de tudo, resgate o papel disciplinar do Conselho Nacional de Justiça, esvaziado sob a batuta de Lewandowski.\n\nDesfrutando de sólida reputação no meio jurídico, a ministra suscita altas expectativas ainda por outro motivo: ela relatou o processo do ex-deputado federal Natan Donadon, condenado por desvio de dinheiro público e primeiro político a ter sua prisão determinada pelo STF desde a promulgação da Constituição de 1988.\n\nDaí por que o ministro Celso de Mello se sentiu à vontade para, antes do discurso de Cármen Lúcia, proferir palavras durríssimas contra \"os marginais da República, cuja atuação criminosa tem o efeito deletério de subverter a dignidade da função política e da própria atividade governamental\".\n\nNo plenário do Supremo, diversos figurões da política investigados ou processados por crimes contra o patrimônio público apenas ouviam, constrangidos. Que o recado da gestão Cármen Lúcia possa ir além do plano simbólico.\n\n**De Caetano a Guimarães Rosa, veja as referências de Cármen Lúcia em seu discurso de posse**\n\nPOR LUMA POLETTI | 13/09/2016 10:00\n\nAo longo de seu discurso de posse, a ministra Cármen Lúcia, que assumiu a presidência do Supremo Tribunal Federal nesta segunda-feira (12), citou trechos de canções de Caetano Veloso, Titãs, além de versos de Cecília Meirelles, Carlos Drummond de Andrade, Paulo Mendes Campos e fez menção a Riobaldo, personagem de *Grande Sertão: Veredas*, clássico de Guimarães Rosa e uma das mais.\n\nA escolha das referências musicais da ministra dá pistas sobre sua visão acerca do atual momento sociopolítico. Citando o cantor e compositor Caetano Veloso, presente na sessão – que interpretou em voz e violão o hino nacional – Cármen Lúcia concordou que “alguma coisa está fora da ordem”.\n\n“Caetanos e não caetanos deste Brasil tão plural concluem em uníssono: alguma coisa está fora de ordem, fora da nova ordem mundial”, disse a ministra. “O que nos cumpre, a nós servidores públicos em especial, é questionar e achar resposta: de qual ordem está tudo fora…”, acrescentou.\n\nO cantor já se posicionou contra o governo do presidente Michel Temer, nos bastidores da cerimônia de abertura das Olimpíadas de 2016.\n\nA nova presidente do STF também citou a música “Comida”, da banda Titãs. “Cumpre-nos dedicar-nos de forma intransigente e integral a dar cobro ao que nos é determinado pela Constituição da República e que de nós é esperado pelo cidadão brasileiro, o qual quer saúde, educação, trabalho, sossego para andar em paz por ruas, estradas do país e trilhas livres para poder sonhar além do mais. Que, como na fala do poeta da música popular brasileira, ninguém quer só comida, quer também diversão e arte”.\n\nUm dos compositores da canção citada é Arnaldo Antunes, que também se posicionou contra o impeachment de Dilma Rousseff nas redes sociais.\n\n**Versos**\n\nCármen Lúcia também citou versos da escritora Cecília Meireles, ao dizer que “liberdade é um sonho que o mundo inteiro alimenta” – da obra *Romanceiro da Inconfidência*, lançada em 1953.\n\n“Se, no verso de Cecília Meireles, a liberdade é um sonho, que o mundo inteiro alimenta, parece-me ser a Justiça um sentimento, que a humanidade inteira acalenta”, discursou a ministra.\n\nMais adiante em seu discurso, Cármen Lúcia fez menção a um personagem do livro *Grande Sertão: Veredas*, do escritor mineiro (tal como a ministra) Guimarães Rosa. “Riobaldo afirmava que 'natureza da gente não cabe em nenhuma certeza'. Mas parece-me que a natureza da gente não se aguenta em tantas incertezas. Especialmente quando o incerto é a Justiça que se pede e que se espera do Estado”, disse a nova presidente do STF.\n\nEm seguida, outro escritor mineiro foi lembrado por Cármen Lúcia. “Em tempos cujo nome é tumulto escrito em pedra, como diria Drummond, os desafios são maiores. Ser difícil não significa ser impossível. De resto, não acho que para o ser humano exista, na vida, o impossível”, disse a ministra, em referência ao poema “Nosso tempo”, do escritor mineiro.\n\nA sucessora de Ricardo Lewandowski concluiu o discurso citando um terceiro escritor mineiro: Paulo Mendes Campos. “O Judiciário brasileiro sabe dos seus compromissos e de suas responsabilidades. Em tempo de dores multiplicadas, há que se multiplicarem também as esperanças, à maneira da lição de Paulo Mendes Campos”, disse Cármen Lúcia, em referência ao “Poema Didático”, de Paulo Mendes Campos.\n\nDisponível em: http://congressoemfoco.uol.com.br/noticias/de-caetano-a-guimaraes-rosa-veja-as-referencias-de-carmen-lucia-em-seu-discurso-de-posse/ . Acesso em: 26 set.2016. [Adaptado]\n\nEm relação ao uso da linguagem, tanto no editorial como na matéria de Poletti,"
+   ]
+  ],
+  "alternativas": {
+   "D": "pela presença de expressões linguísticas típicas da oralidade, o registro linguístico é tipicamente regionalista."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "_fora": {}
+}
