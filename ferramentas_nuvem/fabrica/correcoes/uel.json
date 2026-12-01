@@ -27,13 +27,30 @@
   ]
  },
  "P8108-Q029": {
-  "motivo": "hífen conferido pelo vocabulário do banco: entalhadas",
+  "motivo": "CORREÇÃO DE TEXTO: o registro Q029 trazia o enunciado e as alternativas da questão 28 (Krajcberg) com o gabarito da 29; reescrito com o texto real da questão 29 (PDF p. 26: raízes do mangue); gabarito A confere (I e II corretas)",
   "texto_sub": [
    [
     "(?<![A-Za-zÀ-ÿ])en-talhadas(?![A-Za-zÀ-ÿ])",
     "entalhadas"
    ]
-  ]
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A obra A flor do mangue faz alusão às plantas de hábito arbóreo típicas do mangue.\n\nCom base nos conhecimentos sobre essas plantas, considere as afirmativas a seguir.\n\nI. Possuem raízes escoras como adaptação ao solo instável para a sustentação do vegetal.\n\nII. Suas raízes realizam trocas gasosas diretamente com o ambiente aéreo como adaptação a um solo pobre em oxigênio.\n\nIII. Possuem raízes com baixo potencial osmótico de sucção celular, gastando energia para absorver água do solo salgado.\n\nIV. Suas raízes possuem orifícios, denominados pneumatódios para realizar a absorção e excreção de sais.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e III são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e IV são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "fontes": []
  },
  "P8108-Q047": {
   "motivo": "hífen conferido pelo vocabulário do banco: bombardearem",
@@ -282,13 +299,26 @@
   "motivo": "hífen conferido pelo vocabulário do banco: nenhuma palavra quebrada (compostos/enclíticos)"
  },
  "P8165-Q007": {
-  "motivo": "hífen conferido pelo vocabulário do banco: congelando",
+  "motivo": "CORREÇÃO DE TEXTO: o registro Q007 trazia o texto da questão 6 (Lama Lâmina) com o gabarito da 7; reescrito com o texto real da questão 7 (hormônios vegetais, PDF p. 10-11) e a figura 1 compartilhada; gabarito A confere com o conteúdo (etileno)",
   "texto_sub": [
    [
     "(?<![A-Za-zÀ-ÿ])conge-lando(?![A-Za-zÀ-ÿ])",
     "congelando"
    ]
-  ]
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a figura 1 a seguir e responda às questões 6 e 7.\n\n{{img:1}}\n\n{{fonte:1}}\n\nDentre vários elementos visuais, pode-se observar, na figura 1, uma árvore adulta com todas as suas partes em evidência. Em geral, o controle do desenvolvimento das plantas ocorre por meio de substâncias orgânicas, denominadas fitormônios ou hormônios vegetais.\n\nCom base nos conhecimentos sobre as funções e os locais de produção e de atuação dos hormônios vegetais, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "O etileno estimula o amadurecimento de frutos, atua na queda natural de folhas e frutos e é produzido nas mais diversas partes da planta.",
+   "B": "A citocinina estimula o alongamento celular, atua na dominância apical e no desenvolvimento dos frutos e é produzida em sementes em desenvolvimento, no meristema apical do caule e em folhas jovens e frutos.",
+   "C": "A quitinase, produzida em diferentes partes da planta, promove a germinação de sementes, o desenvolvimento de brotos e frutos, estimula a floração e o alongamento do caule e das folhas.",
+   "D": "A giberelina estimula as divisões celulares, o desenvolvimento das gemas, participa da diferenciação dos tecidos, retarda o envelhecimento dos órgãos e tem a sua produção concentrada nas folhas.",
+   "E": "A quinase promove a dormência de gemas e de sementes, induz o envelhecimento de folhas, flores e frutos, induz o fechamento dos estômatos e é produzida nas gemas apicais da raiz."
+  }
  },
  "P8165-Q029": {
   "motivo": "hífen conferido pelo vocabulário do banco: Expedicionária",
@@ -570,6 +600,2171 @@
    [
     "(?<![A-Za-zÀ-ÿ])Perdi-goto(?![A-Za-zÀ-ÿ])",
     "Perdigoto"
+   ]
+  ]
+ },
+ "P8108-Q001": {
+  "motivo": "recorte conferido: figura 1 e imagem 2 (símbolo do Lápis, no meio da frase) certas; texto da legenda reordenado como impresso; lacunas e alternativas com os núcleos em KaTeX; imagem 3 era sobra de página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a figura e leia o texto a seguir.\n\n{{img:1}}\n\nFigura 1:\n\nO Lápis ({{img:2}}), imagem celestial do ouro terreno, é produzido pela rotação dos elementos, na unificação do superior e do inferior, do fogo (Δ) e da água (∇).\n\nEmpédocles propôs “quatro raízes para todas as coisas”: a terra, a água, o ar e o fogo, formando assim os quatro elementos. Acredita-se que, na medida em que o homem manipula estas propriedades, é também possível alterar as estruturas elementares da matéria e transmutá-la. Encontrar a matéria-prima e trazê-la para a terra era a tarefa primordial do alquimista, através das repetidas transmutações dos elementos. Surgem dessa busca superior muitas tentativas analíticas de transformar outras substâncias em ouro.\n\n{{fonte:1}}\n\nCom base no texto e nos conhecimentos sobre estrutura atômica e radiatividade, assinale a alternativa que preenche, correta e respectivamente, as lacunas do texto a seguir.\n\nHoje, com a construção de aceleradores de partículas, é possível produzir artificialmente o ouro por meio de processos de ________ nuclear (também chamada de transmutação artificial). Como exemplo deste processo, tem-se o ______________ do núcleo de chumbo (\\(^{207}_{82}\\mathrm{Pb}\\)) por ______________ resultando em ouro ________, lítio (\\(^{7}_{3}\\mathrm{Li}\\)) e liberando ________."
+   ]
+  ],
+  "alternativas": {
+   "A": "fissão / aquecimento / partículas alfa (\\(^{4}_{2}\\alpha\\)) / (\\(^{199}_{80}\\mathrm{Au}\\)) / \\(5\\,^{1}_{0}n\\).",
+   "B": "fissão / aquecimento / pósitrons (\\(^{1}_{0}n\\)) / (\\(^{197}_{79}\\mathrm{Au}\\)) / \\(3\\,^{0}_{-1}\\beta\\).",
+   "C": "fissão / bombardeamento / nêutrons (\\(^{1}_{0}n\\)) / (\\(^{197}_{79}\\mathrm{Au}\\)) / \\(4\\,^{1}_{0}n\\).",
+   "D": "fusão / bombardeamento / partículas alfa (\\(^{4}_{2}\\alpha\\)) / (\\(^{203}_{80}\\mathrm{Au}\\)) / \\(^{1}_{1}p\\).",
+   "E": "fusão / bombardeamento / nêutrons (\\(^{1}_{0}n\\)) / (\\(^{198}_{79}\\mathrm{Au}\\)) / \\(3\\,^{1}_{0}n\\)."
+  },
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P8108-Q003": {
+  "motivo": "recorte conferido: sem figura; \"24\" e imagens 1-2 eram cabeçalho/sobra de página; hífens desfeitos (destacaram-se, gasogênio)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Revolução Industrial, no século XVIII, implicou a utilização e a transformação intensiva dos elementos naturais, por intermédio das máquinas que substituíram, em parte, o trabalho humano e manual. Dentre essas novas máquinas e equipamentos, destacaram-se aqueles que surgiram a partir da invenção de James Watt, em 1768.\n\nCom base no enunciado e nos conhecimentos sobre a Primeira Revolução Industrial, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "E": "Substituiu-se a tração animal por aquela movida a gasogênio, impulsionando o transporte público."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P8108-Q018": {
+  "motivo": "hífen de quebra de linha desfeito: de-ontológicas → deontológicas",
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])de-ontológicas(?![A-Za-zÀ-ÿ])",
+    "deontológicas"
+   ]
+  ]
+ },
+ "P8108-Q053": {
+  "motivo": "hífen desfeito (monodis-persa → monodispersa); \"24\" inicial era número de página",
+  "statement_sub": [
+   [
+    "\\A24\\n\\n",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "monodis-persa",
+    "monodispersa"
+   ]
+  ]
+ },
+ "P8108-Q025": {
+  "motivo": "alternativas e coluna de itens lidas no recorte e no PDF (página 23-24): itens (I) a (VI) / (A) a (F) e alternativas a) a e); \"24\" e letras soltas do cabeçalho tiradas; figura 12 conferida (mapa certo)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os domínios morfoclimáticos brasileiros são definidos a partir da combinação dos elementos da natureza, como os climáticos, botânicos, pedológicos, hidrológicos e fitogeográficos, sendo possível delimitar seis regiões, de acordo com Aziz Ab´Saber (1970), além das faixas de transição.\n\nO mapa a seguir apresenta a localização de tais domínios.\n\n{{img:1}}\n\n{{fonte:1}}\n\nCom base no mapa e nos conhecimentos sobre domínios morfoclimáticos brasileiros, associe o domínio, na coluna da esquerda, com a sua característica, na coluna da direita.\n\n(I) Mar de Morros\n\n(II) Caatinga\n\n(III) Araucária\n\n(IV) Pradaria\n\n(V) Cerrado\n\n(VI) Amazônico\n\n**(A)** Caracteriza-se por solos férteis, rios de planaltos com alto poder para geração de energia hidrelétrica. A vegetação característica é o pinheiro, que desapareceu quase totalmente devido ao extrativismo na área.\n\n**(B)** É o segundo maior domínio em extensão territorial. Sua vegetação predominante caracteriza-se por árvores retorcidas e cipós. Possui também planaltos e chapadas.\n\n**(C)** Caracteriza-se por dois tipos de estações fluvioclimáticas: a das cheias dos rios e a da seca; esta última não interrompe o processo pluviométrico diário, somente em índices diferentes.\n\n**(D)** Caracterizado por relevo em \"meias laranjas\", tem significativas redes de drenagens, além da boa precipitação.\n\n**(E)** O clima característico é o semiárido, com solo raso e pedregoso; os latossolos sofrem o intemperismo físico e os litólicos são pouco erodidos.\n\n**(F)** A morfologia do relevo é levemente ondulada, com a utilização do solo arenoso sem controle; percebe-se um sério problema erosivo que origina as ravinas.\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "I-A, II-F, III-C, IV-E, V-B, VI-D.",
+   "B": "I-B, II-F, III-A, IV-E, V-D, VI-C.",
+   "C": "I-C, II-E, III-A, IV-B, V-F, VI-D.",
+   "D": "I-D, II-E, III-A, IV-F, V-B, VI-C.",
+   "E": "I-D, II-F, III-B, IV-E, V-C, VI-A."
+  }
+ },
+ "P8108-Q027": {
+  "motivo": "alternativas (frações em KaTeX) lidas no recorte; figura 14 conferida",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\left(1-\\frac{1}{2^{10}}\\right)\\)",
+   "B": "\\(\\frac{1}{2}\\left(1-\\frac{1}{2^{9}}\\right)\\)",
+   "C": "\\(2\\left(1-\\frac{1}{2^{10}}\\right)\\)",
+   "D": "\\(2\\left(1-\\frac{1}{10^{10}}\\right)\\)",
+   "E": "\\(2\\left(1-\\frac{1}{2^{9}}\\right)\\)"
+  }
+ },
+ "P8108-Q034": {
+  "motivo": "tabela e matriz lidas no recorte da página e transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela a seguir apresenta a capacidade de geração de energia C, a área inundada A e a razão da capacidade de geração de energia pela área inundada E=C/A, de 5 usinas hidrelétricas brasileiras.\n\n| Hidrelétrica | C (MW) | A (km²) | E (MW/km²) |\n|---|---|---|---|\n| Itaipu | 14.000 | 1.350 | 10,4 |\n| Porto Primavera | 1.800 | 2.250 | 0,8 |\n| Serra da Mesa | 1.275 | 1.784 | 0,7 |\n| Sobradinho | 1.050 | 4.214 | 0,2 |\n| Tucuruí | 8.370 | 2.430 | 3,4 |\n\nO maior valor de E é aquele da usina de Itaipu. O par ordenado \\((x, y)\\) do sistema linear\n\n\\[\\begin{bmatrix} 3,4 & 0,2 \\\\ 0,8 & 0,7 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\end{bmatrix}=\\begin{bmatrix} 10,4 \\\\ 10,4 \\end{bmatrix}\\]\n\nfornece a quantidade de vezes que se deve aumentar o valor de E nos pares de usinas Tucuruí/Sobradinho e Porto Primavera/Serra da Mesa para que cada par ordenado tenha o mesmo valor E de Itaipu.\n\nCom base no enunciado e nos conhecimentos sobre matrizes, determinantes e sistemas lineares, considere as afirmativas a seguir.\n\nI. O sistema linear dado tem infinitas soluções.\n\nII. Para que a usina de Sobradinho tenha o mesmo E da usina de Tucuruí, é necessário que ela aumente 9,7 vezes sua capacidade de geração de energia.\n\nIII. A matriz do sistema linear dado tem determinante não nulo, portanto a solução do sistema linear é única.\n\nIV. Para que a usina de Porto Primavera tenha o mesmo E da usina de Itaipu, é necessário que ela aumente 13,0 vezes sua capacidade de geração de energia.\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8108-Q023": {
+  "motivo": "CORREÇÃO DE TEXTO: o registro Q023 trazia o texto da questão 22 (dendrocronologia) com o gabarito da 23; reescrito com o texto real da questão 23 (PDF p. 20-21); gabarito C (xilema, xilema, menos, finas, mais, espessas) confere com o conteúdo",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a figura 11 a seguir e responda às questões 22 e 23.\n\n{{img:1}}\n\nFigura 11: Anéis de tronco de árvore.\n\nEsses anéis de crescimento são bastante evidentes em árvores de regiões temperadas, onde as estações do ano são bem definidas. Os anéis são resultantes de diferentes taxas de crescimento em espessura do caule devido às variações das condições ambientais. Com base nessas informações e na figura 11, pode-se afirmar que cada anel é formado pelo conjunto de vasos denominado _________ primaveril e _______ estival. O primaveril é ______ denso, constituído por células de paredes ______; já o estival é ______ denso, formado por células de paredes ________.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do texto."
+   ]
+  ],
+  "alternativas": {
+   "A": "Floema, floema, menos, espessas, mais, finas.",
+   "B": "Floema, xilema, menos, finas, mais, espessas.",
+   "C": "Xilema, xilema, menos, finas, mais, espessas.",
+   "D": "Xilema, floema, mais, espessas, menos, finas.",
+   "E": "Xilema, xilema, mais, espessas, menos, finas."
+  }
+ },
+ "P8122-Q002": {
+  "motivo": "recorte conferido: \"1,0 × 10^6 N\" (o × tinha caído para outra linha); alternativas em KaTeX; gabarito C confere (10^8/π Pa)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere que uma prensa aplica sobre uma chapa metálica uma força de \\(1,0\\times 10^{6}\\) N, com o intuito de gravar e cortar 100 moedas.\n\nSupondo que cada moeda possui raio igual a 1 cm, assinale a alternativa que apresenta, corretamente, a pressão total da prensa sobre a área de aplicação na chapa."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{10^{4}}{\\pi}\\) Pa",
+   "B": "\\(\\frac{10^{6}}{\\pi}\\) Pa",
+   "C": "\\(\\frac{10^{8}}{\\pi}\\) Pa",
+   "D": "\\(\\frac{10^{10}}{\\pi}\\) Pa",
+   "E": "\\(\\frac{10^{12}}{\\pi}\\) Pa"
+  }
+ },
+ "P8122-Q003": {
+  "motivo": "recorte conferido: figuras 1 e 2 certas, cada uma com sua fonte; \"RASCUNHO\", número de página, cabeçalho e imagens-faixa (3 e 4) removidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe as figuras 1 e 2 a seguir e responda às questões 3 e 4.\n\n{{img:1}}\n\nFigura 1\n\n{{fonte:1}}\n\n{{img:2}}\n\nFigura 2\n\n{{fonte:2}}\n\nA colonização no Brasil pela coroa portuguesa teve sua origem no sistema de Capitanias Hereditárias que definiu a propriedade e a posse das terras. No início do século XIX, com a vinda de imigrantes europeus para o Brasil, estabeleceu-se a Lei de Terras de 1850, com o intuito de normatizar a propriedade e o seu uso.\n\nSobre o domínio de terras no Brasil, no contexto das Capitanias Hereditárias e da Lei de 1850, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "E": "A Coroa tinha o direito de confiscar todos os metais preciosos extraídos das capitanias. A Lei de Terras facilitou a ocupação ilegal e o arrendamento das terras consideradas devolutas."
+  },
+  "remove_imagens": [
+   3,
+   4
+  ]
+ },
+ "P8122-Q031": {
+  "motivo": "recorte conferido: matrizes A e B na imagem 1 certa; alternativas lidas no recorte (a alternativa D é A^t + B^t, não A + B^t)",
+  "alternativas": {
+   "A": "\\(A^{t}\\times B\\)",
+   "B": "\\(B^{t}\\times A^{t}\\)",
+   "C": "\\(A\\times B\\)",
+   "D": "\\(A^{t}+B^{t}\\)",
+   "E": "\\(A+B\\)"
+  }
+ },
+ "P8122-Q036": {
+  "motivo": "funções lidas no recorte e transcritas em KaTeX",
+  "alternativas": {
+   "A": "\\(f:\\mathbb{Z}\\to\\mathbb{N}\\), dada por \\(f(x)=x^{2}\\)",
+   "B": "\\(f:\\mathbb{Z}\\to\\mathbb{Z}\\), dada por \\(f(x)=2^{x}\\)",
+   "C": "\\(f:\\mathbb{N}^{*}\\to\\mathbb{N}\\), dada por \\(f(x)=2^{x}\\)",
+   "D": "\\(f:\\mathbb{R}_{+}\\to\\mathbb{R}_{+}\\), dada por \\(f(x)=2^{x}\\)",
+   "E": "\\(f:\\mathbb{R}_{+}\\to\\mathbb{R}_{+}\\), dada por \\(f(x)=2x\\)"
+  }
+ },
+ "P8122-Q039": {
+  "motivo": "hífen de quebra de linha desfeito: hidros-salina → hidrossalina (conferido no recorte da página)",
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])hidros-salina(?![A-Za-zÀ-ÿ])",
+    "hidrossalina"
+   ]
+  ]
+ },
+ "P8122-Q040": {
+  "motivo": "colunas I–V e A–E embaralhadas pelo extrator; reescritas lendo o recorte; hífens de quebra desfeitos (ligação, molécula, substância, dipolo-induzido mantido por ser composto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Desde os primórdios da humanidade, há uma busca por entender questões acerca da origem, do funcionamento e da organização do Universo. Na tentativa de propor explicações, os cientistas elaboram modelos.\n\nConsiderando que as propriedades físico-químicas da matéria, os tipos de ligações e as geometrias moleculares podem ser explicados por meio de modelos atômicos, modelos de ligações e modelos de moléculas, relacione a coluna da esquerda com a da direita.\n\n(I) O NaCℓ é um sólido em temperatura ambiente.\n\n(II) A água é uma substância molecular, polar e considerada solvente universal.\n\n(III) O benzeno é uma substância apolar e líquida em temperatura ambiente.\n\n(IV) O HCℓ é um gás em temperatura ambiente.\n\n(V) O CO<sub>2</sub> é um gás em temperatura ambiente.\n\n**(A)** Geometria linear, ligação covalente e forças intermoleculares do tipo dipolo-dipolo.\n\n**(B)** Geometria linear, molécula apolar e forças intermoleculares do tipo dipolo-induzido dipolo-induzido.\n\n**(C)** Composto aromático e forças do tipo dipolo-induzido dipolo-induzido.\n\n**(D)** Alto ponto de fusão e ebulição, composto formado por ligação iônica.\n\n**(E)** Ligações de hidrogênio e geometria angular.\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ]
+ },
+ "P8122-Q042": {
+  "motivo": "alternativas desenhadas (cada uma com 3 imagens): recortadas do recorte da página como 5 imagens, uma por alternativa; número de página solto tirado; imagens 1-3 (só parte da alternativa a) removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nAs origens do surrealismo nas artes visuais estão no movimento Dadá e nas obras de De Chirico e Marc Chagall. Esses artistas já realizavam um arranjo irracional de objetos, em uma ausência de lógica que caracteriza as imagens oníricas, abrindo caminho para os domínios do inconsciente. Com a colaboração dos dadaístas, Hans Arp e Max Ernst, Breton propôs, com base na psicanálise, um método de criação poética espontâneo, denominado “automatismo psíquico”. Tal método pretendia acessar diretamente as imagens simbólicas do inconsciente, independente de qualquer preocupação estética ou moral, sem o “filtro” da razão e da lógica. Além de Ernst e Arp, se destaca o trabalho de Joan Miró, com poéticas mais intuitivas que racionais. Alguns artistas, como Buñuel, Dali, Magritte, Giacometti, tiveram relação com o movimento surrealista. Artistas brasileiras, como a escultora Maria Martins e a pintora Tarsila do Amaral (na sua fase antropofágica), tiveram influência marcante desse movimento.\n\n{{fonte:1}}\n\nCom base no texto e nos conhecimentos sobre o tema, assinale a alternativa que apresenta, correta e respectivamente, as imagens das obras de um precursor do surrealismo, de um surrealista europeu e de um artista brasileiro surrealista."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8122-Q042_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8122-Q042_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8122-Q042_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8122-Q042_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8122-Q042_E.png"
+  ]
+ },
+ "P8122-Q052": {
+  "motivo": "equações e ΔH lidos no recorte (sinais negativos que o extrator perdeu); alternativas com sinal; gabarito A (−212,8 kcal) confere por Hess",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos maiores problemas do homem, desde os tempos pré-históricos, é encontrar uma maneira de obter energia para aquecê-lo nos rigores do inverno, acionar e desenvolver seus artefatos, transportá-lo de um canto a outro e para a manutenção de sua vida e lazer. A reação de combustão é uma maneira simples de se obter energia na forma de calor. Sobre a obtenção de calor, considere as equações a seguir.\n\n\\(\\mathrm{C_{(grafite)}} + \\mathrm{O_{2(g)}} \\rightarrow \\mathrm{CO_{2(g)}}\\)  \\(\\Delta H = -94{,}1\\) kcal\n\n\\(\\mathrm{H_{2}O_{(\\ell)}} \\rightarrow \\mathrm{H_{2(g)}} + \\frac{1}{2}\\mathrm{O_{2(g)}}\\)  \\(\\Delta H = +68{,}3\\) kcal\n\n\\(\\mathrm{C_{(grafite)}} + 2\\mathrm{H_{2(g)}} \\rightarrow \\mathrm{CH_{4(g)}}\\)  \\(\\Delta H = -17{,}9\\) kcal\n\nAssinale a alternativa que apresenta, corretamente, o valor do calor de combustão (\\(\\Delta H\\)) do metano (\\(\\mathrm{CH_4}\\)) na equação a seguir.\n\n\\(\\mathrm{CH_{4(g)}} + 2\\mathrm{O_{2(g)}} \\rightarrow \\mathrm{CO_{2(g)}} + 2\\mathrm{H_{2}O_{(\\ell)}}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "−212,8 kcal",
+   "B": "−144,5 kcal",
+   "C": "−43,7 kcal",
+   "D": "+144,5 kcal",
+   "E": "+212,8 kcal"
+  }
+ },
+ "P8126-Q010": {
+  "motivo": "recorte conferido: imagem (colagem de Schwitters) certa; legenda da imagem passada para o texto; hífens desfeitos (antiartístico, dadaístas, sociedade); \"4 /\" solto tirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto e observe a imagem a seguir.\n\nNo contexto da Primeira Guerra Mundial, surgiu o dadaísmo, um movimento antiartístico, antiliterário, antipoético, contra a beleza eterna, a harmonia, a objetividade, a eternidade dos princípios, as leis da lógica, a imobilidade do pensamento e a favor da liberdade desenfreada do indivíduo, da espontaneidade, do aleatório, da anarquia contra a ordem, da imperfeição contra a perfeição.\n\n{{fonte:1}}\n\n{{img:1}}\n\nKurt Schwitters, *Something or Other*, colagem, 18,2 × 14,5 cm, 1922\n\nCom base no texto, na imagem e nos conhecimentos sobre o dadaísmo, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) O dadaísmo tem uma base positivista tanto quanto o surrealismo.\n\n( ) No processo de criação dadaísta, se é que se trata de criação, o verbo “criar” foi substituído pelo verbo “montar”.\n\n( ) O caráter antiartístico das colagens dadaístas constituía um modelo estético baseado no acaso.\n\n( ) Para o dadaísmo, o gesto provocativo era mais importante do que a obra.\n\n( ) O movimento dadá, por ser favorável à sociedade burguesa, foi contra a arte que a questionava.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ]
+ },
+ "P8126-Q016": {
+  "motivo": "fórmula N(t) e afirmativas lidas no recorte e transcritas em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nCâncer é essencialmente caracterizado pelo crescimento desordenado de células que invadem órgãos e tecidos, sendo considerado atualmente um sério problema de saúde pública mundial. Sabe-se que as células tumorais competem entre si por recursos vitais e oxigênio. Um modelo de crescimento tumoral é descrito pela função\n\n\\[N(t)=\\frac{K}{1+\\left(\\frac{K}{N_{0}}-1\\right)\\cdot(2{,}7)^{-rt}},\\]\n\nque determina, a cada instante \\(t\\), a população de células cancerígenas; sendo que \\(r\\) é a constante de crescimento intrínseca dessas células, \\(N_{0}\\) é a população inicial de células tumorais; \\(K\\) é a maior quantidade de células que um tumor maligno pode atingir com os nutrientes disponíveis.\n\n{{fonte:1}}\n\nA partir dessas informações, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) Se \\(t=0\\), então \\(N(t)=N_{0}\\).\n\n( ) \\(K\\) pode assumir valores negativos.\n\n( ) \\(N_{0}\\) é sempre maior que \\(K\\).\n\n( ) Se \\(N_{0}=K\\), então \\(N(t)=K\\).\n\n( ) Quando \\(t\\) cresce ilimitadamente, \\((2{,}7)^{-rt}\\) se aproxima de 0 (zero) e \\(N(t)\\) é aproximadamente \\(K\\).\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ]
+ },
+ "P8126-Q026": {
+  "motivo": "recorte conferido: figura do sismógrafo certa; fórmulas em KaTeX; \"RASCUNHO\", número de página e (cid) tirados; alternativas sem zeros extras (0,01 J, 0,10 J, 1,10 J, 10,01 J, 100,10 J)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto II a seguir e responda às questões de 25 a 30.\n\nTexto II\n\nUm dos principais impactos das mudanças ambientais globais é o aumento da frequência e da intensidade de fenômenos extremos, que quando atingem áreas ou regiões habitadas pelo homem, causam danos. Responsáveis por perdas significativas de caráter social, econômico e ambiental, os desastres naturais são geralmente associados a terremotos, tsunamis, erupções vulcânicas, furacões, tornados, temporais, estiagens severas, ondas de calor etc.\n\n{{fonte:1}}\n\nÉ possível relacionar o caos de um desastre natural com o fenômeno de um terremoto. O sismógrafo vertical, representado na imagem a seguir, é um dos modelos utilizados para medir a intensidade dos tremores.\n\n{{img:1}}\n\nA massa que está na ponta da haste tem 100 g e o comprimento da haste, da ponta até o pivô de articulação, é de 20 cm. Durante um tremor, a haste se move para baixo e isso causa um deslocamento de \\(\\frac{\\pi}{6}\\) rad entre a sua posição de equilíbrio e a nova posição.\n\nConsiderando que \\(\\operatorname{sen}\\left(\\frac{\\pi}{6}\\right)=\\frac{1}{2}\\), assinale a alternativa que apresenta, corretamente, a energia despendida no processo."
+   ]
+  ],
+  "alternativas": {
+   "A": "0,01 J",
+   "B": "0,10 J",
+   "C": "1,10 J",
+   "D": "10,01 J",
+   "E": "100,10 J"
+  }
+ },
+ "P8126-Q041": {
+  "motivo": "hífen de quebra de linha desfeito: cal-culáveis → calculáveis",
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])cal-culáveis(?![A-Za-zÀ-ÿ])",
+    "calculáveis"
+   ]
+  ]
+ },
+ "P8126-Q042": {
+  "motivo": "ilustração das figuras musicais recortada inteira do recorte da página (a extraída estava cortada); fórmulas das afirmativas em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto VI a seguir e responda às questões 41 e 42.\n\nTexto VI\n\nA conexão que Pitágoras estabeleceu entre a Música e a Matemática foi absorvida pelo espírito grego. Nessa fonte, alimentam-se novos conhecimentos normativos, que banham todos os domínios da existência entre os gregos. Um momento decisivo é a nova concepção da estrutura da música. A harmonia exprime a relação das partes com o todo. Está nela implícito o conceito matemático de proporção que o pensamento grego figura em forma geométrica e intuitiva. A harmonia do mundo é um conceito complexo em que estão compreendidas a representação da bela combinação dos sons no sentido musical e a do rigor do número, a regularidade geométrica e a articulação tectônica. A ideia grega de harmonia abrange a arquitetura, a poesia e a retórica, a religião e a ética.\n\n{{fonte:1}}\n\nA relação entre a representação dos tempos musicais e a matemática encontra-se na ilustração a seguir.\n\n{{imgx:1}}\n\nEsses valores indicam a duração do tempo em que as notas devem ser executadas em função de uma unidade de tempo chamada compasso. Ele é formado por determinada quantidade de notas musicais, cuja soma das durações do tempo dessas notas forma a fração, como, por exemplo, um compasso \\(\\frac{4}{4}\\) pode ser formado por duas semínimas e quatro colcheias.\n\nSobre o exposto, considere as afirmativas a seguir.\n\nI. Os valores dos tempos musicais podem ser representados pela sequência \\((a_0, a_1, \\ldots, a_n)\\), em que \\(a_n=\\left(\\frac{1}{2}\\right)^{n}\\), \\(0\\le n\\le 6\\) e \\(n\\in\\mathbb{N}\\).\n\nII. Dois compassos, de \\(\\frac{2}{4}\\) cada, podem ser preenchidos com uma mínima, uma semínima e duas colcheias.\n\nIII. Um compasso cuja fração é \\(\\frac{3}{4}\\) pode ser preenchido por uma semínima, duas semicolcheias e uma fusa.\n\nIV. A sequência \\(\\left(1,\\frac{1}{2},\\frac{1}{4},\\frac{1}{8},\\frac{1}{16},\\frac{1}{32},\\frac{1}{64}\\right)\\) de tempos musicais é crescente.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8126-Q042_fig.png"
+  ]
+ },
+ "P8128-Q006": {
+  "motivo": "fórmula P(t) e alternativas (log e raiz) lidas no recorte e transcritas em KaTeX; \"3 /\" e (cid) soltos tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nPrecisamos de um nome para o novo replicador, um substantivo que comunique a ideia de unidade de transmissão cultural. “Mimeme” vem do grego “aquilo que é replicado”, mas eu quero um monossílabo que se pareça com gene. Eu espero que meus amigos clássicos me perdoem por abreviar mimeme para meme. Se uma ideia se alastra, é dita que se propaga sozinha.\n\n{{fonte:1}}\n\nDiversos segmentos têm utilizado serviços de *marketing* para criação e difusão de *memes* de seu interesse. Um partido político com \\(P_0=20\\) filiados encomendou um anúncio que se tornou um *meme* em uma rede social, sendo que 5% dos \\(K=2\\cdot 10^{9}\\) usuários ativos visualizaram o anúncio no instante \\(t=1\\). Sejam \\(e>1\\), \\(r>0\\) constantes e suponha que a função \\(P(t)\\) dada por\n\n\\[P(t)=\\frac{K\\cdot P_0\\cdot e^{r\\cdot t}}{K+P_0\\left(e^{r\\cdot t}-1\\right)}\\]\n\nrepresenta a quantidade de usuários da rede social que visualizaram o *meme* no instante \\(t\\).\n\nAssinale a alternativa que apresenta, corretamente, o valor da constante \\(r\\) para essa rede social."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\log_{e}\\left(\\frac{10^{8}-1}{19}\\right)\\)",
+   "B": "\\(\\log_{e}\\left(\\frac{10^{9}-1}{19}\\right)\\)",
+   "C": "\\(\\log_{e}\\left(\\frac{10^{9}-1}{20}\\right)\\)",
+   "D": "\\(\\sqrt{\\frac{10^{8}-1}{19}}\\)",
+   "E": "\\(\\sqrt{\\frac{10^{9}-1}{20}}\\)"
+  }
+ },
+ "P8128-Q022": {
+  "motivo": "hífen de quebra desfeito (mí-micas → mímicas) e \"9 /\" solto tirado do início; resto conferido no recorte; a tirinha é o texto-base das questões 18 a 26",
+  "statement_sub": [
+   [
+    "\\A9 /\\n\\n",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "mí-micas",
+    "mímicas"
+   ]
+  ]
+ },
+ "P8128-Q025": {
+  "motivo": "fórmulas lidas no recorte em KaTeX; a imagem 1 era só a raiz de 5 (já transcrita); \"25\" e hifens de quebra de linha desfeitos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nPor que não dividir um segmento unitário em duas partes iguais? A resposta é que, simplesmente, com a igualdade não existe diferença, e sem diferença não há universo perceptivo. O “número de ouro” é uma razão constante derivada de uma relação geométrica que os antigos chamavam de “áurea” ou de divisão perfeita, e os cristãos relacionaram este símbolo proporcional com o Filho de Deus.\n\n{{fonte:1}}\n\nO número de ouro, denotado pela letra grega \\(\\phi\\), é definido como a única raiz positiva da equação a seguir.\n\n\\[x^{2}=x+1\\]\n\nCom base no texto e na definição do número de ouro, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) \\(2\\phi=1+\\sqrt{5}\\)\n\n( ) O número de ouro \\(\\phi\\) pode ser expresso como um quociente de números inteiros não nulos.\n\n( ) Os números \\(\\phi\\), \\(\\phi+1\\), \\(2\\phi+1\\) estão em progressão geométrica de razão \\(\\phi\\).\n\n( ) \\(\\phi^{-1}=\\phi-1\\)\n\n( ) \\(\\phi\\) não pode ser expresso através de uma equação, por ser derivado de uma relação geométrica.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8128-Q046": {
+  "motivo": "recorte conferido: CCℓ4 lido como CCℓ₄ (símbolo que o extrator perdeu); \"RASCUNHO\" e número solto tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observa-se, na charge, que apenas um indivíduo está lendo um livro, causando curiosidade nos demais, que fazem uso do celular. Entre algumas interpretações, essa imagem pode ser relacionada a um sistema químico, no qual o indivíduo lendo o livro é uma entidade química (molécula ou átomo) que não interage, não possui afinidade com os demais indivíduos.\n\nCom base nos conhecimentos sobre substâncias e misturas, materiais homogêneos e heterogêneos, atribua V (verdadeiro) ou F (falso) aos sistemas químicos que correspondem, metaforicamente, à imagem da charge.\n\n( ) Mistura de sólidos CaO e CaCO<sub>3</sub>.\n\n( ) Mistura de benzeno e hexano.\n\n( ) Gelatina.\n\n( ) Mistura de CCℓ<sub>4</sub> e H<sub>2</sub>O.\n\n( ) Mistura de ácido etanoico e álcool metílico.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ]
+ },
+ "P8128-Q049": {
+  "motivo": "recorte conferido: figura (charge com letras) certa; o símbolo do cloro (Cℓ) que o extrator perdeu foi restaurado na alternativa C",
+  "alt_sub": {
+   "C": [
+    "C\\(cid:2\\)",
+    "Cℓ"
+   ]
+  }
+ },
+ "P8128-Q052": {
+  "motivo": "tabela de equações lida no recorte e transcrita em KaTeX; figura da elipse conferida; \"22 /\" e quebra de linha do texto-base arrumados; alternativa E (Olímpico) confere: 7(1−1)²+(5/2)(0−√2)² = 5 = 5cos(0)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nA biometria é utilizada para a identificação pessoal e apresenta as seguintes características: universalidade, imutabilidade, facilidade de coleta e aceitação pública. A utilização das impressões digitais para reconhecimento biométrico oferece segurança e eficácia, podendo substituir os cartões e as senhas que se usa no dia a dia.\n\n{{fonte:1}}\n\nSuponha que esse processo seja constituído de duas etapas: na primeira, o usuário tem seu polegar digitalizado e a imagem gerada é transformada em um padrão matemático; na segunda, esse padrão é comparado em um banco de dados de usuários para se determinar a quem pertence a imagem digitalizada. Suponha também que o padrão matemático armazenado seja a equação da elipse central presente no polegar direito e que o banco de dados de usuários contenha as entradas a seguir.\n\n| Usuário | Padrão matemático |\n|---|---|\n| Bento Alves | \\(\\sqrt{2}(x-2)^{2}+(y-1)^{2}=\\operatorname{sen}^{2}(7)\\) |\n| Egbert | \\(2(x-1)^{2}+(y-\\sqrt{2})^{2}=\\log_{3}(9)\\) |\n| Macabéa | \\((x-1-\\operatorname{sen}(3))^{2}+(y-\\cos(3))^{2}=2\\) |\n| Marius | \\((x-1)^{2}+\\dfrac{(y-\\sqrt{3})^{2}}{\\sqrt{3}}=\\sqrt{3}+1\\) |\n| Olímpico | \\(7(x-1)^{2}+\\dfrac{5}{2}(y-\\sqrt{2})^{2}=5\\cos(0)\\) |\n\nUm desses usuários teve o polegar direito digitalizado e as propriedades da elipse central E (ilustrada na figura) são as seguintes:\n\n{{img:1}}\n\n• A elipse E passa pelo ponto (1, 0);\n\n• A elipse E não intercepta o eixo y;\n\n• A elipse E intercepta o eixo x em apenas um ponto.\n\nAssinale a alternativa que apresenta, corretamente, o usuário a quem pertence a digital."
+   ]
+  ]
+ },
+ "P8128-Q059": {
+  "motivo": "recorte conferido: a imagem 1 já traz a tabela dos fiscais e o setor circular (120°, 997/2 m e 1003/2 m); números soltos da tabela e \"25 /\" tirados; π ≈ 22/7 em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Com a finalidade de se calcular a quantidade de pessoas presentes em manifestações sociais em determinado trecho urbano, são utilizadas diferentes metodologias, sendo que uma delas consiste em quatro etapas:\n\n1. estabelece-se a área \\(A\\) (em m²) da região delimitada pelo trecho da manifestação;\n\n2. posicionam-se alguns fiscais que ficam responsáveis, cada um, por uma sub-região fixa e exclusiva do trecho urbano, a fim de coletar, de maneira simultânea e periódica, quantas pessoas se encontram em sua sub-região no momento de cada medição;\n\n3. calcula-se a média \\(M\\) de todas as medições realizadas por todos os fiscais;\n\n4. ao final, declara-se que há \\(A\\cdot M\\) pessoas presentes na manifestação.\n\nSuponha que uma manifestação ocorreu na região hachurada dada pelo setor de uma coroa circular de centro O (conforme figura) e que foi observada por 3 medições com 2 fiscais cada, cujas tabelas dos dados coletados encontram-se a seguir.\n\n{{img:1}}\n\nConsiderando essa metodologia e a aproximação \\(\\pi\\approx\\dfrac{22}{7}\\), assinale a alternativa que apresenta, corretamente, a quantidade de pessoas que estiveram presentes na manifestação, naquele trecho."
+   ]
+  ]
+ },
+ "P8240-Q026": {
+  "motivo": "recorte conferido: imagem (soldado e robô) certa; poema refeito com os versos e estrofes como impressos (o extrator tinha juntado versos e estrofes); números soltos tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a imagem, leia o poema e responda às questões de 26 a 28.\n\n{{img:1}}\n\nhttps://diplomatique.org.br\n\n**O menino da sua mãe**\n\nNo plaino abandonado  \nQua a morna brisa aquece,  \nDe balas transpassado  \n– Duas, de lado a lado –,  \nJaz morto, e arrefece.\n\nRaia-lhe a farda o sangue.  \nDe braços estendidos,  \nAlvo, louro, exangue,  \nFita com olhar langue  \nE cego os céus perdidos.\n\nTão jovem! que jovem era!  \n(Agora que idade tem?)  \nFilho único, a mãe lhe dera  \nUm nome e o mantivera:  \n«O menino de sua mãe».  \nCaiu-lhe da algibeira  \nA cigarreira breve.  \nDera-lha a mãe. Está inteira  \nE boa a cigarreira.  \nEle é que já não serve.\n\nDe outra algibeira, alada  \nPonta a roçar o solo, A brancura embainhada  \nDe um lenço... Deu-lho a criada  \nVelha que o trouxe ao colo.\n\nLá longe, em casa, há a prece:  \n«Que volte cedo, e bem!»  \n(Malhas que o Império tece!)  \nJaz morto, e apodrece,  \nO menino da sua mãe\n\n{{fonte:1}}\n\nCom base no poema e na imagem, assinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8241-Q028": {
+  "motivo": "recorte conferido: imagem certa; poema refeito com os versos e estrofes como impressos; \"22\" e \"28\" soltos tirados; \"28 a 30\" no cabeçalho conferido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a imagem, leia o poema e responda às questões de 28 a 30.\n\n{{img:1}}\n\nhttps://diplomatique.org.br\n\n**O menino da sua mãe**\n\nNo plaino abandonado  \nQua a morna brisa aquece,  \nDe balas transpassado  \n– Duas, de lado a lado –,  \nJaz morto, e arrefece.\n\nRaia-lhe a farda o sangue.  \nDe braços estendidos,  \nAlvo, louro, exangue,  \nFita com olhar langue  \nE cego os céus perdidos.\n\nTão jovem! que jovem era!  \n(Agora que idade tem?)  \nFilho único, a mãe lhe dera  \nUm nome e o mantivera:  \n«O menino de sua mãe».  \nCaiu-lhe da algibeira  \nA cigarreira breve.  \nDera-lha a mãe. Está inteira  \nE boa a cigarreira.  \nEle é que já não serve.\n\nDe outra algibeira, alada  \nPonta a roçar o solo, A brancura embainhada  \nDe um lenço... Deu-lho a criada  \nVelha que o trouxe ao colo.\n\nLá longe, em casa, há a prece:  \n«Que volte cedo, e bem!»  \n(Malhas que o Império tece!)  \nJaz morto, e apodrece,  \nO menino da sua mãe\n\n{{fonte:1}}\n\nCom base no poema e na imagem, assinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8240-Q025": {
+  "motivo": "hífen desfeito (per-manecemos → permanecemos); linhas partidas no meio da frase juntadas; \"21\" solto tirado",
+  "statement_sub": [
+   [
+    "\\A21\\n\\n",
+    ""
+   ],
+   [
+    "Onde enterrávamos os restos do\\n\\nparto",
+    "Onde enterrávamos os restos do parto"
+   ]
+  ],
+  "texto_sub": [
+   [
+    "per-manecemos",
+    "permanecemos"
+   ],
+   [
+    "  \\n",
+    " "
+   ]
+  ]
+ },
+ "P8241-Q027": {
+  "motivo": "hífen desfeito (per-manecemos → permanecemos); resto conferido",
+  "texto_sub": [
+   [
+    "per-manecemos",
+    "permanecemos"
+   ]
+  ]
+ },
+ "P8241-Q026": {
+  "motivo": "conferido: o texto é a imagem 1 (captura do site Quake, em inglês), inteira e legível; \"22\" solto tirado",
+  "statement_sub": [
+   [
+    "\\A22\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P8241-Q034": {
+  "motivo": "hífen desfeito (fo-caram → focaram); imagem 1 e fonte conferidas",
+  "texto_sub": [
+   [
+    "fo-caram",
+    "focaram"
+   ]
+  ]
+ },
+ "P8240-Q060": {
+  "motivo": "conferido: tira (imagem 1) certa; \"21\" solto tirado do início",
+  "statement_sub": [
+   [
+    "\\A21\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P8240-Q043": {
+  "motivo": "raiz quadrada das alternativas lida no recorte (324√3, 486√3, 972√3, 1080, 1296); \"RASCUNHO\", número e \"√\" soltos tirados. ATENÇÃO: conferir gabarito B (486√3): pelo enunciado, pirâmide com aresta da base 6 m e altura 24 m, o cálculo dá 648√3 t, que não está entre as alternativas",
+  "alternativas": {
+   "A": "\\(324\\sqrt{3}\\)",
+   "B": "\\(486\\sqrt{3}\\)",
+   "C": "\\(972\\sqrt{3}\\)",
+   "D": "\\(1080\\)",
+   "E": "\\(1296\\)"
+  },
+  "statement_sub": [
+   [
+    "\\A(?:R  \\nA  \\nS\\n\\nC\\n\\nU  \\nN(?:  )?\\nH\\n\\nO\\n\\n)?\\d\\d\\n\\n(?=Práticas)",
+    ""
+   ],
+   [
+    "\\n\\n√\\Z",
+    ""
+   ]
+  ]
+ },
+ "P8241-Q042": {
+  "motivo": "raiz quadrada das alternativas lida no recorte (324√3, 486√3, 972√3, 1080, 1296); \"RASCUNHO\", número e \"√\" soltos tirados. ATENÇÃO: conferir gabarito B (486√3): pelo enunciado, pirâmide com aresta da base 6 m e altura 24 m, o cálculo dá 648√3 t, que não está entre as alternativas",
+  "alternativas": {
+   "A": "\\(324\\sqrt{3}\\)",
+   "B": "\\(486\\sqrt{3}\\)",
+   "C": "\\(972\\sqrt{3}\\)",
+   "D": "\\(1080\\)",
+   "E": "\\(1296\\)"
+  },
+  "statement_sub": [
+   [
+    "\\A(?:R  \\nA  \\nS\\n\\nC\\n\\nU  \\nN(?:  )?\\nH\\n\\nO\\n\\n)?\\d\\d\\n\\n(?=Práticas)",
+    ""
+   ],
+   [
+    "\\n\\n√\\Z",
+    ""
+   ]
+  ]
+ },
+ "P8240-Q046": {
+  "motivo": "quadro de marés (imagem 1) conferido; função h(t) e alternativas lidas no recorte e transcritas em KaTeX; número solto tirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma pesquisa sobre fenômenos naturais periódicos, estudantes observaram a variação da maré ao longo do dia 13 de maio de 2025, na Praia da Pipa (RN). O quadro a seguir mostra as alturas registradas.\n\n{{img:1}}\n\nSabendo que o ciclo de maré ocorre aproximadamente a cada 12 horas, os estudantes decidiram modelar a altura \\(h(t)\\) dessa maré, dada em metros, com uma função do tipo:\n\n\\[h(t)=A\\cdot\\cos[B(t-C)]+D\\ \\text{ com }t\\in\\mathbb{R}\\]\n\nem que:\n\n• \\(t\\) representa o tempo em horas, contado a partir da meia-noite (\\(t=0\\));\n\n• \\(A\\) é a amplitude da função, obtida pela metade da diferença entre o valor máximo e o valor mínimo das alturas observadas;\n\n• \\(B=\\dfrac{2\\pi}{T}\\), sendo \\(T\\) o período do ciclo em horas;\n\n• \\(C\\) é obtido a partir do horário da maré mais alta;\n\n• \\(D\\) é obtido pelo valor médio entre o valor máximo e o valor mínimo das alturas observadas.\n\nCom base no exposto, assinale a alternativa que apresenta, correta e respectivamente, a função \\(h\\) e a energia potencial gravitacional de um zooplâncton de massa \\(m=0{,}001\\) kg no horário da maré mais alta."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(h(t)=0{,}92\\cdot\\cos\\left(\\frac{\\pi}{6}(t-4{,}78)\\right)+1{,}30\\) e \\(E_{pg}=2{,}22\\times10^{-2}\\) J",
+   "B": "\\(h(t)=1{,}30\\cdot\\cos\\left(\\frac{\\pi}{6}(t-4{,}47)\\right)+1{,}30\\) e \\(E_{pg}=4{,}60\\times10^{-3}\\) J",
+   "C": "\\(h(t)=1{,}30\\cdot\\cos\\left(\\frac{\\pi}{12}(t-2{,}18)\\right)+0{,}88\\) e \\(E_{pg}=2{,}22\\times10^{-2}\\) J",
+   "D": "\\(h(t)=0{,}92\\cdot\\cos\\left(\\frac{2\\pi}{24}(t-4{,}78)\\right)+1{,}30\\) e \\(E_{pg}=4{,}60\\times10^{-3}\\) J",
+   "E": "\\(h(t)=1{,}30\\cdot\\cos\\left(\\frac{\\pi}{12}(t+4{,}47)\\right)+0{,}88\\) e \\(E_{pg}=2{,}22\\times10^{-2}\\) J"
+  }
+ },
+ "P8241-Q045": {
+  "motivo": "quadro de marés (imagem 1) conferido; função h(t) e alternativas lidas no recorte e transcritas em KaTeX; número solto tirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma pesquisa sobre fenômenos naturais periódicos, estudantes observaram a variação da maré ao longo do dia 13 de maio de 2025, na Praia da Pipa (RN). O quadro a seguir mostra as alturas registradas.\n\n{{img:1}}\n\nSabendo que o ciclo de maré ocorre aproximadamente a cada 12 horas, os estudantes decidiram modelar a altura \\(h(t)\\) dessa maré, dada em metros, com uma função do tipo:\n\n\\[h(t)=A\\cdot\\cos[B(t-C)]+D\\ \\text{ com }t\\in\\mathbb{R}\\]\n\nem que:\n\n• \\(t\\) representa o tempo em horas, contado a partir da meia-noite (\\(t=0\\));\n\n• \\(A\\) é a amplitude da função, obtida pela metade da diferença entre o valor máximo e o valor mínimo das alturas observadas;\n\n• \\(B=\\dfrac{2\\pi}{T}\\), sendo \\(T\\) o período do ciclo em horas;\n\n• \\(C\\) é obtido a partir do horário da maré mais alta;\n\n• \\(D\\) é obtido pelo valor médio entre o valor máximo e o valor mínimo das alturas observadas.\n\nCom base no exposto, assinale a alternativa que apresenta, correta e respectivamente, a função \\(h\\) e a energia potencial gravitacional de um zooplâncton de massa \\(m=0{,}001\\) kg no horário da maré mais alta."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(h(t)=0{,}92\\cdot\\cos\\left(\\frac{\\pi}{6}(t-4{,}78)\\right)+1{,}30\\) e \\(E_{pg}=2{,}22\\times10^{-2}\\) J",
+   "B": "\\(h(t)=1{,}30\\cdot\\cos\\left(\\frac{\\pi}{6}(t-4{,}47)\\right)+1{,}30\\) e \\(E_{pg}=4{,}60\\times10^{-3}\\) J",
+   "C": "\\(h(t)=1{,}30\\cdot\\cos\\left(\\frac{\\pi}{12}(t-2{,}18)\\right)+0{,}88\\) e \\(E_{pg}=2{,}22\\times10^{-2}\\) J",
+   "D": "\\(h(t)=0{,}92\\cdot\\cos\\left(\\frac{2\\pi}{24}(t-4{,}78)\\right)+1{,}30\\) e \\(E_{pg}=4{,}60\\times10^{-3}\\) J",
+   "E": "\\(h(t)=1{,}30\\cdot\\cos\\left(\\frac{\\pi}{12}(t+4{,}47)\\right)+0{,}88\\) e \\(E_{pg}=2{,}22\\times10^{-2}\\) J"
+  }
+ },
+ "P8240-Q056": {
+  "motivo": "matrizes e polinômio lidos no recorte e transcritos em KaTeX; hífen \"identificá- -los\" desfeito; \"RASCUNHO\" e números soltos tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos objetivos da Matemática é encontrar padrões a partir de fenômenos diversificados, a fim de identificá-los e representá-los de forma abstrata e consistente, permitindo prever comportamentos e entender sistemas complexos. Uma área de grande valia na Matemática estuda Matrizes, que desempenham um papel fundamental no desenvolvimento de *software* e na solução de problemas computacionais. Uma forma de simplificar uma matriz quadrada é utilizando seu polinômio característico.\n\n**Definição:** Dada uma matriz quadrada \\(A\\) de ordem \\(n\\), o polinômio de grau \\(n\\) dado por \\(p(x)=\\det(A-xI_n)\\) é denominado polinômio característico da matriz \\(A\\), \\(I\\) é a matriz identidade de ordem \\(n\\).\n\nCom base nessas informações e admitindo a matriz\n\n\\[A=\\begin{bmatrix}1&1\\\\2&0\\end{bmatrix},\\]\n\nconsidere as afirmativas a seguir.\n\nI. O polinômio característico de \\(A\\) é \\(p(x)=x^{2}-x+2\\)\n\nII. O polinômio característico de \\(A\\) é dado por \\(\\begin{bmatrix}1-x&1-x\\\\2-x&-x\\end{bmatrix}\\)\n\nIII. As raízes do polinômio característico de \\(A\\) são \\(x'=-1\\) e \\(x''=2\\)\n\nIV. \\(\\det\\begin{bmatrix}1&1\\\\2&0\\end{bmatrix}=\\det\\begin{bmatrix}-1&0\\\\0&2\\end{bmatrix}\\)\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8241-Q008": {
+  "motivo": "matrizes e polinômio lidos no recorte e transcritos em KaTeX; hífen \"identificá- -los\" desfeito; \"RASCUNHO\" e números soltos tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos objetivos da Matemática é encontrar padrões a partir de fenômenos diversificados, a fim de identificá-los e representá-los de forma abstrata e consistente, permitindo prever comportamentos e entender sistemas complexos. Uma área de grande valia na Matemática estuda Matrizes, que desempenham um papel fundamental no desenvolvimento de *software* e na solução de problemas computacionais. Uma forma de simplificar uma matriz quadrada é utilizando seu polinômio característico.\n\n**Definição:** Dada uma matriz quadrada \\(A\\) de ordem \\(n\\), o polinômio de grau \\(n\\) dado por \\(p(x)=\\det(A-xI_n)\\) é denominado polinômio característico da matriz \\(A\\), \\(I\\) é a matriz identidade de ordem \\(n\\).\n\nCom base nessas informações e admitindo a matriz\n\n\\[A=\\begin{bmatrix}1&1\\\\2&0\\end{bmatrix},\\]\n\nconsidere as afirmativas a seguir.\n\nI. O polinômio característico de \\(A\\) é \\(p(x)=x^{2}-x+2\\)\n\nII. O polinômio característico de \\(A\\) é dado por \\(\\begin{bmatrix}1-x&1-x\\\\2-x&-x\\end{bmatrix}\\)\n\nIII. As raízes do polinômio característico de \\(A\\) são \\(x'=-1\\) e \\(x''=2\\)\n\nIV. \\(\\det\\begin{bmatrix}1&1\\\\2&0\\end{bmatrix}=\\det\\begin{bmatrix}-1&0\\\\0&2\\end{bmatrix}\\)\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8240-Q044": {
+  "motivo": "conferido no recorte: as duas imagens (CCS e cilindro de captura) estão certas; o endereço abaixo da imagem é a legenda/fonte; texto idêntico ao impresso"
+ },
+ "P8241-Q043": {
+  "motivo": "conferido no recorte: as duas imagens (CCS e cilindro de captura) estão certas; o endereço abaixo da imagem é a legenda/fonte; texto idêntico ao impresso"
+ },
+ "P8240-Q045": {
+  "motivo": "conferido no recorte: imagem única (antes e durante a seca) certa; o endereço abaixo da imagem é a fonte; texto idêntico ao impresso"
+ },
+ "P8241-Q044": {
+  "motivo": "conferido no recorte: imagem única (antes e durante a seca) certa; o endereço abaixo da imagem é a fonte; texto idêntico ao impresso"
+ },
+ "P8165-Q015": {
+  "motivo": "recorte conferido: a imagem 1 traz as duas figuras (esponja e etapas de Menger) com a legenda da primeira; fórmula de V(n) e afirmativas em KaTeX; \"RASCUNHO\", número solto e \"8 /\" tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Muitas formas presentes na natureza são de difícil representação por entes geométricos tradicionais, como retas, planos e cubos, mas que podem ser aproximadas por meio da aplicação de operações geométricas sucessivas.\n\nPor exemplo, certos animais filtradores, como as esponjas, possuem esqueleto flexível de espongina, que podem ter sua forma aproximada pela \\(n\\)-ésima etapa da construção da região denominada Esponja de Menger, cujo volume \\(V(n)\\) é dado por\n\n\\[V(n)=\\left(\\frac{20}{27}\\right)^{n-1}-7\\cdot 20^{n-1}\\cdot\\left(\\frac{1}{27}\\right)^{n},\\ \\text{ para } n\\in\\mathbb{N}^{*}\\]\n\nNa sequência, estão ilustrados um esqueleto flexível de espongina, um cubo unitário e as três primeiras etapas da construção da Esponja de Menger, como apresentado na exposição \"A Beleza da Matemática\" do Museu do Amanhã.\n\n{{img:1}}\n\nCubo unitário e etapas de construção da Esponja de Menger.\n\nCom base nas informações apresentadas, considere as afirmativas a seguir.\n\nI. As esponjas pertencem ao filo Cnidaria e apresentam, como característica, a presença de um tipo básico de indivíduo denominado pólipo.\n\nII. O volume de cada etapa da construção da Esponja de Menger é menor que o volume da etapa anterior, isto é, \\(V(n+1)<V(n)\\) para todo \\(n\\in\\mathbb{N}^{*}\\)\n\nIII. Independentemente de qual etapa da construção da Esponja de Menger seja considerada, seu volume é um número racional.\n\nIV. Além da espongina, a estrutura esquelética das esponjas é constituída por colágeno fibrilar, uma proteína, e espículas silicosas ou calcáreas.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas."
+  }
+ },
+ "P8165-Q020": {
+  "motivo": "CORREÇÃO DE TEXTO: o registro Q020 trazia o texto da questão 19 (e restos da 17 e 18) com o gabarito B; reescrito com o texto real da questão 20 (PDF p. 23: probabilidade da cadeia de DNA) e a figura 2 compartilhada; alternativas lidas no PDF; gabarito B (2^(−3×10^8) = 4^(−1,5×10^8)) confere",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a figura 2 a seguir e responda às questões 19 e 20.\n\n{{img:2}}\n\nFigura 2: Museu do amanhã - Exposição Principal: Terra “... associado à pergunta “Quem somos?”. Somos matéria, vida e pensamento.” – museudoamanha.org.br\n\nUm estudante decide pôr à prova a frase “vida é código e combinação”. Sabendo que os indivíduos de uma determinada espécie apresentam um DNA com exatos 150 milhões de bases nitrogenadas em cada cadeia, o estudante cria um programa para gerar, aleatoriamente, uma sequência de 150 milhões de letras que serão sorteadas honestamente dentre A, C, G e T.\n\nFixada uma cadeia do DNA de um determinado indivíduo desta espécie, assinale a alternativa que apresenta, corretamente, a probabilidade de esse programa gerar uma sequência que represente essa cadeia do DNA."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2^{-3\\times10^{7}}\\)",
+   "B": "\\(2^{-3\\times10^{8}}\\)",
+   "C": "\\(4^{-3\\times10^{8}}\\)",
+   "D": "\\(60^{-1}\\times10^{-7}\\)",
+   "E": "\\(60^{-1}\\times10^{-8}\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8165-Q026": {
+  "motivo": "CORREÇÃO DE TEXTO: o registro Q026 trazia o texto da questão 25 (Luís XIV) com o gabarito da 26; reescrito com o texto real da questão 26 (Rousseau e a “Querela do luxo”, PDF p. 27); gabarito A (I e II) é compatível com o conteúdo",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nA “Querela do luxo” foi um dos mais intensos debates do século XVIII na França e consistiu em defender o luxo como sinal do progresso da humanidade, ou em atacá-lo como signo de decadência. Rousseau, partidário da segunda via, num dos seus textos, afirma:\n\nA vaidade e a ociosidade, que engendram nossas ciências, também engendram o luxo. [...] Eis como o luxo, a dissolução e a escravidão foram [...] o castigo dos esforços orgulhosos que fizemos para sair da ignorância feliz na qual nos colocara a sabedoria eterna. [...] Crêem embaçar-me terrivelmente perguntando-me até onde se deve limitar o luxo. Minha opinião é que absolutamente não se precisa dele. Para além da necessidade física, tudo é fonte de mal.\n\n(ROUSSEAU, Jean-Jacques. *Discurso sobre as ciências e as artes*. Trad. Lourdes Santos Machado, 3ª ed. São Paulo: Abril Cultural, 1983. p.395; 341; 410.)\n\nCom base no texto e nos conhecimentos sobre a teoria política e antropológica de Rousseau e a compreensão do autor acerca das ciências, das artes e do luxo, considere as afirmativas a seguir.\n\nI. A crítica de Rousseau às ciências e às artes e, por extensão, ao luxo, resulta da sua compreensão da natureza humana, na qual a necessidade física é o critério decisivo sobre o que é bom para a humanidade.\n\nII. Em sua teoria política, Rousseau dirige a crítica às ciências, às artes e ao luxo, por identificar neles a vigência de um princípio que sacrifica a possibilidade da criação de uma sociedade minimamente justa.\n\nIII. A vaidade e a ociosidade, que engendram o luxo, são uma constante da natureza humana, razão pela qual também as ciências e as artes são expressões necessárias da natureza humana.\n\nIV. A defesa da feliz ignorância, na qual nasce cada ser humano, leva Rousseau a legitimar formas de governo caracterizadas pelo sacrifício da inteligência e da crítica e pela obediência a um poder soberano.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "fontes": []
+ },
+ "P8165-Q036": {
+  "motivo": "alternativas b) a e) estavam na outra metade da página (a página do PDF é dividida em duas); reunidas lendo o PDF; \"RASCUNHO\" e número solto tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Como parte do acervo do Museu do Louvre, as obras *Estátua Equestre* e *Espada Joiosa* expressam o período de Carlos Magno, na alta Idade Média europeia (séculos VIII-IX).\n\nSobre as características da dinastia carolíngia, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Carlos Magno criou a Escola Palatina reunindo estudiosos de várias áreas e de diferentes regiões da Europa.",
+   "B": "Sob o domínio dos carolíngios ocorreu uma separação entre o poder temporal e o poder espiritual.",
+   "C": "O poder central do rei carolíngio se fortaleceu perante o enfraquecimento do poder local dos senhores feudais.",
+   "D": "O Tribunal do Santo Ofício regulava de forma hegemônica os conflitos entre os senhores feudais carolíngios.",
+   "E": "Carlos Magno manteve um período de paz permanente em seus domínios territoriais."
+  }
+ },
+ "P8165-Q037": {
+  "motivo": "a página do PDF é dividida ao meio e o extrator só leu a metade esquerda: enunciado, afirmativas e alternativas reunidos das duas metades (PDF p. 34-37); figura inteira (5 esculturas com legendas) recortada da página montada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Escultura é a arte da tridimensionalidade, pois transforma a forma em volume e faz a relação entre o espaço físico e a forma com volume, altura e profundidade.\n\n{{imgx:1}}\n\nCom base nos conhecimentos sobre as características gerais da escultura, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) As esculturas gregas são estáticas e têm função decorativa; baseiam-se em cânones religiosos, na valorização da nobreza, despreocupadas com a beleza física e com o realismo em suas representações.\n\n( ) As esculturas renascentistas apresentam a beleza absoluta, características da escultura clássica, expressando o pensamento humanista e a tridimensionalidade profunda.\n\n( ) As esculturas impressionistas rompem com os padrões estabelecidos, desvalorizam o aspecto externo de acabamento e deixam as obras em estado bruto dando a impressão de figuras surgindo naquele momento.\n\n( ) As esculturas concretas rompem com as propostas das vanguardas artísticas, trazendo uma tridimensionalidade estática, sem movimento ou interferência do espectador.\n\n( ) As esculturas contemporâneas possibilitam o abandono de suportes tradicionais, liberdade e subjetividade na produção, efemeridade das obras e mesclam diferentes estilos e materiais.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "V, V, F, F, V.",
+   "B": "V, F, V, F, F.",
+   "C": "F, V, V, V, F.",
+   "D": "F, V, V, F, V.",
+   "E": "F, F, F, V, V."
+  },
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_A_img/P8165-Q037_fig.png"
+  ]
+ },
+ "P8165-Q044": {
+  "motivo": "hífen de quebra de linha desfeito: passi-vista → passivista, in-terferirmos → interferirmos",
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])passi-vista(?![A-Za-zÀ-ÿ])",
+    "passivista"
+   ],
+   [
+    "(?<![A-Za-zÀ-ÿ])in-terferirmos(?![A-Za-zÀ-ÿ])",
+    "interferirmos"
+   ]
+  ]
+ },
+ "P8165-Q047": {
+  "motivo": "equações 1 e 2 e tabela lidas no recorte (o extrator tinha perdido partes das equações); fórmulas químicas em KaTeX; hífens de quebra desfeitos; imagem 1 era só um pedaço de página (removida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Obras de arte expostas em museus podem conter metais tóxicos em sua composição, como chumbo, cádmio ou mercúrio e/ou seus óxidos. Um incêndio em um museu no qual obras de arte contendo mercúrio são incineradas pode gerar dimetilmercúrio (\\(\\mathrm{(CH_3)_2Hg}\\)), uma neurotoxina altamente letal mesmo em baixas concentrações (0,030 mg/cm³). Se inalado, os sintomas costumam aparecer semanas após a exposição inicial, o que torna ineficaz qualquer tipo de tratamento. As equações químicas 1 e 2 são exemplos de reações químicas de formação do composto dimetilmercúrio.\n\nEquação 1:\n\n\\(3\\,\\mathrm{C_2H_6(g)} + 2\\,\\mathrm{HgO(s)} + \\frac{5}{2}\\mathrm{O_2(g)} \\rightarrow 2\\,\\mathrm{(CH_3)_2Hg(g)} + 2\\,\\mathrm{CO_2(g)} + 3\\,\\mathrm{H_2O(g)}\\)\n\nEquação 2:\n\n\\(3\\,\\mathrm{C_2H_5OH(g)} + \\mathrm{HgO(s)} + 5\\,\\mathrm{O_2(g)} \\rightarrow \\mathrm{(CH_3)_2Hg(g)} + 4\\,\\mathrm{CO_2(g)} + 6\\,\\mathrm{H_2O(g)}\\)\n\n| | \\(\\Delta H_r\\) (kJ) | \\(\\Delta S_r\\) (J·K⁻¹) |\n|---|---|---|\n| Reação 1 | -888,0 | +264,0 |\n| Reação 2 | -2134,0 | +865,0 |\n\nCom base no texto, nos conhecimentos sobre termodinâmica e cinética química, e supondo a queima total de HgO a 1 atm e a 300 K, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "A reação 1 possui maior espontaneidade que a reação 2 por possuir maior velocidade de reação.",
+   "B": "A reação 2, com valor de \\(\\Delta G_r\\) igual a -967,2 kJ, possui menor espontaneidade que a reação 1.",
+   "C": "A reação 1 possui maior valor de variação de entalpia (\\(\\Delta H_r\\)) que a reação 2 e, por isso, libera mais calor.",
+   "D": "A reação 2, com valor de \\(\\Delta G_r\\) igual a -2393,5 kJ, possui maior espontaneidade que a reação 1.",
+   "E": "A reação 2 é endotérmica e possui menor valor de variação de entropia (\\(\\Delta S_r\\)) que a reação 1."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8165-Q054": {
+  "motivo": "recorte conferido: imagem do museu certa (www.amnh.org é a fonte); afirmativas com vetores lidas no recorte em KaTeX; \"RASCUNHO\" e número solto tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No Museu de História Natural de Nova York existe uma exposição sobre a Origem do Sistema Solar, que apresenta planetas e estrelas, os quais exibem características elétricas e magnéticas comuns aos equipamentos eletrônicos de uso cotidiano.\n\n{{img:1}}\n\nwww.amnh.org\n\nSobre propriedades elétricas e magnéticas da matéria, atribua (V) verdadeiro ou (F) falso às afirmativas a seguir.\n\n( ) A Terra se comporta como um grande ímã, onde o polo norte magnético de uma bússola coincide com o polo sul geográfico da Terra.\n\n( ) Uma carga em movimento cria em torno de si um campo magnético que pode interagir com outra carga, exercendo, nesta última, uma força magnética.\n\n( ) Se há uma corrente passando por um fio condutor de área \\(A\\) e comprimento \\(L\\), imerso em um campo magnético \\(\\vec{B}\\) (constante), uma força \\(\\vec{f}\\) perpendicular ao campo, atuará neste fio fazendo com que as cargas experimentem a força \\(B\\cdot i\\cdot L\\cdot\\operatorname{sen}(\\alpha)\\).\n\n( ) As linhas de indução do campo \\(\\vec{B}\\) criado por uma corrente \\(i\\) em um fio condutor retilíneo são elipses centradas sobre o condutor.\n\n( ) Numa espira circular, onde circula uma corrente \\(i\\), \\(\\lVert\\vec{B}\\rVert\\) é diretamente proporcional a \\(2i\\) e inversamente proporcional a \\(r^{2}\\).\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ]
+ },
+ "P8165-Q058": {
+  "motivo": "recorte conferido: imagem dos Tubos de Pitot certa (www.museumofflight.org é a fonte); \"RASCUNHO\", número solto e quebras de linha tiradas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir destaca os “Tubos de Pitot” de uma aeronave do Museu do Voo em Seattle. Presentes nas aeronaves em operação na aviação civil e militar, uma de suas principais funções é a aferição da velocidade dos aviões.\n\n{{img:1}}\n\nwww.museumofflight.org\n\nCom base nos conceitos da mecânica de fluidos, assinale a alternativa que apresenta, corretamente, os princípios físicos utilizados para explicar o funcionamento do Tubo de Pitot."
+   ]
+  ]
+ },
+ "P8165-Q055": {
+  "motivo": "colunas I–V e A–E lidas no recorte; hífen desfeito (an-giospermas); \"25 /\" e imagem solta (sobra de página) tirados; alternativa E sem a imagem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A idade da Terra é estimada em 4,6 bilhões de anos. O tempo geológico, que compreende da origem da Terra aos dias atuais é dividido em intervalos conhecidos como eras geológicas e, estas, em períodos. A história da evolução da vida é inseparável da história geológica da Terra e foi a interação entre elas que levou às condições e às formas de vida existentes na atualidade.\n\nCom base nos conhecimentos sobre os eventos biológicos durante o tempo geológico, relacione o período geológico, na coluna da esquerda, com os eventos biológicos, na coluna da direita.\n\n(I) Permiano\n\n(II) Triássico\n\n(III) Cambriano\n\n(IV) Terciário\n\n(V) Devoniano\n\n**(A)** Diversificação das plantas angiospermas\n\n**(B)** Aparecimento dos mamíferos\n\n**(C)** Diversificação dos répteis\n\n**(D)** Aparecimento dos insetos\n\n**(E)** Aparecimento dos primeiros animais dotados de esqueleto\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ],
+  "alternativas": {
+   "E": "I-C, II-B, III-E, IV-A, V-D."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8253-Q003": {
+  "motivo": "recorte conferido: tirinha (imagem 1) e fonte certas; hífen de quebra desfeito (ar-mazená-lo → armazená-lo)",
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])ar-mazená-lo(?![A-Za-zÀ-ÿ])",
+    "armazená-lo"
+   ]
+  ]
+ },
+ "P8253-Q007": {
+  "motivo": "hífens de quebra desfeitos (homo-logados → homologados, mine-rárias → minerárias); \"22\" solto tirado",
+  "statement_sub": [
+   [
+    "\\A22\\n\\n",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])homo-logados(?![A-Za-zÀ-ÿ])",
+    "homologados"
+   ],
+   [
+    "(?<![A-Za-zÀ-ÿ])mine-rárias(?![A-Za-zÀ-ÿ])",
+    "minerárias"
+   ]
+  ]
+ },
+ "P8253-Q009": {
+  "motivo": "recorte conferido: foto (imagem 1) e fonte certas; hífens de quebra desfeitos (colocando-se, desencorajando)",
+  "texto_sub": [
+   [
+    "colocando- -se",
+    "colocando-se"
+   ],
+   [
+    "(?<![A-Za-zÀ-ÿ])de-sencorajando(?![A-Za-zÀ-ÿ])",
+    "desencorajando"
+   ]
+  ]
+ },
+ "P8253-Q017": {
+  "motivo": "recorte conferido: obra de Portinari (imagem 1) e fontes certas; hífen de quebra desfeito (referen-dando → referendando)",
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])referen-dando(?![A-Za-zÀ-ÿ])",
+    "referendando"
+   ]
+  ]
+ },
+ "P8253-Q046": {
+  "motivo": "\"RASCUNHO\", número solto e imagem 1 (faixa/cabeçalho, 1156x124) tirados do início; \"Um-belina\" → \"Umbelina\" (hífen de quebra); texto do trecho de O seminarista conferido (é o texto-base das questões 46 a 48)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=Leia o trecho de O seminarista)",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "(?<![A-Za-zÀ-ÿ])Um-belina(?![A-Za-zÀ-ÿ])",
+    "Umbelina"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8253-Q025": {
+  "motivo": "símbolo do cloro lido no recorte (Cℓ) no lugar de \"(cid:96)\"; seta da equação juntada na mesma linha; resto conferido",
+  "texto_sub": [
+   [
+    "C\\(cid:96\\)",
+    "Cℓ"
+   ],
+   [
+    " →\\n\\nprodutos oxidados",
+    " → produtos oxidados"
+   ]
+  ]
+ },
+ "P8253-Q040": {
+  "motivo": "símbolos matemáticos (raiz, conjuntos) lidos no recorte e transcritos em KaTeX; número solto tirado; gabarito A confere (487 é primo; 19 ≤ √391 ≈ 19,8; 391 = 17·23)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Teoria dos Conjuntos, desenvolvida principalmente por Georg Cantor no final do século XIX, é considerada a base para quase todos os ramos da Matemática Moderna. Essa teoria eliminou o axioma de que “o todo é maior que a parte” ao tratar de conjuntos infinitos, permitindo que um conjunto infinito seja colocado em correspondência com uma de suas partes. É provado que o conjunto dos números primos (\\(P\\)) é infinito e que está em correspondência biunívoca com o conjunto dos números naturais apesar de o primeiro estar contido no segundo, \\(P\\subset\\mathbb{N}\\). A segurança digital é baseada nos números primos e em sua infinitude. Um desafio na Matemática é verificar se um número é primo. Para números pequenos há vários critérios, um deles é o teste da raiz quadrada. O teste estabelece que se um número natural \\(n>1\\) não for divisível por nenhum número primo \\(p\\le\\sqrt{n}\\), então \\(n\\) é primo, caso contrário é composto.\n\nSobre os números 487 e 391, considere as afirmativas a seguir.\n\nI. Para todo \\(p\\in\\{2,3,5,7,11,13,17,19\\}\\), \\(p\\le\\sqrt{391}\\).\n\nII. O número 487 é primo, pois satisfaz o teste da raiz.\n\nIII. O conjunto \\(\\{7,13,19\\}\\) contém todos os divisores de 487 e de 391.\n\nIV. O número 391 é primo, pois satisfaz o teste da raiz.\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8253-Q022": {
+  "motivo": "CORREÇÃO DE TEXTO: o registro Q022 trazia o texto da questão 21 (európio) com o gabarito da 22; reescrito com o texto real da questão 22 (PDF p. 22-23: terras raras, atrito e estrutura atômica); gabarito A (I e II) confere com o conteúdo",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Além do európio, outros elementos das terras raras fazem parte do dia a dia das pessoas. O cério (\\(^{140}_{58}\\mathrm{Ce}\\)) é muito utilizado no polimento de lentes e espelhos; o gadolínio (\\(^{157}_{64}\\mathrm{Gd}\\)) está presente em alguns contrastes utilizados em exames de ressonância magnética e o neodímio (\\(^{144}_{60}\\mathrm{Nd}\\)), quando combinado com ferro e boro, forma o ímã de neodímio, considerado o mais forte do mundo.\n\nCom base nos conhecimentos sobre mecânica, força de atrito e estrutura atômica, considere as afirmativas a seguir.\n\nI. O ímã de neodímio, em contato com outros metais, cria um travamento físico extremo, evidenciando que a força de atrito tem natureza eletromagnética.\n\nII. A configuração eletrônica do gadolínio, no estado fundamental, apresenta 18 elétrons na camada M da sua eletrosfera.\n\nIII. Os elementos cério, gadolínio e neodímio são isóbaros, pois possuem massas e números atômicos diferentes.\n\nIV. A utilização do cério no polimento de lentes e espelhos elimina as forças de atrito que têm natureza mecânica.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "fontes": []
+ },
+ "P8165-Q017": {
+  "motivo": "alternativas b) a e) estavam no início da página seguinte (PDF p. 21); reunidas as cinco alternativas lendo o PDF e o recorte; \"27\" solto tirado; hífens de quebra desfeitos",
+  "statement_sub": [
+   [
+    "\\A27\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "O Surrealismo apresentava a exaltação da tecnologia, das máquinas, da velocidade e do progresso."
+   ],
+   [
+    "B",
+    "O Expressionismo evidenciava a decomposição e a fragmentação das formas geométricas, afirmando que um mesmo objeto poderia ser visto de vários ângulos."
+   ],
+   [
+    "C",
+    "O Cubismo valorizava a subjetividade e buscava transmitir ao mundo a situação do homem, com seus vícios e horrores."
+   ],
+   [
+    "D",
+    "O Futurismo defendia a criação por meio das experiências nascidas no imaginário e na atmosfera onírica, sem interferências da razão."
+   ],
+   [
+    "E",
+    "O Dadaísmo surgiu como oposição à guerra e ressaltava a espontaneidade da arte pautada na liberdade de expressão, no absurdo e na irracionalidade."
+   ]
+  ]
+ },
+ "P8241-Q012": {
+  "motivo": "conferido: tira (imagem 1) certa; o endereço abaixo da imagem é a fonte; texto idêntico ao impresso"
+ },
+ "P8104-Q001": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tema geral desta prova é: ESPORTE\n\nLeia o texto I, analise as figuras 1 e 2 e responda às questões de 1 a 4.\n\nTexto I\n\nNo Brasil, o futebol começou oficialmente em 1894, quando as primeiras bolas aqui chegaram pelas mãos de Charles Miller, um brasileiro que, naquele ano, retornava da Inglaterra, onde fora estudar.\n\nEra necessário ter recursos para adquirir as chuteiras e dividir as despesas com a compra das bolas e dos uniformes. Por isso, inicialmente o jogo só era praticado por rapazes ricos. Se, por um lado, o futebol crescia nos clubes organizados, por outro também aumentava o número de seus praticantes em campos improvisados. Em São Paulo, nas margens dos rios Pinheiros e Tietê, na atual baixada do Glicério, ou no vale do riacho Pacaembu, havia incontáveis campos de futebol, que, por aproveitarem as várzeas dos rios, acabaram sendo qualificados como “futebol varzeano”. Hoje, essa é a denominação daquele futebol jogado por times de bairros ou pequenos clubes, não necessariamente em várzeas.\n\n(Adaptado de: WITTER, J. S. Breve História do Futebol. São Paulo: FTD, 1996, p.10-18.)\n\n{{imgx:1}}\n\nCom base no texto e nos conhecimentos sobre regiões metropolitanas no Brasil, considere as afirmativas a seguir.\n\nI. O convívio social das camadas populares no processo de urbanização proporcionou a disseminação do futebol varzeano como forma de apropriação coletiva de áreas não edificadas do espaço urbano.\n\nII. As várzeas, por suas características topográficas e hidrológicas, são naturalmente desfavoráveis a grande parte das formas de uso do solo urbano.\n\nIII. Muitas várzeas localizadas nas áreas centrais dessas regiões foram transformadas em vias de trânsito rápido, anéis viários e outras infraestruturas de circulação.\n\nIV. A impermeabilização da cobertura do solo devido à prática do futebol em campos improvisados multiplicou o problema das enchentes nas regiões metropolitanas.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; figuras 1 e 2 recortadas da página",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8104_fig12.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  }
+ },
+ "P8104-Q002": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tema geral desta prova é: ESPORTE\n\nLeia o texto I, analise as figuras 1 e 2 e responda às questões de 1 a 4.\n\nTexto I\n\nNo Brasil, o futebol começou oficialmente em 1894, quando as primeiras bolas aqui chegaram pelas mãos de Charles Miller, um brasileiro que, naquele ano, retornava da Inglaterra, onde fora estudar.\n\nEra necessário ter recursos para adquirir as chuteiras e dividir as despesas com a compra das bolas e dos uniformes. Por isso, inicialmente o jogo só era praticado por rapazes ricos. Se, por um lado, o futebol crescia nos clubes organizados, por outro também aumentava o número de seus praticantes em campos improvisados. Em São Paulo, nas margens dos rios Pinheiros e Tietê, na atual baixada do Glicério, ou no vale do riacho Pacaembu, havia incontáveis campos de futebol, que, por aproveitarem as várzeas dos rios, acabaram sendo qualificados como “futebol varzeano”. Hoje, essa é a denominação daquele futebol jogado por times de bairros ou pequenos clubes, não necessariamente em várzeas.\n\n(Adaptado de: WITTER, J. S. Breve História do Futebol. São Paulo: FTD, 1996, p.10-18.)\n\n{{imgx:1}}\n\nDe acordo com as figuras e os conhecimentos sobre o Modernismo, considere as afirmativas a seguir.\n\nI. A pintura (Fig. 1) foi concebida com a gestualidade empregada no expressionismo.\n\nII. A fotografia (Fig. 2) apresenta-se como registro de um momento histórico.\n\nIII. A pintura (Fig. 1) apresenta aspectos da arte naïf, identificados desde o assunto abordado até a sua configuração.\n\nIV. A disposição dos jogadores na fotografia (Fig. 2) atesta o seu caráter de manifestação artística.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; texto-base e figuras postos no começo",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8104_fig12.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Somente as afirmativas I e IV são corretas.",
+   "B": "Somente as afirmativas II e III são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas I, II e IV são corretas."
+  }
+ },
+ "P8104-Q003": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tema geral desta prova é: ESPORTE\n\nLeia o texto I, analise as figuras 1 e 2 e responda às questões de 1 a 4.\n\nTexto I\n\nNo Brasil, o futebol começou oficialmente em 1894, quando as primeiras bolas aqui chegaram pelas mãos de Charles Miller, um brasileiro que, naquele ano, retornava da Inglaterra, onde fora estudar.\n\nEra necessário ter recursos para adquirir as chuteiras e dividir as despesas com a compra das bolas e dos uniformes. Por isso, inicialmente o jogo só era praticado por rapazes ricos. Se, por um lado, o futebol crescia nos clubes organizados, por outro também aumentava o número de seus praticantes em campos improvisados. Em São Paulo, nas margens dos rios Pinheiros e Tietê, na atual baixada do Glicério, ou no vale do riacho Pacaembu, havia incontáveis campos de futebol, que, por aproveitarem as várzeas dos rios, acabaram sendo qualificados como “futebol varzeano”. Hoje, essa é a denominação daquele futebol jogado por times de bairros ou pequenos clubes, não necessariamente em várzeas.\n\n(Adaptado de: WITTER, J. S. Breve História do Futebol. São Paulo: FTD, 1996, p.10-18.)\n\n{{imgx:1}}\n\nDe acordo com as figuras, o texto e o contexto sócio-histórico do Brasil na contemporaneidade, considere as afirmativas a seguir.\n\nI. A figura 1 expressa a origem popular do futebol, associado ao mito da natureza paradisíaca brasileira, enquanto a figura 2 indica que a classe alta passou a imitar os setores populares.\n\nII. A figura 1 aponta a presença do futebol entre os setores populares, e a figura 2 denota sua origem elitista, branca e urbana.\n\nIII. A figura 1 mostra a difusão espacial do futebol, inicialmente praticado em algumas capitais em fins do século XIX, e a figura 2 expressa as características étnicas predominantes nos primeiros praticantes desse esporte.\n\nIV. A figura 1 indica a popularização do futebol implantada pelo governo Café Filho, e a figura 2 expressa a participação de camponeses imigrantes trabalhadores da cafeicultura paulista.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; texto-base e figuras postos no começo",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8104_fig12.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Somente as afirmativas I e IV são corretas.",
+   "B": "Somente as afirmativas II e III são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas I, II e IV são corretas."
+  }
+ },
+ "P8104-Q004": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tema geral desta prova é: ESPORTE\n\nLeia o texto I, analise as figuras 1 e 2 e responda às questões de 1 a 4.\n\nTexto I\n\nNo Brasil, o futebol começou oficialmente em 1894, quando as primeiras bolas aqui chegaram pelas mãos de Charles Miller, um brasileiro que, naquele ano, retornava da Inglaterra, onde fora estudar.\n\nEra necessário ter recursos para adquirir as chuteiras e dividir as despesas com a compra das bolas e dos uniformes. Por isso, inicialmente o jogo só era praticado por rapazes ricos. Se, por um lado, o futebol crescia nos clubes organizados, por outro também aumentava o número de seus praticantes em campos improvisados. Em São Paulo, nas margens dos rios Pinheiros e Tietê, na atual baixada do Glicério, ou no vale do riacho Pacaembu, havia incontáveis campos de futebol, que, por aproveitarem as várzeas dos rios, acabaram sendo qualificados como “futebol varzeano”. Hoje, essa é a denominação daquele futebol jogado por times de bairros ou pequenos clubes, não necessariamente em várzeas.\n\n(Adaptado de: WITTER, J. S. Breve História do Futebol. São Paulo: FTD, 1996, p.10-18.)\n\n{{imgx:1}}\n\nNo contexto histórico do surgimento do futebol na América Latina, no final do século XIX e início do XX, foram marcantes as denominações estrangeiras como Sport Club Corinthians Paulista, Coritiba Foot Ball Club, Racing, River Plate, Boca Juniors.\n\nCom relação aos elementos pertinentes a esse contexto, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; texto-base e figuras postos no começo",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8104_fig12.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "O processo de industrialização em áreas rurais das nações latino-americanas levou à importação de mão de obra estrangeira.",
+   "B": "A participação de imigrantes europeus nas áreas rurais, devido à farta distribuição de terras, popularizou os esportes de elite.",
+   "C": "O advento do futebol na América Latina, impulsionado pela participação popular democrática, foi reflexo da política britânica na Liga das Nações.",
+   "D": "A crise da economia britânica no início do século XX impediu investimentos financeiros na América Latina, excluindo, assim, a participação da elite neste esporte.",
+   "E": "A presença do futebol em nações latino-americanas se deveu à influência britânica, o que não impediu a associação desse esporte com as classes populares."
+  }
+ },
+ "P8104-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nNosso futebol mulato, com seus floreios artísticos cuja eficiência – menos na defesa que no ataque – ficou demonstrada, é uma expressão de nossa formação social, democrática como nenhuma e rebelde a excessos de ordenação interna e externa; a excessos de uniformização, de geometrização, de estandartização; a totalitarismos que façam desaparecer a variação individual ou espontaneidade pessoal.\n\n(Adaptado de FREYRE, G. apud FRANZINI, F. No campo das idéias: Gilberto Freyre e a invenção da brasilidade futebolística. Buenos Ayres: Lecturas: Educación Física y Deporte. Ano 5 nº 26 - Revista digital (http://www.efdeportes.com), 2000.)\n\nCom base no texto e nos conhecimentos sobre o tema, é correto afirmar:"
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte",
+  "fontes": [],
+  "alternativas": {
+   "A": "O futebol, assim como a democracia brasileira, expressa falta de seriedade, pois não se pauta por regras previamente definidas.",
+   "B": "O futebol brasileiro nasce como um símbolo da democracia racial no país, uma vez que, em suas origens, todas as raças estão envolvidas.",
+   "C": "A rebeldia e a irreverência do futebol brasileiro foram fundamentais para a construção de resistência popular às formas autoritárias de governo.",
+   "D": "O futebol brasileiro expressa um caráter democrático, que não se prende a modelos.",
+   "E": "A riqueza do futebol brasileiro está na raça que lhe dá origem, motivo pelo qual, ao popularizar-se, perdeu sua criatividade."
+  }
+ },
+ "P8104-Q006": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nAs Copas do Mundo são ricos observatórios. Em 1938, o goleiro das Índias Holandesas Orientais, futura Indonésia, pretendeu proteger seu gol do ataque húngaro amarrando na rede uma boneca como amuleto. Como parte do equipamento que a Escócia levou para a Copa da Argentina, estavam 456 garrafas de uísque. Na Espanha, em 1982, a seleção do Kwait queria que, antes da partida de estreia, seu mascote, um dromedário, desse a volta em torno do campo.\n\n(Adaptado de: FRANCO Jr., H. Futebol e orgulho nacional, Le Monde Diplomatique Brasil, São Paulo, Instituto Polis, jun. 2010, p. 8.)\n\nCom base no texto e nos conhecimentos sobre esporte e cultura, considere as afirmativas a seguir.\n\nI. Jogos Olímpicos são diferentes das Copas do Mundo, pois se mantêm fiéis ao princípio de que esporte e interesses econômicos são incompatíveis.\n\nII. A instrumentalização política de eventos como a Copa do Mundo é característica de regimes totalitários, mostrando-se ausente em países tradicionalmente democráticos.\n\nIII. A despeito do espírito que deveria norteá-las, as práticas desportivas internacionais evidenciam a reafirmação do primado do nacionalismo em detrimento do cosmopolitismo.\n\nIV. Apesar de o futebol depender de habilidades individuais e estratégias objetivas, práticas culturais locais, ancoradas no senso comum, continuam presentes no esporte.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; o gabarito oficial desta questão é C (o extrator não leu a letra; conferir na montagem do gabarito)",
+  "fontes": [],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e III são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e IV são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  }
+ },
+ "P8104-Q007": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a tabela a seguir e responda às questões de 7 a 11.\n\nNúmeros totais de transferências de jogadores brasileiros de futebol por região de destino – 2007-2009\n\n| Região de Destino | 2007 | 2008 | 2009* | Total |\n|---|---|---|---|---|\n| África | 16 | 14 | 19 | 49 |\n| América Central | 27 | 35 | 14 | 76 |\n| América do Norte | 23 | 34 | 29 | 86 |\n| América do Sul | 72 | 105 | 62 | 239 |\n| Ásia | 213 | 152 | 127 | 492 |\n| Europa Oriental | 135 | 149 | 60 | 344 |\n| Europa Ocidental | 500 | 565 | 185 | 1250 |\n| Oceania | 10 | 10 | 8 | 28 |\n| Oriente Médio | 89 | 112 | 27 | 228 |\n| Total | 1085 | 1176 | 531 | 2792 |\n\n*Dados referentes ao primeiro semestre do ano.\n\n(RUGGI, L.; RESENDE, R.; CARNIEL, F. Em campo com passaporte: notas sobre as transferências internacionais de jogadores de futebol brasileiros. Disponível em: <www.humanas.ufpr.br/evento/SociologiaPolitica>. Acesso em: 27 jun. de 2010.)\n\nCom base na tabela, é correto afirmar que, de 2007 para 2008, o aumento no número de transferências de jogadores brasileiros foi de, aproximadamente:"
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; tabela transcrita",
+  "fontes": [],
+  "alternativas": {
+   "A": "2% para a Europa Ocidental.",
+   "B": "5% para a Europa Oriental.",
+   "C": "10% para a América Central.",
+   "D": "14% para o Oriente Médio.",
+   "E": "46% para a América do Sul."
+  }
+ },
+ "P8104-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a tabela a seguir e responda às questões de 7 a 11.\n\nNúmeros totais de transferências de jogadores brasileiros de futebol por região de destino – 2007-2009\n\n| Região de Destino | 2007 | 2008 | 2009* | Total |\n|---|---|---|---|---|\n| África | 16 | 14 | 19 | 49 |\n| América Central | 27 | 35 | 14 | 76 |\n| América do Norte | 23 | 34 | 29 | 86 |\n| América do Sul | 72 | 105 | 62 | 239 |\n| Ásia | 213 | 152 | 127 | 492 |\n| Europa Oriental | 135 | 149 | 60 | 344 |\n| Europa Ocidental | 500 | 565 | 185 | 1250 |\n| Oceania | 10 | 10 | 8 | 28 |\n| Oriente Médio | 89 | 112 | 27 | 228 |\n| Total | 1085 | 1176 | 531 | 2792 |\n\n*Dados referentes ao primeiro semestre do ano.\n\n(RUGGI, L.; RESENDE, R.; CARNIEL, F. Em campo com passaporte: notas sobre as transferências internacionais de jogadores de futebol brasileiros. Disponível em: <www.humanas.ufpr.br/evento/SociologiaPolitica>. Acesso em: 27 jun. de 2010.)\n\nObserve, na tabela, os dados referentes às transferências de jogadores para o Oriente Médio.\n\nAssinale a alternativa que preenche corretamente as lacunas a seguir.\n\nA reta de equação ________ passa pelos pontos (2007, 89) e (2008, 112). Se utilizássemos essa reta para prever o número de transferências em todo o ano de 2009, teríamos ________ transferências.\n\nNota: Os dados referentes a 2009 são parciais, portanto não devem ser considerados."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; tabela transcrita; o gabarito oficial é C (o extrator pôs C na questão; conferir equação)",
+  "fontes": [],
+  "alternativas": {
+   "A": "\\(y = 16(x - 2007) + 70\\) e 118",
+   "B": "\\(y = 21(x - 2007) + 70\\) e 85",
+   "C": "\\(y = 23(x - 2007) + 89\\) e 135",
+   "D": "\\(y = 21(x - 2007) + 89\\) e 126",
+   "E": "\\(y = 23(x - 2007) + 89\\) e 133"
+  }
+ },
+ "P8104-Q009": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a tabela a seguir e responda às questões de 7 a 11.\n\nNúmeros totais de transferências de jogadores brasileiros de futebol por região de destino – 2007-2009\n\n| Região de Destino | 2007 | 2008 | 2009* | Total |\n|---|---|---|---|---|\n| África | 16 | 14 | 19 | 49 |\n| América Central | 27 | 35 | 14 | 76 |\n| América do Norte | 23 | 34 | 29 | 86 |\n| América do Sul | 72 | 105 | 62 | 239 |\n| Ásia | 213 | 152 | 127 | 492 |\n| Europa Oriental | 135 | 149 | 60 | 344 |\n| Europa Ocidental | 500 | 565 | 185 | 1250 |\n| Oceania | 10 | 10 | 8 | 28 |\n| Oriente Médio | 89 | 112 | 27 | 228 |\n| Total | 1085 | 1176 | 531 | 2792 |\n\n*Dados referentes ao primeiro semestre do ano.\n\n(RUGGI, L.; RESENDE, R.; CARNIEL, F. Em campo com passaporte: notas sobre as transferências internacionais de jogadores de futebol brasileiros. Disponível em: <www.humanas.ufpr.br/evento/SociologiaPolitica>. Acesso em: 27 jun. de 2010.)\n\nCom base na tabela e nos conhecimentos sobre as desigualdades geoeconômicas no mundo, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "extrator tomou as instruções da capa por questões e deslocou o texto; questão real transcrita do PDF e conferida no recorte; tabela transcrita; imagens de capa/figuras removidas",
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "A concentração das transações financeiras futebolísticas reflete o poder desigual de atração das diversas regiões de destino sobre o principal país fornecedor desses atletas no contexto do processo de globalização.",
+   "B": "Os dados indicam que, entre 2007 e 2008, houve um crescimento da migração de jogadores brasileiros para cada uma das regiões consideradas.",
+   "C": "A proximidade cultural do Brasil com os demais países das Américas explica o fato de haver mais transferências de jogadores para essas regiões comparativamente aos mercados europeus.",
+   "D": "Entre 2007 e 2008, a África foi o continente que, percentualmente, apresentou o maior crescimento como mercado receptor de jogadores brasileiros, tendo em vista a realização de sua primeira Copa do Mundo.",
+   "E": "A substituição do continente europeu pelo asiático como destino principal de jogadores brasileiros entre 2007 e 2008 pode ser explicada pela crise financeira de 2008, iniciada em solo europeu."
+  }
+ },
+ "P8104-Q016": {
+  "motivo": "hífen de quebra de linha desfeito: compro-vavam → comprovavam; texto conferido com o PDF",
+  "texto_sub": [
+   [
+    "compro-vavam",
+    "comprovavam"
+   ]
+  ]
+ },
+ "P8104-Q025": {
+  "motivo": "\"dividem- -se\" → \"dividem-se\"; letras soltas do cabeçalho (\"R A S C U N H O 18\") removidas; gráficos 1 e 2 conferidos no recorte",
+  "statement_sub": [
+   [
+    "\\A(?:[RASCUNHO]\\s*\\n*\\s*)+18\\s*\\n+",
+    ""
+   ],
+   [
+    "dividem- -se",
+    "dividem-se"
+   ]
+  ]
+ },
+ "P8104-Q052": {
+  "motivo": "hífen de quebra de linha desfeito: bio-moleculares → biomoleculares (o texto usa \"biomoleculares\" logo adiante), legiti-maria → legitimaria",
+  "texto_sub": [
+   [
+    "bio-moleculares",
+    "biomoleculares"
+   ],
+   [
+    "legiti-maria",
+    "legitimaria"
+   ]
+  ]
+ },
+ "P8104-Q060": {
+  "motivo": "Rai-dillion → Raidillion (rótulo do mapa); letras soltas do cabeçalho removidas; alternativas lidas no recorte: a imagem das alternativas C e D vinha numa só e a E separada — C e D recortadas separadamente; \"18 /\" solto saiu da B; gráficos A, B e E conferidos",
+  "statement_sub": [
+   [
+    "\\A(?:[RASCUNHO]\\s*\\n*\\s*)+18\\s*\\n+",
+    ""
+   ],
+   [
+    "Rai-dillion",
+    "Raidillion"
+   ]
+  ],
+  "alternativas": {
+   "B": "{{img:4}}",
+   "C": "{{imgx:1}}",
+   "D": "{{imgx:2}}"
+  },
+  "remove_imagens": [
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8104_Q060_c.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8104_Q060_d.png"
+  ]
+ },
+ "P8118-Q001": {
+  "motivo": "hífen desfeito (museográ-ficas → museográficas); colunas (I)–(V) e (A)–(E) lidas no recorte e postas em tabela; as alternativas a–e (I-E, II-C, ...) estavam fora do recorte e foram lidas no texto do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As cidades antigas, construídas por diversas sociedades, expressaram através do tempo sua cultura, arquitetura, ciência e modo de vida. Muitas se tornaram monumentos ao ar livre, nos quais se desenvolveram pesquisas arqueológicas que abasteceram de objetos históricos as maiores coleções museográficas europeias.\n\nRelacione as cidades, na coluna da esquerda, com as suas respectivas sociedades, na coluna da direita.\n\n| | |\n|---|---|\n| (I) Biblos | (A) Suméria |\n| (II) Chichén-Itza | (B) Persa |\n| (III) Lagash | (C) Maia |\n| (IV) Machu-Pichu | (D) Inca |\n| (V) Pasárgada | (E) Fenícia |\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I-B, II-D, III-E, IV-A, V-C."
+   ],
+   [
+    "B",
+    "I-C, II-A, III-D, IV-E, V-B."
+   ],
+   [
+    "C",
+    "I-C, II-D, III-E, IV-B, V-A."
+   ],
+   [
+    "D",
+    "I-E, II-A, III-D, IV-B, V-C."
+   ],
+   [
+    "E",
+    "I-E, II-C, III-A, IV-D, V-B."
+   ]
+  ]
+ },
+ "P8118-Q022": {
+  "motivo": "o extrator colou no começo o fim da questão anterior (descrições de arte e alternativas 1-A-I...) e o número \"24\" e deixou \"parce-lares\"; a questão real é a de Durkheim (alternativas conferidas no PDF)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A cidade desempenha papel fundamental no pensamento de Émile Durkheim, tanto por exprimir o desenvolvimento das formas de integração quanto por intensificar a divisão do trabalho social a ela ligada. Com base nos conhecimentos acerca da divisão de trabalho social nesse autor, assinale a alternativa correta."
+   ]
+  ],
+  "texto_sub": [
+   [
+    "parce-lares",
+    "parcelares"
+   ]
+  ]
+ },
+ "P8118-Q029": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nUm dos principais objetivos da arte pública é deselitizar a arte e estabelecer o diálogo com a diversidade, fato desafiador para o artista que cria no ambiente urbano. A cidade é o cenário da arte pública, é a “tela” do artista que intervém no espaço urbano. Não se limita à própria edificação física, mas transita pelo imaginário por meio das relações sociais e culturais, pelo cotidiano dos frequentadores e fruidores da obra.\n\n{{fonte:1}}\n\nCom base no texto e nos conhecimentos sobre o tema, relacione as imagens das obras em espaços públicos com os seus respectivos artistas.\n\n{{img:1}}\n\n{{img:2}}\n\n**(A)** Auguste Rodin\n\n**(B)** Franz Weissmann\n\n**(C)** Juan Miró\n\n**(D)** Pablo Picasso\n\n**(E)** Richard Serra\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I-A, II-C, III-E, IV-D, V-B."
+   ],
+   [
+    "B",
+    "I-B, II-D, III-A, IV-C, V-E."
+   ],
+   [
+    "C",
+    "I-C, II-D, III-B, IV-E, V-A."
+   ],
+   [
+    "D",
+    "I-E, II-B, III-D, IV-C, V-A."
+   ],
+   [
+    "E",
+    "I-E, II-C, III-A, IV-D, V-B."
+   ]
+  ],
+  "motivo": "alternativas reconstruídas: o extrator tomou a lista (A)–(E) de artistas por alternativas e juntou as reais na E; imagens (com os rótulos I–V) conferidas no recorte; \"12 /\" solto removido"
+ },
+ "P8118-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na perspectiva de Argan (1998), a arte está inserida no cotidiano da cidade e envolve, entre outros elementos, a arquitetura, o urbanismo e o design.\n\nA obra de arte determina o espaço urbano. São espaço urbano também os ambientes das casas particulares; e o retábulo do altar da igreja, a decoração do quarto de dormir ou da sala de jantar, até mesmo o vestuário e o ornamento com que as pessoas se movem, recitam a sua parte na dimensão cênica da cidade.\n\n{{fonte:1}}\n\nAs imagens a seguir representam obras que se inserem, de múltiplas formas, no cotidiano das cidades. Relacione-as com os respectivos períodos da História da Arte.\n\n{{img:1}}\n\n{{img:2}}\n\n**(A)** Arte Medieval\n\n**(B)** Arte Moderna\n\n**(C)** Arte Contemporânea\n\n**(D)** Arte Barroca\n\n**(E)** Arte Neoclássica\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I-A, II-C, III-E, IV-D, V-B."
+   ],
+   [
+    "B",
+    "I-B, II-C, III-A, IV-E, V-D."
+   ],
+   [
+    "C",
+    "I-B, II-E, III-D, IV-C, V-A."
+   ],
+   [
+    "D",
+    "I-C, II-A, III-E, IV-B, V-D."
+   ],
+   [
+    "E",
+    "I-C, II-E, III-D, IV-B, V-A."
+   ]
+  ],
+  "motivo": "alternativas reconstruídas (o extrator tomou a lista (A)–(E) por alternativas); alternativas lidas no PDF; \"13 /\" solto removido; imagens conferidas"
+ },
+ "P8118-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nAté o século XIX, na arte ocidental, a matéria era usada na escultura como meio de representar temas. No século XX, os escultores modernos buscaram a autonomia da linguagem, atingindo a compreensão sobre a importância da materialidade. As criações com volume no espaço já não enfatizaram somente a representação de temas. Os escultores, a partir de Rodin, tiveram a consciência de que a escultura como uma linguagem, mais do que fazer coisas, é “matérica”, porém pode produzir objetos que “dizem” coisas. Além do modelado e do entalhe, os escultores modernos experimentaram um novo procedimento: a “construção”, a escultura como desenho no espaço, a incorporação de massas de ar, do vazio, na composição escultórica; fazendo do Espaço e da Matéria categorias fundamentais dessa linguagem.\n\n{{fonte:1}}\n\nA partir do texto e com base nos conhecimentos sobre a arte tridimensional, relacione as figuras com os respectivos elementos (categorias) enfatizados na linguagem escultórica.\n\n{{img:1}}\n\n{{img:2}}\n\n**(A)** Movimento e desenho no espaço.\n\n**(B)** Luz e abstração.\n\n**(C)** Linha e contraste.\n\n**(D)** Volume e superfície/textura.\n\n**(E)** Espaço e equilíbrio.\n\nAssinale a alternativa que contém a associação correta."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I-A, II-B, III-C, IV-D, V-E."
+   ],
+   [
+    "B",
+    "I-B, II-C, III-E, IV-A, V-D."
+   ],
+   [
+    "C",
+    "I-B, II-D, III-A, IV-C, V-E."
+   ],
+   [
+    "D",
+    "I-E, II-C, III-A, IV-B, V-D."
+   ],
+   [
+    "E",
+    "I-E, II-D, III-C, IV-A, V-B."
+   ]
+  ],
+  "motivo": "número \"24\" solto removido; linhas partidas juntadas; alternativas reconstruídas (o extrator tomou a lista (A)–(E) por alternativas); \"14 /\" removido"
+ },
+ "P8118-Q034": {
+  "motivo": "o extrator colou no começo a frase \"Assinale...\" e as alternativas da questão 33 (saem); número \"24\" solto removido; hífen desfeito: en-gajam → engajam (confronta-se, torna-se, pós-minimalismo etc. são compostos e ficam)",
+  "statement_sub": [
+   [
+    "(?s)\\AAssinale a alternativa que contém.*?(?=Leia o texto a seguir\\.)",
+    ""
+   ],
+   [
+    "24  \\n(?=I\\. O significado)",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "en-gajam",
+    "engajam"
+   ]
+  ]
+ },
+ "P8118-Q035": {
+  "motivo": "texto fora de ordem: o recorte mostra a legenda da figura e o texto (citação em itálico) lado a lado; refeito na ordem de leitura; \"15 /\" solto removido; fontes refeitas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a figura e leia o texto a seguir.\n\n{{img:1}}\n\n{{fonte:1}}\n\nLoucos os que lamentam o declínio da crítica. Pois sua hora há muito tempo já passou. Crítica é uma questão de correto distanciamento. Ela está em casa em um mundo no qual perspectivas e prospectos vêm ao caso e ainda é possível adotar um ponto de vista.\n\nAs coisas nesse meio tempo caíram de maneira demasiado abrasante sobre o corpo da sociedade humana. A “imparcialidade”, o “olhar livre” são mentiras, quando não é a expressão totalmente ingênua de chã incompetência. O olhar mais essencial hoje, o olhar mercantil que penetra no coração das coisas, chama-se reclame. Ele desmantela o livre espaço de jogo da contemplação. – O que, afinal, torna os reclames tão superiores à crítica? Não aquilo que diz a vermelha escrita cursiva elétrica – mas a poça de luz que a espelha sobre o asfalto.\n\n{{fonte:2}}\n\nCom base na figura, no texto e nos conhecimentos sobre Walter Benjamin, assinale a alternativa correta."
+   ]
+  ],
+  "fontes": [
+   "Figura 8: Times Square. (Disponível em: <www.paraviagem.com.br>. Acesso em: 20 ago. 2013.)",
+   "(Adaptado de: BENJAMIN, W. Rua de mão única. In: Obras Escolhidas II. Tradução de Rubens Rodrigues Torres Filho, 6.ed. São Paulo: Brasiliense, 2012. p.56.)"
+  ]
+ },
+ "P8118-Q041": {
+  "motivo": "fórmulas químicas lidas no recorte e escritas em KaTeX (a reação 2NOx → N2 + xO2 estava partida e o Aℓ(OH)3 com símbolo perdido); \"24\" solto removido; \"alternatva\" é como está impresso na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O fenômeno chamado *Smog Fotoquímico* é catalisado por luz solar e é reconhecido como um conjunto de reações químicas que ocorrem nas atmosferas das regiões metropolitanas. Os reagentes originais mais importantes nas ocorrências do *Smog Fotoquímico* são o óxido nítrico (\\(\\mathrm{NO}_x\\)), os hidrocarbonetos e os compostos orgânicos voláteis (COVs), que são poluentes emitidos no ar, provenientes da queima incompleta dos motores de combustão interna e de outras fontes.\n\nA reação desses compostos na presença de luz solar é apresentada a seguir.\n\n\\(\\text{COVs} + \\mathrm{NO}_x + \\mathrm{O}_2 + \\text{luz solar} \\rightarrow \\text{mistura de } \\mathrm{O}_3,\\ \\mathrm{HNO}_3,\\ \\text{compostos orgânicos}\\).\n\nComo se observa, um dos produtos da reação do *Smog Fotoquímico* é o \\(\\mathrm{HNO}_3\\), que pode contribuir para a formação de chuva ácida. O uso de catalisadores metálicos colocados no sistema de exaustão de veículos movidos a gasolina, antes do tubo de escape, contribui para a redução da emissão de \\(\\mathrm{NO}_x\\).\n\nCom base no texto e levando em conta que o \\(\\mathrm{HNO}_3\\) é o produto formado, considere as afirmativas a seguir.\n\nI. Se uma amostra de 100,00 mL de chuva ácida possui pH 4,00, o volume de solução de NaOH 0,01 mol/L para consumir o ácido é de 1,00 mL.\n\nII. A reação \\(2\\,\\mathrm{NO}_x \\rightarrow \\mathrm{N}_2 + x\\,\\mathrm{O}_2\\) catalisada por Rh (ródio metálico), que ocorre no sistema de exaustão de veículos, é um tipo de reação catalítica heterogênea.\n\nIII. A precipitação de chuvas ácidas é capaz de dissolver o alumínio na forma de \\(\\mathrm{A}\\ell(\\mathrm{OH})_3\\) retido em sedimentos e rochas.\n\nIV. A precipitação de chuvas ácidas em solos contendo \\(\\mathrm{CaCO}_3\\) aumenta o pH do solo.\n\nAssinale a alternatva correta."
+   ]
+  ]
+ },
+ "P8118-Q044": {
+  "motivo": "fórmulas químicas lidas no recorte e escritas em KaTeX; item III estava colado ao fim do II; \"24\" solto removido; fonte (Folha) conferida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nUm homem provocou a explosão de uma fossa, danificando residências. Passava das 10h quando colocou o carbureto, uma substância química, na fossa da casa da sogra. Segundo testemunhas, ele lançou um fósforo aceso no buraco, provocando imediatamente a explosão que o arremessou sobre um muro de aproximadamente 2,5 metros, causando-lhe fraturas. Por que a fossa explodiu? Ao se jogar o carbureto, em contato com água, produzem-se gás acetileno (gás utilizado em maçaricos), hidróxido de cálcio e uma grande quantidade de calor.\n\n{{fonte:1}}\n\nCom base no texto e nos conhecimentos sobre química, considere as afirmativas a seguir.\n\nI. 1 mol de \\(\\mathrm{CaC}_2\\) é produzido a partir de 2 mol de C e 1 mol de Ca.\n\nII. A fórmula mínima para a reação da produção do gás acetileno é:\n\n\\(2\\,\\mathrm{CaC}_{2(s)} + 4\\,\\mathrm{H}_2\\mathrm{O}_{(\\ell)} \\rightarrow 2\\,\\mathrm{C}_2\\mathrm{H}_{2(g)} + 2\\,\\mathrm{Ca(OH)}_{2(aq)}\\)\n\nIII. Ao atear fogo àquele sistema gasoso fechado, ocorreu a redução aparente do carbono do acetileno para o dióxido de carbono.\n\nIV. O acetileno \\(\\mathrm{C}_2\\mathrm{H}_2\\) não segue a regra do octeto quando representado pela estrutura de Lewis.\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8118-Q046": {
+  "motivo": "fórmulas e reações (símbolo ℓ do cloro/alumínio perdido pelo extrator) lidas no recorte e escritas em KaTeX; \"24\" solto removido; imagem das estruturas (A, B, C) conferida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto II a seguir e responda às questões 46 e 47.\n\nTexto II\n\nO crescimento das cidades e a expansão de novos processos industriais associados às mudanças climáticas tornaram mais difícil o tratamento de água doce para o abastecimento de água potável. As estações captam a água doce e realizam o tratamento químico convencional pela adição sequencial de sulfato de alumínio \\(\\mathrm{A}\\ell_2(\\mathrm{SO}_4)_3\\), carbonato de sódio \\(\\mathrm{Na}_2\\mathrm{CO}_3\\) e gás \\(\\mathrm{C}\\ell_2\\). Com a adição dessas substâncias, a água torna-se potável de acordo com a legislação atual. No entanto, pesquisas recentes apontam a presença de fenolftaleína e dos herbicidas triclosan e atrazina em amostras de água de torneira em capitais brasileiras. Essas substâncias não podem ser removidas por meio do tratamento químico convencional e a presença delas na água potável é resultado da presença de dejetos industriais, agrotóxicos e remédios em rios e reservatórios, sobretudo por conta do adensamento populacional. O triclosan é um antisséptico presente em enxaguatórios bucais em uma concentração de 0,3% (m/V). As estruturas moleculares da atrazina (A), da fenolftaleína (B) e do triclosan (C) são apresentadas a seguir.\n\n{{img:1}}\n\nCom base no texto, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\nDados:\n\n\\(\\mathrm{C}\\ell_{2(g)} + 2e^{-} \\rightarrow 2\\mathrm{C}\\ell^{-}\\)  \\(E^{\\circ}(\\mathrm{V}) = +1{,}36\\)\n\n\\(2\\mathrm{H}^{+} + 2e^{-} \\rightarrow \\mathrm{H}_{2(g)}\\)  \\(E^{\\circ}(\\mathrm{V}) = 0{,}00\\)\n\n\\(\\mathrm{A}\\ell^{3+} + 3e^{-} \\rightarrow \\mathrm{A}\\ell_{(s)}\\)  \\(E^{\\circ}(\\mathrm{V}) = -1{,}66\\)\n\n\\(\\mathrm{F}_{2(g)} + 2e^{-} \\rightarrow 2\\mathrm{F}^{-}\\)  \\(E^{\\circ}(\\mathrm{V}) = +2{,}87\\)\n\n( ) Durante o tratamento da água, ocorre a seguinte reação: \\(\\mathrm{C}\\ell_{2(g)} + \\mathrm{A}\\ell^{3+} \\leftrightarrow 2\\mathrm{C}\\ell^{-} + \\mathrm{A}\\ell_{(s)}\\)\n\n( ) No tratamento da água, pode-se substituir o gás \\(\\mathrm{C}\\ell_2\\) por fluoreto, tendo em vista que o fluoreto possui caráter oxidante maior que \\(\\mathrm{C}\\ell_2\\).\n\n( ) O \\(\\mathrm{A}\\ell_2(\\mathrm{SO}_4)_3\\) reage com \\(\\mathrm{Na}_2\\mathrm{CO}_3\\) de acordo com a reação a seguir:\n\n\\(\\mathrm{A}\\ell_2(\\mathrm{SO}_4)_{3(aq)} + 3\\,\\mathrm{Na}_2\\mathrm{CO}_{3(aq)} \\leftrightarrow \\mathrm{A}\\ell_2(\\mathrm{CO}_3)_{3(s)} + 3\\,\\mathrm{Na}_2\\mathrm{SO}_{4(s)}\\)\n\n( ) O \\(\\mathrm{Na}_2\\mathrm{CO}_{3(s)}\\) é um sal básico e, em água, hidrolisa liberando íons \\(\\mathrm{OH}^{-}\\), que reagem com \\(\\mathrm{A}\\ell^{3+}\\), formando \\(\\mathrm{A}\\ell(\\mathrm{OH})_{3(s)}\\), um precipitado que flocula e decanta as sujidades.\n\n( ) O gás \\(\\mathrm{C}\\ell_2\\) é um poderoso agente oxidante. Por esse motivo é usado no tratamento de água para oxidar compostos orgânicos e eliminar micro-organismos causadores de doenças.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ]
+ },
+ "P8118-Q047": {
+  "motivo": "fórmulas (Al₂(SO₄)₃, Cℓ₂, Fe³⁺, Kps etc.) lidas no recorte e escritas em KaTeX; \"24\" e \"20 /\" soltos removidos; imagem das estruturas conferida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto II a seguir e responda às questões 46 e 47.\n\nTexto II\n\nO crescimento das cidades e a expansão de novos processos industriais associados às mudanças climáticas tornaram mais difícil o tratamento de água doce para o abastecimento de água potável. As estações captam a água doce e realizam o tratamento químico convencional pela adição sequencial de sulfato de alumínio \\(\\mathrm{A}\\ell_2(\\mathrm{SO}_4)_3\\), carbonato de sódio \\(\\mathrm{Na}_2\\mathrm{CO}_3\\) e gás \\(\\mathrm{C}\\ell_2\\). Com a adição dessas substâncias, a água torna-se potável de acordo com a legislação atual. No entanto, pesquisas recentes apontam a presença de fenolftaleína e dos herbicidas triclosan e atrazina em amostras de água de torneira em capitais brasileiras. Essas substâncias não podem ser removidas por meio do tratamento químico convencional e a presença delas na água potável é resultado da presença de dejetos industriais, agrotóxicos e remédios em rios e reservatórios, sobretudo por conta do adensamento populacional. O triclosan é um antisséptico presente em enxaguatórios bucais em uma concentração de 0,3% (m/V). As estruturas moleculares da atrazina (A), da fenolftaleína (B) e do triclosan (C) são apresentadas a seguir.\n\n{{img:1}}\n\nCom base no texto e nos conhecimentos sobre reações químicas que envolvem tratamento de efluentes, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "A degradação da atrazina pode ser realizada por meio do processo Foto-Fenton, em que íons férricos (\\(\\mathrm{Fe}^{3+}\\)) hidrolisam conforme reação (1) e, posteriormente, na presença de luz UV, formam radicais hidroxil (\\(\\mathrm{HO}\\cdot\\)) conforme reação (2). O radical hidroxil, altamente oxidante, é capaz de degradar a molécula de atrazina. Assim, sabendo que o Kps do \\(\\mathrm{Fe(OH)}_3\\) é de \\(4{,}00\\times10^{-38}\\), é recomendável realizar a reação de degradação em meio alcalino.\n\n(1) \\(\\mathrm{Fe}^{3+} + \\mathrm{H}_2\\mathrm{O} \\rightarrow \\mathrm{Fe(OH)}^{2+} + \\mathrm{H}^{+}\\)\n\n(2) \\(\\mathrm{Fe(OH)}^{2+} \\xrightarrow{h\\nu} \\mathrm{Fe}^{2+} + \\mathrm{HO}\\cdot\\)",
+   "B": "Se cada indivíduo de uma população de 500 mil habitantes consome 5,00 mL diários de antisséptico e descarta em um reservatório de \\(1{,}00\\times10^{6}\\) de litros, a concentração de triclosan em mg/L no reservatório será de 7,48 mg/L."
+  }
+ },
+ "P8118-Q050": {
+  "motivo": "alternativas com raiz e fração lidas no recorte e escritas em KaTeX (a imagem pequena era pedaço da E, removida); letras soltas do cabeçalho removidas; figura da rampa conferida",
+  "statement_sub": [
+   [
+    "\\A(?:[RASCUNHO]\\s*\\n*\\s*)+24\\s*\\n+",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "alternativas": {
+   "A": "5",
+   "B": "20",
+   "C": "\\(2+\\dfrac{1}{20}\\)",
+   "D": "\\(\\sqrt{401}-2\\)",
+   "E": "\\(\\sqrt{4{,}01}+\\dfrac{1}{20}\\)"
+  }
+ },
+ "P8118-Q051": {
+  "motivo": "\"NaC(cid:2)\" → NaCℓ; \"21 /\" solto removido; faltava \"geométricos.\" na alternativa B e o texto da C estava depois da figura (ordem refeita pelo recorte); estruturas conferidas no recorte",
+  "statement_sub": [
+   [
+    "NaC\\(cid:2\\)",
+    "\\(\\mathrm{NaC}\\ell\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "Se uma salada que contém 100 g de rúcula (33 mg de sódio), 300 mg de \\(\\mathrm{NaC}\\ell\\), 100 g de iogurte (50 mg de sódio) e 2 fatias de queijo ricota (750 mg de sódio) for consumida com uma fatia de pão de trigo integral (157 mg de sódio), a quantidade de sódio contida na salada representa 64,5% do consumo máximo diário aconselhado para um adulto.",
+   "B": "Os ácidos graxos relacionados a seguir são isômeros geométricos.\n\n{{img:1}}",
+   "C": "A molécula de colesterol é mostrada a seguir.\n\n{{img:2}}\n\nPara realizar a extração do conteúdo de colesterol de amostras de carne, é recomendável utilizar água em vez de hexano."
+  }
+ },
+ "P8118-Q053": {
+  "motivo": "tabela \"Nova proposta de rodízio\" (imagem) transcrita do recorte em tabela markdown",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma das tentativas para minimizar os congestionamentos de trânsito nas metrópoles é o rodízio de veículos. Na cidade de São Paulo, isso se faz de acordo com o final das placas. Na segunda-feira, não circulam os veículos com placas de final 1 e 2; na terça-feira, com finais 3 e 4; na quarta-feira, com finais 5 e 6; na quinta-feira, com finais 7 e 8 e na sexta-feira, com finais 9 e 0. Com esse tipo de rodízio, supondo uma distribuição uniforme de finais de placas, somente 80% da frota de veículos circulam diariamente. Considere outro rodízio de veículos como descrito na tabela a seguir.\n\nNova proposta de rodízio\n\n| Dia da semana | Finais de placas que NÃO podem circular |\n|---|---|\n| segunda-feira | 0, 1, 2, 3 |\n| terça-feira | 2, 3, 4, 5 |\n| quarta-feira | 4, 5, 6, 7 |\n| quinta-feira | 6, 7, 8, 9 |\n| sexta-feira | 8, 9, 0, 1 |\n\nSupondo uma distribuição uniforme de finais de placas, a partir da configuração proposta nessa tabela, assinale a alternativa que apresenta, corretamente, o percentual da frota que circulará diariamente."
+   ]
+  ]
+ },
+ "P8118-Q055": {
+  "motivo": "fórmula do nível sonoro e potências lidas no recorte e escritas em KaTeX; tabela do nível sonoro conferida (colunas estavam trocadas); \"24\" solto removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A poluição sonora em grandes cidades é um problema de saúde pública. A classificação do som como forte ou fraco está relacionada ao nível de intensidade sonora \\(I\\), medido em watt/m\\(^2\\). A menor intensidade audível, ou limiar de audibilidade, possui intensidade \\(I_0 = 10^{-12}\\) watt/m\\(^2\\), para a frequência de 1000 Hz. A relação entre as intensidades sonoras permite calcular o nível sonoro, \\(NS\\), do ambiente, em decibéis (dB), dado pela fórmula \\(NS = 10 \\cdot \\log\\left(\\dfrac{I}{I_0}\\right)\\). A tabela a seguir mostra a relação do nível sonoro com o tempo máximo de exposição a ruídos.\n\n| Nível sonoro (dB) | Tempo máximo de exposição (em horas) de modo a evitar lesões auditivas irreversíveis. |\n|---|---|\n| 80 | 16 |\n| 85 | 8 |\n| 90 | 4 |\n| 95 | 2 |\n| 100 | 1 |\n\nCom base nessa tabela, no texto e supondo que o ruído em uma avenida com trânsito congestionado tenha intensidade de \\(10^{-3}\\) watt/m\\(^2\\), considere as afirmativas a seguir.\n\nI. O nível sonoro para um ruído dessa intensidade é de 90 dB.\n\nII. O tempo máximo em horas de exposição a esse ruído, a fim de evitar lesões auditivas irreversíveis, é de 4 horas.\n\nIII. Se a intensidade sonora considerada for igual ao limiar de audibilidade, então o nível sonoro é de 1 dB.\n\nIV. Sons de intensidade de 1 watt/m\\(^2\\) correspondem ao nível sonoro de 100 dB.\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8133-Q004": {
+  "motivo": "fórmulas (V = πR²L e S = πR²/L (L² − h²/2)) e alternativas lidas no recorte e escritas em KaTeX; letras soltas do cabeçalho removidas; figura conferida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto e observe a figura a seguir.\n\nO corpo da galinha sabe muito de geometria. Foi o ovo que me contou. Porque o ovo é um objeto geométrico construído segundo rigorosas relações matemáticas. A galinha nada sabe sobre geometria, na cabeça. Mas o corpo dela sabe. Prova disso é que ela bota esses assombros geométricos. Sabe muito também sobre anatomia. O ovo não é uma esfera.\n\n{{fonte:1}}\n\n{{img:1}}\n\nDois valores positivos são necessários para descrever a geometria de um ovo: \\(R\\) e \\(L\\). Em função destes, o volume total \\(V\\) do ovo é dado pela expressão \\(V = \\pi R^{2} L\\). Suponha que um ovo flutue em um copo d’água, conforme indicado na figura. Um matemático determina que o volume \\(S\\) da parte submersa do ovo, em função da altura \\(h > 0\\) da parte que se encontra acima d’água, é dado pela equação a seguir.\n\n\\[S = \\frac{\\pi R^{2}}{L}\\left(L^{2} - \\frac{1}{2}h^{2}\\right)\\]\n\nConsiderando as equações, assinale a alternativa que apresenta, corretamente, o valor de \\(h\\), sabendo que o volume da parte submersa corresponde a 80% do volume total do ovo."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(L\\)",
+   "B": "\\(0{,}2L\\)",
+   "C": "\\(0{,}8L\\)",
+   "D": "\\(\\dfrac{\\sqrt{8}}{10}L\\)",
+   "E": "\\(\\dfrac{\\sqrt{10}}{5}L\\)"
+  }
+ },
+ "P8133-Q007": {
+  "motivo": "hífens de quebra de linha desfeitos (bubô-nica → bubônica, ni-velava → nivelava); \"26\" solto removido; fontes e legenda da figura 2 postas na ordem do recorte; as duas imagens extras (tira do número \"7\") removidas, mantida a xilogravura",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto, analise a figura a seguir e responda às questões 7 e 8.\n\nA Peste Negra, ou Morte Negra, era assim chamada porque no seu desenvolvimento provocava hemorragias subcutâneas, que assumiam uma coloração escura no momento terminal da doença. A morte dava-se entre três e sete dias, depois de contraída a patologia, e levava de 75 a 100% dos acometidos. O agente causador da peste era transmitido pelo rato, por meio das pulgas e sua penetração na pele humana causava uma adenite aguda, que recebia o nome de “bubão”, principal sintoma da doença. Daí também o nome de peste bubônica.\n\n{{fonte:1}}\n\n{{img:1}}\n\nFigura 2: A dança macabra. Xilogravura italiana de 1486.\n\n{{fonte:2}}\n\nA Peste Negra, que atingiu a Europa no séc. XIV, espalhou o pânico e transformou a maneira como se concebia a morte. A Dança Macabra, expressão artística surgida nesse período, representava temas fúnebres e sombrios, como a decrepitude dos corpos já em forma cadavérica ou esquelética. Ao chamar a atenção para a fragilidade e a finitude da vida, sugeria que todos, independentemente de sua posição social, haviam de compartilhar o mesmo destino.\n\nCom base na figura 2, nos textos e nos conhecimentos sobre a Baixa Idade Média, assinale a alternativa correta."
+   ]
+  ],
+  "fontes": [
+   "(SIMONI, K. De peste e literatura: imagens do Decameron de Giovanni Boccaccio. Anuário de Literatura Umbral. Disponível em: <https://periodicos.ufsc.br/index.php/literatura/article/viewFile/5447/4882>. Acesso em: 27 jun. 2017.)",
+   "(FRANCO JUNIOR, H. A idade Média, nascimento do Ocidente. SP: Brasiliense, 2006. p. 30.)"
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "alternativas": {
+   "A": "Em uma sociedade dividida em ordens, a *Dança Macabra* foi interpretada como uma crítica social que nivelava os estamentos em face do fenômeno da morte.",
+   "E": "Devido ao grande número de vítimas da Peste Negra, a sociedade na Baixa Idade Média se tornou indiferente à morte, entendendo-a apenas como uma passagem à vida eterna."
+  }
+ },
+ "P8133-Q011": {
+  "motivo": "\"5 /\" (numeração de página) solto no meio removido; texto, figura e fontes conferidos no recorte",
+  "statement_sub": [
+   [
+    "\\n\\n5 /(?=\\n\\n\\{\\{img:1\\}\\})",
+    ""
+   ]
+  ]
+ },
+ "P8133-Q026": {
+  "motivo": "o extrator pôs aqui a questão 25 (pêndulo, já transcrita em Q025); a questão real é a do \"Mapa da Violência\" (juventude), lida no PDF e no recorte; gabarito do banco (A) é o oficial da questão 26",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os dados apresentados pelo Mapa da Violência de 2016, publicado pela Faculdade Latino-americana de Ciências Sociais (FLACSO), reiteram o padrão segundo o qual a juventude brasileira encontra-se em maior vulnerabilidade frente às situações de violência, especialmente no que se refere às mortes provocadas por armas de fogo. De acordo com os especialistas responsáveis por este estudo, tal situação exige políticas de juventude e políticas para a juventude.\n\nSobre juventudes, vulnerabilidade juvenil e políticas públicas para a redução da violência, considere as afirmativas a seguir.\n\nI. A condição juvenil é socialmente construída e atravessada por condições sociais como classe, raça, escolaridade, local de moradia, religião e gênero.\n\nII. O trabalho é uma dimensão constitutiva da condição juvenil e é vivenciado positivamente por muitos jovens, pois permite o acesso ao entretenimento, ao consumo e aos namoros.\n\nIII. O acesso dos jovens à educação formal e ao mercado de trabalho são questões resolvidas pelas políticas públicas, eliminando a chamada geração “nem-nem”.\n\nIV. O combate às desigualdades de renda, em primeiro plano, e as desigualdades de gênero, em segundo, são as condições imediatas para a efetiva redução da violência entre jovens negros, via políticas públicas.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "fontes": [],
+  "alternativas_lista": [
+   [
+    "A",
+    "Somente as afirmativas I e II são corretas."
+   ],
+   [
+    "B",
+    "Somente as afirmativas I e IV são corretas."
+   ],
+   [
+    "C",
+    "Somente as afirmativas III e IV são corretas."
+   ],
+   [
+    "D",
+    "Somente as afirmativas I, II e III são corretas."
+   ],
+   [
+    "E",
+    "Somente as afirmativas II, III e IV são corretas."
+   ]
+  ]
+ },
+ "P8133-Q027": {
+  "motivo": "o extrator juntou a questão 26 no começo (já em Q026) e o texto da 27 com as matrizes quebradas; questão 27 refeita lida no PDF: tabela de incógnitas e as 5 matrizes das alternativas em KaTeX; gabarito do banco (A) é o oficial da 27",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nSegundo o Sistema de Informações sobre Mortalidade (SIM), do Ministério da Saúde, em 2014 houve 59.627 homicídios no Brasil, o que representa 4,9% do total de óbitos do mesmo ano. Restringindo esses dados ao sexo masculino, obtemos que 7,9% desse novo total de óbitos são homicídios. De forma análoga, se restringirmos os dados ao sexo feminino, observamos que aqueles causados por homicídio representam 0,9% desse total.\n\n{{fonte:1}}\n\nUm pesquisador decide representar as informações presentes no texto através do uso de incógnitas de acordo com a tabela a seguir.\n\n| Incógnita | Significado |\n|---|---|\n| \\(M\\) | Número de óbitos do sexo masculino |\n| \\(F\\) | Número de óbitos do sexo feminino |\n| \\(m\\) | Número de homicídios do sexo masculino |\n| \\(f\\) | Número de homicídios do sexo feminino |\n\nAssinale a alternativa que apresenta, corretamente, a forma matricial do sistema de equações lineares que representa as informações contidas no texto."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "fontes": [
+   "(Adaptado de: Instituto de Pesquisa Econômica Aplicada e Fórum Brasileiro de Segurança Pública. Atlas da Violência 2016. p. 6)."
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{pmatrix}0 & 0 & 1 & 1\\\\ \\dfrac{49}{10^{3}} & \\dfrac{49}{10^{3}} & 0 & 0\\\\ \\dfrac{79}{10^{3}} & 0 & -1 & 0\\\\ 0 & \\dfrac{9}{10^{3}} & 0 & -1\\end{pmatrix}\\cdot\\begin{pmatrix}M\\\\F\\\\m\\\\f\\end{pmatrix}=\\begin{pmatrix}59.627\\\\ 59.627\\\\ 0\\\\ 0\\end{pmatrix}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{pmatrix}0 & 0 & 1 & 1\\\\ \\dfrac{49}{10^{2}} & \\dfrac{49}{10^{2}} & 0 & 0\\\\ \\dfrac{79}{10^{2}} & 0 & 1 & 0\\\\ 0 & \\dfrac{9}{10^{2}} & 0 & 1\\end{pmatrix}\\cdot\\begin{pmatrix}M\\\\F\\\\m\\\\f\\end{pmatrix}=\\begin{pmatrix}59.627\\\\ 59.627\\\\ 0\\\\ 0\\end{pmatrix}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{pmatrix}1 & 1 & 0 & 0\\\\ 0{,}049 & 0{,}049 & 0 & 0\\\\ 0{,}079 & 0 & -1 & 0\\\\ 0 & 0{,}09 & 0 & -1\\end{pmatrix}\\cdot\\begin{pmatrix}M\\\\F\\\\m\\\\f\\end{pmatrix}=\\begin{pmatrix}59.627\\\\ 59.627\\\\ 0\\\\ 0\\end{pmatrix}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{pmatrix}0 & 0 & 1 & 1\\\\ \\dfrac{49}{10^{3}} & 0 & \\dfrac{49}{10^{3}} & 0\\\\ 0 & -1 & 1 & \\dfrac{79}{10^{3}}\\\\ 0 & \\dfrac{9}{10^{3}} & 0 & 1\\end{pmatrix}\\cdot\\begin{pmatrix}M\\\\F\\\\m\\\\f\\end{pmatrix}=\\begin{pmatrix}59.627\\\\ 59.627\\\\ 0\\\\ 0\\end{pmatrix}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{pmatrix}0 & 0 & 1 & 1\\\\ 4{,}9 & 1 & 0 & 4{,}90\\\\ 0 & 0 & 1 & -7{,}9\\\\ 0 & 0{,}9 & 0 & 1\\end{pmatrix}\\cdot\\begin{pmatrix}M\\\\F\\\\m\\\\f\\end{pmatrix}=\\begin{pmatrix}59.627\\\\ 59.627\\\\ 0\\\\ 0\\end{pmatrix}\\)"
+   ]
+  ]
+ },
+ "P8133-Q028": {
+  "motivo": "sobra de matriz da questão 27 e letras soltas do cabeçalho removidas do começo; item II partido pela quebra de página (\"13 /\") juntado; gráficos conferidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=Analise os gráficos a seguir\\.)",
+    ""
+   ],
+   [
+    "utilizados para\\n\\n13 /\\n\\ncalcular",
+    "utilizados para calcular"
+   ]
+  ]
+ },
+ "P8133-Q029": {
+  "motivo": "equação e sistema lidos no recorte e escritos em KaTeX (o extrator perdeu o \"×\" de x × y e o ponto de multiplicação); alternativas em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um pesquisador estuda uma população e determina que a equação \\(N = t^{9}\\,10^{-15}\\) descreve a incidência de câncer, representada por \\(N\\), em função do tempo \\(t\\). Ele observa que \\(N\\) cresce rapidamente, o que dificulta a análise gráfica dessa relação. Por isso, o pesquisador decide operar simultaneamente com as variáveis \\(N\\) e \\(t\\) a fim de representá-las como uma semirreta no plano cartesiano \\(x \\times y\\). Para esse fim, suponha que o pesquisador escolha uma base \\(b\\), positiva e distinta de 1, e que ele considere as seguintes operações para \\(N > 0\\) e \\(t > 0\\):\n\n\\[\\begin{cases} x = \\log_b(t) \\\\ y = \\log_b(N) \\end{cases}\\]\n\nSupondo que \\(y = 9x + 1\\) seja a equação que descreve a semirreta que o pesquisador obteve no plano cartesiano \\(x \\times y\\), e recordando que \\(1 = \\log_b(b)\\), assinale a alternativa que apresenta, corretamente, a escolha da base \\(b\\) feita pelo pesquisador."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(1\\)",
+   "B": "\\(9\\)",
+   "C": "\\(9^{15}\\)",
+   "D": "\\(10^{-9}\\)",
+   "E": "\\(10^{-15}\\)"
+  }
+ },
+ "P8133-Q033": {
+  "motivo": "função, raízes e afirmativas lidas no recorte e escritas em KaTeX (o extrator perdeu o \"+ 1 − 2x\" e sinais); \"15 /\" solto removido; hífen desfeito: pró-prio → próprio",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Como podemos compreender a dinâmica de transformar números? Essa pergunta pode ser respondida com o auxílio do conceito de uma função real. Vejamos um exemplo. Seja \\(f:\\mathbb{R}\\rightarrow\\mathbb{R}\\) a função dada por \\(f(x) = x\\sqrt{5} + 1 - 2x\\). Se \\(a, b \\in \\mathbb{R}\\) são tais que \\(f(a) = b\\), então diremos que \\(b\\) é descendente de \\(a\\) e também convencionaremos dizer que \\(a\\) é ancestral de \\(b\\). Por exemplo, \\(1\\) é descendente de \\(0\\), já que \\(f(0) = 1\\). Note também que \\(1\\) é ancestral de \\(\\sqrt{5} - 1\\), uma vez que \\(f(1) = \\sqrt{5} - 1\\).\n\nCom base na função dada, e nessas noções de descendência e ancestralidade, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) Todo número real tem descendente.\n\n( ) \\(2 + \\sqrt{5}\\) é ancestral de \\(2\\).\n\n( ) Todo número real tem ao menos dois ancestrais distintos.\n\n( ) Existe um número real que é ancestral dele próprio.\n\n( ) \\(6 - 2\\sqrt{5}\\) é descendente de \\(5\\).\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ]
+ },
+ "P8133-Q042": {
+  "motivo": "hífens desfeitos: orto-fenan-trolina e orto- -fenantrolina → orto-fenantrolina (composto mantido, como no resto do texto); \"26\" solto removido; \"pós-morte\" é composto; fórmula Fe²⁺ conferida; figura da reação conferida no recorte",
+  "statement_sub": [
+   [
+    "\\A26\\n\\n",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "orto-fenan-trolina",
+    "orto-fenantrolina"
+   ],
+   [
+    "orto- -fenantrolina",
+    "orto-fenantrolina"
+   ]
+  ]
+ },
+ "P8133-Q043": {
+  "motivo": "\"19 /\" solto no meio removido; figura das fórmulas (cadaverina e putrescina) conferida no recorte",
+  "statement_sub": [
+   [
+    "\\n\\n19 /(?=\\n\\n\\{\\{img:1\\}\\})",
+    ""
+   ]
+  ]
+ },
+ "P8133-Q059": {
+  "motivo": "hífens de quebra de linha desfeitos (ten-tarmos → tentarmos; abran-gência → abrangência); \"25 /\" solto removido; \"considerá-las\" é pronome (fica); imagem conferida",
+  "statement_sub": [
+   [
+    "abran-\\n\\n25 / gência",
+    "abrangência"
+   ]
+  ],
+  "texto_sub": [
+   [
+    "ten-tarmos",
+    "tentarmos"
+   ]
+  ]
+ },
+ "P8133-Q060": {
+  "motivo": "fontes/legendas das duas figuras e da citação refeitas pelo recorte (estavam partidas); \"26\" e \"26 /\" soltos removidos; hífens desfeitos (De Bo-nis → De Bonis; Festi-val → Festival; mari-nha → marinha); figuras conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia os textos e observe as figuras a seguir.\n\nPara realizar *Anotações a partir de Caspar David Friedrich*, Renata De Bonis, ao invés de focar-se na imensidão atemporal das paisagens, capturou a sonoridade dos ambientes, a parte que existia apenas como imaginação projetada sobre a visualidade enquadrada. As faixas de som gravadas nas locações de Friedrich, então, tornaram-se substrato para esta sinestésica instalação sonora.\n\n{{fonte:1}}\n\n{{img:1}}\n\n{{fonte:2}}\n\n{{img:2}}\n\n{{fonte:3}}\n\nÉ magnífico, na infinita solidão de uma beira mar, sob um céu velado, levar o olhar até uma imensa extensão de água deserta. É necessário, para isso, uma pretensão dirigida pelo coração e uma privação, se posso me exprimir assim, imposta pela natureza. [...] Mas diante do quadro isso é impossível, e o que eu supunha encontrar no próprio quadro encontrei-o de antemão entre o quadro e mim mesmo - ao mesmo tempo uma pretensão que meu coração dirigia ao quadro e uma privação que o quadro mesmo me impunha. E é assim que me tornei, eu mesmo, o monge, o quadro tornou-se a duna [...]. Não há nada de mais triste e mais penoso do que uma tal situação no mundo: ser a única flâmula de vida no imenso império da morte, o centro solitário de um círculo solitário.\n\n{{fonte:4}}\n\nCom base nos textos, nas figuras e nos conhecimentos sobre arte contemporânea, considere as afirmativas a seguir.\n\nI. Ao construir a instalação por meio dos sons e da reprodução da imagem da pintura de Caspar David Friedrich, Renata De Bonis reitera sentidos, dialoga com a obra do artista romântico e atualiza o conceito de paisagem.\n\nII. A grandiloquência do texto de Heinrich von Kleist se transfigura na ação da artista; embora o procedimento seja o de apropriação e de citação, isso está para além do plano da imagem: De Bonis empreendeu um conjunto de ações no tempo e no espaço.\n\nIII. O que caracteriza o trabalho de De Bonis como instalação é o conjunto de procedimentos e de deslocamento que a artista adota, assim como as materialidades que coleta para constituir, como obra, o próprio ambiente.\n\nIV. O tempo entre a pintura de Caspar David Friedrich e a instalação de Renata De Bonis, assim como as diferenças técnicas entre ambas, indicam o sentido da evolução da arte e, do mesmo modo, da compreensão do homem acerca da vida.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "fontes": [
+   "(Adaptado de: MIYADA, P.; ARDUI, O. Texto curatorial - Arte Atual Festival - Quadro, Desquadro, Requadro. Instituto Tomie Ohtake: São Paulo, 2016. Disponível em: <http://www.institutotomieohtake.org.br/curadoria/post/arte-atual-quadro-desquadro-requadro>. Acesso em: 27 mar. 2017.)",
+   "(Renata De Bonis, Vista geral da instalação Monge Diante do Mar [da série Anotações a partir de Caspar David Friedrich], 2015/2016. Captação sonora realizada à beira mar na Ilha de Rügen em paisagem retratada por Friedrich, instalação sonora composta por dez canais e diversos elementos coletados no local.)",
+   "(Caspar David Friedrich, Der Mönch am Meer / Monge Diante do Mar, óleo sobre tela, 171 x 110cm, 1809. Disponível em: <http://www.smb.museum/ausstellungen/detail/der-moench-ist-zurueck.html>. Acesso em: 27 mar. 2017.)",
+   "(Adaptado de: KLEIST, H. V. Impressões diante de uma paisagem marinha de Friedrich. Petitis écrits. Paris: Le Promeneur, 1999. p. 199-200. (1a. edição 1810)."
+  ]
+ },
+ "P8180-Q001": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Há uma fronteira entre remédio e veneno! Um dos principais perigos dos medicamentos é a sua administração incorreta, pois doses demasiadamente elevadas podem levar a uma intoxicação aguda e até fatal. Este risco é maior para crianças devido às intoxicações acidentais, uma vez que, muitos medicamentos possuem embalagens coloridas e atraentes, com diferentes formatos, sabores e aromas agradáveis.\n\nConsidere um determinado xarope para tosse contendo a substância A, que, ao ser metabolizada, gera o produto B, o qual, em altas concentrações, é tóxico, seguindo a equação:\n\n\\[2\\,\\mathrm{A} \\rightarrow 3\\,\\mathrm{B} + \\mathrm{C}\\]\n\nSabendo que a concentração da substância A no xarope é de \\(0{,}0200\\ \\mathrm{g\\,mL^{-1}}\\) e que a concentração máxima diária permitida do produto B, para uma criança de 8 anos de idade e 30 kg de massa corpórea, é de 0,450 g, assinale a alternativa que apresenta, corretamente, o volume máximo diário, em mL, de xarope que essa criança pode tomar, sem riscos de intoxicação.\n\nDados:\n\nMassa Molar (A) = \\(250\\ \\mathrm{g\\,mol^{-1}}\\)  Massa Molar (B) = \\(150\\ \\mathrm{g\\,mol^{-1}}\\)"
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 1); fórmulas em KaTeX",
+  "alternativas": {
+   "A": "20,0",
+   "B": "25,0",
+   "C": "30,0",
+   "D": "35,0",
+   "E": "40,0"
+  }
+ },
+ "P8180-Q002": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Contra o obscurantismo, o Iluminismo/Esclarecimento sustentou que a ignorância não é uma virtude e que a obediência cega à autoridade é incompatível com nossa natureza racional. A esse respeito, Immanuel Kant foi taxativo:\n\n“Tem coragem de fazer uso de teu próprio entendimento, tal é o lema do esclarecimento [«Aufklärung»]”.\n\nKANT, Immanuel. Resposta à pergunta Que é “Esclarecimento”? (Aufklärung) Trad. Floriano de Souza Fernandes, 2 ed. Petrópolis, Editora Vozes, 1985. p. 100.\n\nA defesa dos benefícios civilizatórios da liberdade do pensamento, da laicidade do Estado e de uma educação pautada nos valores republicanos extensível aos cidadãos como obrigação do Estado é outro princípio iluminista ainda bastante atual.\n\nCom base nos conhecimentos sobre o Iluminismo/Esclarecimento, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) Instituiu a crença no progresso da humanidade, expressa na confiança de que o exercício, tanto individual quanto coletivo, da razão faria a humanidade alcançar um estágio de maior realização das potencialidades humanas.\n\n( ) Consistiu na substituição da autoridade do clero e da nobreza pela autoridade da Filosofia, tendo em vista que a Filosofia, amparada numa tradição reflexiva milenar, possui condições mais objetivas de criar consensos para a ação.\n\n( ) Baseou-se na ascensão econômica das camadas populares antes da Revolução Francesa, as quais consideravam o enriquecimento econômico como substituto da salvação religiosa.\n\n( ) Manifestou o princípio da liberdade na forma republicana de governo por meio da finalidade desta em representar os interesses particulares e os negócios privados da nascente classe trabalhadora do século XVIII.\n\n( ) Possibilitou o questionamento da autoridade divina do rei, buscando justificar o poder pelos meios racionais ao aplicar essas concepções no seu exercício.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 2)",
+  "alternativas": {
+   "A": "V, V, F, F, V.",
+   "B": "V, F, V, V, F.",
+   "C": "V, F, F, F, V.",
+   "D": "F, V, F, V, V.",
+   "E": "F, V, V, F, F."
+  }
+ },
+ "P8180-Q003": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a charge e o verbete a seguir.\n\n{{imgx:1}}\n\nmedium.com/pensatempos\n\nPós-verdade: o que relaciona ou denota circunstâncias nas quais os fatos objetivos são menos influentes na opinião pública do que os apelos à emoção e à crença pessoal.\n\nOxford dictionary, 2016\n\nCom essa definição, a Universidade de Oxford incorporou, em seu dicionário, o termo “pós-verdade”. Eleita a palavra do ano de 2016, ela teria ultrapassado a distinção entre verdade e mentira e instituído uma caracterização particular da “realidade” presente nas ações políticas, nas mídias e nas redes sociais.\n\nCom base nas características da pós-verdade, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) Coloca-se como o padrão explicativo, não comportando críticas e pautando-se pelas teorias da conspiração.\n\n( ) Coloca em dúvida a objetividade científica e impõe pseudoteorias como fundamento de sua visão de mundo.\n\n( ) Faz uso de fake news com vistas a desinformar a sociedade, demoniza o conhecimento científico e promove os negacionismos.\n\n( ) Opera o conhecimento de forma racional, abolindo as fronteiras da subjetividade que caracterizava a ciência moderna.\n\n( ) Reconhece as dinâmicas contraditórias da sociedade, harmonizando ciência e religião, embora reafirme a superioridade do pensamento sobre esta última.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 3); charge extraída do PDF",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_Q003_charge.png"
+  ],
+  "alternativas": {
+   "A": "V, V, F, F, V.",
+   "B": "V, V, V, F, F.",
+   "C": "V, F, V, F, V.",
+   "D": "F, F, F, V, V.",
+   "E": "F, V, F, V, F."
+  }
+ },
+ "P8180-Q004": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir e responda às questões 4 e 5.\n\nO Bioma Mata Atlântica (Figura A) é o lar de mais da metade da população brasileira. Desde a colonização, esse importante bioma tem sido fragmentado, abrangendo atualmente 28% de sua área original. Uma parte substancial deste bioma é atualmente um arquipélago de pequenas ilhas de vegetação embutidas em uma matriz de áreas degradadas, pastagens, agricultura e áreas urbanas. Na Figura B, observam-se diferentes graus de fragmentos de vegetação nativa e a sua relação com aves e mamíferos, que são dispersores de sementes. As linhas das redes representam as interações entre as espécies vegetais e animais.\n\nFigura A\n\n{{imgx:1}}\n\nAdaptado de: perspectecolconserv.com\n\nFigura B\n\n{{imgx:2}}\n\nAdaptado de: MARJAKANGAS, E. L. et al. Fragmented tropical forests lose mutualistic plant–animal. Biodiversity Research. 2020. p 157.\n\nSobre o bioma Mata Atlântica, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "texto-base da Mata Atlântica refeito (o extrator trouxe cinco imagens/fragmentos e deixou sem o enunciado e as alternativas); figuras A e B extraídas do PDF; alternativas lidas do PDF; capa/instruções removidas",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_figA.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_figB.png"
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Seu solo é rico em minerais, mas a decomposição da matéria orgânica é lenta devido à baixa temperatura e à alta luminosidade durante todo ano.",
+   "B": "Sua vegetação é predominantemente caducifólia, uma adaptação ao clima sazonal e à precipitação média anual menor que 500mm/ano.",
+   "C": "Apresenta alta diversidade de espécies no dossel superior e baixa diversidade de espécies arbustivas e herbáceas.",
+   "D": "Sua fauna é adaptada às condições de baixa estratificação do dossel e ao tipo de vegetação, em sua maioria, xerófila.",
+   "E": "É uma Floresta Pluvial Tropical, possui ampla estratificação do dossel, com vegetação predominantemente perenifólia latifoliada."
+  }
+ },
+ "P8180-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir e responda às questões 4 e 5.\n\nO Bioma Mata Atlântica (Figura A) é o lar de mais da metade da população brasileira. Desde a colonização, esse importante bioma tem sido fragmentado, abrangendo atualmente 28% de sua área original. Uma parte substancial deste bioma é atualmente um arquipélago de pequenas ilhas de vegetação embutidas em uma matriz de áreas degradadas, pastagens, agricultura e áreas urbanas. Na Figura B, observam-se diferentes graus de fragmentos de vegetação nativa e a sua relação com aves e mamíferos, que são dispersores de sementes. As linhas das redes representam as interações entre as espécies vegetais e animais.\n\nFigura A\n\n{{imgx:1}}\n\nAdaptado de: perspectecolconserv.com\n\nFigura B\n\n{{imgx:2}}\n\nAdaptado de: MARJAKANGAS, E. L. et al. Fragmented tropical forests lose mutualistic plant–animal. Biodiversity Research. 2020. p 157.\n\nCom base na figura B e nos conhecimentos sobre interações ecológicas, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "texto-base da Mata Atlântica refeito (extrator trouxe imagens/fragmentos e deixou sem enunciado e alternativas); figuras A e B extraídas do PDF; alternativas lidas do PDF; capa/instruções removidas",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_figA.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_figB.png"
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Na rede de interação animal-planta, em áreas com grau de fragmentação intermediário, as plantas adotam um mecanismo de dispersão alternativo, conhecido como propagação vegetativa, ou seja, independe de aves e mamíferos.",
+   "B": "Na rede de interação animal-planta, em áreas com grau de fragmentação alto, a dispersão de sementes por aves e mamíferos ocorre devido a dois tipos de relações interespecíficas harmônicas: a predação e o amensalismo.",
+   "C": "A dispersão de sementes e frutos por aves e mamíferos é uma relação interespecífica harmônica, conhecida como competição, pois garante a sucessão ecológica, tanto de animais quanto de vegetais.",
+   "D": "Na rede de interação animal-planta, em áreas com grau de fragmentação baixo, a dispersão de sementes caracteriza uma relação interespecífica conhecida como mutualismo facultativo, em que ambas as espécies são beneficiadas, porém não apresentam relação de interdependência.",
+   "E": "As sementes e os frutos consumidos por aves e mamíferos são dispersos para áreas próximas da planta mãe, numa relação interespecífica harmônica conhecida como comensalismo, um tipo de mutualismo obrigatório."
+  }
+ },
+ "P8180-Q006": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nos últimos 20 anos, três vírus foram responsáveis por síndromes respiratórias agudas graves, como a SARS, MERS e a COVID-19.\n\nA previsão exata do número de pessoas infectadas por um determinado vírus é impraticável. Todavia, especialistas assumem que técnicas, como a descrita a seguir, fornecem um limitante para este número.\n\nSeja \\(R\\) uma região afetada por um vírus. Suponha que vivam \\(K\\) pessoas em \\(R\\), com \\(K > 2\\) um número constante e inteiro. Denote por \\(h(t)\\) o número de pessoas, em \\(R\\), infectadas pelo vírus até o instante \\(t \\geq 0\\), medido em dias. Como dito anteriormente, prever \\(h(t)\\) é inexequível, entretanto pode ser majorado pela função \\(y: \\mathbb{R}_{+} \\rightarrow \\mathbb{R}\\) de modo que:\n\n\\[h(t) \\leq y(t) \\quad \\text{onde} \\quad y(t) = \\frac{2K}{2 + (K-2)\\,e^{-3t}}\\]\n\nsendo \\(e > 1\\) uma constante irracional.\n\nCom base na técnica apresentada e nos conhecimentos sobre vírus, atribua verdadeiro (V) ou falso (F) às afirmativas a seguir.\n\n( ) No instante \\(t = 0\\), vale que \\(h(0) = 3\\).\n\n( ) Doenças emergentes, como a COVID-19, surgem por diferentes processos, sendo um deles a própria mutação dos vírus.\n\n( ) Em todo instante de tempo \\(t \\geq 0\\), vale que \\(h(t) < K\\).\n\n( ) O novo coronavírus é causador da síndrome respiratória aguda severa em humanos, devido ao fato de ser constituído de dupla fita de DNA.\n\n( ) A função \\(y\\) é constante nos dias iniciais da pandemia.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 6); fórmula de y(t) em KaTeX; o gabarito oficial é C (o extrator não leu a letra; conferir na montagem do gabarito); imagens da capa removidas",
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "V, F, F, V, F.",
+   "B": "V, F, V, F, V.",
+   "C": "F, V, V, F, F.",
+   "D": "F, V, F, F, V.",
+   "E": "F, F, V, V, V."
+  }
+ },
+ "P8180-Q007": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto e analise o gráfico a seguir.\n\nFoi realizado um estudo para compreender as características de pacientes que morreram de COVID-19. Os dados foram coletados a partir de 150 óbitos ocorridos dentro das fronteiras de Wuhan na China entre os dias 21 e 30 de janeiro de 2020 decorrentes do Novo Coronavírus. A partir destes registros foi elaborado o gráfico a seguir que exibe o percentual destes óbitos cujos pacientes sofriam de determinada comorbidade.\n\n{{imgx:1}}\n\nAdaptado de: //jamanetwork.com\n\nCom base no texto e no gráfico, assinale a alternativa que apresenta, corretamente, a probabilidade de se tomar, ao acaso, dentre os pacientes hipertensos deste estudo, um paciente diabético."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 7); gráfico extraído do PDF",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_Q007_graf.png"
+  ],
+  "alternativas": {
+   "A": "10%",
+   "B": "20%",
+   "C": "25%",
+   "D": "30%",
+   "E": "50%"
+  }
+ },
+ "P8180-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante a pandemia da Covid-19, cientistas têm apresentado estudos confiáveis sobre as condutas seguras que podem evitar a transmissão do novo coronavírus. O uso obrigatório de máscaras em áreas de convivência pública é uma das medidas eficazes e validadas pela ciência. Porém, o espaçamento entre os indivíduos é a fronteira mais segura para evitar o possível contágio. Tais recomendações são baseadas em resultados experimentais do alcance de fluidos corporais na forma de gotículas expelidas pela boca e pelo nariz de uma pessoa, conforme a figura a seguir.\n\n{{imgx:1}}\n\nAdaptado: Alcance das gotículas de água de uma pessoa. //diariodonordeste.verdesmares.com.br\n\nCom base nos conhecimentos sobre mecânica e conservação de energia e considerando que, na figura, as gotículas saem pela boca e pelo nariz (despreze a diferença de altura entre a boca e nariz) com velocidade constante, a aceleração da gravidade no local é \\(g = 9{,}8\\ \\mathrm{m/s^2}\\) e a resistência do ar é desprezada, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 8); figura extraída do PDF; o gabarito oficial é A (o extrator não leu a letra; conferir na montagem do gabarito)",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_Q008_dist.png"
+  ],
+  "alternativas": {
+   "A": "Uma gotícula lançada durante a tosse e outra durante o espirro, simultaneamente, atingem o chão ao mesmo tempo.",
+   "B": "A energia potencial gravitacional de uma gotícula expelida durante o espirro é maior que a de uma gotícula expelida durante a tosse.",
+   "C": "A energia potencial gravitacional de uma gotícula expelida durante a exalação é menor que a de uma gotícula expelida durante a tosse.",
+   "D": "Uma gotícula lançada durante a tosse, simultaneamente com uma gotícula da exalação, atinge o chão antes que a gotícula da exalação.",
+   "E": "Uma gotícula lançada durante o espirro, simultaneamente com uma gotícula da tosse, atinge o chão depois da gotícula da tosse."
+  }
+ },
+ "P8180-Q009": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No Período Clássico, a expansão das fronteiras geográficas das cidades gregas foi resultado de um processo histórico envolvendo as condições culturais, sociais, políticas e do conhecimento.\n\n{{imgx:1}}\n\nAdaptado de: //historiaica.files.wordpress.com\n\nCom base na figura e nos conhecimentos sobre o Período Clássico grego, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (ou misturou o texto); questão real transcrita do PDF e conferida (capa/instruções no lugar da questão 9); mapa extraído do PDF",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8180_Q009_mapa.png"
+  ],
+  "alternativas": {
+   "A": "No Período Clássico, a civilização grega teve seu domínio hegemônico da região do Mediterrâneo e Mar Negro, após vencerem o Império Macedônico.",
+   "B": "A inauguração da democracia como regime político espartano, somada à escolha do rei Péricles, fortificou a união dos gregos.",
+   "C": "Os socráticos criaram sua crença de domínio do mundo amparados no pensamento mítico, legitimando a autoridade do narrador e seu poder religioso.",
+   "D": "Os gregos denominavam de bárbaros os habitantes das cidades-estados situadas na Magna Grécia, por estarem distantes da Grécia Continental e Peninsular.",
+   "E": "A criação da pólis ateniense propiciou aos cidadãos um espaço público para defenderem, por meio do argumento oral, seus interesses, reforçando a gestão de seus poderes."
+  }
+ },
+ "P8180-Q025": {
+  "motivo": "alternativas com raízes lidas no recorte e escritas em KaTeX (a E estava vazia); \"AA\" solto removido; figura com os pontos A, B, C, D conferida",
+  "statement_sub": [
+   [
+    "\\AAA\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(30\\)",
+   "B": "\\(3\\sqrt{19}\\)",
+   "C": "\\(\\sqrt{122}+1+\\sqrt{137}\\)",
+   "D": "\\(\\sqrt{82}+\\sqrt{5}+\\sqrt{173}\\)",
+   "E": "\\(\\sqrt{34}+\\sqrt{65}+\\sqrt{73}\\)"
+  }
+ },
+ "P8180-Q031": {
+  "motivo": "fórmula de A(α) lida no recorte e escrita em KaTeX; ângulo MÔN com acento circunflexo recolocado; \"AA\" solto removido; figuras e alternativas conferidas",
+  "statement_sub": [
+   [
+    "\\AAA\\n\\n",
+    ""
+   ],
+   [
+    "(?s)\\(cid:18\\).*?\\+ π(?=\\n)",
+    "\\[A(\\alpha) = \\frac{p^{2}}{(2\\pi-\\alpha)^{2}}\\left(\\frac{\\operatorname{sen}(\\alpha)}{2}-\\frac{\\alpha}{2}+\\pi\\right)\\]"
+   ],
+   [
+    "MONˆ",
+    "\\(M\\hat{O}N\\)"
+   ]
+  ]
+ },
+ "P8180-Q034": {
+  "motivo": "alternativas D e E (segunda coluna do recorte) estavam coladas dentro da A e da B; lista refeita com as cinco; linhas partidas da citação juntadas; fonte conferida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Referindo-se à Declaração Universal dos Direitos Humanos (DUDH), em 2017, a então presidente da Comissão de Direitos Humanos do Senado Federal Brasileiro, disse:\n\nSe todas as nações tivessem seguido esse documento [desde sua promulgação], nós não teríamos as mazelas que a gente tem hoje no mundo e no Brasil, principalmente. A impressão que eu tenho é que nenhum governante lê a Declaração dos Direitos Humanos. Em todo lugar que eu vou, eu leio alguns artigos que são elementares. Tratam da liberdade, do direito à alimentação, à saúde, à moradia. É lamentável que o mundo não tenha dado passos importantes durante [esse tempo].\n\n{{fonte:1}}\n\nCom base nos conhecimentos sobre a DUDH, considere as afirmativas a seguir.\n\nI. Em alguns países desenvolvidos, as ameaças aos direitos humanos vêm, também, na forma da negação de direitos aos imigrantes, em manifestações de ódio racial ou de discriminação sexual ou religiosa.\n\nII. A ideia de “universal” contida na DUDH indica princípios que valem para todas as pessoas, de todos os países, independentemente de etnia, raça, classe social, religião ou qualquer outra condição.\n\nIII. Um dos fundamentos da DUDH é a noção de “dignidade humana”: cada ser humano possui valor intrínseco, isto é, em si mesmo, constituindo-se, portanto, como sujeito de direitos.\n\nIV. As violações de direitos humanos previstas na DUDH excluem aquelas praticadas por agentes e empresas privadas, como, por exemplo, as referentes às relações de trabalho.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Somente as afirmativas I e II são corretas."
+   ],
+   [
+    "B",
+    "Somente as afirmativas I e IV são corretas."
+   ],
+   [
+    "C",
+    "Somente as afirmativas III e IV são corretas."
+   ],
+   [
+    "D",
+    "Somente as afirmativas I, II e III são corretas."
+   ],
+   [
+    "E",
+    "Somente as afirmativas II, III e IV são corretas."
+   ]
+  ]
+ },
+ "P8180-Q035": {
+  "motivo": "alternativas D e E (segunda coluna) estavam coladas dentro da A e da B; lista refeita com as cinco; mapa do MATOPIBA conferido",
+  "alternativas_lista": [
+   [
+    "A",
+    "Somente as afirmativas I e II são corretas."
+   ],
+   [
+    "B",
+    "Somente as afirmativas I e IV são corretas."
+   ],
+   [
+    "C",
+    "Somente as afirmativas III e IV são corretas."
+   ],
+   [
+    "D",
+    "Somente as afirmativas I, II e III são corretas."
+   ],
+   [
+    "E",
+    "Somente as afirmativas II, III e IV são corretas."
+   ]
+  ]
+ },
+ "P8182-Q001": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Marie Curie (1867 - Polônia) foi uma cientista que dedicou a vida aos estudos da radioatividade. Ela descobriu os elementos \\(^{210}\\mathrm{Po}\\) e \\(^{226}\\mathrm{Ra}\\), foi a primeira mulher a ganhar um prêmio Nobel e a primeira pessoa a conquistá-lo duas vezes, além de ser a primeira mulher a atuar como professora na Universidade de Paris.\n\nSuponha uma quantidade de 128 gramas de \\(^{210}\\mathrm{Po}\\), que tem uma meia vida de 138 dias, decaindo em \\(^{206}\\mathrm{Pb}\\) pela emissão de uma partícula alfa.\n\nCom base no enunciado e nos conhecimentos sobre radioatividade, considere as afirmativas a seguir.\n\nI. Para que se tenha 32 gramas de \\(^{210}\\mathrm{Po}\\), são necessários 276 dias.\n\nII. A partícula alfa é composta por dois prótons e dois nêutrons.\n\nIII. Para que se tenha 96 gramas de \\(^{206}\\mathrm{Pb}\\), são necessários 276 dias.\n\nIV. Para que se tenha apenas um grama de \\(^{210}\\mathrm{Po}\\), são necessários 3.328 dias.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 1 no lugar da questão 1); símbolos nucleares em KaTeX",
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  }
+ },
+ "P8182-Q002": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nEm um mundo predominantemente masculino, mulheres foram, sistematicamente, impedidas de fazer parte do universo da pesquisa. Sem jamais ter perdido a esperança, último dos predicados da Caixa de Pandora, a matemática Sophie Germain (1776-1831) lutava e sofria com tais preconceitos, chegando, até mesmo, a apresentar-se com o pseudônimo masculino Monsier Le Blanc.\n\nAdaptado de: FLOOD, Raymond e WILSON, Robin. Os grandes matemáticos. São Paulo: M. Books do Brasil, 2013. p.126\n\nSophie Germain é conhecida por provar, matematicamente, que se \\(x, y, z, n\\) são inteiros positivos e satisfazem às seguintes condições simultaneamente\n\ni) \\(x, y, z\\) são diferentes de 0;\n\nii) \\(\\mathrm{mdc}(x, y) = \\mathrm{mdc}(y, z) = \\mathrm{mdc}(z, x) = 1\\);\n\niii) \\(n\\) é um número primo maior que 2;\n\niv) \\(2n + 1\\) é um número primo;\n\nv) \\(x \\cdot y \\cdot z\\) não é múltiplo de \\(n\\),\n\nentão \\(x^{n} + y^{n} \\neq z^{n}\\). Por outro lado, se \\(x, y, z, n\\) não satisfazem simultaneamente as condições dadas, deve-se checar, por outro método, se \\(x^{n} + y^{n} \\neq z^{n}\\) ou \\(x^{n} + y^{n} = z^{n}\\).\n\nCom base no enunciado e nos conhecimentos matemáticos, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) \\(11^{11} + 23^{11} = 24^{11}\\)\n\n( ) \\(3^{2} + 4^{2} = 5^{2}\\)\n\n( ) \\(67^{5} + 71^{5} \\neq 79^{5}\\)\n\n( ) \\(\\{n \\in \\mathbb{N} \\text{ tal que } n \\text{ é um número primo}\\} \\subset \\{n \\in \\mathbb{N} \\text{ tal que } 2n+1 \\text{ é um número primo}\\}\\)\n\n( ) \\(\\{n \\in \\mathbb{N} \\text{ tal que } n \\text{ é um número primo}\\} \\cap \\{n \\in \\mathbb{N} \\text{ tal que } 2n+1 \\text{ é um número primo}\\} \\neq \\emptyset\\)\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 2 no lugar da questão 2); fórmulas e conjuntos em KaTeX",
+  "alternativas": {
+   "A": "V, V, F, V, F.",
+   "B": "V, F, F, F, V.",
+   "C": "F, V, V, F, V.",
+   "D": "F, V, F, V, V.",
+   "E": "F, F, V, F, V."
+  }
+ },
+ "P8182-Q003": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A pesquisadora Neiva Guedes desenvolve, desde a década de 1980, um projeto que promove ações de conservação para o aumento da população de araras azuis (*Anodorhynchus hyacinthinus*) no Pantanal. Ao longo do estudo, ficou comprovado que um dos desafios é a conservação da espécie arbórea Manduvi (*Sterculia apetala*), importante no processo de sucessão ecológica e onde as araras constroem seus ninhos.\n\n{{imgx:1}}\n\nwww.institutoararaazul.org.br\n\nCom base nos conhecimentos sobre sucessão ecológica, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 3 no lugar da questão 3); foto da arara (que o extrator tinha ligado a outra questão) posta nesta",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uel_img/P8182_Q003_arara.png"
+  ],
+  "alternativas": {
+   "A": "As queimadas descontroladas e o desmatamento desencadeiam o desenvolvimento da sucessão ecológica primária.",
+   "B": "Os estágios sucessionais iniciais são caracterizados pela colonização por espécies que apresentam crescimento lento e reprodução tardia.",
+   "C": "A diminuição progressiva da biomassa e da diversidade de espécies ocorre durante a sucessão ecológica.",
+   "D": "As espécies que colonizam nos estágios sucessionais primários têm como característica a intolerância à luminosidade e ventos intensos.",
+   "E": "As espécies que apresentam crescimento rápido são aquelas aptas à colonização nos estágios iniciais da sucessão ecológica."
+  }
+ },
+ "P8182-Q004": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As araras azuis, assim como outras espécies de aves, formam casais, constroem e defendem os seus ninhos, exigindo grande investimento energético dos pais durante o período de incubação dos ovos e do crescimento dos filhotes. Com base nos conhecimentos sobre as características reprodutivas das aves, considere as afirmativas a seguir.\n\nI. A oviparidade evita o aumento de peso da fêmea, pois a maior parte do desenvolvimento embrionário ocorre fora do corpo materno.\n\nII. O âmnio, o alantoide, o cório e a casca calcária porosa possibilitaram adaptações aos ovos das aves para o desenvolvimento no ambiente terrestre.\n\nIII. O sexo dos filhotes é determinado pela temperatura que os ovos atingem durante o cuidado parental no ninho.\n\nIV. As fêmeas possuem um par de ovários e ovidutos funcionais, os quais alternam a liberação dos gametas durante o ciclo estral.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 4 no lugar da questão 4)",
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  }
+ },
+ "P8182-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nAndrea Araújo, professora doutora da Universidade Federal do Mato Grosso do Sul (UFMS), pesquisou sobre os incêndios no Pantanal em 2020 e afirma que “com a queima descontrolada da vegetação, há redução na quantidade de flores para polinizadores, além de afetar a disponibilidade e a ciclagem de nutrientes”.\n\nAdaptado de: https://www.comciencia.br/\n\nCom base nos conhecimentos sobre o bioma Pantanal, considere as afirmativas a seguir.\n\nI. Além de sua fauna e rica vegetação, destaca-se como uma das áreas contribuintes para a redução do aquecimento global, dada sua capacidade de absorção do gás carbônico.\n\nII. Possui clima tropical continental, com duas estações climáticas bem definidas: verão quente e chuvoso com precipitações concentradas entre outubro e março, e inverno seco e frio, que ocorre entre abril e setembro.\n\nIII. O aumento dos focos de incêndios está fortemente ligado à atividade econômica, que ainda é concentrada na agropecuária extensiva, com a prática da queima de pastagens naturais para possibilitar a rebrota do capim.\n\nIV. As queimadas de grande magnitude possuem efeito positivo para a vegetação, pois esta se renova de forma rápida em função da disponibilidade de matéria orgânica gerada pelo fogo.\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 5 no lugar da questão 5)",
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  }
+ },
+ "P8182-Q006": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na tabela periódica, os elementos Na e K são metais alcalinos que pertencem à família IA, e F e I são halogênios da família VIIA; todos exercem diferentes funções no organismo humano. O consumo de sal (\\(\\mathrm{NaC}\\ell\\)) em excesso pode causar maior incidência de pressão alta em mulheres grávidas. Uma das opções de sais para diminuir a quantidade de sódio ingerida é o sal light (50% de \\(\\mathrm{NaC}\\ell\\) + 50% de \\(\\mathrm{KC}\\ell\\)). Tanto o sal light quanto o sal de cozinha comum possuem o micronutriente iodo (I), importante para prevenir o bócio, uma alteração na glândula tireoide. Estudos também inferem que a presença de flúor (F) na água potável pode levar a casos de tireoide subativa, especialmente nas mulheres, diminuindo a absorção do iodo pelo organismo.\n\nEm relação aos conhecimentos sobre classificação periódica e estrutura atômica dos elementos Na, K, F e I, considere as afirmativas a seguir.\n\nDados: Número atômico de Na = 11, K = 19, F = 9, I = 53\n\nI. \\(\\mathrm{Na}^{+}\\) e \\(\\mathrm{K}^{+}\\) possuem configuração isoeletrônica.\n\nII. Se o número de massa atômica do \\(\\mathrm{K}^{+}\\) é 39, então o número de prótons, nêutrons e elétrons é de 19, 21 e 20, respectivamente.\n\nIII. Ao representar a configuração eletrônica do átomo de I em ordem de preenchimento energético, atinge-se o subnível 5p.\n\nIV. Os 3 números quânticos que caracterizam o elétron mais energético do íon flúor (\\(\\mathrm{F}^{-}\\)) são \\(n = 2\\), \\(\\ell = 1\\) e \\(m_{\\ell} = +1\\).\n\nAssinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 6 no lugar da questão 6); NaCℓ, íons e números quânticos em KaTeX; o gabarito oficial é C (o extrator não leu a letra; conferir na montagem do gabarito); imagem da capa removida",
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Somente as afirmativas I e II são corretas.",
+   "B": "Somente as afirmativas I e IV são corretas.",
+   "C": "Somente as afirmativas III e IV são corretas.",
+   "D": "Somente as afirmativas I, II e III são corretas.",
+   "E": "Somente as afirmativas II, III e IV são corretas."
+  }
+ },
+ "P8182-Q007": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na obra de Moacyr Scliar, “Histórias que os jornais não contam”, aparece, em uma das crônicas, o Rádio Apaixonado. Nela, a ouvinte afirma que o rádio do carro aumentou o volume sozinho até pifar. Em um dos trechos, ele diz que tem sentimentos e emoções e que, em nome destes, vai lhe falar tanto em AM quanto em FM. Em suas últimas palavras, ele suspira e diz para sua dona não brincar com seus sentimentos.\n\nCom base nos conhecimentos sobre ondas e eletromagnetismo, assinale a alternativa correta.\n\nDado: \\(c = 3{,}00 \\times 10^{8}\\) m/s"
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 7 no lugar da questão 7); valores da alternativa A conferidos com o texto do PDF",
+  "alternativas": {
+   "A": "Supondo que a estação de rádio transmita numa frequência de 60MHz, o período associado será de \\(2{,}00\\times10^{-8}\\) s e o comprimento de onda será de 1,6 m.",
+   "B": "As ondas FM e AM são assim denominadas justamente por serem ondas médias, ou seja, são frequências e amplitudes médias.",
+   "C": "Quando uma onda de rádio é produzida, os vetores campo elétrico e campo magnético se comportam como ondas longitudinais.",
+   "D": "A pressão da radiação gerada por uma onda eletromagnética no Sistema Internacional de unidade é o bar.",
+   "E": "As ondas de rádio, assim como as ondas geradas por um aparelho de micro-ondas, são consideradas ondas eletromagnéticas."
+  }
+ },
+ "P8182-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As olimpíadas são um momento especial para a apresentação de grandes feitos esportivos. Os Jogos Olímpicos do Japão, programados para 2020 e realizados em 2021, foram um marco na igualdade entre homens e mulheres. Com aproximadamente 49% de mulheres entre os participantes, este foi um recorde na história desses jogos. A primeira edição foi realizada no ano de 1896, em Atenas, com participação exclusiva de homens. Na edição de 1900, realizada em Paris, houve a primeira participação das mulheres, com 2,2% das vagas. Para a realização dos jogos de 2024, na mesma cidade, a organização estabeleceu a distribuição paritária das vagas, ou seja, 50% para cada sexo.\n\nConsiderando os conhecimentos sociológicos sobre relações entre gênero e esporte, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 8 no lugar da questão 8); o gabarito oficial é E (o extrator não leu a letra; conferir na montagem do gabarito)",
+  "alternativas": {
+   "A": "No padrão cultural hegemônico, meninas e moças são socializadas em brincadeiras que despertam mais a agressividade e a competição, dispondo-as frequentemente para desafios, como a prática esportiva, em busca da reafirmação da vaidade feminina.",
+   "B": "O esporte, quando genderizado ou generificado, promove atividades físicas com participação igualitária de homens e de mulheres, estimulando preferências, condutas e performances isentas dos marcadores sociais de gênero.",
+   "C": "No Brasil, a proporção de mulheres em atividades físicas e esportivas é maior que a dos homens porque elas dispõem de mais tempo livre e estão mais presentes nos contextos de lazer, em virtude da menor participação no mercado de trabalho.",
+   "D": "Para efeitos de classificação dos e das competidoras como homem ou como mulher, a organização dos Jogos Olímpicos adota como critério o desempenho médio dos atletas em uma dada modalidade esportiva.",
+   "E": "No processo de socialização, incentivos e censuras são distribuídos distintamente para homens e mulheres, afetando os usos dos corpos, como adesão a esportes, bem como as oportunidades e as recompensas pelas conquistas esportivas."
+  }
+ },
+ "P8182-Q009": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A brasileira Bia Figueiredo, piloto de automobilismo, disputou a Fórmula Indy por seis anos, tornando-se a primeira mulher a vencer uma prova da categoria Indy Lights e, em 2014, também foi a primeira a participar de uma temporada da Stock Car Brasil.\n\nNa Stock Car, a massa mínima do conjunto é de 1.320 kg. Considera-se o conjunto: carro, piloto a bordo vestindo macacão, luvas, sapatilhas, capacete e fluidos, tais como óleo, água, combustível.\n\nCom base nos conhecimentos sobre cinemática e dinâmica, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir. Dado: \\(g = 10\\ \\mathrm{m/s^2}\\).\n\n( ) Se o conjunto está com a massa mínima e velocidade de 216 Km/h em módulo, então o módulo da quantidade de movimento é de 79.200 N.s.\n\n( ) Se o conjunto com a massa mínima realiza uma curva semicircular de diâmetro de 400 metros onde o coeficiente de atrito entre as rodas e a pista é de 0,8, então a velocidade máxima para a realização do movimento, sem derrapar, deve ser 180 Km/h.\n\n( ) Se dois conjuntos de mesma massa e respectivas velocidades de 200 Km/h e 250 km/h (mesma direção e sentido) sofrem uma colisão inelástica, então, após a colisão, as suas velocidades serão de 62,5 m/s.\n\n( ) Se o conjunto com massa de 1.400 Kg varia sua velocidade de 0 Km/h a 180 km/h em uma determinada distância, então o impulso para esse conjunto ter essa variação de velocidade é de 70.000 N.s.\n\n( ) Se o conjunto com massa de 1.400 Kg varia sua velocidade de 0 Km/h a 180 km/h em 5 segundos, então a força resultante média para esse conjunto ter essa variação de velocidade nesse tempo é de 10.000 N.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 9 no lugar da questão 9)",
+  "alternativas": {
+   "A": "V, F, V, V, F.",
+   "B": "V, F, V, F, V.",
+   "C": "V, V, V, F, F.",
+   "D": "F, F, V, F, F.",
+   "E": "F, V, F, F, V."
+  }
+ },
+ "P8182-Q010": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nDe facto, o homem livre manda no escravo, da mesma forma que o marido na mulher, e o adulto na criança. Nesses casos, as partes da alma estão presentes em todos esses seres, mas dispostas de modo diferente.\n\nO escravo não tem faculdade deliberativa; a mulher tem-na, mas não tem faculdade de decisão; a criança tem capacidade de decisão, mas ainda não desenvolvida. Deveríamos necessariamente admitir, então, que o mesmo se passa com as virtudes morais. Todos devem participar delas, embora não da mesma forma mas na medida em que cada um cumpre a função que lhe é adequada.\n\nARISTÓTELES. Política. Edição bilíngue. Tradução e notas de António C. Amaral e Carlos C. Gomes. Lisboa: Vega, 1998, p. 95.\n\nCom base no texto e no modo como Aristóteles concebia a participação de homens livres, mulheres, crianças e escravos nas deliberações da Pólis ateniense, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "o extrator tomou as instruções da capa por questões (texto da capa no lugar da questão); questão real transcrita do PDF e conferida (instrução 10 + cabeçalho da prova no lugar da questão 10); imagens de capa removidas",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "fontes": [],
+  "alternativas": {
+   "A": "Mulheres e escravos possuem as mesmas partes da alma, sendo seres com virtudes intelectuais idênticas, motivo pelo qual desempenham funções similares no âmbito doméstico.",
+   "B": "Todo ser humano é um ser social, ou animal político, porque cada um cumpre a mesma função de participação na Pólis, cabendo adicionalmente às mulheres a participação nos banquetes.",
+   "C": "As funções dos homens livres, mulheres e escravos são determinadas pela alma, havendo igualdade em suas capacidades para cuidar da casa e da administração pública.",
+   "D": "As mulheres têm função de cuidadoras da casa e, embora tenham capacidade deliberativa, esta é distinta da dos homens, o que impede sua participação política.",
+   "E": "As funções das mulheres são similares às dos homens livres, ainda que suas capacidades deliberativas sejam desiguais, elas possuíam os mesmos deveres e direitos na Pólis."
+  }
+ },
+ "P8182-Q011": {
+  "motivo": "o extrator juntou no enunciado as questões 2 a 10 (e suas fontes/imagens) antes da questão 11; ficou só a questão 11 (participação das mulheres no poder), com as alternativas a–e já corretas (V, V, F, V, F etc.)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre a participação das mulheres na gestão do poder político e econômico do Estado no mundo contemporâneo, atribua V (verdadeiro) ou F (falso) às afirmativas a seguir.\n\n( ) Indira Ghandi realizou um programa de nacionalização dos bancos na Índia e apoiou o movimento que conseguiu a separação da parte leste do país, nomeada de Bangladesh.\n\n( ) Margareth Thatcher implantou o neoliberalismo no Reino Unido, privatizando empresas estatais estratégicas, e derrotou os argentinos em guerra pela posse das Ilhas Falkland/Malvinas.\n\n( ) Golda Meir, eleita Primeira Ministra de Israel pelo partido socialista, conseguiu sucesso nos acordos de paz com países vizinhos Jordânia, Egito e Síria.\n\n( ) Angela Merkel, eleita como Chanceler da Alemanha por partidos de direita, foi reconhecida pela sua política de acolhimento para refugiados diante das sucessivas crises imigratórias.\n\n( ) Dilma Roussef, em sua segunda gestão governamental no Brasil, promoveu uma política de estatização de empresas, como a Petrobrás e a Eletrobrás.\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": []
+ },
+ "P8182-Q021": {
+  "motivo": "alternativas D e E (segunda coluna do recorte) estavam coladas dentro da A e da B; lista refeita com as cinco; frase partida (\"saiu / porém ileso\") juntada",
+  "statement_sub": [
+   [
+    "não saiu\\n\\nporém ileso\\.",
+    "não saiu porém ileso."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Somente as afirmativas I e II são corretas."
+   ],
+   [
+    "B",
+    "Somente as afirmativas I e IV são corretas."
+   ],
+   [
+    "C",
+    "Somente as afirmativas III e IV são corretas."
+   ],
+   [
+    "D",
+    "Somente as afirmativas I, II e III são corretas."
+   ],
+   [
+    "E",
+    "Somente as afirmativas II, III e IV são corretas."
+   ]
+  ]
+ },
+ "P8182-Q025": {
+  "motivo": "alternativas D e E (segunda coluna do recorte) estavam coladas dentro da A e da B; lista refeita com as cinco",
+  "alternativas_lista": [
+   [
+    "A",
+    "Somente as afirmativas I e II são corretas."
+   ],
+   [
+    "B",
+    "Somente as afirmativas I e IV são corretas."
+   ],
+   [
+    "C",
+    "Somente as afirmativas III e IV são corretas."
+   ],
+   [
+    "D",
+    "Somente as afirmativas I, II e III são corretas."
+   ],
+   [
+    "E",
+    "Somente as afirmativas II, III e IV são corretas."
+   ]
+  ]
+ },
+ "P8182-Q022": {
+  "motivo": "o enunciado inteiro estava fora do extraído (só restava \"a figura.\"); transcrito do recorte com os pontos P, M, Q em KaTeX; figura conferida; alternativas já corretas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Lara Croft – a famosa personagem feminina da indústria dos *games* – é uma arqueóloga que explora tumbas, templos e campos. Em uma de suas missões, para abrir a Caixa de Pandora, realiza um salto entre dois rochedos, com desnível \\(d\\), separados por um poço em chamas. Ao chegar do outro lado, observa que a Caixa de Pandora está protegida por um encantamento que somente cessa ao se conhecer o valor de \\(d\\). Para ajudá-la, saiba que o salto coincide com um trecho de parábola, no plano cartesiano, que passa por três pontos: \\(P = (0, d)\\), \\(M = (5, 10)\\) e \\(Q = (13, 0)\\), onde \\(P\\) marca o início do salto, \\(M\\) é o vértice da parábola, e \\(Q\\) delimita o final do trecho, conforme a figura.\n\n{{img:1}}\n\nCom base no texto e na figura, assinale a alternativa que apresenta, corretamente, o valor do desnível \\(d\\)."
+   ]
+  ]
+ },
+ "P8182-Q027": {
+  "motivo": "texto com símbolos matemáticos (volumes V₀, Vₙ, frações, conjuntos) lido no recorte e escrito em KaTeX, linhas partidas juntadas; alternativas D e E (colunas do recorte) estavam coladas e a E faltava: lista refeita com as cinco",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nZeus encarregou Hefesto e Atena de criar Pandora, primeira mulher a viver com os homens na Terra. Pandora recebeu qualidades como graça, beleza e inteligência. Antes de ser enviada à Terra, Zeus entregou-lhe uma caixa com a recomendação de que esta não deveria ser aberta. Nela continham todos os infinitos males do mundo: a guerra, o ódio, a inveja. Além da Esperança – único dom presente na Caixa. Pandora não conseguiu resistir à curiosidade e, abrindo a caixa, libertou todas as mazelas. Arrependida, tornou a fechá-la, mantendo presa somente a esperança.\n\n{{fonte:1}}\n\nConsidere que a Caixa de Pandora tenha volume \\(C > \\dfrac{1}{2}\\). Admita que a Esperança possua volume \\(V_0\\). Além disso, ao abrir a Caixa, Pandora observa que os males saem um por vez, conforme uma sequência infinita, de modo que cada \\(n\\)-ésimo mal possua um volume \\(V_n\\) associado, com \\(n \\in \\{1, 2, 3, \\cdots\\}\\). Admita que \\(V_1 = \\dfrac{1}{4}\\) e que \\(V_{n+1} = \\dfrac{V_n}{2}\\), para todo \\(n \\geq 1\\). Embora mitológica, a Caixa de Pandora obedece a um princípio básico: a soma dos volumes \\(V_0, V_1, V_2, \\cdots, V_n, \\cdots\\) de todos os seus elementos é menor ou igual a \\(C\\). Sobre \\(V_0, V_1, V_2, \\cdots, V_n, \\cdots\\) atribua V (verdadeiro) ou F (falso) para as afirmativas a seguir.\n\n( ) \\(V_0 \\leq C - \\dfrac{1}{2}\\)\n\n( ) \\(V_1, V_2, \\cdots\\) é uma progressão aritmética de razão \\(\\dfrac{1}{4}\\)\n\n( ) \\(V_n = \\dfrac{n}{4}\\) para todo \\(n \\geq 1\\)\n\n( ) Existe uma bijeção entre os conjuntos \\(\\{1, 2, \\cdots, n, \\cdots\\}\\) e \\(\\{V_1, V_2, \\cdots, V_n, \\cdots\\}\\)\n\n( ) \\(V_{n+1} < V_n\\) para todo \\(n \\geq 1\\)\n\nAssinale a alternativa que contém, de cima para baixo, a sequência correta."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V, V, F, F, V."
+   ],
+   [
+    "B",
+    "V, F, V, F, V."
+   ],
+   [
+    "C",
+    "V, F, F, V, V."
+   ],
+   [
+    "D",
+    "F, V, F, V, F."
+   ],
+   [
+    "E",
+    "F, V, V, V, F."
+   ]
+  ]
+ },
+ "_gab_oficial": {
+  "P8149-Q020": "D",
+  "P8186-Q006": "B",
+  "P8213-Q006": "C",
+  "P8213-Q054": "A",
+  "P8128-Q012": "anulada",
+  "P8113-Q006": "A",
+  "P8104-Q006": "C",
+  "P8122-Q009": "anulada",
+  "P8227-Q006": "D",
+  "P8182-Q006": "C",
+  "P8182-Q008": "E",
+  "P8180-Q006": "C",
+  "P8180-Q008": "A"
+ },
+ "P8122-Q009": {
+  "motivo": "texto conferido com o recorte; gabarito oficial definitivo traz \"∗\" (pontos atribuídos a todos os candidatos) = anulada"
+ },
+ "P8128-Q012": {
+  "motivo": "texto conferido com o recorte (número de página \"5 /\" removido); gabarito oficial definitivo traz \"∗\" (pontos atribuídos a todos os candidatos) = anulada",
+  "statement_sub": [
+   [
+    "\\A5 / ",
+    ""
    ]
   ]
  }

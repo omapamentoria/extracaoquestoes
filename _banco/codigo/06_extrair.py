@@ -59,7 +59,7 @@ def rotulo_faixa(t):
     m = RE_PARA_Q.search(t)
     if not m or not (re.search(r"(?i)(para|to)\s+(as\s+|a\s+|the\s+)?(respond|answer|quest)", t) or re.match(r"(?i)^\W*(as|a)\s+quest\w*\s+\d.*\brefer", t)): return None
     return [int(x) for x in m.groups() if x]
-RE_TEXTO_PARA = re.compile(r"(?i)^\W*(textos?|texts?|leia o texto|leia os textos|texto comum|para responder)\b.{0,40}?(quest|cuesti)\w*\W+(?:de\s+|from\s+)?((?:\d{1,3}\W*(?:and|to|e|a|y|-|–|,)?\W*)+)")
+RE_TEXTO_PARA = re.compile((r"(?i)^\W*(textos?|texts?|leia|observe|analise|examine|considere|releia|texto comum|para responder)\b.{0,160}?(quest|cuesti)" if os.environ.get("NUM_SOZINHO") else r"(?i)^\W*(textos?|texts?|leia o texto|leia os textos|texto comum|para responder)\b.{0,40}?(quest|cuesti)")+r"\w*\W+(?:de\s+|from\s+)?((?:\d{1,3}\W*(?:and|to|e|a|y|-|–|,)?\W*)+)")
 
 TMP = os.path.expanduser("~/tmp_banco"); os.makedirs(TMP, exist_ok=True)
 
