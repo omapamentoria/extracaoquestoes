@@ -8,6 +8,7 @@ R="/home/user/extracaoquestoes"; sys.path[:0]=[R+"/ferramentas_nuvem/enem",R+"/f
 from catalogo import CAT
 import gab_uerj
 CF=R+"/ferramentas_nuvem/fabrica/correcoes/uerj.json"; C=json.load(open(CF)); fora=C.setdefault("_fora",{})
+TODAS={"P8599"}
 ORDEM=["espanhol","francês","inglês"]; SUF={"espanhol":"ESP","francês":"FRA","inglês":"ING"}
 for pid in sys.argv[1:]:
     c=CAT[pid]; f=f"{R}/_banco/questoes/{c['vestibular']}/{c['ano']}/{pid}/questoes.json"; qs=json.load(open(f))
@@ -21,7 +22,7 @@ for pid in sys.argv[1:]:
             L=ORDEM[i]; x["idioma"]=L; x["id"]=f"{pid}-Q{x['numero']:03d}-{SUF[L]}"
     for x in qs:
         o=gu.get((x["numero"],x.get("idioma")))
-        if o is not None and x.get("idioma"):
+        if o is not None and (x.get("idioma") or pid in TODAS):   # TODAS: a extração leu o gabarito errado (P8599: o Drive só tinha o do 1º exame)
             x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada"); x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
         if x.get("idioma")=="francês": fora[x["id"]]="francês não é aceito no banco (decisão do Matheus): fica fora"
     json.dump(qs,open(f,"w"),ensure_ascii=False,indent=1)
