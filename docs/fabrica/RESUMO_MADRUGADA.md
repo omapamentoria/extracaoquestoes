@@ -13,3 +13,4 @@
 - 01/12 07h30 UTC: UECE 2023.1 #70 mergeada (#57 fechado, substituído). UFJF #74 (13 provas PISM, 260 q) verificado OK mas a sessão ainda está corrigindo gabaritos P8739–P8780: merge na próxima acordada. Abertas UFRGS (81-82) e UERJ (83-84). Próximas: UFG, UFAM, UFPEL, UFMS.
 - 01/12 07h35 UTC: UFJF #74 mergeada PARCIAL (13 provas PISM, 260 q). Fora: 2023 PISM 1 d1/d2, PISM 2 d1, 2024 PISM 3 d1, 2022 PISM 3 d2, PISM 3 d2 exatas/saúde/humanas 2024.
 - 01/12 07h35 UTC: UFU #76 e UNEMAT #75 conferidos mas NÃO mesclados: corrigem 58 e 16 gabaritos do banco antigo (acima de 10); aguardam aprovação do Matheus.
+- 01/12 08h UTC: UEL #78 conferido (12 provas, 700 q; parcial: 2011, 2013, 2019, 2023-1, 2024, 2025 fora). Pedi à sessão unificar 2026 em uma prova só com idioma; merge depois do ajuste.
