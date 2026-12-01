@@ -83,3 +83,7 @@
 - **Gabaritos:** oficial da própria prova (2022–2024 são preliminares, tratados como oficiais; `final/notas_gabarito_ufgd.json`). **10 gabaritos do banco antigo corrigidos** (comentário apagado; `final/comentarios_a_refazer_2026-12_ufgd.json`): o banco antigo tinha a letra da versão em inglês nas questões em espanhol.
 - **Pergunta:** o Matheus tem outro PDF da UFGD 2021 com a Q34 inteira? A 2024 do Drive é o vestibular da Educação do Campo (LEDUC), aplicado em 22/10/2023, nomeada "UFGD 2024 regular".
 - **Recomendação:** merge do PR #83 (corrige 10 gabaritos: pede aprovação). Sessão: session_01LaGmkTHLi6vR8P6y5rnPiX (fica ociosa para retomada).
+
+## Decisões do Matheus (01/12, manhã)
+- UFU #76 e UNEMAT #75: mesclados (gabaritos corrigidos aprovados).
+- UFRGS 2014, UFRGS 2017–2020 e 2025 (sem gabarito oficial) e UFAM PSI 2022/2023 (dia real desconhecido): deixar de fora, PENDENTES para depois. Atenção: UFAM PSI 2022/2023 já estão no banco com "dia 1"; se o Matheus quiser tirá-las, é mudança grande (pedir aprovação).
