@@ -1,54 +1,52 @@
 {
  "ok": [
-  "P8083-Q027",
-  "P8083-Q028",
-  "P8083-Q029",
-  "P8083-Q030",
-  "P8083-Q031",
-  "P8083-Q032",
-  "P8083-Q033",
-  "P8083-Q034",
-  "P8083-Q035",
-  "P8083-Q036",
-  "P8083-Q037",
-  "P8083-Q039",
-  "P8083-Q040",
-  "P8083-Q041",
-  "P8083-Q042",
-  "P8083-Q044",
-  "P8083-Q045",
-  "P8083-Q046",
-  "P8083-Q047",
-  "P8083-Q048",
-  "P8083-Q049",
-  "P8083-Q050",
-  "P8083-Q051"
+  "P8058-Q033",
+  "P8058-Q034",
+  "P8058-Q035",
+  "P8058-Q036",
+  "P8058-Q037",
+  "P8058-Q039",
+  "P8058-Q040",
+  "P8058-Q041",
+  "P8058-Q042",
+  "P8058-Q043",
+  "P8058-Q044",
+  "P8058-Q045",
+  "P8058-Q047",
+  "P8058-Q048",
+  "P8058-Q049",
+  "P8058-Q050",
+  "P8058-Q051",
+  "P8058-Q052",
+  "P8058-Q053",
+  "P8058-Q054",
+  "P8058-Q055",
+  "P8058-Q056",
+  "P8058-Q057"
  ],
  "corrigir": {
-  "P8083-Q038": {
-   "motivo": "Recorte p9 mostra item III em linha própria; no texto publicado 'III.' está colado ao fim do item II.",
-   "statement_sub": [
-    [
-     "\\(MTST\\)\\. III\\. A luta",
-     "(MTST).\n\nIII. A luta"
-    ]
+  "P8058-Q030": {
+   "motivo": "Recorte (página 7) mostra a questão 30 sem nenhuma figura entre o enunciado e as alternativas; {{img:1}} está sobrando.",
+   "remove_imagens": [
+    1
    ]
   },
-  "P8083-Q043": {
-   "motivo": "Vetor AB no recorte é seta sobre AB; o texto tem símbolos combinantes soltos (A⃗⃗⃗⃗B⃗).",
-   "statement_sub": [
-    [
-     "A⃗+B⃗",
-     "\\(\\overrightarrow{AB}\\)"
-    ]
+  "P8058-Q038": {
+   "motivo": "Recorte (página 9) mostra a questão 38 só com texto e alternativas, sem figura; {{img:1}} está sobrando.",
+   "remove_imagens": [
+    1
    ]
   },
-  "P8083-Q052": {
-   "motivo": "Recorte mostra o item 'Onde se encontram os elétrons...' em um único parágrafo; no texto há quebras de parágrafo no meio da frase.",
+  "P8058-Q031": {
+   "motivo": "Recorte mostra 'Santa Catarina (SC)' e 'Planalto Sul-Brasileiro'; publicado tem 'Catariana' e 'Sul- Brasileiro' (hífen separado).",
    "statement_sub": [
     [
-     "negativa e\\s+com massa muito menor do que a dos prótons e\\s+nêutrons\\.",
-     "negativa e com massa muito menor do que a dos prótons e nêutrons."
+     "Santa Catariana",
+     "Santa Catarina"
+    ],
+    [
+     "Sul- Brasileiro",
+     "Sul-Brasileiro"
     ]
    ]
   }

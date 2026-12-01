@@ -61,7 +61,7 @@ A) cérebro. | B) velocidade. | C) cigarro. | D) descarga.
 
 ---
 P8058-Q004 | sugestão: A045-05
-sciente, então o usuário pode passar  
+onsciente, então o usuário pode passar  
 22 o dia inteiro mimando os neurônios.
 
 (Disponível em: https://super.abril.com.br).
@@ -70,9 +70,7 @@ Acerca das informações do texto 1, avalie as afirmações a
 seguir.
 
 I.  
-Os dados percentuais, presentes no texto, configuram-
-
-se como argumentos para assegurar os malefícios do
+Os dados percentuais, presentes no texto, configuram-se como argumentos para assegurar os malefícios do
 
 cigarro eletrônico.
 
@@ -247,7 +245,7 @@ Uma plantação de alface ocupa uma área de forma
 
 retangular. Essa área é tal que a distância entre seus cantos  
 opostos é 150 m, e a medida do menor ângulo entre suas diagonais é 60 graus. Então, a medida, em m², da área considerada é
-A) 5625\(\overline{√2}\). | B) 5620\(\overline{√3}\). | C) 5615\(\overline{√2}\). | D) 5625\(\overline{√3}\).
+A) 5625\(\sqrt{2}\). | B) 5620\(\sqrt{3}\). | C) 5615\(\sqrt{2}\). | D) 5625\(\sqrt{3}\).
 
 ---
 P8058-Q017 | sugestão: A003-07
@@ -264,7 +262,7 @@ retangular, com base plana horizontal. Se as medidas das linhas
 diagonais das faces laterais e da base interna da piscina são,  
 respectivamente, 5 m, 4√2 m e 5 m, então a capacidade máxima  
 de recebimento de água no interior da piscina, em litros, é de
-A) 25.000. Nota: 1 litro equivale a 1 dm<sup>3</sup>. | B) 64.000. | C) 36.000. | D) 48.000.
+A) 25.000. | B) 64.000. | C) 36.000. | D) 48.000.
 
 ---
 P8058-Q020 | sugestão: A001-01
@@ -342,9 +340,9 @@ A) Em 1947, os Estados Unidos formularam a Doutrina Truman, que previa a ajuda e
 
 ---
 P8058-Q031 | sugestão: A061-04
-iada  
+ciada  
 quando se observa a sua ocorrência em outros biomas, como o Pampa na metade sul e oeste do Rio Grande  
-do Sul, e na vegetação campestre do Planalto Sul- Brasileiro, onde faz parte do bioma Mata Atlântica.
+do Sul, e na vegetação campestre do Planalto Sul-Brasileiro, onde faz parte do bioma Mata Atlântica.
 
 II. O termo “estepe” é utilizado para designar campos  
 sob a ação do clima onde a baixa precipitação durante  

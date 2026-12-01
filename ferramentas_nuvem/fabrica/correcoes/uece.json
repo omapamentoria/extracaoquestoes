@@ -313,13 +313,7 @@
   ]
  },
  "P8058-Q032": {
-  "motivo": "endereço (link) quebrado em dois parágrafos no hífen da quebra de linha: junto; demais hífens conferidos",
-  "statement_sub": [
-   [
-    "anos-\\n\\naponta-mapbiomas",
-    "anos-aponta-mapbiomas"
-   ]
-  ]
+  "motivo": "link quebrado em dois parágrafos no hífen da quebra de linha: juntado (script 04); demais hífens conferidos"
  },
  "P8058-Q063": {
   "motivo": "hífen conferido no texto do PDF (compostos/ênclise mantêm o hífen)"
@@ -384,6 +378,58 @@
     ""
    ]
   ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8058-Q015": {
+  "motivo": "Recorte mostra raiz quadrada normal (5625√2 etc.); texto usa \\overline{√2}, que é codificação errada da raiz.",
+  "alternativas": {
+   "A": "5625\\(\\sqrt{2}\\).",
+   "B": "5620\\(\\sqrt{3}\\).",
+   "C": "5615\\(\\sqrt{2}\\).",
+   "D": "5625\\(\\sqrt{3}\\)."
+  }
+ },
+ "P8058-Q019": {
+  "motivo": "A caixa 'Nota: 1 litro equivale a 1 dm3' no recorte fica ao lado do enunciado e entrou misturada na alternativa A.",
+  "alternativas": {
+   "A": "25.000."
+  }
+ },
+ "P8058-Q030": {
+  "motivo": "Recorte (página 7) mostra a questão 30 sem nenhuma figura entre o enunciado e as alternativas; {{img:1}} está sobrando.",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8058-Q038": {
+  "motivo": "Recorte (página 9) mostra a questão 38 só com texto e alternativas, sem figura; {{img:1}} está sobrando.",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8058-Q031": {
+  "motivo": "Recorte mostra 'Santa Catarina (SC)' e 'Planalto Sul-Brasileiro'; publicado tem 'Catariana' e 'Sul- Brasileiro' (hífen separado).",
+  "statement_sub": [
+   [
+    "Santa Catariana",
+    "Santa Catarina"
+   ],
+   [
+    "Sul- Brasileiro",
+    "Sul-Brasileiro"
+   ]
+  ]
+ },
+ "P8058-Q085-ESP": {
+  "motivo": "{{img:1}} sobrando: o recorte mostra só o enunciado e as alternativas A-D, seguidos do cabeçalho LÍNGUA FRANCESA; nenhuma figura pertence à questão.",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8058-Q085-FRA": {
+  "motivo": "{{img:1}} sobrando: o recorte mostra só enunciado e alternativas A-D, seguidos do cabeçalho LÍNGUA INGLESA e da palavra TEXT; nenhuma figura pertence à questão.",
   "remove_imagens": [
    1
   ]

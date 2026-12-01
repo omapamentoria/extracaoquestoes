@@ -430,20 +430,18 @@ Q U E S T I O N E S
 La palabra mensaje (línea 26) es considerada un
 A) heterotónico. | B) heterogenérico. | C) heterosemántico. | D) sustantivo neutro.
 
-{{img:1}}
+
 
 ---
 P8058-Q078-FRA | sugestão: A102-01
-ns. Personne ne peut éviter de recevoir  
+vons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
 36 proposer, comme but, le développement de l’initiative  
 37 personnelle et la réalisation de la liberté humaine. En  
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -455,7 +453,7 @@ A) un système de connaissance capable de mener les gens au développement intel
 
 ---
 P8058-Q079-FRA | sugestão: A102-01
-effet  
+n effet  
 33 échapper à l’action de la société dans laquelle nous  
 34 naissons et vivons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
@@ -464,9 +462,7 @@ effet
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -475,16 +471,14 @@ A) le Programme international PISA sur des études menées par l'Organisation de
 
 ---
 P8058-Q080-FRA | sugestão: A102-01
-onne ne peut éviter de recevoir  
+rsonne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
 36 proposer, comme but, le développement de l’initiative  
 37 personnelle et la réalisation de la liberté humaine. En  
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -495,7 +489,7 @@ A) défaire ce qui est plié. | B) se caractériser. | C) donner accès à. | D)
 
 ---
 P8058-Q081-FRA | sugestão: A102-01
-en effet  
+s en effet  
 33 échapper à l’action de la société dans laquelle nous  
 34 naissons et vivons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
@@ -504,9 +498,7 @@ en effet
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -515,7 +507,7 @@ A) en menant l’être humain à prendre conscience de lui-même. | B) face à l
 
 ---
 P8058-Q082-FRA | sugestão: A102-01
- l’action de la société dans laquelle nous  
+ à l’action de la société dans laquelle nous  
 34 naissons et vivons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
 36 proposer, comme but, le développement de l’initiative  
@@ -523,9 +515,7 @@ P8058-Q082-FRA | sugestão: A102-01
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -535,7 +525,7 @@ A) “façon” (ligne 04) et “sujets” (ligne 07). | B) “semblables” (li
 
 ---
 P8058-Q083-FRA | sugestão: A102-01
-en effet  
+s en effet  
 33 échapper à l’action de la société dans laquelle nous  
 34 naissons et vivons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
@@ -544,9 +534,7 @@ en effet
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -555,7 +543,7 @@ A) montrer l’appartenance de l’homme et de la femme à l’importance et à 
 
 ---
 P8058-Q084-FRA | sugestão: A102-01
-r à l’action de la société dans laquelle nous  
+per à l’action de la société dans laquelle nous  
 34 naissons et vivons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
 36 proposer, comme but, le développement de l’initiative  
@@ -563,9 +551,7 @@ r à l’action de la société dans laquelle nous
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
@@ -574,23 +560,21 @@ A) conséquence/effet. | B) addition/inclusion. | C) cause/ inclusion. | D) anti
 
 ---
 P8058-Q085-FRA | sugestão: A102-01
-vivons. Personne ne peut éviter de recevoir  
+t vivons. Personne ne peut éviter de recevoir  
 35 une éducation comme droit universel. Elle doit se  
 36 proposer, comme but, le développement de l’initiative  
 37 personnelle et la réalisation de la liberté humaine. En  
 38 éduquant les autres hommes l’homme s’éduque lui-même  
 39 et chemine vers l’excellence, la vertu, la compétence et la  
 40 capacité d’atteindre le bien être social.  
-Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
-
-dans-la-societe/
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-dans-la-societe/
 
 Après la lecture attentive du texte, répondez aux questions suivantes.
 
 L’affirmation qui N’A PAS DE LIEN avec la phrase “Personne ne peut éviter de recevoir une éducation comme droit universel.“ (lignes 34-35), est
 A) “Personne” fait partie de la structure negative. | B) le verbe pouvoir est au présent. | C) le verbe recevoir a le sens d’acquérir. | D) “comme” est synonyme de “de la même façon”.
 
-{{img:1}}
+
 
 ---
 P8058-Q078-ING | sugestão: A100-01
