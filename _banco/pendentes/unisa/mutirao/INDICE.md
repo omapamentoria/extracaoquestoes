@@ -1,9 +1,7 @@
 # Lotes do mutirão — unisa
 
-- `figura_01.md`: figura, 12 questões
-- `figura_02.md`: figura, 12 questões
-- `fórmula_01.md`: fórmula, 12 questões
-- `fórmula_02.md`: fórmula, 6 questões
+- `figura_01.md`: figura, 24 questões
+- `fórmula_01.md`: fórmula, 18 questões
 - `hífen_01.md`: hífen, 12 questões
 - `outro_01.md`: outro, 3 questões
 - `alternativas_01.md`: alternativas, 1 questões

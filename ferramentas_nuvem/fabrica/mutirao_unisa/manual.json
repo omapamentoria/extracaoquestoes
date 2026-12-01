@@ -1,0 +1,48 @@
+{
+ "P7443-Q004": {
+  "motivo": "poema da Marquesa de Alorna: versos relidos do PDF (3 versos, sem estrofes extras); conferido na página 3"
+ },
+ "P7452-Q010": {
+  "motivo": "poema 'Estrada' relido do PDF por linhas (versos e colchete de continuação como no original); conferido na página 5"
+ },
+ "P7467-Q034": {
+  "motivo": "letra de 'Old friends': versos e estrofes conferidos na página 11 do PDF (texto fixado à mão)"
+ },
+ "P7467-Q039": {
+  "motivo": "figuras vetoriais (quadriculado com espelho e as 5 alternativas) recortadas da página 13 e lidas no recorte; enunciado transcrito",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma criança desenha uma figura colorida no chão quadriculado de sua casa, em frente a um espelho plano E que está posicionado em pé, na vertical, fazendo um ângulo de 45º em relação ao quadriculado, como mostra a figura.\n\n{{imgx:1}}\n\nA imagem conjugada pelo espelho E visualizada pela criança corresponde a:"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7467-Q039_fig.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7467-Q039_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7467-Q039_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7467-Q039_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7467-Q039_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7467-Q039_E.png"
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}",
+   "E": "{{imgx:6}}"
+  }
+ },
+ "P7441-Q020": {
+  "motivo": "lacunas (traços em branco) do enunciado tinham sumido: 'é ______ milhões' x2 (conferido no PDF, pág. do Q20)",
+  "statement_sub": [
+   [
+    "PS é\\n\\nmilhões",
+    "PS é ________ milhões"
+   ],
+   [
+    "maior produção é  \\nmilhões",
+    "maior produção é ________ milhões"
+   ]
+  ]
+ }
+}

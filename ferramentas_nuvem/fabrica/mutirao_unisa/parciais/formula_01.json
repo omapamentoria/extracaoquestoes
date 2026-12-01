@@ -1,0 +1,253 @@
+{
+ "P7441-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra um triângulo de vértices A(1, 1), B(7, 3) e C(4, 6); a reta r, que passa pelo ponto P(4, y) e é paralela à reta \\(\\overline{BC}\\); e a reta s, perpendicular à reta r no ponto P.\n\n{{img:1}}\n\nSabendo que o ponto P pertence ao lado \\(\\overline{AB}\\), a equação da reta s pode ser dada por"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = \\dfrac{x}{2}\\)",
+   "B": "\\(y = x - 2\\)",
+   "C": "\\(y = -x + 6\\)",
+   "D": "\\(y = 2x - 6\\)",
+   "E": "\\(y = \\dfrac{-2x + 14}{3}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "enunciado do extrator estava truncado/errado (r e s trocadas, faltava a reta s perpendicular e a pergunta sobre P em AB); refeito do recorte; alternativas A-E transcritas (a E faltava; imagem 5 era D+E juntas); figura mantida (img1 traz recortes de texto das bordas)"
+ },
+ "P7441-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela mostra o consumo médio diário de bebidas com adição de açúcares em alguns países, de acordo com dados fornecidos pela Associação Americana para a Nutrição.\n\n{{img:1}}\n\nSorteando-se aleatoriamente dois desses países, um após o outro, a probabilidade de que em pelo menos um deles o consumo médio diário de bebidas com adição de açúcares esteja abaixo de 300 mililitros é de"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{4}\\)",
+   "B": "\\(\\dfrac{1}{3}\\)",
+   "C": "\\(\\dfrac{4}{5}\\)",
+   "D": "\\(\\dfrac{2}{3}\\)",
+   "E": "\\(\\dfrac{2}{5}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (frações) lidas no recorte e transcritas; tabela mantida como imagem"
+ },
+ "P7441-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra o quadrado ABCD, com 6 cm de lado, e os pontos L, M e N, todos sobre o lado BC, sendo M o ponto médio de \\(\\overline{BC}\\).\n\n{{img:2}}\n\n*fora de escala*\n\nSabendo que BL = LN = NC, e que o ponto P pertence à intersecção dos segmentos AN e DL, a área do triângulo ALP é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(4{,}0\\ \\text{cm}^2\\).",
+   "B": "\\(3{,}5\\ \\text{cm}^2\\).",
+   "C": "\\(3{,}0\\ \\text{cm}^2\\).",
+   "D": "\\(5{,}0\\ \\text{cm}^2\\).",
+   "E": "\\(4{,}5\\ \\text{cm}^2\\)."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "imagem 1 era só o \\(\\overline{BC}\\) do texto, transcrito; figura (img2) mantida; 'fora de escala' é legenda fora da imagem, mantida; alternativas com cm² em KaTeX"
+ },
+ "P7443-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura indica um canteiro, com a forma do paralelogramo UNIS, que será usado para fazer uma horta.\n\n{{img:1}}\n\nA área total desse canteiro é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(3\\sqrt{3}\\ \\text{m}^2\\)",
+   "B": "\\(2\\sqrt{3}\\ \\text{m}^2\\)",
+   "C": "\\(4\\sqrt{3}\\ \\text{m}^2\\)",
+   "D": "\\(\\dfrac{5\\sqrt{3}}{2}\\ \\text{m}^2\\)",
+   "E": "\\(1\\ \\text{m}^2\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas transcritas do recorte; figura mantida"
+ },
+ "P7443-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabendo-se que \\(\\operatorname{sen} x = -\\dfrac{1}{2}\\) e que x é um arco pertencente ao intervalo \\(\\left[\\pi,\\ \\dfrac{3\\pi}{2}\\right]\\), então \\(\\cos x\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{2}}{2}\\)",
+   "B": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+   "C": "\\(-\\dfrac{\\sqrt{2}}{2}\\)",
+   "D": "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+   "E": "\\(-\\dfrac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "enunciado era só uma imagem (texto desenhado); transcrito do recorte, com as alternativas"
+ },
+ "P7449-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere, em um plano cartesiano de origem O, uma circunferência de centro C(5, 5) tangente aos eixos coordenados, e um triângulo retângulo OCB, de hipotenusa \\(\\overline{OB}\\), conforme mostra a figura.\n\n{{img:2}}\n\nSabendo que o prolongamento do lado \\(\\overline{OC}\\) do triângulo intersecta a circunferência no ponto A, a distância entre os pontos O e A é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(10\\sqrt{2}\\)",
+   "B": "\\(5\\sqrt{2} + 5\\)",
+   "C": "\\(10\\)",
+   "D": "\\(5\\sqrt{2}\\)",
+   "E": "\\(10 + \\sqrt{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "motivo": "img1 era só \\(\\overline{OB}\\) do texto; \\(\\overline{OC}\\) que faltava devolvido; alternativas transcritas; figura (img2) mantida (traz uma linha de texto cortada na borda inferior)"
+ },
+ "P7449-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em fevereiro de 2023, a agência espacial americana monitorou a trajetória de um asteroide que, em virtude de sua aproximação com a Terra, chegou a uma distância 12 vezes a distância média da Terra à Lua, conforme a figura.\n\n{{img:1}}\n\nSendo \\(M_L\\) a massa da Lua e \\(M_A\\) a massa desse asteroide, a razão \\(\\dfrac{F_L}{F_A}\\) entre a intensidade da força gravitacional \\(F_L\\), aplicada pela Terra sobre a Lua, e a intensidade da força gravitacional \\(F_A\\), aplicada pela Terra sobre o asteroide, na aproximação descrita no texto, é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{M_L}{36 \\cdot M_A}\\)",
+   "B": "\\(\\dfrac{144 \\cdot M_L}{M_A}\\)",
+   "C": "\\(\\dfrac{M_L}{144 \\cdot M_A}\\)",
+   "D": "\\(\\dfrac{36 \\cdot M_L}{M_A}\\)",
+   "E": "\\(\\dfrac{12 \\cdot M_L}{M_A}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "motivo": "img2 era a fração F_L/F_A do texto; ordem do enunciado refeita (figura depois do 1º parágrafo); hifenização de fim de linha removida; alternativas transcritas; 'fora de escala' já está dentro da figura"
+ },
+ "P7452-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma urna A foram colocadas 4 bolas numeradas com os números ímpares compreendidos entre 20 e 28 e em uma urna B foram colocadas 5 bolas, numeradas com os números pares compreendidos entre 41 e 51. Retirando-se aleatoriamente uma bola da urna A e em seguida uma bola da urna B, a probabilidade de que o número da bola da urna B seja o dobro do número da bola da urna A é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{4}\\)",
+   "B": "\\(\\dfrac{1}{10}\\)",
+   "C": "\\(\\dfrac{3}{20}\\)",
+   "D": "\\(\\dfrac{3}{10}\\)",
+   "E": "\\(\\dfrac{2}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "alternativas A-E transcritas do recorte (D e E faltavam; img4 era recorte de página com D, E e a questão seguinte, descartado)"
+ },
+ "P7452-Q017": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No triângulo retângulo ABC, \\(C\\hat{A}B = \\beta\\), \\(B\\hat{C}M = \\alpha\\), em que M é o ponto médio do lado \\(\\overline{AB}\\), conforme mostra a figura.\n\n{{imgx:1}}\n\n*fora de escala*\n\nSe \\(\\operatorname{tg}\\ \\beta = 1\\), o valor do \\(\\operatorname{sen}\\ \\alpha\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{5}\\)",
+   "B": "\\(2\\sqrt{2}\\)",
+   "C": "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+   "D": "\\(\\dfrac{\\sqrt{2}}{2}\\)",
+   "E": "\\(\\dfrac{\\sqrt{5}}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7452-Q017_fig.png"
+  ],
+  "motivo": "o enunciado e a figura do triângulo estavam faltando (a figura só existia dentro da imagem da questão 16); texto lido no recorte, figura recortada dessa imagem; alternativas transcritas"
+ },
+ "P7459-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O centro acadêmico de determinada faculdade realizou um torneio de xadrez que contou com a participação de calouros e veteranos, em um total de 64 estudantes, de modo que a razão do número de veteranos para o número de calouros foi \\(\\dfrac{5}{3}\\). Sabendo que 10 calouros eram mulheres e que, dentre os veteranos, a cada 2 mulheres havia 3 homens, o número total de mulheres que participaram desse torneio foi"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "img1 era a fração 5/3, posta no lugar; quebra de parágrafo no meio da frase ('dentre / os veteranos') unida"
+ },
+ "P7459-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um plano cartesiano, o ponto de mínimo da função \\(f(x) = x^2 - 4x + 2\\) também pertence à reta de equação \\(y = \\dfrac{3x}{2} + b\\), em que b é um número real. O valor de \\(f(-b)\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "img1 era a equação y = 3x/2 + b, que estava fora de lugar; transcrita no enunciado"
+ },
+ "P7449-Q040": {
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7449-Q040_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7449-Q040_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7449-Q040_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7449-Q040_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/unisa_img/P7449-Q040_E.png"
+  ],
+  "motivo": "alternativas são pares de setas desenhadas (azul e vermelha); só a C tinha imagem extraída; as cinco foram recortadas do recorte da página (A: azul↓ vermelha↓; B: azul↑ vermelha↓; C: azul↑ vermelha←; D: azul↑ vermelha↑; E: azul↓ vermelha↑); enunciado e figura do esquema conferidos"
+ }
+}

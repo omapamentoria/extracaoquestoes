@@ -1,0 +1,72 @@
+{
+ "P7441-Q027": {
+  "motivo": "Conferido no recorte: afresco (img1) na posição certa e inteiro; a linha '(http://enciclopedia.itaucultural.org.br)' é o crédito da figura, fora dela; enunciado e alternativas conferem."
+ },
+ "P7441-Q037": {
+  "motivo": "Conferido no recorte: esquema das quatro forças (34 N, 8 N, 20 N, 25 N) está dentro da imagem, sem texto duplicado; '*fora de escala*' é legenda abaixo da figura; enunciado e alternativas conferem."
+ },
+ "P7441-Q038": {
+  "motivo": "Conferido no recorte: figura da panela (rótulos 1, 2, 3 dentro da imagem) inteira; '(mundoeducacao.bol.uol.com.br)' é crédito da figura; texto e alternativas conferem."
+ },
+ "P7441-Q040": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na eletrização por atrito entre dois corpos, um dos corpos fica carregado com carga elétrica positiva e o outro com carga elétrica negativa. A série triboelétrica apresentada na tabela indica a tendência dos materiais de doar ou receber elétrons.\n\n{{img:1}}\n\nMATERIAL  \nPele humana seca  \nCouro  \nPele de coelho  \nVidro  \nCabelo humano  \nNylon  \nPapel  \nMadeira  \nBorracha  \nPoliéster  \nIsopor  \nPolietileno  \nPVC  \nTeflon\n\n(brasilescola.uol.com.br)\n\nDe acordo com a tabela, na eletrização por atrito"
+   ]
+  ],
+  "motivo": "Lista de materiais da tabela estava partida pela imagem (seta com + e −); reunida na ordem do recorte (Pele humana seca ... Teflon), imagem da seta mantida. O texto de Redação depois das alternativas é outra seção (não é desta questão); a figura descartada na pág. 15 não faz parte da questão."
+ },
+ "P7443-Q021": {
+  "motivo": "Conferido no recorte: charge (img1) inteira e na posição certa; '(www.dionisioarte.com.br)' é crédito da figura; enunciado e alternativas conferem."
+ },
+ "P7443-Q040": {
+  "motivo": "Conferido no recorte: tabela de comprimentos de onda (img1) inteira, valores dentro da imagem, sem duplicar; enunciado (2,4 × 10^8 m/s, 6 × 10^14 Hz) e alternativas conferem. O texto de Redação depois é outra seção, não desta questão."
+ },
+ "P7449-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nSabendo que \\(\\operatorname{sen}\\,\\alpha = 0{,}6\\) e \\(\\operatorname{sen}\\,\\beta = 0{,}8\\), a medida do segmento \\(\\overline{CH}\\) é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "motivo": "A imagem 1 já traz o início do enunciado (triângulo ABC, BH = 3 cm) e a figura; imagem 2 era só o símbolo \\(\\overline{CH}\\), transcrito em KaTeX no texto e removida. sen α = 0,6 e sen β = 0,8 conferidos."
+ },
+ "P7449-Q022": {
+  "motivo": "Conferido no recorte: esquema (Proteção ambiental / Diversidade biológica / Sistemas socioculturais / Potencial econômico) está dentro da imagem, inteiro; '(https://centrodeexcelencia.org.br)' é crédito; enunciado e alternativas conferem."
+ },
+ "P7452-Q028": {
+  "motivo": "Conferido no recorte: tabela de períodos e escravizados desembarcados (img1) inteira, valores dentro da imagem; fonte tratada por {{fonte:1}}; enunciado e alternativas conferem."
+ },
+ "P7452-Q040": {
+  "motivo": "Conferido no recorte: figura do varal de luzes com bateria de 120 V (img1) inteira; enunciado e alternativas (540, 720, 360, 180, 270 Ω) conferem. O texto de Redação depois é outra seção, não desta questão."
+ },
+ "P7459-Q017": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O logotipo de uma empresa é formado por um retângulo ABCD, com AB = 8 cm, e AD = 6 cm, e por dois triângulos, sendo um deles o triângulo retângulo AME, em que M é o\n\n{{img:1}}\n\nSendo os ângulos \\(E\\hat{A}M = \\alpha\\), \\(F\\hat{B}A = \\beta\\) e sabendo que \\(\\operatorname{tg}\\,\\alpha = 2\\), o valor de \\(\\operatorname{tg}\\,\\beta\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{4}{5}\\)",
+   "B": "\\(\\dfrac{5}{4}\\)",
+   "C": "\\(\\dfrac{6}{5}\\)",
+   "D": "\\(\\dfrac{1}{2}\\)",
+   "E": "\\(\\dfrac{5}{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "Alternativas eram frações desenhadas, transcritas do recorte: A 4/5, B 5/4, C 6/5, D 1/2, E 5/6 (D estava vazia). Enunciado completado: a imagem 1 já começa em 'ponto médio do lado AB e o triângulo AFB, em que o ponto F é a intersecção da hipotenusa AE com o lado DC, conforme mostra a figura' (com a figura); frase final 'Sendo os ângulos EÂM = α, FB̂A = β e sabendo que tg α = 2, o valor de tg β é igual a' lida no recorte. Imagens 2-5 (frações) removidas. Conferência: tg α = 2, AM = 4, F = (3, 6), tg β = 6/5, coerente com a alternativa C, sem mexer no gabarito."
+ },
+ "P7459-Q026": {
+  "motivo": "Conferido no recorte: mural (img1) inteiro; '(https://auladehistoria.org)' é crédito da figura; enunciado e alternativas conferem."
+ }
+}

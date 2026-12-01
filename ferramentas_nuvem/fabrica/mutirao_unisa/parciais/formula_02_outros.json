@@ -1,0 +1,133 @@
+{
+ "P7459-Q015": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABC, com AB = 12 cm, no qual M e N são pontos médios dos lados \\(\\overline{AC}\\) e \\(\\overline{BC}\\), respectivamente. Considere também o retângulo MNPQ, de lado \\(\\overline{MQ}\\) sobre o prolongamento do lado \\(\\overline{AC}\\) do triângulo, de modo que AQ = 26 cm e NP = 18 cm, conforme mostra a figura.\n\n{{img:3}}\n\nA área do polígono CNPQ, destacado na figura, é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "imagens 1 e 2 eram só os tracinhos sobre AC, BC, MQ e AC (segmentos), agora em KaTeX na posição lida no recorte; hífen de quebra de 'respecti-vamente' retirado; figura (img 3, que já traz 'fora de escala') mantida"
+ },
+ "P7459-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um plano cartesiano, os pontos A(– 1, 6), B(5, 2) e C(6, – 4) são vértices de um triângulo. A equação da reta que passa pelo ponto médio do lado \\(\\overline{AB}\\) e pelo ponto C pode ser expressa por"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "imagem 1 era só o segmento AB (traço sobre AB), agora em KaTeX; conferido com o recorte"
+ },
+ "P7459-Q020": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma indústria fabrica copos de papel no formato de cones retos com diâmetro e altura internos iguais a 8 cm e 12 cm, respectivamente, conforme mostra a figura.\n\n{{img:1}}\n\nSe esse tipo de copo for utilizado para servir líquidos, o fabricante recomenda que a altura do líquido atinja no máximo 75% da altura interna do copo.\n\nEsses copos foram utilizados em uma reunião, sendo que todos os copos continham suco na altura máxima recomendada pelo fabricante, o que permitiu servir um total de 120 copos.\n\nSabendo que o volume (V) de um cone reto é dado pela expressão \\(V = \\dfrac{\\pi \\cdot R^{2} \\cdot H}{3}\\), em que R é o raio da base, H é a altura do cone, e utilizando a aproximação \\(\\pi = 3\\), a quantidade de suco servida nessa reunião foi"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "motivo": "imagem 2 era só a fórmula do volume V = π·R²·H/3, transcrita em KaTeX no lugar certo; hífen de quebra 'altu-ra' retirado; figura do cone (img 1) mantida"
+ },
+ "P7467-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma urna, foram colocadas 6 bolas azuis e determinado número de bolas amarelas, todas de mesmo tamanho e indistinguíveis ao tato. Ao se retirar aleatoriamente uma bola dessa urna, a probabilidade de ela ser amarela é \\(\\dfrac{3}{5}\\). Se nessa urna tivessem sido colocadas 3 bolas amarelas a mais do que o número de bolas amarelas que realmente foi colocado, a probabilidade de se retirar aleatoriamente uma bola amarela seria"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{4}{5}\\)",
+   "B": "\\(\\dfrac{1}{3}\\)",
+   "C": "\\(\\dfrac{2}{5}\\)",
+   "D": "\\(\\dfrac{2}{3}\\)",
+   "E": "\\(\\dfrac{1}{5}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "fração 3/5 do enunciado e alternativas (4/5, 1/3, 2/5, 2/3, 1/5, desenhadas como imagem) transcritas em KaTeX lendo o recorte; parágrafo reunido"
+ },
+ "P7467-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A soma das idades de Rui (R), Marta (M) e Paula (P) é 75. Sabendo que a razão entre a idades de Marta e de Paula é \\(\\dfrac{M}{P} = \\dfrac{3}{4}\\) e que Rui tem 2 anos a menos do que Paula, a idade de Marta é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "imagem 1 era a fração M/P = 3/4, transcrita em KaTeX; texto do recorte copiado fielmente (inclusive 'a idades'); parágrafo reunido"
+ },
+ "P7467-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABC, reto em B; o retângulo PNBM, com M, N e P sendo os pontos médios dos lados \\(\\overline{AB}\\), \\(\\overline{BC}\\) e \\(\\overline{AC}\\), respectivamente, os ângulos \\(N\\hat{A}B = \\alpha\\), \\(C\\hat{P}N = \\beta\\), PC = x cm e PN = x – 3 cm, conforme mostra a figura.\n\n{{img:3}}\n\n*fora de escala*\n\nSabendo que \\(\\cos \\beta = \\dfrac{4}{5}\\), o valor de \\(\\operatorname{tg} \\alpha\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{5}{6}\\)",
+   "B": "\\(\\dfrac{3}{4}\\)",
+   "C": "\\(\\dfrac{2}{3}\\)",
+   "D": "\\(\\dfrac{1}{2}\\)",
+   "E": "\\(\\dfrac{3}{8}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "motivo": "traços sobre AB, BC, AC, ângulo CPN = β, fração 4/5 e alternativas (5/6, 3/4, 2/3, 1/2, 3/8, desenhadas) lidos no recorte e transcritos em KaTeX; figura (img 3) mantida; legenda 'fora de escala' fica fora da figura (abaixo dela no recorte)"
+ },
+ "P7443-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico retrata o percurso realizado por Mariana partindo de sua casa (ponto A), chegando em seu trabalho (ponto B), onde permaneceu sem se deslocar, até iniciar o retorno (ponto C) até sua casa (ponto D).\n\n{{img:1}}\n\nA velocidade média de Mariana, em km/h, nos três trechos de sua jornada, representados no gráfico por \\(\\overline{AB}\\), \\(\\overline{BC}\\) e \\(\\overline{CD}\\), foi"
+   ]
+  ],
+  "alternativas": {
+   "A": "menor no trecho \\(\\overline{AB}\\) do que em \\(\\overline{BC}\\).",
+   "B": "menor no trecho \\(\\overline{AB}\\) do que na soma dos trechos \\(\\overline{BC}\\) e \\(\\overline{CD}\\).",
+   "C": "menor no trecho \\(\\overline{AB}\\) do que em \\(\\overline{CD}\\).",
+   "D": "maior no trecho \\(\\overline{AB}\\) do que em \\(\\overline{CD}\\).",
+   "E": "maior no trecho \\(\\overline{BC}\\) do que em \\(\\overline{CD}\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "motivo": "alternativas pareciam iguais porque os traços sobre AB, BC e CD eram imagens soltas; transcritos em KaTeX e alternativas conferidas no recorte; gráfico completo é a img 1 (imgs 2-4 eram só pedaços de texto com os segmentos)"
+ },
+ "P7461-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Faltando 10 minutos para o início de um espetáculo, a razão entre o número de adultos e o número de crianças que já estavam acomodados em seus lugares na plateia era igual a \\(\\dfrac{5}{6}\\). Nos 10 minutos seguintes, mais 15 adultos chegaram e se acomodaram em seus lugares, de maneira que a razão indicada passou a ser igual a \\(\\dfrac{6}{7}\\).\n\nNo início do espetáculo, o total de pessoas acomodadas em seus lugares era"
+   ]
+  ],
+  "motivo": "frações 5/6 e 6/7 (desenhadas, sem texto no PDF) lidas no recorte e transcritas em KaTeX; parágrafo reunido"
+ },
+ "_fora": {
+  "P7467-Q039": "enunciado e as 5 alternativas são figuras vetoriais (quadriculado com figura colorida e espelho; alternativas A-E = retângulos com bordas coloridas) que o extrator não recortou (sem imagens, tabela vazia falsa e alternativas vazias); não dá para transcrever em texto e não há imagem extraída para usar"
+ }
+}
