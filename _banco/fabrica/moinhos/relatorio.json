@@ -1,0 +1,780 @@
+{
+ "lote": "moinhos",
+ "provas": {
+  "P6373": {
+   "estado": "verde",
+   "motivo": "",
+   "extracao": "já extraída (cache)",
+   "gabarito": {
+    "leitor": "gab_generico",
+    "chaves": 40,
+    "conferidas": 40,
+    "divergencias": []
+   },
+   "nao_extraidas": [],
+   "sem_letra": [],
+   "sem_letra_oficial": {},
+   "prontas": [
+    "P6373-Q001",
+    "P6373-Q002",
+    "P6373-Q003",
+    "P6373-Q004",
+    "P6373-Q005",
+    "P6373-Q006",
+    "P6373-Q007",
+    "P6373-Q008",
+    "P6373-Q009",
+    "P6373-Q010",
+    "P6373-Q011",
+    "P6373-Q012",
+    "P6373-Q013",
+    "P6373-Q014",
+    "P6373-Q015",
+    "P6373-Q016",
+    "P6373-Q017",
+    "P6373-Q018",
+    "P6373-Q019",
+    "P6373-Q020",
+    "P6373-Q021",
+    "P6373-Q022",
+    "P6373-Q023",
+    "P6373-Q024",
+    "P6373-Q025",
+    "P6373-Q026",
+    "P6373-Q027",
+    "P6373-Q028",
+    "P6373-Q029",
+    "P6373-Q030",
+    "P6373-Q031",
+    "P6373-Q032",
+    "P6373-Q033",
+    "P6373-Q034",
+    "P6373-Q035",
+    "P6373-Q036",
+    "P6373-Q037",
+    "P6373-Q038",
+    "P6373-Q039",
+    "P6373-Q040"
+   ],
+   "novas": 40,
+   "casadas": 0,
+   "do_banco_antigo": 0,
+   "gab_corrigido": [],
+   "pendentes": {}
+  },
+  "P6377": {
+   "estado": "verde",
+   "motivo": "",
+   "extracao": "já extraída (cache)",
+   "gabarito": {
+    "leitor": "gab_generico",
+    "chaves": 40,
+    "conferidas": 40,
+    "divergencias": []
+   },
+   "nao_extraidas": [],
+   "sem_letra": [],
+   "sem_letra_oficial": {},
+   "prontas": [
+    "P6377-Q001",
+    "P6377-Q002",
+    "P6377-Q003",
+    "P6377-Q004",
+    "P6377-Q005",
+    "P6377-Q006",
+    "P6377-Q007",
+    "P6377-Q008",
+    "P6377-Q009",
+    "P6377-Q010",
+    "P6377-Q011",
+    "P6377-Q012",
+    "P6377-Q013",
+    "P6377-Q014",
+    "P6377-Q015",
+    "P6377-Q016",
+    "P6377-Q017",
+    "P6377-Q018",
+    "P6377-Q019",
+    "P6377-Q020",
+    "P6377-Q021",
+    "P6377-Q022",
+    "P6377-Q023",
+    "P6377-Q024",
+    "P6377-Q025",
+    "P6377-Q026",
+    "P6377-Q027",
+    "P6377-Q028",
+    "P6377-Q029",
+    "P6377-Q030",
+    "P6377-Q031",
+    "P6377-Q032",
+    "P6377-Q033",
+    "P6377-Q034",
+    "P6377-Q035",
+    "P6377-Q036",
+    "P6377-Q037",
+    "P6377-Q038",
+    "P6377-Q039",
+    "P6377-Q040"
+   ],
+   "novas": 40,
+   "casadas": 0,
+   "do_banco_antigo": 0,
+   "gab_corrigido": [],
+   "pendentes": {}
+  }
+ },
+ "classificacao": {
+  "P6373-Q001": {
+   "subassunto": "A085-01",
+   "confianca": 0.33,
+   "sim1": 0.25,
+   "vizinho": 230696,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q002": {
+   "subassunto": "A087-03",
+   "confianca": 0.92,
+   "sim1": 0.1,
+   "vizinho": 350421,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q003": {
+   "subassunto": "A093-01",
+   "confianca": 0.3,
+   "sim1": 0.07,
+   "vizinho": 310471,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q004": {
+   "subassunto": "A088-02",
+   "confianca": 0.22,
+   "sim1": 0.07,
+   "vizinho": 350453,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q005": {
+   "subassunto": "A090-01",
+   "confianca": 0.11,
+   "sim1": 0.07,
+   "vizinho": 102938,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q006": {
+   "subassunto": "A088-01",
+   "confianca": 0.87,
+   "sim1": 0.69,
+   "vizinho": 230287,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q007": {
+   "subassunto": "A085-01",
+   "confianca": 0.29,
+   "sim1": 0.2,
+   "vizinho": 470491,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q008": {
+   "subassunto": "A085-01",
+   "confianca": 0.28,
+   "sim1": 0.25,
+   "vizinho": 470491,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q009": {
+   "subassunto": "A097-02",
+   "confianca": 0.36,
+   "sim1": 0.23,
+   "vizinho": 470490,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q010": {
+   "subassunto": "A089-02",
+   "confianca": 0.22,
+   "sim1": 0.2,
+   "vizinho": 470491,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q011": {
+   "subassunto": "A002-01",
+   "confianca": 0.38,
+   "sim1": 0.15,
+   "vizinho": 330494,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q012": {
+   "subassunto": "A002-03",
+   "confianca": 0.47,
+   "sim1": 0.23,
+   "vizinho": 103011,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q013": {
+   "subassunto": "A011-01",
+   "confianca": 0.3,
+   "sim1": 0.22,
+   "vizinho": 116886,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q014": {
+   "subassunto": "A003-05",
+   "confianca": 0.29,
+   "sim1": 0.29,
+   "vizinho": 116022,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q015": {
+   "subassunto": "A004-03",
+   "confianca": 0.43,
+   "sim1": 0.35,
+   "vizinho": 117211,
+   "baixa": false
+  },
+  "P6373-Q016": {
+   "subassunto": "A009-01",
+   "confianca": 0.89,
+   "sim1": 0.29,
+   "vizinho": 210326,
+   "baixa": false
+  },
+  "P6373-Q017": {
+   "subassunto": "A008-01",
+   "confianca": 0.43,
+   "sim1": 0.28,
+   "vizinho": 290379,
+   "baixa": false
+  },
+  "P6373-Q018": {
+   "subassunto": "A006-05",
+   "confianca": 0.39,
+   "sim1": 0.51,
+   "vizinho": 310532,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q019": {
+   "subassunto": "A007-04",
+   "confianca": 0.36,
+   "sim1": 0.21,
+   "vizinho": 200082,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q020": {
+   "subassunto": "A012-01",
+   "confianca": 0.24,
+   "sim1": 0.21,
+   "vizinho": 331152,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q021": {
+   "subassunto": "A067-04",
+   "confianca": 0.26,
+   "sim1": 0.16,
+   "vizinho": 6826,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q022": {
+   "subassunto": "A062-02",
+   "confianca": 0.61,
+   "sim1": 0.18,
+   "vizinho": 6366,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q023": {
+   "subassunto": "A063-01",
+   "confianca": 0.49,
+   "sim1": 0.13,
+   "vizinho": 350429,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q024": {
+   "subassunto": "A061-02",
+   "confianca": 0.5,
+   "sim1": 0.32,
+   "vizinho": 350098,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q025": {
+   "subassunto": "A064-02",
+   "confianca": 0.71,
+   "sim1": 0.13,
+   "vizinho": 210210,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q026": {
+   "subassunto": "A050-01",
+   "confianca": 0.55,
+   "sim1": 0.12,
+   "vizinho": 104082,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q027": {
+   "subassunto": "A055-02",
+   "confianca": 0.31,
+   "sim1": 0.1,
+   "vizinho": 120121,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q028": {
+   "subassunto": "A057-01",
+   "confianca": 0.54,
+   "sim1": 0.14,
+   "vizinho": 200403,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q029": {
+   "subassunto": "A058-02",
+   "confianca": 0.59,
+   "sim1": 0.14,
+   "vizinho": 101093,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q030": {
+   "subassunto": "A054-01",
+   "confianca": 0.19,
+   "sim1": 0.09,
+   "vizinho": 2395,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q031": {
+   "subassunto": "A100-01",
+   "confianca": 0.69,
+   "sim1": 0.27,
+   "vizinho": 250158,
+   "baixa": false
+  },
+  "P6373-Q032": {
+   "subassunto": "A101-05",
+   "confianca": 0.51,
+   "sim1": 0.25,
+   "vizinho": 250158,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q033": {
+   "subassunto": "A100-01",
+   "confianca": 0.61,
+   "sim1": 0.25,
+   "vizinho": 250160,
+   "baixa": false
+  },
+  "P6373-Q034": {
+   "subassunto": "A101-03",
+   "confianca": 0.69,
+   "sim1": 0.26,
+   "vizinho": 250158,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q035": {
+   "subassunto": "A088-01",
+   "confianca": 0.49,
+   "sim1": 0.14,
+   "vizinho": 430693,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q036": {
+   "subassunto": "A014-01",
+   "confianca": 0.3,
+   "sim1": 0.27,
+   "vizinho": 114398,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q037": {
+   "subassunto": "A015-04",
+   "confianca": 0.92,
+   "sim1": 0.17,
+   "vizinho": 410790,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6373-Q038": {
+   "subassunto": "A018-03",
+   "confianca": 1.0,
+   "sim1": 0.26,
+   "vizinho": 431067,
+   "baixa": false
+  },
+  "P6373-Q039": {
+   "subassunto": "A020-02",
+   "confianca": 1.0,
+   "sim1": 0.4,
+   "vizinho": 470136,
+   "baixa": false
+  },
+  "P6373-Q040": {
+   "subassunto": "A021-02",
+   "confianca": 0.48,
+   "sim1": 0.48,
+   "vizinho": 431068,
+   "baixa": false
+  },
+  "P6377-Q001": {
+   "subassunto": "A085-01",
+   "confianca": 0.31,
+   "sim1": 0.09,
+   "vizinho": 350043,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q002": {
+   "subassunto": "A085-01",
+   "confianca": 0.39,
+   "sim1": 0.07,
+   "vizinho": 120877,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q003": {
+   "subassunto": "A087-03",
+   "confianca": 0.3,
+   "sim1": 0.06,
+   "vizinho": 270398,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q004": {
+   "subassunto": "A090-02",
+   "confianca": 0.29,
+   "sim1": 0.07,
+   "vizinho": 120877,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q005": {
+   "subassunto": "A091-02",
+   "confianca": 0.3,
+   "sim1": 0.07,
+   "vizinho": 120877,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q006": {
+   "subassunto": "A085-01",
+   "confianca": 0.46,
+   "sim1": 0.32,
+   "vizinho": 230530,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q007": {
+   "subassunto": "A087-03",
+   "confianca": 0.31,
+   "sim1": 0.12,
+   "vizinho": 200149,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q008": {
+   "subassunto": "A094-03",
+   "confianca": 0.62,
+   "sim1": 0.26,
+   "vizinho": 310467,
+   "baixa": false
+  },
+  "P6377-Q009": {
+   "subassunto": "A088-01",
+   "confianca": 0.26,
+   "sim1": 0.2,
+   "vizinho": 470566,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q010": {
+   "subassunto": "A090-01",
+   "confianca": 0.47,
+   "sim1": 0.22,
+   "vizinho": 310271,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q011": {
+   "subassunto": "A002-02",
+   "confianca": 0.39,
+   "sim1": 0.19,
+   "vizinho": 106996,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q012": {
+   "subassunto": "A002-03",
+   "confianca": 0.39,
+   "sim1": 0.15,
+   "vizinho": 310383,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q013": {
+   "subassunto": "A002-05",
+   "confianca": 0.8,
+   "sim1": 0.25,
+   "vizinho": 102865,
+   "baixa": false
+  },
+  "P6377-Q014": {
+   "subassunto": "A010-03",
+   "confianca": 0.83,
+   "sim1": 0.2,
+   "vizinho": 230424,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q015": {
+   "subassunto": "A011-03",
+   "confianca": 0.47,
+   "sim1": 0.29,
+   "vizinho": 350318,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q016": {
+   "subassunto": "A009-01",
+   "confianca": 1.0,
+   "sim1": 0.45,
+   "vizinho": 450600,
+   "baixa": false
+  },
+  "P6377-Q017": {
+   "subassunto": "A004-04",
+   "confianca": 0.21,
+   "sim1": 0.16,
+   "vizinho": 450347,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q018": {
+   "subassunto": "A006-09",
+   "confianca": 0.82,
+   "sim1": 0.29,
+   "vizinho": 590178,
+   "baixa": false
+  },
+  "P6377-Q019": {
+   "subassunto": "A007-04",
+   "confianca": 0.4,
+   "sim1": 0.33,
+   "vizinho": 270126,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q020": {
+   "subassunto": "A012-01",
+   "confianca": 0.79,
+   "sim1": 0.35,
+   "vizinho": 410275,
+   "baixa": false
+  },
+  "P6377-Q021": {
+   "subassunto": "A060-03",
+   "confianca": 0.8,
+   "sim1": 0.13,
+   "vizinho": 107155,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q022": {
+   "subassunto": "A067-02",
+   "confianca": 0.39,
+   "sim1": 0.13,
+   "vizinho": 115344,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q023": {
+   "subassunto": "A065-02",
+   "confianca": 0.73,
+   "sim1": 0.11,
+   "vizinho": 7189,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q024": {
+   "subassunto": "A061-03",
+   "confianca": 0.33,
+   "sim1": 0.11,
+   "vizinho": 106917,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q025": {
+   "subassunto": "A061-05",
+   "confianca": 0.5,
+   "sim1": 0.09,
+   "vizinho": 330441,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q026": {
+   "subassunto": "A050-03",
+   "confianca": 0.54,
+   "sim1": 0.1,
+   "vizinho": 330570,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q027": {
+   "subassunto": "A051-03",
+   "confianca": 0.51,
+   "sim1": 0.1,
+   "vizinho": 114661,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q028": {
+   "subassunto": "A057-04",
+   "confianca": 0.34,
+   "sim1": 0.16,
+   "vizinho": 230551,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q029": {
+   "subassunto": "A054-04",
+   "confianca": 0.55,
+   "sim1": 0.11,
+   "vizinho": 104800,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q030": {
+   "subassunto": "A058-05",
+   "confianca": 0.37,
+   "sim1": 0.13,
+   "vizinho": 430530,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q031": {
+   "subassunto": "A100-01",
+   "confianca": 0.8,
+   "sim1": 0.16,
+   "vizinho": 114138,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q032": {
+   "subassunto": "A101-05",
+   "confianca": 0.59,
+   "sim1": 0.16,
+   "vizinho": 114139,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q033": {
+   "subassunto": "A101-05",
+   "confianca": 0.79,
+   "sim1": 0.16,
+   "vizinho": 114138,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q034": {
+   "subassunto": "A100-01",
+   "confianca": 0.79,
+   "sim1": 0.15,
+   "vizinho": 114138,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q035": {
+   "subassunto": "A100-01",
+   "confianca": 0.81,
+   "sim1": 0.13,
+   "vizinho": 390018,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q036": {
+   "subassunto": "A014-03",
+   "confianca": 0.31,
+   "sim1": 0.15,
+   "vizinho": 331354,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q037": {
+   "subassunto": "A014-04",
+   "confianca": 0.47,
+   "sim1": 0.16,
+   "vizinho": 109474,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q038": {
+   "subassunto": "A018-05",
+   "confianca": 0.58,
+   "sim1": 0.14,
+   "vizinho": 119074,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q039": {
+   "subassunto": "A020-01",
+   "confianca": 0.46,
+   "sim1": 0.3,
+   "vizinho": 430593,
+   "baixa": false,
+   "conferida": true
+  },
+  "P6377-Q040": {
+   "subassunto": "A021-04",
+   "confianca": 0.8,
+   "sim1": 0.16,
+   "vizinho": 330958,
+   "baixa": false,
+   "conferida": true
+  }
+ },
+ "classif_corrigidas": 29,
+ "publica": "reextraídas: []\nver à mão: []\n{'título de área retirado': 0, 'novas': 80} ids novos [650000] … [650079]\n",
+ "grava_classif": "classificadas 80 de 80 | sem: [] | área diferente da prova: []",
+ "verifica": "OK P6373 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P6377 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
+ "verifica_ok": true,
+ "tempo_s": {
+  "baixa": 0.0,
+  "extrai": 0.0,
+  "gabarito": 0.4,
+  "casa": 1.7,
+  "separa": 0.0,
+  "classifica": 23.7,
+  "publica": 5.2,
+  "verifica": 3.2
+ },
+ "totais": {
+  "prontas": 80,
+  "pendentes": 0,
+  "novas": 80,
+  "casadas": 0,
+  "do_banco_antigo": 0,
+  "gab_corrigido": 0
+ },
+ "pendentes_por_tipo": {}
+}
