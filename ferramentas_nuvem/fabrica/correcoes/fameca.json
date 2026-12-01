@@ -2479,12 +2479,20 @@
   ]
  },
  "P6389-Q004": {
-  "motivo": "Frase '(situação) / no tempo k' cortada: reunida.",
+  "motivo": "Frase '(situação) / no tempo k' cortada: reunida. | 2ª conferência: as matrizes P2015 e A estavam só como imagens soltas no topo; reescritas em KaTeX lendo a página (P2015 = [90%; 10%]; A = [0,90 0,15; 0,10 0,85]); imagens soltas removidas",
   "statement_sub": [
    [
     "\\(situação\\)\\n\\nno tempo",
     "(situação) no tempo"
+   ],
+   [
+    "(?s)\\A.*\\Z",
+    "Na teoria de Processos Estocásticos, a equação matricial P<sub>k+1</sub> = A · P<sub>k</sub> representa a evolução de um estado (situação) no tempo k para o tempo k+1. A matriz \\(P_{2015}=\\begin{bmatrix}90\\%\\\\10\\%\\end{bmatrix}\\) denota a situação de uma comunidade, que, em 2015, possuía 90% de pobres e 10% de ricos. Dado que \\(A=\\begin{bmatrix}0{,}90&0{,}15\\\\0{,}10&0{,}85\\end{bmatrix}\\) é a matriz que transforma a situação dessa comunidade (porcentagem de pobres e ricos) num ano k para a nova situação no ano k+1, é correto afirmar que a porcentagem dos habitantes dessa comunidade que serão considerados pobres no ano 2016 será"
    ]
+  ],
+  "remove_imagens": [
+   1,
+   2
   ]
  },
  "P6389-Q005": {
@@ -2670,7 +2678,7 @@
   ]
  },
  "P6414-Q063": {
-  "motivo": "Parágrafos cortados juntados; seta da reação (⟶) perdida na equação.",
+  "motivo": "Parágrafos cortados juntados; seta da reação (⟶) perdida na equação. | 2ª conferência: a tabela de dados saiu embaralhada; refeita como tabela conforme a página 18 (cabeçalho: experimento, concentrações em mol/L e v inicial em mol/L · min)",
   "statement_sub": [
    [
     "ácido\\n\\n(?=sulfúrico \\(H)",
@@ -2683,6 +2691,10 @@
    [
     "(?<=3H<sub>2</sub>SO<sub>4</sub>)  \\n(?=Aℓ<sub>2</sub>\\(SO<sub>4</sub>\\)<sub>3</sub> \\+ 2SiO)",
     " → "
+   ],
+   [
+    "(?s)\\[Aℓ<sub>2</sub>Si<sub>2</sub>O<sub>7</sub>\\] \\[H<sub>2</sub>SO<sub>4</sub>\\] v inicial Experimento.*?0,0306",
+    "| Experimento | [Aℓ<sub>2</sub>Si<sub>2</sub>O<sub>7</sub>] (mol/L) | [H<sub>2</sub>SO<sub>4</sub>] (mol/L) | v inicial (mol/L ⋅ min) |\n|---|---|---|---|\n| 1 | 0,21 | 1,5 | 0,0102 |\n| 2 | 0,42 | 1,5 | 0,0204 |\n| 3 | 0,21 | 4,5 | 0,0306 |"
    ]
   ]
  },
@@ -2747,11 +2759,15 @@
   ]
  },
  "P6422-Q005": {
-  "motivo": "Pagina: 'x, y, z e w' corrido; paragrafo unido. Alternativa E trazia '**4**' espurio (pagina: '14.').",
+  "motivo": "Pagina: 'x, y, z e w' corrido; paragrafo unido. Alternativa E trazia '**4**' espurio (pagina: '14.'). | 2ª conferência: as matrizes A, B e a matriz do determinante estavam como imagens soltas e o texto perdeu partes; reescrito em KaTeX lendo a página (conferido: C = 2A − 3B tem 14, 5, 4, 2 como maiores elementos; det = 8, igual ao gabarito B)",
   "statement_sub": [
    [
     "z e\\n\\nw são",
     "z e w são"
+   ],
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as matrizes \\(A=\\begin{bmatrix}2&1&5\\\\3&4&4\\end{bmatrix}\\), \\(B=\\begin{bmatrix}8&0&2\\\\7&1&-2\\end{bmatrix}\\), e a matriz C, que é definida por C = 2A – 3B. Sabendo que x, y, z e w são os 4 maiores elementos da matriz C, com x > y > z > w, o determinante da matriz \\(\\begin{bmatrix}x&y\\\\z&w\\end{bmatrix}\\) é igual a"
    ]
   ],
   "alt_sub": {
@@ -2761,7 +2777,11 @@
      "14."
     ]
    ]
-  }
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
  },
  "P6422-Q015": {
   "motivo": "Pagina tem 2 lacunas ('basico as __ e', 'pois __ as relacoes'); repostas.",

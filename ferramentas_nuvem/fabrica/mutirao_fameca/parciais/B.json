@@ -1,0 +1,213 @@
+{
+ "P6399-Q019": {
+  "motivo": "Página: parágrafos cortados na chave dicotômica e hífens do nome peixe-boi-da-amazônia (hífen suave no banco).",
+  "statement_sub": [
+   [
+    "\\*Dendrobates\\*\\n\\n(?=\\*tinctorius)",
+    "*Dendrobates* "
+   ],
+   [
+    "separados –\\n\\n(?=\\*Podocnemis)",
+    "separados – "
+   ],
+   [
+    "\\(siga\\n\\npara 4\\)",
+    "(siga para 4)"
+   ],
+   [
+    "peixe­boi­da­amazônia(?= pode)",
+    "peixe-boi-da-amazônia"
+   ],
+   [
+    "peixe­boi­da­amazônia(?= é)",
+    "peixe-boi-da-amazônia"
+   ]
+  ]
+ },
+ "P6408-Q015": {
+  "motivo": "Página mostra três lacunas na frase; o banco perdeu as linhas.",
+  "statement_sub": [
+   [
+    "(?<=números 1 e 2 são, respectivamente,)\\s+e\\s+, sendo que a organela 2 tem a função de\\s+\\.",
+    " __________ e __________, sendo que a organela 2 tem a função de __________."
+   ]
+  ]
+ },
+ "P6408-Q084": {
+  "motivo": "Página: 'pode ser substituído' (faltava 'pode'); termo sublinhado 'could' estava como fração.",
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{could\\}\\{pode\\}\\\\\\)",
+    "<u>could</u>"
+   ],
+   [
+    "sublinhado\\n\\nser substituído",
+    "sublinhado pode ser substituído"
+   ]
+  ]
+ },
+ "P6414-Q056": {
+  "motivo": "Parágrafo cortado ('combinado com o' / 'oxigênio;').",
+  "statement_sub": [
+   [
+    "combinado com o\\n\\noxigênio",
+    "combinado com o oxigênio"
+   ]
+  ]
+ },
+ "P6414-Q059": {
+  "motivo": "Página mostra três lacunas; o banco perdeu as linhas.",
+  "statement_sub": [
+   [
+    "atua como\\s+\\. O enxofre é\\s+a SO<sub>2</sub>, que pode ser neutralizado pelo\\s+, antes",
+    "atua como __________. O enxofre é __________ a SO<sub>2</sub>, que pode ser neutralizado pelo __________, antes"
+   ]
+  ]
+ },
+ "P6414-Q062": {
+  "motivo": "Parágrafos cortados juntados; asteriscos soltos nos expoentes negativos removidos (página: 10^-4, 10^-1, 10^-2, mol^-1, K^-1).",
+  "statement_sub": [
+   [
+    "recipiente\\n\\nfechado",
+    "recipiente fechado"
+   ],
+   [
+    "equilí-\\n\\nbrio",
+    "equilíbrio"
+   ],
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>4</sup>",
+    "10<sup>–4</sup>"
+   ],
+   [
+    "10 \\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "10<sup>–1</sup>"
+   ],
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>2</sup>",
+    "10<sup>–2</sup>"
+   ],
+   [
+    "mol\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "mol<sup>–1</sup>"
+   ],
+   [
+    "K\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "K<sup>–1</sup>"
+   ]
+  ]
+ },
+ "P6414-Q063": {
+  "motivo": "Parágrafos cortados juntados; seta da reação (⟶) perdida na equação.",
+  "statement_sub": [
+   [
+    "ácido\\n\\n(?=sulfúrico \\(H)",
+    "ácido "
+   ],
+   [
+    "alumí-\\n\\nnio metálico\\. A reação entre o metacaulim e o ácido sulfúrico\\n\\né representada",
+    "alumínio metálico. A reação entre o metacaulim e o ácido sulfúrico é representada"
+   ],
+   [
+    "(?<=3H<sub>2</sub>SO<sub>4</sub>)  \\n(?=Aℓ<sub>2</sub>\\(SO<sub>4</sub>\\)<sub>3</sub> \\+ 2SiO)",
+    " → "
+   ]
+  ]
+ },
+ "P6399-Q006": {
+  "motivo": "Parágrafos cortados juntados.",
+  "statement_sub": [
+   [
+    "equação\\n\\n(?=log<sub>2017</sub> \\(3000\\))",
+    "equação "
+   ],
+   [
+    "existente\\n\\nentre y",
+    "existente entre y"
+   ]
+  ]
+ },
+ "P6399-Q037": {
+  "motivo": "Hífen suave + espaço em 'energia' e parágrafo cortado.",
+  "statement_sub": [
+   [
+    "ener­ gia",
+    "energia"
+   ],
+   [
+    "sabendo\\n\\nque a esfera",
+    "sabendo que a esfera"
+   ]
+  ]
+ },
+ "P6404-Q003": {
+  "motivo": "Parágrafo cortado 'pro-/babilidades'.",
+  "statement_sub": [
+   [
+    "pro-\\n\\nbabilidades",
+    "probabilidades"
+   ]
+  ]
+ },
+ "P6404-Q005": {
+  "motivo": "Parágrafo cortado.",
+  "statement_sub": [
+   [
+    "tal que, para\\n\\ntodo i",
+    "tal que, para todo i"
+   ]
+  ]
+ },
+ "P6404-Q009": {
+  "motivo": "Parágrafos cortados juntados.",
+  "statement_sub": [
+   [
+    "cubo e\\n\\n(?=V<sub>ESF)",
+    "cubo e "
+   ],
+   [
+    "dois\\n\\nsólidos",
+    "dois sólidos"
+   ]
+  ]
+ },
+ "P6414-Q004": {
+  "motivo": "Parágrafos cortados juntados (typo 'probalilidade' é da própria prova, mantido).",
+  "statement_sub": [
+   [
+    "também\\n\\n(?=jogam vôlei\\. Nessa)",
+    "também "
+   ],
+   [
+    "acaso,\\n\\n(?=a probalilidade)",
+    "acaso, "
+   ],
+   [
+    "vôlei\\n\\n(?=é de )",
+    "vôlei "
+   ],
+   [
+    "dos\\n\\n(?=que também jogam futebol é)",
+    "dos "
+   ]
+  ]
+ },
+ "P6414-Q083": {
+  "motivo": "Página do texto-base: 'upper-respiratory-tract' tinha hífen de quebra de linha duplicado.",
+  "statement_sub": [
+   [
+    "respiratory- -tract",
+    "respiratory-tract"
+   ]
+  ]
+ },
+ "_ok": {
+  "P6404-Q076": "versos de poema, quebras legítimas",
+  "P6404-Q077": "versos citados, conferem com a página",
+  "P6414-Q051": "poema, versos legítimos; confere com a página",
+  "P6408-Q003": "enunciado confere com a página; alternativas são imagens"
+ },
+ "_duvida": {
+  "P6414-Q063": "tabela de dados (experimentos 1-3) saiu embaralhada no enunciado; não reestruturei, só corrigi o resto"
+ }
+}

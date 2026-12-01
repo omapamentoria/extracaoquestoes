@@ -1,0 +1,205 @@
+{
+ "P6427-Q008": {
+  "motivo": "Pagina: primeira linha 'Sabendo que o perimetro do triangulo ABC e 400/9 cm, o maior' foi perdida; reposta.",
+  "statement_sub": [
+   [
+    "(?m)^lado do triângulo APQ mede",
+    "Sabendo que o perímetro do triângulo ABC é \\(\\frac{400}{9}\\) cm, o maior lado do triângulo APQ mede"
+   ]
+  ]
+ },
+ "P6427-Q031": {
+  "motivo": "Duas lacunas repostas; alternativa A estava truncada (pagina: '...emissoes de gases do efeito estufa').",
+  "statement_sub": [
+   [
+    "ocorre\\n\\n\\. Entretanto",
+    "ocorre __________. Entretanto"
+   ],
+   [
+    "como\\n\\n\\.",
+    "como __________."
+   ]
+  ]
+ },
+ "P6427-Q034": {
+  "motivo": "Alternativa B perdeu o ponto final (pagina: '...comprimento diminuir.').",
+  "statement_sub": []
+ },
+ "P6427-Q036": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "intensidade no\\n\\ne a intensidade",
+    "intensidade no __________ e a intensidade"
+   ],
+   [
+    "é sempre\\n\\nintensidade",
+    "é sempre __________ intensidade"
+   ]
+  ]
+ },
+ "P6427-Q061": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "preponderantemente\\n\\ne, dentre",
+    "preponderantemente __________ e, dentre"
+   ],
+   [
+    "central é\\s+\\.(?=\\n\\nAs lacunas)",
+    "central é __________."
+   ]
+  ]
+ },
+ "P6427-Q064": {
+  "motivo": "Duas lacunas repostas; equacao: seta perdida entre os dois lados (pagina: '(l) -> 5SO4...') e simbolo ℓ.",
+  "statement_sub": [
+   [
+    "o agente oxidante é o\\n\\ne na forma",
+    "o agente oxidante é o __________ e na forma"
+   ],
+   [
+    "são envolvidos\\n\\nmol de elétrons",
+    "são envolvidos __________ mol de elétrons"
+   ],
+   [
+    "O \\(l\\)\\n\\n5SO",
+    "O (ℓ) → 5SO"
+   ]
+  ]
+ },
+ "P6431-Q065": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "conhecido como\\n\\n\\. Sabe-se que temperaturas mais\\n\\ndiminuem",
+    "conhecido como __________. Sabe-se que temperaturas mais __________ diminuem"
+   ]
+  ]
+ },
+ "P6435-Q015": {
+  "motivo": "Duas lacunas repostas.",
+  "statement_sub": [
+   [
+    "germinam\\n\\ne cada um",
+    "germinam __________ e cada um"
+   ],
+   [
+    "formada por\\s+\\.(?=\\n\\nAs lacunas)",
+    "formada por __________."
+   ]
+  ]
+ },
+ "P6427-Q001": {
+  "motivo": "Paragrafos cortados no meio das frases; unidos.",
+  "statement_sub": [
+   [
+    "(?<=futebol)\\n\\n(?=ou basquetebol)",
+    " "
+   ],
+   [
+    "(?<=uma das)\\n\\n(?=modalidades)",
+    " "
+   ],
+   [
+    "(?<=do futebol)\\n\\n(?=e do basquetebol)",
+    " "
+   ],
+   [
+    "(?<=dos alunos pratica)\\n\\n(?=as duas)",
+    " "
+   ],
+   [
+    "(?<=que pratica apenas)\\n\\n(?=basquetebol é)",
+    " "
+   ]
+  ]
+ },
+ "P6427-Q037": {
+  "motivo": "Paragrafo da primeira frase cortado em varias linhas; unido. Alternativas A, B, C truncadas (faltava 'F_E' e ponto); 'pode-se' com hifen.",
+  "statement_sub": [
+   [
+    "(?<=e com)\\n\\n(?=velocidade)",
+    " "
+   ],
+   [
+    "(?<=e as forças)\\n\\n(?=de sustentação)",
+    " "
+   ],
+   [
+    "(?<=, de)\\n\\n(?=mesma)",
+    " "
+   ],
+   [
+    "(?<=que contém)\\n\\n(?=as asas)",
+    " "
+   ],
+   [
+    "(?<=únicas forças)\\n\\n(?=sobre a aeronave)",
+    " "
+   ],
+   [
+    "(?<=no instante)\\n\\n(?=mostrado)",
+    " "
+   ],
+   [
+    "pode­se$",
+    "pode-se"
+   ]
+  ]
+ },
+ "P6431-Q044": {
+  "motivo": "Frase cortada ('contem os fios' / 'e a direita'); unida.",
+  "statement_sub": [
+   [
+    "(?<=contém os fios)\\n\\n(?=e à direita)",
+    " "
+   ]
+  ]
+ },
+ "P6435-Q001": {
+  "motivo": "Paragrafos cortados; unidos.",
+  "statement_sub": [
+   [
+    "(?<=Na terça-feira,)\\n\\n(?=chegaram)",
+    " "
+   ],
+   [
+    "(?<=foi \\\\\\(\\\\frac\\{11\\}\\{15\\}\\\\\\)\\. Na)\\n\\n(?=segunda-feira)",
+    " "
+   ]
+  ]
+ },
+ "P6435-Q004": {
+  "motivo": "Paragrafo cortado; unido.",
+  "statement_sub": [
+   [
+    "(?<=ser da)\\n\\n(?=escola B)",
+    " "
+   ]
+  ]
+ },
+ "P6427-Q007": {
+  "motivo": "Primeira linha 'Sabendo que sen β = ..., a area do retan-' perdida; reposta.",
+  "statement_sub": [
+   [
+    "(?m)^gulo ABCD é",
+    "Sabendo que sen β = \\(\\frac{2\\sqrt{13}}{13}\\) e cos β = \\(\\frac{3\\sqrt{13}}{13}\\), a área do retângulo ABCD é"
+   ]
+  ]
+ },
+ "P6435-Q040": {
+  "motivo": "Imagem traz so cabecalho + linha UHF (100-1000 mm), e as demais linhas ficaram soltas; tabela completa reconstruida conforme a pagina.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}[\\s\\S]*?1 – 10 km(?=\\n\\nConsidere)",
+    "| Tipo de onda | Comprimento de onda |\n|---|---|\n| UHF: frequência ultra-alta | 100 – 1 000 mm |\n| VHF: frequência muito alta | 1 – 10 m |\n| HF: frequência alta | 10 – 100 m |\n| MF: frequência média | 100 – 1 000 m |\n| LF: frequência baixa | 1 – 10 km |"
+   ]
+  ]
+ },
+ "_ok": {
+  "P6427-Q063": "Texto identico a pagina (tabela em imagem, equacao integra).",
+  "P6431-Q022": "Texto identico; 'metionina – lisina...' em minuscula e legitimo."
+ },
+ "_duvida": {}
+}

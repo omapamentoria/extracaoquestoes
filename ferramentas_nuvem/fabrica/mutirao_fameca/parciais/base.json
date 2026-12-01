@@ -1,0 +1,2157 @@
+{
+ "_fora": {},
+ "P6380-Q007": {
+  "motivo": "No recorte, a imagem 1 contém o restante do enunciado (BC = 6 cm, pontos médios E e F, ângulos α) e a frase final 'Nas condições dadas, a medida de EF...'. O texto extraído está truncado e a imagem aparece antes dele; colocar o trecho inicial antes da imagem restaura a ordem de leitura sem inventar texto.",
+  "statement_sub": [
+   [
+    "(?s)^\\{\\{img:1\\}\\}\\s*(Na figura, ABCD é um paralelogramo em que AB = 14 cm e)\\s*$",
+    "Na figura, ABCD é um paralelogramo em que AB = 14 cm e\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6380-Q077": {
+  "motivo": "A alternativa E termina com a frase 'Leia o texto para responder às questões de números 78 a 86', que é o cabeçalho do texto seguinte e não aparece como parte da alternativa no recorte (a alternativa E acaba em 'Ouro encrespado sobre prata fina.')."
+ },
+ "P6380-Q086": {
+  "motivo": "A alternativa E termina com o título solto 'CLASSIFICAÇÃO PERIÓDICA' (tabela periódica do rodapé da página, não faz parte da alternativa; recorte mostra E = 'aos ciclos do sono.').",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*classifica.{1,3}o peri.dica\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6385-Q086": {
+  "motivo": "A alternativa E termina com o título solto 'classificação periódica' (cabeçalho da tabela periódica do rodapé, não faz parte da alternativa; recorte mostra E = 'contraste.').",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*classifica.{1,3}o peri.dica\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6389-Q086": {
+  "motivo": "A alternativa E termina com o título solto 'CLASSIFICAÇÃO PERIÓDICA' (cabeçalho da tabela periódica do rodapé; recorte mostra E = 'conhecidas pela comunidade.').",
+  "alt_sub": {
+   "E": [
+    "(?is)\\s*\\*\\*classifica.{1,3}o peri.dica\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6399-Q063": {
+  "motivo": "A imagem 1 já traz as três equações completas (Aℓ → Aℓ3+ + 3e-; Aℓ3+ + 3H2O → Aℓ(OH)3 + 3H+; 3H2O + 3e- → 3/2 H2 + 3OH-). O 'Aℓ' solto depois da imagem é sobra da primeira equação e deve sair do enunciado.",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\s*Aℓ\\s*",
+    "{{img:1}}\n\n"
+   ]
+  ]
+ },
+ "P6408-Q030": {
+  "motivo": "A imagem 1 contém Imagem 1 (mangue, com crédito mma.gov.br) e Imagem 2 (dunas); a imagem 2 é a Imagem 3 (vegetação de restinga). No texto extraído a ordem estava invertida ({{img:2}} antes de {{img:1}}) e o rótulo 'Imagem 3' ficou solto. Ordem certa no recorte: Imagem 1 e 2 (img 1), crédito www.geografia.seed.pr.gov.br, rótulo Imagem 3, foto (img 2), crédito https://g1.globo.com.",
+  "statement_sub": [
+   [
+    "(?s)^\\{\\{img:2\\}\\}\\s*\\{\\{img:1\\}\\}\\s*\\(www\\.geografia\\.seed\\.pr\\.gov\\.br\\)\\s*Imagem 3\\s*\\(https://g1\\.globo\\.com\\)",
+    "{{img:1}}\n\n(www.geografia.seed.pr.gov.br)\n\nImagem 3\n\n{{img:2}}\n\n(https://g1.globo.com)"
+   ]
+  ]
+ },
+ "P6414-Q083": {
+  "motivo": "A alternativa E termina com 'Leia a tirinha Calvin e Haroldo, de Bill Watterson, para responder às questões de 84 a 86', que é o cabeçalho do bloco seguinte e não faz parte da alternativa (recorte: E = '...por combater algumas bactérias benéficas.')."
+ },
+ "P6418-Q011": {
+  "motivo": "O '7' solto antes da imagem é o último valor do eixo vertical do gráfico, que o extrator cortou da imagem; a figura foi recortada de novo, inteira, da página 5 do PDF (com o 7) e o '7' solto saiu do texto.",
+  "statement_sub": [
+   [
+    "(?s)\\s*\\n7\\n\\s*(?=\\{\\{img:1\\}\\})",
+    "\n\n"
+   ]
+  ]
+ },
+ "P6418-Q036": {
+  "motivo": "O símbolo π foi extraído como '!' nas alternativas. Recorte: A) 2π rad/s, B) π rad/s, C) 4π rad/s, D) π/4 rad/s, E) π/2 rad/s.",
+  "alternativas": {
+   "A": "2π rad/s",
+   "B": "π rad/s",
+   "C": "4π rad/s",
+   "D": "\\(\\frac{\\pi}{4}\\) rad/s",
+   "E": "\\(\\frac{\\pi}{2}\\) rad/s"
+  }
+ },
+ "P6422-Q064": {
+  "motivo": "As duas lacunas (traços) do enunciado se perderam na extração. Recorte: 'classificada como ____________ e o número de átomos de carbono assimétrico que ela apresenta é igual a ____________.'",
+  "statement_sub": [
+   [
+    "(?s)classificada como\\s+e o número de átomos de carbono assimétrico que ela apresenta é igual a\\s*\\.",
+    "classificada como ____________ e o número de átomos de carbono assimétrico que ela apresenta é igual a ____________."
+   ]
+  ]
+ },
+ "P6427-Q063": {
+  "motivo": "A seta da equação 2H2(g) + 2NO(g) → 2H2O(g) + N2(g) se perdeu na extração, deixando a equação quebrada em duas linhas.",
+  "statement_sub": [
+   [
+    "(?s)\\+ 2NO \\(\\*g\\*\\)\\s+2H<sub>2</sub>O",
+    "+ 2NO (*g*) → 2H<sub>2</sub>O"
+   ]
+  ]
+ },
+ "P6431-Q009": {
+  "motivo": "A imagem 1 contém a continuação do enunciado ('AÊB e CD̂E são retos e os ângulos BÂE e CÊD têm medida igual a α, conforme mostra a figura') e a frase final 'Sabendo que tg α = 3/5, a área do triângulo BCE é'. O texto extraído está truncado em 'Os ângulos' e a imagem vem antes dele; basta colocar o trecho inicial antes da imagem.",
+  "statement_sub": [
+   [
+    "(?s)^\\{\\{img:1\\}\\}\\s*(Um ponto E está sobre o lado AD do quadrilátero ABCD de maneira que AE = 2ED\\. Os ângulos)\\s*$",
+    "Um ponto E está sobre o lado AD do quadrilátero ABCD de maneira que AE = 2ED. Os ângulos\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P6431-Q019": {
+  "motivo": "A alternativa E traz o '7' solto (número da página) antes do gráfico; recorte mostra E = apenas o gráfico (imagem 6).",
+  "alternativas": {
+   "E": "{{img:6}}"
+  }
+ },
+ "P6380-Q005": {
+  "motivo": "alternativas A–E eram imagens de fórmulas (números com raízes); lidas no recorte: A 16(3√2−2√3), B 16(2√2−√3), C 8(3√2−2√3), D 6(3√2−√3), E 4(3√2−2√3)",
+  "alternativas": {
+   "A": "\\(16\\,(3\\sqrt{2}-2\\sqrt{3})\\).",
+   "B": "\\(16\\,(2\\sqrt{2}-\\sqrt{3})\\).",
+   "C": "\\(8\\,(3\\sqrt{2}-2\\sqrt{3})\\).",
+   "D": "\\(6\\,(3\\sqrt{2}-\\sqrt{3})\\).",
+   "E": "\\(4\\,(3\\sqrt{2}-2\\sqrt{3})\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6380-Q008": {
+  "motivo": "no recorte a aresta é DE com traço em cima (segmento \\overline{DE}); o texto extraído tinha perdido o símbolo",
+  "statement_sub": [
+   [
+    "contendo a aresta\\s+e perpendicular",
+    "contendo a aresta \\(\\overline{DE}\\) e perpendicular"
+   ]
+  ]
+ },
+ "P6380-Q010": {
+  "motivo": "alternativas são frações lidas no recorte: A 2/31, B 13/20, C 3/62, D 1/8, E 1/24 (B, D e E estavam vazias ou como imagem)",
+  "alternativas": {
+   "A": "\\(\\frac{2}{31}\\)",
+   "B": "\\(\\frac{13}{20}\\)",
+   "C": "\\(\\frac{3}{62}\\)",
+   "D": "\\(\\frac{1}{8}\\)",
+   "E": "\\(\\frac{1}{24}\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6380-Q011": {
+  "motivo": "alternativas lidas no recorte: A −1/4<m≤1/4; B m<1/2; C m>−1/2; D −1/2≤m≤1/2; E m≠0 (E estava vazia)",
+  "alternativas": {
+   "A": "\\(-\\frac{1}{4}<m\\le\\frac{1}{4}\\)",
+   "B": "\\(m<\\frac{1}{2}\\)",
+   "C": "\\(m>-\\frac{1}{2}\\)",
+   "D": "\\(-\\frac{1}{2}\\le m\\le\\frac{1}{2}\\)",
+   "E": "\\(m\\neq 0\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6380-Q012": {
+  "motivo": "na alternativa C a razão é a fração C/G (citosina/guanina), perdida no texto e solta como imagem 1",
+  "alt_sub": {
+   "C": [
+    "razão\\s*,",
+    "razão \\(\\frac{C}{G}\\),"
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6380-Q038": {
+  "motivo": "alternativas lidas no recorte: A 4/3·v, B 6/5·v, C 1/5·v, D 6/8·v; a E está cortada no fim do recorte (aparece só '8/_·v') e foi conferida na página 12 do PDF da prova (P6380): 8/5·v",
+  "alternativas": {
+   "A": "\\(\\frac{4}{3}\\cdot v\\)",
+   "B": "\\(\\frac{6}{5}\\cdot v\\)",
+   "C": "\\(\\frac{1}{5}\\cdot v\\)",
+   "D": "\\(\\frac{6}{8}\\cdot v\\)",
+   "E": "\\(\\frac{8}{5}\\cdot v\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6385-Q036": {
+  "motivo": "alternativas são setas desenhadas (impulsos I_A e I_B), lidas no recorte: A I_A ↙ e I_B ←; B I_A → e I_B →; C I_A ↓ e I_B ←; D I_A ↘ e I_B →; E I_A ← e I_B ←; o 'I_B' solto antes da alternativa A era resto do desenho",
+  "statement_sub": [
+   [
+    "corretamente é\\s+I<sub>B</sub>",
+    "corretamente é"
+   ]
+  ],
+  "alternativas": {
+   "A": "I<sub>A</sub> ↙, I<sub>B</sub> ←",
+   "B": "I<sub>A</sub> →, I<sub>B</sub> →",
+   "C": "I<sub>A</sub> ↓, I<sub>B</sub> ←",
+   "D": "I<sub>A</sub> ↘, I<sub>B</sub> →",
+   "E": "I<sub>A</sub> ←, I<sub>B</sub> ←"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6389-Q002": {
+  "motivo": "a linha 'compreendem ângulos de π/3, π/6, π/2, π/4, π/4 e π/2 radianos, respectivamente' estava toda na imagem 2; alternativas são frações sobre 192: 32, 20, 5, 40, 64",
+  "statement_sub": [
+   [
+    "\\(setor roxo\\)\\s+\\{\\{img:2\\}\\}\\s+pectivamente\\.",
+    "(setor roxo) compreendem ângulos de \\(\\frac{\\pi}{3},\\ \\frac{\\pi}{6},\\ \\frac{\\pi}{2},\\ \\frac{\\pi}{4},\\ \\frac{\\pi}{4}\\) e \\(\\frac{\\pi}{2}\\) radianos, respectivamente."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{32}{192}\\)",
+   "B": "\\(\\frac{20}{192}\\)",
+   "C": "\\(\\frac{5}{192}\\)",
+   "D": "\\(\\frac{40}{192}\\)",
+   "E": "\\(\\frac{64}{192}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6389-Q007": {
+  "motivo": "alternativas lidas no recorte: A 2; B 2√(3/π); C 4√(3/π); D √(3/π); E 1 (A e E estavam vazias)",
+  "alternativas": {
+   "A": "2",
+   "B": "\\(2\\sqrt{\\frac{3}{\\pi}}\\)",
+   "C": "\\(4\\sqrt{\\frac{3}{\\pi}}\\)",
+   "D": "\\(\\sqrt{\\frac{3}{\\pi}}\\)",
+   "E": "1"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6389-Q011": {
+  "motivo": "intervalo [0, π/2] e soma 3/2 estavam em imagens soltas; alternativas lidas: A 7π/6, B 5π/6, C 2π/3, D π/2, E 4π/3",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "pertencem ao intervalo que a = kπ",
+    "pertencem ao intervalo \\([0,\\frac{\\pi}{2}]\\) e que a = kπ"
+   ],
+   [
+    "vale\\s*, é correto",
+    "vale \\(\\frac{3}{2}\\), é correto"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{7\\pi}{6}\\)",
+   "B": "\\(\\frac{5\\pi}{6}\\)",
+   "C": "\\(\\frac{2\\pi}{3}\\)",
+   "D": "\\(\\frac{\\pi}{2}\\)",
+   "E": "\\(\\frac{4\\pi}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6389-Q043": {
+  "motivo": "fórmulas do enunciado (R = ρ·L/D² e lado D/2) estavam em imagens pequenas; lidas no recorte",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:3\\}\\}\\s+",
+    ""
+   ],
+   [
+    "dada por\\s+sendo ρ",
+    "dada por \\(R=\\rho\\,\\frac{L}{D^{2}}\\), sendo ρ"
+   ],
+   [
+    "quadrada de lado e\\s+os quatro",
+    "quadrada de lado \\(\\frac{D}{2}\\) e os quatro"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   3
+  ]
+ },
+ "P6389-Q044": {
+  "motivo": "faltavam os vetores campo magnético terrestre B_T e campo resultante B_R (imagens 1 e 2 pequenas)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "terrestre\\s+é uniforme",
+    "terrestre \\(\\vec{B_T}\\) é uniforme"
+   ],
+   [
+    "resultante\\s+em dado",
+    "resultante \\(\\vec{B_R}\\) em dado"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6394-Q002": {
+  "motivo": "alternativas são intervalos de frações, lidos no recorte: A ]1/2, 2/3[; B ]1/4, 1/3[; C ]1/3, 1/2[; D ]2/3, 3/4[; E ]1/5, 1/4[",
+  "alternativas": {
+   "A": "\\(\\left]\\frac{1}{2},\\frac{2}{3}\\right[\\)",
+   "B": "\\(\\left]\\frac{1}{4},\\frac{1}{3}\\right[\\)",
+   "C": "\\(\\left]\\frac{1}{3},\\frac{1}{2}\\right[\\)",
+   "D": "\\(\\left]\\frac{2}{3},\\frac{3}{4}\\right[\\)",
+   "E": "\\(\\left]\\frac{1}{5},\\frac{1}{4}\\right[\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6394-Q005": {
+  "motivo": "faltavam o símbolo ℝ e a raiz √(x²+y²) (imagens 1 e 2); a frase estava embaralhada no texto extraído; ordem correta lida no recorte",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "x, y ∈ , pode",
+    "x, y ∈ \\(\\mathbb{R}\\), pode"
+   ],
+   [
+    "cartesiano\\.\\s+, é correto afirmar que o conjunto Sabendo que \\|Z\\| = solução",
+    "cartesiano. Sabendo que \\(|Z|=\\sqrt{x^{2}+y^{2}}\\), é correto afirmar que o conjunto solução"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6394-Q007": {
+  "motivo": "faltavam o símbolo ℝ e a fórmula P = (−1)^n·a_0/a_n (imagens 1 e 2)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "a<sub>i</sub> ∈ ,",
+    "a<sub>i</sub> ∈ \\(\\mathbb{R}\\),"
+   ],
+   [
+    "dado por\\s+\\{\\{img:2\\}\\}\\s+\\. Com",
+    "dado por \\(P=\\dfrac{(-1)^{n}\\cdot a_{0}}{a_{n}}\\). Com"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6394-Q041": {
+  "motivo": "alternativas lidas no recorte: A D/4, B D/3, C D/8, D D, E D/2 (D estava vazia)",
+  "alternativas": {
+   "A": "\\(\\frac{D}{4}\\)",
+   "B": "\\(\\frac{D}{3}\\)",
+   "C": "\\(\\frac{D}{8}\\)",
+   "D": "D",
+   "E": "\\(\\frac{D}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6399-Q002": {
+  "motivo": "alternativas são intervalos, lidos no recorte (ampliado): A [2/3, 3/4[; B ]3/4, 4/5[; C ]1/4, 1/3[; D [1/2, 2/3[; E [1/3, 1/2[",
+  "alternativas": {
+   "A": "\\(\\left[\\frac{2}{3},\\frac{3}{4}\\right[\\)",
+   "B": "\\(\\left]\\frac{3}{4},\\frac{4}{5}\\right[\\)",
+   "C": "\\(\\left]\\frac{1}{4},\\frac{1}{3}\\right[\\)",
+   "D": "\\(\\left[\\frac{1}{2},\\frac{2}{3}\\right[\\)",
+   "E": "\\(\\left[\\frac{1}{3},\\frac{1}{2}\\right[\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6399-Q008": {
+  "motivo": "alternativas lidas no recorte (ampliado): A √6π/2π; B √6π/3; C √2π/3; D √2π/6; E √6π/3π (raiz cobre 6π ou 2π)",
+  "alternativas": {
+   "A": "\\(\\frac{\\sqrt{6\\pi}}{2\\pi}\\)",
+   "B": "\\(\\frac{\\sqrt{6\\pi}}{3}\\)",
+   "C": "\\(\\frac{\\sqrt{2\\pi}}{3}\\)",
+   "D": "\\(\\frac{\\sqrt{2\\pi}}{6}\\)",
+   "E": "\\(\\frac{\\sqrt{6\\pi}}{3\\pi}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6399-Q037": {
+  "motivo": "velocidade v/2 no ponto A estava em imagem pequena solta; alternativas lidas: A 5/8·v²/g, B 1/4·v²/g, C 1/2·v²/g, D 3/8·v²/g, E 3/4·v²/g",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "tem velocidade quando passa pelo ponto A",
+    "tem velocidade \\(\\frac{v}{2}\\) quando passa pelo ponto A"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{5}{8}\\cdot\\frac{v^{2}}{g}\\)",
+   "B": "\\(\\frac{1}{4}\\cdot\\frac{v^{2}}{g}\\)",
+   "C": "\\(\\frac{1}{2}\\cdot\\frac{v^{2}}{g}\\)",
+   "D": "\\(\\frac{3}{8}\\cdot\\frac{v^{2}}{g}\\)",
+   "E": "\\(\\frac{3}{4}\\cdot\\frac{v^{2}}{g}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6399-Q038": {
+  "motivo": "razão R_D/R_E estava em imagem; alternativas lidas: A 3/2, B ∛(4/9), C 2/3, D 9/4, E ∛(9/4)",
+  "statement_sub": [
+   [
+    "planetas\\s+\\{\\{img:1\\}\\}\\s+D e E até a estrela, a razão → vale",
+    "planetas D e E até a estrela, a razão \\(\\frac{R_D}{R_E}\\) vale"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3}{2}\\)",
+   "B": "\\(\\sqrt[3]{\\frac{4}{9}}\\)",
+   "C": "\\(\\frac{2}{3}\\)",
+   "D": "\\(\\frac{9}{4}\\)",
+   "E": "\\(\\sqrt[3]{\\frac{9}{4}}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6399-Q044": {
+  "motivo": "razão P_120/P_30 estava na imagem 2 (pequena) e substituída por seta no texto",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "A razão → entre",
+    "A razão \\(\\frac{P_{120}}{P_{30}}\\) entre"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6404-Q003": {
+  "motivo": "faltavam no enunciado as probabilidades 2/3 e 1/3 e a expressão binomial C(n,k)·2^k/3^n; alternativas (intervalos) lidas: A [1/3,1/2[; B [2/3,3/4[; C ]3/4,4/5[; D [1/2,2/3[; E ]1/4,1/3[ (a E está cortada embaixo no recorte, denominadores 4 e 3 parcialmente visíveis)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "preta são\\s+respectivamente\\.",
+    "preta são \\(\\frac{2}{3}\\) e \\(\\frac{1}{3}\\), respectivamente."
+   ],
+   [
+    "P\\(k brancas\\) = vale à",
+    "P(k brancas) = \\(\\binom{n}{k}\\cdot\\frac{2^{k}}{3^{n}}\\) equivale à"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left[\\frac{1}{3},\\frac{1}{2}\\right[\\)",
+   "B": "\\(\\left[\\frac{2}{3},\\frac{3}{4}\\right[\\)",
+   "C": "\\(\\left]\\frac{3}{4},\\frac{4}{5}\\right[\\)",
+   "D": "\\(\\left[\\frac{1}{2},\\frac{2}{3}\\right[\\)",
+   "E": "\\(\\left]\\frac{1}{4},\\frac{1}{3}\\right[\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6404-Q005": {
+  "motivo": "a definição por casos da matriz A (cos²(iπ)+sen²(iπ) se i=j; log10([tg 45°]^(i−j)) se i≠j) estava na imagem 1; alternativas lidas: A 1/2, B 2, C −1, D 0, E 1 (D e E estavam vazias)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "todo i, j ∈ \\{1, 2\\}, que, ∀",
+    "todo i, j ∈ {1, 2}, \\(a_{ij}=\\begin{cases}\\cos^{2}(i\\pi)+\\operatorname{sen}^{2}(i\\pi), & \\text{se } i=j\\\\ \\log_{10}\\left(\\left[\\operatorname{tg}(45^{\\circ})\\right]^{i-j}\\right), & \\text{se } i\\neq j\\end{cases}\\). É dado que, ∀"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "2",
+   "C": "−1",
+   "D": "0",
+   "E": "1"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6404-Q008": {
+  "motivo": "na alternativa B faltava o símbolo ℝ (imagem 1): '∀ a ∈ ℝ'",
+  "alt_sub": {
+   "B": [
+    "∈\\s*\\.(\\s*\\{\\{img:1\\}\\})?",
+    "∈ \\(\\mathbb{R}\\)."
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6404-Q010": {
+  "motivo": "o lado do quadrado é √2 m (faltava no enunciado); alternativas lidas (a raiz cobre só o 2): A 4π, B π, C 2√2π, D √2π, E 2π",
+  "statement_sub": [
+   [
+    "Um quadrado de lado m está",
+    "Um quadrado de lado \\(\\sqrt{2}\\) m está"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(4\\pi\\)",
+   "B": "\\(\\pi\\)",
+   "C": "\\(2\\sqrt{2}\\,\\pi\\)",
+   "D": "\\(\\sqrt{2}\\,\\pi\\)",
+   "E": "\\(2\\pi\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6404-Q041": {
+  "motivo": "alternativas lidas no recorte: L_A/L_B = 3/2, 2, 1/2, 1, 1/4",
+  "alternativas": {
+   "A": "\\(\\frac{L_{A}}{L_{B}}=\\frac{3}{2}\\)",
+   "B": "\\(\\frac{L_{A}}{L_{B}}=2\\)",
+   "C": "\\(\\frac{L_{A}}{L_{B}}=\\frac{1}{2}\\)",
+   "D": "\\(\\frac{L_{A}}{L_{B}}=1\\)",
+   "E": "\\(\\frac{L_{A}}{L_{B}}=\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6404-Q044": {
+  "motivo": "alternativas lidas no recorte: A nula, B F/2, C 2F, D 4F, E F",
+  "alternativas": {
+   "A": "nula",
+   "B": "\\(\\frac{1}{2}F\\)",
+   "C": "\\(2F\\)",
+   "D": "\\(4F\\)",
+   "E": "\\(F\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6404-Q065": {
+  "motivo": "a equação nuclear ⁶⁸₃₀Zn + ¹₁p → ⁶⁷₃₁Ga + 2X e as frações das alternativas eram imagens; alternativas lidas: A alfa 1/32; B nêutron 1/16; C beta 1/32; D beta 1/16; E nêutron 1/32",
+  "statement_sub": [
+   [
+    "\\{\\{img:4\\}\\}\\s+O gálio-67",
+    "O gálio-67"
+   ],
+   [
+    "\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}",
+    "\\({}^{68}_{30}\\mathrm{Zn}+{}^{1}_{1}\\mathrm{p}\\longrightarrow{}^{67}_{31}\\mathrm{Ga}+2\\mathrm{X}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "partícula alfa e \\(\\frac{1}{32}\\)",
+   "B": "nêutron e \\(\\frac{1}{16}\\)",
+   "C": "partícula beta e \\(\\frac{1}{32}\\)",
+   "D": "partícula beta e \\(\\frac{1}{16}\\)",
+   "E": "nêutron e \\(\\frac{1}{32}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6408-Q006": {
+  "motivo": "alternativas lidas no recorte: A R/7, B R/2, C 3R/4, D ∛(R/7), E ∛(R/8)",
+  "alternativas": {
+   "A": "\\(\\frac{R}{7}\\)",
+   "B": "\\(\\frac{R}{2}\\)",
+   "C": "\\(\\frac{3R}{4}\\)",
+   "D": "\\(\\sqrt[3]{\\frac{R}{7}}\\)",
+   "E": "\\(\\sqrt[3]{\\frac{R}{8}}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6408-Q060": {
+  "motivo": "na equação faltavam o coeficiente 9/2 do O2 e a seta; e o CO2 estava escrito 'CO' com o 2 solto depois de 'respectivamente,'",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s+C<sub>3</sub>H<sub>8</sub>O \\(ℓ\\) \\+ O<sub>2</sub> \\(\\*g\\*\\)\\s+3CO<sub>2</sub>",
+    "C<sub>3</sub>H<sub>8</sub>O (ℓ) + \\(\\frac{9}{2}\\) O<sub>2</sub> (*g*) \\(\\longrightarrow\\) 3CO<sub>2</sub>"
+   ],
+   [
+    "formação do CO \\(\\*g\\*\\) e do",
+    "formação do CO<sub>2</sub> (*g*) e do"
+   ],
+   [
+    "respectivamente,<sup>2</sup>\\s+a entalpia",
+    "respectivamente, a entalpia"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6414-Q005": {
+  "motivo": "alternativas lidas no recorte: A 9/4, B 1/2, C 3/4, D 5/2, E 3/2",
+  "alternativas": {
+   "A": "\\(\\frac{9}{4}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{3}{4}\\)",
+   "D": "\\(\\frac{5}{2}\\)",
+   "E": "\\(\\frac{3}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6418-Q066": {
+  "motivo": "faltavam as setas das reações (→) no enunciado; alternativas são estruturas desenhadas e continuam como imagens",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "<sub>2</sub>OH\\s+composto X",
+    "<sub>2</sub>OH \\(\\longrightarrow\\) composto X"
+   ],
+   [
+    "<sub>2</sub>OH\\s+não ocorre reação",
+    "<sub>2</sub>OH \\(\\longrightarrow\\) não ocorre reação"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6422-Q007": {
+  "motivo": "'f: ℝ → ℝ e g: ℝ → ℝ' estava em 4 imagens pequenas (ℝ) e setas soltas",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+\\{\\{img:3\\}\\}\\s+\\{\\{img:4\\}\\}\\s+",
+    ""
+   ],
+   [
+    "Sejam f: → e g: → funções",
+    "Sejam f: \\(\\mathbb{R}\\to\\mathbb{R}\\) e g: \\(\\mathbb{R}\\to\\mathbb{R}\\) funções"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6422-Q040": {
+  "motivo": "alternativas lidas no recorte: N = 36/49·N0; 6/7·N0; 3/5·N0; 1/7·N0; 1/6·N0",
+  "alternativas": {
+   "A": "\\(N=\\frac{36}{49}\\,N_{0}\\)",
+   "B": "\\(N=\\frac{6}{7}\\,N_{0}\\)",
+   "C": "\\(N=\\frac{3}{5}\\,N_{0}\\)",
+   "D": "\\(N=\\frac{1}{7}\\,N_{0}\\)",
+   "E": "\\(N=\\frac{1}{6}\\,N_{0}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6422-Q042": {
+  "motivo": "alternativas lidas no recorte: A λ/2, B 2λ/3, C λ, D 2λ, E 3λ/2",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\lambda\\)",
+   "B": "\\(\\frac{2}{3}\\lambda\\)",
+   "C": "\\(\\lambda\\)",
+   "D": "\\(2\\lambda\\)",
+   "E": "\\(\\frac{3}{2}\\lambda\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6422-Q044": {
+  "motivo": "faltava a fórmula E_n = −m·e⁴/(n²·8·ε0²·h²) (imagem 1); alternativas lidas: A nE1, B (1/n)E1, C (1/n²)E1, D n²E1, E 2nE1",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "dada por\\s+, com n",
+    "dada por \\(E_{n}=-\\dfrac{m\\cdot e^{4}}{n^{2}\\cdot 8\\cdot\\varepsilon_{0}^{2}\\cdot h^{2}}\\), com n"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(E_{n}=n\\,E_{1}\\)",
+   "B": "\\(E_{n}=\\frac{1}{n}\\,E_{1}\\)",
+   "C": "\\(E_{n}=\\frac{1}{n^{2}}\\,E_{1}\\)",
+   "D": "\\(E_{n}=n^{2}\\,E_{1}\\)",
+   "E": "\\(E_{n}=2n\\,E_{1}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6427-Q003": {
+  "motivo": "alternativas lidas no recorte: A 2/5, B 2/3, C 1/15, D 1/5, E 1/3",
+  "alternativas": {
+   "A": "\\(\\frac{2}{5}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{15}\\)",
+   "D": "\\(\\frac{1}{5}\\)",
+   "E": "\\(\\frac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6427-Q010": {
+  "motivo": "as imagens 2, 3, 5 e 6 são trechos de código em destaque que já estão no texto (x = x + i; print(x)); faltava 'x = x – 1' no último parágrafo (o recorte mostra 'x = x + i e x = x – 1'); tabela do teste de mesa conferida com o recorte",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:6\\}\\}\\s+",
+    ""
+   ],
+   [
+    "x = x \\+ i e\\s+por três vezes",
+    "x = x + i e x = x – 1 por três vezes"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "P6427-Q037": {
+  "motivo": "vetores peso P e forças de sustentação F_D e F_E estavam perdidos no texto e nas alternativas (imagens pequenas 3, 5, 6, 7); reescritos com KaTeX; imagens 1, 2, 4 e 8 (partes do desenho do avião) ficam",
+  "statement_sub": [
+   [
+    "aeronave,\\s+, e as forças",
+    "aeronave, \\(\\vec{P}\\), e as forças"
+   ],
+   [
+    "asas,\\s+e\\s+, de",
+    "asas, \\(\\vec{F_D}\\) e \\(\\vec{F_E}\\), de"
+   ]
+  ],
+  "alternativas": {
+   "A": "diminuir a intensidade da força \\(\\vec{F_D}\\) e manter constante a intensidade da força \\(\\vec{F_E}\\).",
+   "B": "aumentar a intensidade da força \\(\\vec{F_D}\\) e manter constante a intensidade da força \\(\\vec{F_E}\\).",
+   "C": "manter constante a intensidade da força \\(\\vec{F_D}\\) e aumentar a intensidade da força \\(\\vec{F_E}\\).",
+   "D": "aumentar igualmente as intensidades das forças \\(\\vec{F_D}\\) e \\(\\vec{F_E}\\).",
+   "E": "diminuir igualmente as intensidades das forças \\(\\vec{F_D}\\) e \\(\\vec{F_E}\\)."
+  },
+  "remove_imagens": [
+   3,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6431-Q004": {
+  "motivo": "alternativas lidas no recorte: A 1/3, B 24/59, C 5/6, D 4/11, E 24/35 (A e C estavam vazias)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{24}{59}\\)",
+   "C": "\\(\\frac{5}{6}\\)",
+   "D": "\\(\\frac{4}{11}\\)",
+   "E": "\\(\\frac{24}{35}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6431-Q008": {
+  "motivo": "alternativas lidas no recorte (ampliado): √60, √51, √65, √57, √48 cm",
+  "alternativas": {
+   "A": "\\(\\sqrt{60}\\) cm",
+   "B": "\\(\\sqrt{51}\\) cm",
+   "C": "\\(\\sqrt{65}\\) cm",
+   "D": "\\(\\sqrt{57}\\) cm",
+   "E": "\\(\\sqrt{48}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6431-Q035": {
+  "motivo": "faltava o vetor força média (F_méd, imagem 1 pequena) no enunciado",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "uma força\\s+média\\s+de intensidade",
+    "uma força média (\\(\\vec{F}_{\\text{méd}}\\)) de intensidade"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6431-Q037": {
+  "motivo": "alternativas lidas no recorte: A ρ·g·h, B ρ·g·h/2, C √2·ρ·g·h, D 2·ρ·g·h, E 4·ρ·g·h",
+  "alternativas": {
+   "A": "\\(\\rho\\cdot g\\cdot h\\)",
+   "B": "\\(\\frac{\\rho\\cdot g\\cdot h}{2}\\)",
+   "C": "\\(\\sqrt{2}\\cdot\\rho\\cdot g\\cdot h\\)",
+   "D": "\\(2\\cdot\\rho\\cdot g\\cdot h\\)",
+   "E": "\\(4\\cdot\\rho\\cdot g\\cdot h\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6431-Q043": {
+  "motivo": "alternativas lidas no recorte: A R/4, B R/2, C 2R, D 4R, E R (a E tinha só o número de página '14' por engano)",
+  "alternativas": {
+   "A": "\\(\\frac{R}{4}\\)",
+   "B": "\\(\\frac{R}{2}\\)",
+   "C": "\\(2R\\)",
+   "D": "\\(4R\\)",
+   "E": "\\(R\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6431-Q044": {
+  "motivo": "faltavam no enunciado os símbolos ⊗ (para dentro) e ⊙ (para fora); alternativas são desenhos (⊗, setas, ⊙) e continuam como imagens",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "o símbolo\\s+representa um vetor perpendicular a essa folha e com sentido para dentro",
+    "o símbolo \\(\\otimes\\) representa um vetor perpendicular a essa folha e com sentido para dentro"
+   ],
+   [
+    "o símbolo\\s+representa um vetor perpendicular a essa folha e com sentido para fora",
+    "o símbolo \\(\\odot\\) representa um vetor perpendicular a essa folha e com sentido para fora"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6435-Q001": {
+  "motivo": "faltavam no enunciado as razões 11/14 e 11/15 (imagens 1 e 2)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+",
+    ""
+   ],
+   [
+    "foi \\. Na terça-feira",
+    "foi \\(\\frac{11}{14}\\). Na terça-feira"
+   ],
+   [
+    "foi \\. Na\\n\\nsegunda-feira",
+    "foi \\(\\frac{11}{15}\\). Na\n\nsegunda-feira"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6435-Q004": {
+  "motivo": "faltava no enunciado a probabilidade 4/19 (imagem 1)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "é igual a a probabilidade",
+    "é igual a \\(\\frac{4}{19}\\) a probabilidade"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6435-Q035": {
+  "motivo": "alternativas lidas no recorte: A F/2, B 2F/3, C 3F, D F/3, E F",
+  "alternativas": {
+   "A": "\\(\\frac{F}{2}\\)",
+   "B": "\\(\\frac{2F}{3}\\)",
+   "C": "\\(3F\\)",
+   "D": "\\(\\frac{F}{3}\\)",
+   "E": "\\(F\\)"
+  },
+  "remove_imagens": [
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6435-Q038": {
+  "motivo": "a linha 'Sabendo que sen(30°)=1/2, cos(30°)=√3/2 e sen(r)=2/3 e adotando os valores 1 e 4/3 para os índices de refração absolutos' não estava no texto (só 'lutos do ar e da água'); alternativas lidas: A 27√2 mm, B 27 mm, C 27√3 mm, D 54 mm, E 54√2 mm",
+  "statement_sub": [
+   [
+    "lutos do ar e da água, respectivamente",
+    "Sabendo que \\(\\operatorname{sen}(30^{\\circ})=\\frac{1}{2}\\), \\(\\cos(30^{\\circ})=\\frac{\\sqrt{3}}{2}\\) e \\(\\operatorname{sen}(r)=\\frac{2}{3}\\) e adotando os valores 1 e \\(\\frac{4}{3}\\) para os índices de refração absolutos do ar e da água, respectivamente"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(27\\sqrt{2}\\) mm",
+   "B": "27 mm",
+   "C": "\\(27\\sqrt{3}\\) mm",
+   "D": "54 mm",
+   "E": "\\(54\\sqrt{2}\\) mm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6385-Q007": {
+  "motivo": "centro (4 − 3√3) e alternativas com raiz lidos no recorte: A 4−3√3; B 0; C 3+4√3; D 4+3√3; E 3−4√3",
+  "statement_sub": [
+   [
+    "da circunferência\\s+\\(4 – 3 3\\)\\s+circunscrita a esse hexágono é\\s+, sua abscissa",
+    "da circunferência circunscrita a esse hexágono é \\((4-3\\sqrt{3})\\), sua abscissa"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(4-3\\sqrt{3}\\).",
+   "B": "0.",
+   "C": "\\(3+4\\sqrt{3}\\).",
+   "D": "\\(4+3\\sqrt{3}\\).",
+   "E": "\\(3-4\\sqrt{3}\\)."
+  }
+ },
+ "P6385-Q008": {
+  "motivo": "funções lidas no recorte: f(x) = 3 e g(x) = (3/2)(x − 5)",
+  "statement_sub": [
+   [
+    "f\\(x\\)\\ 3\\ e\\ g\\(x\\)\\ \\\\\\(\\\\frac\\{3\\}\\{2\\}\\\\\\)\\ \\(\\ –\\ 5\\)\\ e\\ os\\ eixos\\\n\\\n\\(cid:31\\)\\\n\\\n\\(cid:31\\)\\ \\*\\*x\\*\\*\\\n\\\ncartesianos",
+    "f(x) = 3 e g(x) = \\(\\frac{3}{2}\\)(x – 5) e os eixos cartesianos"
+   ]
+  ]
+ },
+ "P6385-Q044": {
+  "motivo": "fórmula lida no recorte: B_1 = μ · I_1/(2·π·d_1)",
+  "statement_sub": [
+   [
+    "B<sub>1</sub>\\ \\\\\\(\\\\frac\\{I_\\{1\\}\\}\\{2\\\\,•\\\\,\\(cid:30\\)\\\\,•\\\\,d_\\{1\\}\\}\\\\\\),\\ sendo\\ µ\\ uma\\ constante\\.\\\n\\\n\\(cid:28\\)\\ \\(cid:29\\)\\ •",
+    "B<sub>1</sub> = µ · \\(\\frac{I_{1}}{2\\cdot\\pi\\cdot d_{1}}\\), sendo µ uma constante."
+   ]
+  ]
+ },
+ "P6399-Q004": {
+  "motivo": "a definição de a_ij (cos(2iπ+π/2) se i=j; log([sen(π/2)]^(i+j)) se i≠j) estava na imagem 1 / faltando; lida no recorte ampliado",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "2017 tal que i, j",
+    "2017 tal que \\(a_{ij}=\\begin{cases}\\cos\\left(2i\\pi+\\frac{\\pi}{2}\\right), & \\text{se } i=j\\\\ \\log\\left(\\left[\\operatorname{sen}\\left(\\frac{\\pi}{2}\\right)\\right]^{i+j}\\right), & \\text{se } i\\neq j\\end{cases}\\), para todo i, j"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6399-Q005": {
+  "motivo": "faltava o símbolo ℝ: 'x, y ∈ ℝ'",
+  "statement_sub": [
+   [
+    "x, y ∈ \\. Conforme",
+    "x, y ∈ \\(\\mathbb{R}\\). Conforme"
+   ]
+  ]
+ },
+ "P6399-Q006": {
+  "motivo": "alternativas lidas no recorte (ampliado): A y(t)=3000/2t; B 3000·2^t; C 3000+2t; D 3000−2t; E 3000·2^(−t)",
+  "alternativas": {
+   "A": "\\(y(t)=\\frac{3000}{2t}\\)",
+   "B": "\\(y(t)=3000\\cdot 2^{t}\\)",
+   "C": "\\(y(t)=3000+2t\\)",
+   "D": "\\(y(t)=3000-2t\\)",
+   "E": "\\(y(t)=3000\\cdot 2^{-t}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6404-Q009": {
+  "motivo": "faltava V_ESF = (4/3)π³ — copiado como está impresso no recorte (aparece π³, sem o r); alternativas lidas: A ∛(2π); B ∛(4π/3); C 1/∛(2π); D 1/∛π; E ∛(3/4π)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s+V<sub>ESF</sub> = ,",
+    "V<sub>ESF</sub> = \\(\\frac{4}{3}\\pi^{3}\\),"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt[3]{2\\pi}\\)",
+   "B": "\\(\\sqrt[3]{\\frac{4\\pi}{3}}\\)",
+   "C": "\\(\\frac{1}{\\sqrt[3]{2\\pi}}\\)",
+   "D": "\\(\\frac{1}{\\sqrt[3]{\\pi}}\\)",
+   "E": "\\(\\sqrt[3]{\\frac{3}{4\\pi}}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6414-Q004": {
+  "motivo": "faltavam no enunciado as frações 2/3, 3/5 e 2/3",
+  "statement_sub": [
+   [
+    "Em uma turma, dos alunos",
+    "Em uma turma, \\(\\frac{2}{3}\\) dos alunos"
+   ],
+   [
+    "futebol é de ,",
+    "futebol é de \\(\\frac{3}{5}\\),"
+   ],
+   [
+    "é de \\. Então",
+    "é de \\(\\frac{2}{3}\\). Então"
+   ]
+  ]
+ },
+ "P6418-Q008": {
+  "motivo": "ângulos escritos com acento circunflexo no recorte (B̂AC e AB̂C); alternativas com raiz lidas: 13√7, 16√6, 15√2, 17√3, 14√5",
+  "statement_sub": [
+   [
+    "ângulos BAC e ABC tenham",
+    "ângulos \\(B\\hat{A}C\\) e \\(A\\hat{B}C\\) tenham"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(13\\sqrt{7}\\) metros",
+   "B": "\\(16\\sqrt{6}\\) metros",
+   "C": "\\(15\\sqrt{2}\\) metros",
+   "D": "\\(17\\sqrt{3}\\) metros",
+   "E": "\\(14\\sqrt{5}\\) metros"
+  }
+ },
+ "P6418-Q039": {
+  "motivo": "marcação '**' sobrando nos expoentes: o recorte mostra 2,0 × 10⁻⁴ ºC⁻¹",
+  "statement_sub": [
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>4</sup> ºC\\*\\*<sup>–</sup>\\*\\*<sup>1</sup>",
+    "10<sup>–4</sup> ºC<sup>–1</sup>"
+   ]
+  ]
+ },
+ "P6418-Q043": {
+  "motivo": "símbolo ômega (Ω) que o extrator não leu: '100 Ω'",
+  "statement_sub": [
+   [
+    "100 \\(cid:58\\) cada",
+    "100 Ω cada"
+   ]
+  ]
+ },
+ "P6418-Q056": {
+  "motivo": "símbolo ℓ não lido: cloreto de sódio é NaCℓ",
+  "statement_sub": [
+   [
+    "NaC\\(cid:34\\)",
+    "NaCℓ"
+   ]
+  ]
+ },
+ "P6418-Q058": {
+  "motivo": "faltavam no enunciado as setas e o (ℓ) das equações e os traços das lacunas; alternativas: 'intra-moleculares' (quebra de linha) = 'intramoleculares'",
+  "statement_sub": [
+   [
+    "Processo\\ 1:\\ C<sub>2</sub>H<sub>5</sub>OH\\ \\(\\(cid:34\\)\\)\\ \\ \\\nC<sub>2</sub>H<sub>5</sub>OH\\ \\(\\*g\\*\\)\\\n\\\nProcesso\\ 2:\\ C<sub>14</sub>H<sub>30</sub>\\ \\(\\(cid:34\\)\\)\\ \\ \\\nC<sub>10</sub>H<sub>22</sub>\\ \\(\\(cid:34\\)\\)\\ \\+\\ C<sub>4</sub>H<sub>8</sub>\\ \\(\\*g\\*\\)\\\n\\\nNo\\ processo\\ 1\\ ocorre\\ rompimento\\ de\\ ligações\\\n\\\ndo\\ tipo\\\n\\\n;\\ no\\ processo\\ 2\\ são\\ rompidas\\ ligações\\\n\\\n,\\ portanto,\\ \\ \\\n\\.",
+    "Processo 1: C<sub>2</sub>H<sub>5</sub>OH (ℓ) → C<sub>2</sub>H<sub>5</sub>OH (*g*)\n\nProcesso 2: C<sub>14</sub>H<sub>30</sub> (ℓ) → C<sub>10</sub>H<sub>22</sub> (ℓ) + C<sub>4</sub>H<sub>8</sub> (*g*)\n\nNo processo 1 ocorre rompimento de ligações ________ do tipo ________; no processo 2 são rompidas ligações ________, portanto, ________."
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "intra-moleculares",
+    "intramoleculares"
+   ],
+   "C": [
+    "intra-moleculares",
+    "intramoleculares"
+   ],
+   "D": [
+    "intra-moleculares",
+    "intramoleculares"
+   ]
+  }
+ },
+ "P6418-Q062": {
+  "motivo": "símbolo ℓ não lido (FeCℓ3), marcação '**' sobrando nos íons e semirreações sem setas (→); conferido no recorte",
+  "statement_sub": [
+   [
+    "\\(FeC\\(cid:34\\)<sub>3</sub>\\) e 2 mL",
+    "(FeCℓ<sub>3</sub>) e 2 mL"
+   ],
+   [
+    "aquosa de FeC\\(cid:34\\)<sub>3</sub>:",
+    "aquosa de FeCℓ<sub>3</sub>:"
+   ],
+   [
+    "\\(Br\\*\\*<sup>–</sup>\\*\\*\\) e iodeto \\(I\\*\\*<sup>–</sup>\\*\\*\\)",
+    "(Br<sup>–</sup>) e iodeto (I<sup>–</sup>)"
+   ],
+   [
+    "Fe<sup>3\\+</sup>\\ \\+\\ e\\*\\*<sup>–</sup>\\*\\*\\\n\\\nFe<sup>2\\+</sup>\\\n\\\nEº\\ =\\ \\+\\ 0,77\\ V\\\n\\\nBr<sub>2</sub>\\ \\+\\ 2e\\*\\*<sup>–</sup>\\*\\*\\\n\\\n2Br\\*\\*<sup>–</sup>\\*\\*\\\n\\\nEº\\ =\\ \\+\\ 1,09\\ V\\\n\\\nI<sub>2</sub>\\ \\+\\ 2e\\*\\*<sup>–</sup>\\*\\*\\ \\ \\\n2I\\*\\*<sup>–</sup>\\*\\*\\ \\ \\\nEº\\ =\\ \\+\\ 0,54\\ V",
+    "Fe<sup>3+</sup> + e<sup>–</sup> → Fe<sup>2+</sup>  Eº = + 0,77 V\n\nBr<sub>2</sub> + 2e<sup>–</sup> → 2Br<sup>–</sup>  Eº = + 1,09 V\n\nI<sub>2</sub> + 2e<sup>–</sup> → 2I<sup>–</sup>  Eº = + 0,54 V"
+   ]
+  ]
+ },
+ "P6418-Q064": {
+  "motivo": "símbolo ℓ não lido: HCℓ",
+  "statement_sub": [
+   [
+    "HC\\(cid:34\\)",
+    "HCℓ"
+   ]
+  ]
+ },
+ "P6422-Q060": {
+  "motivo": "faltava a seta na reação A + B → C + B; as alternativas tinham os módulos |…| lidos como caractere estranho",
+  "statement_sub": [
+   [
+    "A \\+ B\\s+C \\+ B\\s+Uma das curvas",
+    "A + B → C + B\n\nUma das curvas"
+   ]
+  ],
+  "alternativas": {
+   "A": "|E<sub>3</sub> – E<sub>2</sub>| e |E<sub>4</sub> – E<sub>2</sub>|",
+   "B": "|E<sub>3</sub> – E<sub>2</sub>| e |E<sub>4</sub> – E<sub>3</sub>|",
+   "C": "|E<sub>3</sub> – E<sub>1</sub>| e |E<sub>4</sub> – E<sub>2</sub>|",
+   "D": "|E<sub>2</sub> – E<sub>1</sub>| e |E<sub>4</sub> – E<sub>3</sub>|",
+   "E": "|E<sub>3</sub> – E<sub>1</sub>| e |E<sub>4</sub> – E<sub>3</sub>|"
+  }
+ },
+ "P6427-Q001": {
+  "motivo": "faltava no enunciado a razão 4/9",
+  "statement_sub": [
+   [
+    "basquetebol é \\. Se apenas",
+    "basquetebol é \\(\\frac{4}{9}\\). Se apenas"
+   ]
+  ]
+ },
+ "P6431-Q059": {
+  "motivo": "faltava a seta (→) da equação química",
+  "statement_sub": [
+   [
+    "4H<sub>2</sub>O\\s+3HOCH",
+    "4H<sub>2</sub>O → 3HOCH"
+   ]
+  ]
+ },
+ "P6435-Q044": {
+  "motivo": "vetores v e B perdidos no texto (imagem 1 pequena); alternativas lidas: A 3dqB/2m, B dqB/2m, C dqB/m, D 4dqB/3m, E √3dqB/2m",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\s+",
+    ""
+   ],
+   [
+    "velocidade horizontal ,",
+    "velocidade horizontal \\(\\vec{v}\\),"
+   ],
+   [
+    "uniforme , vertical",
+    "uniforme \\(\\vec{B}\\), vertical"
+   ],
+   [
+    "perpendicular a , como",
+    "perpendicular a \\(\\vec{v}\\), como"
+   ],
+   [
+    "velocidade é:",
+    "velocidade \\(\\vec{v}\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3\\cdot d\\cdot q\\cdot B}{2\\cdot m}\\)",
+   "B": "\\(\\frac{d\\cdot q\\cdot B}{2\\cdot m}\\)",
+   "C": "\\(\\frac{d\\cdot q\\cdot B}{m}\\)",
+   "D": "\\(\\frac{4\\cdot d\\cdot q\\cdot B}{3\\cdot m}\\)",
+   "E": "\\(\\frac{\\sqrt{3}\\cdot d\\cdot q\\cdot B}{2\\cdot m}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6404-Q007": {
+  "motivo": "faltava a seta em f: ]0,+∞[ → ℝ; alternativas lidas: A f(2018^2018)=2018·f(2)+f(1009); B =2018[f(2)·f(1009)]; C =2018·f(1009)/f(2); D =2018·[f(2)+f(1009)]; E =f(2)+2018·f(1009)",
+  "statement_sub": [
+   [
+    "\\[ R, tal que",
+    "[ \\(\\to\\) R, tal que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(f(2018^{2018})=2018\\cdot f(2)+f(1009)\\)",
+   "B": "\\(f(2018^{2018})=2018\\,[f(2)\\cdot f(1009)]\\)",
+   "C": "\\(f(2018^{2018})=2018\\cdot\\frac{f(1009)}{f(2)}\\)",
+   "D": "\\(f(2018^{2018})=2018\\cdot[f(2)+f(1009)]\\)",
+   "E": "\\(f(2018^{2018})=f(2)+2018\\cdot f(1009)\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6431-Q039": {
+  "motivo": "o recorte termina na figura 2 e não traz a pergunta nem as alternativas; completado pela página 13 do PDF da prova (P6431): 'Na situação da figura 2, o valor de h é' (A) 1,20 m (B) 0,75 m (C) 0,45 m (D) 0,90 m (E) 1,45 m",
+  "statement_sub": [
+   [
+    "conforme a figura 2\\.",
+    "conforme a figura 2.\n\nNa situação da figura 2, o valor de h é"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,20 m.",
+   "B": "0,75 m.",
+   "C": "0,45 m.",
+   "D": "0,90 m.",
+   "E": "1,45 m."
+  }
+ },
+ "P6431-Q064": {
+  "motivo": "alternativas são equações nucleares, lidas no recorte ampliado (E: o α aparece impresso como ²₄α)",
+  "alternativas": {
+   "A": "\\({}^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\longrightarrow{}^{139}_{56}\\mathrm{Ba}+{}^{95}_{36}\\mathrm{Kr}+2\\,{}^{1}_{0}\\mathrm{n}\\)",
+   "B": "\\({}^{2}_{1}\\mathrm{H}+{}^{3}_{1}\\mathrm{H}\\longrightarrow{}^{4}_{2}\\mathrm{He}+{}^{1}_{0}\\mathrm{n}\\)",
+   "C": "\\({}^{27}_{13}\\mathrm{A}\\ell\\longrightarrow{}^{26}_{12}\\mathrm{Mg}+{}^{0}_{+1}\\beta\\)",
+   "D": "\\({}^{14}_{6}\\mathrm{C}\\longrightarrow{}^{0}_{-1}\\beta+{}^{14}_{7}\\mathrm{N}\\)",
+   "E": "\\({}^{238}_{92}\\mathrm{U}\\longrightarrow{}^{2}_{4}\\alpha+{}^{234}_{90}\\mathrm{Th}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6385-Q014": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; ecto-/termia = ectotermia",
+  "alt_sub": {
+   "A": [
+    "ectoter-mia",
+    "ectotermia"
+   ]
+  }
+ },
+ "P6385-Q017": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; vesicu-/losas = vesiculosas",
+  "alt_sub": {
+   "C": [
+    "vesicu-losas",
+    "vesiculosas"
+   ]
+  }
+ },
+ "P6385-Q020": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; deleté-/rio e dele-/tério = deletério",
+  "alt_sub": {
+   "A": [
+    "deleté-rio",
+    "deletério"
+   ],
+   "E": [
+    "dele-tério",
+    "deletério"
+   ]
+  }
+ },
+ "P6385-Q051": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; bipo-/larizada = bipolarizada",
+  "alt_sub": {
+   "B": [
+    "bipo-larizada",
+    "bipolarizada"
+   ]
+  }
+ },
+ "P6389-Q013": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; metanefrí-/dios e celomá-/tico = metanefrídios, celomático",
+  "alt_sub": {
+   "E": [
+    "metanefrí-dios",
+    "metanefrídios"
+   ]
+  }
+ },
+ "P6389-Q021": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; soro-/positiva = soropositiva",
+  "statement_sub": [
+   [
+    "soro-positiva",
+    "soropositiva"
+   ]
+  ]
+ },
+ "P6389-Q023": {
+  "motivo": "Recorte: 'político-' no fim da linha e '-econômico-militar' na seguinte: hífen é da palavra (político-econômico-militar); desacele-/rou é só quebra (desacelerou)",
+  "statement_sub": [
+   [
+    "político- -econômico-militar",
+    "político-econômico-militar"
+   ]
+  ],
+  "alt_sub": {
+   "C": [
+    "desacele-rou",
+    "desacelerou"
+   ]
+  }
+ },
+ "P6389-Q033": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; reequili-/brar = reequilibrar",
+  "alt_sub": {
+   "B": [
+    "reequili-brar",
+    "reequilibrar"
+   ]
+  }
+ },
+ "P6389-Q066": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; intra-/moleculares = intramoleculares; '(www.scielo.br)' é a fonte da figura, mantida",
+  "alt_sub": {
+   "A": [
+    "intra-moleculares",
+    "intramoleculares"
+   ]
+  }
+ },
+ "P6394-Q018": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; sobre-/voam = sobrevoam",
+  "alt_sub": {
+   "C": [
+    "sobre-voam",
+    "sobrevoam"
+   ]
+  }
+ },
+ "P6394-Q022": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; inferi-/dos = inferidos; 'temperatura (ºC)' é rótulo do eixo do gráfico (dentro da figura), removido do enunciado",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*temperatura \\(ºC\\)",
+    "{{img:1}}"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "inferi-dos",
+    "inferidos"
+   ]
+  }
+ },
+ "P6394-Q028": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; pedi-/mentação = pedimentação",
+  "statement_sub": [
+   [
+    "pedi-mentação",
+    "pedimentação"
+   ]
+  ]
+ },
+ "P6394-Q065": {
+  "motivo": "Recorte: 'hidroxiben-/zoico' é só quebra (hidroxibenzoico); recorte mostra 'fenóis' (texto tinha 'fenois' sem acento)",
+  "statement_sub": [
+   [
+    "hidroxiben-zoico",
+    "hidroxibenzoico"
+   ],
+   [
+    "fenois",
+    "fenóis"
+   ]
+  ]
+ },
+ "P6408-Q002": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; trisa-/vós = trisavós",
+  "statement_sub": [
+   [
+    "trisa-vós",
+    "trisavós"
+   ]
+  ]
+ },
+ "P6408-Q003": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; desincen-/tivar = desincentivar (alternativas-imagem não tratadas aqui)",
+  "statement_sub": [
+   [
+    "desincen-tivar",
+    "desincentivar"
+   ]
+  ]
+ },
+ "P6414-Q012": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; xe-/romórficas = xeromórficas",
+  "statement_sub": [
+   [
+    "xe-romórficas",
+    "xeromórficas"
+   ]
+  ]
+ },
+ "P6414-Q049": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; perma-/necera = permanecera",
+  "statement_sub": [
+   [
+    "perma-necera",
+    "permanecera"
+   ]
+  ]
+ },
+ "P6418-Q027": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; garan-/tirmos = garantirmos",
+  "statement_sub": [
+   [
+    "garan-tirmos",
+    "garantirmos"
+   ]
+  ]
+ },
+ "P6422-Q012": {
+  "motivo": "Recorte: 'veados-/-campeiros' o hífen é da palavra (veados-campeiros); sucu-/ris é só quebra (sucuris)",
+  "alt_sub": {
+   "C": [
+    "veados- -campeiros",
+    "veados-campeiros"
+   ],
+   "E": [
+    "sucu-ris",
+    "sucuris"
+   ]
+  }
+ },
+ "P6422-Q016": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; ini-/biam = inibiam",
+  "alt_sub": {
+   "B": [
+    "ini-biam",
+    "inibiam"
+   ]
+  }
+ },
+ "P6422-Q017": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; pedicelá-/rias = pedicelárias",
+  "alt_sub": {
+   "C": [
+    "pedicelá-rias",
+    "pedicelárias"
+   ]
+  }
+ },
+ "P6422-Q052": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; res-/peitará = respeitará",
+  "statement_sub": [
+   [
+    "res-peitará",
+    "respeitará"
+   ]
+  ]
+ },
+ "P6422-Q072": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; des-/cansada = descansada",
+  "statement_sub": [
+   [
+    "des-cansada",
+    "descansada"
+   ]
+  ]
+ },
+ "P6422-Q073": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; tre-/cos = trecos",
+  "alt_sub": {
+   "C": [
+    "tre-cos",
+    "trecos"
+   ]
+  }
+ },
+ "P6422-Q081": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; randô-/micos = randômicos",
+  "alt_sub": {
+   "B": [
+    "randô-micos",
+    "randômicos"
+   ]
+  }
+ },
+ "P6431-Q041": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; desenro-/lado = desenrolado",
+  "statement_sub": [
+   [
+    "desenro-lado",
+    "desenrolado"
+   ]
+  ]
+ },
+ "P6435-Q028": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; higró-/filas = higrófilas",
+  "alt_sub": {
+   "B": [
+    "higró-filas",
+    "higrófilas"
+   ]
+  }
+ },
+ "P6435-Q032": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; disfuncionalida-/de = disfuncionalidade",
+  "statement_sub": [
+   [
+    "disfuncionalida-de",
+    "disfuncionalidade"
+   ]
+  ]
+ },
+ "P6435-Q040": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; ra-/dioelétrico = radioelétrico",
+  "statement_sub": [
+   [
+    "ra-dioelétrico",
+    "radioelétrico"
+   ]
+  ]
+ },
+ "P6435-Q049": {
+  "motivo": "Recorte conferido: hífen é só quebra de linha; en-/travado = entravado",
+  "statement_sub": [
+   [
+    "en-travado",
+    "entravado"
+   ]
+  ]
+ },
+ "P6380-Q055": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. Texto da questão 56 (coluna da direita) removido; enunciado e alternativas conferem.",
+  "apos_alternativas": ""
+ },
+ "P6380-Q057": {
+  "motivo": "No recorte, o enunciado diz Na2SO4 (aq) com o 4 subscrito e 'coeficientes' sem o 4 solto; o texto depois das alternativas é o início da questão 58/59 (tabela de elementos). A fonte (Ucko) é da tabela dessa outra questão.",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "SO \\(\\*aq\\*\\)",
+    "SO<sub>4</sub> (*aq*)"
+   ],
+   [
+    "coeficien\\W*<sup>4</sup>\\s*tes",
+    "coeficientes"
+   ]
+  ]
+ },
+ "P6380-Q060": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto da questão 61/62.",
+  "apos_alternativas": ""
+ },
+ "P6380-Q063": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto da questão 64/65; a fonte 2 (Ucko) pertence a esse texto.",
+  "apos_alternativas": ""
+ },
+ "P6380-Q066": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto de Silas Martí (67 a 69); a fonte 2 (Folha) pertence a ele.",
+  "apos_alternativas": ""
+ },
+ "P6380-Q069": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto 'A Hora da Estrela' (70 e 71); a fonte no início é a dele.",
+  "apos_alternativas": ""
+ },
+ "P6380-Q071": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o trecho de Vidas secas (72 e 73).",
+  "apos_alternativas": ""
+ },
+ "P6380-Q073": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o poema de Oswald de Andrade (74 e 75); a fonte (Pau Brasil) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6380-Q075": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o soneto de Camões (76 e 77); a fonte (Obra completa) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6385-Q062": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto da questão 63/64 (benzoato de sódio).",
+  "apos_alternativas": ""
+ },
+ "P6385-Q066": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto de Cláudia Collucci (67 a 69); a fonte (Folha) é dele. A URL e o rótulo 'vitamina C' pertencem à figura desta questão e ficam.",
+  "apos_alternativas": ""
+ },
+ "P6385-Q069": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o poema de Drummond (70 e 71); a fonte (Poesia 1930-62) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6385-Q071": {
+  "motivo": "No recorte as duas lacunas aparecem como linhas em branco ('relação de ____ entre o passado...' e 'cada vez mais ____ ao longo do poema'), perdidas na extração. O texto depois das alternativas é o conto 'O espelho' (72 a 74), cuja fonte também sai.",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "relação de\\n\\nentre",
+    "relação de __________ entre"
+   ],
+   [
+    "cada vez mais  \\nao longo",
+    "cada vez mais __________ ao longo"
+   ]
+  ]
+ },
+ "P6385-Q073": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o poema de Orides Fontela (74 e 75); a fonte (Teia) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6385-Q075": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o trecho de Ensaio sobre a cegueira (76 e 77); a fonte é dele.",
+  "apos_alternativas": ""
+ },
+ "P6385-Q077": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o texto 'The Biological Basis of Learning' (78 a 86); a fonte (Scientific American) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6394-Q067": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o poema 'Papel' de Drummond (68 a 70); a fonte 2 (As impurezas do branco) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6399-Q066": {
+  "motivo": "O texto depois das alternativas (rótulo/trecho de outra questão ou número de página) não pertence a esta questão no recorte. É o poema 'Relógios e beijos' (67 a 69); a fonte 2 (Lira dos vinte anos) é dele.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q003": {
+  "motivo": "O '3' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q007": {
+  "motivo": "O '4' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q012": {
+  "motivo": "O '5' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q016": {
+  "motivo": "O '6' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q023": {
+  "motivo": "O '8' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q031": {
+  "motivo": "O '10' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q034": {
+  "motivo": "O '11' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q038": {
+  "motivo": "O '12' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q046": {
+  "motivo": "O '15' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q048": {
+  "motivo": "O '16' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q053": {
+  "motivo": "O '17' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q056": {
+  "motivo": "O '18' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q061": {
+  "motivo": "O '19' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q063": {
+  "motivo": "O '20' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q068": {
+  "motivo": "O '21' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q074": {
+  "motivo": "O '23' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q080": {
+  "motivo": "O '25' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q085": {
+  "motivo": "O '26' depois das alternativas é só o número da página no recorte, não é parte da questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q040": {
+  "motivo": "O texto depois das alternativas é a parte final da questão 39 (coluna da esquerda: 'Na situação da figura 2, o valor de h é' com alternativas) e o número de página; não é desta questão.",
+  "apos_alternativas": ""
+ },
+ "P6431-Q072": {
+  "motivo": "No recorte os termos sublinhados são 'ler' (A) e 'dizer' (E), e no texto extraído faltava o sublinhado nessas duas alternativas (B, C e D já estavam sublinhadas). O '22' depois das alternativas é número de página.",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "A": [
+    "não ler;",
+    "não <u>ler</u>;"
+   ],
+   "E": [
+    "quer dizer;",
+    "quer <u>dizer</u>;"
+   ]
+  }
+ },
+ "P6385-Q058": {
+  "motivo": "Na tabela do recorte a fórmula da 3ª linha é C3H8 (propano); a extração trouxe 'C H 3 8'.",
+  "statement_sub": [
+   [
+    "\\| C H 3 8 \\|",
+    "| C<sub>3</sub>H<sub>8</sub> |"
+   ]
+  ]
+ },
+ "P6380-Q031": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6385-Q016": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6385-Q019": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6385-Q040": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6385-Q049": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6385-Q059": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6385-Q065": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q041": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q046": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q057": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q060": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q061": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q063": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6389-Q064": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q016": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q029": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q031": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q032": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q033": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q036": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q037": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q039": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6394-Q044": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6399-Q024": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6399-Q028": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6404-Q014": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6404-Q021": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6404-Q022": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6404-Q031": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6404-Q036": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6404-Q054": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6408-Q032": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6408-Q042": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6408-Q047": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6408-Q059": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6408-Q066": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q029": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q033": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q037": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q041": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q050": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q067": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6418-Q019": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6418-Q022": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6418-Q042": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6418-Q044": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6418-Q055": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6418-Q060": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q023": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q025": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q026": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q031": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q032": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q057": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6422-Q067": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6427-Q007": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6427-Q016": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6427-Q021": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6427-Q050": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6431-Q022": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6431-Q032": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6431-Q049": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6435-Q007": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6435-Q020": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6435-Q053": {
+  "motivo": "Conferido no recorte da página (mutirão, 30/11): o texto extraído e as imagens estão fiéis; nada a corrigir."
+ },
+ "P6414-Q010": {
+  "motivo": "a planificação da pirâmide (papel quadriculado, figura colorida) saiu como tabela vazia; recortada da página 3 do PDF como imagem (alternativas A–E já eram imagens)",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\| +\\|.*?(?=\\n\\nO volume)",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6414_Q010_planificacao.png"
+  ]
+ },
+ "P6414-Q040": {
+  "motivo": "a figura do objeto em L e do espelho E (papel quadriculado) saiu como tabela vazia; recortada da página 11 do PDF como imagem",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\| +\\|.*?(?=\\n\\nA imagem desse)",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6414_Q040_espelho.png"
+  ]
+ },
+ "P6427-Q041": {
+  "motivo": "a alternativa E (desenho do feixe na lâmina) saiu vazia e o desenho estava cortado; as 5 alternativas A–E (desenhos) foram recortadas da página 14 do PDF, uma por alternativa",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6427_Q041_altA.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6427_Q041_altB.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6427_Q041_altC.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6427_Q041_altD.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6427_Q041_altE.png"
+  ]
+ },
+ "P6435-Q019": {
+  "motivo": "a imagem extraída era um recorte largo (pegava enunciado, alternativas e a questão 21); a tirinha foi recortada da página 9 e as alternativas A e B, que faltavam, foram lidas da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a tirinha do cartunista Alexandre Beck.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nO tipo de desenvolvimento realizado pelo invertebrado ilustrado na tirinha também ocorre"
+   ]
+  ],
+  "alternativas": {
+   "A": "nos polvos.",
+   "B": "nos gafanhotos.",
+   "C": "nas moscas.",
+   "D": "nas planárias.",
+   "E": "nas minhocas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/fameca_img/P6435_Q019_tirinha.png"
+  ],
+  "fontes": [
+   "(*Armandinho cinco*, 2015.)"
+  ]
+ },
+ "_soft_hifen": true
+}

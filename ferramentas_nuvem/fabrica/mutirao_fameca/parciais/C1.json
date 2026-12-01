@@ -1,0 +1,339 @@
+{
+ "P6418-Q003": {
+  "motivo": "Pagina mostra texto corrido; paragrafos cortados em 'cuja'/'por' unidos.",
+  "statement_sub": [
+   [
+    "cuja\\n\\nsoma",
+    "cuja soma"
+   ],
+   [
+    "por\\n\\nx – 1",
+    "por x – 1"
+   ]
+  ]
+ },
+ "P6418-Q021": {
+  "motivo": "Pagina tem 4 lacunas (tinha __, havia __, necessarios __, apresenta __); repostas e paragrafos unidos.",
+  "statement_sub": [
+   [
+    "tinha\\n\\nnucleotídeos e",
+    "tinha __________ nucleotídeos e"
+   ],
+   [
+    "havia\\n\\nnucleotídeos\\.",
+    "havia __________ nucleotídeos."
+   ],
+   [
+    "necessários\\n\\nRNA",
+    "necessários __________ RNA"
+   ],
+   [
+    "apresenta  \\nanticódon",
+    "apresenta __________ anticódon"
+   ]
+  ]
+ },
+ "P6418-Q063": {
+  "motivo": "Pagina tem 4 lacunas (composto __, reacao do __, composto __, igual a __); repostas.",
+  "statement_sub": [
+   [
+    "o composto  \\n, formado pela reação do\\n\\ncom o",
+    "o composto __________, formado pela reação do __________ com o"
+   ],
+   [
+    "e o composto\\n\\n, no qual",
+    "e o composto __________, no qual"
+   ],
+   [
+    "igual a\\n\\n\\.",
+    "igual a __________."
+   ]
+  ]
+ },
+ "P6418-Q077": {
+  "motivo": "Pagina: 'tensões do ____, procurou'; lacuna reposta.",
+  "statement_sub": [
+   [
+    "tensões do\\n\\n, procurou",
+    "tensões do __________, procurou"
+   ]
+  ]
+ },
+ "P6422-Q005": {
+  "motivo": "Pagina: 'x, y, z e w' corrido; paragrafo unido. Alternativa E trazia '**4**' espurio (pagina: '14.').",
+  "statement_sub": [
+   [
+    "z e\\n\\nw são",
+    "z e w são"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "14\\. \\*\\*4\\*\\*",
+    "14."
+   ]
+  }
+ },
+ "P6422-Q015": {
+  "motivo": "Pagina tem 2 lacunas ('basico as __ e', 'pois __ as relacoes'); repostas.",
+  "statement_sub": [
+   [
+    "básico as\\n\\ne é",
+    "básico as __________ e é"
+   ],
+   [
+    "pois\\n\\nas relações",
+    "pois __________ as relações"
+   ]
+  ]
+ },
+ "P6422-Q061": {
+  "motivo": "Paragrafos cortados unidos (bacteriostaticos, seculo, de acordo com, formacao de); seta da reacao perdida reposta.",
+  "statement_sub": [
+   [
+    "bacteriostá-\\n\\nticos",
+    "bacteriostáticos"
+   ],
+   [
+    "sécu-\\n\\nlo",
+    "século"
+   ],
+   [
+    "de acordo\\n\\ncom",
+    "de acordo com"
+   ],
+   [
+    "\\(\\*g\\*\\)  \\nNH",
+    "(*g*) \\(\\longrightarrow\\) NH"
+   ],
+   [
+    "formação\\n\\nde 1 mol",
+    "formação de 1 mol"
+   ]
+  ]
+ },
+ "P6422-Q066": {
+  "motivo": "Pagina tem 2 lacunas (funcao organica __ e ... molecula __.); repostas.",
+  "statement_sub": [
+   [
+    "função orgânica\\n\\ne o subproduto",
+    "função orgânica __________ e o subproduto"
+   ],
+   [
+    "molécula  \\n\\.",
+    "molécula __________."
+   ]
+  ]
+ },
+ "P6422-Q068": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q069": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q070": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q071": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos. Sublinhado na pagina cobre 'que exige tudo'.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ],
+   [
+    "<u>que exige</u> tudo",
+    "<u>que exige tudo</u>"
+   ]
+  ]
+ },
+ "P6422-Q072": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q073": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q074": {
+  "motivo": "Texto-base conferido em T1_p20: 'sacramentalmen-te' (hifen de quebra de linha), fala 'o resto/dou no mês' e 'Caubi/juntar' cortadas em paragrafos; unidos.",
+  "statement_sub": [
+   [
+    "sacramentalmen-te",
+    "sacramentalmente"
+   ],
+   [
+    "o resto\\n\\ndou no mês",
+    "o resto dou no mês"
+   ],
+   [
+    "Caubi  \\njuntar",
+    "Caubi juntar"
+   ]
+  ]
+ },
+ "P6422-Q078": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q079": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q080": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q081": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q082": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido. Pagina sublinha so 'rather than' (aspas fora).",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ],
+   [
+    "<u>“rather than</u>",
+    "“<u>rather than</u>"
+   ]
+  ]
+ },
+ "P6422-Q083": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido.",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ]
+ },
+ "P6422-Q084": {
+  "motivo": "Texto-base conferido em T3_p22: 'random/behaviours' cortado entre colunas; unido. Alternativa A tinha 'high- -flying'; pagina: 'high-flying' (quebra de linha).",
+  "statement_sub": [
+   [
+    "random  \\nbehaviours",
+    "random behaviours"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "high- -flying",
+    "high-flying"
+   ]
+  }
+ },
+ "P6422-Q044": {
+  "motivo": "Pagina: 'n = 1 corres-/ponde' cortado; unido.",
+  "statement_sub": [
+   [
+    "corres-\\n\\nponde",
+    "corresponde"
+   ]
+  ]
+ },
+ "_ok": {
+  "P6418-Q066": "Equacoes em linhas separadas e legitimas; texto confere com a pagina."
+ },
+ "_duvida": {
+  "P6422-Q005": "Matrizes A e B aparecem como imagem; posicao de {{img:1}} no topo e 'A =' sem matriz inline nao verificavel pelo texto (imagens nao conferidas); so corrigi o paragrafo cortado e o '**4**'."
+ }
+}
