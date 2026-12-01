@@ -117,3 +117,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 - **UFG (objetivas):** 2026 e 2027 (Tipo A) completas no PR #80 (parte 85, ids 1110000+), aguardando aprovação. Fora: francês, Tipo B 2026 (duplicado); ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
 
+
+- **UERJ (PARCIAL, PR #81):** 18 provas objetivas completas; faltam 2021 Exame Único e 2025 1º exame (extrator não acha o cabeçalho das questões); francês fora. Detalhe em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
