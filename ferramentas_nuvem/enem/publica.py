@@ -89,7 +89,7 @@ for ij in INTS:
     nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
     if c["vestibular"]!="ENEM": nome=f"{c['vestibular'].upper()} {c['ano']} {c['edicao']} - dia {c.get('dia') or 1}"   # padrao aprovado em 30/11: fora do ENEM nao ha caderno de cor (prova_completa_cor fica vazio)
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
-    def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"prova_completa":nome,
+    def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"idioma":r["idioma"]} if r.get("idioma") else {}),**({"prova_completa":nome,
                            "prova_completa_cor":c["caderno"],"prova_completa_ordem":r["numero"]} if COMPLETA else {})}
     def limpa(r):
         aplica(r); esp(r)

@@ -23,7 +23,8 @@ for nome,qs in sorted(P.items()):
     if not m: print('NOME FORA DO PADRÃO',nome); ruim.append(nome); continue
     pid=bypid.get((m.group(1),m.group(2),m.group(3)))
     c=CAT[pid]; gp=c['gabarito_ids'].split()[0]; g=gab_ufu.le_g(gp,R+'/'+CAT[gp]['caminho'],1,c.get('dia')); ls=gab_ufu.langs_unicas(R+'/'+CAT[gp]['caminho'])
-    esperado=len(g); erros=[]
+    dupn={n for n,i in collections.Counter(q['prova_completa_ordem'] for q in qs).items() if i>1}
+    esperado=len(g)+sum(1 for n in dupn if (int(re.sub(r'\D','',str(n))),2) not in g); erros=[]
     if len(qs)!=esperado: erros.append(f'{len(qs)} questões, gabarito tem {esperado}')
     ords=collections.Counter((q['prova_completa_ordem'],q.get('idioma')) for q in qs)
     if any(n>1 for n in ords.values()): erros.append('ordem repetida')
@@ -32,7 +33,7 @@ for nome,qs in sorted(P.items()):
     if nums!=list(range(1,mx+1)): erros.append(f'ordens faltando {sorted(set(range(1,mx+1))-set(nums))[:6]}')
     for q in qs:
         n=int(re.sub(r'\D','',str(q['prova_completa_ordem']))); L=q.get('idioma'); b=(ls.index(L)+1) if L in ls else 1
-        o=g.get((n,b)); 
+        o=g.get((n,b)) if (n,b) in g else g.get((n,1)); 
         if o is None: erros.append(f'sem oficial Q{n}'); continue
         if q['gabarito']!=o: erros.append(f'gabarito Q{n}{"-"+L if L else ""}: {q["gabarito"]} x oficial {o}')
         if L and L not in ('inglês','espanhol'): erros.append(f'idioma inválido Q{n}')

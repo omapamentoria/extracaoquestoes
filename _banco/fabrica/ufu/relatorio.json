@@ -272,6 +272,7 @@
     "P9333-Q007",
     "P9333-Q008",
     "P9333-Q009",
+    "P9333-Q010",
     "P9333-Q011",
     "P9333-Q012",
     "P9333-Q013",
@@ -327,11 +328,7 @@
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P9333-Q010": [
-     "figura"
-    ]
-   }
+   "pendentes": {}
   },
   "P9334": {
    "estado": "vermelha",
@@ -602,6 +599,7 @@
    "sem_letra_oficial": {},
    "prontas": [
     "P9339-Q001",
+    "P9339-Q002",
     "P9339-Q003",
     "P9339-Q004",
     "P9339-Q005",
@@ -665,11 +663,7 @@
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P9339-Q002": [
-     "alternativas"
-    ]
-   }
+   "pendentes": {}
   },
   "P9340": {
    "estado": "vermelha",
@@ -1005,6 +999,7 @@
     "P9345-Q011",
     "P9345-Q012",
     "P9345-Q013",
+    "P9345-Q014",
     "P9345-Q015",
     "P9345-Q016",
     "P9345-Q017",
@@ -1056,12 +1051,7 @@
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P9345-Q014": [
-     "fora de propósito",
-     "fórmula"
-    ]
-   }
+   "pendentes": {}
   },
   "P9346": {
    "estado": "vermelha",
@@ -1732,6 +1722,7 @@
     "P9357-Q017",
     "P9357-Q018",
     "P9357-Q019",
+    "P9357-Q020",
     "P9357-Q021",
     "P9357-Q022",
     "P9357-Q023",
@@ -1741,6 +1732,7 @@
     "P9357-Q027",
     "P9357-Q028",
     "P9357-Q029",
+    "P9357-Q030",
     "P9357-Q031",
     "P9357-Q032",
     "P9357-Q033",
@@ -1748,6 +1740,7 @@
     "P9357-Q035",
     "P9357-Q036",
     "P9357-Q037",
+    "P9357-Q038",
     "P9357-Q039",
     "P9357-Q040",
     "P9357-Q041",
@@ -1775,19 +1768,7 @@
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P9357-Q020": [
-     "fora de propósito",
-     "alternativas",
-     "alternativas"
-    ],
-    "P9357-Q030": [
-     "figura"
-    ],
-    "P9357-Q038": [
-     "figura"
-    ]
-   }
+   "pendentes": {}
   },
   "P9358": {
    "estado": "vermelha",
@@ -2642,7 +2623,11 @@
     "P9374-Q009",
     "P9374-Q010",
     "P9374-Q036",
+    "P9374-Q037",
+    "P9374-Q038",
     "P9374-Q040",
+    "P9374-Q041",
+    "P9374-Q042",
     "P9374-Q044",
     "P9374-Q003",
     "P9374-Q004",
@@ -2675,11 +2660,7 @@
     "P9374-Q033",
     "P9374-Q034",
     "P9374-Q035",
-    "P9374-Q037",
-    "P9374-Q038",
     "P9374-Q039",
-    "P9374-Q041",
-    "P9374-Q042",
     "P9374-Q043",
     "P9374-Q045",
     "P9374-Q046",
@@ -2698,8 +2679,8 @@
     "P9374-Q059",
     "P9374-Q060"
    ],
-   "novas": 7,
-   "casadas": 53,
+   "novas": 11,
+   "casadas": 49,
    "do_banco_antigo": 0,
    "gab_corrigido": [
     [
@@ -2876,6 +2857,7 @@
     "P9381-Q001",
     "P9381-Q005",
     "P9381-Q006",
+    "P9381-Q017",
     "P9381-Q019",
     "P9381-Q036-ESP",
     "P9381-Q037-ESP",
@@ -2961,13 +2943,7 @@
    "casadas": 66,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P9381-Q017": [
-     "fora de propósito",
-     "alternativas",
-     "alternativas"
-    ]
-   }
+   "pendentes": {}
   },
   "P9388": {
    "estado": "verde",
@@ -3443,6 +3419,7 @@
     "P9413-Q004",
     "P9413-Q007",
     "P9413-Q016",
+    "P9413-Q022",
     "P9413-Q024",
     "P9413-Q040",
     "P9413-Q041-ESP",
@@ -3544,13 +3521,7 @@
      "A"
     ]
    ],
-   "pendentes": {
-    "P9413-Q022": [
-     "fora de propósito",
-     "alternativas",
-     "alternativas"
-    ]
-   }
+   "pendentes": {}
   },
   "P9415": {
    "estado": "verde",
@@ -3568,8 +3539,8 @@
    },
    "gabarito": {
     "leitor": "gab_ufu",
-    "chaves": 95,
-    "conferidas": 95,
+    "chaves": 96,
+    "conferidas": 96,
     "divergencias": []
    },
    "nao_extraidas": [],
@@ -3586,8 +3557,9 @@
     "P9415-Q044-ESP",
     "P9415-Q045-ESP",
     "P9415-Q046-ESP",
-    "P9415-Q048-ESP",
     "P9415-Q046-ING",
+    "P9415-Q047-ING",
+    "P9415-Q048-ESP",
     "P9415-Q066",
     "P9415-Q067",
     "P9415-Q068",
@@ -3630,12 +3602,12 @@
     "P9415-Q038",
     "P9415-Q039",
     "P9415-Q040",
-    "P9415-Q047",
     "P9415-Q041-ING",
     "P9415-Q042-ING",
     "P9415-Q043-ING",
     "P9415-Q044-ING",
     "P9415-Q045-ING",
+    "P9415-Q047-ESP",
     "P9415-Q048-ING",
     "P9415-Q049",
     "P9415-Q050",
@@ -3672,7 +3644,7 @@
     "P9415-Q087",
     "P9415-Q088"
    ],
-   "novas": 18,
+   "novas": 19,
    "casadas": 77,
    "do_banco_antigo": 0,
    "gab_corrigido": [
@@ -3918,6 +3890,7 @@
     "P9433-Q012",
     "P9433-Q016",
     "P9433-Q017",
+    "P9433-Q020",
     "P9433-Q024",
     "P9433-Q032",
     "P9433-Q037",
@@ -3930,7 +3903,11 @@
     "P9433-Q047-ING",
     "P9433-Q048-ESP",
     "P9433-Q048-ING",
+    "P9433-Q051",
+    "P9433-Q052",
+    "P9433-Q053",
     "P9433-Q056",
+    "P9433-Q067",
     "P9433-Q072",
     "P9433-Q002",
     "P9433-Q003",
@@ -3970,8 +3947,6 @@
     "P9433-Q047-ESP",
     "P9433-Q049",
     "P9433-Q050",
-    "P9433-Q052",
-    "P9433-Q053",
     "P9433-Q054",
     "P9433-Q055",
     "P9433-Q057",
@@ -4005,8 +3980,8 @@
     "P9433-Q087",
     "P9433-Q088"
    ],
-   "novas": 24,
-   "casadas": 72,
+   "novas": 26,
+   "casadas": 70,
    "do_banco_antigo": 0,
    "gab_corrigido": [
     [
@@ -4040,20 +4015,7 @@
      "A"
     ]
    ],
-   "pendentes": {
-    "P9433-Q020": [
-     "alternativas",
-     "alternativas"
-    ],
-    "P9433-Q051": [
-     "texto depois das alternativas"
-    ],
-    "P9433-Q067": [
-     "símbolo",
-     "símbolo",
-     "transcrição"
-    ]
-   }
+   "pendentes": {}
   },
   "P9447": {
    "estado": "verde",
@@ -4216,30 +4178,14 @@
     "leitor": "gab_ufu",
     "chaves": 96,
     "conferidas": 96,
-    "divergencias": [
-     [
-      "P9449-Q020",
-      "B",
-      null
-     ],
-     [
-      "P9449-Q059",
-      "C",
-      null
-     ]
-    ]
+    "divergencias": []
    },
    "nao_extraidas": [],
-   "sem_letra": [
-    "P9449-Q020",
-    "P9449-Q059"
-   ],
-   "sem_letra_oficial": {
-    "P9449-Q020": "B",
-    "P9449-Q059": "C"
-   },
+   "sem_letra": [],
+   "sem_letra_oficial": {},
    "prontas": [
     "P9449-Q001",
+    "P9449-Q002",
     "P9449-Q003",
     "P9449-Q004",
     "P9449-Q005",
@@ -4256,6 +4202,8 @@
     "P9449-Q016",
     "P9449-Q017",
     "P9449-Q018",
+    "P9449-Q019",
+    "P9449-Q020",
     "P9449-Q021",
     "P9449-Q022",
     "P9449-Q023",
@@ -4292,6 +4240,7 @@
     "P9449-Q047-ING",
     "P9449-Q048-ESP",
     "P9449-Q048-ING",
+    "P9449-Q049",
     "P9449-Q050",
     "P9449-Q051",
     "P9449-Q052",
@@ -4301,6 +4250,7 @@
     "P9449-Q056",
     "P9449-Q057",
     "P9449-Q058",
+    "P9449-Q059",
     "P9449-Q060",
     "P9449-Q061",
     "P9449-Q062",
@@ -4308,6 +4258,7 @@
     "P9449-Q064",
     "P9449-Q065",
     "P9449-Q066",
+    "P9449-Q067",
     "P9449-Q068",
     "P9449-Q069",
     "P9449-Q070",
@@ -4319,6 +4270,7 @@
     "P9449-Q076",
     "P9449-Q077",
     "P9449-Q078",
+    "P9449-Q079",
     "P9449-Q080",
     "P9449-Q081",
     "P9449-Q082",
@@ -4333,35 +4285,7 @@
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P9449-Q002": [
-     "tabela"
-    ],
-    "P9449-Q019": [
-     "alternativas",
-     "alternativas"
-    ],
-    "P9449-Q020": [
-     "gabarito",
-     "gabarito",
-     "gabarito"
-    ],
-    "P9449-Q049": [
-     "alternativas"
-    ],
-    "P9449-Q059": [
-     "gabarito",
-     "gabarito",
-     "gabarito"
-    ],
-    "P9449-Q067": [
-     "tabela"
-    ],
-    "P9449-Q079": [
-     "alternativas",
-     "alternativas"
-    ]
-   }
+   "pendentes": {}
   },
   "P9452": {
    "estado": "verde",
@@ -5342,6 +5266,13 @@
    "vizinho": 490125,
    "baixa": true
   },
+  "P9333-Q010": {
+   "subassunto": "A045-07",
+   "confianca": 0.49,
+   "sim1": 0.16,
+   "vizinho": 121294,
+   "baixa": true
+  },
   "P9333-Q011": {
    "subassunto": "A019-03",
    "confianca": 0.31,
@@ -5697,6 +5628,13 @@
    "confianca": 0.58,
    "sim1": 0.39,
    "vizinho": 430081,
+   "baixa": false
+  },
+  "P9339-Q002": {
+   "subassunto": "A037-01",
+   "confianca": 0.71,
+   "sim1": 0.34,
+   "vizinho": 118501,
    "baixa": false
   },
   "P9339-Q003": {
@@ -6194,6 +6132,13 @@
    "confianca": 0.89,
    "sim1": 0.1,
    "vizinho": 111054,
+   "baixa": true
+  },
+  "P9345-Q014": {
+   "subassunto": "A020-02",
+   "confianca": 0.58,
+   "sim1": 0.17,
+   "vizinho": 431078,
    "baixa": true
   },
   "P9345-Q015": {
@@ -7071,6 +7016,13 @@
    "vizinho": 107465,
    "baixa": true
   },
+  "P9357-Q020": {
+   "subassunto": "A014-02",
+   "confianca": 0.52,
+   "sim1": 0.17,
+   "vizinho": 350037,
+   "baixa": true
+  },
   "P9357-Q021": {
    "subassunto": "A067-02",
    "confianca": 0.48,
@@ -7134,6 +7086,13 @@
    "vizinho": 330077,
    "baixa": true
   },
+  "P9357-Q030": {
+   "subassunto": "A065-01",
+   "confianca": 0.3,
+   "sim1": 0.13,
+   "vizinho": 390027,
+   "baixa": true
+  },
   "P9357-Q031": {
    "subassunto": "A087-01",
    "confianca": 0.92,
@@ -7181,6 +7140,13 @@
    "confianca": 0.29,
    "sim1": 0.18,
    "vizinho": 1842,
+   "baixa": true
+  },
+  "P9357-Q038": {
+   "subassunto": "A085-01",
+   "confianca": 0.2,
+   "sim1": 0.07,
+   "vizinho": 119136,
    "baixa": true
   },
   "P9357-Q039": {
@@ -7918,12 +7884,40 @@
    "vizinho": 118563,
    "baixa": true
   },
+  "P9374-Q037": {
+   "subassunto": "A085-01",
+   "confianca": 0.55,
+   "sim1": 1.0,
+   "vizinho": 118593,
+   "baixa": false
+  },
+  "P9374-Q038": {
+   "subassunto": "A091-02",
+   "confianca": 0.55,
+   "sim1": 1.0,
+   "vizinho": 118594,
+   "baixa": false
+  },
   "P9374-Q040": {
    "subassunto": "A088-01",
    "confianca": 0.39,
    "sim1": 0.07,
    "vizinho": 690168,
    "baixa": true
+  },
+  "P9374-Q041": {
+   "subassunto": "A093-02",
+   "confianca": 0.58,
+   "sim1": 1.0,
+   "vizinho": 118596,
+   "baixa": false
+  },
+  "P9374-Q042": {
+   "subassunto": "A096-05",
+   "confianca": 0.65,
+   "sim1": 1.0,
+   "vizinho": 118597,
+   "baixa": false
   },
   "P9374-Q044": {
    "subassunto": "A099-01",
@@ -8070,6 +8064,13 @@
    "confianca": 0.63,
    "sim1": 0.21,
    "vizinho": 106863,
+   "baixa": true
+  },
+  "P9381-Q017": {
+   "subassunto": "A020-02",
+   "confianca": 0.89,
+   "sim1": 0.16,
+   "vizinho": 119930,
    "baixa": true
   },
   "P9381-Q019": {
@@ -8464,6 +8465,13 @@
    "vizinho": 119101,
    "baixa": true
   },
+  "P9413-Q022": {
+   "subassunto": "A021-04",
+   "confianca": 0.63,
+   "sim1": 0.23,
+   "vizinho": 120484,
+   "baixa": true
+  },
   "P9413-Q024": {
    "subassunto": "A022-02",
    "confianca": 0.49,
@@ -8625,19 +8633,26 @@
    "vizinho": 105900,
    "baixa": true
   },
-  "P9415-Q048-ESP": {
-   "subassunto": "A102-01",
-   "confianca": 0.51,
-   "sim1": 0.18,
-   "vizinho": 118905,
-   "baixa": true
-  },
   "P9415-Q046-ING": {
    "subassunto": "A100-01",
    "confianca": 0.86,
    "sim1": 0.77,
    "vizinho": 119053,
    "baixa": false
+  },
+  "P9415-Q047-ING": {
+   "subassunto": "A100-01",
+   "confianca": 0.76,
+   "sim1": 0.52,
+   "vizinho": 119053,
+   "baixa": false
+  },
+  "P9415-Q048-ESP": {
+   "subassunto": "A102-01",
+   "confianca": 0.51,
+   "sim1": 0.18,
+   "vizinho": 118905,
+   "baixa": true
   },
   "P9415-Q066": {
    "subassunto": "A005-01",
@@ -8884,6 +8899,13 @@
    "vizinho": 270471,
    "baixa": true
   },
+  "P9433-Q020": {
+   "subassunto": "A014-03",
+   "confianca": 0.38,
+   "sim1": 0.2,
+   "vizinho": 290105,
+   "baixa": true
+  },
   "P9433-Q024": {
    "subassunto": "A017-02",
    "confianca": 0.49,
@@ -8968,11 +8990,39 @@
    "vizinho": 330700,
    "baixa": true
   },
+  "P9433-Q051": {
+   "subassunto": "A090-02",
+   "confianca": 0.18,
+   "sim1": 0.1,
+   "vizinho": 119642,
+   "baixa": true
+  },
+  "P9433-Q052": {
+   "subassunto": "A087-03",
+   "confianca": 0.6,
+   "sim1": 1.0,
+   "vizinho": 119211,
+   "baixa": false
+  },
+  "P9433-Q053": {
+   "subassunto": "A090-02",
+   "confianca": 0.63,
+   "sim1": 1.0,
+   "vizinho": 119212,
+   "baixa": false
+  },
   "P9433-Q056": {
    "subassunto": "A002-02",
    "confianca": 0.12,
    "sim1": 0.07,
    "vizinho": 410128,
+   "baixa": true
+  },
+  "P9433-Q067": {
+   "subassunto": "A004-03",
+   "confianca": 0.32,
+   "sim1": 0.3,
+   "vizinho": 114621,
    "baixa": true
   },
   "P9433-Q072": {
@@ -9122,6 +9172,13 @@
    "vizinho": 510458,
    "baixa": true
   },
+  "P9449-Q002": {
+   "subassunto": "A001-01",
+   "confianca": 0.22,
+   "sim1": 0.18,
+   "vizinho": 160282,
+   "baixa": true
+  },
   "P9449-Q003": {
    "subassunto": "A047-04",
    "confianca": 0.4,
@@ -9232,6 +9289,20 @@
    "confianca": 0.37,
    "sim1": 0.18,
    "vizinho": 101884,
+   "baixa": true
+  },
+  "P9449-Q019": {
+   "subassunto": "A019-02",
+   "confianca": 0.61,
+   "sim1": 0.14,
+   "vizinho": 490339,
+   "baixa": true
+  },
+  "P9449-Q020": {
+   "subassunto": "A006-05",
+   "confianca": 0.29,
+   "sim1": 0.11,
+   "vizinho": 470456,
    "baixa": true
   },
   "P9449-Q021": {
@@ -9486,6 +9557,13 @@
    "vizinho": 750020,
    "baixa": true
   },
+  "P9449-Q049": {
+   "subassunto": "A100-01",
+   "confianca": 0.89,
+   "sim1": 0.11,
+   "vizinho": 750020,
+   "baixa": true
+  },
   "P9449-Q050": {
    "subassunto": "A088-03",
    "confianca": 0.21,
@@ -9549,6 +9627,13 @@
    "vizinho": 491215,
    "baixa": true
   },
+  "P9449-Q059": {
+   "subassunto": "A095-02",
+   "confianca": 0.19,
+   "sim1": 0.1,
+   "vizinho": 119294,
+   "baixa": true
+  },
   "P9449-Q060": {
    "subassunto": "A093-02",
    "confianca": 0.21,
@@ -9596,6 +9681,13 @@
    "confianca": 0.31,
    "sim1": 0.16,
    "vizinho": 6990,
+   "baixa": true
+  },
+  "P9449-Q067": {
+   "subassunto": "A113-01",
+   "confianca": 0.42,
+   "sim1": 0.12,
+   "vizinho": 110125,
    "baixa": true
   },
   "P9449-Q068": {
@@ -9673,6 +9765,13 @@
    "confianca": 0.38,
    "sim1": 0.19,
    "vizinho": 101334,
+   "baixa": true
+  },
+  "P9449-Q079": {
+   "subassunto": "A033-03",
+   "confianca": 0.42,
+   "sim1": 0.13,
+   "vizinho": 430245,
    "baixa": true
   },
   "P9449-Q080": {
@@ -10846,38 +10945,36 @@
   }
  },
  "classif_corrigidas": 0,
- "publica": "P9345 fora da prova completa (ver motivo em _fora): ['P9345-Q014']\nP9357 fora da prova completa (ver motivo em _fora): ['P9357-Q020']\nP9381 fora da prova completa (ver motivo em _fora): ['P9381-Q017']\nP9413 fora da prova completa (ver motivo em _fora): ['P9413-Q022']\nCOMENTÁRIOS A REFAZER (gabarito corrigido): [(118540, 'C', '->', 'anulada'), (118555, 'B', '->', 'C'), (118556, 'B', '->', 'D'), (118578, 'D', '->', 'anulada'), (118613, 'B', '->', 'anulada'), (118633, 'B', '->', 'C'), (118634, 'D', '->', 'B'), (118635, 'C', '->', 'D'), (118636, 'A', '->', 'D'), (118637, 'B', '->', 'D'), (118638, 'A', '->', 'B'), (118639, 'B', '->', 'D'), (118640, 'D', '->', 'A'), (118641, 'C', '->', 'B'), (118768, 'A', '->', 'D'), (118794, 'B', '->', 'C'), (118805, 'D', '->', 'B'), (118807, 'D', '->', 'A'), (118808, 'B', '->', 'C'), (118809, 'C', '->', 'D'), (118810, 'B', '->', 'A'), (118811, 'D', '->', 'C'), (118813, 'A', '->', 'C'), (118814, 'C', '->', 'A'), (118856, 'D', '->', 'B'), (118898, 'D', '->', 'A'), (118904, 'B', '->', 'A'), (118906, 'D', '->', 'C'), (118909, 'B', '->', 'D'), (118910, 'D', '->', 'A'), (118911, 'A', '->', 'B'), (118912, 'C', '->', 'D'), (118984, 'C', '->', 'A'), (119021, 'B', '->', 'D'), (119035, 'B', '->', 'D'), (119036, 'A', '->', 'anulada'), (119048, 'D', '->', 'C'), (119049, 'B', '->', 'A'), (119050, 'D', '->', 'C'), (119051, 'C', '->', 'D'), (119052, 'C', '->', 'B'), (119055, 'C', '->', 'B'), (119125, 'B', '->', 'A'), (119126, 'D', '->', 'C'), (119127, 'C', '->', 'B'), (119128, 'A', '->', 'C'), (119129, 'C', '->', 'D'), (119131, 'C', '->', 'A'), (119132, 'D', '->', 'B'), (119189, 'D', '->', 'A'), (119202, 'B', '->', 'A'), (119203, 'D', '->', 'B'), (119205, 'B', '->', 'A'), (119206, 'A', '->', 'B'), (119208, 'B', '->', 'A'), (119280, 'B', '->', 'C'), (119282, 'B', '->', 'C'), (119284, 'D', '->', 'A')]\nreextraídas: []\nver à mão: []\n{'título de área retirado': 0, 'novas': 890, 'pendentes (não publicadas)': 51, 'fora da prova completa (incertas)': 4, 'atualizadas': 774, 'gabarito corrigido': 58} ids novos [930000] … [930889]\n",
- "grava_classif": "classificadas 890 de 890 | sem: [] | área diferente da prova: [(930080, 'exatas', 'linguagens')]",
- "verifica": "OK P9324 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P9325 publicadas 35/35 (pendentes fora 25) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(930061, 'C', 'A'), (930064, 'B', 'A'), (930065, 'A', 'B'), (930066, 'C', 'B'), (930067, 'D', 'C')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9333 publicadas 59/59 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9339 publicadas 59/59 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9345 publicadas 59/59 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9351 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9357 publicadas 57/57 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9368 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9370 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9374 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9376 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9381 publicadas 83/83 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9388 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9390 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9394 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9396 publicadas 50/50 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9413 publicadas 95/95 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9415 publicadas 95/95 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9418 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9433 publicadas 93/93 (pendentes fora 3) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9447 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9449 publicadas 89/89 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9452 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9472 publicadas 62/62 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
+ "publica": "COMENTÁRIOS A REFAZER (gabarito corrigido): [(118540, 'C', '->', 'anulada'), (118555, 'B', '->', 'C'), (118556, 'B', '->', 'D'), (118578, 'D', '->', 'anulada'), (118613, 'B', '->', 'anulada'), (118633, 'B', '->', 'C'), (118634, 'D', '->', 'B'), (118635, 'C', '->', 'D'), (118636, 'A', '->', 'D'), (118637, 'B', '->', 'D'), (118638, 'A', '->', 'B'), (118639, 'B', '->', 'D'), (118640, 'D', '->', 'A'), (118641, 'C', '->', 'B'), (118768, 'A', '->', 'D'), (118794, 'B', '->', 'C'), (118805, 'D', '->', 'B'), (118807, 'D', '->', 'A'), (118808, 'B', '->', 'C'), (118809, 'C', '->', 'D'), (118810, 'B', '->', 'A'), (118811, 'D', '->', 'C'), (118813, 'A', '->', 'C'), (118814, 'C', '->', 'A'), (118856, 'D', '->', 'B'), (118898, 'D', '->', 'A'), (118904, 'B', '->', 'A'), (118906, 'D', '->', 'C'), (118909, 'B', '->', 'D'), (118910, 'D', '->', 'A'), (118911, 'A', '->', 'B'), (118912, 'C', '->', 'D'), (118984, 'C', '->', 'A'), (119021, 'B', '->', 'D'), (119035, 'B', '->', 'D'), (119036, 'A', '->', 'anulada'), (119048, 'D', '->', 'C'), (119049, 'B', '->', 'A'), (119050, 'D', '->', 'C'), (119051, 'C', '->', 'D'), (119052, 'C', '->', 'B'), (119055, 'C', '->', 'B'), (119125, 'B', '->', 'A'), (119126, 'D', '->', 'C'), (119127, 'C', '->', 'B'), (119128, 'A', '->', 'C'), (119129, 'C', '->', 'D'), (119131, 'C', '->', 'A'), (119132, 'D', '->', 'B'), (119189, 'D', '->', 'A'), (119202, 'B', '->', 'A'), (119203, 'D', '->', 'B'), (119205, 'B', '->', 'A'), (119206, 'A', '->', 'B'), (119208, 'B', '->', 'A'), (119280, 'B', '->', 'C'), (119282, 'B', '->', 'C'), (119284, 'D', '->', 'A')]\nreextraídas: []\nver à mão: []\n{'título de área retirado': 0, 'novas': 915, 'pendentes (não publicadas)': 33, 'atualizadas': 768, 'gabarito corrigido': 58} ids novos [930000] … [930914]\n",
+ "grava_classif": "classificadas 915 de 915 | sem: [] | área diferente da prova: [(930080, 'exatas', 'linguagens')]",
+ "verifica": "OK P9324 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P9325 publicadas 35/35 (pendentes fora 25) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(930061, 'C', 'A'), (930064, 'B', 'A'), (930065, 'A', 'B'), (930066, 'C', 'B'), (930067, 'D', 'C')] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9333 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9339 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9345 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9351 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9357 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9368 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9370 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9374 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9376 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9381 publicadas 84/84 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9388 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9390 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9394 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9396 publicadas 50/50 (pendentes fora 1) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9413 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9415 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9418 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9433 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9447 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9449 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9452 publicadas 96/96 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P9472 publicadas 62/62 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
  "verifica_ok": false,
  "tempo_s": {
   "baixa": 0.2,
   "extrai": 0.0,
-  "gabarito": 10.1,
-  "casa": 29.9,
-  "separa": 4.8,
-  "classifica": 60.5,
-  "publica": 19.7,
-  "verifica": 6.0
+  "gabarito": 8.9,
+  "casa": 26.6,
+  "separa": 2.6,
+  "classifica": 56.2,
+  "publica": 19.6,
+  "verifica": 5.0
  },
  "totais": {
-  "prontas": 1664,
-  "pendentes": 461,
-  "novas": 930,
-  "casadas": 775,
+  "prontas": 1683,
+  "pendentes": 443,
+  "novas": 937,
+  "casadas": 769,
   "do_banco_antigo": 0,
   "gab_corrigido": 59
  },
  "pendentes_por_tipo": {
   "prova vermelha": 410,
-  "alternativas": 15,
+  "alternativas": 10,
   "não extraída": 10,
-  "figura": 5,
   "fórmula": 4,
-  "texto depois das alternativas": 4,
-  "fora de propósito": 4,
-  "tabela": 4,
-  "símbolo": 3,
-  "gabarito": 2
+  "texto depois das alternativas": 3,
+  "símbolo": 2,
+  "tabela": 2,
+  "figura": 2
  }
 }
