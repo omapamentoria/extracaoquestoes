@@ -1,1 +1,250 @@
-{}
+{
+ "P8823-Q007": {
+  "motivo": "hífen de quebra de linha em “infe-rimos” (conferido no recorte da página 5): palavra é inferimos",
+  "alt_sub": {
+   "C": [
+    "infe-rimos",
+    "inferimos"
+   ]
+  }
+ },
+ "P8823-Q010": {
+  "motivo": "texto-base (Textos I e II, imagens recortadas): fonte do Texto II estava partida em duas e o endereço com hífens de quebra de linha; unida conforme a página 6",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}",
+    "{{fonte:2}}"
+   ]
+  ],
+  "fontes": [
+   "(Fonte: Garota da Telha, 28/04/2017. Disponível em: http://garotadatelha.[...].com/2017/04/cafe-amigas-e-terapia-combinacao.html. Acesso em: 23 out.2022)",
+   "(Fonte: Facebook de Bar Claymore [Curitiba-PR], 29/09/2018. Disponível em: https://pt-br.facebook.com/BarClaymore/photos/%C3%A0s-vezes-tomar-u-macerveja-com-teu-melhor-amigo-%C3%A9-a-melhor-terapia-quevoc%C3%AA-prec/1944921045588975/. Acesso em: 23 out. 2022)"
+  ]
+ },
+ "P8823-Q011": {
+  "motivo": "texto-base (Textos I e II, imagens recortadas): fonte do Texto II estava partida em duas e o endereço com hífens de quebra de linha; unida conforme a página 6",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}",
+    "{{fonte:2}}"
+   ]
+  ],
+  "fontes": [
+   "(Fonte: Garota da Telha, 28/04/2017. Disponível em: http://garotadatelha.[...].com/2017/04/cafe-amigas-e-terapia-combinacao.html. Acesso em: 23 out.2022)",
+   "(Fonte: Facebook de Bar Claymore [Curitiba-PR], 29/09/2018. Disponível em: https://pt-br.facebook.com/BarClaymore/photos/%C3%A0s-vezes-tomar-u-macerveja-com-teu-melhor-amigo-%C3%A9-a-melhor-terapia-quevoc%C3%AA-prec/1944921045588975/. Acesso em: 23 out. 2022)"
+  ]
+ },
+ "P8823-Q012": {
+  "motivo": "hífen real de “narrador-protagonista” quebrado entre linhas (página 7)",
+  "alt_sub": {
+   "E": [
+    "narrador- -protagonista",
+    "narrador-protagonista"
+   ]
+  }
+ },
+ "P8823-Q014": {
+  "motivo": "chamada do poema estava cortada no texto-base: na página 7 começa com “Leia o poema “Estrela azul”, de Rubenio Marcelo,”",
+  "statement_sub": [
+   [
+    "\\Apara responder às questões",
+    "Leia o poema “Estrela azul”, de Rubenio Marcelo, para responder às questões"
+   ]
+  ]
+ },
+ "P8823-Q015": {
+  "motivo": "chamada do poema estava cortada no texto-base: na página 7 começa com “Leia o poema “Estrela azul”, de Rubenio Marcelo,”",
+  "statement_sub": [
+   [
+    "\\Apara responder às questões",
+    "Leia o poema “Estrela azul”, de Rubenio Marcelo, para responder às questões"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "instante\\*\\*\\.\\*\\*$",
+    "instante."
+   ]
+  }
+ },
+ "P8823-Q017": {
+  "motivo": "matrizes A, B e A×B eram uma imagem na linha do enunciado; transcritas em KaTeX lendo a página 8 (conferido: x=-2, y=9, w=6, resultado 169)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As médias dos alunos de uma escola são calculadas por A × B. Se \\(A=\\begin{pmatrix}6&3\\\\y&6\\end{pmatrix}\\), \\(B=\\begin{pmatrix}2&x\\\\2&4\\end{pmatrix}\\), o valor de \\(A\\times B=\\begin{pmatrix}18&0\\\\30&w\\end{pmatrix}\\), \\((x+y+w)^{2}\\) é:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8823-Q024": {
+  "motivo": "expressão de X era imagem no meio da frase; transcrita em KaTeX lendo a página 10 (no denominador o expoente 384 aparece sem elevação no PDF; i^384, coerente com o gabarito)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número X é obtido pela expressão de números da unidade imaginária pertencentes ao conjunto dos números complexos, sendo \\(X=\\dfrac{\\left(i^{2050}-2i^{364}\\right)^{2}}{i^{384}}\\).\n\nSobre esse número, é correto o que se afirma em:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8823-Q025": {
+  "motivo": "hífen real de “localiza-se” quebrado entre linhas (página 10)",
+  "alt_sub": {
+   "E": [
+    "localiza- -se",
+    "localiza-se"
+   ]
+  }
+ },
+ "P8823-Q028": {
+  "motivo": "√ da diagonal (9√3 cm) era imagem solta no começo; posta no lugar, em KaTeX (página 12)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "cuja diagonal mede 9 cm",
+    "cuja diagonal mede \\(9\\sqrt{3}\\) cm"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8823-Q030": {
+  "motivo": "fração (1+i)²/(2−i) e as frações 2/5 das alternativas eram imagens/desenho; transcritas em KaTeX lendo a página 13 (conferido: resultado 2/5·(−1+2i))",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma aula de circuitos elétricos, o professor faz uma revisão de números complexos com seus alunos e passa a seguinte situação:\n\nao fazer a divisão \\(\\dfrac{(1+i)^{2}}{2-i}\\), o resultado encontrado é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2}{5}\\) (1 + 2i).",
+   "B": "\\(\\dfrac{2}{5}\\) (1 - 2i).",
+   "C": "\\(\\dfrac{2}{5}\\) (-1 - 2i).",
+   "D": "\\(\\dfrac{2}{5}\\) (-1 - i).",
+   "E": "\\(\\dfrac{2}{5}\\) (-1 + 2i)."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8823-Q032": {
+  "motivo": "figura estava antes do enunciado; no PDF (página 13) o enunciado vem primeiro e a figura depois",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a imagem a seguir, que mostra uma cadeia alimentar terrestre, e assinale a alternativa correta.\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P8823-Q034": {
+  "motivo": "hífen de quebra de linha em “espon-giocele” (página 14): espongiocele",
+  "statement_sub": [
+   [
+    "espon-giocele",
+    "espongiocele"
+   ]
+  ]
+ },
+ "P8823-Q036": {
+  "motivo": "“dis-pensador” é quebra de linha; fonte da foto estava partida (texto solto + fonte) e foi unida conforme a página 14",
+  "statement_sub": [
+   [
+    "dis-pensador",
+    "dispensador"
+   ],
+   [
+    "\\(Disponível: <https://img\\.freepik\\.com/fotos-premium/dispensa-\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(Disponível: <https://img.freepik.com/fotos-premium/dispensador-de-cloro-quimico-para-piscina-externa_716494-229.jpg?w=1060>. Acesso: 30 de out. 2022)"
+  ]
+ },
+ "P8823-Q038": {
+  "motivo": "símbolo J (joule) desenhado em “4,0 J/g . ºC” e letra solta “J” na frase; conferido na página 14",
+  "statement_sub": [
+   [
+    "4,0 /g \\. ºC",
+    "4,0 J/g . ºC"
+   ],
+   [
+    "umaJ variação",
+    "uma variação"
+   ]
+  ]
+ },
+ "P8823-Q040": {
+  "motivo": "carga elementar “e” desenhada (“e = 1,6 x 10-19 C”), “durante o” colado e expoentes das alternativas A, C, E sem elevação; figura posta depois do enunciado como na página 15",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao fazer um experimento sobre corrente elétrica, o professor X demonstrou graficamente que a intensidade da corrente elétrica em um condutor metálico é variável e se modifica ao longo do tempo. Analisando o gráfico que segue e sendo o módulo da carga elementar e = 1,6 x 10<sup>-19</sup> C, assinale qual é o número de elétrons que atravessa uma secção do condutor durante o tempo descrito.\n\n{{img:1}}"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "1018",
+    "10<sup>18</sup>"
+   ],
+   "C": [
+    "1017",
+    "10<sup>17</sup>"
+   ],
+   "E": [
+    "1018",
+    "10<sup>18</sup>"
+   ]
+  }
+ },
+ "P8823-Q049": {
+  "motivo": "figura estava antes do enunciado; no PDF (página 18) o enunciado vem primeiro e a figura depois",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise os climogramas A e B e assinale a alternativa correta.\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P8823-Q044": {
+  "motivo": "item (3) da lista estava partido pela quebra de linha; unido (página 16)",
+  "statement_sub": [
+   [
+    "formando ácido\\n\\nsulfúrico fumegante",
+    "formando ácido sulfúrico fumegante"
+   ]
+  ]
+ },
+ "P8823-Q050": {
+  "motivo": "endereço da fonte com hífens de quebra de linha (página 18); slug real: ...questiona-decisao...horas-nos-jogos-da-copa",
+  "fontes": [
+   "(Fonte: ZULKE, A. Movimento sindical questiona decisão do Santander sobre compensação de horas nos jogos da Copa. Sindbancários. 08 de nov. 2022. Disponível em: sindbancarios.org.br/index.php/movimento-sindical-questiona-decisao-do-santander-sobre-compensacao-de-horas-nos-jogos-da-copa/)"
+  ]
+ },
+ "P8823-Q052": {
+  "motivo": "“ja-maicana” é quebra de linha (jamaicana); “influenciados-por” tem hífen impresso no PDF e foi mantido; “anti-consumista” e “anti-imperialista” são hífens reais (página 19)",
+  "alt_sub": {
+   "A": [
+    "ja-maicana",
+    "jamaicana"
+   ]
+  }
+ },
+ "P8823-Q054": {
+  "motivo": "hífen real de “mato-grossenses” quebrado entre linhas (página 20)",
+  "alt_sub": {
+   "C": [
+    "mato- -grossenses",
+    "mato-grossenses"
+   ]
+  }
+ }
+}
