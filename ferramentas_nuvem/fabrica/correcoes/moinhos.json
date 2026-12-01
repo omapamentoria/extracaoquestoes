@@ -1,0 +1,285 @@
+{
+ "P6373-Q013": {
+  "motivo": "alternativas desenhadas (frações) transcritas lendo o recorte: 50/243, 49/243, 17/81, 16/81, 47/243",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{50}{243}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{49}{243}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{17}{81}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{16}{81}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{47}{243}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6373-Q017": {
+  "motivo": "trecho desenhado transcrito lendo o recorte (sen α = 1/3); alternativas desenhadas transcritas: 25√5, 48, 49, 36√2, 50 cm; figura (img 1) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n, o perímetro.*",
+    "\n\nSabendo que \\(\\operatorname{sen}\\alpha=\\frac{1}{3}\\), o perímetro do quadrado PQRS é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(25\\sqrt{5}\\) cm"
+   ],
+   [
+    "B",
+    "48 cm"
+   ],
+   [
+    "C",
+    "49 cm"
+   ],
+   [
+    "D",
+    "\\(36\\sqrt{2}\\) cm"
+   ],
+   [
+    "E",
+    "50 cm"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6373-Q018": {
+  "motivo": "trecho desenhado transcrito lendo o recorte (PS = 5 cm; segmento SQ); a figura (img 1) traz também a frase 'modo que os ângulos PŜQ e PQ̂R, em destaque laranja na figura, têm a mesma medida' e foi mantida; alternativas desenhadas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\n\\nSabendo que = 5 cm.*",
+    "\n\nSabendo que PS = 5 cm, SR = 4 cm e RQ = 3 cm, a medida do segmento \\(\\overline{SQ}\\) é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\sqrt{5}\\) cm"
+   ],
+   [
+    "B",
+    "\\(2\\sqrt{2}\\) cm"
+   ],
+   [
+    "C",
+    "\\(1{,}5\\sqrt{2}\\) cm"
+   ],
+   [
+    "D",
+    "\\(\\sqrt{15}\\) cm"
+   ],
+   [
+    "E",
+    "5 cm"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6373-Q019": {
+  "motivo": "alternativas desenhadas transcritas lendo o recorte: 2, 2√2, 4, √2, √2/2",
+  "alternativas_lista": [
+   [
+    "A",
+    "2"
+   ],
+   [
+    "B",
+    "\\(2\\sqrt{2}\\)"
+   ],
+   [
+    "C",
+    "4"
+   ],
+   [
+    "D",
+    "\\(\\sqrt{2}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{\\sqrt{2}}{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6373-Q027": {
+  "motivo": "hífen de quebra de linha desfeito (lido no recorte): rece-bê-los → recebê-los",
+  "texto_sub": [
+   [
+    "rece-bê-los",
+    "recebê-los"
+   ]
+  ]
+ },
+ "P6373-Q040": {
+  "motivo": "símbolos desenhados transcritos lendo o recorte (vetores P e v); proposta de Redação (textos 1 a 3, fontes e rascunho) colada depois da alternativa E removida, pois não é da questão; hífen de quebra desfeito (car-ga → carga)",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{fonte:1\\}\\}.*\\{\\{fonte:3\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Uma partícula de peso e eletrizada positivamente com car-\\n\\nga q foi lançada horizontalmente com velocidade ,",
+    "Uma partícula de peso \\(\\vec{P}\\) e eletrizada positivamente com carga q foi lançada horizontalmente com velocidade \\(\\vec{v}\\),"
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6377-Q006": {
+  "motivo": "soneto de Florbela Espanca (texto-base das questões 7 a 10) e a frase de apresentação dele estavam coladas depois da alternativa E e a fonte dele no enunciado: removidos desta questão (conferido no recorte); o texto-base foi ligado às Q07–Q10 por 05_textos_base.py",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:\\d+\\}\\}",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)ganância\\. Leia.*",
+    "ganância."
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6377-Q018": {
+  "motivo": "trecho desenhado transcrito lendo o recorte: cos θ = √7/4; rótulo solto e '4' soltos removidos",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\\\\\(\\\\sqrt\\{7\\}\\\\\\).*",
+    "\n\nSabendo que \\(\\cos\\theta=\\frac{\\sqrt{7}}{4}\\), a área do paralelogramo é igual a"
+   ]
+  ]
+ },
+ "P6377-Q025": {
+  "motivo": "hífen de quebra de linha desfeito (lido no recorte): distópi-cos → distópicos",
+  "texto_sub": [
+   [
+    "distópi-cos",
+    "distópicos"
+   ]
+  ]
+ },
+ "P6377-Q035": {
+  "motivo": "crédito da capa do livro (endereço solto) passado para fonte, conferido no recorte",
+  "statement_sub": [
+   [
+    "\\(https://books\\.google\\.com\\.br\\)",
+    "{{fonte:1}}"
+   ]
+  ],
+  "fontes": [
+   "(https://books.google.com.br)"
+  ]
+ },
+ "P6377-Q036": {
+  "motivo": "hífen de quebra de linha desfeito (lido no recorte): pare-dões → paredões",
+  "texto_sub": [
+   [
+    "pare-dões",
+    "paredões"
+   ]
+  ]
+ },
+ "P6377-Q040": {
+  "motivo": "alternativas desenhadas (circuitos A–E, E = img 5) conferidas no recorte; proposta de Redação (textos 1 a 4, fontes e rascunho) colada depois da alternativa E e fontes soltas no enunciado removidas, pois não são da questão",
+  "statement_sub": [
+   [
+    "(?s)\\A\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "{{img:5}}"
+  }
+ },
+ "P6373-Q016": {
+  "motivo": "enunciado embaralhado (frase partida em colunas e fração desenhada em imagem) refeito lendo a página: pontos (1, 21/4) e (4, 3)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, a reta que passa pelos pontos de coordenadas \\(\\left(1,\\frac{21}{4}\\right)\\) e (4, 3) delimita, com os eixos coordenados, um triângulo de área"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6377-Q019": {
+  "motivo": "alternativas com parênteses soltos e termos fora de ordem (2ª e 3ª) refeitas lendo a página: (11+√3), (10+4√3), (12+2√3), (9+3√3), (8+5√3) cm²; '( )' solto no fim do enunciado removido",
+  "statement_sub": [
+   [
+    "\\n\\n\\(\\s*\\n\\)\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\((11+\\sqrt{3})\\) cm<sup>2</sup>"
+   ],
+   [
+    "B",
+    "\\((10+4\\sqrt{3})\\) cm<sup>2</sup>"
+   ],
+   [
+    "C",
+    "\\((12+2\\sqrt{3})\\) cm<sup>2</sup>"
+   ],
+   [
+    "D",
+    "\\((9+3\\sqrt{3})\\) cm<sup>2</sup>"
+   ],
+   [
+    "E",
+    "\\((8+5\\sqrt{3})\\) cm<sup>2</sup>"
+   ]
+  ]
+ }
+}

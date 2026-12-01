@@ -64,3 +64,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UNISA Medicina (PR #55, sem merge):** 9 provas objetivas completas, 0 pendentes. Fora por decisão: Prova I discursiva e redação. Nada em aberto.
 
 - **Beneficência Portuguesa (01/12/2026, ramo `claude/fabrica-beneficencia`, parte 63, ids 670000+):** 1 prova objetiva completa (2027, Prova II, 40/40 questões, todas novas, gabarito 100% igual ao oficial). Fora por decisão: Prova I discursiva, critérios da discursiva e da redação. Nada em aberto.
+## Moinhos de Vento (01/12/2026, sessão fábrica-moinhos): PRONTA, espera o coordenador conferir e fazer o merge do PR
+- **2 provas objetivas completas (Prova II 2026.1 e 2026.2), 80 questões novas** (ids 650000–650079, parte 62, ramo `claude/fabrica-moinhos`): `MOINHOS DE VENTO 2026 1º semestre - dia 1` e `2º semestre`. Gabarito oficial, 0 corrigidos, classificação conferida à mão. Sem pendências. Fora por serem discursivas: Prova I e redação.
