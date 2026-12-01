@@ -10,11 +10,11 @@ for q in Q:
     if o.startswith('P8240-'):
         n=int(o.split('-Q')[1])
         if n in ESP: q['idioma']='espanhol'
-        q['prova_completa']=NOME; q['prova_completa_ordem']=str(n); out.append(q)
+        q['prova_completa']=NOME; q['prova_completa_ordem']=n; out.append(q)
     elif o.startswith('P8241-'):
         n=int(o.split('-Q')[1])
         if n in ING_ORIG:
-            m=ESP[ING_ORIG.index(n)]; q['idioma']='inglês'; q['prova_completa']=NOME; q['prova_completa_ordem']=str(m); q['number']=str(m); out.append(q)
+            m=ESP[ING_ORIG.index(n)]; q['idioma']='inglês'; q['prova_completa']=NOME; q['prova_completa_ordem']=m; q['number']=str(m); out.append(q)
     else: out.append(q)
 json.dump(out,open(P,'w'),ensure_ascii=False,**({'separators':(', ',': ')} if compact else {'indent':1}))
 print(len(Q),'->',len(out))
