@@ -46,7 +46,7 @@ OUT = os.path.join(B, "questoes", P["vestibular"] or "outros", P["ano"] or "sem_
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True); os.makedirs(os.path.join(OUT, "revisao"), exist_ok=True)
 DPI_FIG = 300; DPI_DET = 100
 RE_Q_ENEM = re.compile(r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s+0*(\d{1,3})\b" if not OCR else r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # PUC-SP 2018: "• Questão 5 •"   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
-RE_Q_NUM = re.compile(r"^0*(\d{1,3})\s*(?:[.)–-]+\s+\S|[.)]+(?=[A-Za-zÀ-ÿ“\"(])|[.]\s*$)")   # "43.Observe" (UPE: sem espaco depois do ponto)
+RE_Q_NUM = re.compile(r"^0*(\d{1,3})\s*(?:[.)–-]+\s+\S|[.)]+(?=[A-Za-zÀ-ÿ“\"(])|[.]\s*$"+(r"|\s*$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "43.Observe" (UPE: sem espaco depois do ponto)
 RE_IDIOMA = re.compile(r"(?i)(op[çc][ãa]o|opci[óo]n)\W*(de\W*)?(l[íi]ngua\W*)?(estrangeira\W*)?(ingl[êe]s|espanhol|español)")
 RE_AREA = re.compile(r"(?i)^(CI[ÊE]NCIAS|MATEM[ÁA]TICA|LINGUAGENS|QUEST[ÕO]ES DE)\b")
 # "Texto para as questoes 02 e 03", "TEXTO PARA AS QUESTOES DE 04 A 06"
@@ -143,7 +143,7 @@ def cand_cabecalho(l):
     m = RE_Q_NUM.match(t)
     if m and not l.get("pequena"): out.append(("ponto", int(m.group(1))))
     # (ou "24." sozinho na linha, ENEM 2004)
-    if len(ws) == 1 and re.fullmatch(r"0*\d{1,3}\.?", t) and ws[0]["bold"] and 0.85 * CORPO <= l["size"] <= 2 * CORPO: out.append(("solto", int(t.rstrip("."))))
+    if len(ws) == 1 and re.fullmatch(r"0*\d{1,3}\.?", t) and (ws[0]["bold"] or os.environ.get("NUM_SOZINHO")) and 0.85 * CORPO <= l["size"] <= 2 * CORPO: out.append(("solto", int(t.rstrip("."))))
     # numero entre chaves "{ 02 }" em negrito (FUVEST 2025-2026)
     m = re.match(r"\{\s*0*(\d{1,3})\s*\}(\s|$)", t)
     if m and any(w["bold"] for w in ws): out.append(("chave", int(m.group(1))))
@@ -154,9 +154,10 @@ def cand_cabecalho(l):
     # destacado: em negrito (e o texto nao) ou maior que o texto
     if len(ws) >= 2:
         w0_, w1_ = sorted(ws, key=lambda w: w["x0"])[:2]
-        if re.fullmatch(r"0*\d{1,3}", w0_["text"]) and ((w0_["bold"] and not w1_["bold"]) or w0_["size"] >= 1.15 * w1_["size"]) \
+        if re.fullmatch(r"0*\d{1,3}", w0_["text"]) and ((w0_["bold"] and not w1_["bold"]) or w0_["size"] >= 1.15 * w1_["size"] or os.environ.get("NUM_SOZINHO")) \
                 and w1_["x0"] - w0_["x1"] < 3 * w1_["size"] and not re.fullmatch(r"[\d.,%]+", w1_["text"]):
             out.append(("lead", int(w0_["text"])))
+            if os.environ.get("NUM_SOZINHO"): out.append(("ponto", int(w0_["text"])))
     return out
 def eh_cabecalho(l):
     """numero da questao se a linha e o cabecalho de uma questao (no formato desta prova), senao None"""
@@ -853,7 +854,7 @@ for pg in paginas:
         for l in agrupa_linhas(sub, CORPO):
             l["col"] = (r[0], r[1]); l["reg"] = ri; l["pg"] = pg["n"]; pg["linhas"].append(l)
             if os.environ.get("DEBUGLIN") and pg["n"] == int(os.environ["DEBUGLIN"]): print("DBGL", ri, round(l["top"]), l["size"], [w["text"] for w in l["ws"]][:8])
-RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú])")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
+RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú]"+(r"|\d{1,3}$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
 def chave_rep(l):
     return (frozenset(re.sub(r"\d+", "", w["text"]) for w in l["ws"]) - {""}, round(l["top"] / 10))
 rep = collections.Counter()

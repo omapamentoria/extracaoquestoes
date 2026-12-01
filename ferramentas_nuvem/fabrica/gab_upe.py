@@ -3,7 +3,7 @@
 # sob o titulo "Inglês Espanhol" = duas letras (inglês, espanhol). Devolve {(numero, idioma|None): letra|"anulada"} como o gab_enem.
 # Uso: gab_upe.py <gabarito.pdf>   -> imprime numero idioma letra
 import re,subprocess,sys
-TOK=r"(?:\d{1,3}|[A-E]|NULA|ANULADA|\*)"
+TOK=r"(?:\d{1,3}|[A-E]|NULA|ANULADA|\*|∗)"
 def _idioma(nome):
     n=nome.upper()
     return "inglês" if n.startswith("INGL") else "espanhol" if n.startswith("ESPANHOL") else None
@@ -26,7 +26,7 @@ def le(pdf,cor=None):
         grupos=[]
         for x,p in toks:
             if x.isdigit(): grupos.append([int(x),p,[]])
-            elif grupos: grupos[-1][2].append(("anulada" if x in ("NULA","ANULADA","*") else x,p))
+            elif grupos: grupos[-1][2].append(("anulada" if x in ("NULA","ANULADA","*","∗") else x,p))
         for n,p,ls in grupos:
             if len(ls)==2: g.setdefault((n,"inglês"),ls[0][0]); g.setdefault((n,"espanhol"),ls[1][0]); continue
             if len(ls)!=1: continue
