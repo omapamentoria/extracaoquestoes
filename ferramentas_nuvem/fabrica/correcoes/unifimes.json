@@ -238,11 +238,7 @@
   "motivo": "apos_alternativas removido (texto-base de outra questão)",
   "apos_alternativas": ""
  },
- "_fora": {
-  "P7240-Q039": "a figura (onda senoidal sobre malha quadriculada, essencial para resolver) não foi extraída: o banco só tem uma tabela vazia no lugar e não há imagem; sem a figura a questão não é publicável",
-  "P7231-Q036": "alternativas A-E são gráficos que não aparecem no recorte (só os rótulos (A)-(E) na margem; extrator deixou as 5 vazias): impossível transcrever/recortar com certeza",
-  "P7190-Q040": "alternativas A-E são esquemas (figuras) com a lista de imagens incompleta (4 imagens para 5 alternativas; a E ficou misturada com 'RedAçãO'), enunciado com restos de legenda da figura e fontes 2-4 do bloco de redação; precisa de recorte manual das figuras (caso de figura, não de símbolo)"
- },
+ "_fora": {},
  "P7190-Q039": {
   "motivo": "alternativas A-D são figuras (img2-5) e E é a figura img6 (a palavra RASCUNHO do rodapé veio grudada na E e sai); lido no recorte",
   "alternativas": {
@@ -757,12 +753,6 @@
  },
  "P7195-Q001": {
   "motivo": "sem hífen a corrigir; o soneto de Marquesa de Alorna (texto-base das questões 02 a 05) e a fonte 2 estavam grudados depois das alternativas e saem; recorte confere (cartum + alternativas)",
-  "statement_sub": [
-   [
-    "\\n\\n\\{\\{fonte:2\\}\\}",
-    ""
-   ]
-  ],
   "apos_alternativas": "",
   "fontes": [
    "(Richard Bittencourt. *Í, Fala, Fí!*, 2022.)"
@@ -807,12 +797,6 @@
  },
  "P7215-Q006": {
   "motivo": "sem hífen a corrigir; o conto 'As três idades' (texto-base 07 a 09), o cabeçalho 'Leia o conto...' grudado na E e a fonte 2 saem desta questão",
-  "statement_sub": [
-   [
-    "\\n\\n\\{\\{fonte:2\\}\\}",
-    ""
-   ]
-  ],
   "alternativas": {
    "E": "Modernismo."
   },
@@ -895,5 +879,22 @@
     "herdavam"
    ]
   }
+ },
+ "_nao_casa": {
+  "P7202-Q018": [
+   690175
+  ],
+  "P7209-Q015": [
+   690110
+  ]
+ },
+ "P7240-Q039": {
+  "motivo": "figura (onda senoidal sobre malha) recortada do PDF e conferida no recorte; tabela vazia do extrator removida"
+ },
+ "P7190-Q040": {
+  "motivo": "figuras recortadas do PDF (figura do enunciado e esquemas A–E) e conferidas visualmente; texto da redação removido da questão"
+ },
+ "P7231-Q036": {
+  "motivo": "gráficos A–E (vetoriais) recortados da página 19 e conferidos; vetores F_el e P escritos em KaTeX"
  }
 }

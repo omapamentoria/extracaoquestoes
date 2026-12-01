@@ -86,3 +86,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## UNIFUNEC Medicina (fábrica v2, 01/12/2026) — PR #65 no Banco-de-questoes (sem merge)
 - 5 provas da Prova II objetiva (2023–2027, 40 questões), 200/200 publicadas e completas, 0 pendentes, gabarito = oficial (0 corrigidos, 0 anuladas). Pendência: 2022 não tem Prova II no Drive (só discursiva).
+## UNIFIMES Medicina (fábrica v2, parte 64, ids 690000–690519)
+- 13 provas objetivas (Prova II; Mineiros e Trindade, 2024–2027), 520/520 publicadas, 13 completas (`UNIFIMES 2025 2º semestre Trindade - dia 1`), gabarito = oficial (Versão 1), 0 anuladas, 0 gabaritos corrigidos. PR #66 no Banco (sem merge).
+- Sem pendências. Fora de propósito: Prova I (discursiva), redação e critérios; duplicatas (versão 4 de 2024.1 Mineiros; cópias de 2025.1 Trindade). Ferramentas: `ferramentas_nuvem/fabrica/mutirao_unifimes/` (01_textos_base.py antes do `roda_lote.py --lote unifimes`, sem `--reextrai`; correções em `correcoes/unifimes*.json/.txt`; ajuste de catálogo `_banco/catalogo_drive2/2064_unifimes_ajustes.json`; depois aplicar `unifimes_classif.txt` com `grava_classif.py`, porque o roda_lote só classifica questão sem classificação).
