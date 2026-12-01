@@ -12,7 +12,7 @@ PIDS=sorted({o.split('-Q')[0] for o in Q})
 RX=re.compile(r'((?:Leia|Examine|Observe|Considere|Analise|Releia|Para responder)[^.]{0,330}?quest(?:ões|ão)\s+(?:de\s+)?(\d{1,2})\s*(?:a|e)\s*(\d{1,2}))',re.S)
 for p in PIDS:
     t=subprocess.run(['pdftotext','-raw',R+'/'+CAT[p]['caminho'],'-'],capture_output=True,text=True).stdout.replace('\xad','')
-    t=re.sub(r'-\n(?=[a-zà-ú])','',t); t=re.sub(r'\s+',' ',t)
+    t=t.replace('ﬁ','fi').replace('ﬂ','fl').replace('ﬀ','ff'); t=re.sub(r'-\n(?=[a-zà-ú])','',t); t=re.sub(r'\s+',' ',t)
     vistos=set(); print('==',p,len(PIDS))
     for m in RX.finditer(t):
         a,b=int(m.group(2)),int(m.group(3)); 

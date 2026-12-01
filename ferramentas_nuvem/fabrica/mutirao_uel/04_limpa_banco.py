@@ -12,23 +12,24 @@ def solo_por_prova():
             for m in re.finditer(r'(?m)^[ \t]*(\d{1,2})[ \t]*$',t): c[q['origem_texto'].split('-')[0]][m.group(1)]+=1
     return {p:{n for n,k in cc.items() if k>=8} for p,cc in c.items()}
 SOLO=solo_por_prova(); n=0
-def limpa(t,solo):
+def limpa(t,solo,num=0):
     o=t
     t=WM.sub('',t)
     t=re.sub(r'(?m)^[ \t]*\d{1,2} /[ \t]*(?:\n|$)','',t)           # rodapé "12 /" sozinho
     t=re.sub(r'(?m)^[ \t]*\d{1,2} / ?(?=\S)','',t)                  # rodapé colado no início da linha
     t=re.sub(r'(?<=\S) \d{1,2} / (?=[a-zà-ú])',' ',t)               # rodapé no meio da frase
     for s in solo: t=re.sub(r'(?m)^[ \t]*%s[ \t]*(?:\n|$)'%s,'',t)
+    if num: t=re.sub(r'(?m)^[ \t]*%d (?=[A-ZÀ-Úa-zà-ú“"(])'%num,'',t)      # número da própria questão colado no início do enunciado
     t=re.sub(r'\n{3,}','\n\n',t); t=re.sub(r'(?m)[ \t]+$','',t) if False else t
     return t.strip() if t!=o else o
 for q in Q:
     solo=SOLO.get(q['origem_texto'].split('-')[0],set())
     for k in ('statement','apos_alternativas'):
         if q.get(k): 
-            v=limpa(q[k],solo)
+            v=limpa(q[k],solo,int(q['origem_texto'].split('-Q')[1]))
             if v!=q[k]: q[k]=v; n+=1
     for a in q['alternativas']:
-        v=limpa(a['texto'],solo)
+        v=limpa(a['texto'],solo,0)
         if v!=a['texto']: a['texto']=v; n+=1
 json.dump(Q,open(P,'w'),ensure_ascii=False,**({'separators':(', ',': ')} if compact else {'indent':1}))
 print('campos limpos',n,'números soltos por prova',SOLO)
