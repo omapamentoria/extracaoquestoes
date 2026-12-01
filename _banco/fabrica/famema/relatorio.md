@@ -1,6 +1,6 @@
 # Fábrica v2 — lote famema
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 30/11/2026 20:57 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:08 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -21,18 +21,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/famema/`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 249; confiança baixa (para confirmar): 11
+- classificadas: 249; confiança baixa (para confirmar): 10
 
 ## Tempo de cada etapa
 
-- baixa: 0.1 s
+- baixa: 0.9 s
 - extrai: 0.0 s
-- gabarito: 1.1 s
-- casa: 4.7 s
+- gabarito: 1.5 s
+- casa: 8.3 s
 - separa: 0.0 s
-- classifica: 22.2 s
-- publica: 8.4 s
-- verifica: 3.7 s
+- classifica: 29.6 s
+- publica: 10.8 s
+- verifica: 4.1 s
 
 ## Verificação
 

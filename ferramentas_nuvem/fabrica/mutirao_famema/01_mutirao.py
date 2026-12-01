@@ -77,7 +77,7 @@ for o,t in {"P7769-Q013":"arquibancada com as medidas e 'fora de escala' impress
 M("P7771-Q010","o texto depois da E é só o título da área seguinte (Matemática)",apos_alternativas="")
 M("P7771-Q035","o texto depois da E é só o título da área seguinte (Física)",apos_alternativas="")
 M("P7786-Q033","o texto depois da E é o texto-base das questões 34 e 35 (a canção), não desta",apos_alternativas="")
-M("P7780-Q002","o texto depois da E é o poema das questões 03–05 (texto-base delas): sai do fim desta questão",apos_alternativas="",alt_sub={"E":[r"\s*Leia o poema do poeta romântico Fagundes Varela.*",""]})
+M("P7780-Q002","o texto depois da E é o poema das questões 03–05 (texto-base delas): sai do fim desta questão",apos_alternativas="")
 M("P7771-Q030","o texto depois da E é o título 'Língua Inglesa' e o texto-base das questões em inglês (outras questões): sai do fim desta",apos_alternativas="",alt_sub={"E":[r"\s*\*\*Língua Inglesa\*\*",""]})
 # ---- hifens
 M("P7786-Q025","hífen conferido no recorte: 'hemisférica' e 'sul-americano' (a quebra de linha estava no PDF)",texto_sub=[["he-misférica","hemisférica"],["sul- -americano","sul-americano"]])

@@ -705,36 +705,36 @@
   },
   "P7771-Q031": {
    "subassunto": "A100-01",
-   "confianca": 1.0,
-   "sim1": 1.0,
+   "confianca": 0.93,
+   "sim1": 0.48,
    "vizinho": 550198,
    "baixa": false
   },
   "P7771-Q032": {
    "subassunto": "A100-01",
    "confianca": 1.0,
-   "sim1": 1.0,
+   "sim1": 0.47,
    "vizinho": 550199,
    "baixa": false
   },
   "P7771-Q033": {
    "subassunto": "A100-01",
-   "confianca": 0.94,
-   "sim1": 1.0,
+   "confianca": 0.92,
+   "sim1": 0.31,
    "vizinho": 550200,
    "baixa": false
   },
   "P7771-Q034": {
    "subassunto": "A100-01",
-   "confianca": 0.77,
-   "sim1": 1.0,
+   "confianca": 0.92,
+   "sim1": 0.27,
    "vizinho": 550201,
    "baixa": false
   },
   "P7771-Q035": {
    "subassunto": "A100-01",
-   "confianca": 1.0,
-   "sim1": 1.0,
+   "confianca": 0.84,
+   "sim1": 0.29,
    "vizinho": 550219,
    "baixa": false
   },
@@ -1063,28 +1063,28 @@
   "P7780-Q002": {
    "subassunto": "A087-03",
    "confianca": 1.0,
-   "sim1": 0.9,
+   "sim1": 1.0,
    "vizinho": 550226,
    "baixa": false
   },
   "P7780-Q003": {
    "subassunto": "A093-02",
-   "confianca": 0.67,
-   "sim1": 1.0,
+   "confianca": 0.46,
+   "sim1": 0.38,
    "vizinho": 550040,
    "baixa": false
   },
   "P7780-Q004": {
    "subassunto": "A095-01",
-   "confianca": 0.67,
-   "sim1": 1.0,
+   "confianca": 0.64,
+   "sim1": 0.47,
    "vizinho": 550041,
    "baixa": false
   },
   "P7780-Q005": {
    "subassunto": "A093-02",
-   "confianca": 0.51,
-   "sim1": 1.0,
+   "confianca": 0.5,
+   "sim1": 0.59,
    "vizinho": 550042,
    "baixa": false
   },
@@ -1153,16 +1153,16 @@
   },
   "P7780-Q015": {
    "subassunto": "A012-01",
-   "confianca": 0.49,
-   "sim1": 0.15,
-   "vizinho": 1332,
-   "baixa": true
+   "confianca": 0.74,
+   "sim1": 1.0,
+   "vizinho": 550247,
+   "baixa": false
   },
   "P7780-Q016": {
    "subassunto": "A007-01",
-   "confianca": 0.8,
-   "sim1": 0.36,
-   "vizinho": 3402,
+   "confianca": 0.86,
+   "sim1": 1.0,
+   "vizinho": 550248,
    "baixa": false
   },
   "P7780-Q017": {
@@ -1566,15 +1566,15 @@
   },
   "P7786-Q034": {
    "subassunto": "A100-02",
-   "confianca": 0.82,
-   "sim1": 1.0,
+   "confianca": 0.91,
+   "sim1": 0.66,
    "vizinho": 550097,
    "baixa": false
   },
   "P7786-Q035": {
    "subassunto": "A100-02",
-   "confianca": 0.73,
-   "sim1": 1.0,
+   "confianca": 0.71,
+   "sim1": 0.7,
    "vizinho": 550098,
    "baixa": false
   },
@@ -2175,19 +2175,18 @@
   }
  },
  "classif_corrigidas": 0,
- "publica": "reextraídas: []\nver à mão: []\n{'atualizadas': 31, 'título de área retirado': 0, 'novas (id já usado numa rodada anterior)': 247, 'novas': 249} ids novos [550206] … [550246]\n",
- "grava_classif": "classificadas 2 de 249 | sem: [] | área diferente da prova: []",
+ "publica": "reextraídas: []\nver à mão: []\n{'atualizadas': 31, 'título de área retirado': 0, 'novas (id já usado numa rodada anterior)': 249, 'novas': 249} ids novos [550206] … [550246]\n",
  "verifica": "OK P7769 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nFALHA P7771 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [(550176, 'E', None), (550177, 'A', None), (550178, 'C', None), (550179, 'anulada', None), (550180, 'B', None)] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7774 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7780 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7786 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7791 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P7794 publicadas 40/40 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
  "verifica_ok": false,
  "tempo_s": {
-  "baixa": 0.1,
+  "baixa": 0.9,
   "extrai": 0.0,
-  "gabarito": 1.1,
-  "casa": 4.7,
+  "gabarito": 1.5,
+  "casa": 8.3,
   "separa": 0.0,
-  "classifica": 22.2,
-  "publica": 8.4,
-  "verifica": 3.7
+  "classifica": 29.6,
+  "publica": 10.8,
+  "verifica": 4.1
  },
  "totais": {
   "prontas": 280,
