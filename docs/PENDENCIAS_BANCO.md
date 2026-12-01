@@ -50,12 +50,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - Catálogo do Drive novo: 1.030 provas vermelhas (sem gabarito, escaneadas, gabarito em formato que o script não lê) e
   169 discursivas, para depois das verdes e amarelas (`_banco/catalogo_drive2/resumo/`).
 
-## PUC-SP (30/11/2026, sessão fábrica-puc-sp, em andamento, nada publicado)
-- Catálogo = vestibular unificado do campus São Paulo (não há prova só de Medicina/Sorocaba). 29 provas objetivas (2007–2020, extra 2024, 2024–2027); 2021–2023 são discursivas (fora).
-- Faixa: parte 53, ids 490000+. Ajustes de catálogo em `_banco/catalogo_drive2/puc_sp_ajustes.json`. Extrator corrigido para "• Questão N •", "Questão (01)" e "1." no alto da página.
-- Primeira rodada (25 provas): ~600 prontas, ~650 pendentes (símbolo, figura, texto depois das alternativas), 4 provas vermelhas (P6999, P7005, P7011, P7026: gabarito). Não lidas pelo extrator: P6969, P6971, P6975, P6987 (2008, 2009, verão 2010, verão 2013).
-- Verão 2018 (P7005): questões 68 e 69 têm duas letras aceitas (A/D): ficam fora até o Matheus decidir. P7024 (verão 2024) tem fonte ilegível: precisa de OCR.
-
 ## PUC-Campinas Medicina (30/11–01/12/2026, sessão fábrica-puc-campinas): PRONTA, PR #53 espera o Matheus aprovar
 - **18 provas objetivas de Medicina completas, 770 questões novas** (ids 510000–510769, parte 54, ramo `claude/fabrica-puc-campinas`): Prova Específica 2008–2013 (8 provas, 50 questões; 2010 e 2011 têm 1º e 2º semestre), Prova Geral de Medicina 2021–2024 (4 × 40) e Prova Geral (dia 1, 50) + Específica (dia 2, 20) de 2025, 2026 e 2027. 0 pendentes, 0 gabaritos corrigidos, 0 anuladas. Classificação das 770 conferida à mão (431 trocadas). Sem comentário (lote do Gemini).
 - **Fora, esperando decisão do Matheus:** (a) Prova Geral "todos os cursos" de 2008 a 2020 (objetiva de 50 questões feita também pelos candidatos de Medicina; ~16 provas; falta gabarito do 2009 julho) e a Prova Geral/Específica de Direito, Arquitetura e demais cursos (2021–2024 são provas gerais de 40 questões); (b) Específica de Medicina 2014–2024 e Redação: discursivas.
@@ -70,3 +64,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **3 provas objetivas completas (2025, 2026, 2027; Prova II de 40 questões), 120 questões novas** (ids 630000–630119, parte 61, ramo `claude/fabrica-sirio-libanes`). Gabarito oficial de cada prova, conferido 100% pelo script; 0 gabaritos corrigidos, 0 comentários a refazer, 0 anuladas.
 - **Fora por decisão (não são objetivas):** Prova I discursiva de 2025, 2026 e 2027 (8 questões cada), redações e critérios de correção. Nenhuma prova objetiva ficou PENDENTE.
 - Classificação das 120 conferida à mão (`correcoes/sirio_libanes_classif.txt`); o vizinho mais parecido errou muito (humanas e português).
+## PUC-SP (30/11–01/12/2026, sessão fábrica-puc-sp): 2014–2027 PRONTA, PR #61 (sem merge)
+- 18 provas objetivas (2014–2020, extra 2024, 2024–2027), 1.098 questões (parte 53, ids 490000–491226), todas completas, 0 pendentes, gabarito = oficial (leitor próprio `gab_puc_sp.py`), classificação conferida (715 trocadas em `correcoes/puc_sp_classif.txt`). Catálogo = vestibular unificado do campus SP (não há prova só de Medicina). Anuladas por gabarito com duas letras (decisão do Matheus): 2018 verão Q68/Q69 e, pela mesma regra, 2020 verão Q13 (`final/notas_gabarito_puc_sp.json`).
+- Fora do PR (bloco separado): 2007–2013 (extrator não lê os cabeçalhos de P6969, P6971, P6975, P6987; ver `injeta_puc_sp.py`/mutirão) e 2021–2023 (discursivas). Ferramentas: `gab_puc_sp.py`, `junta_parts_puc_sp.py`, `injeta_puc_sp.py`, `fix_fontes_cid_puc_sp.py`; `corr.py` aceita `\A`/`\Z`.

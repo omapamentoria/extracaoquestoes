@@ -1,6 +1,6 @@
 # Fábrica v2 — lote puc_sp
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:26 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 01/12/2026 02:32 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -32,18 +32,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/puc_sp/`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 1098; confiança baixa (para confirmar): 76
+- classificadas: 1098; confiança baixa (para confirmar): 0
 
 ## Tempo de cada etapa
 
 - baixa: 0.2 s
 - extrai: 0.0 s
 - gabarito: 5.4 s
-- casa: 14.6 s
+- casa: 14.4 s
 - separa: 0.2 s
-- classifica: 55.4 s
-- publica: 28.3 s
-- verifica: 10.2 s
+- classifica: 52.5 s
+- publica: 27.8 s
+- verifica: 10.1 s
 
 ## Verificação
 
