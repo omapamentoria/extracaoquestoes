@@ -9,3 +9,4 @@
 - 01/12 06h25 UTC: UNILUS #69 mergeada (3 provas 2025–2027, 120 q; parcial: 2021 sem prova no Drive, 2022 escaneada).
 - 01/12 06h30 UTC: UNIFACEF #71 mergeada (5 provas, 400 q; 2024 não existe no Drive). Aberta UNEMAT (78). Próximas: UEL, UFRGS, UERJ.
 - 01/12 06h30 UTC: UNICEUB #72 mergeada (5 provas, 270 q). Aberta UEL (79-80). Próximas: UFRGS, UERJ.
+- 01/12 06h55 UTC: FUVEST #73 mergeada PARCIAL (7 provas completas 2016,2017,2019,2020,2023,2025,2027 = 620 q; 62 questões soltas de 2022/2024 publicadas sem prova_completa, com gabarito e classificação; fora: 2015, 2018, 2021, 2022, 2024, 2026 e simulados). Sessão FUVEST (session_01LaGmkTphMcHDkMuH1ZbVEz) segue aberta para retomar 2022/2024/2026.
