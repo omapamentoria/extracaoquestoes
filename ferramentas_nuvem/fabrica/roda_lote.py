@@ -127,6 +127,17 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+        if CAT[pid].get("vestibular")=="UFJF":   # UFJF/PISM: o extrator nao le a tabela; grava gab_ufjf.le (gab_ufjf.le_b confere) e tira discursivas (numero>20)
+            gu=gab_ufjf.le(R+"/"+CAT[g]["caminho"]); _v=set(); _q=[]
+            for x in qs:   # fica a 1a ocorrencia de cada numero (a objetiva vem antes da discursiva)
+                if x["numero"] in {k[0] for k in gu} and x["numero"] not in _v: _v.add(x["numero"]); _q.append(x)
+            qs=_q
+            for x in qs:
+                o=gu.get((x["numero"],None))
+                if o is not None:
+                    x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
+                    x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
         if pid in gab_famema.TIPO:   # Famema 2022 (FGV): tabela por curso e tipo; leitura A grava, leitura B (por posicao) confere
             gf=gab_famema.le(R+"/"+CAT[g]["caminho"],bloco=gab_famema.TIPO[pid])
             for x in qs:
