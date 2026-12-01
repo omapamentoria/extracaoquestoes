@@ -72,3 +72,7 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 ## UECE (fábrica v2, bloco 1 = PR #49, 2023 = PR #57)
 - **Francês (PENDENTE):** a plataforma só aceita idioma "inglês" e "espanhol" (decisão de 01/12/2026). As 72 questões em francês (questões 78–85 de 2023.1, 2024.1, 2025.2, 2026.1 e 2026.2) foram retiradas dos PRs (`mutirao_uece/06_remove_frances.py`). Aguardam a plataforma aceitar "francês" e a taxonomia ganhar código de francês; para recolocar, rodar o `roda_lote.py` das provas de novo e não aplicar o 06. Os `prova_completa_ordem` continuam sem faltar número (cada número 78–85 tem inglês e espanhol).
 - **Faltam** (UECE): 1ª fase 2012–2022 e todas as 2ª fases por disciplina; provas sem gabarito ligado ou com "dois gabaritos possíveis" no catálogo precisam de conferência.
+
+## UNIP Medicina (fábrica v2, parte 65, ids 710000–710149)
+- 3 provas objetivas (2024, 2025, 2026; 50 questões cada), 150/150 publicadas, 3 completas (`UNIP 2024 regular - dia 1`), gabarito = oficial, 0 anuladas, 0 gabaritos corrigidos. Redação (Q50 de cada prova veio com a proposta) fica de fora.
+- Sem pendências. Só existem essas 3 provas da UNIP no Drive (catálogo `drive2_unip_medicina.json`). Ferramentas: `ferramentas_nuvem/fabrica/mutirao_unip/` (01 correções, depois `roda_lote.py --lote unip`, depois 02 pós-ajustes).
