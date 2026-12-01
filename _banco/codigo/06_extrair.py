@@ -1696,7 +1696,8 @@ def detecta_figuras(pg):
         ws_l = sorted([w for w in l["ws"] if not w["sup"] and not w["sub"]], key=lambda w: w["x0"])
         for a_, b_ in zip(ws_l, ws_l[1:]):
             if b_["x0"] - a_["x1"] < 0.5 * l["size"]: continue
-            if QUESTAO_EMPILHADA_FINA and re.fullmatch(r"0*\d{1,3}", a_["text"]) and a_["size"] >= 1.8 * CORPO: continue   # numero grande do cabecalho UERJ
+            if QUESTAO_EMPILHADA_FINA and re.fullmatch(r"0*\d{1,3}", a_["text"]) and a_["size"] >= 1.8 * CORPO: continue
+            if QUESTAO_EMPILHADA_FINA and re.fullmatch(r"(?i)quest[ãa]o", a_["text"]): continue   # UERJ: numero do cabecalho grande entre o rotulo e o texto   # numero grande do cabecalho UERJ
             if LETRA_CIRCULO and a_ is ws_l[0] and letra_alt(l): continue   # bolinha desenhada da alternativa (ENEM 2020 digital)
             y0_, y1_ = int((l["top"] + 0.2 * (l["bottom"] - l["top"])) * s), int((l["bottom"] - 0.1 * (l["bottom"] - l["top"])) * s)
             x0_, x1_ = int(a_["x1"] * s) + 2, int(b_["x0"] * s) - 1
@@ -3381,7 +3382,7 @@ for q in saida_q + saida_t:
 
 if QUESTAO_EMPILHADA_FINA:
     for _q in saida_q:
-        if isinstance(_q.get("enunciado"), str): _q["enunciado"] = re.sub(r"^QUEST[ÃA]O\s*0*\d{1,3}\s+", "", _q["enunciado"])
+        if isinstance(_q.get("enunciado"), str): _q["enunciado"] = re.sub(r"^\**QUEST[ÃA]O\**\s*0*\d{1,3}\s+", "", _q["enunciado"])
 json.dump(saida_q, open(os.path.join(OUT, "questoes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(saida_t, open(os.path.join(OUT, "textos_base.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump([{k: t[k] for k in ("id", "texto", "paginas")} for t in nao_ligados], open(os.path.join(OUT, "textos_nao_ligados.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
