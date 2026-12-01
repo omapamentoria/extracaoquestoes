@@ -66,3 +66,7 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **Beneficência Portuguesa (01/12/2026, ramo `claude/fabrica-beneficencia`, parte 63, ids 670000+):** 1 prova objetiva completa (2027, Prova II, 40/40 questões, todas novas, gabarito 100% igual ao oficial). Fora por decisão: Prova I discursiva, critérios da discursiva e da redação. Nada em aberto.
 ## Moinhos de Vento (01/12/2026, sessão fábrica-moinhos): PRONTA, espera o coordenador conferir e fazer o merge do PR
 - **2 provas objetivas completas (Prova II 2026.1 e 2026.2), 80 questões novas** (ids 650000–650079, parte 62, ramo `claude/fabrica-moinhos`): `MOINHOS DE VENTO 2026 1º semestre - dia 1` e `2º semestre`. Gabarito oficial, 0 corrigidos, classificação conferida à mão. Sem pendências. Fora por serem discursivas: Prova I e redação.
+## Sírio-Libanês Medicina (01/12/2026, sessão fábrica-sirio-libanes): PRONTA, PR no Banco espera o coordenador (sem merge)
+- **3 provas objetivas completas (2025, 2026, 2027; Prova II de 40 questões), 120 questões novas** (ids 630000–630119, parte 61, ramo `claude/fabrica-sirio-libanes`). Gabarito oficial de cada prova, conferido 100% pelo script; 0 gabaritos corrigidos, 0 comentários a refazer, 0 anuladas.
+- **Fora por decisão (não são objetivas):** Prova I discursiva de 2025, 2026 e 2027 (8 questões cada), redações e critérios de correção. Nenhuma prova objetiva ficou PENDENTE.
+- Classificação das 120 conferida à mão (`correcoes/sirio_libanes_classif.txt`); o vizinho mais parecido errou muito (humanas e português).
