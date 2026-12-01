@@ -20,3 +20,4 @@
 - 01/12 08h20 UTC: abertas UFG (85), UFAM (86), UFPEL (87). Rodando: UERJ, UFG, UFAM, UFPEL. Próximas: UFMS, UFGD, UFLA, UFSM, UFT.
 - 01/12 08h40 UTC: UFG #80 mergeada PARCIAL (2026 e 2027, 204 q; fora: francês e cadernos B de 2026). Gabarito preliminar tratado como oficial. Cuidado: 2026 Q60 e Q62 têm 2 alternativas idênticas na própria prova (cópia fiel).
 - 01/12 08h45 UTC: UERJ #81 mergeada PARCIAL (18 provas, 1.174 q: 1.033 novas + 141 antigas com prova_completa; fora: 2021 Exame Único, 2025 1º exame, francês).
+- 01/12 08h50 UTC: UFAM #82 mergeada (11 provas PSC/PSI, 663 q; fora: francês 8 provas). Pergunta menor ao Matheus: PSI 2022/2023 'prova 1/2 - dia 1' (PDF não diz o dia).
