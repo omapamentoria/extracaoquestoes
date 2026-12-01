@@ -1,0 +1,579 @@
+{
+ "P9910-Q018": {
+  "motivo": "recorte lido: 'conta com 8 cômodos'; gabarito 255=2^8-1 coerente",
+  "statement_sub": [
+   [
+    "conta com\\s+cômodos",
+    "conta com 8 cômodos"
+   ]
+  ]
+ },
+ "P9922-Q012": {
+  "motivo": "recorte lido: 'Considere n o número de barracas ... e α a medida angular, em graus, da abertura...'; símbolo α (alfa) nas figuras e na pergunta",
+  "statement_sub": [
+   [
+    "abertura entre os limites",
+    "Considere **n** o número de barracas que circunscrevem o chafariz e \\( \\alpha \\) a medida angular, em graus, da abertura entre os limites"
+   ],
+   [
+    "ângulo em função",
+    "ângulo \\( \\alpha \\) em função"
+   ]
+  ]
+ },
+ "P9922-Q022": {
+  "motivo": "recorte lido: 'aproximação para π?'",
+  "statement_sub": [
+   [
+    "aproximação para\\s*\\?",
+    "aproximação para \\( \\pi \\)?"
+   ]
+  ]
+ },
+ "P9926-Q003": {
+  "motivo": "recorte lido: L(t)=12+2,8 sen[(2π/365)(t-80)], t em dias; trecho 'função L(t) dada por' e 'No domínio...' era desenho",
+  "statement_sub": [
+   [
+    "(?s)A duração da luz solar.*?\\{\\{img:1\\}\\}",
+    "A duração da luz solar em Ancara, na Turquia, em horas, no dia \\( t \\) do ano, pode ser modelada pela função \\( L(t) \\) dada por\n\n\\[ L(t) = 12 + 2{,}8\\,\\mathrm{sen}\\left[\\frac{2\\pi}{365}(t-80)\\right] \\]\n\nNo domínio dessa função, \\( t = 1 \\) indica o dia 1º de janeiro, \\( t = 2 \\) indica o dia 2 de janeiro, e assim por diante, até \\( t = 365 \\), que indica o dia 31 de dezembro."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9926-Q004": {
+  "motivo": "recorte lido: RS (diâmetro do Sol), TU (imagem), s distância Terra-Sol, d diâmetro; img3 era recorte quebrado com s, d e 'Qual é...TU?'; img2 é o esquema",
+  "statement_sub": [
+   [
+    "(?s)O esquema a seguir.*\\Z",
+    "O esquema a seguir é uma representação, com base na explicação anterior, fora de escala, na qual \\( \\overline{RS} \\) é o diâmetro do sol, P é a pinhole, e \\( \\overline{TU} \\) é o comprimento da imagem projetada por P, com \\( \\overline{RS} \\) e \\( \\overline{TU} \\) paralelos.\n\n{{img:2}}\n\nDe maneira simplificada, a distância \\( s \\) da Terra ao Sol é 107 vezes maior do que o diâmetro \\( d \\) do Sol.\n\nQual é, aproximadamente, a medida de \\( \\overline{TU} \\)?"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P9926-Q012": {
+  "motivo": "recorte lido: x²+y²-x+4y-12=0; alternativas lidas (A: x+2y-4=0 ... E: x+y+4=0)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No projeto de um engenheiro, a circunferência de equação\n\n\\[ x^2 + y^2 - x + 4y - 12 = 0 \\]\n\nintercepta os eixos \\( x \\) e \\( y \\) nos pontos A e B de coordenadas não negativas, respectivamente. É do interesse desse engenheiro determinar a equação da reta secante a essa circunferência que passa pelos pontos A e B.\n\nQual é a equação dessa reta?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\( x + 2y - 4 = 0 \\)"
+   ],
+   [
+    "B",
+    "\\( x - 2y - 4 = 0 \\)"
+   ],
+   [
+    "C",
+    "\\( x - 2y + 4 = 0 \\)"
+   ],
+   [
+    "D",
+    "\\( x + 2y + 4 = 0 \\)"
+   ],
+   [
+    "E",
+    "\\( x + y + 4 = 0 \\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "apos_alternativas": ""
+ },
+ "P9926-Q013": {
+  "motivo": "recorte lido: t tempo máximo em semanas; alternativas 0,99^t=0,2 / 0,99^t=0,8 / 0,99^t=1,2 / 0,01^t=0,2 / 0,01^t=0,8",
+  "statement_sub": [
+   [
+    "Chamemos de o tempo",
+    "Chamemos de \\( t \\) o tempo"
+   ],
+   [
+    "valor de \\?",
+    "valor de \\( t \\)?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\( 0{,}99^{t} = 0{,}2 \\)"
+   ],
+   [
+    "B",
+    "\\( 0{,}99^{t} = 0{,}8 \\)"
+   ],
+   [
+    "C",
+    "\\( 0{,}99^{t} = 1{,}2 \\)"
+   ],
+   [
+    "D",
+    "\\( 0{,}01^{t} = 0{,}2 \\)"
+   ],
+   [
+    "E",
+    "\\( 0{,}01^{t} = 0{,}8 \\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9926-Q015": {
+  "motivo": "recorte lido: 'valor real não negativo x um valor y'; 'para 0 ≤ x ≤ 15'; img2 era só o símbolo x solto; alternativas são gráficos (mantidas)",
+  "statement_sub": [
+   [
+    "valor real não negativo um valor \\.",
+    "valor real não negativo \\( x \\) um valor \\( y \\)."
+   ],
+   [
+    "\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "resultados desse algoritmo para",
+    "resultados desse algoritmo para \\( 0 \\leq x \\leq 15 \\)?"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9942-Q022": {
+  "motivo": "recorte lido: variável N; img2 era a pergunta 'Ao executar o algoritmo do fluxograma para N = 1, qual valor será obtido?' (texto transcrito); fluxograma (img1) mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O fluxograma a seguir descreve um algoritmo aplicado sobre uma variável \\( N \\).\n\n{{img:1}}\n\nAo executar o algoritmo do fluxograma para \\( N = 1 \\), qual valor será obtido?"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9942-Q025": {
+  "motivo": "recorte lido: 'g = 10,0 m/s² e o valor de π = 3,14'; imgs 1 e 2 eram só esses símbolos soltos",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\s*\\{\\{img:2\\}\\}\\s*",
+    ""
+   ],
+   [
+    "local 10,0 m/s<sup>2</sup> e o valor de",
+    "local \\( g = 10{,}0 \\) m/s<sup>2</sup> e o valor de \\( \\pi = 3{,}14 \\)."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P9942-Q046": {
+  "motivo": "recorte lido: 'bateria de 3 V'",
+  "statement_sub": [
+   [
+    "bateria de 3\\s+,",
+    "bateria de 3 V,"
+   ]
+  ]
+ },
+ "P9922-Q010": {
+  "motivo": "recorte lido: alternativas 12000·1,36^10; ·1,02^10; ·1,02^9; ·1,03^10; ·1,03^9",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\( 12000 \\cdot 1{,}36^{10} \\)"
+   ],
+   [
+    "B",
+    "\\( 12000 \\cdot 1{,}02^{10} \\)"
+   ],
+   [
+    "C",
+    "\\( 12000 \\cdot 1{,}02^{9} \\)"
+   ],
+   [
+    "D",
+    "\\( 12000 \\cdot 1{,}03^{10} \\)"
+   ],
+   [
+    "E",
+    "\\( 12000 \\cdot 1{,}03^{9} \\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9926-Q018": {
+  "motivo": "recorte lido: alternativas y=6-2tg(x), 6-4tg(x), 6-2cos(x), 6-4cos(x), 6-2sen(x)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\( y = 6 - 2\\,\\mathrm{tg}(x) \\)"
+   ],
+   [
+    "B",
+    "\\( y = 6 - 4\\,\\mathrm{tg}(x) \\)"
+   ],
+   [
+    "C",
+    "\\( y = 6 - 2\\cos(x) \\)"
+   ],
+   [
+    "D",
+    "\\( y = 6 - 4\\cos(x) \\)"
+   ],
+   [
+    "E",
+    "\\( y = 6 - 2\\,\\mathrm{sen}(x) \\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9926-Q027": {
+  "motivo": "recorte lido: alternativas A-E são figuras (fios com i/2i e forças); recortadas da página 18, sem o rótulo da letra; figura única (img1) removida",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*",
+    ""
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q027_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q027_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q027_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q027_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q027_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9926-Q036": {
+  "motivo": "recorte lido: alternativas A-E são estruturas químicas (alanina, serina, cisteína, cistina, fenilalanina); recortadas da página 22 sem rótulo; imgs antigas desordenadas e com rótulos removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O aspecto físico dos cabelos, entre outras coisas, está intimamente relacionado à composição de aminoácidos. Por exemplo, cabelos de pessoas de origem africana, geralmente, são encaracolados, tendo maior elipticidade que cabelos de pessoas de outros grupos étnicos, como os asiáticos e caucasianos. Isso se dá por conta da maior presença de pontes de dissulfeto observada nos cabelos de pessoas afrodescendentes. No processo de alisamento, essas pontes de dissulfeto são quebradas, em meio alcalino e sob aquecimento.\n\nAssinale a alternativa que apresenta **CORRETAMENTE** o aminoácido que é responsável pela ondulação observada em cabelos de afrodescendentes e que tem sua estrutura química modificada durante o processo de alisamento do cabelo."
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q036_a.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q036_b.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q036_c.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q036_d.png",
+   "/home/user/extracaoquestoes/_banco/questoes/SSA/2025/P9926/img/ssa2_P9926_Q036_e.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "apos_alternativas": ""
+ },
+ "P9926-Q043": {
+  "motivo": "recorte lido: o enunciado extraído começava no meio; texto completo e tabela G1-G5 transcritos do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma gincana, foi dado o seguinte texto sobre o tema Aids para análise de cinco grupos.\n\nInicialmente a epidemia de Aids atingiu sobretudo homens homossexuais. Eles eram vistos como “grupo de risco”, mesmo depois que a doença alcançou heterossexuais e se comprovaram outras vias de transmissão além da sexual, como a sanguínea. Depois que uma pessoa contrai o retrovírus HIV, leva cerca de oito anos para aparecerem os sintomas. Dá tempo para fazer o diagnóstico, iniciar o tratamento e permitir ao paciente ficar com carga viral indetectável. Mas o Brasil ainda enfrenta obstáculos, causados especialmente pelas desigualdades, que impedem que pessoas e grupos em situação de vulnerabilidade tenham pleno acesso aos recursos de prevenção e tratamento do HIV. Assim, nosso país terá de reforçar a atenção com os grupos ainda pouco atendidos se quiser atingir a meta “95-95-95” estabelecida pelo Programa Mundial de Aids das Nações Unidas (Unaids) para 2030 – diagnosticar 95% das pessoas soropositivas, tratar 95% delas com antirretrovirais e atingir carga viral indetectável em 95% das pessoas em tratamento. Até o momento atingiu 88-83-95, respectivamente. Hoje, o controle da doença não é mais questão de tecnologia, mas de cidadania e respeito aos direitos humanos.\n\n{{fonte:1}}\n\nCada grupo trouxe um pensamento evolucionista sobre a compreensão do HIV. Assinale a alternativa que registra o grupo que apresentou argumentos **CORRETOS**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "**G1:** A seleção viral pode ocorrer quando há diferenças entre as linhagens em sua capacidade de sobreviver e se reproduzir no interior de um determinado hospedeiro. Outro nível de seleção acontece pela capacidade de se deslocar de um hospedeiro para outro, pois as de fácil transmissão se tornarão mais comuns, e as outras terminarão desaparecendo."
+   ],
+   [
+    "B",
+    "**G2:** A letalidade da infecção pelo HIV é devida às características que predispõem as populações de HIV a matarem seus hospedeiros, como a lenta replicação do DNA viral, o escape do sistema imune e a manutenção de pequenas populações que, também, fortalecem sua capacidade de colonização do hospedeiro."
+   ],
+   [
+    "C",
+    "**G3:** Um único genoma humano de referência, para triagem de indivíduos suscetíveis ao HIV, é suficiente para a representatividade da diversidade na população humana, afetando positivamente a descoberta de variantes, estudos de associação gene-doença e a precisão das análises genéticas usadas para nossa espécie."
+   ],
+   [
+    "D",
+    "**G4:** Por meio da rede de atendimento do SUS, preservativos, medicamentos e testes diagnósticos do retrovírus HIV chegaram à população, alterando o impacto ambiental/populacional em humanos e driblando a seleção artificial. Mas, se pessoas suscetíveis ao HIV morrerem em taxas mais altas do que os resistentes, a composição genética da população irá estabilizar."
+   ],
+   [
+    "E",
+    "**G5:** Existe uma enorme diversidade étnico-cultural-sexual humana, que pode se refletir em racismo. As populações periféricas, negras e de menor renda e escolaridade são as mais afetadas pelo HIV. Homens e mulheres cis figuram no extremo da vulnerabilidade social e econômica. Grávidas e crianças recebem ampla cobertura do SUS, minimizando os riscos do HIV."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9936-Q027": {
+  "motivo": "alternativas a)-e) estavam dentro do enunciado; separadas conforme texto extraído",
+  "statement_sub": [
+   [
+    "(?s)\\n+a\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "estudos científicos das instituições de pesquisa nacionais e internacionais."
+   ],
+   [
+    "B",
+    "conhecimentos objetivos da realidade social e dos grupos raciais do país."
+   ],
+   [
+    "C",
+    "transformações sócio-históricas construídas pelos diversos agrupamentos."
+   ],
+   [
+    "D",
+    "mudanças na estrutura patriarcal brasileira e na renovação política eleitoral."
+   ],
+   [
+    "E",
+    "contemplação das características fenotípicas e da chegada dos imigrantes."
+   ]
+  ]
+ },
+ "P9936-Q028": {
+  "motivo": "recorte lido: alternativas a)-e) estavam dentro do enunciado; texto das alternativas conferido",
+  "statement_sub": [
+   [
+    "(?s)\\n+a\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a ação humana aprofundou a crise do sistema capitalista que extrai os recursos naturais para obtenção de mais lucros, sem a preocupação da recomposição da natureza originária."
+   ],
+   [
+    "B",
+    "o processo de degradação da Terra se inicia com a ampliação da atividade humana que gera bens materiais supérfluos que demoram a se decompor, em substituição aos produtos naturais, poluindo o meio ambiente."
+   ],
+   [
+    "C",
+    "a recuperação da Natureza degradada se torna impossível, pois a ação humana gerou a extinção de espécies essenciais à sobrevivência na Terra, fazendo surgirem espécies híbridas, responsáveis pela contaminação das fontes da Natureza."
+   ],
+   [
+    "D",
+    "a atividade humana é responsável pelo processo de degradação do meio ambiente, com a diminuição da biodiversidade, alteração significativa na fauna marinha e aumento da emissão de gases de efeito estufa."
+   ],
+   [
+    "E",
+    "a explosão demográfica gerou a necessidade humana de maior produção de alimentos com o consequente esgotamento dos recursos naturais, aumentando, assim, a produção de produtos artificiais."
+   ]
+  ]
+ },
+ "P9936-Q029": {
+  "motivo": "recorte lido: versos centralizados; 'Terminar bem sucedida.' (sic, ‘sucedida’ no PDF como 'bem sucedida'); alternativas separadas do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o trecho da música a seguir.\n\nTire as construções da minha praia  \nNão consigo respirar  \nAs meninas de minissaia  \nNão conseguem respirar  \n[...] E o petróleo em alto mar  \nSubiu o prédio eu ouço vaia  \nEu faço figa pra essa vida tão sofrida  \nTerminar bem sucedida.\n\nTítulo: Lucro. BaianaSystem.  \nCompositores: Roberto Dalcom Bastos Barreto e Roosevelt Ribeiro de Carvalho.\n\nO trecho possibilita o debate sobre uma realidade que vem se ampliando no litoral brasileiro, especialmente em áreas paradisíacas. Assinale a alternativa que identifica **CORRETAMENTE** os impactos relacionados a esse fenômeno presente no trecho."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Reterritorialização, provocada pelo adensamento populacional na periferia das metrópoles, formando conjuntos residenciais populares."
+   ],
+   [
+    "B",
+    "Periferização das áreas litorâneas, que, devido à imigração descontrolada, sofre com construções desordenadas, irregulares e de baixo padrão."
+   ],
+   [
+    "C",
+    "Fragmentação urbana, originada pela expansão dos núcleos urbanos sobre as áreas mais afastadas, impactando os povos tradicionais."
+   ],
+   [
+    "D",
+    "Desterritorialização da população nativa, que perde suas moradias e emprego devido aos investimentos de grandes grupos e corporações."
+   ],
+   [
+    "E",
+    "Gentrificação, provocada por grandes grupos financeiros, que limitam o acesso às praias, mas geram emprego e distribuem renda entre os nativos."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9936-Q031": {
+  "motivo": "recorte lido: alternativas a)-e) estavam dentro do enunciado; texto conferido",
+  "statement_sub": [
+   [
+    "(?s)\\n+a\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "A URSS foi responsável pelo lançamento do primeiro satélite artificial ao espaço no período da Guerra Fria."
+   ],
+   [
+    "B",
+    "A corrida armamentista promovida pela Segunda Guerra Mundial influenciou na produção da primeira bomba atômica."
+   ],
+   [
+    "C",
+    "O lançamento da cadela Laika na órbita terrestre foi um grande feito estadunidense no período da Guerra Fria."
+   ],
+   [
+    "D",
+    "A corrida espacial foi vencida pelos Estados Unidos com o lançamento, em órbita terrestre, do satélite artificial Sputnik."
+   ],
+   [
+    "E",
+    "O foguete Sputnik foi o principal símbolo da rivalidade tecnológica e ideológica entre EUA e URSS na Segunda Guerra Mundial."
+   ]
+  ]
+ },
+ "P9936-Q042": {
+  "motivo": "alternativas a)-e) estavam dentro do enunciado; separadas conforme texto extraído",
+  "statement_sub": [
+   [
+    "(?s)\\n+a\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "diz respeito ao direito de o paciente decidir sobre sua vida, independentemente da situação e do seu conhecimento sobre ela e das consequências que tal decisão possa acarretar."
+   ],
+   [
+    "B",
+    "vai até o limite dos encaminhamentos dados pela equipe médica, responsável pelo tratamento, pois, em nenhuma hipótese, pode-se violar o direito à vida."
+   ],
+   [
+    "C",
+    "só é válida se houver beneficência e justiça, pois, em todo tratamento médico, deve haver equilíbrio entre a opinião do paciente e a decisão da equipe médica responsável."
+   ],
+   [
+    "D",
+    "deve ser respeitada, pois o paciente é responsável pela decisão quanto ao tratamento a que está submetido, uma vez que tenha sido esclarecido pela equipe médica sobre sua situação."
+   ],
+   [
+    "E",
+    "é o valor supremo da Bioética, pois essa é uma ciência voltada à vida, não sendo possível sem justiça e liberdade, conjugadas de forma a garantir o pleno sucesso do tratamento do paciente."
+   ]
+  ]
+ },
+ "P9938-Q018": {
+  "motivo": "recorte lido: h(t)=15 sen(πt/10 − π/2)+20 (img1 era a fórmula); alternativas separadas do enunciado",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\[ h(t) = 15\\,\\mathrm{sen}\\left(\\frac{\\pi t}{10} - \\frac{\\pi}{2}\\right) + 20 \\]"
+   ],
+   [
+    "(?s)\\n+a\\) .*\\Z",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "A altura máxima atingida pela cabine é 35 metros, e isso ocorre no instante t = 10 segundos."
+   ],
+   [
+    "B",
+    "A cabine inicia o movimento na altura máxima."
+   ],
+   [
+    "C",
+    "O período completo do movimento é de 5 segundos."
+   ],
+   [
+    "D",
+    "A altura mínima da cabine em seu movimento é 15 metros."
+   ],
+   [
+    "E",
+    "A função indica que a cabine permanece a 20 metros do chão durante todo o movimento."
+   ]
+  ]
+ }
+}

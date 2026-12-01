@@ -1,0 +1,501 @@
+{
+ "P9910-Q017": {
+  "motivo": "recorte: img1 = equacao i = 100.h / c; faltavam i e c inline",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\( i = \\dfrac{100 \\cdot h}{c} \\)"
+   ],
+   [
+    "onde é a inclinação",
+    "onde \\(i\\) é a inclinação"
+   ],
+   [
+    "desnível; é o",
+    "desnível; \\(c\\) é o"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9918-Q016": {
+  "motivo": "recorte: alternativas sao expressoes; 'x dias' com x em italico",
+  "statement_sub": [
+   [
+    "xdias",
+    "\\(x\\) dias"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(24 - 0{,}25x\\)"
+   ],
+   [
+    "B",
+    "\\(24 - 0{,}15x\\)"
+   ],
+   [
+    "C",
+    "\\(24 - 15x\\)"
+   ],
+   [
+    "D",
+    "\\(24 + 15x\\)"
+   ],
+   [
+    "E",
+    "\\(15x\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9918-Q018": {
+  "motivo": "recorte: alternativas sao potencias de 10",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(10^{35}\\)"
+   ],
+   [
+    "B",
+    "\\(10^{42}\\)"
+   ],
+   [
+    "C",
+    "\\(10^{21}\\)"
+   ],
+   [
+    "D",
+    "\\(10^{36}\\)"
+   ],
+   [
+    "E",
+    "\\(10^{40}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9922-Q002": {
+  "motivo": "recorte: img1 = pi = 3,14 apos 'Considere'",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Considere",
+    "Considere \\(\\pi = 3{,}14\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9922-Q017": {
+  "motivo": "recorte: alternativas A-C = (5 raiz2)pi, (10 raiz2)pi, (20 raiz2)pi; D e E conferidas",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\((5\\sqrt{2})\\pi\\)"
+   ],
+   [
+    "B",
+    "\\((10\\sqrt{2})\\pi\\)"
+   ],
+   [
+    "C",
+    "\\((20\\sqrt{2})\\pi\\)"
+   ],
+   [
+    "D",
+    "\\(10\\pi\\)"
+   ],
+   [
+    "E",
+    "\\(20\\pi\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P9922-Q019": {
+  "motivo": "recorte: img2 = raiz de 3 = 1,73 apos 'Considere'",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Considere",
+    "Considere \\(\\sqrt{3} = 1{,}73\\)."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9922-Q035": {
+  "motivo": "recorte: equacoes quimicas reescritas em KaTeX (texto extraido estava embaralhado); img1 = setas de equilibrio",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No comércio, encontramos água mineral natural e água mineral gaseificada, sendo esta última produzida dissolvendo gás carbônico, sob alta pressão e baixa temperatura. Todavia, o gás carbônico naturalmente presente na atmosfera também se dissolve na água mineral natural. Na produção da água gaseificada, a pressão parcial do gás carbônico é 300 vezes maior que a pressão parcial desse mesmo gás na natureza. A dissolução do gás carbônico na água desencadeia os dois equilíbrios equacionados a seguir.\n\n\\(\\mathrm{CO_{2(g)} + H_2O_{(l)} \\rightleftharpoons H_2CO_{3(aq)}}\\)\n\n\\(\\mathrm{H_2CO_{3(aq)} + H_2O_{(l)} \\rightleftharpoons HCO_{3(aq)}^{-} + H_3O_{(aq)}^{+}}\\)    \\(K = 4{,}0 \\times 10^{-7}\\)\n\nConsiderando apenas a dissolução do gás carbônico na água mineral e os dados apresentados, assinale a alternativa **CORRETA**."
+   ]
+  ],
+  "alt_sub": {
+   "B": [
+    "<sup>–</sup><sup>6</sup>",
+    "<sup>–6</sup>"
+   ],
+   "E": [
+    "<sup>–</sup><sup>3</sup>",
+    "<sup>–3</sup>"
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9926-Q001": {
+  "motivo": "recorte: img2 = '8 cm' no enunciado",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "medindo , então",
+    "medindo \\(8\\ \\text{cm}\\), então"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9926-Q006": {
+  "motivo": "recorte: enunciado reescrito (img2-4 eram trechos de formula: f(x)=a+b sen x, 2pi/3, f(2pi/3), raiz3=1,73); img1 = grafico mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma equipe de técnicos, após um estudo detalhado de um fenômeno periódico, construiu um modelo que associa a cada número real x um número real \\(f(x)\\), de forma que \\(f(x) = a + b\\,\\mathrm{sen}(x)\\), com \\(a, b\\) e \\(c\\) inteiros não negativos. A função \\(f(x)\\), cujo período é igual a \\(2\\pi\\), tem um trecho do seu gráfico representado a seguir.\n\n{{img:1}}\n\nInteressados em conhecer o comportamento desse fenômeno no ponto de abscissa \\(\\frac{2\\pi}{3}\\), a equipe calculou corretamente a sua imagem \\(f\\left(\\frac{2\\pi}{3}\\right)\\). Qual é, aproximadamente, o valor obtido?\n\nConsidere \\(\\sqrt{3} = 1{,}73\\)."
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P9926-Q010": {
+  "motivo": "recorte: img1 = '12 cm' (estava fora de lugar); segmento de 12 cm",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "segmento de\\s+\\. Todavia",
+    "segmento de \\(12\\ \\text{cm}\\). Todavia"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9926-Q011": {
+  "motivo": "recorte: alternativas A raiz2/2, B 2raiz2, C 2, D raiz2, E raiz2/4; img1 = figura mantida",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{\\sqrt{2}}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(2\\sqrt{2}\\)"
+   ],
+   [
+    "C",
+    "2"
+   ],
+   [
+    "D",
+    "\\(\\sqrt{2}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{\\sqrt{2}}{4}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9926-Q020": {
+  "motivo": "recorte: enunciado reescrito com P1,V1,T1,P2,V2,T2 e equacao geral dos gases; img1-5 eram formulas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em 1802, Joseph Gay-Lussac verificou que, se a temperatura fosse medida pela escala Kelvin, a pressão (P) e a temperatura (T) apresentariam variação proporcional. Da mesma forma, à temperatura constante, o volume (V) ocupado pelo gás é inversamente proporcional à pressão exercida. Relacionando essas três variáveis matematicamente, obtemos uma relação denominada equação geral dos gases:\n\n\\(\\dfrac{P_1 \\cdot V_1}{T_1} = \\dfrac{P_2 \\cdot V_2}{T_2}\\)\n\nem que \\(P_1, V_1\\) e \\(T_1\\) indicam as condições iniciais de pressão, volume e temperatura do gás, e \\(P_2, V_2\\) e \\(T_2\\) indicam as condições de pressão, volume e temperatura do mesmo gás, após ser submetido a algum tipo de transformação.\n\n{{fonte:1}}\n\nApós ser submetido a um aumento de pressão, um gás passa a ter o dobro da pressão inicial enquanto a temperatura cai para um quarto da inicial.\nO novo volume \\(V_2\\) do gás é igual a quanto por cento do seu volume inicial \\(V_1\\)?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P9930-Q002": {
+  "motivo": "recorte: img1 = raiz2 entre -2 e 3; img2 = raiz2 ~ 1,41",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "-2,\\s+e 3 km",
+    "-2, \\(\\sqrt{2}\\) e 3 km"
+   ],
+   [
+    "que\\s+≈\\s+1,41",
+    "que \\(\\sqrt{2} \\approx 1{,}41\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P9930-Q018": {
+  "motivo": "recorte: enunciado reescrito com E: a^(8m)=x; T: a^(-4n)=y; IPC a^(4m+2n); a!=0; alternativas x^4y^2, x^2y^4, x^4y^-2, x^2y^2, x^(1/2)y^(-1/2)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa de tecnologia desenvolve algoritmos complexos para processamento de dados em nuvem. A eficiência (E) de um novo algoritmo e o tempo de resposta (T) de outro algoritmo são modelados por expressões algébricas que dependem da quantidade de dados processados (x) e da complexidade da tarefa (y).\n\nAs expressões para a eficiência e o tempo de resposta são dadas, respectivamente, por:\n\n- Eficiência (E): \\(a^{8m} = x\\)\n- Tempo de Resposta (T): \\(a^{-4n} = y\\), sendo.\n\nPara otimizar o desempenho geral do sistema, os engenheiros precisam calcular um Índice de Produtividade Combinada (IPC), que é definido pela seguinte relação: \\(a^{4m+2n}\\).\n\nPara a Eficiência, o Tempo de Resposta e para o Índice de Produtividade, temos que *m* e *n* são números reais e \\(a \\neq 0\\).\n\nConsiderando que x e y são números reais positivos, qual é a expressão simplificada que corresponde ao Índice de Produtividade Combinada (IPC)?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(x^4 \\cdot y^2\\)"
+   ],
+   [
+    "B",
+    "\\(x^2 \\cdot y^4\\)"
+   ],
+   [
+    "C",
+    "\\(x^4 \\cdot y^{-2}\\)"
+   ],
+   [
+    "D",
+    "\\(x^2 \\cdot y^2\\)"
+   ],
+   [
+    "E",
+    "\\(x^{1/2} \\cdot y^{-1/2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P9938-Q004": {
+  "motivo": "recorte: alternativas fracoes 7/18, 1/4, 7/36, 5/12, 11/36; img2 = figura dos dados (mantida, movida para o enunciado)",
+  "statement_sub": [
+   [
+    "primo\\?",
+    "primo?\n\n{{img:2}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{7}{18}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{1}{4}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{7}{36}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{5}{12}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{11}{36}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "apos_alternativas": ""
+ },
+ "P9938-Q020": {
+  "motivo": "recorte: img1 = raiz de 3 apos 'Use'",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "Use\\s*=\\s*1,73",
+    "Use \\(\\sqrt{3} = 1{,}73\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9942-Q007": {
+  "motivo": "recorte: enunciado reescrito com caixa de comandos e razoes trigonometricas; alternativas A raiz39 m, B 7 m, C 11 m, D 13 m, E raiz129 m",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante um teste, um robô parte de um ponto inicial A e executa a seguinte sequência de comandos:\n\n1º comando: Avançar 8 metros em linha reta.  \n2º comando: Parar.  \n3º comando: Girar 120° para a direita.  \n4º comando: Avançar 5 metros em linha reta até o ponto B.  \n5º comando: Desligar.\n\nQual deve ser a medida do comprimento do deslocamento necessário para que o robô retorne do ponto B diretamente para o ponto A em linha reta?\n\nPara esse problema, use: sen (60°) = \\(\\frac{\\sqrt{3}}{2}\\), cos (60°) = \\(\\frac{1}{2}\\), tg (60°) = \\(\\sqrt{3}\\)."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\sqrt{39}\\) m"
+   ],
+   [
+    "B",
+    "7 m"
+   ],
+   [
+    "C",
+    "11 m"
+   ],
+   [
+    "D",
+    "13 m"
+   ],
+   [
+    "E",
+    "\\(\\sqrt{129}\\) m"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P9942-Q009": {
+  "motivo": "recorte: enunciado reescrito com m(AB)=m(AD)+5cm e m(AC)=m(AE)+5cm; img1-4 eram fragmentos dessas formulas; img5 = triangulo mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa utiliza um triângulo isósceles, preenchido por uma arte gráfica, como logomarca. No projeto original, a área da figura ocupa 40 cm², e os dois lados congruentes do triângulo medem 10 cm.\n\nPara estampar essa logomarca em *ecobags* encomendadas, a arte foi ampliada conforme o ilustrado na imagem ao lado, em que se representam a nova logomarca (ABC) e a original (ADE) compartilhando o mesmo ângulo no vértice A. Sabe-se, ainda, que \\(m(\\overline{AB}) = m(\\overline{AD}) + 5\\,\\text{cm}\\) e \\(m(\\overline{AC}) = m(\\overline{AE}) + 5\\,\\text{cm}\\).\n\n{{img:5}}\n\nQual é, então, a medida da área do triângulo ABC, no projeto da logomarca ampliada?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P9942-Q020": {
+  "motivo": "recorte: enunciado com (0,0) e (-4,5); alternativas A-E = equacoes da circunferencia lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma rede de internet está testando uma nova antena de transmissão capaz de distribuir o sinal em um raio de 10 km. A empresa que representa essa rede de internet mapeou a cidade utilizando o plano cartesiano ortogonal e considerando a sua localização na origem, ou seja, em \\((0,0)\\).\n\nOs técnicos da empresa se deslocaram 5 km para o norte e, em seguida, 4 km para o oeste, fixando-se nas coordenadas \\((-4,5)\\). Nesse ponto, instalaram a nova antena de transmissão.\n\nQual equação da circunferência indica o limite máximo do alcance do sinal dessa antena?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(x^2 + y^2 + 8x - 10y - 59 = 0\\)"
+   ],
+   [
+    "B",
+    "\\(x^2 + y^2 - 8x - 10y - 59 = 0\\)"
+   ],
+   [
+    "C",
+    "\\(x^2 + y^2 + 8x - 10y - 109 = 0\\)"
+   ],
+   [
+    "D",
+    "\\(x^2 + y^2 + 8x - 10y + 31 = 0\\)"
+   ],
+   [
+    "E",
+    "\\(x^2 + y^2 - 8x - 10y + 31 = 0\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "apos_alternativas": ""
+ },
+ "P9942-Q030": {
+  "motivo": "recorte: img1 (pequena, 46x64) e so o icone/aspas da caixa de citacao, sem texto; 'aatinga' no extraido e 'Caatinga' no PDF",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "a aatinga",
+    "a Caatinga"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "_fora": {
+  "P9938-Q008": "figura do quadrilateral OPRQ ausente: a unica imagem extraida e o simbolo raiz de 5 (65x61) e o recorte nao mostra a figura; sem a figura a questao nao e respondivel. Precisa recortar a figura da pagina do PDF (BRIEF2)."
+ }
+}
