@@ -4,7 +4,7 @@
 import json,re,glob,sys
 R="/home/user/extracaoquestoes"
 TIT=re.compile(r"\s*\*{0,2}(?:CIÊNCIAS DA NATUREZA|CIÊNCIAS HUMANAS|MATEMÁTICA|LINGUAGENS,? CÓDIGOS|Ciências da Natureza|Ciências Humanas|Matemática|Linguagens,? Códigos)[^*\n]*TECNOLOGIAS\*{0,2}\s*$",re.I)
-COM=re.compile(r"\s*\*\*Com base no texto[^*]*\*\*\s*$")
+COM=re.compile(r"\s*\*\*(?:Com base no texto|As questões de número)[^*]*\*\*\s*$")
 def carrega(pid):
     f=glob.glob(f"{R}/_banco/questoes/UNEMAT/*/{pid}/questoes.json")[0]; return f,json.load(open(f))
 def por_id(qs,i): return [q for q in qs if q["id"]==i][0]
@@ -71,5 +71,16 @@ def p9559(qs):
     q30["enunciado"]="**Com base no texto 2, responda a questão 30:**\n\n**Texto 2:**\n\n{{img:1}}\n\n{{fonte:1}}\n\n"+q30["enunciado"]; q30["fontes"]=[F2]; q30["imagens"]=[dict(I2,id=1)]
     for q in (q30,):
         for a in q["alternativas"]: a["texto"]=a["texto"]
+def p9557(qs):
+    q18=por_id(qs,"P9557-Q018"); tira_marcador(q18,"img",1); q18["imagens"].pop(0)   # a imagem era só a faixa "LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS" (2185x148), não é figura da questão
+    limpa_alts(qs)
+    move(qs,"P9557-Q002",["P9557-Q003","P9557-Q004"],fonte=1,cabecalho="**As questões de número 03 e 04 tomarão como base o texto abaixo:**")
+    move(qs,"P9557-Q006",["P9557-Q007","P9557-Q008"],fonte=1,cabecalho="**As questões de número 07 e 08 tomarão como base o texto abaixo:**")
+    move(qs,"P9557-Q010",["P9557-Q011","P9557-Q012","P9557-Q013"],fonte=1)
+    move(qs,"P9557-Q014",["P9557-Q015","P9557-Q016"],fonte=1)
+    move(qs,"P9557-Q018",["P9557-Q019-ING","P9557-Q020-ING"],fonte=0)
+    move(qs,"P9557-Q020-ING",["P9557-Q021-ING","P9557-Q022-ING"],fonte=1)
+    move(qs,"P9557-Q020-ESP",["P9557-Q021-ESP","P9557-Q022-ESP"],cabecalho="**As questões de número 21 e 22 terão como base o texto abaixo:**")
+    por_id(qs,"P9557-Q024-ESP")["apos_alternativas"]=""   # só o rodapé de página
 if __name__=="__main__":
-    print(aplica("P9561",p9561)); print(aplica("P9559",p9559))
+    print(aplica("P9561",p9561)); print(aplica("P9559",p9559)); print(aplica("P9563",lambda qs:None)); print(aplica("P9565",lambda qs:None)); print(aplica("P9557",p9557))

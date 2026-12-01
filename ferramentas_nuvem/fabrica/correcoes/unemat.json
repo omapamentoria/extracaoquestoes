@@ -71,6 +71,82 @@
   "P9559-Q030-ESP": [
    119408,
    "mesma questão do banco antigo (semelhança 0.955); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9563-Q022": [
+   119468,
+   "mesma questão do banco antigo (semelhança 0.959); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q004": [
+   119368,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q011": [
+   119373,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q012": [
+   119374,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q013": [
+   119375,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q003": [
+   119367,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q008": [
+   119371,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q021-ESP": [
+   119380,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q022-ESP": [
+   119381,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9559-Q023": [
+   119402,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9559-Q024": [
+   119403,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9559-Q029-ESP": [
+   119407,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9561-Q033": [
+   119440,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9561-Q034": [
+   119441,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9561-Q043-ESP": [
+   119447,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9561-Q044-ESP": [
+   119448,
+   "mesma questão do banco antigo (semelhança 1.0); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q007": [
+   119370,
+   "mesma questão do banco antigo (semelhança 0.854); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q015": [
+   119376,
+   "mesma questão do banco antigo (semelhança 0.862); o texto-base movido para o começo baixou a nota"
+  ],
+  "P9557-Q016": [
+   119377,
+   "mesma questão do banco antigo (semelhança 0.818); o texto-base movido para o começo baixou a nota"
   ]
  },
  "P9571-Q035-ESP": {
@@ -219,5 +295,70 @@
  },
  "P9561-Q044-ING": {
   "motivo": "texto-base/título/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9563-Q010": {
+  "motivo": "só o título de área/seção estava depois da última alternativa (cabeçalho da página); tirado",
+  "apos_alternativas": ""
+ },
+ "P9563-Q016": {
+  "motivo": "hífens conferidos no texto bruto do PDF (palavras compostas/ênclises genuínas)"
+ },
+ "P9563-Q025": {
+  "motivo": "hífens conferidos no texto bruto do PDF (palavras compostas/ênclises genuínas); a Q26 (a prova rotulou duas questões como \"QUESTÃO 25\": a das hidrovias é a 26, na ordem do caderno e do gabarito) estava colada no fim desta; separada em questão própria (05_linguas_2015_2016.py)"
+ },
+ "P9563-Q039": {
+  "motivo": "hífens conferidos no texto bruto do PDF (palavras compostas/ênclises genuínas)"
+ },
+ "P9563-Q044-ESP": {
+  "motivo": "a prova de inglês (Q43 e Q44) estava colada no fim desta questão em espanhol; separada em questões próprias (05_linguas_2015_2016.py)"
+ },
+ "P9565-Q003": {
+  "motivo": "tabela (indicação, volume do produto, volume de água) conferida com o recorte"
+ },
+ "P9565-Q010": {
+  "motivo": "só o título de área/seção estava depois da última alternativa (cabeçalho da página); tirado",
+  "apos_alternativas": ""
+ },
+ "P9565-Q022": {
+  "motivo": "só o título de área/seção estava depois da última alternativa (cabeçalho da página); tirado",
+  "apos_alternativas": ""
+ },
+ "P9565-Q032": {
+  "motivo": "só o título de área/seção estava depois da última alternativa (cabeçalho da página); tirado",
+  "apos_alternativas": ""
+ },
+ "P9565-Q029": {
+  "motivo": "hífens conferidos no texto bruto do PDF (palavras compostas/ênclises genuínas)"
+ },
+ "P9565-Q040": {
+  "motivo": "hífens conferidos no texto bruto do PDF (palavras compostas/ênclises genuínas)"
+ },
+ "P9565-Q044-ESP": {
+  "motivo": "a prova de inglês (Q43 e Q44) e os textos da proposta de redação (charges, texto da OEA) estavam colados no fim desta questão em espanhol; inglês separado em questões próprias, redação fora (05_linguas_2015_2016.py)"
+ },
+ "P9557-Q002": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9557-Q006": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9557-Q010": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9557-Q014": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9557-Q018": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras); a imagem desta questão era só a faixa do título \"LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS\" (2185x148), não é figura; retirada"
+ },
+ "P9557-Q020-ING": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9557-Q020-ESP": {
+  "motivo": "texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)"
+ },
+ "P9557-Q024-ESP": {
+  "motivo": "só o título de área/seção estava depois da última alternativa (cabeçalho da página); tirado",
+  "apos_alternativas": ""
  }
 }

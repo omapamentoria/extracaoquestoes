@@ -17,17 +17,21 @@ def _monta(toks,ordem):
         else: raise SystemExit(f"número {n} aparece {len(vs)} vezes")
     return g
 def _v(x): return "anulada" if x.upper().startswith(("ANULADA","NULA")) else x.upper()[0]
+# 2024/1: o Drive só tem o gabarito PRELIMINAR (03/12/2023); o oficial após recursos (15/12/2023, só a Q32 muda: anulada) foi baixado do site da Estratégia Vestibulares
+EXTRA={"P9571":"/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_unemat/gabaritos_extra/unemat_2024_1_gabarito_final_15-12-2023.pdf"}
 CAD={"P9556":"I","P9557":"II"}   # 2013/2: o mesmo PDF traz o Caderno I (manhã) e o Caderno II (tarde)
 def _cad(txt,pid):
     if pid not in CAD: return txt
     p=re.split(r"(?=GABARITO OFICIAL\s*-\s*CADERNO)",txt)
     return "".join(x for x in p if re.match(r"GABARITO OFICIAL\s*-\s*CADERNO\s*"+CAD[pid]+r"\b",x))
 def le(pdf,cor=None,pid=None):
+    pdf=EXTRA.get(pid,pdf)
     txt=_cad(subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout,pid)
     toks=[(int(m.group(1)),_v(m.group(2))) for m in re.finditer(r"(?<![\d/])(\d{1,2})\s+(ANULADA|NULA|[A-E])\*{0,2}(?![A-Za-z0-9/])",txt) if 1<=int(m.group(1))<=60]
     return _monta(toks,_ordem(txt))
 def le_b(pdf,cor=None,pid=None):
     import pdfplumber
+    pdf=EXTRA.get(pid,pdf)
     toks=[]; alltxt=""
     for pg in pdfplumber.open(pdf).pages:
         ws=pg.extract_words()

@@ -69,6 +69,19 @@ for o in ('P9559-Q022','P9559-Q028','P9559-Q030-ING','P9559-Q030-ESP'):
 hifen('P9561-Q037')
 for o in ('P9561-Q032','P9561-Q040','P9561-Q041','P9561-Q042','P9561-Q044-ING'):
     e(o,'texto-base/título/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)')
+# ---------------- 2015 vestibular (P9563)
+titulo('P9563-Q010'); hifen('P9563-Q016','P9563-Q025','P9563-Q039')
+e('P9563-Q025','a Q26 (a prova rotulou duas questões como "QUESTÃO 25": a das hidrovias é a 26, na ordem do caderno e do gabarito) estava colada no fim desta; separada em questão própria (05_linguas_2015_2016.py)')
+e('P9563-Q044-ESP','a prova de inglês (Q43 e Q44) estava colada no fim desta questão em espanhol; separada em questões próprias (05_linguas_2015_2016.py)')
+# ---------------- 2016 vestibular (P9565)
+e('P9565-Q003','tabela (indicação, volume do produto, volume de água) conferida com o recorte')
+titulo('P9565-Q010','P9565-Q022','P9565-Q032'); hifen('P9565-Q029','P9565-Q040')
+e('P9565-Q044-ESP','a prova de inglês (Q43 e Q44) e os textos da proposta de redação (charges, texto da OEA) estavam colados no fim desta questão em espanhol; inglês separado em questões próprias, redação fora (05_linguas_2015_2016.py)')
+# ---------------- 2013 Caderno II (P9557)
+for o in ('P9557-Q002','P9557-Q006','P9557-Q010','P9557-Q014','P9557-Q018','P9557-Q020-ING','P9557-Q020-ESP'):
+    e(o,'texto-base/fonte que o extrator pôs depois das alternativas ou na questão errada foi levado para as questões a que pertence (04_move_bases.py: sem mudar palavras)')
+e('P9557-Q018','a imagem desta questão era só a faixa do título "LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS" (2185x148), não é figura; retirada')
+titulo('P9557-Q024-ESP')
 # casamentos com o banco antigo confirmados (semelhança alta; o texto-base posto no começo baixa a nota)
 CASAS=R+'/ferramentas_nuvem/fabrica/mutirao_unemat/casas.json'
 if os.path.exists(CASAS):
