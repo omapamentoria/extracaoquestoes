@@ -1,0 +1,765 @@
+{
+ "P7007-Q003": {
+  "motivo": "Lido no PDF: tira e enunciado corretos; imagem 2 era recorte errado da alternativa D (que é o texto 5,5%).",
+  "alternativas": {
+   "D": "5,5%"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7007-Q004": {
+  "motivo": "Funções escritas em texto; imagem 1 era recorte errado (alternativas e Q5 cortadas). Alternativas A-D impressas no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As funções \\(f(x)=ax^2+bx+4\\) e \\(g(x)=m^{\\frac{x}{2}}\\), com **a**, **b** e **m** números reais, **m>0** e **m≠1**, se intersectam no ponto P(4,4). Sabendo que o vértice da parábola representada pela função f(x) é (2,0), então, **o valor de g(f(3)) é igual a**"
+   ]
+  ],
+  "alternativas": {
+   "A": "2",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(\\sqrt{2}\\)",
+   "D": "\\(\\dfrac{\\sqrt{2}}{2}\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q005": {
+  "motivo": "Enunciado completo e alternativas A-D lidos no PDF (o extrator perdeu linhas).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um estudante fez 5 simulados e anotou a sequência \\((e_1, e_2, e_3, e_4, e_5)\\) formada pelo número de questões respondidas erradamente em cada simulado.\n\nAo escrever essa sequência, esse estudante percebeu que:\n\n• \\((e_1, e_2, e_3, e_5)\\) formam, nessa ordem, uma progressão aritmética decrescente, cuja soma dos termos é 20.\n\n• \\((e_1, e_3, e_5)\\) formam, nessa ordem, uma progressão geométrica, cujo produto dos termos é 64.\n\n**Nessas condições, o número de questões erradas, respondidas por esse estudante no quinto simulado foi**"
+   ]
+  ],
+  "alternativas": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  }
+ },
+ "P7007-Q006": {
+  "motivo": "Imagem 1 era a página inteira (recorte errado); enunciado e alternativas A-D conferidos no PDF; fatoriais em KaTeX.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma prateleira foram colocadas 8 caixas iguais, uma ao lado da outra. Entre essas 8 caixas, 2 delas, A e B, precisam ficar uma ao lado da outra, porém, não podem ficar nas extremidades da prateleira. **Nessas condições, o número de maneiras diferentes dessas 8 caixas serem dispostas nessa prateleira é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(6!-2\\)",
+   "B": "\\(10\\cdot 6!\\)",
+   "C": "\\(2\\cdot 7!\\)",
+   "D": "\\(8!-4\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q007": {
+  "motivo": "Tabela refeita em texto (valores conferidos no PDF), enunciado completo e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Por ocasião dos exames biométricos realizados anualmente em um colégio, um grupo de 6 amigos decidiu registrar, em uma tabela, o número inteiro de quilogramas (kg) de suas massas corporais (m). A tabela apresenta algumas informações desse registro.\n\n| Amigo | A₁ | A₂ | A₃ | A₄ | A₅ | A₆ |\n|---|---|---|---|---|---|---|\n| Massa corporal (m) em kg | 56 | 60 | x + 4 | 54 | 50 | x |\n\nAo analisarem a tabela, esses amigos perceberam que, 50 ≤ m ≤ 60, que não havia massas corporais iguais, e que a média e a mediana desses valores eram exatamente iguais.\n\n**A média das massas corporais desses amigos, em kg, é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "54,0",
+   "B": "54,3",
+   "C": "55,0",
+   "D": "55,6"
+  }
+ },
+ "P7007-Q008": {
+  "motivo": "Enunciado completo (a razão 8/5 em KaTeX) e alternativas A-D lidos no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere um cilindro circular reto de raio de base igual a 2 cm e altura **H**, e um cone circular reto, de raio de base igual a 3 cm e altura **h**, cuja área lateral (A<sub>L</sub>) é dada por A<sub>L</sub>= π·g·R, sendo **R** o raio da base e **g** a geratriz do cone. Sabendo que o volume do cilindro é o dobro do volume do cone, e que a razão entre a área lateral do cilindro e a área lateral do cone é \\(\\dfrac{8}{5}\\), então, **a diferença entre a altura do cilindro e a altura do cone é**"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,5 cm",
+   "B": "1,0 cm",
+   "C": "1,5 cm",
+   "D": "2,0 cm"
+  }
+ },
+ "P7007-Q009": {
+  "motivo": "Figura recortada do PDF; enunciado e alternativas (frações em KaTeX) lidos no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reta **r** de equação y=ax–8, e a reta **s** de equação y=kx+a, com **a** e **k** números reais, se intersectam no ponto P(6,4), conforme mostra a figura.\n\n{{imgx:1}}\n\nSabendo que o ponto **A** pertence à intersecção da reta **r** com o eixo das abscissas, então, a equação da reta **t**, perpendicular à reta **s** pelo ponto **A**, **pode ser dada por**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y=-3x+12\\)",
+   "B": "\\(y=\\dfrac{-x+12}{3}\\)",
+   "C": "\\(y=\\dfrac{-x-4}{3}\\)",
+   "D": "\\(y=-3x-12\\)"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q009_fig.png"
+  ]
+ },
+ "P7007-Q010": {
+  "motivo": "Enunciado completo, figura recortada do PDF e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas bolas são abandonadas simultaneamente de uma mesma altura, conforme representado na figura. A massa da bola 1 é de 600g e a da bola 2 é de 250g. Como possuem materiais diferentes, ao colidirem com o solo, a bola 1 sofre uma perda de 25% de sua energia mecânica inicial, enquanto a bola 2 sofre uma perda de 5%. **Desprezando a resistência do ar, determine, em função de H, a diferença entre as alturas máximas alcançadas por essas bolas, após colidirem com o solo.** Adote como referência as bases das bolas e considere g=10m/s².\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,20H",
+   "B": "0,25H",
+   "C": "0,50H",
+   "D": "0,75H"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q010_fig.png"
+  ]
+ },
+ "P7007-Q011": {
+  "motivo": "As 3 imagens extraídas eram recortes errados; recortadas as 4 letras G das alternativas A-D direto do PDF (cada uma é uma figura impressa).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma câmara escura de orifício consiste em uma caixa fechada, de paredes opacas e que possui um orifício em uma de suas faces. Na face oposta à do orifício, fixamos um vidro fosco, onde se formam as imagens dos objetos iluminados, localizados no exterior da caixa e posicionados defronte à face com o orifício. Uma placa na qual está impressa a letra **G** é iluminada e disposta em frente a uma câmara escura de orifício. **A imagem que se forma na face oposta terá a aparência:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q011_altA.png",
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q011_altB.png",
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q011_altC.png",
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q011_altD.png"
+  ]
+ },
+ "P7007-Q014": {
+  "motivo": "Figura recortada do PDF (a extraída vinha com pedaços das alternativas); alternativas A-D com π em KaTeX. Mantida a grafia impressa 'pararelas'.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A imagem abaixo mostra um pêndulo simples constituído por uma massa metálica de 10g, eletrizada com carga de 5µC, e um fio com 50cm de comprimento. O pêndulo é posto a oscilar com pequena amplitude entre duas placas planas eletrizadas, pararelas e extensas, no interior das quais há um campo elétrico uniforme de intensidade 4kN/C. **Desconsiderando qualquer forma de atrito e as interações de natureza gravitacional, podemos afirmar que o período de oscilação, em unidades do SI, vale:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\pi}{2}\\)",
+   "B": "\\(\\pi\\)",
+   "C": "\\(2\\pi\\)",
+   "D": "\\(\\dfrac{\\pi}{4}\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q014_fig.png"
+  ]
+ },
+ "P7007-Q015": {
+  "motivo": "Enunciado completo (faltavam o ângulo alfa, a velocidade v_i), figura recortada e alternativas com fórmulas em KaTeX.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma partícula eletrizada de massa **m**, carga elétrica **+q** e velocidade inicial de módulo ***v<sub>i</sub>*** é lançada obliquamente no interior de um dispositivo, onde foi feito o vácuo e a partir de um ângulo \\(\\alpha\\), medido a partir da superfície horizontal. Nas paredes internas do dispositivo temos duas placas eletrizadas, verticais e paralelas, que estabelecem um campo elétrico uniforme, de módulo **E**, no interior desse dispositivo desde o lançamento. Sendo o módulo da aceleração da gravidade igual a **g**, determine a distância horizontal **S<sub>x</sub>**, percorrida pela partícula no instante em que ela alcança a altura máxima desde seu lançamento.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(S_x=\\dfrac{v_i^2\\cdot\\cos\\alpha}{g}\\cdot\\left[\\mathrm{sen}\\,\\alpha+2\\cdot m\\cdot g\\cdot q\\cdot E\\cdot\\cos\\alpha\\right]\\)",
+   "B": "\\(S_x=\\dfrac{v_i^2\\cdot\\mathrm{sen}\\,\\alpha}{g}\\cdot\\left[\\cos\\alpha+(q\\cdot E\\cdot\\mathrm{sen}\\,\\alpha)\\cdot(2\\cdot m\\cdot g)^{-1}\\right]\\)",
+   "C": "\\(S_x=\\dfrac{v_i^2\\cdot\\cos\\alpha}{g}\\cdot\\left[2\\cdot m\\cdot g\\cdot q\\cdot E\\cdot\\mathrm{sen}\\,\\alpha\\cdot\\cos\\alpha\\right]\\)",
+   "D": "\\(S_x=v_i^2\\cdot(\\mathrm{sen}\\,\\alpha\\cdot g)^{-1}\\cdot\\left[\\cos\\alpha+2\\cdot m\\cdot g\\cdot q\\cdot E\\cdot\\mathrm{sen}\\,\\alpha\\right]\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q015_fig.png"
+  ]
+ },
+ "P7007-Q016": {
+  "motivo": "Enunciado completo (faltavam v_i e v_f), foto recortada do PDF e alternativas com fórmulas em KaTeX.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A imagem retrata um projétil de massa ***m***, atravessando horizontalmente um ovo de espessura ***e***, que está fixo em um suporte em repouso em relação ao solo. Considerando que o projétil incide no ovo com velocidade de módulo ***v<sub>i</sub>***, o abandona com velocidade de módulo ***v<sub>f</sub>*** e que o módulo da força de resistência imposta pelo ovo seja invariável, **determine o intervalo de tempo(Δt) gasto para atravessá-lo.**\n\n{{imgx:1}}\n\n{{fonte:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\Delta t=\\dfrac{2\\cdot e}{v_f+v_i}\\)",
+   "B": "\\(\\Delta t=\\dfrac{2\\cdot e}{v_f^2-v_i^2}\\)",
+   "C": "\\(\\Delta t=\\dfrac{2\\cdot e\\cdot m}{(v_f+v_i)^2}\\)",
+   "D": "\\(\\Delta t=\\dfrac{2\\cdot m}{e\\cdot(v_f^2-v_i^2)}\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q016_fig.png"
+  ]
+ },
+ "P7007-Q017": {
+  "motivo": "Enunciado completo, figura recortada do PDF e alternativas em KaTeX.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um corpúsculo esférico e metálico de massa **m** está eletrizado com carga **+q** e é lançado verticalmente para cima, com velocidade inicial ***v<sub>i</sub>***, numa região do espaço situada entre duas placas planas, paralelas, muito extensas, uniformemente eletrizadas e que estabelecem em seu interior um campo elétrico de módulo **E**, conforme esquematizado na figura. Adotando o módulo da aceleração da gravidade igual a **g**, **determine a altura máxima alcançada pelo corpúsculo**. Despreze qualquer forma de atrito e considere uniformes os campos.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{m\\cdot v_i^2}{2\\cdot(m\\cdot g+q\\cdot E)}\\)",
+   "B": "\\(\\dfrac{2\\cdot m\\cdot v_i^2}{m\\cdot g-q\\cdot E}\\)",
+   "C": "\\(\\dfrac{m\\cdot v_i^2}{2\\cdot(m\\cdot g-q\\cdot E)}\\)",
+   "D": "\\(\\dfrac{2\\cdot m\\cdot v_i^2}{m\\cdot g+q\\cdot E}\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q017_fig.png"
+  ]
+ },
+ "P7007-Q018": {
+  "motivo": "Enunciado completo, quadro de dados em texto, figura dos sistemas recortada do PDF e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para os sistemas esquematizados abaixo, **determine, respectivamente, as relações T<sub>1</sub>/T<sub>2</sub>, entre os períodos de oscilação, e X<sub>1</sub>/X<sub>2</sub> referente às deformações elásticas sofridas.** Considere que o corpo **m**, associado às molas, executa um movimento harmônico simples em ambos os casos.\n\n**Dados:**  \nK<sub>1</sub> = 20N/m  \nK<sub>2</sub> = 80N/m  \nm = 4kg  \ng = 10m/s²\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,4 e 0,16",
+   "B": "0,4 e 6,25",
+   "C": "2,5 e 0,16",
+   "D": "2,5 e 6,25"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q018_fig.png"
+  ]
+ },
+ "P7007-Q020": {
+  "motivo": "Enunciado completo lido no PDF (a imagem 1 era recorte errado, sem figura nesta questão); alternativas já corretas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Óxidos são compostos formados por dois elementos químicos. Um dos elementos químicos é o oxigênio, sendo que esse é o mais eletronegativo, quando comparado ao outro elemento presente no óxido. São exemplos de óxidos o SO**2** e o Na**2**O. **Assinale a alternativa que apresenta corretamente a nomenclatura dos óxidos apresentados no exemplo, respectivamente.**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q021": {
+  "motivo": "Estruturas A, B e C recortadas do PDF numa só figura; afirmações I-IV completas; alternativas já corretas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A cafeína (A), a teofilina (B) e a teobromina (C) são alcalóides e pertencem à família das metilxantinas. A cafeína e a teofilina podem ser encontradas em chás e a teobromina, em produtos de cacau. Todas essas substâncias possuem efeitos fisiológicos em seres humanos.\n\n{{imgx:1}}\n\nSobre essas três substâncias são feitas as seguintes afirmações:\n\n**I.** A cafeína, a teofilina e a teobromina são isômeros.\n\n**II.** A cafeína possui 2 carbonos secundários.\n\n**III.** A teofilina e a teobromina podem ser consideradas como isômeros de posição.\n\n**IV.** Cada uma das moléculas possui pelo menos um carbono quiral.\n\nAssinale a alternativa **CORRETA**:"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q021_fig.png"
+  ]
+ },
+ "P7007-Q023": {
+  "motivo": "Equação da reação recortada do PDF (figura); enunciado e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a reação de formação da aspirina:\n\n{{imgx:1}}\n\nPartindo-se de 7,2 g de ácido salicílico e de excesso de anidrido acético obtém-se um rendimento de 30% de aspirina. **Qual é a massa, aproximada, obtida de aspirina?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,82 g",
+   "B": "9,37 g",
+   "C": "0,052 g",
+   "D": "2,16 g"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q023_eq.png"
+  ]
+ },
+ "P7007-Q025": {
+  "motivo": "Enunciado completo; equação em KaTeX (impressa com seta dupla); tabela do PDF transcrita nas alternativas (cada letra = uma linha da tabela). Imagem 1 era recorte errado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um certo recipiente foi adicionado 1 mol/L de uma substância X gasosa e incolor. Esse recipiente foi mantido fechado à temperatura constante de 100°C. Observou-se que, com o passar do tempo, surgiu uma coloração castanha que ficou cada vez mais intensa, até que essa coloração permaneceu constante. A coloração castanha foi atribuída à presença de uma substância Y, conforme a equação representada abaixo:\n\n\\(\\mathrm{X_{(g)} \\Leftrightarrow 2Y_{(g)}}\\)\n\nQuando a coloração tornou-se constante, as concentrações de X e Y foram determinadas, obtendo-se os valores de 0,74 mol/L e 0,52 mol/L, respectivamente. Análises posteriores mostraram que as concentrações se mantiveram constantes.\n\nForam realizadas 4 experiências em que foram colocadas quantidades diferentes da substância X e esses frascos foram mantidos à temperatura constante de 100°C. As concentrações das substâncias X e Y foram medidas em um determinado momento e estão representadas na tabela abaixo. **Em qual dos experimentos podemos esperar que a concentração de Y irá aumentar?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Experiência 1: [X] = 2,4 mol/L e [Y] = 1,2 mol/L",
+   "B": "Experiência 2: [X] = 2,4 mol/L e [Y] = 0,95 mol/L",
+   "C": "Experiência 3: [X] = 2,6 mol/L e [Y] = 0,8 mol/L",
+   "D": "Experiência 4: [X] = 0,7 mol/L e [Y] = 0,75 mol/L"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q026": {
+  "motivo": "Enunciado e quadro 'Dados' completos (log 4 = 0,6; base forte, alfa = 100%) e alternativas A-D lidos no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma solução foi preparada através da mistura de 75 mL de água e 50 mL de uma solução de hidróxido de cálcio 0,05 mol/L. **Qual é o pH dessa solução?**\n\n**Dados:**\n\n• log 4 = 0,6\n\n• Considere o hidróxido de cálcio como uma base forte e com α = 100%"
+   ]
+  ],
+  "alternativas": {
+   "A": "12,0",
+   "B": "12,3",
+   "C": "12,9",
+   "D": "12,6"
+  }
+ },
+ "P7007-Q027": {
+  "motivo": "Diagrama recortado do PDF (a imagem extraída estava cortada); texto e alternativas I-IV já corretos.",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q027_fig.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P7007-Q028": {
+  "motivo": "Ilustração da cadeia alimentar recortada do PDF; enunciado completo (faltava o fim) e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A liberação de substâncias tóxicas no ambiente, a partir de diferentes atividades humanas, é preocupante sob vários aspectos, particularmente quando afeta as cadeias alimentares. Hidrocarbonetos clorados, como aqueles presentes em compostos químicos industriais e agrotóxicos, são exemplos desse tipo de substâncias. Um caso emblemático do impacto provocado por uma categoria desses compostos, os chamados PCB (bifenilos policlorados), foi estudado em cadeias alimentares dos Grandes Lagos, na América do Norte. Uma dessas cadeias está representada na ilustração a seguir.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n**Considerando que os PCB liberados no ambiente têm como destino a água dos Grandes Lagos, espera-se que a maior concentração desses compostos na cadeia alimentar será encontrada**"
+   ]
+  ],
+  "alternativas": {
+   "A": "no fitoplâncton.",
+   "B": "nos eperlanos.",
+   "C": "nas trutas.",
+   "D": "nos ovos de gaivotas."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q028_fig.png"
+  ]
+ },
+ "P7007-Q029": {
+  "motivo": "Questão não extraída: enunciado, esquema da organela (recortado do PDF) e alternativas A-D lidos na página 11.",
+  "statement_sub": [
+   [
+    "\\A",
+    "A figura a seguir ilustra uma organela citoplasmática e alguns dos processos químicos ocorridos em seu interior. Os algarismos I, II, III e IV representam compostos requeridos para a ocorrência desses processos e outros que são produzidos a partir deles e distribuídos para os demais setores celulares.\n\n{{imgx:1}}\n\nFonte: Reece e cols. Biologia de Campbell. Ed. Artmed, 10 ed., 2015 (adaptado).\n\nO oxigênio molecular (O<sub>2</sub>) e o gás carbônico (CO<sub>2</sub>) **estão representados na figura, respectivamente, pelos algarismos**"
+   ]
+  ],
+  "alternativas": {
+   "A": "I e IV.",
+   "B": "III e II.",
+   "C": "I e III.",
+   "D": "IV e II."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q029_fig.png"
+  ]
+ },
+ "P7007-Q030": {
+  "motivo": "No PDF a Questão 30 e 'A ação humana sobre os ecossistemas...' (o extrator havia posto aqui o texto/figura da Questão 29). Refeito o enunciado e as alternativas A-D; imagem e fonte da Q29 retiradas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A ação humana sobre os ecossistemas, sejam eles terrestres ou aquáticos, tem colocado em risco a sobrevivência de diversas espécies animais e vegetais. Um dos grandes problemas, nesse contexto, reside na fragmentação de hábitats. Em ambientes florestais, por exemplo, a devastação intensiva tem restringido a existência da biota nativa a pequenas áreas remanescentes, os chamados fragmentos florestais. **É CORRETO afirmar que, nessas pequenas áreas,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "haja redução da variabilidade genética das populações ali existentes, tornando-as mais vulneráveis a alterações ambientais.",
+   "B": "ocorra redução significativa de fenômenos tais como o endocruzamento e a deriva genética, responsáveis pela estabilidade populacional.",
+   "C": "os organismos confinados comecem, naturalmente, a realizar fluxos migratórios para outros fragmentos, restaurando, assim, o equilíbrio ecológico.",
+   "D": "as populações remanescentes mudem sua composição genética com a finalidade de adquirir mais resistência às oscilações ambientais."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q031": {
+  "motivo": "Não há figura nesta questão no PDF (a imagem 1 era recorte errado). Enunciado com itens I-IV completos e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Desde 2010, quando os serviços de saúde de todo o país passaram a ser obrigados a notificar os casos de sífilis adquirida para o Ministério da Saúde, foram registrados quase 480 mil novos casos. Entre os anos de 2016 e 2017, houve um aumento de 32% nos casos de sífilis entre adultos – e mais de 28% em mulheres grávidas.\n\n{{fonte:1}}\n\nConsidere as seguintes situações:\n\n**I –** Redução do uso de preservativos em relações sexuais.\n\n**II –** Resistência do agente infeccioso ao tratamento.\n\n**III –** Falta de medicamentos antivirais no mercado.\n\n**IV –** Superpopulação de *Aedes aegypti* nas cidades.\n\n**Dentre essas situações mencionadas, aquelas que podem ser consideradas explicações para o aumento do número de casos descrito no texto são**"
+   ]
+  ],
+  "alternativas": {
+   "A": "I, III e IV, apenas.",
+   "B": "II e III, apenas.",
+   "C": "I e II, apenas.",
+   "D": "I, II, III e IV."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q032": {
+  "motivo": "Enunciado e alternativas A-D conferidos no PDF (faltava a alternativa A e o fim do enunciado).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Verificou-se que um indivíduo duplo heterozigoto EeFf produz gametas nas seguintes proporções: 40% EF, 40% ef, 10% Ef e 10% eF. **Essa informação permite concluir que os locos E e F**"
+   ]
+  ],
+  "alternativas": {
+   "A": "não estão em *linkage*.",
+   "B": "segregam-se de modo independente, na meiose.",
+   "C": "não se recombinam por *crossing-over*.",
+   "D": "situam-se no mesmo cromossomo."
+  }
+ },
+ "P7007-Q033": {
+  "motivo": "Figura do RFLP recortada do PDF; enunciado completo ('possivelmente,') e alternativas A-D.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir ilustra o resultado de um exame de DNA (RFLP), requisitado para se resolver um caso de paternidade duvidosa. A mulher em questão não sabe dizer qual dos três homens apontados é o pai da criança.\n\n{{imgx:1}}\n\n**O resultado do exame permite concluir que, possivelmente,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "o pai é o homem 1.",
+   "B": "o pai é o homem 2.",
+   "C": "o pai é o homem 3.",
+   "D": "nenhum dos três é o pai."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q033_fig.png"
+  ]
+ },
+ "P7007-Q038": {
+  "motivo": "Texto-base (caixa) com a fonte depois do texto e alternativas A-D lidas no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os bárbaros que se instalaram no Império Romano no século V não eram aqueles povos jovens, mas selvagens, recém-saídos de suas florestas ou de suas estepes, descritos pelos seus detratores da época ou de seus admiradores modernos. Tinham evoluído muito com seus deslocamentos, muitas vezes seculares, que acabaram por lançá-los no mundo romano. Tinham visto muito, aprendido muito e incorporado bastante. Seus caminhos os levaram a contatos com culturas e civilizações das quais absorveram costumes, artes e técnicas. Direta ou indiretamente, a maioria deles havia sofrido influência das culturas asiáticas, do mundo iraniano e do próprio mundo greco-romano, principalmente em sua parte oriental, que, em vias de tornar-se bizantina, continuava sendo a mais rica e a mais brilhante.\n\n{{fonte:1}}\n\n**Após leitura atenta do texto, assinale a alternativa CORRETA:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "As bases do sistema feudal estão assentadas, exclusivamente, nos costumes bárbaros e romanos, que se entrelaçaram mútua e pacificamente a outros povos e culturas.",
+   "B": "Os povos bárbaros, assim identificados pelos romanos por não possuírem a cultura latina, eram, em sua maioria, extremamente rústicos e violentos, portanto incapazes de se inserirem na cultura de outras civilizações.",
+   "C": "Apesar de os romanos entenderem que os bárbaros eram desprovidos de cultura, a historiografia sempre os tratou como remanescentes de ampla fusão cultural entre o Oriente e o Ocidente.",
+   "D": "A imagem que se fez dos povos bárbaros ao longo do tempo foi, normalmente, depreciativa. Mas existem evidências claras de que os bárbaros foram amplamente influenciados por diversas culturas por onde passaram."
+  }
+ },
+ "P7007-Q039": {
+  "motivo": "As alternativas extraídas eram da Q38 e as verdadeiras (A-D) estavam como texto depois das alternativas; refeitas. Hífen de 'hispano-americano' é real.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante muitos anos se discutiu, entre os historiadores, políticos e pensadores em geral, a questão da fragmentação do território hispano-americano, dividindo-se em diversas unidades republicanas, em contraposição à unidade do território brasileiro durante o processo de independência. Diversos fatores explicariam o nosso unitarismo.\n\nPorém, segundo o historiador José Murilo de Carvalho, essa unidade não seria tão evidente quanto a monarquia desejava. São vários os indícios de rachas e rupturas ao longo desse processo.\n\n**Assinale a alternativa que melhor exemplifique tais considerações.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Evidências como a Confederação do Equador ou as revoltas regenciais nos levam a entender que a aproximação da Monarquia a suas instituições reforçou o caráter unitarista, mas estava longe de mantê-lo sem preocupações.",
+   "B": "A unidade territorial sempre esteve em pauta durante o processo de transferência da Corte para o Brasil, elevando a colônia a Reino Unido e criando um país plenamente independente dos rumos de Portugal.",
+   "C": "A unidade territorial seria algo natural devido à força econômica proporcionada pela agricultura cafeeira, que se espalhava por todo o território nacional, interligando-o ao litoral e reforçando o controle das províncias a partir de um poder central.",
+   "D": "As origens escravocratas e indígenas geraram uma alegoria de unidade territorial que foi aproveitada pela monarquia, organizando, a partir da chegada da Corte, um país multicultural e democrático."
+  },
+  "apos_alternativas": ""
+ },
+ "P7007-Q043": {
+  "motivo": "Texto-base é caixa de texto (imagem extraída era recorte errado); enunciado completo e alternativas A-D refeitas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para o historiador italiano Loris Zanatta, 55, a chave para entender os populismos na América Latina está na dificuldade histórica de separação entre religião e Estado e no fracasso da tentativa de transmitir às massas os valores iluministas. Neste contexto, quando surgiram líderes que propuseram reunir novamente as duas dimensões, eles tiveram sucesso, foi o caso de Perón, na Argentina, e de Hugo Chávez, na Venezuela, entre outros.\n\n{{fonte:1}}\n\n**A partir da leitura atenta do enunciado, podemos deduzir que a América Latina sofreu (e sofre), ao longo dos séculos XX e XXI,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "movimentos populistas constantes e regulares em todas as suas regiões, seguidos, inequivocamente, de reformas democráticas.",
+   "B": "revoluções sociais que, à semelhança da cubana, tiveram total sucesso em espalhar o comunismo, garantindo, assim, o acesso coletivo à terra e à educação universal.",
+   "C": "constituições democráticas religiosas e sempre desassociadas dos princípios iluministas, tais como a ideia de liberdade, igualdade e propriedade.",
+   "D": "propostas populistas associadas a movimentos sociais, além de golpes militares que normalmente interrompem processos democráticos constituídos."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q044": {
+  "motivo": "A fonte 2 e o texto depois das alternativas são da Q45 (Mayombe); apagados. Alternativa D sem a palavra solta 'Questão'. Fonte do texto (Schwarcz) depois do texto.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto abaixo com atenção e, em seguida, assinale a alternativa **CORRETA**.\n\nO desembaraço dos militares descontentes com a abertura e envolvidos com a prática da repressão era um problema e tanto para as Forças Armadas, e um desastre para um governo que dependia da coesão dos quartéis se quisesse controlar o ritmo das mudanças. Para piorar a situação, quando esses militares decidiram abrir guerra contra o processo de abertura, eles tinham nas mãos uma arma poderosa: a máquina de repressão. (...) Geisel era capaz de justificar de público a funcionalidade da tortura - “Acho que a tortura em certos casos torna-se necessária para obter confissões”, declarou, num depoimento histórico, aos pesquisadores do Centro de Pesquisa e Documentação de História Contemporânea do Brasil (CPDOC), mas não admitia os desafios à sua autoridade presidencial.\n\n{{fonte:1}}"
+   ]
+  ],
+  "alternativas": {
+   "D": "O período em questão retrata o momento de abertura política, organizada por Geisel e Figueiredo, no final da década de 1970 e início da de 1980. Tal processo de abertura foi consenso entre os militares e as organizações dos movimentos sociais, resultando na Anistia Ampla, Geral e Irrestrita."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7007-Q045": {
+  "motivo": "Questão não extraída (texto de Mayombe, página 17); enunciado e alternativas A-D lidos no PDF.",
+  "statement_sub": [
+   [
+    "\\A",
+    "- Vamos tentar chegar à Base – disse Sem Medo. – Só quero voluntários. Quem tem medo que não suba no camião<sup>1</sup>, não vale a pena. A Base foi atacada, não sabemos o que se passa com nossos camaradas. Quem não quer ir, não é obrigado. Os que querem ir, venham receber as armas e as munições.\n\nOs homens todos estenderam as mãos para receber as armas. O Chefe do Depósito distribuiu-as.\n\n- Camaradas, o MPLA tem homens! – disse Sem Medo.\n\n(...)\n\n- E que reforço! Viste como todos se ofereceram? Esqueceram as tribos respetivas<sup>2</sup>, esqueceram o incómodo<sup>3</sup> e o perigo da ação, todos foram voluntários – bateu na perna de Vewê. – É por isso que faço confiança nos angolanos. (...) É esse o mérito do Movimento, ter conseguido o milagre de começar a transformar os homens. Mais uma geração e o angolano será um homem novo.\n\nPepetela – Mayombe – Rio de Janeiro: LeYa, 2013. - Páginas 202 e 203\n\n***Vocabulário:*** <sup>1</sup> camião: caminhão; <sup>2</sup> respetivas: respectivas; <sup>3</sup> incómodo: incômodo;\n\nO trecho acima, extraído do romance Mayombe, de Pepetela, retoma uma importante passagem na vida política de Angola, dentro de um contexto histórico específico do século XX. **Assinale a alternativa que melhor expressa esse contexto e a passagem específica da história recente de Angola.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Trata-se do Imperialismo Europeu, organizado nos moldes da exploração de metais preciosos e de matérias primas industriais, produtos que abundavam em Angola, o que provocou uma enorme corrida para a região, acelerando, consequentemente, o processo de urbanização e a divisão do país em áreas de influência francesa, inglesa e norte-americana.",
+   "B": "O contexto em questão é o da Descolonização Afro-asiática, momento de levantes proporcionados pelo desgaste das potências após a Segunda Guerra Mundial, destruição das atividades econômicas locais e aproximação dos EUA e da URSS a grupos de libertação, tais como o MPLA, em Angola, que seguia uma linha marxista e era apoiado pela URSS.",
+   "C": "O contexto histórico retratado no texto é o da Descolonização da África, ocorrido durante os séculos XX e XXI devido ao desgaste dos países europeus ao longo da Segunda Guerra Mundial e ao longo processo de união das diversas civilizações do continente, o que gerou uma paz duradoura entre as tribos, fato que notamos em Angola e que a caracterizou por se tornar uma região livre de conflitos étnicos locais desde o processo de libertação até os nossos dias.",
+   "D": "O contexto lembrado pelo texto é o da Guerra Fria, caracterizado pela divisão ideológica do mundo entre os EUA e a URSS, fato que levou a disputas constantes por áreas estratégicas, como foi o caso de Angola. Neste caso, em especial, os guerrilheiros do MPLA livraram o país do julgo português e alinharam-se imediatamente ao capitalismo liberal, defendido pelos EUA."
+  }
+ },
+ "P7007-Q054": {
+  "motivo": "Texto-base é caixa de texto; fonte e texto em inglês (Q55-63) e imagens eram da outra prova/questão e foram retirados; alternativas já corretas (D com CO2 subscrito).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nas cidades, as vias pavimentadas, os esgotos e as linhas de transmissão são menos extensos e, portanto, demandam menos recursos. Prédios de apartamentos requerem menos energia para ser aquecidos e iluminados do que casas isoladas. Nas cidades, as pessoas usam menos os carros. Parte de seus deslocamentos pode ser feita a pé, e há uma quantidade de pessoas que frequentam os mesmos lugares suficiente para viabilizar transportes coletivos.\n\nO texto acima faz parte da reportagem – <u>Solução Urbana,</u> que integra a edição especial de 2013 – “Cidades Inteligentes”, da revista *National Geographic*. Após a leitura, **assinale a alternativa que se relaciona e legitima a ideia central do texto**."
+   ]
+  ],
+  "alternativas": {
+   "D": "As Redes Urbanas objetivam se aproximar ao máximo da autossufiência, buscando sempre uma menor dependência de regiões econômicas mais distantes. Essa nova forma de planejamento visa o menor fluxo de mercadorias e pessoas, impactando menos o meio ambiente, principalmente em relação à emissão de CO<sub>2</sub> pelos meios de transporte."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P7007-Q055": {
+  "motivo": "Texto-base em inglês (Q55-63) copiado do PDF para a questão, com a foto recortada; alternativas A-D lidas no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo\n\n**The drugs don’t work: what happens after antibiotics?**\n\n*Antibiotic resistance is growing so fast that routine* *surgery could soon become impossible. But scientists* *are fighting back in the battle against infection*\n\n{{imgx:1}}\n\n‘You essentially trick the bacteria’: Kim Lewis, one of two researchers who discovered teixobactin. Photograph: Adam Glanzman\n\n**1-** The first antibiotic that didn’t work for Debbi Forsythe was trimethoprim. In March 2016, Forsythe, a genial primary care counsellor from Morpeth, Northumberland, contracted a urinary tract infection. UTIs are common: more than 150 million people worldwide contract one every year. So when Forsythe saw her GP, they prescribed the usual treatment: a three-day course of antibiotics. When, a few weeks later, she fainted and started passing blood, she saw her GP again, who again prescribed trimethoprim.\n\n**2-** Three days after that, Forsythe’s husband Pete came home to find his wife lying on the sofa, shaking, unable to call for help. He rushed her to A&E. She was put on a second antibiotic, gentamicin, and treated for sepsis, a complication of the infection that can be fatal if not treated quickly. The gentamicin didn’t work either. Doctors sent Forsythe’s blood for testing, but such tests can take days: bacteria must be grown in cultures, then tested against multiple antibiotics to find a suitable treatment. Five days after she was admitted to hospital, Forsythe was diagnosed with an infection of multi-drug-resistant E coli, and given ertapenem, one of the so-called “last resort” antibiotics.\n\n**3-** It worked. But damage from Forsythe’s episode has lingered and she lives in constant fear of an infection reoccurring. Six months after her collapse, she developed another UTI, resulting, again, in a hospital stay. “I’ve had to accept that I will no longer get back to where I was,” she says. “My daughter and son said they felt like they lost their mum, because I wasn’t who I used to be.” But Forsythe was fortunate. Sepsis currently kills more people in the UK than lung cancer, and the number is growing, as more of us develop infections immune to antibiotics.\n\n**4-** Antimicrobial resistance (AMR) – the process of bacteria (and yeasts and viruses) evolving defense mechanisms against the drugs we use to treat them – is progressing so quickly that the UN has called it a “global health emergency”. At least 2 million Americans contract drug-resistant infections every year. So-called “superbugs” spread rapidly, in part because some bacteria are able to borrow resistance genes from neighbouring species via a process called horizontal gene transfer. In 2013, researchers in China discovered E coli containing mcr-1, a gene resistant to colistin, a last-line antibiotic that, until recently, was considered too toxic for human use. Colistin-resistant infections have now been detected in at least 30 countries.\n\n**5-** “In India and Pakistan, Bangladesh, China, and countries in South America, the resistance problem is already endemic,” says Colin Garner, CEO of Antibiotic Research UK. In May 2016, the UK government’s Review on Antimicrobial Resistance forecast that by 2050 antibiotic-resistant infections could kill 10 million people per year – more than all cancers combined.\n\n**6-** “We have a good chance of getting to a point where for a lot of people there are no [effective] antibiotics,” Daniel Berman, leader of the Global Health team at Nesta, told me. The threat is difficult to imagine. A world without antibiotics means returning to a time without organ transplants, without hip replacements, without many now-routine surgeries. It would mean millions more women dying in childbirth; make many cancer treatments, including chemotherapy, impossible; and make even the smallest wound potentially life-threatening. As Berman told me: “Those of us who are following this closely are actually quite scared.”\n\n**7-** Bacteria are everywhere: in our bodies, in the air, in the soil, coating every surface in their sextillions. Many bacteria produce antibiotic compounds – exactly how many, we don’t know – probably as weapons in a microscopic battle for resources between different strains of bacteria that has been going on for billions of years. Because bacteria reproduce so quickly, they are able to evolve with astonishing speed. Introduce bacteria to a sufficiently weak concentration of an antibiotic and resistance can emerge within days. Penicillin resistance was first documented in 1940, a year before its first use in humans. (A common misconception is that people can become antibiotic-resistant. They don’t – the bacteria do.)\n\n**Oliver Franklin-Wallis**  \nSun 24 Mar 2019  \nIn: https://www.theguardian.com/global/2019/mar/24/the-drugs-dont-work-what-happens-after-antibiotics\n\nAccording to the first paragraph, in the sentence *“When, a few weeks later, she fainted and started **passing blood**, she saw her GP again, who again prescribed trimethoprim”*, the fragment ***passing blood*** means"
+   ]
+  ],
+  "alternativas": {
+   "A": "urinating blood.",
+   "B": "spitting blood and saliva.",
+   "C": "sneezing blood with nasal mucus.",
+   "D": "defecating feces with blood."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q055_foto_texto.png"
+  ]
+ },
+ "P7007-Q058": {
+  "motivo": "Texto-base em inglês (Q55-63) copiado do PDF para a questão, com a foto recortada; enunciado e alternativas A-D lidos no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo\n\n**The drugs don’t work: what happens after antibiotics?**\n\n*Antibiotic resistance is growing so fast that routine* *surgery could soon become impossible. But scientists* *are fighting back in the battle against infection*\n\n{{imgx:1}}\n\n‘You essentially trick the bacteria’: Kim Lewis, one of two researchers who discovered teixobactin. Photograph: Adam Glanzman\n\n**1-** The first antibiotic that didn’t work for Debbi Forsythe was trimethoprim. In March 2016, Forsythe, a genial primary care counsellor from Morpeth, Northumberland, contracted a urinary tract infection. UTIs are common: more than 150 million people worldwide contract one every year. So when Forsythe saw her GP, they prescribed the usual treatment: a three-day course of antibiotics. When, a few weeks later, she fainted and started passing blood, she saw her GP again, who again prescribed trimethoprim.\n\n**2-** Three days after that, Forsythe’s husband Pete came home to find his wife lying on the sofa, shaking, unable to call for help. He rushed her to A&E. She was put on a second antibiotic, gentamicin, and treated for sepsis, a complication of the infection that can be fatal if not treated quickly. The gentamicin didn’t work either. Doctors sent Forsythe’s blood for testing, but such tests can take days: bacteria must be grown in cultures, then tested against multiple antibiotics to find a suitable treatment. Five days after she was admitted to hospital, Forsythe was diagnosed with an infection of multi-drug-resistant E coli, and given ertapenem, one of the so-called “last resort” antibiotics.\n\n**3-** It worked. But damage from Forsythe’s episode has lingered and she lives in constant fear of an infection reoccurring. Six months after her collapse, she developed another UTI, resulting, again, in a hospital stay. “I’ve had to accept that I will no longer get back to where I was,” she says. “My daughter and son said they felt like they lost their mum, because I wasn’t who I used to be.” But Forsythe was fortunate. Sepsis currently kills more people in the UK than lung cancer, and the number is growing, as more of us develop infections immune to antibiotics.\n\n**4-** Antimicrobial resistance (AMR) – the process of bacteria (and yeasts and viruses) evolving defense mechanisms against the drugs we use to treat them – is progressing so quickly that the UN has called it a “global health emergency”. At least 2 million Americans contract drug-resistant infections every year. So-called “superbugs” spread rapidly, in part because some bacteria are able to borrow resistance genes from neighbouring species via a process called horizontal gene transfer. In 2013, researchers in China discovered E coli containing mcr-1, a gene resistant to colistin, a last-line antibiotic that, until recently, was considered too toxic for human use. Colistin-resistant infections have now been detected in at least 30 countries.\n\n**5-** “In India and Pakistan, Bangladesh, China, and countries in South America, the resistance problem is already endemic,” says Colin Garner, CEO of Antibiotic Research UK. In May 2016, the UK government’s Review on Antimicrobial Resistance forecast that by 2050 antibiotic-resistant infections could kill 10 million people per year – more than all cancers combined.\n\n**6-** “We have a good chance of getting to a point where for a lot of people there are no [effective] antibiotics,” Daniel Berman, leader of the Global Health team at Nesta, told me. The threat is difficult to imagine. A world without antibiotics means returning to a time without organ transplants, without hip replacements, without many now-routine surgeries. It would mean millions more women dying in childbirth; make many cancer treatments, including chemotherapy, impossible; and make even the smallest wound potentially life-threatening. As Berman told me: “Those of us who are following this closely are actually quite scared.”\n\n**7-** Bacteria are everywhere: in our bodies, in the air, in the soil, coating every surface in their sextillions. Many bacteria produce antibiotic compounds – exactly how many, we don’t know – probably as weapons in a microscopic battle for resources between different strains of bacteria that has been going on for billions of years. Because bacteria reproduce so quickly, they are able to evolve with astonishing speed. Introduce bacteria to a sufficiently weak concentration of an antibiotic and resistance can emerge within days. Penicillin resistance was first documented in 1940, a year before its first use in humans. (A common misconception is that people can become antibiotic-resistant. They don’t – the bacteria do.)\n\n**Oliver Franklin-Wallis**  \nSun 24 Mar 2019  \nIn: https://www.theguardian.com/global/2019/mar/24/the-drugs-dont-work-what-happens-after-antibiotics\n\nAssinale a alternativa que **NÃO** é mencionada no texto:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Em vinte anos, infecções resistentes a antibióticos matarão milhões de pessoas.",
+   "B": "O desenvolvimento dos mecanismos de defesa das bactérias contra as drogas é muito rápido.",
+   "C": "Tanto as bactérias como as pessoas podem se tornar resistentes a antibióticos.",
+   "D": "Poderá chegar o dia em que cirurgias de rotina não poderão ser realizadas, por falta de antibióticos efetivos."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q055_foto_texto.png"
+  ]
+ },
+ "P7007-Q061": {
+  "motivo": "Texto-base em inglês (Q55-63) copiado do PDF para a questão, com a foto recortada; enunciado e alternativas A-D lidos no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo\n\n**The drugs don’t work: what happens after antibiotics?**\n\n*Antibiotic resistance is growing so fast that routine* *surgery could soon become impossible. But scientists* *are fighting back in the battle against infection*\n\n{{imgx:1}}\n\n‘You essentially trick the bacteria’: Kim Lewis, one of two researchers who discovered teixobactin. Photograph: Adam Glanzman\n\n**1-** The first antibiotic that didn’t work for Debbi Forsythe was trimethoprim. In March 2016, Forsythe, a genial primary care counsellor from Morpeth, Northumberland, contracted a urinary tract infection. UTIs are common: more than 150 million people worldwide contract one every year. So when Forsythe saw her GP, they prescribed the usual treatment: a three-day course of antibiotics. When, a few weeks later, she fainted and started passing blood, she saw her GP again, who again prescribed trimethoprim.\n\n**2-** Three days after that, Forsythe’s husband Pete came home to find his wife lying on the sofa, shaking, unable to call for help. He rushed her to A&E. She was put on a second antibiotic, gentamicin, and treated for sepsis, a complication of the infection that can be fatal if not treated quickly. The gentamicin didn’t work either. Doctors sent Forsythe’s blood for testing, but such tests can take days: bacteria must be grown in cultures, then tested against multiple antibiotics to find a suitable treatment. Five days after she was admitted to hospital, Forsythe was diagnosed with an infection of multi-drug-resistant E coli, and given ertapenem, one of the so-called “last resort” antibiotics.\n\n**3-** It worked. But damage from Forsythe’s episode has lingered and she lives in constant fear of an infection reoccurring. Six months after her collapse, she developed another UTI, resulting, again, in a hospital stay. “I’ve had to accept that I will no longer get back to where I was,” she says. “My daughter and son said they felt like they lost their mum, because I wasn’t who I used to be.” But Forsythe was fortunate. Sepsis currently kills more people in the UK than lung cancer, and the number is growing, as more of us develop infections immune to antibiotics.\n\n**4-** Antimicrobial resistance (AMR) – the process of bacteria (and yeasts and viruses) evolving defense mechanisms against the drugs we use to treat them – is progressing so quickly that the UN has called it a “global health emergency”. At least 2 million Americans contract drug-resistant infections every year. So-called “superbugs” spread rapidly, in part because some bacteria are able to borrow resistance genes from neighbouring species via a process called horizontal gene transfer. In 2013, researchers in China discovered E coli containing mcr-1, a gene resistant to colistin, a last-line antibiotic that, until recently, was considered too toxic for human use. Colistin-resistant infections have now been detected in at least 30 countries.\n\n**5-** “In India and Pakistan, Bangladesh, China, and countries in South America, the resistance problem is already endemic,” says Colin Garner, CEO of Antibiotic Research UK. In May 2016, the UK government’s Review on Antimicrobial Resistance forecast that by 2050 antibiotic-resistant infections could kill 10 million people per year – more than all cancers combined.\n\n**6-** “We have a good chance of getting to a point where for a lot of people there are no [effective] antibiotics,” Daniel Berman, leader of the Global Health team at Nesta, told me. The threat is difficult to imagine. A world without antibiotics means returning to a time without organ transplants, without hip replacements, without many now-routine surgeries. It would mean millions more women dying in childbirth; make many cancer treatments, including chemotherapy, impossible; and make even the smallest wound potentially life-threatening. As Berman told me: “Those of us who are following this closely are actually quite scared.”\n\n**7-** Bacteria are everywhere: in our bodies, in the air, in the soil, coating every surface in their sextillions. Many bacteria produce antibiotic compounds – exactly how many, we don’t know – probably as weapons in a microscopic battle for resources between different strains of bacteria that has been going on for billions of years. Because bacteria reproduce so quickly, they are able to evolve with astonishing speed. Introduce bacteria to a sufficiently weak concentration of an antibiotic and resistance can emerge within days. Penicillin resistance was first documented in 1940, a year before its first use in humans. (A common misconception is that people can become antibiotic-resistant. They don’t – the bacteria do.)\n\n**Oliver Franklin-Wallis**  \nSun 24 Mar 2019  \nIn: https://www.theguardian.com/global/2019/mar/24/the-drugs-dont-work-what-happens-after-antibiotics\n\nNo quinto parágrafo, no trecho *“In May 2016, the UK government’s Review on Antimicrobial Resistance forecast that by 2050 antibiotic-resistant infections **could kill** 10 million people per year – more than all cancers combined”*, a locução ***could kill*** pode ser substituída por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "should kill.",
+   "B": "must kill.",
+   "C": "would kill.",
+   "D": "might kill."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q055_foto_texto.png"
+  ]
+ },
+ "P7007-Q062": {
+  "motivo": "Texto-base em inglês (Q55-63) copiado do PDF para a questão, com a foto recortada; enunciado completo e alternativas A-D lidos no PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo\n\n**The drugs don’t work: what happens after antibiotics?**\n\n*Antibiotic resistance is growing so fast that routine* *surgery could soon become impossible. But scientists* *are fighting back in the battle against infection*\n\n{{imgx:1}}\n\n‘You essentially trick the bacteria’: Kim Lewis, one of two researchers who discovered teixobactin. Photograph: Adam Glanzman\n\n**1-** The first antibiotic that didn’t work for Debbi Forsythe was trimethoprim. In March 2016, Forsythe, a genial primary care counsellor from Morpeth, Northumberland, contracted a urinary tract infection. UTIs are common: more than 150 million people worldwide contract one every year. So when Forsythe saw her GP, they prescribed the usual treatment: a three-day course of antibiotics. When, a few weeks later, she fainted and started passing blood, she saw her GP again, who again prescribed trimethoprim.\n\n**2-** Three days after that, Forsythe’s husband Pete came home to find his wife lying on the sofa, shaking, unable to call for help. He rushed her to A&E. She was put on a second antibiotic, gentamicin, and treated for sepsis, a complication of the infection that can be fatal if not treated quickly. The gentamicin didn’t work either. Doctors sent Forsythe’s blood for testing, but such tests can take days: bacteria must be grown in cultures, then tested against multiple antibiotics to find a suitable treatment. Five days after she was admitted to hospital, Forsythe was diagnosed with an infection of multi-drug-resistant E coli, and given ertapenem, one of the so-called “last resort” antibiotics.\n\n**3-** It worked. But damage from Forsythe’s episode has lingered and she lives in constant fear of an infection reoccurring. Six months after her collapse, she developed another UTI, resulting, again, in a hospital stay. “I’ve had to accept that I will no longer get back to where I was,” she says. “My daughter and son said they felt like they lost their mum, because I wasn’t who I used to be.” But Forsythe was fortunate. Sepsis currently kills more people in the UK than lung cancer, and the number is growing, as more of us develop infections immune to antibiotics.\n\n**4-** Antimicrobial resistance (AMR) – the process of bacteria (and yeasts and viruses) evolving defense mechanisms against the drugs we use to treat them – is progressing so quickly that the UN has called it a “global health emergency”. At least 2 million Americans contract drug-resistant infections every year. So-called “superbugs” spread rapidly, in part because some bacteria are able to borrow resistance genes from neighbouring species via a process called horizontal gene transfer. In 2013, researchers in China discovered E coli containing mcr-1, a gene resistant to colistin, a last-line antibiotic that, until recently, was considered too toxic for human use. Colistin-resistant infections have now been detected in at least 30 countries.\n\n**5-** “In India and Pakistan, Bangladesh, China, and countries in South America, the resistance problem is already endemic,” says Colin Garner, CEO of Antibiotic Research UK. In May 2016, the UK government’s Review on Antimicrobial Resistance forecast that by 2050 antibiotic-resistant infections could kill 10 million people per year – more than all cancers combined.\n\n**6-** “We have a good chance of getting to a point where for a lot of people there are no [effective] antibiotics,” Daniel Berman, leader of the Global Health team at Nesta, told me. The threat is difficult to imagine. A world without antibiotics means returning to a time without organ transplants, without hip replacements, without many now-routine surgeries. It would mean millions more women dying in childbirth; make many cancer treatments, including chemotherapy, impossible; and make even the smallest wound potentially life-threatening. As Berman told me: “Those of us who are following this closely are actually quite scared.”\n\n**7-** Bacteria are everywhere: in our bodies, in the air, in the soil, coating every surface in their sextillions. Many bacteria produce antibiotic compounds – exactly how many, we don’t know – probably as weapons in a microscopic battle for resources between different strains of bacteria that has been going on for billions of years. Because bacteria reproduce so quickly, they are able to evolve with astonishing speed. Introduce bacteria to a sufficiently weak concentration of an antibiotic and resistance can emerge within days. Penicillin resistance was first documented in 1940, a year before its first use in humans. (A common misconception is that people can become antibiotic-resistant. They don’t – the bacteria do.)\n\n**Oliver Franklin-Wallis**  \nSun 24 Mar 2019  \nIn: https://www.theguardian.com/global/2019/mar/24/the-drugs-dont-work-what-happens-after-antibiotics\n\nNo sétimo parágrafo, na sentença *“Penicillin resistance was first documented in 1940, a year before **its** first use in humans”*, o pronome ***ITS*** refere-se a"
+   ]
+  ],
+  "alternativas": {
+   "A": "resistance.",
+   "B": "year.",
+   "C": "penicillin.",
+   "D": "humans."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q055_foto_texto.png"
+  ]
+ },
+ "P7007-Q063": {
+  "motivo": "Texto-base em inglês (Q55-63) copiado do PDF para a questão, com a foto recortada; alternativa D sem a imagem solta (imagem 1 era recorte errado).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo\n\n**The drugs don’t work: what happens after antibiotics?**\n\n*Antibiotic resistance is growing so fast that routine* *surgery could soon become impossible. But scientists* *are fighting back in the battle against infection*\n\n{{imgx:1}}\n\n‘You essentially trick the bacteria’: Kim Lewis, one of two researchers who discovered teixobactin. Photograph: Adam Glanzman\n\n**1-** The first antibiotic that didn’t work for Debbi Forsythe was trimethoprim. In March 2016, Forsythe, a genial primary care counsellor from Morpeth, Northumberland, contracted a urinary tract infection. UTIs are common: more than 150 million people worldwide contract one every year. So when Forsythe saw her GP, they prescribed the usual treatment: a three-day course of antibiotics. When, a few weeks later, she fainted and started passing blood, she saw her GP again, who again prescribed trimethoprim.\n\n**2-** Three days after that, Forsythe’s husband Pete came home to find his wife lying on the sofa, shaking, unable to call for help. He rushed her to A&E. She was put on a second antibiotic, gentamicin, and treated for sepsis, a complication of the infection that can be fatal if not treated quickly. The gentamicin didn’t work either. Doctors sent Forsythe’s blood for testing, but such tests can take days: bacteria must be grown in cultures, then tested against multiple antibiotics to find a suitable treatment. Five days after she was admitted to hospital, Forsythe was diagnosed with an infection of multi-drug-resistant E coli, and given ertapenem, one of the so-called “last resort” antibiotics.\n\n**3-** It worked. But damage from Forsythe’s episode has lingered and she lives in constant fear of an infection reoccurring. Six months after her collapse, she developed another UTI, resulting, again, in a hospital stay. “I’ve had to accept that I will no longer get back to where I was,” she says. “My daughter and son said they felt like they lost their mum, because I wasn’t who I used to be.” But Forsythe was fortunate. Sepsis currently kills more people in the UK than lung cancer, and the number is growing, as more of us develop infections immune to antibiotics.\n\n**4-** Antimicrobial resistance (AMR) – the process of bacteria (and yeasts and viruses) evolving defense mechanisms against the drugs we use to treat them – is progressing so quickly that the UN has called it a “global health emergency”. At least 2 million Americans contract drug-resistant infections every year. So-called “superbugs” spread rapidly, in part because some bacteria are able to borrow resistance genes from neighbouring species via a process called horizontal gene transfer. In 2013, researchers in China discovered E coli containing mcr-1, a gene resistant to colistin, a last-line antibiotic that, until recently, was considered too toxic for human use. Colistin-resistant infections have now been detected in at least 30 countries.\n\n**5-** “In India and Pakistan, Bangladesh, China, and countries in South America, the resistance problem is already endemic,” says Colin Garner, CEO of Antibiotic Research UK. In May 2016, the UK government’s Review on Antimicrobial Resistance forecast that by 2050 antibiotic-resistant infections could kill 10 million people per year – more than all cancers combined.\n\n**6-** “We have a good chance of getting to a point where for a lot of people there are no [effective] antibiotics,” Daniel Berman, leader of the Global Health team at Nesta, told me. The threat is difficult to imagine. A world without antibiotics means returning to a time without organ transplants, without hip replacements, without many now-routine surgeries. It would mean millions more women dying in childbirth; make many cancer treatments, including chemotherapy, impossible; and make even the smallest wound potentially life-threatening. As Berman told me: “Those of us who are following this closely are actually quite scared.”\n\n**7-** Bacteria are everywhere: in our bodies, in the air, in the soil, coating every surface in their sextillions. Many bacteria produce antibiotic compounds – exactly how many, we don’t know – probably as weapons in a microscopic battle for resources between different strains of bacteria that has been going on for billions of years. Because bacteria reproduce so quickly, they are able to evolve with astonishing speed. Introduce bacteria to a sufficiently weak concentration of an antibiotic and resistance can emerge within days. Penicillin resistance was first documented in 1940, a year before its first use in humans. (A common misconception is that people can become antibiotic-resistant. They don’t – the bacteria do.)\n\n**Oliver Franklin-Wallis**  \nSun 24 Mar 2019  \nIn: https://www.theguardian.com/global/2019/mar/24/the-drugs-dont-work-what-happens-after-antibiotics\n\nNo segundo parágrafo, os termos ***help***, ***unable***, ***bacteria*** e ***quickly***, no contexto, são respectivamente"
+   ]
+  ],
+  "alternativas": {
+   "D": "verbo - adjetivo - substantivo - advérbio."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7007/img/Q055_foto_texto.png"
+  ]
+ },
+ "P7007-Q064": {
+  "motivo": "Hífens de fim de linha juntados; Bem-Bem é nome próprio com hífen; alternativas A-D refeitas (o extrator as quebrou e jogou o resto em 'texto depois'); fonte escrita por extenso.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, de “A hora e vez de Augusto Matraga”, narrativa que integra *Sagarana*, de João Guimarães Rosa, para responder às **questões 64 e 65.**\n\nO casal de pretos, que moravam junto com ele, era quem mandava e desmandava na casa, não trabalhando um nada e vivendo no estadão<sup>1</sup>. Mas, ele, tinham-no visto mourejar<sup>2</sup> até dentro da noite de Deus, quando havia luar claro.\n\nNos domingos, tinha o seu gosto de tomar descanso: batendo mato, o dia inteiro, sem sossego, sem espingarda nenhuma e nem nenhuma arma para caçar; e, de tardinha, fazendo parte com as velhas corocas que rezavam o terço ou os meses dos santos. Mas fugia às léguas de viola ou sanfona, ou de qualquer outra qualidade de música que escuma tristezas no coração.\n\nQuase sempre estava conversando sozinho, e isso também era de maluco, diziam; porque eles ignoravam que o que fazia era apenas repetir, sempre que achava preciso, a fala final do padre:\n\n— “Cada um tem a sua hora e a sua vez: você há-de ter a sua”. — E era só.\n\nE assim se passaram pelo menos seis ou seis anos e meio, direitinho deste jeito, sem tirar e nem pôr, sem mentira nenhuma, porque esta aqui é uma estória inventada, e não é um caso acontecido, não senhor.\n\n***Vocabulário:***  \n<sup>1</sup> estadão: luxo.  \n<sup>2</sup> mourejar: trabalhar duro.\n\n(ROSA, João Guimarães. **Ficção completa**. Vol 1. Rio de Janeiro: Nova Fronteira, 2017, p. 307.)\n\nConsiderando a trajetória do protagonista de “A hora e vez de Augusto Matraga”, **é correto afirmar que o fragmento em questão refere-se ao período em que:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Augusto Estêves, após ser abandonado por sua mulher e sua filha, finge-se de louco para os moradores do arraial do Murici enquanto, na verdade, planeja sua vingança contra Major Consilva, seu inimigo.",
+   "B": "Nhô Augusto, arrependido de sua vida passada, vive no lugarejo de Tombador acompanhado de Quitéria e Serapião, trabalhando arduamente e ajudando os necessitados da região.",
+   "C": "Augusto Matraga, ao encontrar Joãozinho Bem-Bem e seu bando de matadores, começa a recobrar a memória perdida após ser espancado pelos capangas do Major Consilva.",
+   "D": "Nhô Augusto, explorado pelo casal que o havia acolhido e influenciado pelo discurso do padre, prepara-se secretamente para o confronto com Joãozinho Bem-Bem e seu bando."
+  },
+  "apos_alternativas": ""
+ },
+ "P7007-Q065": {
+  "motivo": "Texto-base completo, enunciado completo (trecho destacado) e alternativas A-D refeitas; imagem 1 era recorte errado e o texto solto depois das alternativas foi apagado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, de “A hora e vez de Augusto Matraga”, narrativa que integra *Sagarana*, de João Guimarães Rosa, para responder às **questões 64 e 65.**\n\nO casal de pretos, que moravam junto com ele, era quem mandava e desmandava na casa, não trabalhando um nada e vivendo no estadão<sup>1</sup>. Mas, ele, tinham-no visto mourejar<sup>2</sup> até dentro da noite de Deus, quando havia luar claro.\n\nNos domingos, tinha o seu gosto de tomar descanso: batendo mato, o dia inteiro, sem sossego, sem espingarda nenhuma e nem nenhuma arma para caçar; e, de tardinha, fazendo parte com as velhas corocas que rezavam o terço ou os meses dos santos. Mas fugia às léguas de viola ou sanfona, ou de qualquer outra qualidade de música que escuma tristezas no coração.\n\nQuase sempre estava conversando sozinho, e isso também era de maluco, diziam; porque eles ignoravam que o que fazia era apenas repetir, sempre que achava preciso, a fala final do padre:\n\n— “Cada um tem a sua hora e a sua vez: você há-de ter a sua”. — E era só.\n\nE assim se passaram pelo menos seis ou seis anos e meio, direitinho deste jeito, sem tirar e nem pôr, sem mentira nenhuma, porque esta aqui é uma estória inventada, e não é um caso acontecido, não senhor.\n\n***Vocabulário:***  \n<sup>1</sup> estadão: luxo.  \n<sup>2</sup> mourejar: trabalhar duro.\n\n(ROSA, João Guimarães. **Ficção completa**. Vol 1. Rio de Janeiro: Nova Fronteira, 2017, p. 307.)\n\nCom base na variedade de focos narrativos empregados nos contos de *Sagarana*, **é possível afirmar que, no trecho destacado – *“E assim se passaram pelo menos seis ou seis anos e meio, direitinho deste jeito, sem tirar e nem pôr, sem mentira nenhuma, porque esta aqui é uma estória inventada, e não é um caso acontecido, não senhor”* – manifesta-se o relato de um**"
+   ]
+  ],
+  "alternativas": {
+   "A": "narrador em primeira pessoa que, assim como o narrador de “São Marcos”, assume o ponto de vista de uma personagem cética, arrebatada por eventos de natureza mística.",
+   "B": "narrador-testemunha que, assim como o de “Corpo fechado”, conta em primeira pessoa a história protagonizada por outra personagem como se fosse apenas um observador atento dos fatos.",
+   "C": "narrador em terceira pessoa observador que, semelhante a um contador de histórias, reproduz um caso a ele relatado por outra personagem, característica presente também em “Conversa de bois”.",
+   "D": "narrador em terceira pessoa onisciente que, à maneira de um contador de casos, interfere na narrativa, traço verificado também em “Traços biográficos de Lalino Salãthiel ou A volta do marido pródigo”."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7007-Q071": {
+  "motivo": "Questão não extraída: texto-base (Textos I e II, página 26) copiado do PDF, enunciado e alternativas A-D da página 27.",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia os textos a seguir para responder às **questões 71 e 72.**\n\n**Texto I**  \nEm nossos dias, o neo-indianismo dos modernos de 1922 (...) iria acentuar aspectos autênticos da vida do índio. (...) O indianismo dos românticos, porém, preocupou-se sobremaneira em equipará-lo qualitativamente ao conquistador, realçando ou inventando aspectos do seu comportamento que pudessem fazê-lo ombrear com este – no cavalheirismo, na generosidade, na poesia.\n\nA altivez, o culto da vindita<sup>1</sup>, a destreza bélica, a generosidade, encontravam alguma ressonância nos costumes aborígenes, como os descreveram cronistas nem sempre capazes de observar fora dos padrões europeus e, sobretudo, como os quiseram deliberadamente ver escritores animados do desejo patriótico (...). Deste modo, o indianismo serviu não apenas como passado mítico e lendário (...), mas como passado histórico, à maneira da Idade Média. Lenda e história fundiram-se na poesia de Gonçalves Dias e mais ainda no romance de Alencar, pelo esforço de suscitar um mundo poético digno do europeu.\n\n(CANDIDO, Antonio. In: ___. **Formação da literatura brasileira**. 9. ed. Vol. 2. Belo Horizonte: Itatiaia, 2000, p. 19-20.)\n\n**Texto II**  \nTravam a luta os guerreiros. Caubi combate com furor; o cristão defende-se apenas; mas a seta embebida no arco da esposa guarda a vida do guerreiro contra os botes do inimigo.\n\n(...) Renhiu-se<sup>2</sup> o combate entre Irapuã e Martim. A espada do cristão, batendo na clava do selvagem, fez-se em pedaços. O chefe tabajara avançou contra o peito inerme<sup>3</sup> do adversário.\n\nIracema silvou<sup>4</sup> como a boicininga<sup>5</sup> e arrojou-se contra a fúria do guerreiro tabajara. A arma rígida tremeu na destra possante do chefe e o braço caiu-lhe desfalecido.\n\nSoava a pocema<sup>6</sup> da vitória. Os guerreiros pitiguaras conduzidos por Jacaúna e Poti varriam a floresta. (...)\n\nOs olhos de Iracema, estendidos pela floresta, viram o chão juncado<sup>7</sup> de cadáveres de seus irmãos e, longe, o bando dos guerreiros tabajaras que fugia em nuvem negra de pó. Aquele sangue que enrubescia a terra era o mesmo sangue brioso<sup>8</sup> que lhe ardia nas faces de vergonha.\n\n(ALENCAR, José de. **Iracema**: lenda do Ceará. Cotia: Ateliê Editorial, 2006, p. 176-178.)\n\n***Vocabulário:***  \n<sup>1</sup> vindita: vingança; <sup>2</sup> renhir-se: travar-se violentamente; <sup>3</sup> inerme: indefeso; <sup>4</sup> silvar: produzir som agudo; <sup>5</sup> boicininga: cascavel; <sup>6</sup> pocema: grito; <sup>7</sup> juncado: coberto; <sup>8</sup> brioso: altivo, corajoso\n\nConsiderando seus conhecimentos a respeito do enredo de *Iracema*, de José de Alencar, **é possível afirmar que, durante a batalha narrada no fragmento em questão (texto II),**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a corajosa Iracema trai seu pai e seu irmão, os tabajaras Araquém e Caubi, por amor e fidelidade a Martim, português aliado dos pitiguaras Poti e Jacaúna.",
+   "B": "os traiçoeiros Caubi e Araquém aliam-se aos pitiguaras Poti e Jacaúna para salvar Iracema das garras do cruel Irapuã, chefe tabajara apaixonado pela índia.",
+   "C": "o astuto Martim provoca o rompimento entre Iracema e sua família e incita conflitos entre as tribos, enfraquecendo-as em benefício da colonização portuguesa.",
+   "D": "os colonizadores portugueses, liderados por Martim e auxiliados pelos pitiguaras Poti e Jacaúna, invadem a tribo dos tabajaras e os aniquilam impiedosamente."
+  }
+ },
+ "P7007-Q072": {
+  "motivo": "Texto-base refeito sem erros de espaçamento (fontes escritas por extenso); enunciado completo e alternativas A-D; imagem 1 era recorte errado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia os textos a seguir para responder às **questões 71 e 72.**\n\n**Texto I**  \nEm nossos dias, o neo-indianismo dos modernos de 1922 (...) iria acentuar aspectos autênticos da vida do índio. (...) O indianismo dos românticos, porém, preocupou-se sobremaneira em equipará-lo qualitativamente ao conquistador, realçando ou inventando aspectos do seu comportamento que pudessem fazê-lo ombrear com este – no cavalheirismo, na generosidade, na poesia.\n\nA altivez, o culto da vindita<sup>1</sup>, a destreza bélica, a generosidade, encontravam alguma ressonância nos costumes aborígenes, como os descreveram cronistas nem sempre capazes de observar fora dos padrões europeus e, sobretudo, como os quiseram deliberadamente ver escritores animados do desejo patriótico (...). Deste modo, o indianismo serviu não apenas como passado mítico e lendário (...), mas como passado histórico, à maneira da Idade Média. Lenda e história fundiram-se na poesia de Gonçalves Dias e mais ainda no romance de Alencar, pelo esforço de suscitar um mundo poético digno do europeu.\n\n(CANDIDO, Antonio. In: ___. **Formação da literatura brasileira**. 9. ed. Vol. 2. Belo Horizonte: Itatiaia, 2000, p. 19-20.)\n\n**Texto II**  \nTravam a luta os guerreiros. Caubi combate com furor; o cristão defende-se apenas; mas a seta embebida no arco da esposa guarda a vida do guerreiro contra os botes do inimigo.\n\n(...) Renhiu-se<sup>2</sup> o combate entre Irapuã e Martim. A espada do cristão, batendo na clava do selvagem, fez-se em pedaços. O chefe tabajara avançou contra o peito inerme<sup>3</sup> do adversário.\n\nIracema silvou<sup>4</sup> como a boicininga<sup>5</sup> e arrojou-se contra a fúria do guerreiro tabajara. A arma rígida tremeu na destra possante do chefe e o braço caiu-lhe desfalecido.\n\nSoava a pocema<sup>6</sup> da vitória. Os guerreiros pitiguaras conduzidos por Jacaúna e Poti varriam a floresta. (...)\n\nOs olhos de Iracema, estendidos pela floresta, viram o chão juncado<sup>7</sup> de cadáveres de seus irmãos e, longe, o bando dos guerreiros tabajaras que fugia em nuvem negra de pó. Aquele sangue que enrubescia a terra era o mesmo sangue brioso<sup>8</sup> que lhe ardia nas faces de vergonha.\n\n(ALENCAR, José de. **Iracema**: lenda do Ceará. Cotia: Ateliê Editorial, 2006, p. 176-178.)\n\n***Vocabulário:***  \n<sup>1</sup> vindita: vingança; <sup>2</sup> renhir-se: travar-se violentamente; <sup>3</sup> inerme: indefeso; <sup>4</sup> silvar: produzir som agudo; <sup>5</sup> boicininga: cascavel; <sup>6</sup> pocema: grito; <sup>7</sup> juncado: coberto; <sup>8</sup> brioso: altivo, corajoso\n\nNo **texto I**, dentre as críticas feitas por Antonio Candido ao Indianismo do século XIX, destaca-se a construção de uma imagem fantasiosa do índio, fruto da influência de padrões literários europeus e do ufanismo ingênuo do escritor romântico brasileiro. Tal característica é evidente em *Iracema*, pois, na construção das personagens desse romance, José de Alencar manifesta tanto a idealização que subjaz à perfeição moral e física do índio brasileiro, quanto as virtudes características de heróis e donzelas das novelas de cavalaria medieval.\n\n**Essas considerações a respeito da natureza indianista do romance *Iracema* podem ser justificadas pelo tratamento dado, no texto II, à personagem:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Iracema, que oscila entre a coragem do selvagem e a moralidade do europeu, traços presentes em “Aquele sangue que enrubescia a terra era o mesmo sangue brioso que lhe ardia nas faces de vergonha”.",
+   "B": "Irapuã, que materializa o conflito entre a habilidade do guerreiro europeu e a ingenuidade do índio brasileiro, como se pode observar em “O chefe tabajara avançou contra o peito inerme do adversário”.",
+   "C": "Iracema, que expressa tanto a audácia do europeu quanto o conhecimento instintivo do índio, conforme a passagem “Iracema silvou como a boicininga e arrojou-se contra a fúria do guerreiro tabajara”.",
+   "D": "Irapuã, capaz de enfrentar com valentia e humildade os perigos do campo de batalha, características evidentes em “A arma rígida tremeu na destra possante do chefe e o braço caiu-lhe desfalecido”."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7007-Q073": {
+  "motivo": "Texto-base (Textos I e II, páginas 27-28) copiado do PDF para a questão (as palavras destacadas em amarelo no texto I estão marcadas com <mark>, pois o enunciado depende delas); alternativas A-D lidas no PDF (a alternativa D tinha engolido o fim do texto II); imagem 1 era recorte errado.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto I**\n\n**O humor e a liberdade de expressão**\n\nA atividade humorística tem limites? Essa questão voltou à tona com a recente informação de que Danilo Gentili foi condenado à pena de seis meses e vinte e oito dias de prisão, em regime semiaberto, em razão de ofensas direcionadas à deputada Maria do Rosário (PT/RS). Ele pode recorrer da sentença proferida.\n\nNovamente o choque entre liberdade de expressão e direito à honra se coloca no centro de uma discussão que está longe de acabar, pois versa sobre direitos previstos na Constituição da República e que às vezes são inconciliáveis.\n\nO humor é importante para a sociedade, pois, <mark>além</mark> da sensação de bem-estar que causa, tem uma função de apontar falhas e incoerências dos seres humanos. É rindo que se corrigem os costumes. Não raramente é pelo humor que críticas veementes conseguem ser feitas. Quem podia fazer gracejos e indicar defeitos do Rei? O bobo da corte. <mark>Assim</mark>, já vem há séculos essa característica de crítica social feita pelo humorista que, de forma aparentemente despretensiosa, toca em assuntos difíceis e diz verdades, se aproveitando da roupagem amena e agradável que confere às suas palavras.\n\nQuem não conhece o filme *O Grande Ditador*, de Charlie Chaplin, que ridicularizou Hitler? Outro filme inesquecível é *A Vida é Bela*, de Roberto Benigni, que, sob o véu da comédia mostrou o horror do holocausto e o esforço feito por um pai para que o filho não entendesse o que se passava e, por isso, sofresse menos no campo de concentração.\n\nÉ, porém, árdua a tarefa de identificar se o humorista agiu de forma adequada ou ultrapassou a barreira do aceitável, que é uma tênue linha entre a arte e a ofensa, ou seja, o legal e o ilegal.\n\nNão existe um direito absoluto e que sempre se sobreponha aos demais, bastando observar que a Constituição brasileira prevê a possibilidade de aplicação da pena de morte no caso de guerra declarada, situação de tamanho perigo para o país que até o direito à vida é limitado. Assim, demais direitos como a liberdade de expressão e de crítica também sofrem atenuações, não podendo servir de respaldo a comportamentos lesivos.\n\nVoltando ao caso de Danilo Gentili, as informações mostram que ele usou palavra de baixo calão ao se referir a Maria do Rosário e teve conduta ofensiva ao demonstrar seu descontentamento. <mark>Se</mark> assim agiu para fazer humor ou não, torna-se questão secundária porque a manifestação do pensamento é livre, <mark>porém</mark> não pode lesar a honra da pessoa a quem ela se dirige.\n\n*Marco Antonio dos Anjos*  \n*Estadão - Portal do Estado de S.Paulo, 18 abril 2019.*\n\nDisponível em: https://politica.estadao.com.br/blogs/fausto-macedo/o-humor-e-a-liberdade-de-expressao/. Acesso em: 20 abr. 2019. [Adaptado.]\n\n**Texto II**\n\n**Caso Gentili mostra que não há liberdade sem responsabilidade**\n\nA Constituição de 1988 proibiu a censura e instituiu a liberdade de expressão como norma máxima no Brasil. Como consequência disso, prevê-se apenas responsabilização *a posteriori* das condutas.\n\nA doutrina clássica que fundamenta a liberdade de expressão, reconhecendo um mercado de ideias que se autorregula e que propicia o máximo de liberdade ao maior número de pessoas, já previa a possibilidade — sempre posterior — de avaliar as informações e de regulá-las de acordo com o estado democrático das coisas.\n\n“Todo homem pode pôr diante do público o que bem lhe aprazer, mas, se publicar o impróprio, malicioso ou ilegal, terá consequências”, escreveu Blackstone, inglês que contribuiu decisivamente para o reconhecimento da liberdade de expressão.\n\nEntendendo que a honra objetiva (reputação) e a honra subjetiva (o sentido que se tem de si mesmo) são valores determinantes para a boa convivência social, o direito brasileiro protegeu-as mediante a criação das normas penais de difamação e injúria, respectivamente.\n\nA honra é um bem jurídico protegido penalmente pelo Estado democrático brasileiro. E foi precisamente essa a racionalidade utilizada na sentença da juíza federal Maria Isabel do Prado que condenou o apresentador Danilo Gentili às penas definidas para crimes de injúria e difamação em face da deputada federal Maria do Rosário (PT-RS).\n\nA juíza Maria Isabel fundamentou a condenação em atos provados no processo. Em *posts* de mídia social com amplo acesso no país, Gentili dirigiu-se à vítima em tom de deboche como “puta”, “falsa”, “cínica” e “nojenta” — o que indubitavelmente fere a honra de Maria do Rosário.\n\n[...] É evidente a adequação objetiva [dessa conduta] de Danilo Gentili aos tipos descritos nos artigos 140 e 141 do Código Penal. A reputação e a dignidade da vítima foram violadas, e os valores inerentes a essa proteção penal foram flexibilizados.\n\nAo aplicar a pena ao réu, a sentença reafirma a proteção penal da honra, objetiva e subjetiva, de cada um dos brasileiros.\n\nÉ um engano pensar que, por se tratar de um humorista, Danilo Gentili estaria imune à lei penal. O *animus jocandi* da conduta não exclui a possibilidade de ofensa à vítima e, portanto, de violação da norma penal. Também as brincadeiras e o humor devem respeitar as regras do Estado democrático de Direito. Caso contrário, seria atribuir imunidade desigual aos que são mais engraçados.\n\nA sentença falha tecnicamente, no entanto, ao impor o cumprimento da pena de 6 meses e 28 dias de detenção em regime semiaberto.\n\nO Código Penal prevê a substituição da pena de prisão por penas restritivas de direito, as quais se mostram mais adequadas e mais proporcionais ao caso concreto.\n\nO Brasil tem muito a avançar no respeito à liberdade. Ainda engatinhamos. E nesse caminho de aprendizado é imprescindível reconhecer que as ações livres — por expressarem a autonomia do agente —, são passíveis de responsabilização.\n\nA Constituição proíbe a censura e assegura um regime de liberdade e de responsabilidade. A Justiça cumpre o seu papel quando aplica essa racionalidade a todos, sem qualquer discriminação.\n\n*Marina Coelho Araújo*  \n*Folha de S.Paulo, 13 abril 2019. Caderno Poder, p. A8 [Adaptado]*\n\n**De acordo com a ordem em que são empregados, quais relações de sentido os elementos de coesão destacados no texto 1 estabelecem?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Integração; associação ou dependência; contraste; condição.",
+   "B": "Incorporação; afirmação enfática; condição; explicitação.",
+   "C": "Admissão; conclusão ou reiteração; oposição e explicação.",
+   "D": "Inclusão; dedução ou conclusão; condição; contraste."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7007-Q077": {
+  "motivo": "Texto-base (Textos I e II) copiado do PDF; enunciado e alternativas A-D lidos no PDF (as destacadas em amarelo marcadas com <mark>).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto I**\n\n**O humor e a liberdade de expressão**\n\nA atividade humorística tem limites? Essa questão voltou à tona com a recente informação de que Danilo Gentili foi condenado à pena de seis meses e vinte e oito dias de prisão, em regime semiaberto, em razão de ofensas direcionadas à deputada Maria do Rosário (PT/RS). Ele pode recorrer da sentença proferida.\n\nNovamente o choque entre liberdade de expressão e direito à honra se coloca no centro de uma discussão que está longe de acabar, pois versa sobre direitos previstos na Constituição da República e que às vezes são inconciliáveis.\n\nO humor é importante para a sociedade, pois, <mark>além</mark> da sensação de bem-estar que causa, tem uma função de apontar falhas e incoerências dos seres humanos. É rindo que se corrigem os costumes. Não raramente é pelo humor que críticas veementes conseguem ser feitas. Quem podia fazer gracejos e indicar defeitos do Rei? O bobo da corte. <mark>Assim</mark>, já vem há séculos essa característica de crítica social feita pelo humorista que, de forma aparentemente despretensiosa, toca em assuntos difíceis e diz verdades, se aproveitando da roupagem amena e agradável que confere às suas palavras.\n\nQuem não conhece o filme *O Grande Ditador*, de Charlie Chaplin, que ridicularizou Hitler? Outro filme inesquecível é *A Vida é Bela*, de Roberto Benigni, que, sob o véu da comédia mostrou o horror do holocausto e o esforço feito por um pai para que o filho não entendesse o que se passava e, por isso, sofresse menos no campo de concentração.\n\nÉ, porém, árdua a tarefa de identificar se o humorista agiu de forma adequada ou ultrapassou a barreira do aceitável, que é uma tênue linha entre a arte e a ofensa, ou seja, o legal e o ilegal.\n\nNão existe um direito absoluto e que sempre se sobreponha aos demais, bastando observar que a Constituição brasileira prevê a possibilidade de aplicação da pena de morte no caso de guerra declarada, situação de tamanho perigo para o país que até o direito à vida é limitado. Assim, demais direitos como a liberdade de expressão e de crítica também sofrem atenuações, não podendo servir de respaldo a comportamentos lesivos.\n\nVoltando ao caso de Danilo Gentili, as informações mostram que ele usou palavra de baixo calão ao se referir a Maria do Rosário e teve conduta ofensiva ao demonstrar seu descontentamento. <mark>Se</mark> assim agiu para fazer humor ou não, torna-se questão secundária porque a manifestação do pensamento é livre, <mark>porém</mark> não pode lesar a honra da pessoa a quem ela se dirige.\n\n*Marco Antonio dos Anjos*  \n*Estadão - Portal do Estado de S.Paulo, 18 abril 2019.*\n\nDisponível em: https://politica.estadao.com.br/blogs/fausto-macedo/o-humor-e-a-liberdade-de-expressao/. Acesso em: 20 abr. 2019. [Adaptado.]\n\n**Texto II**\n\n**Caso Gentili mostra que não há liberdade sem responsabilidade**\n\nA Constituição de 1988 proibiu a censura e instituiu a liberdade de expressão como norma máxima no Brasil. Como consequência disso, prevê-se apenas responsabilização *a posteriori* das condutas.\n\nA doutrina clássica que fundamenta a liberdade de expressão, reconhecendo um mercado de ideias que se autorregula e que propicia o máximo de liberdade ao maior número de pessoas, já previa a possibilidade — sempre posterior — de avaliar as informações e de regulá-las de acordo com o estado democrático das coisas.\n\n“Todo homem pode pôr diante do público o que bem lhe aprazer, mas, se publicar o impróprio, malicioso ou ilegal, terá consequências”, escreveu Blackstone, inglês que contribuiu decisivamente para o reconhecimento da liberdade de expressão.\n\nEntendendo que a honra objetiva (reputação) e a honra subjetiva (o sentido que se tem de si mesmo) são valores determinantes para a boa convivência social, o direito brasileiro protegeu-as mediante a criação das normas penais de difamação e injúria, respectivamente.\n\nA honra é um bem jurídico protegido penalmente pelo Estado democrático brasileiro. E foi precisamente essa a racionalidade utilizada na sentença da juíza federal Maria Isabel do Prado que condenou o apresentador Danilo Gentili às penas definidas para crimes de injúria e difamação em face da deputada federal Maria do Rosário (PT-RS).\n\nA juíza Maria Isabel fundamentou a condenação em atos provados no processo. Em *posts* de mídia social com amplo acesso no país, Gentili dirigiu-se à vítima em tom de deboche como “puta”, “falsa”, “cínica” e “nojenta” — o que indubitavelmente fere a honra de Maria do Rosário.\n\n[...] É evidente a adequação objetiva [dessa conduta] de Danilo Gentili aos tipos descritos nos artigos 140 e 141 do Código Penal. A reputação e a dignidade da vítima foram violadas, e os valores inerentes a essa proteção penal foram flexibilizados.\n\nAo aplicar a pena ao réu, a sentença reafirma a proteção penal da honra, objetiva e subjetiva, de cada um dos brasileiros.\n\nÉ um engano pensar que, por se tratar de um humorista, Danilo Gentili estaria imune à lei penal. O *animus jocandi* da conduta não exclui a possibilidade de ofensa à vítima e, portanto, de violação da norma penal. Também as brincadeiras e o humor devem respeitar as regras do Estado democrático de Direito. Caso contrário, seria atribuir imunidade desigual aos que são mais engraçados.\n\nA sentença falha tecnicamente, no entanto, ao impor o cumprimento da pena de 6 meses e 28 dias de detenção em regime semiaberto.\n\nO Código Penal prevê a substituição da pena de prisão por penas restritivas de direito, as quais se mostram mais adequadas e mais proporcionais ao caso concreto.\n\nO Brasil tem muito a avançar no respeito à liberdade. Ainda engatinhamos. E nesse caminho de aprendizado é imprescindível reconhecer que as ações livres — por expressarem a autonomia do agente —, são passíveis de responsabilização.\n\nA Constituição proíbe a censura e assegura um regime de liberdade e de responsabilidade. A Justiça cumpre o seu papel quando aplica essa racionalidade a todos, sem qualquer discriminação.\n\n*Marina Coelho Araújo*  \n*Folha de S.Paulo, 13 abril 2019. Caderno Poder, p. A8 [Adaptado]*\n\n**Os travessões empregados no segundo parágrafo do texto 2 demarcam, por meio de uma intercalação,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "o valor de conjetura.",
+   "B": "a ideia de tempo.",
+   "C": "uma ressalva referente a espaço.",
+   "D": "um quantitativo relativo a pessoas."
+  }
+ },
+ "P7007-Q079": {
+  "motivo": "Texto-base (Textos I e II) copiado do PDF; a imagem 1 era recorte errado da expressão 'Ainda engatinhamos', que volta a ser texto; alternativas A-D conferidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto I**\n\n**O humor e a liberdade de expressão**\n\nA atividade humorística tem limites? Essa questão voltou à tona com a recente informação de que Danilo Gentili foi condenado à pena de seis meses e vinte e oito dias de prisão, em regime semiaberto, em razão de ofensas direcionadas à deputada Maria do Rosário (PT/RS). Ele pode recorrer da sentença proferida.\n\nNovamente o choque entre liberdade de expressão e direito à honra se coloca no centro de uma discussão que está longe de acabar, pois versa sobre direitos previstos na Constituição da República e que às vezes são inconciliáveis.\n\nO humor é importante para a sociedade, pois, <mark>além</mark> da sensação de bem-estar que causa, tem uma função de apontar falhas e incoerências dos seres humanos. É rindo que se corrigem os costumes. Não raramente é pelo humor que críticas veementes conseguem ser feitas. Quem podia fazer gracejos e indicar defeitos do Rei? O bobo da corte. <mark>Assim</mark>, já vem há séculos essa característica de crítica social feita pelo humorista que, de forma aparentemente despretensiosa, toca em assuntos difíceis e diz verdades, se aproveitando da roupagem amena e agradável que confere às suas palavras.\n\nQuem não conhece o filme *O Grande Ditador*, de Charlie Chaplin, que ridicularizou Hitler? Outro filme inesquecível é *A Vida é Bela*, de Roberto Benigni, que, sob o véu da comédia mostrou o horror do holocausto e o esforço feito por um pai para que o filho não entendesse o que se passava e, por isso, sofresse menos no campo de concentração.\n\nÉ, porém, árdua a tarefa de identificar se o humorista agiu de forma adequada ou ultrapassou a barreira do aceitável, que é uma tênue linha entre a arte e a ofensa, ou seja, o legal e o ilegal.\n\nNão existe um direito absoluto e que sempre se sobreponha aos demais, bastando observar que a Constituição brasileira prevê a possibilidade de aplicação da pena de morte no caso de guerra declarada, situação de tamanho perigo para o país que até o direito à vida é limitado. Assim, demais direitos como a liberdade de expressão e de crítica também sofrem atenuações, não podendo servir de respaldo a comportamentos lesivos.\n\nVoltando ao caso de Danilo Gentili, as informações mostram que ele usou palavra de baixo calão ao se referir a Maria do Rosário e teve conduta ofensiva ao demonstrar seu descontentamento. <mark>Se</mark> assim agiu para fazer humor ou não, torna-se questão secundária porque a manifestação do pensamento é livre, <mark>porém</mark> não pode lesar a honra da pessoa a quem ela se dirige.\n\n*Marco Antonio dos Anjos*  \n*Estadão - Portal do Estado de S.Paulo, 18 abril 2019.*\n\nDisponível em: https://politica.estadao.com.br/blogs/fausto-macedo/o-humor-e-a-liberdade-de-expressao/. Acesso em: 20 abr. 2019. [Adaptado.]\n\n**Texto II**\n\n**Caso Gentili mostra que não há liberdade sem responsabilidade**\n\nA Constituição de 1988 proibiu a censura e instituiu a liberdade de expressão como norma máxima no Brasil. Como consequência disso, prevê-se apenas responsabilização *a posteriori* das condutas.\n\nA doutrina clássica que fundamenta a liberdade de expressão, reconhecendo um mercado de ideias que se autorregula e que propicia o máximo de liberdade ao maior número de pessoas, já previa a possibilidade — sempre posterior — de avaliar as informações e de regulá-las de acordo com o estado democrático das coisas.\n\n“Todo homem pode pôr diante do público o que bem lhe aprazer, mas, se publicar o impróprio, malicioso ou ilegal, terá consequências”, escreveu Blackstone, inglês que contribuiu decisivamente para o reconhecimento da liberdade de expressão.\n\nEntendendo que a honra objetiva (reputação) e a honra subjetiva (o sentido que se tem de si mesmo) são valores determinantes para a boa convivência social, o direito brasileiro protegeu-as mediante a criação das normas penais de difamação e injúria, respectivamente.\n\nA honra é um bem jurídico protegido penalmente pelo Estado democrático brasileiro. E foi precisamente essa a racionalidade utilizada na sentença da juíza federal Maria Isabel do Prado que condenou o apresentador Danilo Gentili às penas definidas para crimes de injúria e difamação em face da deputada federal Maria do Rosário (PT-RS).\n\nA juíza Maria Isabel fundamentou a condenação em atos provados no processo. Em *posts* de mídia social com amplo acesso no país, Gentili dirigiu-se à vítima em tom de deboche como “puta”, “falsa”, “cínica” e “nojenta” — o que indubitavelmente fere a honra de Maria do Rosário.\n\n[...] É evidente a adequação objetiva [dessa conduta] de Danilo Gentili aos tipos descritos nos artigos 140 e 141 do Código Penal. A reputação e a dignidade da vítima foram violadas, e os valores inerentes a essa proteção penal foram flexibilizados.\n\nAo aplicar a pena ao réu, a sentença reafirma a proteção penal da honra, objetiva e subjetiva, de cada um dos brasileiros.\n\nÉ um engano pensar que, por se tratar de um humorista, Danilo Gentili estaria imune à lei penal. O *animus jocandi* da conduta não exclui a possibilidade de ofensa à vítima e, portanto, de violação da norma penal. Também as brincadeiras e o humor devem respeitar as regras do Estado democrático de Direito. Caso contrário, seria atribuir imunidade desigual aos que são mais engraçados.\n\nA sentença falha tecnicamente, no entanto, ao impor o cumprimento da pena de 6 meses e 28 dias de detenção em regime semiaberto.\n\nO Código Penal prevê a substituição da pena de prisão por penas restritivas de direito, as quais se mostram mais adequadas e mais proporcionais ao caso concreto.\n\nO Brasil tem muito a avançar no respeito à liberdade. Ainda engatinhamos. E nesse caminho de aprendizado é imprescindível reconhecer que as ações livres — por expressarem a autonomia do agente —, são passíveis de responsabilização.\n\nA Constituição proíbe a censura e assegura um regime de liberdade e de responsabilidade. A Justiça cumpre o seu papel quando aplica essa racionalidade a todos, sem qualquer discriminação.\n\n*Marina Coelho Araújo*  \n*Folha de S.Paulo, 13 abril 2019. Caderno Poder, p. A8 [Adaptado]*\n\n**O efeito de sentido decorrente do emprego de “Ainda engatinhamos”, no penúltimo parágrafo do texto 2, é o de**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ }
+}

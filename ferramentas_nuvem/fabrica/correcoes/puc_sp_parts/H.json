@@ -1,0 +1,685 @@
+{
+ "P7009-Q001": {
+  "motivo": "Enunciado e alternativas lidos na página 2 do PDF; símbolos em KaTeX. O PDF imprime 'X^C ⊂ A' (copiado como impresso).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dado um conjunto universo \\(U\\) e um subconjunto \\(X \\subset U\\), seja \\(X^{C}\\) o complementar de \\(X\\), em relação ao conjunto universo. Considere o conjunto universo \\(U\\), definido como o conjunto dos números inteiros positivos, cuja soma dos algarismos seja igual a 5.\n\nSeja \\(X \\subset U\\) o conjunto dos números com mais de 4 algarismos. Seja \\(A \\subset U\\) o conjunto dos números com, no máximo, um algarismo 1; por exemplo, o número 122 pertence ao conjunto A, mas o número 11111 não pertence.\n\n**Nessas condições, o número de elementos do conjunto \\(X^{C} \\subset A\\) é igual a:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "8",
+   "B": "16",
+   "C": "24",
+   "D": "40"
+  }
+ },
+ "P7009-Q002": {
+  "motivo": "Enunciado e alternativas completados a partir da página 2 do PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Raquel possui R$ 63,00 a mais que sua irmã Sabrina. A quantia que Raquel possui é igual a 68% da quantia que essas duas irmãs, juntas, possuem.\n\n**Sendo X reais a quantia que Sabrina possui, o algarismo da unidade de X é:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "2",
+   "B": "4",
+   "C": "6",
+   "D": "8"
+  }
+ },
+ "P7009-Q004": {
+  "motivo": "Enunciado completado, figura recortada do PDF (página 3), alternativas lidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Deseja-se dividir um quadrado, de lado 24 cm, em 4 regiões triangulares, de acordo com a figura.\n\n{{imgx:1}}\n\n**Se nessa divisão desejamos que a área da região P seja 84 cm<sup>2</sup> e que a soma das áreas das regiões Q e R seja igual a 218 cm<sup>2</sup>, a área da região R, em cm<sup>2</sup>, deverá ser:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "50",
+   "B": "90",
+   "C": "130",
+   "D": "170"
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q004_fig.png"
+  ]
+ },
+ "P7009-Q005": {
+  "motivo": "Alternativas (texto) lidas na página 3; imagens 1-3 eram recortes indevidos e foram removidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A média aritmética das idades de um grupo de 40 pessoas é 27 anos. Dessas pessoas, 8 têm 50 anos, ou mais de idade, e a média aritmética de suas idades é igual a 65 anos.\n\n**A média aritmética das idades das pessoas desse grupo, que tem menos de 50 anos, é igual a:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "17,5 anos.",
+   "B": "24,5 anos.",
+   "C": "31,5 anos.",
+   "D": "38,5 anos."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P7009-Q006": {
+  "motivo": "Enunciado completado e alternativas (frações) em KaTeX; imagens removidas (eram as frações).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Do total de pacientes de uma clínica oftalmológica, 55% são mulheres. Todos os pacientes homens usam lente de contato e, considerando somente as pacientes mulheres, 60% usam lente de contato. Um desses pacientes foi sorteado aleatoriamente e verificou-se que usa lente de contato.\n\n**A probabilidade do paciente sorteado ser homem é:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{9}{20}\\)",
+   "B": "\\(\\dfrac{15}{26}\\)",
+   "C": "\\(\\dfrac{25}{42}\\)",
+   "D": "\\(\\dfrac{33}{50}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7009-Q007": {
+  "motivo": "Fórmulas de f e g e alternativas transcritas em KaTeX; gráfico de f recortado do PDF (página 3); imagens antigas removidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a função f com lei de formação\n\n\\(f(x) = \\dfrac{3\\operatorname{sen}(x) - 4\\operatorname{sen}^{3}(x)}{\\cos(2x) - 2}\\)\n\ne a função\n\n\\(g(x) = \\operatorname{sen}(x)\\left[\\cos(2x) + \\cos^{2}(x) + 3\\operatorname{sen}^{2}(x)\\right]\\).\n\nA figura mostra o gráfico da função f\n\n{{imgx:1}}\n\n**Sendo x um número real no intervalo aberto \\((0, 2\\pi)\\), a solução da desigualdade \\(g(x) > f(x)\\) está representada pelo conjunto:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left\\{x \\in \\mathbb{R} \\mid \\dfrac{\\pi}{4} < x < \\dfrac{3\\pi}{4} \\text{ ou } \\dfrac{5\\pi}{4} < x < \\dfrac{7\\pi}{4}\\right\\}\\)",
+   "B": "\\(\\left\\{x \\in \\mathbb{R} \\mid \\dfrac{\\pi}{2} < x < \\pi \\text{ ou } \\dfrac{3\\pi}{2} < x < 2\\pi\\right\\}\\)",
+   "C": "\\(\\{x \\in \\mathbb{R} \\mid 0 < x < \\pi\\}\\)",
+   "D": "\\(\\{x \\in \\mathbb{R} \\mid \\pi < x < 2\\pi\\}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q007_graf.png"
+  ]
+ },
+ "P7009-Q010": {
+  "motivo": "Enunciado, dados e alternativas lidos na página 5; figura recortada do PDF.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determine, em metros, a altura de uma árvore que é vista por um observador de postura perfeitamente ereta, cujos olhos estão distantes 1,70m do solo e que recebem os raios refletidos por um espelho plano, provenientes do topo dessa árvore. Os olhos do observador estão distantes 1,00m do espelho e a base dessa árvore dista 3,00m dos pés do observador. Sabe-se que o ângulo que o raio incidente forma com a superfície refletora do espelho plano vale 70º.\n\n**Dados:**  \ntg 70º = 2,75  \ntg 20º = 0,36\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "15,45.",
+   "B": "12,70.",
+   "C": "3,50.",
+   "D": "3,14."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q010_fig.png"
+  ]
+ },
+ "P7009-Q011": {
+  "motivo": "Figura recortada do PDF (página 5); imagem antiga (página inteira) removida; alternativas lidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma corda inextensível e homogênea, de comprimento igual a 100cm e massa igual a 50g, tem um de seus extremos conectado a uma mola ideal disposta verticalmente. O outro extremo da corda está preso a um corpo metálico de massa m, suspenso verticalmente, conforme indicado na figura abaixo. A mola é posta a oscilar verticalmente em movimento harmônico simples, com uma frequência de 20Hz.\n\n**Considerando a polia ideal, determine a massa do corpo metálico, em unidades do SI, para que se obtenham dois ventres na onda transversal estacionária que se forma na corda.**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "4,0.",
+   "B": "2,0.",
+   "C": "1,0.",
+   "D": "0,5."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q011_fig.png"
+  ]
+ },
+ "P7009-Q013": {
+  "motivo": "Enunciado, dados (sen e cos de alfa) e alternativas lidos na página 6; figura recortada (a caixa Dados foi passada para texto).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No sistema abaixo, inicialmente em equilíbrio estático, temos um bloco maciço B, de massa 6kg, e um recipiente A, de massa desprezível, contendo 3 litros de água. O recipiente A possui um orifício, inicialmente fechado, em sua base que permite o escoamento uniforme de 30g da água a cada segundo, quando aberto.\n\n**Sabendo que o coeficiente de atrito estático entre o bloco B e a superfície do plano inclinado vale 0,5, determine o tempo máximo, em unidades do SI, para o qual ainda teremos a conservação do equilíbrio estático do sistema, após a abertura do orifício do recipiente A. Considere ideais a polia e o fio que une os corpos.**\n\n**Dados:**  \n\\(\\operatorname{sen}\\alpha = 0,5\\)  \n\\(\\cos\\alpha = 0,8\\)\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "80.",
+   "B": "60.",
+   "C": "40.",
+   "D": "20."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q013_fig.png"
+  ]
+ },
+ "P7009-Q014": {
+  "motivo": "Alternativas separadas (A-D) e gráfico recortado do PDF (página 6).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico abaixo refere-se ao componente horizontal da trajetória de um projétil que foi lançado obliquamente, a partir do solo e de uma superfície plana, horizontal e muito extensa.\n\n**Desprezando qualquer forma de atrito, determine a componente vertical da velocidade de lançamento desse projétil, em km/h, sabendo-se que a altura de 10m foi alcançada pelo projétil, quando seu deslocamento horizontal era de 2m:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "100,5.",
+   "B": "97,2.",
+   "C": "54,0.",
+   "D": "28,1."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q014_fig.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q016": {
+  "motivo": "Enunciado e alternativas lidos na página 7; a imagem antiga era página inteira e a questão não tem figura (removida).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um litro de água líquida a 100ºC, sob pressão normal, é vaporizado totalmente, passando a ocupar um volume de 2,0m<sup>3</sup>. Sabendo que, nessas condições, o calor latente correspondente a essa mudança de fase da água é aproximadamente igual a 2,3x10<sup>6</sup> J/kg, **determine, em megajoule (MJ), o incremento de energia interna, aproximado, nesse processo de expansão volumétrica isobárica:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,1.",
+   "B": "1,9.",
+   "C": "1,7.",
+   "D": "1,5."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7009-Q017": {
+  "motivo": "Enunciado completo (faltava o final), alternativas separadas e figura recortada do PDF (página 7).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma placa retangular de madeira Pinus elliottii, cuja densidade é igual a 0,5g/cm<sup>3</sup>, possui as seguintes dimensões de arestas: 20cm x 40cm x 8cm. Ela encontra-se boiando em equilíbrio no interior de uma cuba preenchida com benzeno, cuja densidade é de 0,9 g/cm<sup>3</sup>. Depois de um certo instante, no centro da superfície emersa da placa de madeira, é fixada uma pequenina esfera metálica, de massa desprezível e eletrizada com carga q<sub>1</sub>= -1,0μC. Então, o sistema “madeira+esfera” é posicionado abaixo de um outro sistema formado por uma pequenina esfera metálica, idêntica àquela fixada na madeira, um fio isolante e um suporte também isolante. Essa segunda esferinha metálica está eletrizada com carga q<sub>2</sub>= +20,0μC. A distância entre os centros das esferas, consideradas pontuais, é de 10cm, conforme indica a figura. Após alguns segundos, verifica-se o equilíbrio dos sistemas.\n\n**Nas condições de equilíbrio, determine a razão aproximada, em porcentagem (%), entre os volumes imersos da placa de madeira com e sem a presença das esferinhas metálicas:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "55.",
+   "B": "50.",
+   "C": "45.",
+   "D": "35."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q017_fig.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q020": {
+  "motivo": "Figura (íons) recortada do PDF (página 9); imagem antiga removida; enunciado e alternativas completados.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um composto iônico foi dissolvido em água, originando uma solução aquosa. Observe a representação dessa solução.\n\n{{imgx:1}}\n\n**Sabendo que cada esfera representa um íon, qual par de átomos formaria o composto iônico em questão?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Na e O",
+   "B": "Ca e F",
+   "C": "Al e O",
+   "D": "K e Br"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q020_fig.png"
+  ]
+ },
+ "P7009-Q024": {
+  "motivo": "Alternativas completas (estavam cortadas); a imagem antiga era página inteira e a questão não tem figura (removida).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As moléculas cis-1,2-dicloroeteno e trans-1,2-dicloroeteno são isômeros espaciais.\n\n**Sobre essas moléculas podemos afirmar que**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a molécula cis é apolar e a molécula trans é polar.",
+   "B": "a molécula cis possui maior temperatura de ebulição.",
+   "C": "a molécula cis possui momento dipolar resultante igual a zero.",
+   "D": "as duas moléculas possuem apenas ligações covalentes polares."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7009-Q026": {
+  "motivo": "Enunciado completado, alternativas separadas com expoentes (página 10).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A análise gravimétrica é baseada em medidas de massa. A substância a ser testada pode ser misturada com um reagente para formação de um precipitado, o qual é pesado. É possível determinar a quantidade de cálcio presente na água, por exemplo, misturando a amostra com excesso de ácido etanodióico, seguida de uma solução de amônia. Os íons cálcio reagem com íons etanodioato formando, etanodioato de cálcio. O etanodioato de cálcio é convertido em óxido de cálcio, através de aquecimento, o qual é pesado. Uma amostra de 200cm<sup>3</sup> de água foi submetida ao tratamento descrito acima. A conversão de etanodioato de cálcio em óxido de cálcio foi feita em um cadinho que tinha uma massa de 28,520g. Após a conversão, a massa obtida foi de 28,850g.\n\n**Qual a concentração, aproximada, de íons cálcio na amostra de água?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "3 x 10<sup>-2</sup> mol/L",
+   "B": "6 x 10<sup>-3</sup> mol/L",
+   "C": "3 x 10<sup>-5</sup> mol/L",
+   "D": "0,33 mol/L"
+  },
+  "apos_alternativas": ""
+ },
+ "P7009-Q028": {
+  "motivo": "Enunciado com espaços corrigidos e alternativas lidas (página 11); imagem antiga removida.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As plantas carnívoras também são fotossintetizantes, como as demais plantas. Entretanto, em virtude da pobreza de nutrientes do solo onde crescem, necessitam obter nitrogênio e fósforo a partir de suas presas, que podem ser protozoários, pequenos artrópodes e, dependendo da espécie, até mesmo pequenos vertebrados.\n\n**Sendo assim, é correto afirmar que esses nutrientes, obtidos a partir da captura de animais, serão úteis para a formação de biomoléculas tais como:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Monossacarídeos.",
+   "B": "Polissacarídeos.",
+   "C": "Lipídeos.",
+   "D": "Ácidos nucleicos."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7009-Q029": {
+  "motivo": "Tabela do PDF (ANIMAL | MEMBRANA, linhas A-D) transcrita nas alternativas como 'animal – membrana'; imagens antigas removidas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Amniotas são animais que se caracterizam por se desenvolverem a partir de ovos amnióticos.\n\n**Assinale a alternativa que apresente corretamente um animal amniota e uma membrana especializada encontrada nesses ovos.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Sapo – Alantoide",
+   "B": "Peixe – Saco vitelínico",
+   "C": "Lagarto – Cório",
+   "D": "Ave – Vitelo"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7009-Q033": {
+  "motivo": "Tira recortada do PDF (página 12); alternativas A-D completas; imagem antiga (página inteira) removida.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise atentamente a tira *Armandinho*, do ilustrador Alexandre Beck.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n**O novo ramo da árvore, que cresce lateralmente no tronco cortado, surgiu porque:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "No caule existem pequenos espaços, as lenticelas, entre as células da periderme, os quais permitem a ocorrência de trocas gasosas e é por onde crescem novos ramos.",
+   "B": "Houve o crescimento de tecidos a partir do periciclo do cilindro vascular, e a estrutura assim originada empurra para fora o córtex e a epiderme.",
+   "C": "A gema lateral saiu do estado de dormência até então imposto pela auxina liberada pelas gemas apicais da planta, removidas com o corte da árvore.",
+   "D": "Houve o crescimento secundário resultante da produção de novos tecidos, por parte do felogênio e do câmbio vascular."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q033_tira.png"
+  ]
+ },
+ "P7009-Q036": {
+  "motivo": "Quatro cariótipos recortados do PDF (página 13), um por alternativa; imagens antigas removidas; fontes das imagens após as alternativas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia com atenção o texto a seguir.\n\nA síndrome de Down se caracteriza pelo funcionamento intelectual inferior à média, que se manifesta antes dos 18 anos. Além do déficit cognitivo e da dificuldade de comunicação, a pessoa com Síndrome de Down apresenta redução do tônus muscular, cientificamente chamada de hipotonia. Também são comuns problemas na coluna, na tireoide, nos olhos e no aparelho digestório. Muitas vezes, a criança nasce com anomalias cardíacas, solucionáveis com cirurgias. O diagnóstico preciso requer a análise do cariótipo.\n\nFonte <https://novaescola.org.br/conteudo/280/o-que-e-sindrome-de-down> (modificado).\n\n**Dentre as opções de cariótipo a seguir, assinale aquela que contribui para o diagnóstico preciso, mencionado no texto:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q036_A.png",
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q036_B.png",
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q036_C.png",
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q036_D.png"
+  ],
+  "apos_alternativas": "Fontes: A) <http://worms.zoology.wisc.edu/zooweb/Phelps/ZWK99024k.jpeg> B) <https://embryology.med.unsw.edu.au/embryology/images/9/93/> C) <https://www.researchgate.net/publication/270634254/figure/fig2/> D) <http://worms.zoology.wisc.edu/zooweb/Phelps/ZWK99033k.jpeg>"
+ },
+ "P7009-Q041": {
+  "motivo": "Enunciado e alternativas A-D completos (página 16); imagem antiga removida (página inteira).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante o século XIX o problema da mão de obra escrava foi se intensificando não apenas no Brasil, como em diversas partes do mundo. Muito se atribui isso às pressões britânicas, sobre a escravidão cada vez mais constantes.\n\n**Assinale a alternativa que melhor indique uma razão para tais pressões e uma consequência diretamente vinculada ao nosso território.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "A Revolução Industrial, sobretudo em sua segunda fase, gerou uma produção acelerada, necessitando de um amplo mercado consumidor. No Brasil buscaram-se alternativas nos imigrantes europeus, e as leis abolicionistas foram seguindo seu curso normal.",
+   "B": "Uma preocupação humanitária que sempre delineou as relações diplomáticas inglesas, resultou, aqui no Brasil, em um amplo movimento abolicionista que atingiu todas as camadas sociais.",
+   "C": "Uma forte preocupação com as mortes que vinham ocorrendo nos chamados “navios tumbeiros”. Esse contexto foi refletido por aqui, por meios da criação de regras claras de bom convívio entre brancos e negros africanos que vinham trabalhar em nossas lavouras.",
+   "D": "A busca por mercados consumidores para os seus produtos levava a Inglaterra a pressionar todas as formas de trabalho que pudessem ameaçar essa lógica, o que resultou, aqui no Brasil, na imediata abolição da escravatura."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7009-Q043": {
+  "motivo": "Fragmentos e alternativas conferidos na página 16; alternativa D separada da C.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia atentamente os fragmentos abaixo.\n\nOs elementos da agitada conjuntura de 1954, com seu trágico desfecho, são conhecidos: o agravamento da crise econômica e das tensões sociais (greves, aumento de 100% no salário mínimo); a intensificação da intervenção militar na política (...); a radicalização da oposição parlamentar em torno da corrupção administrativa (as denúncias sobre o “mar de lama”) e as diferentes tentativas de golpe contra Getúlio (impeachment, renúncia, licença) lideradas por civis e militares.\n\n{{fonte:1}}\n\nDesde os primeiros atos o presidente (Jânio Quadros) chocou com a política exterior. A conservadora UDN, por exemplo, viu espantada como ele se abria para todos os países, dilatando a diplomacia. Pensa no comércio franco com as nações e mesmo no relacionamento mais próximo até com os socialistas de qualquer tom. Na verdade, já na campanha falara nessa abertura. Não escondera as intenções.\n\n{{fonte:2}}\n\nComo foi que os inimigos do presidente brasileiro conseguiram expulsá-lo do governo e do país? A explicação mais imediata é que seus obstinados adversários civis haviam conquistado a simpatia dos militares, fator essencial para o bom êxito de um golpe. Para alguns militares, no entanto, o trabalho de persuasão dos civis foi dispensável, pois em 1963 se haviam convencido de que Goulart estava levando o Brasil para um estado socialista que extinguiria os valores e as instituições tradicionais do país.\n\n{{fonte:3}}\n\n**Pode-se encontrar uma linha de conduta semelhante nos três fragmentos. Assinale a alternativa que melhor identifica tal linha.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "São textos críticos do momento histórico conhecido como Era Vargas, período em que a democracia era extremamente frágil, e vigorava um poder civil-militar nas mãos do Executivo.",
+   "B": "Retratam momentos da História do Brasil pautados por forte crise institucional, que gerou um sentimento golpista crescente, apropriado por parte da sociedade civil e grupos militares.",
+   "C": "Relatam momentos de ampla estabilidade econômica e social promovida pela habilidade genuína de articulação interna e externa de presidentes como Getúlio Vargas, Jânio Quadros e João Goulart.",
+   "D": "Revelam uma ampla movimentação militar, sem o apoio de setores da sociedade civil, em torno do golpe que terminou com a deposição de João Goulart."
+  }
+ },
+ "P7009-Q045": {
+  "motivo": "Texto-base e alternativas completos (página 17); imagem antiga removida.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A história do subdesenvolvimento da América Latina integra, como já se disse, a história do desenvolvimento do capitalismo mundial. **Nossa derrota esteve sempre implícita na vitória alheia, nossa riqueza gerou sempre a nossa pobreza para alimentar a prosperidade dos outros: os impérios e seus agentes nativos. Na alquimia colonial e neocolonial, o ouro se transforma em sucata e os alimentos se convertem em veneno.**\n\nGaleano, E. As Veias Abertas da América Latina; 8ª ed, Rio de Janeiro, Paz e Terra, 1979 - p.14\n\nEduardo Galeano, importante jornalista e intelectual uruguaio, se alinhava ao grupo dos pensadores de esquerda da América Latina. Percebem-se sinais desses elementos no fragmento acima. Esses sinais representam uma visão comum da historiografia latino-americana. **Assinale a alternativa que melhor represente essa visão.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "A América Latina foi explorada pelos europeus desde o século XVI, para atender a uma demanda por mercados consumidores e matérias primas, com forte predomínio do trabalho assalariado.",
+   "B": "A visão que os europeus tinham da América condizia com a visão que tinham de si mesmos, prezando pelo respeito e alteridade, num claro movimento de equilíbrio comercial.",
+   "C": "A América “surgiu” no radar europeu para atender a uma lógica mercantilista, movida por lucros exorbitantes da Metrópole, a partir da exploração de suas Colônias.",
+   "D": "A América Latina foi ocupada, desde sempre, por elites estrangeiras que tinham o intuito de organizar suas atividades e administração coloniais no sentido estrito do livre comércio."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7009-Q046": {
+  "motivo": "Imagens I e II recortadas do PDF (página 17); assertivas e alternativas A-D completas.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação às imagens ao lado, julgue as assertivas:\n\n{{imgx:1}}\n\nImagem I <http://ribeirao.usp.br/?p=2666>\n\n{{imgx:2}}\n\nImagem II (Millôr Fernandes. Retirado de: VESENTINI, José William. Geografia: o mundo em transição. São Paulo: Editora Ática, 2012.p.323.)\n\nI – A imagem II complementa a imagem I, pois o mundo se une de forma plena, mas a maior área de terras emersas no hemisfério norte não deve ser menosprezada e por isso a professora faz esse apontamento.\n\nII – As duas imagens seguem a mesma linha ideológica e o planeta representado pelo globo, reforça a ideia de conexão e fluidez das comunicações.\n\nIII – A imagem I oferece a ideia de mundo conectado e acessível a todos, enquanto a imagem II apresenta uma ideia diferente, onde os países do norte se beneficiam mais do processo de globalização.\n\n**Assinale a alternativa que contenha somente afirmações corretas.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "I.",
+   "B": "I e II.",
+   "C": "III.",
+   "D": "II, e III."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q046_I.png",
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q046_II.png"
+  ]
+ },
+ "P7009-Q054": {
+  "motivo": "Enunciado (caixa, pergunta e afirmativas I-IV) refeito conforme páginas 21-22; alternativa D limpa (continha texto em inglês de outra questão); marcador de fonte removido pois o crédito pertence ao texto em inglês.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Geografia, considerada uma ciência humana, assim como várias outras ciências, busca sua identidade através de conceitos, que por eles mesmos, contribuem na formação e fortalecimento do que seriam os objetos de estudo de cada ciência, seja ela humana, exata ou da natureza. Abaixo existem afirmações que se aproximam dos principais conceitos considerados geográficos. As afirmações não tem a finalidade de esgotar as discussões sobre esses conceitos, muito menos de apresentar uma definição incontestável. Servem para balizar a direção entre afirmação e conceito.\n\n**Após a análise das afirmativas, assinale a alternativa que apresenta, respectivamente, o correspondente correto para as afirmações.**\n\nI – Considerado um conceito chave para a geografia, é bastante abrangente e possui diferentes escalas de estudo.\n\nII – Critérios específicos de classificação são peças fundamentais para a atuação eficiente deste conceito geográfico.\n\nIII - Afetividade e Identidade são palavras que ajudam a entender esse conceito, mais eficiente quando aplicado na escala local.\n\nIV – Mais do que os outros conceitos, este necessita ser definido e delimitado, caso contrário perderá sua capacidade, na tentativa de compreender as relações existentes entre as diferentes sociedades."
+   ]
+  ],
+  "alternativas": {
+   "A": "Paisagem, Espaço, Lugar e Região.",
+   "B": "Espaço, Região, Lugar e Território.",
+   "C": "Região, Território, Espaço e Paisagem.",
+   "D": "Espaço, Território, Lugar e Região."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q056": {
+  "motivo": "Texto-base em inglês (página 22) escrito no enunciado; foto recortada; enunciado vazio refeito; alternativas completadas (página 23).",
+  "statement_sub": [
+   [
+    "\\A",
+    "***The key trends that will shape renewable energy in 2018 and beyond***\n\n{{imgx:1}}\n\nA man cleans a solar panel installed on his rooftop for free by the government in China. Image: REUTERS/Stringer (12 Jan)\n\nWhen clean energy first made headway in the global scenario, questions were raised about how stable and scalable it was. At a macro level, unstable policies for powering future growth were exacerbated by technological immaturity and lack of funding. Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago.\n\nAn unprecedented drop in the cost of producing clean energy has occurred in the last couple of years. It is becoming the cheapest source of power for more and more countries. These heady declines in cost are likely to continue over the next decade. Given its increasing affordability, the applications and use cases of renewable energy have broadened. Alongside electricity production, it is providing new solutions for mobility and energy security worldwide.\n\nThe electric vehicle market is growing rapidly, with China leading the way, and European and American markets following suit. Countries like India are already targeting complete electrification of its vehicular fleet by 2030. The affordability and widespread use of electric vehicles is being driven in part by falling battery costs. These enable further energy stability solutions, including wind-solar hybrid generation.\n\nToday, a fifth of the world’s electricity is produced by renewable energy. In 2016, there were 160GW of clean energy installations globally. This is 10% more than in 2015, but they cost almost a quarter less. New solar power gave the biggest boost, providing half of all new capacity, followed by wind power, which provided a third, and hydropower, which gave 15%. It was the first year in history that added solar capacity outstripped any other electricity-producing technology.\n\nCareful protectionism or liberalisation of the renewables sector - according to each country’s requirements - is necessary so as not to harm sector growth in the long run. There must be a balance between fair competition on the one hand, and incentives for companies to focus on development on the other hand, while gaining good returns on their investments. Governments must focus on technology and manufacturing commitments that support clean energy.\n\nRenewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate. But we have to ensure that progress is made in the right way. Our priorities and decisions now will determine how future societies benefit.\n\nFonte <https://www.weforum.org/agenda/2018/01/clean-energy-renewable-growth-sustainable-key-trends/> (adaptado)\n\n**O trecho do primeiro parágrafo** ***“Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago”*** **corresponde, em sentido, à alternativa:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Nunca antes instalações de energia limpa cresceram tão drasticamente, quanto até poucos anos atrás.",
+   "B": "Embora as instalações de energia limpa continuassem a crescer, ainda que lentamente, elas sofreram um dramático revés, alguns anos atrás.",
+   "C": "Naquele momento, as instalações de energia limpa continuaram a crescer, cada vez mais rapidamente, até um fantástico desenvolvimento há poucos anos.",
+   "D": "No entanto, as instalações de energia limpa continuaram a crescer, embora lentamente, até um avanço surpreendente há alguns anos."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q056_foto.png"
+  ]
+ },
+ "P7009-Q059": {
+  "motivo": "Texto-base em inglês (página 22) escrito no enunciado; foto recortada; enunciado vazio refeito; alternativas completadas (página 23).",
+  "statement_sub": [
+   [
+    "\\A",
+    "***The key trends that will shape renewable energy in 2018 and beyond***\n\n{{imgx:1}}\n\nA man cleans a solar panel installed on his rooftop for free by the government in China. Image: REUTERS/Stringer (12 Jan)\n\nWhen clean energy first made headway in the global scenario, questions were raised about how stable and scalable it was. At a macro level, unstable policies for powering future growth were exacerbated by technological immaturity and lack of funding. Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago.\n\nAn unprecedented drop in the cost of producing clean energy has occurred in the last couple of years. It is becoming the cheapest source of power for more and more countries. These heady declines in cost are likely to continue over the next decade. Given its increasing affordability, the applications and use cases of renewable energy have broadened. Alongside electricity production, it is providing new solutions for mobility and energy security worldwide.\n\nThe electric vehicle market is growing rapidly, with China leading the way, and European and American markets following suit. Countries like India are already targeting complete electrification of its vehicular fleet by 2030. The affordability and widespread use of electric vehicles is being driven in part by falling battery costs. These enable further energy stability solutions, including wind-solar hybrid generation.\n\nToday, a fifth of the world’s electricity is produced by renewable energy. In 2016, there were 160GW of clean energy installations globally. This is 10% more than in 2015, but they cost almost a quarter less. New solar power gave the biggest boost, providing half of all new capacity, followed by wind power, which provided a third, and hydropower, which gave 15%. It was the first year in history that added solar capacity outstripped any other electricity-producing technology.\n\nCareful protectionism or liberalisation of the renewables sector - according to each country’s requirements - is necessary so as not to harm sector growth in the long run. There must be a balance between fair competition on the one hand, and incentives for companies to focus on development on the other hand, while gaining good returns on their investments. Governments must focus on technology and manufacturing commitments that support clean energy.\n\nRenewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate. But we have to ensure that progress is made in the right way. Our priorities and decisions now will determine how future societies benefit.\n\nFonte <https://www.weforum.org/agenda/2018/01/clean-energy-renewable-growth-sustainable-key-trends/> (adaptado)\n\n**É dado correto, de acordo com o quarto parágrafo:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Percentualmente, a energia solar tem crescido mais do que outras formas de energia limpa.",
+   "B": "Atualmente, 50% da eletricidade mundial provém de energia renovável.",
+   "C": "Em 2015, instalações de energia limpa superaram em 10% a produção dos anos anteriores.",
+   "D": "Em 2016, o número de instalações de energia renovável diminuiu drasticamente."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q056_foto.png"
+  ]
+ },
+ "P7009-Q060": {
+  "motivo": "Texto-base em inglês (página 22) escrito no enunciado; foto recortada; alternativas A e B completadas; imagem antiga removida.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "***The key trends that will shape renewable energy in 2018 and beyond***\n\n{{imgx:1}}\n\nA man cleans a solar panel installed on his rooftop for free by the government in China. Image: REUTERS/Stringer (12 Jan)\n\nWhen clean energy first made headway in the global scenario, questions were raised about how stable and scalable it was. At a macro level, unstable policies for powering future growth were exacerbated by technological immaturity and lack of funding. Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago.\n\nAn unprecedented drop in the cost of producing clean energy has occurred in the last couple of years. It is becoming the cheapest source of power for more and more countries. These heady declines in cost are likely to continue over the next decade. Given its increasing affordability, the applications and use cases of renewable energy have broadened. Alongside electricity production, it is providing new solutions for mobility and energy security worldwide.\n\nThe electric vehicle market is growing rapidly, with China leading the way, and European and American markets following suit. Countries like India are already targeting complete electrification of its vehicular fleet by 2030. The affordability and widespread use of electric vehicles is being driven in part by falling battery costs. These enable further energy stability solutions, including wind-solar hybrid generation.\n\nToday, a fifth of the world’s electricity is produced by renewable energy. In 2016, there were 160GW of clean energy installations globally. This is 10% more than in 2015, but they cost almost a quarter less. New solar power gave the biggest boost, providing half of all new capacity, followed by wind power, which provided a third, and hydropower, which gave 15%. It was the first year in history that added solar capacity outstripped any other electricity-producing technology.\n\nCareful protectionism or liberalisation of the renewables sector - according to each country’s requirements - is necessary so as not to harm sector growth in the long run. There must be a balance between fair competition on the one hand, and incentives for companies to focus on development on the other hand, while gaining good returns on their investments. Governments must focus on technology and manufacturing commitments that support clean energy.\n\nRenewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate. But we have to ensure that progress is made in the right way. Our priorities and decisions now will determine how future societies benefit.\n\nFonte <https://www.weforum.org/agenda/2018/01/clean-energy-renewable-growth-sustainable-key-trends/> (adaptado)\n\n**O quinto parágrafo afirma explicitamente que:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Cada país deve construir suas próprias normas e exigências quanto à liberação de energia limpa.",
+   "B": "Deve ser compromisso dos governos apoiar a produção de energia renovável por meio da tecnologia.",
+   "C": "Observa-se haver, atualmente, um equilíbrio adequado entre competição de um lado e incentivos de outro.",
+   "D": "Bons retornos financeiros têm sido garantidos para investidores em energia limpa."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q056_foto.png"
+  ]
+ },
+ "P7009-Q061": {
+  "motivo": "Texto-base em inglês (página 22) escrito no enunciado; foto recortada; enunciado (com trecho sublinhado 'There must be') e alternativas refeitos (página 23).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "***The key trends that will shape renewable energy in 2018 and beyond***\n\n{{imgx:1}}\n\nA man cleans a solar panel installed on his rooftop for free by the government in China. Image: REUTERS/Stringer (12 Jan)\n\nWhen clean energy first made headway in the global scenario, questions were raised about how stable and scalable it was. At a macro level, unstable policies for powering future growth were exacerbated by technological immaturity and lack of funding. Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago.\n\nAn unprecedented drop in the cost of producing clean energy has occurred in the last couple of years. It is becoming the cheapest source of power for more and more countries. These heady declines in cost are likely to continue over the next decade. Given its increasing affordability, the applications and use cases of renewable energy have broadened. Alongside electricity production, it is providing new solutions for mobility and energy security worldwide.\n\nThe electric vehicle market is growing rapidly, with China leading the way, and European and American markets following suit. Countries like India are already targeting complete electrification of its vehicular fleet by 2030. The affordability and widespread use of electric vehicles is being driven in part by falling battery costs. These enable further energy stability solutions, including wind-solar hybrid generation.\n\nToday, a fifth of the world’s electricity is produced by renewable energy. In 2016, there were 160GW of clean energy installations globally. This is 10% more than in 2015, but they cost almost a quarter less. New solar power gave the biggest boost, providing half of all new capacity, followed by wind power, which provided a third, and hydropower, which gave 15%. It was the first year in history that added solar capacity outstripped any other electricity-producing technology.\n\nCareful protectionism or liberalisation of the renewables sector - according to each country’s requirements - is necessary so as not to harm sector growth in the long run. There must be a balance between fair competition on the one hand, and incentives for companies to focus on development on the other hand, while gaining good returns on their investments. Governments must focus on technology and manufacturing commitments that support clean energy.\n\nRenewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate. But we have to ensure that progress is made in the right way. Our priorities and decisions now will determine how future societies benefit.\n\nFonte <https://www.weforum.org/agenda/2018/01/clean-energy-renewable-growth-sustainable-key-trends/> (adaptado)\n\n**No trecho do quinto parágrafo** ***“<u>There must be</u> a balance between fair competition on the one hand, and incentives for companies to focus on development on the other”*****, a expressão sublinhada significa:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Pode eventualmente haver.",
+   "B": "Poderia ser.",
+   "C": "Lá deve haver.",
+   "D": "Deve haver."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q056_foto.png"
+  ]
+ },
+ "P7009-Q062": {
+  "motivo": "Texto-base em inglês (página 22) escrito no enunciado; foto recortada; enunciado e alternativas refeitos (página 23).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "***The key trends that will shape renewable energy in 2018 and beyond***\n\n{{imgx:1}}\n\nA man cleans a solar panel installed on his rooftop for free by the government in China. Image: REUTERS/Stringer (12 Jan)\n\nWhen clean energy first made headway in the global scenario, questions were raised about how stable and scalable it was. At a macro level, unstable policies for powering future growth were exacerbated by technological immaturity and lack of funding. Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago.\n\nAn unprecedented drop in the cost of producing clean energy has occurred in the last couple of years. It is becoming the cheapest source of power for more and more countries. These heady declines in cost are likely to continue over the next decade. Given its increasing affordability, the applications and use cases of renewable energy have broadened. Alongside electricity production, it is providing new solutions for mobility and energy security worldwide.\n\nThe electric vehicle market is growing rapidly, with China leading the way, and European and American markets following suit. Countries like India are already targeting complete electrification of its vehicular fleet by 2030. The affordability and widespread use of electric vehicles is being driven in part by falling battery costs. These enable further energy stability solutions, including wind-solar hybrid generation.\n\nToday, a fifth of the world’s electricity is produced by renewable energy. In 2016, there were 160GW of clean energy installations globally. This is 10% more than in 2015, but they cost almost a quarter less. New solar power gave the biggest boost, providing half of all new capacity, followed by wind power, which provided a third, and hydropower, which gave 15%. It was the first year in history that added solar capacity outstripped any other electricity-producing technology.\n\nCareful protectionism or liberalisation of the renewables sector - according to each country’s requirements - is necessary so as not to harm sector growth in the long run. There must be a balance between fair competition on the one hand, and incentives for companies to focus on development on the other hand, while gaining good returns on their investments. Governments must focus on technology and manufacturing commitments that support clean energy.\n\nRenewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate. But we have to ensure that progress is made in the right way. Our priorities and decisions now will determine how future societies benefit.\n\nFonte <https://www.weforum.org/agenda/2018/01/clean-energy-renewable-growth-sustainable-key-trends/> (adaptado)\n\n**No trecho do último parágrafo** ***“Renewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate”*****, a palavra** ***“its”*** **refere-se a:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Renewable energy.",
+   "B": "Growth future.",
+   "C": "Global phenomenon.",
+   "D": "Foreseeable future."
+  },
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q056_foto.png"
+  ]
+ },
+ "P7009-Q063": {
+  "motivo": "Texto-base em inglês (página 22) escrito no enunciado; foto recortada; enunciado com texto-base em inglês; alternativa D completada e texto de outras questões removido de depois das alternativas; imagem antiga removida.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "***The key trends that will shape renewable energy in 2018 and beyond***\n\n{{imgx:1}}\n\nA man cleans a solar panel installed on his rooftop for free by the government in China. Image: REUTERS/Stringer (12 Jan)\n\nWhen clean energy first made headway in the global scenario, questions were raised about how stable and scalable it was. At a macro level, unstable policies for powering future growth were exacerbated by technological immaturity and lack of funding. Nevertheless, clean energy installations continued to grow, albeit slowly, until a dramatic leap a few years ago.\n\nAn unprecedented drop in the cost of producing clean energy has occurred in the last couple of years. It is becoming the cheapest source of power for more and more countries. These heady declines in cost are likely to continue over the next decade. Given its increasing affordability, the applications and use cases of renewable energy have broadened. Alongside electricity production, it is providing new solutions for mobility and energy security worldwide.\n\nThe electric vehicle market is growing rapidly, with China leading the way, and European and American markets following suit. Countries like India are already targeting complete electrification of its vehicular fleet by 2030. The affordability and widespread use of electric vehicles is being driven in part by falling battery costs. These enable further energy stability solutions, including wind-solar hybrid generation.\n\nToday, a fifth of the world’s electricity is produced by renewable energy. In 2016, there were 160GW of clean energy installations globally. This is 10% more than in 2015, but they cost almost a quarter less. New solar power gave the biggest boost, providing half of all new capacity, followed by wind power, which provided a third, and hydropower, which gave 15%. It was the first year in history that added solar capacity outstripped any other electricity-producing technology.\n\nCareful protectionism or liberalisation of the renewables sector - according to each country’s requirements - is necessary so as not to harm sector growth in the long run. There must be a balance between fair competition on the one hand, and incentives for companies to focus on development on the other hand, while gaining good returns on their investments. Governments must focus on technology and manufacturing commitments that support clean energy.\n\nRenewable energy is a global phenomenon on the upswing. For the foreseeable future, its growth is set to accelerate. But we have to ensure that progress is made in the right way. Our priorities and decisions now will determine how future societies benefit.\n\nFonte <https://www.weforum.org/agenda/2018/01/clean-energy-renewable-growth-sustainable-key-trends/> (adaptado)\n\n**O texto permite compreender que:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "A energia renovável é um fenômeno global, porém ainda com limitado potencial de ascensão.",
+   "B": "Apesar de algumas dificuldades, a energia renovável tem se mostrado crescentemente relevante.",
+   "C": "A energia renovável jamais substituirá as alternativas que usamos atualmente.",
+   "D": "A energia renovável ainda é falha e instável, apesar dos esforços dispendidos."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2019/P7009/img/H_Q056_foto.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q066": {
+  "motivo": "Fragmento de 'São Marcos' escrito no enunciado (página 24); alternativa D limpa; texto de outra questão após as alternativas removido; marcador de fonte substituído pelo crédito impresso (o marcador apontava para outro texto).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, extraído de “São Marcos”, conto que integra a obra *Sagarana*, de João Guimarães Rosa, para responder às **questões 65 e 66.**\n\nFoi quase logo que eu cheguei no Calango-Frito, foi logo que eu me cheguei aos bambus. Os grandes colmos<sup>1</sup> jaldes<sup>2</sup>, envernizados, lisíssimos, pediam autógrafo; e alguém já gravara, a canivete ou ponta de faca, letras enormes, enchendo um entrenó:\n\n“Teus olho tão singular  \nDessas trançinhas tão preta  \nQero morer eim teus braço  \nAi fermosa marieta.”\n\nE eu, que vinha vivendo o visto mas vivando estrelas, e tinha um lápis na algibeira, escrevi também, logo abaixo:\n\nSargon  \nAssarhaddon  \nAssurbanipal  \nTeglattphalasar, Salmanassar  \nNabonid, Nabopalassar, Nabucodonosor  \nBelsazar  \nSanekherib\n\nE era para mim um poema esse rol de reis leoninos, agora despojados da vontade sanhuda<sup>3</sup> e só representados na poesia. Não pelos cilindros de ouro e pedras, postos sobre as reais comas<sup>4</sup> riçadas<sup>5</sup>, nem pelas alargadas barbas, entremeadas de fios de ouro. Só, só por causa dos nomes.\n\nSim, que, à parte o sentido prisco<sup>6</sup>, valia o ileso gume do vocábulo pouco visto e menos ainda ouvido, raramente usado, melhor fora se jamais usado.\n\n(ROSA, João Guimarães. **Ficção completa**. Vol 1. Rio de Janeiro: Nova Fronteira, 2017, p. 223-224)\n\n***Vocabulário****:*  \n*<sup>1</sup> colmo: caule.* *<sup>2</sup> jalde: cor amarelo-ouro.* *<sup>3</sup> sanhuda: terrível.* *<sup>4</sup> comas: cabelos.* *<sup>5</sup> riçadas: crespas.* *<sup>6</sup> prisco: antigo.*\n\n**Dentre os aspectos que caracterizam a prosa de João Guimarães Rosa em** ***Sagarana*****, destaca-se, no fragmento em questão,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a concepção mística da realidade, ilustrada pela fórmula de encantamento (“Sargon... Sanekherib”) empregada pelo narrador para combater seu antagonista.",
+   "B": "a crítica às instituições sociais e políticas, evidenciada pela aversão da personagem aos “reis leoninos”, cujo poder ilusório sustenta-se “por causa dos nomes”.",
+   "C": "o emprego do discurso indireto livre, por meio do qual concede-se voz às personagens, como comprova o excerto “Só, só por causa dos nomes”.",
+   "D": "a poeticidade da linguagem, exemplificada pelas aliterações no trecho “E eu, que vinha vivendo o visto mas vivando estrelas”."
+  },
+  "apos_alternativas": ""
+ },
+ "P7009-Q068": {
+  "motivo": "Fragmento de 'Iracema' escrito no enunciado (página 25); texto de outra questão (Bosi/Machado) removido de depois das alternativas; 'comparacão' corrigido para 'comparação' conforme impresso.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, extraído do capítulo VII de *Iracema*, romance de José de Alencar, para responder às **questões 67 e 68.**\n\nA virgem estremeceu. O guerreiro cravou nela o olhar abrasado:\n\n- O coração aqui no peito de Irapuã ficou tigre. Pulou de raiva. Veio farejando a presa. O estrangeiro está no bosque, e Iracema o acompanhava. Quero beber-lhe o sangue todo: quando o sangue do guerreiro branco correr nas veias do chefe tabajara, talvez o ame a filha de Araquém.\n\nA pupila negra da virgem cintilou na treva, e de seu lábio borbulhou, como gota do leite cáustico da eufórbia<sup>1</sup>, um sorriso de desprezo:\n\n- Nunca Iracema daria seu seio, que o espírito de Tupã habita só, ao guerreiro mais vil dos guerreiros tabajaras! Torpe é o morcego porque foge da luz e bebe o sangue da vítima adormecida!\n\n- Filha de Araquém, não assanha o jaguar! O nome de Irapuã voa mais longe que o guaná<sup>2</sup> do lago, quando sente a chuva além das serras. Que o guerreiro branco venha e o seio de Iracema se abra para o vencedor.\n\n- O guerreiro branco é hóspede de Araquém. A paz o trouxe aos campos do Ipu, a paz o guarda. Quem ofender o estrangeiro, ofende o Pajé.\n\n(ALENCAR, José de. **Iracema**: lenda do Ceará. Cotia: Ateliê Editorial, 2006, p. 122)\n\n***Vocabulário****:*  \n*<sup>1</sup> eufórbia: planta venenosa.*  \n*<sup>2</sup> guaná: espécie de ave.*\n\n**Dentre os procedimentos formais adotados por José de Alencar para imprimir poeticidade à narrativa de** ***Iracema*****, destaca-se, no fragmento em questão, o emprego de figuras como:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a prosopopeia ou personificação, aparente em “A pupila negra da virgem cintilou na treva”.",
+   "B": "a metáfora, presente em “O coração aqui no peito de Irapuã ficou tigre”.",
+   "C": "a comparação, manifesta em “A paz o trouxe aos campos do Ipu, a paz o guarda”.",
+   "D": "a metonímia, evidente em “Torpe é o morcego porque foge da luz”."
+  },
+  "apos_alternativas": ""
+ },
+ "P7009-Q069": {
+  "motivo": "Textos I e II (Bosi e Machado) escritos no enunciado (página 25); alternativas B e D completadas; poema de outra questão removido de depois das alternativas; imagem antiga removida; marcador de fonte substituído pelos créditos impressos. O PDF imprime 'beneficio' sem acento na alternativa D (copiado como impresso).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A seguir, no **Texto I**, o crítico literário Alfredo Bosi associa a publicação, em 1881, de *Memórias póstumas de Brás Cubas* à inauguração de uma nova fase na carreira literária de seu autor, Machado de Assis. No **Texto II**, excerto do capítulo “O verdadeiro Cotrim”, do mesmo romance, Brás Cubas descreve o caráter de seu cunhado Cotrim, ex-traficante de escravos. **Leia os dois textos para responder às questões 69 e 70.**\n\n**Texto I**\n\nA revolução dessa obra, que parece cavar um fosso entre dois mundos, foi uma revolução ideológica e formal: aprofundando o desprezo às idealizações românticas e ferindo no cerne o mito do narrador onisciente, que tudo vê e tudo julga, deixou emergir a consciência nua do indivíduo, fraco e incoerente. O que restou foram as memórias de um homem igual a tantos outros, o cauto<sup>1</sup> e desfrutador Brás Cubas.\n\n(BOSI, Alfredo. **História concisa da literatura brasileira.** 40. ed. São Paulo: Cultrix, 2002, p.177)\n\n**Texto II**\n\nTalvez pareça excessivo o escrúpulo do Cotrim, a quem não souber que ele possuía um caráter ferozmente honrado. (...) Não era perfeito, decerto; tinha, por exemplo, o sestro<sup>2</sup> de mandar para os jornais a notícia de um ou outro benefício que praticava, — sestro repreensível ou não louvável, concordo; mas ele desculpava-se dizendo que as boas ações eram contagiosas, quando públicas; razão a que se não pode negar algum peso. Creio mesmo (e nisto faço o seu maior elogio) que ele não praticava, de quando em quando, esses benefícios senão com o fim de espertar a filantropia dos outros; e se tal era o intuito, força é confessar que a publicidade tornava-se uma condição *sine qua non*<sup>3</sup>. Em suma, poderia dever algumas atenções, mas não devia um real a ninguém.\n\n(ASSIS, Machado de. **Memórias póstumas de Brás Cubas.** São Paulo: Ateliê, 2001, p. 224-225)\n\n***Vocabulário****:*  \n*<sup>1</sup> cauto: cauteloso, prevenido.*  \n*<sup>2</sup> sestro: vício.*  \n*<sup>3</sup> condição sine qua non: condição sem a qual não é possível o que se pretende.*\n\n**No Texto I, Alfredo Bosi destaca a particularidade do foco narrativo criado por Machado de Assis em** ***Memórias póstumas de Brás Cubas*****. Dentre os traços característicos do narrador desse romance, a leitura do Texto II permite destacar a presença de:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "leitor incluso em “e nisto faço o seu maior elogio”.",
+   "B": "metalinguagem em “razão a que se não pode negar algum peso”.",
+   "C": "cinismo em “poderia dever algumas atenções, mas não devia um real a ninguém”.",
+   "D": "sarcasmo em “o sestro de mandar para os jornais a notícia de um ou outro beneficio que praticava”."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q072": {
+  "motivo": "Poema 'Ingaia Ciência' escrito no enunciado (página 26); alternativa D limpa e textos de Língua Portuguesa (outras questões) removidos de depois das alternativas; imagem antiga removida; marcador de fonte substituído pelo crédito impresso.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema a seguir, extraído de *Claro enigma*, de Carlos Drummond de Andrade, para responder às **questões 71 e 72.**\n\n**Ingaia Ciência**\n\nA madureza, essa terrível prenda  \nque alguém nos dá, raptando-nos, com ela,  \ntodo sabor gratuito de oferenda  \nsob a glacialidade de uma estela<sup>1</sup>,\n\na madureza vê, posto que a venda  \ninterrompa a surpresa da janela,  \no círculo vazio, onde se estenda,  \ne que o mundo converte numa cela.\n\nA madureza sabe o preço exato  \ndos amores, dos ócios, dos quebrantos,  \ne nada pode contra sua ciência\n\ne nem contra si mesma. O agudo olfato,  \no agudo olhar, a mão, livre de encantos,  \nse destroem no sonho da existência.\n\n(ANDRADE, Carlos Drummond de. **Claro enigma**. 4. ed. Rio de Janeiro: Record, 1991, p. 18)\n\n***Vocabulário****:*  \n*<sup>1</sup> estela: coluna de pedra onde os antigos faziam inscrições funerárias.*\n\n**A publicação de** ***Claro enigma*****, em 1951, marca uma série de mudanças em relação à lírica desenvolvida por Carlos Drummond de Andrade nas décadas de 1930 e 1940. Dentre essas mudanças, a análise do poema “Ingaia ciência” permite destacar:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a adoção de imagens poéticas herméticas e ilógicas, característica da vanguarda surrealista, como comprovam os excertos “sabor gratuito de oferenda” e “glacialidade de uma estela”.",
+   "B": "a fusão, no plano formal do discurso, entre as poéticas clássica e modernista, por meio do emprego de versos brancos, que conjugam regularidade métrica e ausência de rimas.",
+   "C": "a recuperação de procedimentos formais da tradição clássica da literatura em língua portuguesa, como o emprego do soneto em versos decassílabos.",
+   "D": "a valorização da estética barroca, evidenciada pela presença de pares antitéticos como “mundo” e “cela”."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q073": {
+  "motivo": "Textos I e II escritos no enunciado (páginas 27-28), com créditos impressos no lugar dos marcadores de fonte; alternativa D limpa (continha o texto II); imagem antiga removida. Espaços colados do texto extraído corrigidos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir servirão de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Texto I**\n\n**Amizades dilaceradas**\n\n“Em nosso tempo, aprendemos a submeter a amizade àquilo que chamamos de convicções. E até mesmo com o orgulho de uma retidão moral. É preciso realmente uma grande maturidade para compreender que a opinião que nós defendemos não passa de nossa hipótese preferida, necessariamente imperfeita, provavelmente transitória, que apenas os muito obtusos podem transformar numa certeza ou numa verdade. Ao contrário da fidelidade pueril a uma convicção, a fidelidade a um amigo é uma virtude, talvez a única, a última. Hoje, eu sei: na hora do balanço final, a ferida mais dolorosa é a das amizades feridas; e nada é mais tolo do que sacrificar uma amizade pela política.”\n\nO trecho acima é parte do ensaio “A Inimizade e a Amizade”, no qual o escritor Milan Kundera fala de relações fraturadas por divergências políticas. Foi escrito em 2009, mas nos ajuda a fazer uma reflexão necessária no momento atual. Vale mesmo se engalfinhar nas redes sociais com amigos, conhecidos, colegas de trabalho, por causa de política?\n\nNas eleições, em 2014, escrevi neste espaço pela primeira vez sobre o ringue de MMA no qual as redes sociais tinham se transformado. Só piorou. De lá pra cá as pessoas passaram a se sentir muito à vontade para escrever as maiores barbaridades sem se sentirem constrangidas porque encontraram eco em suas idiotices. Ficou claro que muitos de nossos amigos não primam pela inteligência, pela solidariedade, desprezam minorias, são coniventes com corrupção, compartilham *fake news* e se sentem muito espertos. Também caí na cilada de me achar muito mais sabida do que gente que pensa diferente. Fui mordida pela mosquinha da razão, perdi a paciência, fui arrogante e intransigente.\n\nTenho uma lista (não muito grande) de amizades desfeitas ou de relacionamentos estremecidos por causa de política. E, hoje, com o cenário ainda mais conturbado, lamento profundamente que as coisas tenham tomado esse caminho. Sinto saudade de alguns mais próximos e de conhecidos que eram para mim sempre uma alegria rever num *post* ou num boteco. Amizades nascem pela empatia, crescem com afinidades, ainda que não sejam determinadas apenas por isso, mas por muitos critérios subjetivos, se fortalecem com tempo, carinho e dedicação. Não deveriam terminar por divergências políticas, porque elas sempre existirão.\n\nMesmo com amigos muitos próximos, com parentes queridos, e até com meu marido, tenho grandes diferenças sobre muitas questões. Nada que agrida minhas crenças fundamentais, mas ainda assim temas que rendem conversas acaloradas, em que os ânimos se agitam, as vozes se alteram. Em português arcaico, a gente fica puto com a opinião do outro e dá uns gritos mesmo para se fazer ouvir, mas, no final, todo mundo se abraça e pede uma saideira, porque a gente gosta mais um do outro do que de político. Qualquer um. Mas não é todo mundo que pensa dessa maneira. Há quem idolatre candidatos com o mesmo fanatismo com o qual reverencia divindades. E pior do que a cegueira religiosa só mesmo a política.\n\nAo analisar as amizades desfeitas, percebi que a maioria delas aconteceu justamente com pessoas que resolveram brincar de cabos eleitorais. E com esses a conversa parece estar perdida. É avatar no perfil das redes sociais, treta em nome de candidato, ódio, ameaça de vingança.\n\nMinhas batalhas são sempre inglórias porque, em geral, estou na posição de criticar e não de canonizar, mas de que adianta se político virou, para muitos, herói ou santo? Acho difícil acreditar que em 2018, com toda a classe exposta com a bunda na janela, tenha gente que se preste ao papel de lambe-botas (com respeito ao leitor não escrevo o que gostaria) de candidato.\n\nE eu, apesar de ser boa pessoa, limpinha, não ter o nome no SPC, não parar em fila dupla, não usar carteirinha de estudante falsificada e ter sempre ficado ao lado dos meus amigos na alegria e na ressaca, fui trocada por alguns por promessas de campanha. Um diz que vai fazer o Brasil ser feliz de novo, outro assegura união para o Brasil mudar, tem aquele que fala que vai ter mais Brasil. A concorrência é grande.\n\nUma das poucas coisas que posso oferecer é minha mais singela fidelidade, virtude que Kundera enaltece. Também faço uma moqueca baiana de lamber os beiços. Duvido que algum desses candidatos seja páreo para isso. Por outro lado, está cheio de gente que foca no ódio ao coentro e que não liga muito para esse negócio de amizade.\n\n*Mariliz Pereira Jorge. Jornalista e roteirista de TV.*\n\n*Folha de S.Paulo, 18 set. 2018*\n\n{Adaptado}\n\nDisponível em: <https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2018/09/amizades-dilaceradas.shtml>. Acesso em: 23 set. 2018.\n\n**Texto II**\n\n**Fanatismo, fanatismos**\n\nFanático por caipirinha. Fanático por samba. Fanático por viagens. Há fanáticos para tudo. **Ou melhor**, há fanáticos e fanáticos. O problema é que, por ser empregada tão à vontade (aliás, como tantas outras), a palavra fanatismo banalizou-se, perdendo em força e conteúdo. **Entretanto**, parece óbvio que um “fanático por novela” é algo bem diferente (e bem menos perigoso) que um “nazista fanático”.\n\nFanático é um termo cunhado no século XVIII para denominar pessoas que seriam partidárias extremistas, exaltadas e acríticas de uma causa religiosa ou política. O grande perigo do fanático consiste exatamente na certeza absoluta e incontestável que ele tem a respeito de suas verdades. Detentor de uma verdade supostamente revelada especialmente para ele pelo seu deus, (**portanto** não uma verdade qualquer, mas A Verdade), o fanático não tem como aceitar discussões ou questionamentos racionais com relação àquilo que apresenta como sendo seu conhecimento: a origem divina de suas certezas não permite que argumentos apresentados por simples mortais se contraponham a elas: afinal, como colocar, lado a lado, dogmas divinos e argumentos humanos?\n\nPode-se argumentar que as palavras de Hitler ou as de Mao mobilizaram fanáticos tão convictos como os religiosos e não tinham origem divina. Ora, de certa forma, eles eram cultuados como deuses e suas palavras não podiam ser objeto de contestação, do mesmo modo que ocorre com qualquer conhecimento de origem dogmática. É condição do fanático a irracionalidade.\n\n[...]\n\nNum tempo de homens-bomba, atentados terroristas, manifestações racistas, ações extremistas, pensar o fanatismo é atual, relevante e urgente.\n\n[...]\n\nOs fanáticos, como nos explica o escritor Amós Oz, são “aqueles que acreditam que o fim, qualquer fim, justifica os meios”, que acham que a justiça – ou o que quer que queiram dizer com a palavra justiça –, seus valores, suas convicções e crenças são mais importantes do que a vida. São aqueles que, se julgam algo mau, consideram legítimo procurar eliminá-lo, junto com seus vizinhos.\\*\n\n[...]\n\nO assunto é preocupante. Qualquer pessoa de bom senso sabe que o fanatismo já provocou muito estrago. É mais que hora de ser identificado, compreendido e combatido. **Para tanto**, é preciso saber reconhecê-lo em suas diversas manifestações. Saber até onde foi para se ter uma ideia de até onde poderá ir, se não for detido. Ou ter o seu conceito definitivamente transformado, num mundo menos louco. Que tal fanático por livros? Ou fanático por chocolate? E, que Mozart nos perdoe, fanático por Beethoven?\n\n*Jaime Pinsky e Carla Bassanezi Pinsky*\n\nIn: PINSKY, J.; PINSKY, C.B. (Org.). Faces do fanatismo. São Paulo: Contexto, 2004, p. 10-13. [Adaptado]\n\n\\* Contra o fanatismo – Amós Oz (Rio de Janeiro, Ediouro, 2004).\n\n**No primeiro parágrafo do texto 1, o efeito de sentido instaurado pelo emprego dos advérbios “necessariamente” e “provavelmente”, assinala, na ordem em que são empregados,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a contingência de uma hipótese sempre ser imperfeita; a certeza de que essa hipótese não é transitória.",
+   "B": "o inconteste juízo de valor de uma hipótese não ser perfeita; a probabilidade da comprovação de tal hipótese ser passageira.",
+   "C": "a necessidade de ser comprovada uma hipótese como perfeita; a possibilidade de tal hipótese estar marcada pela transitoriedade.",
+   "D": "a ideia de imperfeição de toda hipótese; a certeza de que essa hipótese se constitua como inviável."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P7009-Q078": {
+  "motivo": "Textos I e II escritos no enunciado (páginas 27-28); alternativas A-D completadas (página 29); imagem antiga removida.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os textos a seguir servirão de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Texto I**\n\n**Amizades dilaceradas**\n\n“Em nosso tempo, aprendemos a submeter a amizade àquilo que chamamos de convicções. E até mesmo com o orgulho de uma retidão moral. É preciso realmente uma grande maturidade para compreender que a opinião que nós defendemos não passa de nossa hipótese preferida, necessariamente imperfeita, provavelmente transitória, que apenas os muito obtusos podem transformar numa certeza ou numa verdade. Ao contrário da fidelidade pueril a uma convicção, a fidelidade a um amigo é uma virtude, talvez a única, a última. Hoje, eu sei: na hora do balanço final, a ferida mais dolorosa é a das amizades feridas; e nada é mais tolo do que sacrificar uma amizade pela política.”\n\nO trecho acima é parte do ensaio “A Inimizade e a Amizade”, no qual o escritor Milan Kundera fala de relações fraturadas por divergências políticas. Foi escrito em 2009, mas nos ajuda a fazer uma reflexão necessária no momento atual. Vale mesmo se engalfinhar nas redes sociais com amigos, conhecidos, colegas de trabalho, por causa de política?\n\nNas eleições, em 2014, escrevi neste espaço pela primeira vez sobre o ringue de MMA no qual as redes sociais tinham se transformado. Só piorou. De lá pra cá as pessoas passaram a se sentir muito à vontade para escrever as maiores barbaridades sem se sentirem constrangidas porque encontraram eco em suas idiotices. Ficou claro que muitos de nossos amigos não primam pela inteligência, pela solidariedade, desprezam minorias, são coniventes com corrupção, compartilham *fake news* e se sentem muito espertos. Também caí na cilada de me achar muito mais sabida do que gente que pensa diferente. Fui mordida pela mosquinha da razão, perdi a paciência, fui arrogante e intransigente.\n\nTenho uma lista (não muito grande) de amizades desfeitas ou de relacionamentos estremecidos por causa de política. E, hoje, com o cenário ainda mais conturbado, lamento profundamente que as coisas tenham tomado esse caminho. Sinto saudade de alguns mais próximos e de conhecidos que eram para mim sempre uma alegria rever num *post* ou num boteco. Amizades nascem pela empatia, crescem com afinidades, ainda que não sejam determinadas apenas por isso, mas por muitos critérios subjetivos, se fortalecem com tempo, carinho e dedicação. Não deveriam terminar por divergências políticas, porque elas sempre existirão.\n\nMesmo com amigos muitos próximos, com parentes queridos, e até com meu marido, tenho grandes diferenças sobre muitas questões. Nada que agrida minhas crenças fundamentais, mas ainda assim temas que rendem conversas acaloradas, em que os ânimos se agitam, as vozes se alteram. Em português arcaico, a gente fica puto com a opinião do outro e dá uns gritos mesmo para se fazer ouvir, mas, no final, todo mundo se abraça e pede uma saideira, porque a gente gosta mais um do outro do que de político. Qualquer um. Mas não é todo mundo que pensa dessa maneira. Há quem idolatre candidatos com o mesmo fanatismo com o qual reverencia divindades. E pior do que a cegueira religiosa só mesmo a política.\n\nAo analisar as amizades desfeitas, percebi que a maioria delas aconteceu justamente com pessoas que resolveram brincar de cabos eleitorais. E com esses a conversa parece estar perdida. É avatar no perfil das redes sociais, treta em nome de candidato, ódio, ameaça de vingança.\n\nMinhas batalhas são sempre inglórias porque, em geral, estou na posição de criticar e não de canonizar, mas de que adianta se político virou, para muitos, herói ou santo? Acho difícil acreditar que em 2018, com toda a classe exposta com a bunda na janela, tenha gente que se preste ao papel de lambe-botas (com respeito ao leitor não escrevo o que gostaria) de candidato.\n\nE eu, apesar de ser boa pessoa, limpinha, não ter o nome no SPC, não parar em fila dupla, não usar carteirinha de estudante falsificada e ter sempre ficado ao lado dos meus amigos na alegria e na ressaca, fui trocada por alguns por promessas de campanha. Um diz que vai fazer o Brasil ser feliz de novo, outro assegura união para o Brasil mudar, tem aquele que fala que vai ter mais Brasil. A concorrência é grande.\n\nUma das poucas coisas que posso oferecer é minha mais singela fidelidade, virtude que Kundera enaltece. Também faço uma moqueca baiana de lamber os beiços. Duvido que algum desses candidatos seja páreo para isso. Por outro lado, está cheio de gente que foca no ódio ao coentro e que não liga muito para esse negócio de amizade.\n\n*Mariliz Pereira Jorge. Jornalista e roteirista de TV.*\n\n*Folha de S.Paulo, 18 set. 2018*\n\n{Adaptado}\n\nDisponível em: <https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2018/09/amizades-dilaceradas.shtml>. Acesso em: 23 set. 2018.\n\n**Texto II**\n\n**Fanatismo, fanatismos**\n\nFanático por caipirinha. Fanático por samba. Fanático por viagens. Há fanáticos para tudo. **Ou melhor**, há fanáticos e fanáticos. O problema é que, por ser empregada tão à vontade (aliás, como tantas outras), a palavra fanatismo banalizou-se, perdendo em força e conteúdo. **Entretanto**, parece óbvio que um “fanático por novela” é algo bem diferente (e bem menos perigoso) que um “nazista fanático”.\n\nFanático é um termo cunhado no século XVIII para denominar pessoas que seriam partidárias extremistas, exaltadas e acríticas de uma causa religiosa ou política. O grande perigo do fanático consiste exatamente na certeza absoluta e incontestável que ele tem a respeito de suas verdades. Detentor de uma verdade supostamente revelada especialmente para ele pelo seu deus, (**portanto** não uma verdade qualquer, mas A Verdade), o fanático não tem como aceitar discussões ou questionamentos racionais com relação àquilo que apresenta como sendo seu conhecimento: a origem divina de suas certezas não permite que argumentos apresentados por simples mortais se contraponham a elas: afinal, como colocar, lado a lado, dogmas divinos e argumentos humanos?\n\nPode-se argumentar que as palavras de Hitler ou as de Mao mobilizaram fanáticos tão convictos como os religiosos e não tinham origem divina. Ora, de certa forma, eles eram cultuados como deuses e suas palavras não podiam ser objeto de contestação, do mesmo modo que ocorre com qualquer conhecimento de origem dogmática. É condição do fanático a irracionalidade.\n\n[...]\n\nNum tempo de homens-bomba, atentados terroristas, manifestações racistas, ações extremistas, pensar o fanatismo é atual, relevante e urgente.\n\n[...]\n\nOs fanáticos, como nos explica o escritor Amós Oz, são “aqueles que acreditam que o fim, qualquer fim, justifica os meios”, que acham que a justiça – ou o que quer que queiram dizer com a palavra justiça –, seus valores, suas convicções e crenças são mais importantes do que a vida. São aqueles que, se julgam algo mau, consideram legítimo procurar eliminá-lo, junto com seus vizinhos.\\*\n\n[...]\n\nO assunto é preocupante. Qualquer pessoa de bom senso sabe que o fanatismo já provocou muito estrago. É mais que hora de ser identificado, compreendido e combatido. **Para tanto**, é preciso saber reconhecê-lo em suas diversas manifestações. Saber até onde foi para se ter uma ideia de até onde poderá ir, se não for detido. Ou ter o seu conceito definitivamente transformado, num mundo menos louco. Que tal fanático por livros? Ou fanático por chocolate? E, que Mozart nos perdoe, fanático por Beethoven?\n\n*Jaime Pinsky e Carla Bassanezi Pinsky*\n\nIn: PINSKY, J.; PINSKY, C.B. (Org.). Faces do fanatismo. São Paulo: Contexto, 2004, p. 10-13. [Adaptado]\n\n\\* Contra o fanatismo – Amós Oz (Rio de Janeiro, Ediouro, 2004).\n\n**No primeiro parágrafo do texto 2, está registrado que “há fanáticos e fanáticos”, de modo a manifestar duas vertentes:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "a dos que gostam exacerbadamente de algo; a dos que defendem acirradamente suas convicções ideológicas.",
+   "B": "a dos que são partidários dos prazeres sem compromisso; a dos que rechaçam quaisquer formas de deleite.",
+   "C": "a dos que são adeptos do que consideram como coisas prazerosas; a dos que negam os prazeres da vida cotidiana.",
+   "D": "a dos que apreciam algo com exagero; a dos que odeiam deliberadamente todos os desfrutes mundanos."
+  },
+  "remove_imagens": [
+   1
+  ]
+ }
+}
