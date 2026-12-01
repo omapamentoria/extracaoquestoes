@@ -2124,6 +2124,10 @@ if P.get("vestibular") == "UECE":       # 3 linguas em sequencia (espanhol, fran
     _cv0 = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
     _m0 = re.search(r"(?is)l[íi]ngua\s+estrangeira\s*\(\s*\d+\s*quest\S*\s*:\s*(\d+)\s*[-–]\s*(\d+)", _cv0)
     if _m0: faixa_idioma = (int(_m0.group(1)), int(_m0.group(2))); ordem_idioma[:] = ["espanhol", "francês", "inglês"]
+if P.get("vestibular") == "UFG":       # UFG 2026+: matutino com 3 linguas em sequencia (ingles, espanhol, frances), todas "Questoes de 01 a 06"
+    _cv0 = subprocess.run(["pdftotext", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    _m0 = re.search(r"(?i)OP[ÇC][ÃA]O\s+INGL[ÊE]S\s+Quest\S*\s+de\s+0?1\s+a\s+0?(\d+)", _cv0)
+    if _m0 and re.search(r"(?i)OP[ÇC][ÃA]O\s+FRANC[ÊE]S", _cv0): faixa_idioma = (1, int(_m0.group(1))); ordem_idioma[:] = ["inglês", "espanhol", "francês"]
 def idioma_de(n):
     if not (faixa_idioma and faixa_idioma[0] <= n <= faixa_idioma[1] and ordem_idioma): return None
     return ordem_idioma[min(passagem, len(ordem_idioma) - 1)]

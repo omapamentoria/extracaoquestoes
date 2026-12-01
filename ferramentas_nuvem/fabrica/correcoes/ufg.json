@@ -1,0 +1,338 @@
+{
+ "P8717-Q003-ING": {
+  "motivo": "palavra composta com hífen verdadeiro (ex.: cat-magnetism); texto conferido no recorte da página, sem quebra de linha no meio da palavra"
+ },
+ "P8717-Q004-ING": {
+  "motivo": "palavra composta com hífen verdadeiro (ex.: ex-namorado, Amor-próprio); texto conferido no recorte da página, sem quebra de linha no meio da palavra"
+ },
+ "P8717-Q023": {
+  "motivo": "palavra composta com hífen verdadeiro (ex.: descartá-lo); texto conferido no recorte da página, sem quebra de linha no meio da palavra"
+ },
+ "P8721-Q055": {
+  "motivo": "palavra composta com hífen verdadeiro (ex.: pré-menopausa); texto conferido no recorte da página, sem quebra de linha no meio da palavra"
+ },
+ "P8727-Q013": {
+  "motivo": "palavra composta com hífen verdadeiro (ex.: desequilibrou-o, esquecendo-se, tornando-se); texto conferido no recorte da página, sem quebra de linha no meio da palavra"
+ },
+ "P8728-Q083": {
+  "motivo": "palavra composta com hífen verdadeiro (ex.: pós-verdade, atribuindo-os); texto conferido no recorte da página, sem quebra de linha no meio da palavra"
+ },
+ "P8717-Q007": {
+  "motivo": "'Parece dizer' é verso do poema da outra coluna que vazou para a questão; saiu (recorte da p. 11)",
+  "statement_sub": [
+   [
+    "\\n\\nParece dizer",
+    ""
+   ]
+  ]
+ },
+ "P8717-Q024": {
+  "motivo": "'REDAÇÃO/Instruções' depois da alternativa E é a proposta de redação (fora do escopo); a figura da p. 18 é da redação; conferido no recorte",
+  "apos_alternativas": ""
+ },
+ "P8727-Q024": {
+  "motivo": "'REDAÇÃO/Instruções' depois da alternativa E é a proposta de redação (fora do escopo); a figura da p. 21 é da redação; conferido no recorte",
+  "apos_alternativas": ""
+ },
+ "P8728-Q048": {
+  "motivo": "'CIÊNCIAS DA NATUREZA...' depois da alternativa E é o título da seção seguinte; conferido no recorte",
+  "apos_alternativas": ""
+ },
+ "P8721-Q056": {
+  "motivo": "'DIA/NOITE' são rótulos dentro da figura (já na imagem); saiu do texto; conferido no recorte",
+  "statement_sub": [
+   [
+    "\\*\\*DIA\\*\\*  \\n\\*\\*NOITE\\*\\*\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P8721-Q060": {
+  "motivo": "alternativas C e E são idênticas ('amida, imina e álcool') também na prova impressa; cópia fiel, conferido no recorte"
+ },
+ "P8721-Q062": {
+  "motivo": "alternativas A e C são idênticas ('2, 16 e 9') também na prova impressa; cópia fiel, conferido no recorte"
+ },
+ "P8728-Q046": {
+  "motivo": "tabela conferida célula a célula no recorte (couché 480, metalizadas 17, total 497)"
+ },
+ "P8721-Q031": {
+  "motivo": "alternativas eram frações desenhadas; lidas no recorte da p. 4 (7/12, 3/7, 5/8, 2/3, 11/15); tabela conferida",
+  "alternativas": {
+   "A": "\\(\\frac{7}{12}\\)",
+   "B": "\\(\\frac{3}{7}\\)",
+   "C": "\\(\\frac{5}{8}\\)",
+   "D": "\\(\\frac{2}{3}\\)",
+   "E": "\\(\\frac{11}{15}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P8728-Q033": {
+  "motivo": "potências nas alternativas lidas no recorte (10^15, 10^9, 10^7); tabela conferida",
+  "alt_sub": {
+   "A": [
+    "1015",
+    "10<sup>15</sup>"
+   ],
+   "B": [
+    "109",
+    "10<sup>9</sup>"
+   ],
+   "C": [
+    "107",
+    "10<sup>7</sup>"
+   ]
+  }
+ },
+ "P8728-Q042": {
+  "motivo": "fórmula I(M)=D(M)/M² lida no recorte; tabela conferida",
+  "statement_sub": [
+   [
+    "Considere a função \\*I\\(M\\)\\* definida por: \\*I\\(M\\) =\\*\\n\\nEntre os\\n\\nminerais",
+    "Considere a função *I(M)* definida por: \\(I(M) = \\frac{D(M)}{M^2}\\). Entre os minerais"
+   ]
+  ]
+ },
+ "P8721-Q051": {
+  "motivo": "estrutura do polietileno (desenho) recortada da p. 10 e inserida como imagem",
+  "statement_sub": [
+   [
+    "H H\\n\\nC C\\n\\nH H\\n\\nn",
+    "{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/fabrica/ufg/img_mutirao/P8721-Q051.png"
+  ]
+ },
+ "P8721-Q026": {
+  "motivo": "ângulo ACB=60° e as raízes das alternativas lidos no recorte; imagem 2 era √2 solto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante a montagem da iluminação de um palco para um evento ao ar livre, foi necessário instalar uma haste vertical AB com um holofote em sua extremidade A. O comprimento dessa haste é de 15 m e, para melhor iluminação do ponto C no palco, a inclinação do holofote foi ajustada de modo que a medida do ângulo \\(A\\hat{C}B\\) seja de 60°, como apresentado na figura a seguir.\n\n{{img:1}}\n\nA distância, em metro, do ponto B ao ponto C é"
+   ]
+  ],
+  "alternativas": {
+   "C": "\\(5\\sqrt{2}\\).",
+   "D": "\\(5\\sqrt{3}\\).",
+   "E": "10."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8721-Q030": {
+  "motivo": "n_v, n_i e a expressão 4×((10^4−1)/9)×10^6+2×((10^4−1)/9)×10^2+25 lidos no recorte; imagens 1–4 eram fórmulas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para o controle do acesso ao sistema de pagamentos, uma agência desenvolveu um algoritmo que gera um número de verificação, \\(n_v\\), a partir da multiplicação do número de inscrição do usuário, \\(n_i\\), por ele mesmo. Um dos usuários, ao acessar esse sistema, notou que o seu \\(n_v\\) era igual a\n\n\\(4 \\times \\left(\\frac{10^4-1}{9}\\right) \\times 10^6 + 2 \\times \\left(\\frac{10^4-1}{9}\\right) \\times 10^2 + 25\\).\n\nO \\(n_i\\) desse usuário é"
+   ]
+  ],
+  "alternativas": {
+   "A": "66625."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P8721-Q036": {
+  "motivo": "a₁, a₂ e as alternativas (frações e quadrados) lidos no recorte; imagens 1–6 eram fórmulas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um agricultor deseja instalar dois pontos de irrigação, P<sub>1</sub> e P<sub>2</sub>, em uma horta plana. As alturas em relação ao solo desses pontos são \\(a_1\\) e \\(a_2\\), respectivamente. Considere que as áreas irrigadas por esses pontos são as bases dos cones circulares retos C<sub>1</sub>, C<sub>2</sub>, com vértices P<sub>1</sub> e P<sub>2</sub>, respectivamente, que não se intersectam. Nesses cones, as medidas dos ângulos entre cada eixo e a respectiva geratriz são iguais.\n\nA razão da área de cobertura de irrigação de P<sub>1</sub> pela área de cobertura de P<sub>2</sub>, em função de \\(a_1\\) e \\(a_2\\), é dada pela expressão"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left(\\frac{a_1}{a_2}\\right)^2\\)",
+   "B": "\\(\\frac{a_1}{a_2}\\)",
+   "C": "\\(\\frac{a_2}{a_1}\\)",
+   "D": "\\(\\left(\\frac{a_2}{a_1}\\right)^2\\)",
+   "E": "\\(\\frac{a_1^2}{a_2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P8721-Q039": {
+  "motivo": "frações das alternativas e a caixa 'Use π≈3' (imagem 1) lidas no recorte",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{2}{3}\\)",
+   "B": "\\(\\frac{4}{3}\\)",
+   "C": "\\(\\frac{8}{3}\\)",
+   "D": "3",
+   "E": "4"
+  },
+  "apos_alternativas": "Use: \\(\\pi \\approx 3\\)",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8721-Q053": {
+  "motivo": "fórmula da força de maré F=2GR·M_T·M/D³, símbolos e razões lidos no recorte; imagens 1–8 eram fórmulas/caixa; 'Dado' é a caixa ao lado das alternativas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Desde a Antiguidade, o fascinante fenômeno das marés foi objeto de observação e estudo. Só em 1726, no Livro III do Principia, Sir Isaac Newton conseguiu explicar as marés a partir da teoria da gravitação universal. É de conhecimento geral que a atração gravitacional da Lua é o principal fator que determina as marés. Por outro lado, muitos ignoram que a atração gravitacional do Sol também contribui para o fenômeno. Newton incluiu, pela primeira vez, as contribuições solares e introduziu o conceito de “força de maré”, \\(F\\), exercida por um corpo celeste de massa \\(M\\) sobre a Terra, conforme apresentado a seguir:\n\n\\(F = 2GR\\,\\frac{M_T M}{D^3},\\)\n\nsendo \\(M_T\\) a massa da Terra, \\(D\\) a distância entre a Terra e o corpo celeste, \\(G\\) a constante de gravitação universal e \\(R\\) o raio terrestre.\n\nA força de maré é uma consequência da força de gravitação universal e se deve ao fato de a Terra ser um corpo extenso e não puntiforme. Considerando: 1) \\(M_S\\) e \\(M_L\\) como as massas do Sol e da Lua, respectivamente; 2) \\(D_S\\) e \\(D_L\\) como as distâncias Terra-Sol e Terra-Lua, respectivamente; e 3) os valores aproximados \\(M_S/M_L = 3{,}2 \\times 10^7\\) e \\(D_S/D_L = 4{,}0 \\times 10^2\\), qual é o percentual da contribuição solar em relação à contribuição lunar nas marés, em termos da razão entre as respectivas forças de maré?"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,02%."
+  },
+  "apos_alternativas": "Dado: calor específico da água = 4,2 J/g∙°C",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P8728-Q028": {
+  "motivo": "função h(t)=10e^(−0,5t)|cos(2πt)|, frações e a caixa 'Use e^(−π)=0,04' (imagem 1) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bola de tênis de mesa é liberada a uma altura de 10 cm da mesa e, ao cair, toca a mesa e quica. A função que descreve a altura dessa bola, em centímetro, em relação à mesa, em cada instante \\(t\\), em segundo, é dada por \\(h(t) = 10e^{-0{,}5t}\\,|\\cos(2\\pi t)|\\). Deseja-se estimar o tempo \\(t_4\\) que a bola demora para tocar a mesa pela quarta vez, desde a liberação e a altura \\(h(2\\pi)\\). O tempo \\(t_4\\), em segundo, e a altura \\(h(2\\pi)\\), em centímetro, são, respectivamente:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{5}{4}\\) e 0,04.",
+   "B": "\\(\\frac{5}{4}\\) e 0,4.",
+   "C": "\\(\\frac{7}{4}\\) e 0,04.",
+   "D": "\\(\\frac{7}{4}\\) e 0,4.",
+   "E": "\\(\\frac{7}{4}\\) e 4."
+  },
+  "apos_alternativas": "Use \\(e^{-\\pi} = 0{,}04\\)",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8728-Q029": {
+  "motivo": "fórmula y(x), α e as alternativas (frações) lidos no recorte; gráfico mantido",
+  "statement_sub": [
+   [
+    "dada\\n\\npor \\*y\\(x\\) =\\* 4 \\+ \\\\\\(\\\\frac\\{3\\}\\{40\\.000\\}\\\\\\) \\(1 \\+ 𝛼\\) \\*x\\*, onde 𝛼 ∈ \\[0,1\\] e \\*x\\* é dado em\\n\\nkm\\.",
+    "dada por \\(y(x) = 4 + \\frac{3}{40.000}(1 + \\alpha)\\,x\\), onde \\(\\alpha \\in [0,1]\\) e \\(x\\) é dado em km."
+   ],
+   [
+    "x\\*<sub>m</sub>\\* a média",
+    "x<sub>m</sub> a média"
+   ],
+   [
+    "em x\\*<sub>m</sub>\\*\\?",
+    "em x<sub>m</sub>?"
+   ]
+  ],
+  "alternativas": {
+   "A": "0.",
+   "B": "\\(\\frac{2}{7}\\).",
+   "C": "\\(\\frac{1}{2}\\).",
+   "D": "\\(\\frac{5}{7}\\).",
+   "E": "1."
+  }
+ },
+ "P8728-Q032": {
+  "motivo": "fração 3/2 do raio e as alternativas (com fração) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um projeto prevê um reservatório de combustíveis em formato de cilindro circular reto, de comprimento 12 metros. O reservatório, estando com seu eixo na horizontal, será abastecido até o nível do combustível atingir \\(\\frac{3}{2}\\) do raio \\(r\\) de sua base. O volume de combustível, em metro cúbico, nesse reservatório, em termos de \\(r\\), será:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2r^2(4\\pi + 3\\sqrt{3})\\).",
+   "B": "\\(r^2(8\\pi + 3\\sqrt{3})\\).",
+   "C": "\\(r^2(4\\pi + 3\\sqrt{3})\\).",
+   "D": "\\(\\frac{r^2(8\\pi+3\\sqrt{3})}{12}\\).",
+   "E": "\\(\\frac{r^2(7\\pi+3\\sqrt{3})}{12}\\)."
+  }
+ },
+ "P8728-Q038": {
+  "motivo": "alternativa A (n²−n)/2 estava solta no fim do enunciado; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "\\n\\n\\(n2 - n\\)/2\\.\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "(n<sup>2</sup> - n)/2.",
+   "B": "n<sup>2</sup> - n.",
+   "C": "n + 1.",
+   "D": "n.",
+   "E": "-n/2."
+  }
+ },
+ "P8727-Q003-ING": {
+  "motivo": "as 5 fontes (uma de cada imagem-alternativa) vinham antes do enunciado; movidas para depois do enunciado, na ordem das alternativas A–E (texto conferido no recorte)",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d\\}\\}\\n\\n){5}(?P<x>)",
+    ""
+   ],
+   [
+    "o anúncio\\Z",
+    "o anúncio\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n{{fonte:3}}\n\n{{fonte:4}}\n\n{{fonte:5}}"
+   ]
+  ]
+ },
+ "_area": {
+  "P8721": [
+   [
+    25,
+    48,
+    "MATEMÁTICA E SUAS TECNOLOGIAS"
+   ],
+   [
+    49,
+    72,
+    "CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS"
+   ],
+   [
+    73,
+    96,
+    "CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS"
+   ]
+  ],
+  "P8728": [
+   [
+    25,
+    48,
+    "MATEMÁTICA E SUAS TECNOLOGIAS"
+   ],
+   [
+    49,
+    72,
+    "CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS"
+   ],
+   [
+    73,
+    96,
+    "CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS"
+   ]
+  ]
+ }
+}

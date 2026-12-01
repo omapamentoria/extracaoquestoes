@@ -114,3 +114,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UEL (PR #78):** 12 provas completas publicadas; fora: 2011, 2013, 2019, 2023-1, 2024, 2025 (detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md).
 
 - **UFRGS (PARCIAL):** faltam 2017–2020 e 2025 (gabarito oficial), 2007–2016 (escaneadas/OCR ruim, 2009 gabarito ilegível), dia 2 só em inglês. Detalhe em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+
+- **UFG (objetivas):** 2026 e 2027 (Tipo A) completas no PR #80 (parte 85, ids 1110000+), aguardando aprovação. Fora: francês, Tipo B 2026 (duplicado); ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+
