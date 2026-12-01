@@ -1533,5 +1533,42 @@
  "P9472-Q020-ING": {
   "apos_alternativas": "",
   "motivo": "título de área/página no fim da questão; removido"
+ },
+ "P9433-Q048-ESP": {
+  "motivo": "bloco de inglês (Q41–48) estava colado no fim da Q48 de espanhol; removido (refeito à parte); fontes/imagens que eram do inglês saíram daqui",
+  "apos_alternativas": "",
+  "fontes": [
+   "Disponível em: <https://lapublicidad.net/ >. Acesso em: 08 set. 2022."
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\{\\{fonte:2\\}\\}.*\\{\\{fonte:9\\}\\}",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*LÍNGUA ESTRANGEIRA.*\\Z",
+    ""
+   ]
+  }
+ },
+ "P9449-Q048-ESP": {
+  "motivo": "bloco de inglês (Q41–48) estava colado no fim da Q48 de espanhol; removido (refeito à parte); fontes/imagens que eram do inglês saíram daqui",
+  "apos_alternativas": "",
+  "fontes": [
+   "Disponível em: https://elpais.com/america/2023-12-22/. Acesso em: 27 Dez. 2023."
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\{\\{fonte:2\\}\\}.*\\{\\{fonte:9\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
  }
 }

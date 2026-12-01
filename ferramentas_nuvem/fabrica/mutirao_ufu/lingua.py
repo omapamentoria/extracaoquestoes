@@ -52,4 +52,10 @@ def _monta(buf):
     for p in ps:
         if re.match(r"^(Dispon[ií]vel|Available|Fonte)\b",p): fontes.append(p); out.append("{{fonte:%d}}"%len(fontes))
         else: out.append(p)
+    out=[_itens(x) for x in out]
     return {"enunciado":"\n\n".join(out),"alternativas":alts,"fontes":fontes}
+def _itens(p):
+    """lista de itens corrida num parágrafo (I. ... II. ... / 1. ... 2. ...) volta a ser um item por parágrafo"""
+    if re.match(r"^(I|1)\.\s",p) and re.search(r"\s(II|2)\.\s",p):
+        return re.sub(r"(?<=[.!?”\"…\)]) (?=(?:[IVX]{1,4}|\d{1,2})\.\s)","\n\n",p)
+    return p
