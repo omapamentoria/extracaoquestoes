@@ -21,6 +21,9 @@ fmt={f:(open(f).read().count("\n")<=1) for f in PARTES}     # True = compacto nu
 idx={q["id"]:(f,q) for f in PARTES for q in dados[f]}
 PROPRIO_DESDE=121560
 prox=max([max(idx)+1,int(os.environ.get("ID_BASE","0"))])
+if os.environ.get("ID_FAIXA"):   # faixa propria (ex.: 370000-389999): comeca em ID_BASE e pula os ids ja usados, sem ir para cima do maior id do banco
+    prox=int(os.environ["ID_BASE"])
+    while prox in idx: prox+=1
 VAZIO={"passos_raciocinio":[],"analise_correta_titulo":"","analise_correta_texto":"","analise_incorretas_intro":"","analise_incorretas":[],
        "quadro_resumo":[],"leve_para_prova":"","flashcards":[]}
 def area_cod(t):
