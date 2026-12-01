@@ -16,3 +16,4 @@
 - 01/12 08h UTC: UEL #78 conferido (12 provas, 700 q; parcial: 2011, 2013, 2019, 2023-1, 2024, 2025 fora). Pedi à sessão unificar 2026 em uma prova só com idioma; merge depois do ajuste.
 - 01/12 08h05 UTC: UEL #78 mergeada PARCIAL (11 provas, 645 q + 147 soltas; fora: 2011, 2013, 2019, 2023-1, 2024, 2025). 2026 unificada com idioma.
 - 01/12 08h10 UTC: UFRGS #79 mergeada (2022–2023, 4 provas, 270 q). #77 (2024 + 2014): pedi à sessão reformatar 2014 (nomes por disciplina fora do padrão) ou tirá-lo; merge depois. Pergunta ao Matheus (pendências): gabaritos oficiais UFRGS 2017–2020 e 2025.
+- 01/12 08h15 UTC: UFRGS #77 mergeada (2024 dias 1 e 2, 135 q; 2014 fora por cadernos deduzidos). UFRGS total no banco: 6 provas (2022, 2023, 2024).
