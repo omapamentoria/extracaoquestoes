@@ -89,3 +89,7 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 ## UNIFIMES Medicina (fábrica v2, parte 64, ids 690000–690519)
 - 13 provas objetivas (Prova II; Mineiros e Trindade, 2024–2027), 520/520 publicadas, 13 completas (`UNIFIMES 2025 2º semestre Trindade - dia 1`), gabarito = oficial (Versão 1), 0 anuladas, 0 gabaritos corrigidos. PR #66 no Banco (sem merge).
 - Sem pendências. Fora de propósito: Prova I (discursiva), redação e critérios; duplicatas (versão 4 de 2024.1 Mineiros; cópias de 2025.1 Trindade). Ferramentas: `ferramentas_nuvem/fabrica/mutirao_unifimes/` (01_textos_base.py antes do `roda_lote.py --lote unifimes`, sem `--reextrai`; correções em `correcoes/unifimes*.json/.txt`; ajuste de catálogo `_banco/catalogo_drive2/2064_unifimes_ajustes.json`; depois aplicar `unifimes_classif.txt` com `grava_classif.py`, porque o roda_lote só classifica questão sem classificação).
+## FAMINAS (fábrica v2, parte 67)
+- **Feito:** FAMINAS 2018 e 2019 (Medicina, tipo 01 branca): 110 questões (ids 750000–750109), PR no Banco (sem merge). Gabarito = tabela preliminar do Drive (definitivo após recursos não conferido). Sem comentários (lote do Gemini).
+- **Fora:** FAMINAS 2017 (sem gabarito oficial) e a redação de 2017. Ver `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
+

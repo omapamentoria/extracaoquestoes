@@ -484,6 +484,8 @@ e consolida o HANDOFF. Catálogo do Drive novo por ano em `_banco/catalogo_drive
   pequena). PR #33 (campos `prova_completa*` em 365 questões antigas das 6 provas que ficaram inteiras): **espera o
   Matheus**. 0 gabaritos corrigidos. Para novos lotes, o `roda_lote.py` precisa de `opencv-python-headless` e `scikit-learn`.
 
+**Lote (fábrica v2, 01/12/2026), FAMINAS Medicina — PR no Banco (sem merge):** só 2 provas resolvíveis (2018 e 2019, tipo 01 branca; 2017 sem gabarito oficial fica fora), 110 questões (50 + 5 do outro idioma por prova), ids 750000+, parte 67, 2/2 completas (`FAMINAS 2018 regular - dia 1`, `FAMINAS 2019 regular - dia 1`). Ferramentas em `ferramentas_nuvem/fabrica/mutirao_faminas/` (`01_prepara.py` transcreve espanhol e a Q9 de 2019 que o extrator não achou; `02_correcoes.py` refaz `correcoes/faminas.json`; depois `roda_lote.py --lote faminas`; `checagem_final.py`). `gab_faminas.py` lê o gabarito por tipo (duas leituras). **Lições:** (1) o gabarito traz 4 tipos (01 branca, 02 verde, 03 amarela, 04 azul) e a língua estrangeira 16–20 vale para inglês e espanhol; (2) o extrator não acha a prova de espanhol e perde o texto-base que fica depois da alternativa D (às vezes colado nela); (3) a Prova Discursiva vem colada na Q50 (com as figuras): tirar; (4) o vizinho errou ~50% na classificação (57 de 110 trocadas à mão em `correcoes/faminas_classif.txt`).
+
 **Pendências desta frente:**
 - As questões novas estão sem comentário ("Comentário em produção"): falta o lote do Gemini.
 - A plataforma ainda não usa os campos `prova_completa*`: falta o prompt do Lovable para "fazer a prova inteira".
