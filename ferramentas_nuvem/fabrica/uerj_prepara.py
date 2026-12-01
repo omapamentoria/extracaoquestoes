@@ -22,7 +22,7 @@ for pid in sys.argv[1:]:
             L=ORDEM[i]; x["idioma"]=L; x["id"]=f"{pid}-Q{x['numero']:03d}-{SUF[L]}"
     for x in qs:
         o=gu.get((x["numero"],x.get("idioma")))
-        if o is not None and (x.get("idioma") or pid in TODAS):   # TODAS: a extração leu o gabarito errado (P8599: o Drive só tinha o do 1º exame)
+        if o is not None and (x.get("idioma") or pid in TODAS or (x.get("gabarito") is None and not x.get("anulada"))):   # TODAS: a extração leu o gabarito errado (P8599: o Drive só tinha o do 1º exame)
             x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada"); x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
         if x.get("idioma")=="francês": fora[x["id"]]="francês não é aceito no banco (decisão do Matheus): fica fora"
     json.dump(qs,open(f,"w"),ensure_ascii=False,indent=1)
