@@ -50,9 +50,18 @@ def run(pid):
                  imagens=[dict(i,pagina=i.get("pagina"),bbox=i.get("bbox")) for i in t.get("imagens",[])],gabarito=None if o in (None,"anulada") else o,anulada=(o=="anulada"),alertas=["ajuste à mão: "+t.get("nota","transcrita lendo a imagem da página")],
                  status_revisao="transcrita à mão",recortes=[])
         if "paginas" in t: q["paginas"]=t["paginas"]
+        if t.get("sem_tb"): q["texto_base_id"]=None; q["textos_base_ids"]=[]   # copiada de um modelo que tinha texto-base; esta questao nao tem
         qs=[x for x in qs if not (x["numero"]==num and x.get("idioma")==idi)]+[q]; n+=1
     # "_tb": {"ESP1": {"texto": "...", "imagens": [], "questoes": ["1-ESP","2-ESP"]}}: texto-base compartilhado (id <PID>-T<chave>), ligado as questoes injetadas (so UFMS ate agora)
     TB=J.get("_tb") or {}
+    for k,nums in (J.get("_liga_tb") or {}).items():   # texto-base que o extrator ja criou, mas nao ligou a todas as questoes: {"T6": [11]} (questoes sem idioma)
+        tid=f"{pid}-{k}"
+        for x in qs:
+            if x["numero"] in nums and not x.get("idioma") and tid not in (x.get("textos_base_ids") or []):
+                x["textos_base_ids"]=(x.get("textos_base_ids") or [])+[tid]; x["texto_base_id"]=x["textos_base_ids"][0]
+    if J.get("_tb_remove"):   # texto-base lixo do extrator (ex.: instrucoes da prova): "_tb_remove": ["T2","T3"]
+        tp2=pasta+"/textos_base.json"
+        if os.path.exists(tp2): json.dump([y for y in json.load(open(tp2)) if y["id"] not in [f"{pid}-{k}" for k in J["_tb_remove"]]],open(tp2,"w"),ensure_ascii=False,indent=1)
     if TB:
         tp2=pasta+"/textos_base.json"; tbs=json.load(open(tp2)) if os.path.exists(tp2) else []
         for k,v in TB.items():
