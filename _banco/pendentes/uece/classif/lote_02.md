@@ -1,4 +1,4 @@
-# Conferência da classificação — UECE, lote 02 (45 questões)
+# Conferência da classificação — UECE, lote 02 (50 questões)
 Para CADA questão: leia o fim do enunciado e as alternativas e decida o subassunto certo da TAXONOMIA (no fim deste arquivo). O vizinho mais parecido erra
 cerca de 1 em cada 3: não confie na sugestão. Escolha o código mais específico que descreve o que a questão realmente cobra (conteúdo exigido, não o tema do
 texto-base); para as de língua estrangeira (inglês/espanhol/francês) e Português, use o subassunto da habilidade pedida (interpretação, gramática, vocabulário...).
@@ -6,584 +6,811 @@ Grave `_banco/pendentes/uece/classif/resp_02.txt` com UMA linha por questão: `o
 Só use códigos que existem na taxonomia. Resposta final: só o número de linhas gravadas e quantas trocou em relação à sugestão.
 
 ---
-P8083-Q046 | sugestão: A001-05
-Em um sistema coerente de unidades em que as unidades fundamentais são representadas por L (comprimento), M (massa) e T (tempo), a unidade de trabalho é representada por W. Ao considerar um segundo sistema de unidades coerente no qual as novas unidades fundamentais correspondem a 2L, 3M e 2T do sistema anterior, a nova unidade de trabalho é dada por W’. Sendo assim, a razão W’/W é
-A) 3. | B) 12. | C) 2. | D) 10.
+P8058-Q057 | sugestão: A043-01
+Em relação aos artrópodes, é correto afirmar que
+
+apresentam
+A) patas desarticuladas e endoesqueleto segmentado. | B) patas articuladas e exoesqueleto segmentado. | C) apêndices articulados e endoesqueleto segmentado. | D) apêndices desarticulados e exoesqueleto não segmentado.
 
 ---
-P8083-Q047 | sugestão: A001-01
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
-
-[figura]
-
-Considerando um elemento A, com massas 24, 25 e 26 e  
-abundâncias relativas de 79%, 10% e 11%, respectivamente, avalie as seguintes afirmações:
-
-I. O elemento possui três isótopos.  
-II. A massa atômica média aproximada desse elemento é 26.  
-III. Esse elemento possui um isótopo de massa 25 com  
-abundância de 11%.  
-IV. Esse elemento é o magnésio.  
-É correto o que se afirma somente em
-A) I e II. | B) III e IV. | C) I e IV. | D) II e III.
+P8058-Q058 | sugestão: A045-09
+Sobre os métodos contraceptivos, marque a alternativa  
+correta.
+A) O dispositivo intrauterino (DIU), a pílula do dia seguinte e a tabelinha atuam como inibidores da nidação. | B) Camisinha e coito interrompido são reversíveis, pois surtem efeito somente quando estão em uso. | C) A pílula anticoncepcional é um método hormonal irreversível, pois evita a fecundação de forma definitiva, e não somente  | D) Os métodos químicos denominados espermicidas são irreversíveis e eliminam os espermatozoides e os óvulos de forma defini
 
 ---
-P8083-Q048 | sugestão: A012-03
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
+P8058-Q059 | sugestão: A043-02
+va V ou F, conforme seja verdadeiro ou falso o que se afirma nos itens abaixo.  
+( ) Os roedores têm dentes incisivos de crescimento  
+contínuo, a exemplo de ratos, camundongos, capivara e  
+cutia.  
+( ) Os quirópteros são voadores, possuem os membros  
+anteriores transformados em asas membranosas, como o morcego.  
+( ) Os cetáceos são aquáticos, os membros anteriores são
 
-[figura]
+transformados em nadadeiras, e os posteriores são  
+ausentes, a exemplo da baleia, do golfinho e do boto.
 
-Em processos industriais, a velocidade com que os metais  
-reagem com ácidos influencia diretamente a eficiência de  
-tratamentos químicos, como limpeza e remoção de impurezas.  
-Para estudar esse fenômeno, pesquisadores analisaram a  
-reatividade do zinco quando colocado em contato com uma  
-solução de ácido nítrico de mesma concentração em diferentes  
-ensaios. Em todos os testes, a quantidade de zinco e a  
-concentração do ácido foram mantidas constantes. A única variável foi a forma física do metal. Considerando os princípios da cinética  
-química, é correto afirmar que o zinco reagirá com maior rapidez  
-em
-A) lã metálica. | B) pó fino. | C) barra maciça. | D) chapa fina.
+( ) Os sirênios, como o peixe-boi, são aquáticos, têm os  
+membros posteriores transformados em nadadeiras, os
 
----
-P8083-Q049 | sugestão: A002-03
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
-
-[figura]
-
-Existem compostos químicos que são muito importantes para a saúde do ser humano, com destaque para os carboidratos,  
-lipídios e ácidos nucléicos. Com relação a essas classes de  
-compostos, é correto afirmar que
-A) carboidratos são glicídios, ou açúcares, formados fundamentalmente por átomos de carbono, hidrogênio e nitrogênio. | B) lipídios são moléculas formadas a partir da associação entre ácidos graxos e álcool, tais como óleos e gorduras, contend | C) ácidos nucléicos são macromoléculas que formam dois importantes componentes: DNA, ácido desoxirribonucleico, e HDL, lipo | D) sacarose é um tipo de lipídio que se encontra em abundância na cana-de-açúcar e na beterraba, contendo em sua estrutura 
-
----
-P8083-Q050 | sugestão: A012-01
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
-
-[figura]
-
-Um químico realiza a reação de termita, onde o óxido de ferro (Fe₂O₃) reage com alumínio (Al) para produzir ferro metálico (Fe) e óxido de alumínio (Al₂O₃): Fe<sub>2</sub>O<sub>3</sub> + Al → Fe + Al<sub>2</sub>O<sub>3</sub>.
-
-Para o experimento, ele utiliza 320 g de Fe₂O₃ com 70% de pureza. Após a reação, obtém 65 g de ferro metálico.
-
-Com base nesses dados, a massa teórica de ferro que poderia ser obtida considerando apenas o Fe₂O₃ puro e o rendimento percentual da reação, em valores aproximados, são respectivamente
-A) 78,4g de Fe e 82,9%. | B) 16,8g de Fe e 25,9%. | C) 33,6g de Fe e 51,7%. | D) 156,8g de Fe e 41,5%.
-
----
-P8083-Q051 | sugestão: A012-03
-ntos com base em suas propriedades químicas e físicas. Considerando a tabela periódica, avalie as seguintes afirmações:
-
-I. O que existe no planeta Terra é constituído pelos elementos químicos, classificados e organizados na tabela periódica. Atualmente são 118 elementos químicos, distribuídos em 18 períodos e 7 grupos ou famílias.
-
-II. A classificação dos elementos da tabela periódica é baseada em várias propriedades, que incluem: número atômico, configuração eletrônica, propriedades químicas e propriedades físicas.
-
-III. A tabela periódica é considerada uma das mais importantes conquistas da ciência, não apenas da química, mas também da medicina e da biologia.
-
-É correto o que se afirma em
-A) I e II apenas. | B) I e III apenas. | C) II e III apenas. | D) I, II e III.
-
----
-P8083-Q052 | sugestão: A002-01
-ureza e a estrutura dos átomos. Considerando a teoria atômica, numere os parênteses abaixo de acordo com a seguinte indicação:
-
-1. estrutura atômica;  
-2. núcleo atômico;  
-3. eletrosfera;  
-4. modelo atômico.
-
-( ) Representação simplificada de teorias científicas que descrevem a estrutura interna e o comportamento dos átomos.
-
-( ) Onde se encontram os elétrons, de carga negativa e
-
-com massa muito menor do que a dos prótons e
-
-nêutrons.
-
-( ) Forma-se pelas regiões da composição do átomo, que é composto por um núcleo, positivo, envolto por uma região de carga negativa.
-
-( ) Onde se encontram os prótons, de carga positiva, e os nêutrons, sem carga.
-
-A sequência correta, de cima para baixo, é:
-A) 1, 2, 3, 4. | B) 3, 4, 2, 1. | C) 4, 3, 1, 2. | D) 4, 2, 3, 1.
-
----
-P8083-Q053 | sugestão: A010-03
- está no leite e o ácido cítrico em algumas frutas, tais como laranja, tangerina e abacaxi. Entre as aplicações das bases no cotidiano, tem-se o amoníaco, em produtos de limpeza, e o leite de magnésia usado como antiácido. Atente para o que se afirma a  
-seguir sobre ácidos e bases, e assinale com **V** o que for verdadeiro  
-e com **F** o que for falso.  
-( ) Os compostos ácidos podem ser chamados de alcalinos.  
-( ) Uma das características dos ácidos é formar o gás
-
-hidrogênio quando reagem com metais, como
-
-magnésio e zinco.  
-( ) No tratamento da azia, é comum ingerir-se um  
-antiácido para neutralizar o HCl (ácido clorídrico) que a  
-provoca.  
-A sequência correta, de cima para baixo, é
-A) V, V, F. | B) F, V, V. | C) V, F, V. | D) F, F, F.
-
----
-P8083-Q054 | sugestão: A002-01
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
-
-[figura]
-
-Pesquisadores de um instituto químico precisam preparar  
-uma solução diluída de ácido sulfúrico para uma análise de reação lenta. Eles têm 0,4 L de uma solução concentrada de 8 mol/L e  
-querem reduzir a concentração para 2 mol/L. Sendo assim, o  
-volume de água que deve ser adicionado é
-A) 1,2 L. | B) 0,6 L. | C) 0,8 L. | D) 1,6 L.
-
----
-P8083-Q055 | sugestão: A005-02
- de fazer  
-cópias idênticas de indivíduos multicelulares a partir de  
-uma única célula, o que altera a variabilidade genética  
-da população.  
-( ) A fragmentação é um tipo de reprodução assexuada
-
-em que o corpo do animal se divide em partes e cada  
-parte se regenera em novo indivíduo, como nas
-
-estrelas-do-mar.  
-( ) A reprodução sexuada envolve a formação de gametas  
-e a fecundação, o que garante a variabilidade genética
-
-em função dos fenótipos diferentes da geração
-
-parental.  
-( ) Na partenogênese ocorre o desenvolvimento de um  
-gameta feminino sem a necessidade de fecundação por
-
-um gameta masculino, resultando em novo ser.
+anteriores são ausentes, e a nadadeira é caudal.
 
 Está correta, de cima para baixo, a seguinte sequência:
-A) V, V, F, F. | B) V, F, V, F. | C) F, V, F, V. | D) F, F, V, V.
+A) V, V, V, F. | B) V, F, V, V. | C) F, V, F, F. | D) F, F, F, V.
 
 ---
-P8083-Q056 | sugestão: A012-01
-Julho Roxo é a campanha de conscientização sobre o câncer de bexiga. A Sociedade Brasileira de Urologia (SBU) aproveita a data para alertar sobre a importância da detecção precoce deste tipo de tumor, quando as chances de cura são maiores.
-
-Fonte: Agência Brasil (2024) - Câncer de bexiga ultrapassa 19 mil mortes.
-
-Sobre a anatomia e fisiopatologia do sistema excretor, é correto afirmar que
-A) os rins, além de serem responsáveis pela filtração do sangue e pela formação da urina, têm papel importante na regulação | B) o sistema renina-angiotensina-aldosterona (SRAA) desempenha um papel fundamental no controle da pressão arterial. A reni | C) a uretra, um tubo membranoso que apresenta diferenças anatômicas entre homens e mulheres, é responsável por transportar  | D) a bexiga, com capacidade de armazenar em média um litro de urina, está conectada ao sistema nervoso por meio de reflexos
-
----
-P8083-Q057 | sugestão: A008-03
-Em um avanço histórico na pesquisa médica, o Brasil produziu uma vacina inovadora contra a Covid-19, que utiliza tecnologia de RNA mensageiro (RNAm) desenvolvida pela Fundação Oswaldo Cruz. A tecnologia de RNAm é vista como uma revolução na medicina, pois além de ter se mostrado eficaz no combate à Covid-19, apresenta-se como tecnologia potencialmente mais segura, rápida e eficaz para o desenvolvimento de novas vacinas e tratamentos.
-
-Fonte: Agência BNDES de Notícias. **Brasil desenvolve vacina contra Covid-**
-
-**19 com tecnologia de RNA mensageiro**. (2023). No que diz respeito às vacinas de RNA mensageiro, assinale a afirmação verdadeira.
-A) As vacinas de RNA mensageiro são menos eficientes em indivíduos imunocomprometidos, pois seu mecanismo de ação depende d | B) O RNA mensageiro das vacinas é convertido em DNA dentro das células, o que permite que o material genético do vírus se i | C) O uso de RNA mensageiro na formulação das vacinas contra a Covid-19 permite uma adaptação rápida à mutação do vírus, uma | D) As vacinas de RNA mensageiro requerem temperaturas extremamente baixas para garantir sua estabilidade, mas, uma vez apli
+P8058-Q060 | sugestão: A045-04
+Em relação ao sistema excretor humano, escreva V ou F  
+conforme seja verdadeiro ou falso o que se afirma nos itens abaixo. ( ) Os néfrons são estruturas presentes nos rins em grande  
+quantidade.  
+( ) A uretra faz a comunicação dos rins com a bexiga.  
+( ) Ureia, ácido úrico e amônia são substâncias encontradas  
+na urina.  
+( ) A bexiga é um órgão muscular com capacidade elástica  
+que armazena a urina.  
+Está correta, de cima para baixo, a seguinte sequência:
+A) V, V, V, F. | B) V, F, V, V. | C) F, V, F, F. | D) F, F, F, V.
 
 ---
-P8083-Q058 | sugestão: A012-03
-Um experimento realizado pela Universidade Federal do Pará “mostrou que as mudanças climáticas e a poluição por microplásticos podem afetar diretamente os processos de decomposição nos igarapés amazônicos, com possíveis consequências para a biodiversidade, o ciclo do carbono e a qualidade da água”.
-
-https://ufpa.br/pesquisa-aponta-os-riscos-das-mudancas-climaticas-e-da-poluicao-por-microplasticos-para-a-saude-dos-igarapes-da-amazonia/.
-
-Em relação ao excerto e aos conceitos biológicos relacionados, é  
-correto afirmar que
-A) as mudanças climáticas alteram fatores ambientais como temperatura e regime de chuvas, que influenciam diretamente os pr | B) o microplástico é considerado poluidor porque, sendo um composto inorgânico, não há espécie que o decomponha, e por acum | C) as mudanças climáticas aceleram o ciclo do carbono nos igarapés amazônicos ao aumentar a fixação de carbono pelas planta | D) as mudanças climáticas e a poluição por microplásticos aumentam a disponibilidade de nutrientes essenciais para os organ
+P8058-Q061 | sugestão: A047-03
+Em relação ao ciclo do nitrogênio, é correto afirmar que
+A) a nitrificação é o processo que transforma a ureia em amônia. | B) a fixação ocorre quando a amônia é transformada em ureia. | C) as bactérias fixadoras transformam o nitrogênio atmosférico em amônia e nitrato. | D) a amonificação ocorre quando a amônia é degradada em nitrato.
 
 ---
-P8083-Q059 | sugestão: A012-03
-Com base nas propriedades bioquímicas da água, é correto  
-afirmar que essa substância orgânica essencial para os organismos vivos
-A) é um solvente apolar, o que facilita a dissolução de lipídios e outras moléculas apolares nas células. | B) tem alta capacidade térmica, o que é importante para manter a estabilidade térmica desses organismos. | C) não participa diretamente de reações bioquímicas, sendo apenas um meio de transporte para os reagentes. | D) atua como uma molécula de baixa reatividade, por isso não é utilizada em reações de hidrólise ou síntese nos seres vivos
+P8058-Q062 | sugestão: A041-03
+Considerando doenças e seus sintomas, numere os
+
+parênteses de acordo com a seguinte indicação.
+
+1. Cólera
+
+2. Sífilis
+
+3. Hanseníase
+
+4. Tuberculose
+
+( ) Infecção sexualmente transmissível causada por  
+Treponema pallidum.
+
+( ) Causa diarreia aguda, vômito e pode provocar câimbra e  
+olhos turvos.
+
+( ) Transmitida pela inalação de gotículas contendo o bacilo  
+de Koch.
+
+( ) Afeta pele e nervos periféricos e é causada por  
+Mycobacterium leprae.
+
+A sequência correta, de cima para baixo, é
+A) 2, 3, 1, 4 | B) 1, 2, 3, 4 | C) 3, 4, 1, 2 | D) 2, 1, 4, 3
 
 ---
-P8083-Q060 | sugestão: A012-03
-Analise as seguintes proposições sobre conceitos genéticos:
+P8058-Q064 | sugestão: A085-01
+volvem buscando as figurinhas mais difíceis e focando em completar o álbum. Esses  
+álbuns existem desde a primeira Copa do Mundo, em 1930,  
+disputada no Uruguai. Porém, o futebol feminino só foi  
+contemplado com seus álbuns nas últimas três Copas do Mundo –  
+2011, 2015 e 2019. A venda dos álbuns e das figurinhas de Copas  
+do Mundo de mulheres, quando comparados aos álbuns da  
+modalidade masculina, não chegam nem perto do sucesso de  
+vendas e, muitas vezes, beira o prejuízo para as editoras. Tal  
+comparação reflete como o futebol feminino – e o esporte  
+feminino em geral – é visto e considerado pela imprensa, pelo  
+público e pelos patrocinadores. Referente ao exposto, entende-se que
+A) o resultado reflete a cultura e os hábitos do brasileiro, que já é acostumado a consumir produtos do futebol masculino,  | B) apesar de a mídia dedicar mais tempo e importância para o futebol feminino em relação ao masculino, com diversos program | C) mesmo com os investimentos da Confederação Brasileira de Futebol (CBF) para o crescimento da modalidade feminina, com o  | D) tal situação se compreende apenas pelo gosto do público, pois não há reflexos no Brasil de ausência de equidade entre os
 
-I. Fenótipo é a manifestação observável das características  
-de um organismo, que resultam da interação entre seus  
-genes e o ambiente.  
-II. O genótipo é a constituição genética de um organismo, o  
-conjunto de todos os seus genes.  
-III. Os genes alelos são pares de genes que ocupam o mesmo  
-lócus em cromossomos homólogos e determinam  
-variantes para um mesmo caráter.  
+---
+P8058-Q065 | sugestão: A113-01
+o almoço em uma lanchonete, do tipo fast food. Lancha salgadinhos e frituras, sempre acompanhado de refrigerante. Após chegar em casa, no final do expediente, sobe para seu apartamento, de elevador, toma um banho, janta sempre uma massa e vai assistir televisão na cama até dormir. O nível de atividade física de uma pessoa é um método numérico de expressar um gasto de energia diária. Isso quer dizer que esse nível é um número atribuído ao que é feito em um dia. A quantidade de esforço físico em um dia determina quantas calorias devem ser consumidas no mesmo período para manter a atividade e perder ou ganhar peso, se desejar. Observando o retrato da rotina semanal de João, pode-se concluir que
+A) seu nível de atividade física é baixo; ele consome mais calorias do que gasta e pode, em um futuro próximo, ser acometid | B) seu nível de atividade física é alto; ele consome menos calorias do que gasta e pode, em um futuro próximo, ser acometid | C) seu nível de atividade física é insuficiente; ele consome menos calorias do que gasta e pode, em um futuro próximo, ser  | D) seu nível de atividade física é além do normal; ele consome mais calorias do que gasta e pode, em um futuro próximo, não
+
+---
+P8058-Q066 | sugestão: A085-01
+ria algo perigoso, do ponto de vista fisiológico. Se transformadas em humanas, as bonecas teriam índices de massa corporal aproximadamente abaixo de 10, o que é incompatível com a vida. Se possuísse o tamanho de uma mulher normal, suas medidas seriam um risco à vida: seu pescoço seria duas vezes mais longo e 15 centímetros mais fino, o que a impediria de sustentar a cabeça  
+erguida; sua cintura mediria 40 centímetros (seria menor do que a sua cabeça). Assim, se fosse uma mulher de verdade, ela só teria  
+espaço para metade de um rim e alguns centímetros de intestino. A influência das bonecas do tipo Barbie no imaginário corporal  
+feminino, principalmente de crianças até 12 anos, pode gerar
+A) uma noção de beleza consciente, pois, ao brincar com bonecas desse tipo, a criança não se deixa influenciar pela imagem  | B) a assunção, com orgulho, de uma aparência diferente da imposta pela ditadura da imagem corporal da Barbie. | C) a busca por um corpo diferente da boneca, valorizando a forma corporal de cada um, e não se comparando a outras crianças | D) o desejo por uma imagem corporal que considera bonita ou desejável, ou seja, um corpo magro ao extremo, fora da realidad
+
+---
+P8058-Q067 | sugestão: A112-01
+A dança é uma das unidades temáticas da Educação Física  
+na escola, de acordo com a Base Nacional Comum Curricular.  
+Existem diversas formas de expressão de dança, dentre elas, a  
+dança de salão. Além de ser uma forma de lazer, é uma excelente  
+atividade física, já que desenvolve habilidades motoras e se  
+apresenta como um potente exercício aeróbio. Os ritmos mais  
+comuns no Brasil são soltinho, forró, samba de gafieira, tango,  
+bolero e salsa. As danças de salão possuem diversas origens. Com  
+base no exposto, assinale a questão que apresenta corretamente o tipo de dança de salão e seu local de origem.
+A) Rumba – surgiu na Argentina, levada pelos escravos contrabandeados para aquele país. | B) Paso-doble – surgiu na Espanha, tem grande semelhança com o One-Step. | C) Merengue – é a dança tradicional do Chile, embora seja popular em outros países da Europa. | D) Cha-cha-cha – ligado ao mambo, o cha-cha-cha é originário do Samba. Surgiu no Brasil.
+
+---
+P8058-Q068 | sugestão: A072-03
+om um  
+Estado extremamente forte. Com Locke, a coisa é diferente. Locke diz que o homem não é um ser rebelde à vida política. No estado  
+de natureza, mesmo com ausência de Estado, mesmo com  
+ausência de leis, existe uma vida econômica que torna possível a  
+integração dos indivíduos entre si. Então o Estado nasce para  
+complementar, para tornar possível essa sociabilidade originária,  
+que é a sociabilidade de mercado”.
+
+TEIXEIRA, F. J. S. Liberalismo clássico e neoliberalismo: Duas faces da mesma moeda?. Curso on line, aula 02, em 12.09.2022. Disponível em: https://www.youtube.com/watch?v=TA9MUFoRtOo&t=2009s. Acesso em:
+
+9 out. 2022. (Texto adaptado)
+
+Essas duas concepções políticas são
+A) ambas liberais. | B) ambas absolutistas. | C) absolutista, a primeira, e liberal, a segunda. | D) liberal, a primeira, e absolutista, a segunda.
+
+---
+P8058-Q069 | sugestão: A072-02
+os, nas relações e oposições dos indivíduos entre si: o senhor de engenho ou fazendeiro devedor que é perseguido pelo comerciante português credor; o pés-descalço que o comerciante português não quer como vendedor; o mulato que o branco exclui da maior parte das funções e o despreza, o humilha; o agricultor pobre que se sente espoliado pelo senhor de engenho que mói sua cana; o escravo que se quer libertar...”
+
+PRADO JUNIOR, C. Formação do Brasil contemporâneo. São Paulo:
+
+Brasiliense, 2000, p. 387 (Texto adaptado)
+
+A orientação filosófica dessa interpretação do filósofo e historiador brasileiro Caio Prado Junior (1907-1990) acerca da declaração formal da independência brasileira, em 1822, é
+A) idealista, pois reconhece o papel das ideias nos acontecimentos históricos. | B) materialista histórico, pois diz que as ideias se formam nas relações sociais. | C) empirista, pois os fatos empíricos constituem as ideias na mente humana. | D) racionalista, pois mostra que os homens agem com ideias claras e evidentes.
+
+---
+P8058-Q070 | sugestão: A075-01
+essas coisas que alguma vez foram inutilmente objeto de culto religioso não são mais do que fantasmas e delírios de um ânimo triste e amedrontado; finalmente, é quando o Estado se encontra em maiores dificuldades que os adivinhos detêm o maior poder sobre a plebe e são mais temidos pelos seus reis”.
+
+SPINOZA, B. Tratado teológico-político. Tradução de Diogo Pires Aurélio. Lisboa: Casa da moeda, 2004, p. 126. (Texto adaptado)
+
+Conforme Spinoza, o sentimento de medo conduz o homem à superstição. Por isso, os momentos em que os adivinhos têm grande influência sobre a população e os governos são aqueles de grandes dificuldades. A superstição é uma incerteza dos bens desejados, e se desenvolve na
+A) imaginação. | B) sensibilidade. | C) razão. | D) intuição.
+
+---
+P8058-Q071 | sugestão: A069-01
+o não é para nos surpreender. A Cidade (pólis) realiza no plano das formas sociais uma separação entre a sociedade e a natureza; e essa separação pressupõe, no plano das formas mentais, o exercício de um pensamento racional. Com a Cidade, a ordem política se separou da organização cósmica; a Cidade aparece como objeto de uma constante indagação e reflexão, de uma discussão apaixonada e, ao mesmo tempo, argumentada”.
+
+VERNANT, J.-P. A formação do pensamento positivo na Grécia arcaica. In: Mito e pensamento entre os gregos. Tradução de Haiganuch Sarian. Rio de Janeiro: Paz e Terra, 1990, p. 462-263. (Texto adaptado) Com base na citação anterior, é correto afirmar que a filosofia  
+grega nasceu
+A) do pensamento racional exercitado no debate e na argumentação na Cidade. | B) quando se abandonou a discussão sobre o Cosmo, voltando-se para a política. | C) do prolongamento da tradição mito-poética rural na nova realidade urbana. | D) do afastamento do cidadão da vida na Cidade e seu interesse pelo Cosmo.
+
+---
+P8058-Q072 | sugestão: A070-04
+“Consideramos que o saber e o entender são mais próprios da técnica do que da experiência, e julgamos os que possuem a  
+técnica mais sábios do que os que só possuem a experiência. E isso porque os primeiros conhecem a causa, enquanto os outros não a  
+conhecem...”
+
+ARISTÓTELES. Metafísica, 981a25. Tradução do italiano por Marcelo Perine.
+
+São Paulo: Loyola, 2002.
+
+Em diálogo com a citação acima, é correto afirmar que
+A) a experiência não é um tipo de saber, pois não conhece a causa. | B) a experiência é superior à técnica, pois é conhecimento prático. | C) a experiência é saber, pois possui o conhecimento da causa. | D) a experiência é um tipo de saber que não conhece a causa.
+
+---
+P8058-Q073 | sugestão: A002-02
+dias  
+semanais. No ano de 2021, a Prosus, investidora da plataforma  
+Ifood no Brasil, declarou ter faturado 10 milhões apenas com o  
+ramo de entregas para restaurantes parceiros da companhia.
+
+Na perspectiva de Karl Marx, todos os trabalhadores nas  
+economias capitalistas são explorados, pois trabalham bem mais  
+do que ganham. Isso porque o Capital apenas existe e persiste  
+produzindo Mais-Valia na relação com o Trabalho. A Mais-Valia  
+resulta do tempo gasto no trabalho pelo trabalhador e não pago  
+pelos empregadores. Em resumo, ocorre quando os valores pagos  
+aos trabalhadores são bem menores do que os valores que eles  
+produzem.
+
+Partindo do exposto, marque a alternativa correta.
+A) Os trabalhadores de call centers não estão submetidos à produção de Mais-Valia como os entregadores de apps, pois escolh | B) A Mais-Valia na relação dos entregadores ciclistas com essas plataformas digitais é maior em comparação com os trabalhad | C) O perfil desses entregadores, como demonstra a pesquisa, aponta como a juventude tem escolhido essas novas ocupações no  | D) A compensação pelas longas jornadas de trabalho que esses entregadores de apps possuem ocorre por conta de benefícios, c
+
+---
+P8058-Q074 | sugestão: A079-01
+ológico, e não psicológico. De outra forma, existem causas sociais para esse trágico ato humano, e tais causas estão, assim, na sociedade, e não no indivíduo. Durkheim, nesse estudo, demonstrou que o envolvimento dos indivíduos nos meios sociais a que pertencem ou o nível de integração moral em que estão com a sociedade afeta a variação desse índice. No mundo moderno, Durkheim classificou dois tipos de suicídio mais comuns: o Egoísta e o Anômico. O primeiro se caracteriza pelo isolamento social dos indivíduos, e o segundo, pela crescente ausência de referências morais para as pessoas.
+
+Acerca das causas sociológicas que contribuem para a manutenção da taxa de suicídios, é correto afirmar que
+A) os índices de suicídios do tipo egoísta tendem a se elevar quando os indivíduos se sentem menos integrados a seus grupos | B) o indivíduo que comete tal ato combate toda dominação moral que o ultrapassa, afastando o peso social sobre si e contrib | C) as crises econômicas que afetam a vida de muitas pessoas nas sociedades atuais não interferem na variação desse índice d | D) esse índice de suicídios tende a diminuir bastante em sociedades em que as normas morais e os costumes não correspondem 
+
+---
+P8058-Q076 | sugestão: A085-01
+ já está embasada no desenvolvimento das  
+novas tecnologias de comunicação.
+
+( ) Uma das consequências econômicas da Sociedade em
+
+Rede é que as grandes empresas, em conjunto com os  
+Estados nacionais, modificam o processo produtivo de
+
+vários países pelo mundo.
+
+( ) As elites econômicas mundiais estabelecem agora sua
+
+dominação mundial a partir dos países desenvolvidos
+
+onde se encontram fisicamente os grandes computadores  
+que redirecionam as informações.
+
+( ) As novas tecnologias de comunicação e os processos de
+
+interconexões globais fazem com que as identidades
+
+culturais estejam mais ligadas às comunidades tradicionais  
+e menos às Nações.
+
+A sequência correta, de cima para baixo, é
+A) V, F, V, F. | B) F, V, F, V. | C) V, V, F, F. | D) F, V, V, F.
+
+---
+P8058-Q077 | sugestão: A084-01
+ são garantidos  
+para toda a vida, são bastante negociáveis e revogáveis, e de que  
+as decisões que o próprio indivíduo toma, os caminhos que  
+percorre, a maneira como age – e a determinação de se manter  
+firme a tudo isso – são fatores cruciais tanto para o  
+‘pertencimento’ quanto para a ‘identidade’. Em outras palavras, a  
+ideia de ‘ter uma identidade’ não vai ocorrer às pessoas enquanto  
+o ‘pertencimento’ continua sendo o seu destino, uma condição  
+sem alternativa. Só começarão a ter essa ideia na forma de uma  
+tarefa a ser realizada, e realizada vezes e vezes sem conta, e não de uma só.
+
+Essa concepção sobre “identidade” se refere a qual dos seguintes  
+sociólogos e das teorias?
+A) O trecho está se referindo à teoria da Alienação de Karl Marx, a qual aponta como os indivíduos se perdem de si mesmos n | B) O texto trata da Sociologia Formal, de Georg Simmel, que sugere como as relações sociais são duráveis e irredutíveis às  | C) O fragmento de texto indica a teoria da Ação Social, de Max Weber, a qual diz que as identidades são orientadas subjetiv | D) O enunciado se refere à teoria da Modernidade Líquida, de Zygmunt Bauman, que faz com que tudo, inclusive as identidades
+
+---
+P8058-Q078-ESP | sugestão: A102-01
+se supo de ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+De acuerdo con el texto, Rachel Saunders y Rod Saunders
+A) estudiaban las plantas. | B) buscaban piedras preciosas. | C) eran expertos en animales. | D) participaban en una cacería.
+
+---
+P8058-Q079-ESP | sugestão: A102-01
+ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+El primer párrafo nos dice que los cuerpos de la pareja  
+Saunders
+A) fueron encontrados por pescadores. | B) habían sido tirados al agua. | C) ya descompuestos, fueron reconocidos en 2018. | D) se esfumaron sin ninguna identificación.
+
+---
+P8058-Q080-ESP | sugestão: A102-01
+o nunca más  
+39 se supo de ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+Los presuntos asesinos de los Saunders
+A) jamás fueron encontrados. | B) huyeron de la cárcel en Ngoye. | C) eran miembros de un grupo terrorista. | D) en juicio, no confirmaron las acusaciones.
+
+---
+P8058-Q081-ESP | sugestão: A102-01
+rban, pero nunca más  
+39 se supo de ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+El texto nos dice todavía que
+A) la Señora Saunders tenía 30 años. | B) el Señor Saunders era un “no creyente”. | C) Rachel Saunders era una kuffar. | D) la pareja Saunders tenía negocios en Ciudad del Cabo.
+
+---
+P8058-Q082-ESP | sugestão: A102-01
+e ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+Podemos inferir también que los cuerpos de los Saunders  
+fueron
+A) inhumados en una reserva forestal. | B) totalmente comidos por los cocodrilos. | C) identificados 4 años después. | D) descubiertos por pescadores.
+
+---
+P8058-Q083-ESP | sugestão: A102-01
+a más  
+39 se supo de ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+Según la policía, los sospechosos del crimen
+A) vivían todos en Daesh. | B) sólo 3 participaron en el asesinato. | C) habían robado los móviles de las víctimas. | D) eran miembros de una asociación secreta.
+
+---
+P8058-Q084-ESP | sugestão: A102-01
+icial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+La palabra arrestados (línea 47) puede ser sustituida, sin  
+perder su sentido original, por
+A) apresados. | B) intimados. | C) presionados. | D) destrozados.
+
+---
+P8058-Q085-ESP | sugestão: A102-01
+ás  
+39 se supo de ellos.
+
+Días después el oficial investigador recibió  
+42 información de que Rodney Saunders y su esposa, Rachel  
+43 Saunders, de Ciudad del Cabo, habían sido secuestrados en  
+44 la región de Kwa-Zulu Natal.  
+45 El 15 de febrero de 2018, Sayefundeen Aslam Del  
+46 Vecchio, de 39 años, y su mujer Bibi Fatima Patel, de 28,  
+47 fueron arrestados en su casa en Endlovini, a solo 30  
+48 kilómetros de donde desaparecieron los Saunders.  
+49 La pareja de botánicos, que estuvo casada durante  
+50 30 años, recorrió montañas y bosques salvajes para su  
+51 negocio Silverhill Seeds, con sede en Ciudad del Cabo.
+
+Q U E S T I O N E S
+
+La palabra mensaje (línea 26) es considerada un
+A) heterotónico. | B) heterogenérico. | C) heterosemántico. | D) sustantivo neutro.
+
+{{img:1}}
+
+---
+P8058-Q078-FRA | sugestão: A102-01
+ns. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+Lorsque le texte se rapporte à la formation d’une
+
+“personnalité suffisamment épanouie” (ligne 06) concernant  
+l’éducation, il fait référence à/au
+A) un système de connaissance capable de mener les gens au développement intellectuel. | B) l’aspect jouissant de la formation qui contribue à une réalisation de vie. | C) la loi pour la création des écoles qui offrent un apprentissage tourné vers l’insertion professionnelle. | D) l’instruction obligatoire concernant aussi le service civique d’un pays.
+
+---
+P8058-Q079-FRA | sugestão: A102-01
+effet  
+33 échapper à l’action de la société dans laquelle nous  
+34 naissons et vivons. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+Le sujet sur l’éducation qui est traité dans le texte concerne
+A) le Programme international PISA sur des études menées par l'Organisation de coopération et de développement économiques  | B) la distinction entre enseignement, l’instruction au cours d'un cycle d'étude précis, et éducation. | C) l’accord pour considérer que certains savoirs essentiels font partie du bagage minimal du citoyen. | D) l’éducation se présente comme un atout essentiel pour permettre à la société et à l’humanité de progresser et d’atteindr
+
+---
+P8058-Q080-FRA | sugestão: A102-01
+onne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+Dans la phrase “On peut affirmer que l’éducation nous  
+ouvre sur la civilisation et sur toute l’humanité” (lignes 16-17), le  
+verbe “ouvrir” correspond à
+A) défaire ce qui est plié. | B) se caractériser. | C) donner accès à. | D) dégager ce qui est fermé.
+
+---
+P8058-Q081-FRA | sugestão: A102-01
+en effet  
+33 échapper à l’action de la société dans laquelle nous  
+34 naissons et vivons. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+D’après le texte, l’éducation aide à l’œuvre d’humanisation
+A) en menant l’être humain à prendre conscience de lui-même. | B) face à la possibilité d’offrir un système universel de compétences. | C) vu son rôle de transformer le monde d’aujourd’hui. | D) par la lutte contre la pauvreté et la misère.
+
+---
+P8058-Q082-FRA | sugestão: A102-01
+ l’action de la société dans laquelle nous  
+34 naissons et vivons. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+Les mots du texte qui expriment des idées métaphoriques  
+par rapport à l’éducation
+A) “façon” (ligne 04) et “sujets” (ligne 07). | B) “semblables” (ligne 08) et “innovations” (ligne 11). | C) “moteur” (ligne 14) et “clé” (ligne 22). | D) “nature” (ligne 24) et “droit universel” (ligne 35).
+
+---
+P8058-Q083-FRA | sugestão: A102-01
+en effet  
+33 échapper à l’action de la société dans laquelle nous  
+34 naissons et vivons. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+Le déterminant possessif “leur” (ligne 12) a la fonction de
+A) montrer l’appartenance de l’homme et de la femme à l’importance et à la grandeur de l’éducation. | B) registrer la présence des innovations éducatives pour la société, indispensables au développement. | C) se rapporter aux rôles de l’éducation dans le monde avec les perspectives de changements. | D) s’adresser à l’être humain par le biais du sens de pluralité explicitant l’idée de solidarité et de fraternité.
+
+---
+P8058-Q084-FRA | sugestão: A102-01
+r à l’action de la société dans laquelle nous  
+34 naissons et vivons. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+L’expression “ainsi que” (lignes 29) a le but d’exprimer une argumentation de/d’
+A) conséquence/effet. | B) addition/inclusion. | C) cause/ inclusion. | D) antithèse/effet.
+
+---
+P8058-Q085-FRA | sugestão: A102-01
+vivons. Personne ne peut éviter de recevoir  
+35 une éducation comme droit universel. Elle doit se  
+36 proposer, comme but, le développement de l’initiative  
+37 personnelle et la réalisation de la liberté humaine. En  
+38 éduquant les autres hommes l’homme s’éduque lui-même  
+39 et chemine vers l’excellence, la vertu, la compétence et la  
+40 capacité d’atteindre le bien être social.  
+Texte extrait et adapté de https://www.logoi.fr/limportance-de-leducation-
+
+dans-la-societe/
+
+Après la lecture attentive du texte, répondez aux questions suivantes.
+
+L’affirmation qui N’A PAS DE LIEN avec la phrase “Personne ne peut éviter de recevoir une éducation comme droit universel.“ (lignes 34-35), est
+A) “Personne” fait partie de la structure negative. | B) le verbe pouvoir est au présent. | C) le verbe recevoir a le sens d’acquérir. | D) “comme” est synonyme de “de la même façon”.
+
+{{img:1}}
+
+---
+P8058-Q078-ING | sugestão: A100-01
+d  
+80 only partly recovered. Women, older people and those  
+81 living in poorer areas faced more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+The research referred to in the text was carried out in
+A) the United States. | B) England. | C) Scotland. | D) Glasgow and London.
+
+---
+P8058-Q079-ING | sugestão: A100-01
+ecovered. Women, older people and those  
+81 living in poorer areas faced more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+According to Dr. Ziyad Al-Aly, long Covid is a health disorder that affects
+A) especially the lungs. | B) mostly heart arteries. | C) mainly the brain. | D) a multitude of systems.
+
+---
+P8058-Q080-ING | sugestão: A100-01
+81 living in poorer areas faced more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+The study found that people at higher risk of having long  
+Covid, of going through long-term problems, are those who
+A) were asymptomatic. | B) were given one dose of Covid vaccine. | C) had severe Covid infection. | D) had mild Covid infection.
+
+---
+P8058-Q081-ING | sugestão: A100-01
+living in poorer areas faced more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+Another finding of the research refers to groups of people more seriously affected by long Covid. Among those groups are
+A) women and poor people. | B) men and middle-aged people. | C) teenagers and older people. | D) wealthy people of any age.
+
+---
+P8058-Q082-ING | sugestão: A100-01
+81 living in poorer areas faced more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+The text mentions that in the United States, according to statistics, people affected by long Covid reach the mark of
+A) hundreds. | B) thousands. | C) millions. | D) billions.
+
+---
+P8058-Q083-ING | sugestão: A100-01
+d more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+Among the recurrent symptoms reported by people with long Covid who participated in the study, the text mentions, among others, problems related to
+A) breathing and concentration. | B) exercise and feeding. | C) motor coordination. | D) vision and hearing.
+
+---
+P8058-Q084-ING | sugestão: A100-01
+ous aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+Dr. Jill Pell, who conducted the research, states that long Covid patients need assistance that goes beyond the health system reach and involves areas such as
+A) housing and entertainment. | B) education and employment. | C) security and leisure. | D) parenting and social interaction.
+
+---
+P8058-Q085-ING | sugestão: A100-01
+reas faced more serious aftereffects  
+82 from a Covid infection. So, too, did those with pre-  
+83 existing health problems, including respiratory disease  
+84 and depression.  
+85 Only a small portion of the study participants —  
+86 about 4 percent — had been vaccinated before their  
+87 infections, and many of those with only a single dose.  
+88 “We’re now really heavily reliant upon vaccination,” Dr.  
+89 Pell said, “which does confer some protection, but it’s  
+90 not absolute.”  
+Adapted from: https://www.nytimes.com/2022/10/12/
+
+Q U E S T I O N S
+
+At a global level, according to the director of the World  
+Health Organization, the effects of long Covid on people’s lives is considered
+A) not so serious. | B) a little worrying. | C) easy to treat. | D) devastating.
+
+---
+P8058-Q016 | sugestão: A001-01
+Se z é o número complexo tal que \(2z+\bar{z}\,i-1=0\), onde \(\bar{z}\) é o conjugado de z e i é o número complexo tal que i<sup>2</sup> = – 1, então o módulo de z é igual a
+A) \(\frac{\sqrt{5}}{3}\). | B) \(\frac{\sqrt{5}}{5}\). | C) \(\frac{\sqrt{5}}{2}\). | D) \(\frac{\sqrt{5}}{4}\).
+
+---
+P8058-Q018 | sugestão: A006-08
+Em um plano, considere duas circunferências concêntricas  
+C<sub>1</sub> e C<sub>2</sub> cujas medidas dos raios, em cm, são respectivamente r<sub>1</sub> e r<sub>2</sub> com r<sub>1</sub> > r<sub>2</sub>. Se a corda XY da circunferência C<sub>1</sub> tangencia a  
+circunferência C<sub>2</sub> e se a medida do segmento XY é 16 cm, então  
+podemos afirmar corretamente que a medida, em cm<sup>2</sup>, da área da região do plano interior à circunferência C<sub>1</sub> e exterior à  
+circunferência C<sub>2</sub> é
+A) 64π. | B) 40π. | C) 56π. | D) 49π.
+
+---
+P8058-Q022 | sugestão: A005-01
+Sejam a e b números reais positivos e distintos.
+
+Se 0 < a < 1, e, se a função f: R → R é definida por f(x) = ba<sup>x</sup>, então o valor da “soma infinita” f(1) + f(2) + f(3) + ⋯ + f(n) + ⋯ é
+A) \(\frac{a^{2}b}{1-a}\). | B) \(\frac{ab}{1-a}\). | C) \(\frac{b}{1-a}\). | D) \(\frac{b^{2}}{1-a}\).
+
+---
+P8058-Q032 | sugestão: A061-06
+fície de água têm acelerado a expansão das áreas de desertificação.”
+
+PUTINI, Júlia. Caatinga perdeu mais de 10% de vegetação nativa nos últimos
+
+37 anos, aponta MapBiomas. G1, 2022. Disponível em: https://g1.globo.com/meio-ambiente/noticia/2022/10/11/caatinga-perdeu-mais-de-10percent-de-vegetacao-nativa-nos-ultimos-37-anos-aponta-mapbiomas.ghtml. Acesso em: 18 out. 2022.
+
+Analisando o excerto, observa-se que a relação entre os elementos geográficos que compõem essa porção do espaço representa o resultado de uma combinação dinâmica e instável entre variáveis físicas, bióticas e antrópicas que se comportam e evoluem dialeticamente de maneira indissociável e que, por isso, podem ser associadas
+A) à aplicação e à interpretação do conceito de paisagem. | B) à posse de terras no Brasil e à escalada dos conflitos agrários. | C) à aplicação do geoprocessamento para identificação de crimes ambientais. | D) a modificações no padrão de distribuição de chuvas no Nordeste.
+
+---
+P8058-Q046 | sugestão: A020-02
+Espelhos esféricos são amplamente utilizados em nosso cotidiano. Como exemplo, é possível citar o espelho retrovisor de um carro ou, mesmo, o espelho utilizado pelo dentista ao examinar os dentes de um paciente. Um estudante deseja montar um sistema óptico para uma feira de ciências. Tal sistema consiste em dois cilindros metálicos idênticos (objetos), porém de cores diferentes sendo um deles preto, e o outro branco, que serão colocados um sobre o outro perpendicularmente ao eixo principal de um espelho esférico côncavo, em uma sala iluminada apenas com luz monocromática verde. Sobre a imagem dos cilindros formada pelo espelho côncavo, podemos afirmar que
+A) pode ser direita, menor que a soma das alturas dos cilindros e vista nas cores verde e branco. | B) caso os cilindros estejam posicionados no centro de curvatura do espelho, a imagem também estará posicionada no centro d | C) pode ser invertida, menor que a soma das alturas dos cilindros e observada nas cores preto e verde. | D) existe a possibilidade de a imagem ser virtual e menor que a soma das alturas dos cilindros.
+
+---
+P8058-Q063 | sugestão: A082-02
+asileira e do Real Madrid, time da Espanha, sofreu, há pouco  
+tempo, racismo por parte da imprensa esportiva do país onde joga e de torcidas adversárias. Em muitas partidas, Viny, ao comemorar seus gols faz uma dança. Em um programa de TV espanhol,  
+intitulado "Chiringuito Show", o jornalista Pedro Bravo citou: “Tem que deixar de ser macaco”. O atleta recebeu a solidariedade de ex-jogadores, como Pelé, jogadores que estão na ativa, como Neymar, e instituições, como a CBF e o próprio Real Madri. A hashtag  
+#bailaviny alcançou enorme popularidade na internet.  
+Considerando a narrativa e conhecimentos sobre racismo,  
+preconceito e discriminação no esporte, assinale a alternativa  
+correta.
+A) Nessa situação, o jogador recebeu uma injúria, porque a antropologia atual considera os negros representantes de raças i | B) O caso pode ser considerado como irreal, um exemplo de fake news, pois não existe racismo no futebol. | C) A ocorrência do racismo no caso Viny é uma exceção, pois a história do esporte sempre foi ancorada em ideais de igualdad | D) As desigualdades do trato respeitoso entre brancos e negros no futebol são resultantes de processos históricos que exclu
+
+---
+P8058-Q075 | sugestão: A083-01
+o do exposto, avalie as seguintes proposições.
+
+I. O tipo de democracia da globalização hegemônica contribui para o surgimento de problemas de participação e de representação políticas nas sociedades atuais.
+
+II. Movimentos sociais reivindicativos e propositivos de mudanças reais nas sociedades atuais indicam uma concepção contra-hegemônica de democracia.
+
+III. Na democracia Neoliberal, o sistema representativo-partidário é limitado para atender as demandas de sociedades desiguais e de diversidade cultural. IV. Na democracia contra-hegemônica, limita-se a  
+participação cidadã aos dias das eleições e desestimula-se  
+um ambiente social com mais sociodiversidade.
+
 É correto o que se afirma em
-A) I, II e III. | B) I e II apenas. | C) II e III apenas. | D) I e III apenas.
-
----
-P8083-Q061 | sugestão: A002-04
-A mucopolissacaridose (MPS) é uma doença que não tem  
-cura, mas pode ser controlada. Pertencente ao grupo de doenças  
-conhecidas como erros inatos do metabolismo, tem foco principal  
-nos lisossomos, afeta cerca de uma em cada 25.000 pessoas e  
-provoca problemas em diversos órgãos e sistemas, além de  
-comprometer as funções cognitivas. Essa patologia ocorre,  
-primariamente, devido a alterações em
-A) ácidos nucleicos. | B) carboidratos. | C) enzimas. | D) lipídios.
-
----
-P8083-Q062 | sugestão: A002-02
-“EUA proíbem importação de gado do México devido à disseminação de praga carnívora”. Esta é a manchete da ABC News após o Departamento de Agricultura dos EUA (USDA) proibir todas as importações de gado vivo, cavalos e bisões da fronteira sul devido à disseminação de uma praga carnívora no México, a larva-bicheira-do-Novo-Mundo (NWS) (*Cochliomyia hominivorax*). Tomando por base os aspectos biológicos dessa patologia, assinale a afirmação verdadeira.
-A) A eclosão dos ovos da NWS é endotérmica, dependente do calor do corpo do hospedeiro para se iniciar, o que garante um co | B) O desenvolvimento larval da NWS ocorre em hospedeiros invertebrados, utilizando feridas abertas apenas como local de ovi | C) A NWS secreta enzimas proteolíticas específicas que liquefazem o tecido vivo do hospedeiro, permitindo que as larvas se  | D) As larvas da NWS são necrófagas primárias, alimentando-se de tecidos mortos e, por isso, sua infestação em feridas abert
-
----
-P8083-Q063 | sugestão: A001-05
-A Educação Física na escola possui o objetivo central de apresentar aos alunos a cultura corporal do movimento, além de favorecer a aquisição de uma vida ativa e saudável. Os professores desta disciplina devem desenvolver seus conteúdos por meio das unidades temáticas propostas pela Base Nacional Comum Curricular (BNCC), quais sejam: Brincadeiras e Jogos, Lutas e Danças, Esportes, Ginásticas e Práticas de Aventura. Especificamente, a unidade temática Esportes possui classificação própria. De acordo com a classificação da BNCC, dentre as categorias de esportes, encontram-se as seguintes:
-A) esportes de precisão e esportes de tabuleiro. | B) esportes de rede/parede e esportes de bola. | C) esportes aquáticos e esportes de combate. | D) esportes de marca e esportes de invasão.
-
----
-P8083-Q064 | sugestão: A006-05
-o japonesa no Brasil começou em 18 de junho de 1908, com a chegada de imigrantes japoneses que aqui se estabeleceram. Esses imigrantes foram os principais responsáveis pela difusão do Karatê e do Judô em nosso país. O Karatê preza pela defesa, mas, quando atacado, o karateca busca golpear o adversário, utilizando-se de golpes com as mãos, cotovelos, pernas e joelhos. Já o Judô, que foi criado por Jigoro Kano, por meio de projeções, busca levar o adversário ao solo. Na Educação Física, ambos esportes são classificados quanto à distância entre os adversários. Considerando esse aspecto, é correto afirmar que o Karatê e o Judô são lutas cujas distâncias entre os adversários são, respectivamente,
-A) curta e longa. | B) média e curta. | C) longa e média. | D) curta e média.
-
----
-P8083-Q065 | sugestão: A002-02
-Trabalho e lazer são duas esferas essenciais da vida humana, e encontrar um equilíbrio entre elas é fundamental para o bem-estar e a produtividade. Por exemplo, Pelé, que foi considerado o  
-maior jogador de futebol do mundo, quando jogava uma partida  
-oficial pelo seu clube, estava em um momento de
-A) lazer, pois estava realizando uma atividade voluntária e prazerosa. | B) trabalho, pois correspondia ao seu tempo de folga, de passatempo, de ócio, de descanso e distração. | C) lazer, pois era seu entretenimento favorito e o fazia de livre vontade para se divertir. | D) trabalho, pois era uma atividade com o objetivo de obter remuneração e sustento, envolvendo responsabilidades e obrigaçõ
-
----
-P8083-Q066 | sugestão: A010-03
-“Cada ser humano possui uma estrutura e formação física e  
-psíquica própria, neste sentido, o treinamento físico tem melhores resultados quando obedece às características e necessidades de  
-cada pessoa.” O princípio do treinamento desportivo a que essa  
-afirmação se refere é o Princípio da
-A) Interdependência Volume-Intensidade. | B) Adaptação. | C) Sobrecarga. | D) Individualidade Biológica.
-
----
-P8083-Q067 | sugestão: A012-03
-igura  
-histórica brasileira, o Barão do Rio Branco.
-
-( ) O Fortaleza Esporte Clube foi fundado em 18 de
-
-outubro de 1918 por Alcides Santos. Antes disso,  
-Alcides havia fundado o Stella Foot-Ball Club, que é
-
-considerado o embrião do Fortaleza.  
-( ) O Ferroviário Atlético Clube teve uma origem ligada
-
-diretamente aos operários da antiga Rede de Viação  
-Cearense. O clube surgiu da junção de dois times de
-
-trabalhadores que consertavam locomotivas e vagões:  
-o Matapasto e o Jurubeba. A união dessas duas equipes  
-levou à fundação, em 9 de maio de 1933, do Ferroviário
-
-Football Club, que mais tarde foi alterado para
-
-Ferroviário Atlético Clube.  
-A sequência correta, de cima para baixo, é:
-A) V, F, V. | B) F, F, F. | C) V, V, V. | D) F, V, F.
-
----
-P8083-Q068 | sugestão: A002-03
-ga brasileira Niède Guidon (1933-  
-2025) afirma: “cada cultura tem sua própria maneira de ver,  
-reconhecer e representar seres ou coisas. Em outras palavras,  
-quando um homem desenha um determinado animal, ele o faz de acordo com convenções geralmente aceitas em sua cultura. Assim,  
-um desenho inclui características significativas para identificação, mas também pode incluir outras que representam uma contribuição pessoal do designer e, por isso, são incomuns”.
-
-GUIDON, Niède. *Peintures rupestres de Várzea Grande: Piauí, Brésil*. Paris: Ecole des Hautes Etudes en Sciences Sociales, 1975., p.42. (Adaptado).
-
-No que diz respeito à epistemologia apresentada por Guidon, é correto afirmar que
-A) há estruturas fundamentais do entendimento em toda agência intelectual humana, o que garante que possamos nos entender s | B) as formas animais são universais válidos para todos os povos; o que varia é a fauna com a qual o homem lida em cada caso | C) a consciência do mundo não é determinada universalmente, mas por estruturas culturais compartilhadas e localizadas no te | D) a consciência que temos do mundo é uma relação subjetiva nossa com o mundo, não sendo possível uma identidade entre as p
-
----
-P8083-Q069 | sugestão: A002-03
-“Mas assim como o navio nada mais é do que madeira, se se lhe retira a forma de vaso, a quilha que sustenta os bordos, a proa, a popa e o convés, assim também a República, sem a soberania, que une todos os membros e partes desta e todos os lares e colégios num corpo, não é mais República”.
-
-BODIN, Jean. *Os seis livros da República*. Livro I. Trad. José Carlos Orsi Morel. São Paulo: Ed. Ícone, 2011., p. 83. (Adaptado).
-
-Sobre o conceito de República, que se deixa ver na analogia feita por Jean Bodin (1530-1596), é correto afirmar que
-A) a soberania da República, particularmente, se confunde com o interesse de uma família. | B) a República se sustenta no sentimento de patriotismo que os particulares professam. | C) a República, submetida a uma potência estrangeira, continua a existir, mas sem sua soberania. | D) a forma da República é a soberania, sem a qual sobram apenas partes desconexas.
-
----
-P8083-Q070 | sugestão: A006-07
-*, censurada pela Ditadura Militar e gravada, com modificações, como “O Mestre-Sala dos Mares”, por Elis Regina, no álbum *Elis*, em 1974. Essa canção foi escrita em homenagem a João Cândido, militar brasileiro também conhecido como Almirante Negro, que, em 1910, liderou a Revolta da Chibata, erguendo-se contra os castigos corporais, remanescentes do passado escravocrata, dentro da Marinha brasileira:
-
-“Rubras cascatas jorravam das costas  
-Dos negros pelas pontas das chibatas  
-Inundando o coração do pessoal do porão  
-Que a exemplo do marinheiro gritava não!”
-
-Bosco, João; Blanc, Aldir. *Almirante Negro* (Censurada). 1974.
-
-Nesse trecho da canção, identifica-se um princípio ético, a saber,
-A) a obediência intransigente da norma legal. | B) a postura de negação diante das injustiças. | C) o cálculo da felicidade produzida pela ação. | D) a honra individual e as virtudes do agente.
-
----
-P8083-Q071 | sugestão: A001-01
-4) propôs, em 1847, que “toda proposição lógica, categórica ou hipotética, deveria poder ser formulada por meio de uma expressão exata e rigorosa. Por isso pretendo estabelecer o cálculo da lógica e reivindico para ele um lugar entre as formas conhecidas de análise matemática”.
-
-BOOLE, George. *The mathematical analysis of logic*: being an essay towards a calculus of deductive reasoning. Cambridge: Cambridge University Press,
-
-2009. p. 4ss. (Adaptado). Atente para a seguinte sintaxe lógica: x ⊃ y = 1  
-y ⊃ z = 1
-
-Se aceitarmos a sintaxe proposta acima, sabendo que as proposições têm um valor de verdade binário – verdadeiro (1) ou falso (0) –, a conclusão e a demonstração do silogismo acima é
-A) y ⊃ z = 0, pois, se a primeira premissa é 1 e a segunda é 0, o consequente é 0 (1.0 = 0). | B) x ⊃ z = 1, pois, se a primeira premissa é 1 e a segunda é 1, o consequente é 1 (1.1 = 1). | C) x ⊃ z = 0, pois, se a primeira premissa é 0 e a segunda é 0, o consequente é 0 (0.0 = 0). | D) z ⊃ y = 1, pois, se a primeira premissa é 1 e a segunda é 1, o consequente é 1 (1.1 = 1).
-
----
-P8083-Q072 | sugestão: A002-03
-s de qualquer nação. Para solucionar esses problemas, devemos avaliar a complexa interdependência de cidadãos de diversas nações, as obrigações morais tanto de indivíduos quanto de nações com relação a outras nações, e o papel das entidades transnacionais (corporações, mercados, organizações não governamentais, acordos internacionais) em assegurar às pessoas as oportunidades mais básicas para uma vida humana completa.”
-
-NUSSBAUM, Martha. *Fronteiras da justiça*: deficiência, nacionalidade, pertencimento à espécie. Trad. Susana de Castro. São Paulo:
-
-Martins Fontes, 2013, p.112.
-
-Na sua crítica ao modelo contratualista de tratar a relação das nações, Martha Nussbaum propõe uma teoria capaz de
-A) articular a relação entre as diversas capacidades dos povos dentro de uma estrutura de justiça transnacional. | B) defender as fronteiras e soberania nacional, organizando a cidadania como fundamento. | C) restaurar a paz e a harmonia entre os povos, que costumavam ser o lastro das relações nacionais no passado. | D) reconhecer a impossibilidade de haver uma norma universal que possa envolver os múltiplos modos de vida.
-
----
-P8083-Q073 | sugestão: A006-05
-ra das sociedades e o modo como a mudança social se dá em cada sociedade são temas importantes da sociologia desde o seu início. A estrutura de uma sociedade é o modo como diferentes grupos, estratos ou classes sociais estão organizados, divididos e classificados, em geral, de forma hierárquica ou piramidal, a partir de critérios econômicos de distinção. A mudança social para os estudos sociológicos, por sua vez, diz respeito aos modos de transformação de uma sociedade e, por vezes, isto significa a modificação da estrutura social e de suas hierarquias e divisões. Assim, estrutura e mudança sociais são temas sociológicos intrinsecamente correlatos.
-
-Partindo do exposto, é correto afirmar que
-A) a estratificação social determina a mudança de uma sociedade dividida em castas, como na Índia. | B) as sociedades capitalistas estruturam-se por classes sociais estratificadas pelo poder econômico. | C) a mudança social é a manutenção da estrutura de uma sociedade hierarquizada em classes. | D) as sociedades comunistas estruturam-se a partir das diferenças entre as classes capitalista e trabalhadora.
-
----
-P8083-Q074 | sugestão: A012-03
-ade Federal do Ceará. Nas ruas e becos do Pirambu, um dos bairros mais vulneráveis de Fortaleza, a população já sente as dores das chuvas intensas e da elevação do nível do mar. Algumas comunidades do bairro se formaram em cima das dunas e atualmente muitas casas ainda estão em situação de precariedade. Contudo, existem ações do poder público para a remoção de moradias coladas com a faixa de areia do mar e construção de calçadão vinculado ao projeto Vila do Mar.
-
-FALCONERY, Lucas. 9 bairros de Fortaleza já estão com índices mais altos de
-
-riscos para mudanças climáticas. **Diário do Nordeste**, Fortaleza, 17 de
-
-outubro de 2023.
-
-Considerando o trecho acima apresentado, é correto afirmar que
-A) a questão da moradia nos grandes centros urbanos se resolve com a conscientização das pessoas para que se retirem de áre | B) a questão ambiental em Fortaleza se reduz às lutas por direitos ambientais que revelam a culpa daqueles que ocupam áreas | C) as populações mais pobres não podem ser responsabilizadas por se defrontarem com as situações de desastres e tragédias c | D) as chuvas extremas afetam os moradores de residências menos resistentes construídas em terrenos com maior permeabilidade
-
----
-P8083-Q075 | sugestão: A002-03
- Bases da Educação Brasileira de 1996 sofreu alterações com a Lei 11.645/2008, que ordenou a obrigatoriedade do ensino de história e cultura afro-brasileira e indígena nas redes regulares de educação básica. Essa legislação determina que o conteúdo programático das escolas deve incluir o estudo da história da África e dos africanos, a luta dos negros e dos povos indígenas no Brasil, a cultura negra e indígena brasileira e o negro e o índio na formação da sociedade nacional. O objetivo é lançar luz sobre as diversas contribuições dos negros e dos povos indígenas nas áreas social, econômica e política, pertinentes à história do Brasil.
-
-Sobre o enunciado acima, assinale a afirmação verdadeira.
-A) Uma das consequências dessa ordenação é educar cidadãos conscientes para relações étnico-raciais positivas. | B) Essa lei é importante por valorizar a história e a cultura dos povos que foram extintos na formação do Brasil. | C) O foco desses estudos na educação básica é contar a história a partir das falas dos negros e dos índios. | D) A legislação procura garantir que os filhos e as filhas dos negros e dos povos indígenas permaneçam nas escolas.
-
----
-P8083-Q076 | sugestão: A002-03
-O Estado-nação moderno é soberano quando estabelece normas e condutas para pautar e organizar a vida coletiva de seus cidadãos em nível interno bem como o seu comportamento externo com o objetivo de promover o bem-estar destes e protege-los de ameaças internas ou externas. E para garantir a soberania, a organização nacional do Estado não pode estar submetida aos interesses particulares de grupos sociais intermediários internos e/ou externos de vontades estrangeiras de outros Estados ou entidades.
-
-MODERNA PLUS – Sociologia em Movimento. 1ª ed. São Paulo: Moderna,
-
-2024. Considerando o exposto, assinale a afirmação verdadeira.
-A) Um Estado-Nação é soberano quando impõe seus interesses contra os interesses de outros estados nacionais e saí vitorioso | B) O Estado-nação soberano estabelece normas e regras para outros Estados sem soberania e submetidos ao julgo de órgãos eco | C) A soberania nacional é uma prerrogativa dos estados modernos e não significa uma declaração de guerra a outros estados,  | D) As características de um Estado-nação soberano são a existência de um povo, um exército e uma política de expansões terr
-
----
-P8083-Q077 | sugestão: A012-03
-es que se interseccionam.
-
-Partindo desse enunciado, avalie as seguintes afirmações:
-
-I. A perspectiva da interseccionalidade considera que as mulheres podem passar pelas mesmas experiências de violência, independente de classe social.
-
-II. Os estudos de gênero nas ciências sociais demonstram que a interseccionalidade confirma as categorias “mulher” e “homem” como universais.
-
-III. A noção de interseccionalidade aponta que as opressões que mulheres e pessoas trans sofrem se diferenciam por classe, raça e sexualidade.
-
-IV. A análise das diferenças entre homens e mulheres é insuficiente quando não incluir as desigualdades entre brancos e negros e brancas e negras.
-
-É correto o que se afirma em
-A) I, II e III apenas. | B) III e IV apenas. | C) I, II e IV apenas. | D) I, II, III e IV.
-
----
-P8083-Q078-ESP | sugestão: A010-02
-icie del agua—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-El hallazgo a que se refiere el texto se trata de
-A) un temible cocodrilo que habita los lagos de Patagonia. | B) una especie de dinosaurio carnívoro, ya en extinción. | C) huesos de un cocodrilo, antepasado de los cocodrilos actuales. | D) restos fosilizados de un feroz cocodrilo.
-
----
-P8083-Q079-ESP | sugestão: A002-03
-gua—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-Se comprende que el cocodrilo presentado en el texto era un
-A) apacible carnívoro. | B) valiente depredador. | C) manso reptil. | D) feroz herbívoro.
-
----
-P8083-Q080-ESP | sugestão: A002-03
-—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-El texto nos dice también que dicho cocodrilo habitaba tierras
-A) cubiertas de nieve el año entero. | B) con una pequeña diversidad de animales. | C) densamente montañosas. | D) calientes y húmedas.
-
----
-P8083-Q081-ESP | sugestão: A002-03
-el agua—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-Según Fernando Novas, la Patagonia actual es una región
-A) con vientos constantes. | B) habitada por animales feroces. | C) cubierta por densos pantanales. | D) con escasa nieve en los campos.
-
----
-P8083-Q082-ESP | sugestão: A002-03
-n la superficie del agua—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-El cocodrilo a que se refiere el texto
-A) pertenece a una familia integralmente extinta. | B) puede ser encontrado en todos los continentes. | C) era un animal totalmente acuático. | D) se caracterizaba por hábitos nocturnos.
-
----
-P8083-Q083-ESP | sugestão: A002-03
-suchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-Los kostensuchos se diferenciaban de los cocodrilos actuales principalmente por
-A) la manera de alimentarse. | B) el tamaño de las patas. | C) la forma de locomoción. | D) el uso de las patas delanteras.
-
----
-P8083-Q084-ESP | sugestão: A002-03
-ie del agua—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-El alimento preferido del “cocodrilo feroz” era los
-A) peirosáuridos. | B) isasicursores. | C) eusuquios. | D) cocodriliformes.
-
----
-P8083-Q085-ESP | sugestão: A002-03
-ficie del agua—, en  
-el *Kostesuchus* y sus parientes las cabezas eran altas, los ojos apuntaban hacia afuera y las fosas nasales se orientaban hacia delante.
-
-“Es muy probable que hayan merodeado tierra adentro, lejos de ríos y lagunas, y que hayan obtenido alimento cazando mediante carreras cortas, pero veloces”, detalla Novas. Las patas del *Kostensuchus* se colocaban verticalmente bajo el cuerpo, o sea, que no reptaban al caminar o correr, lo que representa otra clara diferencia con la familia de los cocodrilos. Se cree que su presa predilecta era el *Isasicursor*, un dinosaurio herbívoro.
-
-FACUNDO MACCHI – Periódico EL PAÍS – 28/08/2025
-
-De acuerdo con el texto, el Señor Fernando Novas
-A) es un investigador científico para el gobierno español. | B) encabeza un renombrado equipo de arqueólogos. | C) ha ayudado a escribir el artículo que estamos estudiando. | D) estudia los dinosaurios de origen africano.
-
----
-P8083-Q078-FRA | sugestão: A005-01
-ditions déjà lointaines sur les chaînes  
-47 sportives, le Tour a suscité toutes sortes de sentiments, de  
-48 l'indulgence amusée des grands à la nostalgie littéraire.
-
-49 "Je lui dois des moments de grâce, des éblouissements,  
-50 des bonheurs dont je n’ai jamais oublié la douceur",  
-51 écrivait l'académicien français Erik Orsenna en préface à  
-52 un ouvrage d'art paru à l'occasion de la 100e édition en  
-53 2013. "Tous ceux qui aiment le Tour de France me  
-54 comprendront”.  
-Adapté de https://www.la-croix.com/Sport/Tour-France-
-
-patrimoine-sportif-culturel-2020-04-14
-
-L’idée centrale du texte, autour de laquelle toute les autres composent l’organisation thématique textuelle, est la/l’
-A) histoire de la création de Tour de France qui a une longue durée. | B) dimension du parcours géographique de l’événement situé en France. | C) présentation des paysages mythiques et des lieux incontournables. | D) expression d’une compétition de dimension mondiale avec renforcement du lien social.
-
----
-P8083-Q079-FRA | sugestão: A005-01
-iffusions d'éditions déjà lointaines sur les chaînes  
-47 sportives, le Tour a suscité toutes sortes de sentiments, de  
-48 l'indulgence amusée des grands à la nostalgie littéraire.
-
-49 "Je lui dois des moments de grâce, des éblouissements,  
-50 des bonheurs dont je n’ai jamais oublié la douceur",  
-51 écrivait l'académicien français Erik Orsenna en préface à  
-52 un ouvrage d'art paru à l'occasion de la 100e édition en  
-53 2013. "Tous ceux qui aiment le Tour de France me  
-54 comprendront”.  
-Adapté de https://www.la-croix.com/Sport/Tour-France-
-
-patrimoine-sportif-culturel-2020-04-14
-
-Avec la proposition "Le Tour, ce n'est pas que du sport" (ligne 32) il est confirmé que Le Tour de France
-A) est simplement un sport. | B) préserve son caractère de sport. | C) va au-delà de la simple compétition cycliste. | D) est un sport comme le cyclisme.
-
----
-P8083-Q080-FRA | sugestão: A005-01
-oir  
-46 les rediffusions d'éditions déjà lointaines sur les chaînes  
-47 sportives, le Tour a suscité toutes sortes de sentiments, de  
-48 l'indulgence amusée des grands à la nostalgie littéraire.
-
-49 "Je lui dois des moments de grâce, des éblouissements,  
-50 des bonheurs dont je n’ai jamais oublié la douceur",  
-51 écrivait l'académicien français Erik Orsenna en préface à  
-52 un ouvrage d'art paru à l'occasion de la 100e édition en  
-53 2013. "Tous ceux qui aiment le Tour de France me  
-54 comprendront”.  
-Adapté de https://www.la-croix.com/Sport/Tour-France-
-
-patrimoine-sportif-culturel-2020-04-14
-
-La phrase du texte qui mieux justifie la réponse correcte de  
-la question précédente est
-A) "Depuis sa création en 1903, le peloton du Tour de France arpente les routes de la région." (lignes 4 et 5) | B) "Le Tour de France est une compétition cycliste par étapes masculine qui traverse la France, avec des incursions occasio | C) "Cette compétition nous rassemble tous au-delà de nos origines, de nos convictions ou de nos parcours." (lignes 36, 37 e | D) "Je lui dois des moments de grâce, des éblouissements, des bonheurs dont je n’ai jamais oublié la douceur." (lignes 49 e
-
----
-P8083-Q081-FRA | sugestão: A005-01
-  
-46 les rediffusions d'éditions déjà lointaines sur les chaînes  
-47 sportives, le Tour a suscité toutes sortes de sentiments, de  
-48 l'indulgence amusée des grands à la nostalgie littéraire.
-
-49 "Je lui dois des moments de grâce, des éblouissements,  
-50 des bonheurs dont je n’ai jamais oublié la douceur",  
-51 écrivait l'académicien français Erik Orsenna en préface à  
-52 un ouvrage d'art paru à l'occasion de la 100e édition en  
-53 2013. "Tous ceux qui aiment le Tour de France me  
-54 comprendront”.  
-Adapté de https://www.la-croix.com/Sport/Tour-France-
-
-patrimoine-sportif-culturel-2020-04-14
-
-Ce qui **NE FAIT PAS** partie de la séquence thématique du  
-premier paragraphe du texte est
-A) annoncer les endroits où doivent passer les cyclistes pour les orienter sur les spécificités de la région visitée. | B) présenter la dimension de l’événement valorisant la diversité des paysages traversés. | C) insister sur la variété des parcours et des décors naturels et urbains que la course permet de découvrir. | D) lier la course à la découverte des lieux emblématiques de la région, comme destination de choix, tant pour les coureurs 
-
----
-P8083-Q082-FRA | sugestão: A005-01
-aînes  
-47 sportives, le Tour a suscité toutes sortes de sentiments, de  
-48 l'indulgence amusée des grands à la nostalgie littéraire.
-
-49 "Je lui dois des moments de grâce, des éblouissements,  
-50 des bonheurs dont je n’ai jamais oublié la douceur",  
-51 écrivait l'académicien français Erik Orsenna en préface à  
-52 un ouvrage d'art paru à l'occasion de la 100e édition en  
-53 2013. "Tous ceux qui aiment le Tour de France me  
-54 comprendront”.  
-Adapté de https://www.la-croix.com/Sport/Tour-France-
-
-patrimoine-sportif-culturel-2020-04-14
-
-Outre la voix de l’auteur, il y a plusieurs autres voix dans le  
-texte. Ces mécanismes responsables de l’énonciation textuelle  
-permettent de dire que
-A) le premier paragraphe n’est pas clairement marqué par la voix de l’auteur qui annonce le texte. | B) au cinquième et au sixième paragraphes une voix sociale est représentée par la voix des parlementaires avec les pronoms  | C) dans la phrase "Je lui dois des moments de grâce, des éblouissements, des bonheurs dont je n’ai jamais oublié la douceur | D) dans la dernière phrase il y a une voix qui invite les lecteurs à connaître le Tour de France et à comprendre ceux qui a
+A) I e II, apenas. | B) III e IV, apenas. | C) I, II e III, apenas. | D) I, III e IV, apenas.
 
 
 # TAXONOMIA

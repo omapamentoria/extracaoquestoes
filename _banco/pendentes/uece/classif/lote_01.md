@@ -1,4 +1,4 @@
-# Conferência da classificação — UECE, lote 01 (45 questões)
+# Conferência da classificação — UECE, lote 01 (51 questões)
 Para CADA questão: leia o fim do enunciado e as alternativas e decida o subassunto certo da TAXONOMIA (no fim deste arquivo). O vizinho mais parecido erra
 cerca de 1 em cada 3: não confie na sugestão. Escolha o código mais específico que descreve o que a questão realmente cobra (conteúdo exigido, não o tema do
 texto-base); para as de língua estrangeira (inglês/espanhol/francês) e Português, use o subassunto da habilidade pedida (interpretação, gramática, vocabulário...).
@@ -6,506 +6,618 @@ Grave `_banco/pendentes/uece/classif/resp_01.txt` com UMA linha por questão: `o
 Só use códigos que existem na taxonomia. Resposta final: só o número de linhas gravadas e quantas trocou em relação à sugestão.
 
 ---
-P8083-Q001 | sugestão: A098-01
- caminhos, inventar uma vida nova. E  
-23 avançando sobre o futuro, Ponciá partiu no trem do outro  
-24 dia, pois tão cedo a máquina não voltaria ao povoado.  
-25 Nem tempo de se despedir do irmão teve. E agora,  
-26 ali deitada de olhos arregalados, penetrados no nada,  
-27 perguntava-se se valera a pena ter deixado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
+P8058-Q001 | sugestão: A045-05
+ra se satisfazer. Instaura-se um  
+13 vício. E não é só a descarga de dopamina que importa aí. É  
+14 também a velocidade com a qual você obtém o efeito.  
+15 Cocaína inalável, por exemplo, sobe os níveis de dopamina  
+16 em 400%, mas essa descarga vem só 3 minutos após o  
+17 consumo. Já o cigarro, embora não cause tanta disrupção  
+18 neuronal, tem efeito praticamente instantâneo. Isso torna a  
+19 nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+20 metanfetaminas. Com uma perversidade adicional: ela não  
+21 altera nosso estado consciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-O trecho do livro *Ponciá* aborda, da narradora, o sentimento de
-A) cansaço após um dia exaustivo de trabalhos domésticos que marca sua rotina na cidade. | B) saudade de casa e de um passado feliz com os familiares que deixou na cidade grande. | C) dificuldade de adaptação a uma realidade marcada pela incessante busca por dignidade. | D) frustração pelo tempo perdido com sonhos de aquisição de riquezas materiais.
+(Disponível em: https://super.abril.com.br).
 
----
-P8083-Q002 | sugestão: A098-01
-futuro, Ponciá partiu no trem do outro  
-24 dia, pois tão cedo a máquina não voltaria ao povoado.  
-25 Nem tempo de se despedir do irmão teve. E agora,  
-26 ali deitada de olhos arregalados, penetrados no nada,  
-27 perguntava-se se valera a pena ter deixado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
-
-Os personagens apresentados pelo texto são  
-predominantemente masculinos e não recebem nomes próprios.  
-Isso ocorre porque
-A) são muitos homens e há dificuldade de nomeá-los, neutralizando-os para facilitar a compreensão do enredo. | B) há o interesse de destacar a força de uma mulher negra e as ações de mudanças em sua vida. | C) é uma história marcada pela subserviência dos personagens, servis à força de uma mulher determinada. | D) é a representação universal de brancos e negros que não se relacionam com a história da personagem.
+O objetivo do texto 1 é
+A) comparar o uso de cigarros eletrônicos em relação aos cigarros convencionais. | B) alertar para o problema grave de saúde pública causado pelo cigarro eletrônico. | C) descrever os benefícios dos cigarros eletrônicos se comparados aos convencionais. | D) promover a venda de cigarros convencionais por serem menos nocivos.
 
 ---
-P8083-Q003 | sugestão: A061-04
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
+P8058-Q002 | sugestão: A045-05
+ocidade com a qual você obtém o efeito.  
+15 Cocaína inalável, por exemplo, sobe os níveis de dopamina  
+16 em 400%, mas essa descarga vem só 3 minutos após o  
+17 consumo. Já o cigarro, embora não cause tanta disrupção  
+18 neuronal, tem efeito praticamente instantâneo. Isso torna a  
+19 nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+20 metanfetaminas. Com uma perversidade adicional: ela não  
+21 altera nosso estado consciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-A correspondência entre os conectores destacados e o sentido que denotam no trecho está devidamente estabelecida em:
+(Disponível em: https://super.abril.com.br).
 
-I. “**mas** coragem para morrer, **também** não tinha ainda”(linhas 06-07) — adversidade e adição.
-
-II. “**pois** os homens gastavam a vida trabalhando nas terras dos senhores, **e** depois a maior parte das colheitas ser entregue aos coronéis” (linhas 16-18) — explicação e finalidade.
-
-III. “a que todos se entregavam **para** amanhecer cada dia mais pobres, **enquanto** alguns conseguiam enriquecer-se a todo o dia” (linhas 19-21) — finalidade e transitoriedade.
-
-Estão corretas as complementações contidas em
-A) I e II apenas. | B) II e III apenas. | C) I e III apenas. | D) I, II e III.
-
----
-P8083-Q004 | sugestão: A099-01
- de se despedir do irmão teve. E agora,  
-26 ali deitada de olhos arregalados, penetrados no nada,  
-27 perguntava-se se valera a pena ter deixado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
-
-Sobre o termo destacado nos trechos: “ficou com o olhar encontrando o **nada** (linhas 02-03); “repleto de **nada** e de **nada**” (linha 10) e “ali deitada de olhos arregalados, penetrados no **nada**” (linha 26), é correto afirmar que
-A) se apresentam como substantivos, uma vez que a narradora individualiza o termo para exprimir o sentimento de desolação. | B) se referem a manifestações de pronome indefinido, porque há distinção de usos intencionais do sentimento expresso pela n | C) são adjetivos, pois denotam qualidades do sentimento vivenciado pela narradora. | D) são advérbios negativos, porque enfatizam o estado da narradora diante do sentimento de tristeza.
+No trecho “o usuário pode passar o dia inteiro mimando os neurônios” (linha 21-22), a expressão destacada apresenta a figura de linguagem
+A) antítese. | B) hipérbole. | C) ironia. | D) catacrese.
 
 ---
-P8083-Q005 | sugestão: A087-03
-cedo a máquina não voltaria ao povoado.  
-25 Nem tempo de se despedir do irmão teve. E agora,  
-26 ali deitada de olhos arregalados, penetrados no nada,  
-27 perguntava-se se valera a pena ter deixado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
+P8058-Q003 | sugestão: A045-05
+também a velocidade com a qual você obtém o efeito.  
+15 Cocaína inalável, por exemplo, sobe os níveis de dopamina  
+16 em 400%, mas essa descarga vem só 3 minutos após o  
+17 consumo. Já o cigarro, embora não cause tanta disrupção  
+18 neuronal, tem efeito praticamente instantâneo. Isso torna a  
+19 nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+20 metanfetaminas. Com uma perversidade adicional: ela não  
+21 altera nosso estado consciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-No trecho: “Ponciá partiu no **trem** do outro dia, pois tão cedo a **máquina** não voltaria ao povoado” (linhas 23-24), os termos destacados denotam a figura de linguagem denominada
-A) catacrese, porque não tem um significado específico entre os termos, e o segundo elemento foi usado de forma aleatória. | B) ironia, porque há a necessidade de mostrar termos com sentido contrário ao habitual para ilustrar a situação. | C) paradoxo, porque não há lógica entre os termos e, na expressão, causam estranhamento. | D) metonímia, porque houve a substituição para evitar repetição, marcando entre eles uma relação de proximidade.
+(Disponível em: https://super.abril.com.br).
 
----
-P8083-Q006 | sugestão: A096-04
-ado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
-
-Na passagem: “Estava cansada de tudo ali. De trabalhar o barro com a mãe, de ir e vir às terras dos brancos e voltar de mãos vazias. De ver a terra dos negros coberta de plantações, cuidadas pelas mulheres e crianças, pois os homens gastavam a vida trabalhando nas terras dos senhores, e depois a maior parte das colheitas ser entregue aos coronéis.” (linhas 12-18), evidencia-se
-A) coesão referencial catafórica, porque o termo “a vida” é apresentado inicialmente, antecipando o referente. | B) coesão referencial anafórica por meio da elipse verbal da expressão “estava cansada”, uma vez que apenas os complementos | C) substituição lexical, porque o enunciador trabalha com sinônimos, hiperônimos e hipônimos para retomar um mesmo referent | D) dêixis, uma vez que a referência situacional que aponta para o contexto, a exemplo do aqui e agora, são aspectos fundant
+O elemento destacado no trecho: “Lá dentro, ela ativa o  
+principal neurotransmissor do prazer” (linhas 7-8) faz referência a
+A) cérebro. | B) velocidade. | C) cigarro. | D) descarga.
 
 ---
-P8083-Q007 | sugestão: A096-04
- de se despedir do irmão teve. E agora,  
-26 ali deitada de olhos arregalados, penetrados no nada,  
-27 perguntava-se se valera a pena ter deixado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
+P8058-Q004 | sugestão: A045-05
+sciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-Em “Ponciá Vicêncio deitou-se na cama imunda ao lado d<u>**o**</u>  
-homem” (linhas 01-02) e “<u>**O**</u> homem gostava de dizer que ela era  
-pancada da ideia” (linhas 07-08), o efeito de sentido provocado  
-pelo uso do artigo está na
-A) demonstração do elemento a que se faz referência no texto, uma vez que diferencia esse personagem dos demais. | B) determinação de maneira vaga, indeterminada ou imprecisa do termo, podendo ser aplicado a outros elementos do texto. | C) indicação de um conjunto de seres ou uma espécie inteira de seres humanos. | D) exposição de recurso expressivo para reforçar enunciados com teor exclamativo.
+(Disponível em: https://super.abril.com.br).
 
----
-P8083-Q008 | sugestão: A096-04
-ria ao povoado.  
-25 Nem tempo de se despedir do irmão teve. E agora,  
-26 ali deitada de olhos arregalados, penetrados no nada,  
-27 perguntava-se se valera a pena ter deixado a sua terra. O  
-28 que acontecera com os sonhos tão certos de uma vida  
-29 melhor? Não eram somente sonhos, eram certezas!  
-30 Certezas que haviam sido esvaziadas no momento em que  
-31 perdera o contato com os seus. E agora feito morta-viva,  
-32 vivia.  
-EVARISTO, Conceição. *Ponciá Vicêncio*, 2003. p. 32-33.
+Acerca das informações do texto 1, avalie as afirmações a  
+seguir.
 
-No trecho “**Quando** Ponciá Vicêncio resolveu sair do povoado onde nascera, a decisão chegou forte e repentina.” (linhas 11-12), o elemento destacado apresenta-se como recurso linguístico  
-responsável por
-A) assegurar a progressão textual, estabelecendo temporalmente a sequência de eventos. | B) introduzir uma frase interrogativa indireta, denotando episódios de dúvida. | C) demonstrar uma concessão estabelecida pela quebra de expectativas da personagem. | D) estabelecer uma relação de proporcionalidade entre as ações elencadas no texto.
+I.  
+Os dados percentuais, presentes no texto, configuram-
+
+se como argumentos para assegurar os malefícios do
+
+cigarro eletrônico.
+
+II. O uso de um vocabulário com a presença de termos tais  
+como “dopamina” e “neurotransmissor” revelam a  
+natureza de uma notícia de divulgação científica.
+
+III. O texto faz uso de dados e de termos do campo  
+científico para certificar a segurança do consumo dos  
+vapes, pois não há alteração do estado de consciência  
+do usuário.
+
+É correto apenas o que se afirma em
+A) I e II. | B) I e III. | C) II e III. | D) I, II e III.
 
 ---
-P8083-Q009 | sugestão: A012-01
-ta complexidade narrativa, por apresentar personagens multifacetados e imprevisíveis.
+P8058-Q005 | sugestão: A045-05
+carga vem só 3 minutos após o  
+17 consumo. Já o cigarro, embora não cause tanta disrupção  
+18 neuronal, tem efeito praticamente instantâneo. Isso torna a  
+19 nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+20 metanfetaminas. Com uma perversidade adicional: ela não  
+21 altera nosso estado consciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-II. O enunciador utiliza o humor para suavizar um episódio simbólico do futebol brasileiro, que se configura como um elemento representativo da cultura e do esporte.
+(Disponível em: https://super.abril.com.br).
 
-III. No texto, são abordados elementos que estão além do futebol, a exemplo da atuação específica de jogadores, do financiamento e de uma possível infração ética por parte da seleção da Alemanha.
-
-IV. Para além da crítica sobre a derrota do Brasil para a Alemanha, o autor realiza paralelos entre o imaginável e o inimaginável, bem como suposições para atingir uma catarse coletiva em relação ao episódio.
-
-Está correto somente o que se afirma em
-A) I e III. | B) II e III. | C) I e IV. | D) II e IV.
-
----
-P8083-Q010 | sugestão: A012-01
- de um lado, portanto, não  
-69 valeram. O escore real, livre de qualquer intervenção  
-70 extrafutebol, foi 3 a 1. Um escore respeitável, com o qual  
-71 todos poderemos viver.
-
-72 FINAL  
-73 E Argentina e Alemanha farão a grande final, no  
-74 domingo. Todos torcendo pela América contra a Europa,  
-75 nossos irmãos continentais contra os nossos algozes,  
-76 nossos co-colonizados contra os senhores do mundo etc.  
-77 A esta altura, só nos resta a hipocrisia.
-
-VERÍSSIMO, Luis Fernando. Os Seis Minutos. In: *O Globo*, 30 ago.
-
-2025. Cultura. Acesso em: 31 ago. 2025.
-
-O texto 2 questiona como os torcedores podem reagir ao que é considerado inconcebível. Essa atitude é evidenciada pelo trecho:
-A) “A primeira coisa a fazer, já que o Thiago Silva não poderia jogar, era apresentar o David Luiz ao Dante”. (linhas 33-34 | B) “Ninguém se lembrou de checar sua documentação. E o Felipão não poderia saber que tinha convocado o Fred errado”. (linha | C) “Mas ainda estava dentro dos limites do concebível”. (linhas 51-52) | D) “Proponho o seguinte consolo: vamos descontar aqueles seis minutos em que os alemães fizeram quatro gols como uma invasã
+No trecho: “Já o cigarro, embora não cause tanta disrupção neuronal, tem efeito praticamente instantâneo. Isso torna a  
+nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+metanfetaminas” (linhas 17-20). A relação que o elemento  
+destacado estabelece é de
+A) condição. | B) concessão. | C) adição. | D) alternância.
 
 ---
-P8083-Q011 | sugestão: A012-01
-.
+P8058-Q006 | sugestão: A045-05
+cigarro, embora não cause tanta disrupção  
+18 neuronal, tem efeito praticamente instantâneo. Isso torna a  
+19 nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+20 metanfetaminas. Com uma perversidade adicional: ela não  
+21 altera nosso estado consciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-72 FINAL  
-73 E Argentina e Alemanha farão a grande final, no  
-74 domingo. Todos torcendo pela América contra a Europa,  
-75 nossos irmãos continentais contra os nossos algozes,  
-76 nossos co-colonizados contra os senhores do mundo etc.  
-77 A esta altura, só nos resta a hipocrisia.
+(Disponível em: https://super.abril.com.br).
 
-VERÍSSIMO, Luis Fernando. Os Seis Minutos. In: *O Globo*, 30 ago.
-
-2025. Cultura. Acesso em: 31 ago. 2025.
-
-O enunciador utiliza recursos expressivos para caracterizar o episódio narrado. No trecho “Mas se os alemães tivessem feito mais três gols, apenas mais três, entraríamos no terreno do fantástico, do inimaginável, da galhofa cósmica.” (linhas 54-56), observa-se, entre as orações, a relação semântica de
-A) contradição e consequência. | B) concessão e oposição. | C) condição e resultado. | D) proporção e comparação.
+As figuras de sintaxe são recursos associados à organização e à estrutura gramatical das frases que contribuem para a coesão textual. Assim, no trecho: “No Brasil, 20% dos jovens adultos já  
+experimentaram. Nos EUA, virou um problema de saúde pública  
+grave” (linhas 1-3), há a figura de sintaxe classificada como
+A) anacoluto. | B) elipse. | C) metáfora. | D) pleonasmo.
 
 ---
-P8083-Q012 | sugestão: A090-01
- FINAL  
-73 E Argentina e Alemanha farão a grande final, no  
-74 domingo. Todos torcendo pela América contra a Europa,  
-75 nossos irmãos continentais contra os nossos algozes,  
-76 nossos co-colonizados contra os senhores do mundo etc.  
-77 A esta altura, só nos resta a hipocrisia.
+P8058-Q007 | sugestão: A045-05
+íveis de dopamina  
+16 em 400%, mas essa descarga vem só 3 minutos após o  
+17 consumo. Já o cigarro, embora não cause tanta disrupção  
+18 neuronal, tem efeito praticamente instantâneo. Isso torna a  
+19 nicotina no mínimo tão viciante quanto cocaína, heroína ou  
+20 metanfetaminas. Com uma perversidade adicional: ela não  
+21 altera nosso estado consciente, então o usuário pode passar  
+22 o dia inteiro mimando os neurônios.
 
-VERÍSSIMO, Luis Fernando. Os Seis Minutos. In: *O Globo*, 30 ago.
+(Disponível em: https://super.abril.com.br).
 
-2025. Cultura. Acesso em: 31 ago. 2025.
-
-Os termos destacados na passagem: “Mas se <u>**os**</u><sup>1</sup> alemães  
-tivessem feito mais três gols, <u>**apenas mais três**</u><sup>2</sup>, entraríamos <u>**no**</u>  
-**terreno do fantástico, do inimaginável, da galhofa cósmica**<sup>3</sup>.”  
-(linhas 54-56) classificam-se respectivamente como
-A) adjunto adverbial<sup>1</sup>; predicativo do objeto<sup>2</sup>; adjunto adverbial<sup>3</sup>. | B) sujeito<sup>1</sup>; adjunto adnominal<sup>2</sup>; adjunto adnominal<sup>3</sup>. | C) adjunto adnominal<sup>1</sup>; aposto<sup>2</sup>; adjunto adverbial<sup>3</sup>. | D) objeto direto<sup>1</sup>; complemento nominal<sup>2</sup>; aposto<sup>3</sup>.
-
----
-P8083-Q013 | sugestão: A001-01
-Se p e q são números distintos que satisfazem a equação  
-z<sup>2</sup> – 2z + 2 = 0, então p<sup>2</sup> + q<sup>2</sup> é igual a
-A) –2. | B) –1. | C) 0. | D) 2.
+Em “Com uma perversidade adicional: ela não altera nosso estado consciente, então o usuário pode passar o dia inteiro  
+mimando os neurônios” (linhas 20-22), o termo destacado  
+estabelece, entre as orações, uma relação de
+A) adversidade. | B) alternância. | C) condição. | D) conclusão.
 
 ---
-P8083-Q014 | sugestão: A004-04
-O gráfico da função f : R → R, f(x) = 3x<sup>2</sup> + 2x –5 é uma  
-parábola. A equação da reta horizontal tangente a esta parábola é
-A) y = – \(\frac{1}{3}\) . | B) y = – \(\frac{16}{3}\) . | C) y = + \(\frac{16}{3}\) . | D) y = – \(\frac{5}{3}\) .
+P8058-Q008 | sugestão: A085-01
+stou aqui! estou  
+64 aqui! ". Mas, concentrado em sua essência, só se revela  
+65 quando os nossos sentidos estão aptos para descobrirem.  
+66 E que em silêncio nos oferece sua múltipla companhia,  
+67 generosa e invisível.  
+68 Oh! se vos queixais de solidão humana, prestai  
+69 atenção, em redor de vós, a essa prestigiosa presença, a  
+70 essa copiosa linguagem que de tudo transborda, e que  
+71 conversará convosco interminavelmente.  
+MEIRELES, Cecília. Da solidão. In: MEIRELES, Cecília. Janela Mágica. São Paulo: Global, 2016, pp. 71-74.
+
+A partir da leitura da crônica “Da solidão”, de Cecília
+
+Meireles, nota-se a presença dos seguintes elementos que  
+caracterizam o estilo da escritora:
+A) uso da estética neossimbolista devido à ressignificação da relação entre o ser e a natureza. | B) uso de muitos personagens para a composição de diferentes narrativas, apelando para elementos urbanos. | C) preocupação com uma estética parnasianista, devido à rigidez na escrita, e com as escolhas temáticas. | D) relação com o mundo material devido aos temas relacionados com as questões sociais.
 
 ---
-P8083-Q015 | sugestão: A007-03
-A medida do volume, em m<sup>3</sup>, de um cubo inscrito em uma  
-esfera cuja medida do raio é 1 m é igual a
-A) \(\frac{4}{3}\) \(\widehat{√3}\) . | B) \(\frac{8}{3}\) \(\widehat{√3}\) . | C) \(\frac{8}{9}\) \(\widehat{√3}\) . | D) \(\frac{4}{9}\) \(\widehat{√3}\) .
+P8058-Q009 | sugestão: A085-01
+e  
+62 ignorado, sem que por isso deixe de existir; que não faz da  
+63 sua presença um anúncio exigente " Estou aqui! estou  
+64 aqui! ". Mas, concentrado em sua essência, só se revela  
+65 quando os nossos sentidos estão aptos para descobrirem.  
+66 E que em silêncio nos oferece sua múltipla companhia,  
+67 generosa e invisível.  
+68 Oh! se vos queixais de solidão humana, prestai  
+69 atenção, em redor de vós, a essa prestigiosa presença, a  
+70 essa copiosa linguagem que de tudo transborda, e que  
+71 conversará convosco interminavelmente.  
+MEIRELES, Cecília. Da solidão. In: MEIRELES, Cecília. Janela Mágica. São Paulo: Global, 2016, pp. 71-74.
+
+No texto 2, o eu lírico demonstra sentir-se
+A) eufórico, porque está diante de uma descoberta acerca de um fato da vida. | B) entediado, porque se encontra sem saída ante as situações cotidianas. | C) melancólico, porque estabelece uma relação íntima do homem com suas inquietações. | D) aliviado, porque todas as dúvidas e angústias existenciais foram sanadas.
 
 ---
-P8083-Q016 | sugestão: A003-07
-Se a, b e c são as raízes da equação x<sup>3</sup> – 3x<sup>2</sup> + 4x – 2 = 0, então
+P8058-Q010 | sugestão: A085-01
+ado, sem que por isso deixe de existir; que não faz da  
+63 sua presença um anúncio exigente " Estou aqui! estou  
+64 aqui! ". Mas, concentrado em sua essência, só se revela  
+65 quando os nossos sentidos estão aptos para descobrirem.  
+66 E que em silêncio nos oferece sua múltipla companhia,  
+67 generosa e invisível.  
+68 Oh! se vos queixais de solidão humana, prestai  
+69 atenção, em redor de vós, a essa prestigiosa presença, a  
+70 essa copiosa linguagem que de tudo transborda, e que  
+71 conversará convosco interminavelmente.  
+MEIRELES, Cecília. Da solidão. In: MEIRELES, Cecília. Janela Mágica. São Paulo: Global, 2016, pp. 71-74.
+
+O recurso que classifica o texto 2 como uma crônica é a
+A) narrativa de um fato cotidiano sob a ótica individual. | B) marcação do tempo passado de cunho historicizante. | C) descrição do espaço narrativo com apuro de detalhes. | D) predomínio de argumentos, dados e hierarquização de fatos.
+
+---
+P8058-Q011 | sugestão: A085-01
+rirem.  
+66 E que em silêncio nos oferece sua múltipla companhia,  
+67 generosa e invisível.  
+68 Oh! se vos queixais de solidão humana, prestai  
+69 atenção, em redor de vós, a essa prestigiosa presença, a  
+70 essa copiosa linguagem que de tudo transborda, e que  
+71 conversará convosco interminavelmente.  
+MEIRELES, Cecília. Da solidão. In: MEIRELES, Cecília. Janela Mágica. São Paulo: Global, 2016, pp. 71-74.
+
+A expressão destacada no trecho “Façamo-nos também  
+desse modo videntes: olhemos devagar para a cor das paredes, o desenho das cadeiras, a transparência das vidraças, os dóceis  
+panos tecidos sem maiores pretensões.” (linhas 28-31) pode ser  
+substituída sem mudança de sentido por
+A) entretanto. | B) mas. | C) porque. | D) ainda.
+
+---
+P8058-Q012 | sugestão: A085-01
+ sem que por isso deixe de existir; que não faz da  
+63 sua presença um anúncio exigente " Estou aqui! estou  
+64 aqui! ". Mas, concentrado em sua essência, só se revela  
+65 quando os nossos sentidos estão aptos para descobrirem.  
+66 E que em silêncio nos oferece sua múltipla companhia,  
+67 generosa e invisível.  
+68 Oh! se vos queixais de solidão humana, prestai  
+69 atenção, em redor de vós, a essa prestigiosa presença, a  
+70 essa copiosa linguagem que de tudo transborda, e que  
+71 conversará convosco interminavelmente.  
+MEIRELES, Cecília. Da solidão. In: MEIRELES, Cecília. Janela Mágica. São Paulo: Global, 2016, pp. 71-74.
+
+No texto 2, o eu lírico, apresenta o estado de solidão como
+A) um estado de júbilo, pois não há saída para a situação em que todos se encontram. | B) uma frivolidade, pois não é algo merecedor da atenção de todos. | C) um estado de atenção, pois concentrar-se faz ver a companhia que cerca. | D) uma constante de alegria, pois é preciso sentimentos felizes em todos os lugares.
+
+---
+P8058-Q013 | sugestão: A012-01
+Uma criança e um adulto perderam, cada um, 5% de seu  
+peso. Se a média aritmética das perdas de peso é 2,4 kg e se,  
+inicialmente, o adulto pesava 80 kg, então o peso inicial da criança era
+A) 18 kg. | B) 12 kg. | C) 16 kg. | D) 14 kg.
+
+---
+P8058-Q014 | sugestão: A006-01
+Em um relógio analógico circular usual, quando a hora  
+observada é 6h20min, a medida em graus do menor ângulo entre o ponteiro das horas e o ponteiro dos minutos é
+A) 68. | B) 62. | C) 65. | D) 70.
+
+---
+P8058-Q015 | sugestão: A006-09
+Uma plantação de alface ocupa uma área de forma
+
+retangular. Essa área é tal que a distância entre seus cantos  
+opostos é 150 m, e a medida do menor ângulo entre suas diagonais é 60 graus. Então, a medida, em m², da área considerada é
+A) 5625\(\overline{√2}\). | B) 5620\(\overline{√3}\). | C) 5615\(\overline{√2}\). | D) 5625\(\overline{√3}\).
+
+---
+P8058-Q017 | sugestão: A003-07
+Ao dividirmos o polinômio P(x) = x<sup>6</sup> – 1 por x + 2, obtemos o resto R e o quociente Q(x). O resto da divisão de Q(x) por x – 1 é  
+igual a
+A) – 31. | B) – 61. | C) – 41. | D) – 21.
+
+---
+P8058-Q019 | sugestão: A007-04
+Uma piscina localizada na cobertura de um edifício
+
+residencial possui, internamente, a forma de um paralelepípedo  
+retangular, com base plana horizontal. Se as medidas das linhas  
+diagonais das faces laterais e da base interna da piscina são,  
+respectivamente, 5 m, 4√2 m e 5 m, então a capacidade máxima  
+de recebimento de água no interior da piscina, em litros, é de
+A) 25.000. Nota: 1 litro equivale a 1 dm<sup>3</sup>. | B) 64.000. | C) 36.000. | D) 48.000.
+
+---
+P8058-Q020 | sugestão: A001-01
+Quantos são os números inteiros positivos com três dígitos nos quais aparecem apenas os algarismos 1, 3 e 5, repetidos ou  
+não, que são divisíveis por 5?
+A) 6. | B) 15. | C) 9. | D) 12.
+
+---
+P8058-Q021 | sugestão: A009-01
+Considere um plano com o sistema de coordenadas
+
+cartesianas ortogonal usual, onde a unidade de medida usada nos eixos coordenados é o cm. Nesse plano, a equação  
+x<sup>2</sup> + y<sup>2</sup> – 8x – 8y + 7 = 0 representa uma circunferência cuja  
+interseção com os eixos coordenados são os pontos M, N, P e Q.  
+Pode-se afirmar corretamente que a medida da área do  
+quadrilátero convexo MNPQ, em cm<sup>2</sup>, é igual a
+A) 24. | B) 36. | C) 25. | D) 35.
+
+---
+P8058-Q023 | sugestão: A064-01
+Das 16 primeiras vilas criadas no Ceará, apenas 4 delas
+
+(Aquiraz – 1699; Fortaleza – 1725; Aracati – 1747 e Caucaia – 1750) estavam diretamente no litoral ou bem próximo dele. As demais 12 vilas mais antigas localizavam-se sertão adentro, próximas a cursos d’água ou em regiões serranas (Icó – 1735; Viçosa do Ceará – 1759; Baturité – 1762; Crato – 1762; Sobral – 1766; Granja – 1776; Quixeramobim – 1789; Guaraciaba do Norte – 1791; Russas – 1799; Tauá – 1801; Jardim – 1814 e Lavras da Mangabeira – 1816).
+
+Esse aspecto da ocupação do espaço cearense se deveu
+A) à ação dos coronéis que conduziram a política local desde o início da colonização, voltando as atenções do Estado para a | B) ao desenvolvimento de uma grande atividade de produção canavieira nos sertões cearenses, que apresentam clima quente e c | C) aos esforços dos bandeirantes, que, na busca por metais e pedras preciosas fundaram povoados que resultaram nas vilas e  | D) à pecuária, atividade subsidiária da produção açucareira, que se expandiu para o interior das capitanias, pois o litoral
+
+---
+P8058-Q024 | sugestão: A094-03
+Enquanto Tomás Antônio Gonzaga, sob o pseudônimo de Critilo, escrevia as Cartas Chilenas, obra satírica em que criticava a corrupção do governo local, Cláudio Manuel da Costa produzia obras que inauguraram o Arcadismo na Colônia. Esses dois representantes da cultura brasileira foram
+A) deputados da Assembleia Constituinte, que, depois de dissolvida por D. Pedro I, conduziu o país a revoltas como a Confed | B) membros do Areópago de Itambé, primeira loja maçônica fundada no Brasil e que foi importante na Revolução Pernambucana d | C) participantes da Inconfidência Mineira, movimento que pretendia a autonomia da região das Minas Gerais em relação à Coro | D) componentes do Partido Conservador que organizaram a mudança na lei que garantiu a maioridade de D. Pedro II com menos d
+
+---
+P8058-Q025 | sugestão: A052-02
+No século XVII, muitas pessoas, fugindo da pobreza e das perseguições religiosas na Europa, atravessaram o Atlântico em direção a uma nova terra prometida. Essa terra prometida viria a ser os Estados Unidos da América. Sobre a colonização dos Estados Unidos assinale a alternativa FALSA.
+A) O fluxo migratório para a América era composto de pequenos burgueses, elementos da nobreza e camadas populares. | B) Os imigrantes construíram, na América Inglesa, colônias que eram entidades separadas, marcadas por uma forte individuali | C) A Inglaterra, enfraquecida pelas divisões político-religiosas, não conseguiu explorar suas colônias da mesma forma que a | D) A maioria dos trabalhadores do início da colonização norte-americana eram oriundos da África e chegaram à América como e
+
+---
+P8058-Q026 | sugestão: A049-03
+A História da Grécia se divide em vários períodos: Pré-
+
+Homérico, Homérico, Arcaico, Clássico e Helenístico. Sobre esses períodos, é correto afirmar que
+A) a formação da pólis e o movimento de colonização grega ocorreram durante o período Clássico. | B) as Guerras Médicas e a expansão econômica com um maior desenvolvimento do comércio e do artesanato ocorreram durante o p | C) a bipolarização entre Atenas e Esparta, assim como a guerra do Peloponeso, ocorreram durante o período Clássico. | D) a ruralização, a ausência de escrita e a formação dos genos são características do período Pré-Homérico.
+
+---
+P8058-Q027 | sugestão: A058-05
+Durante o movimento denominado “Diretas Já”, ocorrido em todo o Brasil entre os anos de 1983 e 1984, um enorme contingente de cidadãos envolveu-se nas manifestações. Nas dezenas de comícios realizados nas principais cidades do país, aqueles eventos contaram com a participação de políticos, artistas renomados, jogadores de futebol famosos, líderes sindicais, representantes estudantis e jornalistas. Sobre esse momento da história política brasileira, é correto afirmar que
+A) teve como objetivo tentar impedir a implantação do Ato Institucional nº 5 (AI-5), que estabelecia o fechamento do Congre | B) objetivava retomar o sistema de voto direto para o cargo de Presidente da República a partir da aprovação da Proposta de | C) ocorreu como uma tentativa de barrar a Proposta de Emenda Constitucional (PEC) nº 16, que alteraria a Constituição, abri | D) teve como foco apoiar o processo de impeachment, por crime de responsabilidade, contra o então presidente Fernando Collo
+
+---
+P8058-Q028 | sugestão: A049-04
+No ano de 395, o Imperador Teodósio decidiu pela divisão política dos territórios sob seu governo. O Império Romano do Ocidente tinha capital em Milão (posteriormente transferida para Roma), e o Império Romano do Oriente tinha capital em Constantinopla. O Império Romano do Ocidente cairia sob as invasões bárbaras do século V, e o Império Romano do Oriente sobreviveria como o Império Bizantino. Sobre o Império Bizantino assinale a alternativa correta.
+A) A sociedade bizantina era predominantemente rural, e sua economia era centrada na produção em grandes latifúndios trabal | B) A dignidade espiritual do imperador bizantino não era de modo algum inferior à sua força temporal. Era o vigário de Deus | C) Entre os movimentos religiosos do Império Bizantino, destaca-se o monofisita, que proibia o uso de imagens nos templos. | D) Na sociedade bizantina, o Estado exercia pouco controle da economia, que ficava a cargo de múltiplos agentes econômicos:
+
+---
+P8058-Q029 | sugestão: A058-01
+grande amigo do Ceará, que tantos benefícios fizera a essa província, mandando construir açudes no sertão, reconstruindo o passeio público, ativando as obras do porto, facilitando a emigração, prodigalizando esmolas, e, finalmente, introduzindo em Fortaleza certos costumes parisienses, como por exemplo, o sistema de passear a cavalo a chouto, de aparar a cauda aos animais de sela. Lembrava as qualidades do fidalgo paulista…”
+
+CAMINHA, Adolfo. A Normalista. Rio de Janeiro: Editora Três, 1973. p. 180- 181. (Texto adaptado ao Novo Acordo Ortográfico)
+
+O trecho em destaque, que trata da morte do presidente da província do Ceará, Antônio Caio Prado, se refere ao período da história correspondente
+A) ao processo de remodelamento e disciplinarização dos espaços urbanos a partir do século XIX, tomando como modelo as cida | B) às mudanças estruturais promovidas após a Revolução de 1930 com a instituição dos governos dos interventores indicados p | C) às transformações promovidas pelo governo imperial após a proclamação da República e o estabelecimento de um governo aut | D) ao início do período imperial, quando o governo cearense passou da mão dos coronéis donos de terra para os nobres.
+
+---
+P8058-Q030 | sugestão: A054-05
+“[...] Como observou o grande filósofo Thomas Hobbes, a guerra consiste não só na Batalha, ou no ato de lutar: mas num período [...]. A Guerra Fria entre os EUA e a URSS, que dominou o cenário internacional na segunda metade do breve século XX, foi sem dúvida um desses períodos. Gerações inteiras se criaram à sombra de batalhas nucleares globais que, acreditava-se firmemente, podiam estourar a qualquer momento e devastar a humanidade”.
+
+Hobsbawm, Eric. A Era dos Extremos: o breve século XX: 1914-1991. São
+
+Paulo: Companhia das Letras, 1995.
+
+Sobre o período conhecido como Guerra Fria, assinale a alternativa correta.
+A) Em 1947, os Estados Unidos formularam a Doutrina Truman, que previa a ajuda econômica para reconstruir a Europa devastad | B) Em 1947, foi aprovada uma nova orientação para a política externa dos Estados Unidos, de que o comunismo deveria ser com | C) A corrida armamentista entre os Estados Unidos e a União Soviética reforçou o complexo militar americano, que já era gra | D) Em 1946, Winston Churchill, cunhou o termo “cortina de ferro” para designar o controle da URSS sobre a Europa Oriental.
+
+
+---
+P8058-Q031 | sugestão: A061-04
+iada  
+quando se observa a sua ocorrência em outros biomas, como o Pampa na metade sul e oeste do Rio Grande  
+do Sul, e na vegetação campestre do Planalto Sul- Brasileiro, onde faz parte do bioma Mata Atlântica.
+
+II. O termo “estepe” é utilizado para designar campos  
+sob a ação do clima onde a baixa precipitação durante  
+a estação quente impede o crescimento de vegetação florestal, o que não é o caso no Sul do Brasil.
+
+III. A aparência geral dos Campos, ou seja, sua fisionomia,  
+é determinada, em grande parte, pela estrutura da vegetação e, de modo particular, pelo grau de  
+cobertura, pela altura do estrato arbóreo e pela  
+presença de espécies lenhosas.
+
+Está correto o que se afirma em
+A) I, II e III. | B) II e III apenas. | C) I e III apenas. | D) I e II apenas.
+
+---
+P8058-Q033 | sugestão: A061-02
+No Ceará, as chamadas serras úmidas representam
+
+expressões dos principais maciços residuais cristalinos que consistem significativamente em brejos de altitude. Nesse contexto, estão as serras de Baturité e da Meruoca, por exemplo. Sobre as serras úmidas do Ceará, é correto afirmar que
+A) a Serra úmida de Uruburetama está posicionada a aproximadamente 500 km a oeste de Fortaleza e consiste em um maciço mont | B) a Serra da Meruoca está posicionada a oeste do baixo vale do rio Acaraú, próximo à cidade de Sobral, com altimetria entr | C) a Serra de Baturité está posicionada ao sul da cidade de Fortaleza e consiste em um modesto maciço montanhoso de formato | D) a análise geossistêmica e ecodinâmica das serras úmidas, como a Serra do Machado, das Matas e da Pedra Branca, aponta qu
+
+---
+P8058-Q034 | sugestão: A061-04
+a e suas fontes de geração são elementos que têm se mostrado determinantes para o desenvolvimento das atividades humanas ao longo do tempo. Sobre as principais fontes de energia, analise as afirmações.
+
+I. Apesar de ser mais sustentável, a produção de energia eólica ainda realiza emissões de CO<sub>2</sub> superiores a 80 toneladas por km<sup>2</sup>.
+
+II. Brasil e EUA são, respectivamente, os maiores produtores de energia fotovoltaica do mundo, com  
+uma capacidade instalada que ultrapassa os 253,8 GW.
+
+III. Os biocombustíveis são combustíveis não fósseis produzidos a partir de uma origem biológica. O etanol utilizado nos automóveis brasileiros é um exemplo.
+
+Está correto o que se afirma em
+A) II e III, apenas. | B) I e III, apenas. | C) III, apenas. | D) II, apenas.
+
+---
+P8058-Q035 | sugestão: A062-01
+região do planeta, cuja mancha de 80 mil toneladas de lixo resulta do acúmulo de detritos, principalmente de plásticos, a qual se concentra em uma área de 1,6 milhão de km<sup>2</sup>, equivalente a cerca de mais de duas vezes o território da França. Estudo divulgado em 2016 pelo Fórum Econômico Mundial de Davos afirmou que até 2050 os oceanos terão mais pedaços de microplásticos do que de peixes.”
+
+Ilha de lixo no Oceano Pacífico é 16 vezes maior do que se imaginava.
+
+Galileu, 28 mar. 2018.
+
+Com base na descrição geográfica do exemplo do grave problema ambiental citado no texto, assinale a assertiva que contém a perspectiva geográfica e política adequada ao enfrentamento dessa problemática.
+A) A problemática do lixo oceânico diz respeito eminentemente à origem dos resíduos, devendo unicamente cada país adotar sé | B) A impossibilidade de rastreamento da origem dos resíduos que são levados pelas correntes marítimas impede medidas e enfr | C) Ainda que seja difícil ou até impossível detectar a origem de grande parte desses resíduos e culpabilizar e responsabili | D) Essa problemática adquiriu escalas transfronteiriças em águas oceânicas, e seu enfrentamento envolve responsabilidades a
+
+---
+P8058-Q036 | sugestão: A068-01
+A respeito da área de litígio entre os estados do Ceará e Piauí, o geógrafo Silvio Morais afirma que "A imprecisão dos limites em questão, por força da lei, gera controvérsias e cria uma série de interpretações errôneas sobre a divisa desses territórios, o que levou a um processo de ocupação irregular e incerto ao longo do tempo". Face ao exposto, assinale a assertiva correta do ponto de vista geográfico, no que diz respeito aos sujeitos envolvidos nessa disputa.
+
+Litígio CE/PI: questão técnica e de bom-senso. Silvio Morais, Jornal O Povo,
+
+Fortaleza. 17 ago. 2022.
+A) Novas tecnologias, como imagens de satélites e drones, levantamentos com GPS e programas de modelagem tridimensional de  | B) A disputa judicial pelo território na área de litígio deve envolver as populações diretamente afetadas, seu sentimento d | C) A melhor definição geográfica dos limites foi dada em 1920 com base em uma linha traçada no topo dos espigões divisores  | D) Os limites corretos foram precisamente fundamentados e definidos em um memorial descritivo, tendo por base uma lei origi
+
+---
+P8058-Q037 | sugestão: A002-03
+2, o LabCidade produziu leituras cartográficas que abrangem dimensões não exploradas nos mapas que foram publicados na imprensa [...]. As maiores diferenças a favor de Lula ocorrem no Amazonas e no interior da região Nordeste, mas também há áreas com mais votos em Lula no Rio Grande do Sul e em Minas Gerais. Nas áreas rurais de São Paulo, Mato Grosso do Sul e Goiás, o voto bolsonarista tem uma vantagem menor sobre o voto em Lula. Bolsonaro tem vantagem mais ampla na chamada fronteira agrícola (norte de Mato Grosso e Rondônia) e também nos estados de Roraima e no litoral de Santa Catarina”.
+
+Mapas eleitorais mostram vitórias de Lula e Bolsonaro, mas escondem
+
+disputas, Labcidade. 5 out. 2022.
+A) Um método de representação amplamente empregado é a classificação de regiões pelo candidato vitorioso, em que municípios | B) É necessário reconhecer que não existem municípios nem bairros completamente conquistados por um candidato, mas que todo | C) As formas tradicionais de representação cartográfica comunicam que vastas áreas têm uma expressividade muito grande na e | D) Não importa quão acirrada ou concentrada seja uma disputa eleitoral dentro de territórios representados, pois, uma vez q
+
+---
+P8058-Q038 | sugestão: A064-01
+Assinale a alternativa que contém a afirmativa correta
+
+atinente ao processo de urbanização.
+A) A urbanização como processo passou a existir após a Revolução Industrial sob o modo de produção capitalista, pois, antes | B) Apesar de a urbanização ser um processo que, há muito tempo, vem ocorrendo no mundo à medida que o homem produz e se rep | C) Ao completar seu curso histórico planetário, a urbanização foi ultrapassada pelo processo de metropolização, tanto em di | D) Apesar do avanço do processo de urbanização e, mesmo, da metropolização, o espaço geográfico não é somente urbano, exist
+
+---
+P8058-Q039 | sugestão: A019-02
+Um motociclista trafega pela avenida Rogaciano Leite em sua motocicleta Harley-Davidson. Ao entrar em um túnel, o motociclista percebe uma diferença no som produzido pelo escapamento de sua motocicleta em virtude da reflexão do som nas paredes do túnel. O fenômeno físico associado a essa percepção do som é explicado pela
+A) reverberação. | B) difração. | C) absorção. | D) interferência.
+
+---
+P8058-Q040 | sugestão: A018-04
+Com as frequentes reduções de temperatura no Sul do
+
+Brasil, consumidores passam a procurar por aquecedores elétricos. Dentre os diversos modelos de aquecedores disponíveis, destacam-se os termoventiladores cerâmicos ou halógenos. De modo a manter um ambiente aquecido a 20ºC, um consumidor faz uso de um aquecedor elétrico de 2000W. Suponha que a temperatura é uniforme através de toda a sala e que o calor é cedido para o meio exterior unicamente devido à presença de uma janela de vidro de 1m² e de 10mm de espessura. Sabendo que o vidro apresenta uma condutividade térmica típica de 0,2cal/(s.°C.m) e que, para efeito de cálculo, 1cal = 4J, a temperatura no meio exterior à sala em °C é de
+A) – 5. | B) – 20. | C) – 15. | D) – 30.
+
+---
+P8058-Q041 | sugestão: A014-03
+a partir de uma base de lançamento. Os foguetes e suas bases de lançamento são confeccionados de forma individual ou em equipes com até três componentes que, em geral, fazem uso de material de baixo custo. Durante um evento da MOBFOG, duas equipes resolveram adotar como estratégia de competição a utilização, em seus lançamentos, de foguetes de mesma massa, mesma velocidade de lançamento e ângulos de lançamento complementares, ou seja, uma vez conhecido o ângulo de lançamento de uma das equipes, a equipe rival utilizará o complementar desse ângulo. Desprezando-se a resistência do ar e considerando que os foguetes utilizados pelas duas equipes tenham dimensões desprezíveis, é correto dizer que
+A) os foguetes terão alcances diferentes. | B) o tempo de permanência no ar é o mesmo para os dois foguetes. | C) o foguete com maior ângulo de lançamento possui maior energia cinética na altura máxima. | D) a soma das alturas máximas atingidas pelos foguetes independe dos ângulos de lançamento.
+
+---
+P8058-Q042 | sugestão: A007-01
+izados frequentemente em sessões de terapia ocupacional, de modo a desenvolver competências físicas e cognitivas em crianças. Esse tipo de brinquedo pode apresentar peças simples, coloridas ou de diferentes formas geométricas. Um terapeuta ocupacional, com o intuito de estimular a coordenação motora de uma criança, propõe como atividade a construção de uma torre com blocos cúbicos de peso P idênticos e de aresta A. A construção da torre deve ser realizada empilhando os blocos cúbicos que estão originalmente  
+espalhados no chão de forma individual uns sobre os outros. O  
+trabalho total realizado pela criança e necessário para a construção de uma torre formada por cinco blocos é expresso por
+A) PA. | B) 15PA. | C) 10PA. | D) Nulo.
+
+---
+P8058-Q043 | sugestão: A013-01
+O sistema de unidades CGS (centímetro-grama-segundo) foi proposto em 1832 pelo matemático Carl Friedrich Gauss. Por ser  
+inconveniente do ponto de vista prático, esse sistema foi  
+substituído internacionalmente, para propósitos científicos, pelo  
+sistema MKS (metro-kilograma-segundo). Um estudante deseja  
+fazer uso de um novo sistema de unidades no qual a unidade  
+padrão de comprimento é 5 cm, ao passo que a unidade padrão  
+para massa é 20 g. Um objeto cuja densidade no sistema CGS seja  
+dada por 8 g/cm³ terá, no novo sistema adotado pelo estudante,  
+um valor numérico dado por
+A) 4. | B) 50. | C) 8. | D) 100.
+
+---
+P8058-Q044 | sugestão: A019-03
+fazer uso de uma balança inercial. Uma balança inercial é  
+constituída de uma suspensão elástica e um assento sobre o qual  
+repousa o objeto cuja massa se deseja determinar. O dispositivo  
+assim descrito funcionará como um sistema massa-mola usual e  
+terá sua frequência natural de oscilação modificada pela presença  
+do objeto colocado sobre o assento. Em estações espaciais, esse  
+equipamento é utilizado para medir a massa da tripulação. Na  
+ausência do tripulante, a balança oscila com uma frequência  
+natural de 2Hz. Sabendo que o assento do dispositivo tem massa  
+de 25kg e que, na presença do tripulante, este passa a oscilar com  
+uma frequência de 1Hz, a massa em kg do tripulante é
+A) 125. | B) 75. | C) 100. | D) 50.
+
+---
+P8058-Q045 | sugestão: A021-05
+ça de potencial  
+entre os terminais deles, um estudante resolve montar um circuito simples com capacitores de valores C e 2C, ambos de placas  
+paralelas. O circuito consiste em conectar os capacitores C e 2C em paralelo e, em seguida, o conjunto assim formado é conectado aos terminais de uma bateria capaz de estabelecer uma diferença de  
+potencial V entre os terminais da associação. A seguir, a bateria é  
+desconectada do conjunto, e um material de constante dielétrica K é introduzido entre as placas do capacitor C, resultando em um  
+novo valor da diferença de potencial entre os terminais da  
+associação. A combinação que expressa o novo valor do potencial  
+em termos de K e V é dada por
+A) 2V/(K+2). | B) 3V/(K+3). | C) V/(K+2). | D) 3V/(K+2).
+
+---
+P8058-Q047 | sugestão: A028-01
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
 
 [figura]
 
-o valor de log<sub>\(\frac{1}{2}\)</sub> (\(\frac{2}{a}\) + \(\frac{2}{b}\) + \(\frac{2}{c}\)) é igual a
-A) – 2. | B) – 1. | C) 0. | D) 1.
+As fórmulas estruturais dos compostos orgânicos revelam  
+que o elemento químico carbono poderá efetuar
+
+I.  
+quatro ligações simples (carbono sp<sup>3</sup>).
+
+II. duas ligações simples e uma ligação dupla (carbono sp<sup>2</sup>)
+
+III. uma ligação simples e uma ligação tripla (carbono sp).
+
+IV. duas ligações duplas (carbono sp).
+
+Com relação aos tipos de átomo de carbono, assinale a opção  
+FALSA.
+A) Carbono sp<sup>3</sup> – apresenta quatro orbitais híbridos, todos iguais, dispostos tetraedricamente, formando entre si | B) Carbono sp<sup>2</sup> – apresenta um orbital p puro e três orbitais híbridos, dispostos trigonalmente, formando entre s | C) Carbono sp – apresenta dois orbitais p puros e dois orbitais híbridos, dispostos linearmente, formando entre si ângulo d | D) Carbono sp – apresenta dois orbitais p puros e dois orbitais híbridos, dispostos tetraedricamente, formando entre si âng
 
 ---
-P8083-Q017 | sugestão: A009-01
-No plano, com o sistema de coordenadas cartesianas usual,  
-usando o metro como unidade de comprimento, se os pontos  
-M = (0, 3√3), P = (– w, 0) e Q = (w, 0), w > 0 são os vértices de um  
-triângulo equilátero e pertencem ao gráfico da função real de  
-variável real f(x) = Kx<sup>2</sup> + 3√3 , então é correto afirmar que o valor  
-de K, em metros, é
-A) \(-\frac{\sqrt{3}}{2}\). | B) \(-\frac{\sqrt{3}}{3}\). | C) \(-\frac{\sqrt{2}}{3}\). | D) \(-\frac{\sqrt{2}}{2}\).
-
----
-P8083-Q018 | sugestão: A006-01
-Em relação a um triângulo cujas medidas dos lados são respectivamente 3 m, 5 m e 7 m, pode-se afirmar corretamente que a soma das medidas, em graus, dos seus dois menores ângulos internos é igual a
-A) 50. | B) 60. | C) 70. | D) 80.
-
----
-P8083-Q019 | sugestão: A010-01
-A quantidade de números com cinco dígitos distintos formados com os algarismos 1, 3, 4, 6 e 7 que são menores do que 60 000 é
-A) 46. | B) 58. | C) 72. | D) 81.
-
----
-P8083-Q020 | sugestão: A006-09
-[figura]
-
-Se XYZW é um quadrado cuja medida do lado é 2 cm e cujo  
-centro é o ponto P, então a medida, em cm<sup>2</sup>, da área do triângulo  
-isósceles YPK, cuja base é o segmento YP e cujo vértice K está no  
-prolongamento do lado WX do quadrado, é igual a
-A) 1,8. | B) 1,6. Veja que o segmento YP está contido | C) 1,5. | D) 1,4.
-
----
-P8083-Q021 | sugestão: A003-05
-Se (x, y, z) é a solução da equação matricial \(\begin{bmatrix}1&1&1\\2&2&1\\1&2&1\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\7\\8\end{bmatrix}\), então o produto x.y.z é igual a
-A) – 4. | B) – 8. | C) – 10. | D) – 6.
-
----
-P8083-Q022 | sugestão: A004-06
-Usando-se as propriedades dos logaritmos, é correto concluir que o valor da expressão log<sub>8</sub> 2 – log<sub>6</sub> 216 + log<sub>81</sub>3 + log<sub>10</sub> 1  
-é igual a  
-29
+P8058-Q048 | sugestão: A032-05
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
 
 [figura]
 
-Note: loga b ≡ logaritmo de b na base a.
-A) – ↔ . 12 7 | B) – ↔ . 12 5 | C) – ↔ . 12 19 | D) – ↔ . 12
+É comum, nas grandes comemorações, como aniversários e passagens de um ano para outro (Réveillon) usar fogos de artifício, cuja reação química é a seguinte:
+
+3KCℓO<sub>4</sub> + 8Aℓ → 3KCℓ + 4Aℓ<sub>2</sub>O<sub>3</sub> + energia luminosa
+
+Nessa reação, o
+A) KCℓO<sub>4</sub> é oxidante. | B) Aℓ sofre redução. | C) KCℓ é redutor. | D) Aℓ<sub>2</sub>O<sub>3</sub> sofre oxidação.
 
 ---
-P8083-Q023 | sugestão: A011-01
-seja verdadeiro ou falso o que se afirma a seguir:
+P8058-Q049 | sugestão: A033-04
+sup> M<sup>+</sup> ou R – COO<sup>–</sup> NH<sub>4</sub><sup>+</sup>.
 
-( ) Os periecos eram a classe dominante, formada
+II. Os ésteres correspondem a compostos orgânicos  
+derivados dos ácidos carboxílicos pela substituição do  
+hidrogênio ionizável por um radical e são identificados  
+pela fórmula geral R – COH – R.
 
-provavelmente pelas famílias dos conquistadores
+III. Os nitrocompostos correspondem a compostos orgânicos  
+que apresentam, em sua estrutura, o grupo funcional NO<sub>2,</sub>  
+denominado grupo nitro, e são identificados pela fórmula geral R – NO<sub>2</sub>.
 
-dórios.
+IV. As isonitrilas correspondem a compostos orgânicos que  
+apresentam, em sua estrutura, o grupo funcional NC,  
+denominado isocianeto, e são identificados pela fórmula  
+geral R – NC.
 
-( ) Os hilotas eram a massa da população trabalhadora  
-que habitava nas terras que o Estado havia  
-conquistado.
-
-( ) O órgão político mais importante em Esparta era a
-
-Apela, ou assembleia do povo, composta pelos
-
-cidadãos maiores de 30 anos.
-
-( ) Esparta, no final do século VI, dominou quase todo o
-
-Peloponeso, formando então, com outras cidades-
-
-estados, a Liga do Peloponeso.
-
-( ) A classe dominante era proibida de se dedicar a  
-qualquer atividade que não fosse a política e a guerra.  
-A sequência correta, de cima para baixo, é:
-A) V, F, F, V, F. | B) F, V, V, F, V. | C) F, V, F, V, V. | D) V, F, V, F, F.
+É correto o que se afirma em
+A) I e II, apenas. | B) II, III e IV, apenas. | C) I, III e IV, apenas. | D) I, II, III e IV.
 
 ---
-P8083-Q024 | sugestão: A012-03
-O texto a seguir diz respeito às invasões que se abateram sobre a Europa no século IX d.C: “Os Normandos incendiaram a seguir o Mosteiro e a Igreja da Saint-Quentin e, ao mesmo tempo, a Igreja da Mãe de Deus em Arras. O Rei Carlomano, que os perseguiu, nada fez de útil”.
+P8058-Q050 | sugestão: A038-01
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
 
-Extrato dos Anais de 883 da Abadia de Saint-Vast de Arras. Citado por Arondel e outros. **Rome et Le Moyen Age jusqu’em 1328**. p. 187. Considerando esse período da história da civilização europeia, é correto afirmar que
-A) as invasões provocaram o florescimento das cidades, na medida em que as pessoas procuravam a zona urbana em busca de pro | B) os normandos, um dos povos invasores que procediam do leste, invadiram a Europa Ocidental em busca de saques e pilhagens | C) o terror provocado pelas invasões levou ao fortalecimento dos Reinos Romano-Germânicos como o dos Francos, por exemplo. | D) as invasões completaram a formação da sociedade feudal, com o fortalecimento dos laços feudo-vassálicos.
+[figura]
 
----
-P8083-Q025 | sugestão: A012-03
-s**. p. 120. Atente para o que se afirma a seguir sobre o movimento iluminista:
-
-I. As origens do Iluminismo ligam-se aos progressos da Ciência e da Filosofia ocorridos no século XVII, principalmente ao Racionalismo.
-
-II. Voltaire condenava as Monarquias Absolutas e era defensor de uma Monarquia Constitucional.
-
-III. Montesquieu defendia a doutrina dos três poderes: a divisão da autoridade governamental em três setores: executivo, legislativo e judiciário. IV. Os fisiocratas negavam ao Estado o direito de intervir na economia.
-
-V. Voltaire atacava violentamente a Igreja Católica, não só porque era o sustentáculo do Antigo Regime, mas porque ele era ateu.
-
-É correto somente o que se afirma em
-A) II e IV. | B) I, III e IV. | C) II, III e V. | D) I e V.
+Quando praticamos exercícios físicos, nosso organismo  
+utiliza, como fonte de energia, a glicose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>), um carboidrato proveniente de outro carboidrato, o glicogênio (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub>. O  
+metabolismo da glicose leva à produção do ácido pirúvico  
+(CH<sub>3</sub>COCOOH), que é “queimado” na presença do ar, produzindo CO<sub>2</sub> e H<sub>2</sub>O. Com relação a esses compostos, assinale a opção  
+correta.
+A) A glicose, obtida por meio da alimentação, é também chamada de “açúcar do sangue” e pertence ao grupo dos lipídios. | B) Carboidratos são macronutrientes muito importantes para nosso organismo, e muito desses compostos obedecem à fórmula ger | C) O ácido pirúvico é um ácido carboxílico, cuja característica é conter, em sua estrutura, o grupo  
+– C = OH. ǀ O | D) O gás carbônico é um composto orgânico devido à presença do carbono em sua estrutura.
 
 ---
-P8083-Q026 | sugestão: A012-04
-ível do que um terror sem fim’. [Uma nação também poderá dizer]: ‘Se demorarmos mais, vamos acabar mais fracos em vez de mais fortes’. Então a catástrofe virá. E assim, na Europa, os grandes planos de mobilização serão desencadeados, e dezoito milhões de homens, os melhores de muitos países, armados com os melhores instrumentos para matar, entrarão em ação uns contra os outros. O *Götterdämmerung* do mundo burguês está se aproximando”.
+P8058-Q051 | sugestão: A015-04
+ntos durante a  
+combustão, e marque, ao final, a única alternativa verdadeira.
 
-Hastings, Max. **Catástrofe. 1914: A Europa vai à Guerra**. p.86.
+I. Parafina é constituída de hidrocarbonetos saturados,  
+funcionando como um combustível.
 
-Esse discurso de Bebel sobre o clima na Europa em 1911 antecipava a catástrofe que se abateria sobre o continente Europa em 1914. Sobre esse período da história europeia, é correto afirmar que
-A) o principal conflito entre a Alemanha e a Rússia estava centrado nos Bálcãs e nas políticas Pan-eslavistas da Rússia na  | B) os atritos entre o Império Austro-Húngaro e a Sérvia se deviam aos planos da Sérvia de controlar os estreitos de Dardane | C) essa época, no plano ideológico, se caracterizou pela intensificação da propaganda dos nacionalismos, que serviam para e | D) as potências europeias do início do século XX sabiam que qualquer guerra que se iniciasse duraria vários anos, devido ao
+II. Na combustão da vela, o oxigênio é o comburente, e o  
+pavio é seu único combustível.
 
----
-P8083-Q027 | sugestão: A002-04
-Itororó, Curuzu, Riachuelo e Tuiuti são exemplos de batalhas ocorridas entre 1866 e 1868 durante a
-A) Guerra de Canudos, em que o exército da República atacou a comunidade de Belo Monte, localizada no sertão da Bahia. | B) Guerra do Prata ou Guerra contra Oribe e Rosas, em que o império brasileiro e seus aliados enfrentaram o governo argenti | C) Guerra do Paraguai, em que a tríplice Aliança formada por Brasil, Argentina e Uruguai enfrentou o governo do ditador Sol | D) Guerra dos Farrapos ou Revolução Farroupilha, ocorrida nas províncias de São Pedro do Rio Grande do Sul e Santa Catarina
+III. A alta temperatura apenas muda o estado físico da  
+parafina de sólido para líquido.
 
----
-P8083-Q028 | sugestão: A002-02
-Durante o regime de Getúlio Vargas no Brasil, após a Revolução de 1930, as ações de grupos católicos na vida política foram acirradas, como forma de conter o avanço das doutrinas por eles consideradas nocivas. No Ceará, no período citado, destacou-se
-A) a atividade dos COC, Círculos Operários Católicos, que difundiam o socialismo e o comunismo entre trabalhadores cearense | B) a ação da LEC, Liga Eleitoral Católica, responsável pela eleição de representantes parlamentares cearenses para a Assemb | C) a atuação da LCT, Legião Cearense do Trabalho, em favor dos trabalhadores cearenses, que era baseada nos ideais socialis | D) a ação política da LOC, Liga Operária e Camponesa, que utilizou um discurso de matriz fascista e corporativista na organ
+IV. O calor da chama liquefaz a cera, que sobe por  
+capilaridade, é vaporizada e entra em combustão.
 
----
-P8083-Q029 | sugestão: A002-01
-O acontecimento histórico da República brasileira em que Carlos Marighella, cofundador da ALN (Ação Libertadora Nacional), Carlos Lamarca, um dos principais líderes da VPR (Vanguarda Popular Revolucionária) e a Guerrilha do Araguaia estão diretamente relacionados corresponde
-A) ao movimento que derrubou o ciclo da Política dos Governadores e instituiu a Era Vargas, após a vitória na Revolução de  | B) ao movimento que levou à implantação da Ditadura Militar em 1964, quando os personagens e organizações citados lutaram c | C) à luta para pôr fim ao governo ditatorial de Getúlio Vargas, no Estado Novo, no qual grupos de oposição, como os citados | D) à luta armada, promovida por grupos de esquerda brasileiros, contra a Ditadura Militar estabelecida após o golpe de 1964
+V. A parafina sobra ao final porque é constituída de  
+hidrocarbonetos que queimam em temperaturas  
+diferentes.
 
----
-P8083-Q030 | sugestão: A002-03
-apartidária — Ulysses Guimarães, Leonel Brizola, Lula, Tancredo Neves, Fernando Henrique Cardoso, Franco Montoro —, e [...] o engajamento de intelectuais do porte de Antonio Candido, Lygia Fagundes Telles e Celso Furtado, de jogadores de futebol como Sócrates e Reinaldo, e de artistas como Chico Buarque, Maria Bethânia, Paulinho da Viola, Juca de Oliveira, Fernanda Montenegro e Fafá de Belém foi decisivo para difundir as representações e os ideais de um projeto democrático.”
+VI. A combustão da vela é uma reação endotérmica que  
+produz energia luminosa e energia térmica.
 
-SCHWARCZ, Lilia M.; STARLING, Heloisa M. **Brasil: uma biografia**. São Paulo:
-
-Companhia das Letras, 2015, p. 663.
-
-Considerando a história do Brasil República, é correto afirmar que esse excerto se refere ao movimento
-A) das *Diretas Já*, ocorrido entre 1983 e 1984, que tinha como objetivo a volta da eleição direta para o cargo de presiden | B) *Vem pra Rua*, criado em 2014, que dizia lutar contra a corrupção, e se definia como apartidário, sendo parte dos movime | C) denominado *Marcha da Família Com Deus pela Liberdade*, que em 1964 apoiava a intervenção militar que depôs o governo do | D) dos caras-pintadas, ou à campanha *Fora Collor*, que reuniu milhões de estudantes pelo Brasil, em manifestações contra o
+São verdadeiras as afirmações
+A) II, IV e VI, apenas. | B) I, IV e V, apenas. | C) I, III e VI, apenas. | D) II, III e V, apenas.
 
 ---
-P8083-Q031 | sugestão: A002-04
-Em um “mapa do mundo” a ser construído utilizando-se como base a projeção de Mercator, o principal efeito a ser observado na representação cartográfica das áreas localizadas em altas latitudes será
-A) a manutenção das proporções reais das áreas, sem causar distorções significativas. | B) a preservação das formas dos territórios com apenas pequenas variações nas distâncias entre pontos. | C) a ampliação das áreas, com os polos e regiões adjacentes parecendo excessivamente maiores do que realmente são. | D) o aumento das distorções angulares somente, sem alteração na escala das áreas.
+P8058-Q052 | sugestão: A027-02
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
+
+[figura]
+
+Na comparação entre as famílias dos halogênios e dos
+
+metais alcalinos, os halogênios apresentam valores mais altos de
+A) poder redutor. | B) ponto de fusão. | C) afinidade eletrônica. | D) densidade.
 
 ---
-P8083-Q032 | sugestão: A003-07
-A geologia e a geomorfologia do estado do Ceará são marcadas pelas etapas da tectônica de placas, em particular os dois últimos episódios que atingiram o Nordeste, que são a junção do Gondwana, entre 750 e 540 milhões de anos atrás, através da chamada Orogênese Brasiliana, e da divisão do Pangeia, que no Nordeste setentrional ocorreu por volta de 100 milhões de anos atrás.
+P8058-Q053 | sugestão: A002-03
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
 
-Claudino-Sales, 2018. Megagemorfologia do Nordeste Setentrional Brasileiro. **Revista de Geografia**, vol. 35, n. 4, p. 442-454). Sobre o Pangeia, é correto afirmar que
-A) diz respeito a um megacontinente que agregou as massas continentais existentes na Terra, exceto a Antártida. | B) corresponde à mais antiga das junções continentais que ocorreram ao longo da história geológica, tendo sido circundado p | C) sua divisão separou a África da Oceania, criando o Oceano Pacífico entre esses continentes. | D) tinha a América do Sul e a África coligadas como uma única massa continental que foi separada para dar surgimento ao Oce
+[figura]
 
----
-P8083-Q033 | sugestão: A012-01
-Em áreas mais elevadas, próximo à costa litorânea do Ceará, como é o caso da serra de Baturité, massas de ar úmidas originadas do oceano são constantemente impelidas contra as maiores altitudes. À medida que essas massas de ar sobem a encosta voltada para o mar, expandem-se, resfriam-se e perdem sua umidade na forma de intensas precipitações. No entanto, ao cruzar o topo e descer pela encosta oposta, o ar se torna mais quente e seco, criando uma área com características de semiárido, como é o caso da região de Canindé. Esse padrão climático específico é resultado direto do mecanismo denominado de precipitação
-A) convectiva, que causa o aumento da umidade na vertente de sotavento, favorecendo biomas úmidos. | B) orográfica, que resulta na formação de uma área de sombra de chuva na vertente de sotavento. | C) de monção, influenciada por mudanças sazonais na direção dos ventos dominantes. | D) frontal, originada pelo choque de massas de ar com características térmicas e de umidade iguais.
-
----
-P8083-Q034 | sugestão: A007-03
-Os processos naturais responsáveis pela modelagem da superfície terrestre, através da ação contínua da água da chuva, dos rios, do vento e das variações de temperatura, que provocam a quebra das rochas e o transporte de sedimentos e, consequentemente, transformam a paisagem ao longo do tempo são denominados
-A) intemperismo e erosão. | B) magmatismo e soerguimento. | C) tectonismo e dobramentos. | D) abalos sísmicos e vulcanismo.
+Nos carrinhos de venda, os picolés estão contidos em uma  
+caixa que está mergulhada em uma solução de sal de cozinha para evitar o seu derretimento. A propriedade que explica a  
+manutenção dos picolés no estado sólido é a
+A) ebulioscopia. | B) osmometria. | C) tonoscopia. | D) crioscopia.
 
 ---
-P8083-Q035 | sugestão: A004-03
-Considerando o processo de conurbação, é correto afirmar que
-A) se trata de um processo que está ligado à falta de habitação para a maior parte da população da cidade. | B) se refere ao processo por meio do qual uma cidade se articula a outras distantes, por vias de comunicação instantânea, f | C) se refere a um processo de expansão espacial de uma ou mais cidades que se encontram e passam a constituir um único teci | D) se trata da expulsão das classes sociais mais pobres dos centros das cidades ou de áreas desvalorizadas, visando investi
+P8058-Q054 | sugestão: A026-03
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
+
+[figura]
+
+A desintegração radioativa que ocorre observando as leis  
+de Frederic Soddy (1877 – 1956) e Kasimierz Fajans (1887 – 1975),  
+iniciando com <sub>92</sub>U<sup>235</sup> e finalizando em <sub>82</sub>Pb<sup>207</sup>, emite
+A) 7 partículas alfa e 4 partículas beta. | B) 8 partículas alfa e 7 partículas beta. | C) 7 partículas alfa e 2 partículas beta | D) 8 partículas alfa e 4 partículas beta
 
 ---
-P8083-Q036 | sugestão: A004-02
-No âmbito da geografia política e da geopolítica, o conceito de território é central para a compreensão das disputas territoriais e dos papéis dos Estados na organização dos espaços. Diversas escolas de pensamento na geografia pautaram o território como conceito central, desde a formulação pioneira de Frederich Ratzel, no século XIX, até as abordagens mais contemporâneas ligadas ao conceito do ponto de vista cultural e simbólico. No início do século XX, inspirado nos estudos de Ratzel sobre geografia política, o termo “geopolítica” foi criado por
-A) Halford John Mackinder. | B) Karl Haushofer. | C) Isaiah Bowman. | D) Rudolf Kjéllen.
+P8058-Q055 | sugestão: A039-02
+Na gametogênese humana masculina e feminina, é correto afirmar que
+A) o produto da espermatogênese são 4 células (espermatozoides), sendo que 50% delas apresentarão um cromossomo Y, e 50%, u | B) a espermatogênese gera quatro células diploides (espermatozoides) a partir de uma célula haploide (espermatogônia). | C) o cromossomo Y e o DNA mitocondrial são herdados exclusivamente pela via masculina. | D) o DNA mitocondrial é herdado maternalmente, passando de mãe para filhos de ambos os sexos, e o cromossomo Y é herdado pa
 
 ---
-P8083-Q037 | sugestão: A010-03
-“Espaço vital” é um dos conceitos que caracterizam a chamada Escola Alemã de Geografia, que corresponde a uma das escolas nacionais do período da Geografia Clássica (1870-1950). Tal conceito influenciou a leitura nazista de expansão territorial, uma vez que trazia no seu cerne a necessidade de espaço para o desenvolvimento de Estados e povos, isto é, expansão espaço-territorial, o que implica rivalidades geopolíticas e disputas por territórios. Esse conceito foi formulado por
-A) Frederich Ratzel. | B) Vidal de la Blache. | C) Alexander von Humboldt. | D) Milton Santos.
-
----
-P8083-Q038 | sugestão: A012-03
-s Rurais Sem-Terra (MST) e o Movimento dos Trabalhadores Sem-Teto (MTST). III. A luta por Reforma Agrária no Brasil, para além do acesso  
-à terra, é um projeto de desenvolvimento social, político,  
-educacional e de soberania alimentar para todos. É um  
-projeto de enfrentamento à lógica do agronegócio.
-
-IV. O desenvolvimento do agronegócio no Brasil se deu  
-através da substituição do modelo tradicional de  
-agricultura familiar por um sistema agropecuário industrial  
-e globalizado, em que o alimento é tratado como  
-mercadoria a ser comercializada no mercado externo, com  
-objetivo de gerar lucro para os latifundiários, empresários  
-e capitalistas.  
-É correto o que se afirma somente em
-A) I e II. | B) III. | C) III e IV. | D) I, II e IV.
-
----
-P8083-Q039 | sugestão: A007-04
-m um líquido de densidade d. Nesta situação, os níveis do líquido de  
-densidade d são iguais em ambos os ramos de U (nível primitivo).  
-Derrama-se lentamente, no ramo da direita, um segundo líquido de densidade d’<d, que não se mistura com o primeiro, e espera-se o  
-equilíbrio. Nessa situação, observa-se que a superfície horizontal  
-livre do segundo líquido de densidade d’ encontra-se a uma  
-distância vertical Y acima da superfície horizontal livre do líquido de densidade d presente no ramo oposto. Sabendo que os líquidos são incompressíveis e que a superfície livre do líquido de densidade d  
-no ramo esquerdo elevou-se a uma altura H, em relação ao seu  
-nível primitivo, a razão d’/d é
-A) H/(H+Y). | B) 2H/(2H+Y). | C) H/Y. | D) Y/(2H+Y).
-
----
-P8083-Q040 | sugestão: A004-04
-Uma partícula executa um MHS (movimento harmônico  
-simples) de amplitude A ao longo do eixo Ox, com o centro de  
-oscilações situado em O. No instante em que a partícula passa pela posição x igual a A/2, a razão entre sua energia cinética K e energia potencial U é dada por R. Desconsiderando a ação de forças  
-resistivas, é correto afirmar que o valor de R² é
-A) 1/9. | B) 9. | C) 4. | D) 1/4.
-
----
-P8083-Q041 | sugestão: A007-03
-25V. Ao retirar da caixa M  
-capacitores do tipo A e N capacitores do tipo B, o entusiasta  
-desenvolve dois experimentos simples. No primeiro experimento,  
-mede a capacitância equivalente de um circuito obtido a partir da  
-associação, em paralelo, de todos os capacitores, resultando em  
-2300uf. No segundo experimento, com todos os capacitores  
-ligados em série, obtém, a partir do circuito montado, uma  
-capacitância equivalente de 31,25uF. Considere os valores dos  
-capacitores como exatos e ideais (sem tolerância), todos em  
-perfeito estado, e que todas as unidades foram efetivamente  
-utilizadas nas associações.
-
-Com base nos resultados obtidos pelo entusiasta, a razão M/N é dada por
-A) 32/23. | B) 1/10. | C) 3/2. | D) 23/10.
-
----
-P8083-Q042 | sugestão: A001-04
-Em um experimento de óptica, um estudante observa um  
-raio de luz monocromática que se propaga de um meio A (índice de refração n<sub>a</sub>) para um meio B (índice de refração n<sub>b</sub>), com n<sub>a</sub> > n<sub>b</sub>  
-separados por uma superfície plana. Considerando que ambos os  
-meios são transparentes, homogêneos e isotrópicos, sobre as  
-propriedades da luz nessa situação, é correto afirmar que
-A) o comprimento de onda da luz no meio A é maior do que no meio B. | B) o raio de luz se aproxima da reta normal a superfície de separação entre os meios ao passar de A para B. | C) a frequência da luz se altera ao passar do meio A para o meio B. | D) a velocidade da luz no meio A é menor do que a velocidade da luz no meio B.
-
----
-P8083-Q043 | sugestão: A008-03
-rtículas, A e B, partem simultaneamente da origem  
-do plano *xy* em Movimento Retilíneo Uniforme (MRU). A partícula  
-A desloca-se, ao longo do eixo *x* no sentido positivo, com  
-velocidade constante de módulo V<sub>a</sub>. A partícula B move-se no  
-primeiro quadrante, com velocidade constante de módulo V<sub>b</sub>, em  
-uma direção que forma um ângulo θ (onde 0<sup>∘</sup>< θ <90<sup>∘</sup>) com o  
-eixo *x* positivo. A razão, V<sub>a</sub>/V<sub>b</sub> , após o início do movimento, de  
-modo que o vetor A⃗⃗⃗⃗B⃗ que conecta as partículas A e B, com origem  
-na partícula A e extremidade na partícula B permaneça sempre  
-paralelo ao eixo *y,* ou seja, com componente horizontal nula, é
-A) cos(θ). | B) sen(θ). | C) tg(θ). | D) cotg(θ).
-
----
-P8083-Q044 | sugestão: A002-01
-osto por três etapas  
-distintas: (i) uma expansão isobárica, na qual o volume do gás  
-aumenta de V<sub>1</sub> para V<sub>2</sub> sob pressão constante P<sub>1</sub>; (ii) um  
-resfriamento isocórico, em que o volume é mantido em V<sub>2</sub> e a  
-pressão é reduzida até um valor P<sub>2</sub> (P<sub>2</sub> < P<sub>1</sub>) por meio da troca de  
-calor com um reservatório térmico; (iii) uma compressão  
-adiabática, que retorna o gás ao seu estado inicial, caracterizado  
-pelo volume V<sub>1</sub> e pressão P<sub>1</sub>. Considerando o comportamento do  
-gás ideal e que todas as transformações são quase estáticas,  
-assinale a opção que corresponde à afirmação verdadeira sobre o  
-ciclo.
-A) O trabalho total realizado pelo gás no ciclo é nulo. | B) A temperatura do gás no estado final é maior que no estado inicial. | C) O trabalho total realizado no ciclo é maior do que zero. | D) A variação da energia interna do gás ao longo do ciclo é positiva.
-
----
-P8083-Q045 | sugestão: A009-01
-Duas cargas pontuais q<sub>1</sub> e q<sub>2</sub> encontram-se no vácuo,  
-localizadas no plano xy nas coordenadas (0,0) e (0,d)  
-respectivamente. Essas cargas se atraem com uma força elétrica de módulo F. Em seguida, desloca-se a carga q<sub>1</sub> para a coordenada  
-(X, 0), com X ˃ 0, de forma que a força elétrica entre as cargas q<sub>1</sub> e q<sub>2</sub> passa a ser F/2. Nesse contexto, pode-se afirmar corretamente  
-que as cargas possuem
-A) sinais contrários e X = d. | B) o mesmo sinal e X = d. | C) sinais contrários e X = 2d. | D) o mesmo sinal e X = d/2.
+P8058-Q056 | sugestão: A042-01
+Sobre as plantas terrestres, é correto afirmar que
+A) a fase duradora e de vida livre do ciclo de vida das gimnospermas e angiospermas é o gametófito. | B) nas gimnospermas, ocorreu fechamento dos carpelos e, por isso, as sementes ficam dentro dos frutos. | C) em briófitas, pteridófitas, gimnospermas e angiospermas o embrião multicelular fica retido dentro do gametófito feminino | D) os vasos condutores das briófitas possibilitam o transporte de água pelo corpo da planta.
 
 
 # TAXONOMIA

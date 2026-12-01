@@ -1,32 +1,35 @@
 {
  "ok": [
-  "P8083-Q079-ESP",
-  "P8083-Q080-ESP",
-  "P8083-Q081-ESP",
-  "P8083-Q082-ESP",
-  "P8083-Q083-ESP",
-  "P8083-Q084-ESP",
-  "P8083-Q085-ESP",
-  "P8083-Q078-FRA",
-  "P8083-Q079-FRA",
-  "P8083-Q080-FRA",
-  "P8083-Q081-FRA",
-  "P8083-Q082-FRA",
-  "P8083-Q083-FRA",
-  "P8083-Q084-FRA",
-  "P8083-Q085-FRA",
-  "P8083-Q078-ING",
-  "P8083-Q079-ING",
-  "P8083-Q080-ING",
-  "P8083-Q081-ING",
-  "P8083-Q082-ING",
-  "P8083-Q083-ING",
-  "P8083-Q084-ING",
-  "P8083-Q085-ING",
-  "P8086-Q001",
-  "P8086-Q002",
-  "P8086-Q003"
+  "P8058-Q078-FRA",
+  "P8058-Q079-FRA",
+  "P8058-Q080-FRA",
+  "P8058-Q081-FRA",
+  "P8058-Q082-FRA",
+  "P8058-Q083-FRA",
+  "P8058-Q084-FRA",
+  "P8058-Q078-ING",
+  "P8058-Q079-ING",
+  "P8058-Q080-ING",
+  "P8058-Q081-ING",
+  "P8058-Q082-ING",
+  "P8058-Q083-ING",
+  "P8058-Q084-ING",
+  "P8058-Q085-ING",
+  "P8058-Q016",
+  "P8058-Q018",
+  "P8058-Q022",
+  "P8058-Q032",
+  "P8058-Q046",
+  "P8058-Q063",
+  "P8058-Q075"
  ],
- "corrigir": {},
+ "corrigir": {
+  "P8058-Q085-FRA": {
+   "motivo": "{{img:1}} sobrando: o recorte mostra só enunciado e alternativas A-D, seguidos do cabeçalho LÍNGUA INGLESA e da palavra TEXT; nenhuma figura pertence à questão.",
+   "remove_imagens": [
+    1
+   ]
+  }
+ },
  "duvida": {}
 }

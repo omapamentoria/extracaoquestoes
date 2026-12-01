@@ -10,472 +10,479 @@ Fórmulas em KaTeX entre \\( \\) (como já está no texto). NÃO use \A no come�
 a questão em "duvida":{"origem":"o que não deu para ler"}. Nunca mude gabarito. Resposta final: só diga quantas ok/corrigir/dúvida.
 
 ---
-## P8083-Q053 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q053_p12.jpg
+## P8058-Q058 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q058_p12.jpg
 ```
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
-
-{{img:1}}
-
-Alguns ácidos são encontrados nos alimentos. Por exemplo,  
-o ácido lático está no leite e o ácido cítrico em algumas frutas, tais como laranja, tangerina e abacaxi. Entre as aplicações das bases no cotidiano, tem-se o amoníaco, em produtos de limpeza, e o leite de magnésia usado como antiácido. Atente para o que se afirma a  
-seguir sobre ácidos e bases, e assinale com **V** o que for verdadeiro  
-e com **F** o que for falso.  
-( ) Os compostos ácidos podem ser chamados de alcalinos.  
-( ) Uma das características dos ácidos é formar o gás
-
-hidrogênio quando reagem com metais, como
-
-magnésio e zinco.  
-( ) No tratamento da azia, é comum ingerir-se um  
-antiácido para neutralizar o HCl (ácido clorídrico) que a  
-provoca.  
-A sequência correta, de cima para baixo, é
-  A) V, V, F.
-  B) F, V, V.
-  C) V, F, V.
-  D) F, F, F.
+Sobre os métodos contraceptivos, marque a alternativa  
+correta.
+  A) O dispositivo intrauterino (DIU), a pílula do dia seguinte e a tabelinha atuam como inibidores da nidação.
+  B) Camisinha e coito interrompido são reversíveis, pois surtem efeito somente quando estão em uso.
+  C) A pílula anticoncepcional é um método hormonal irreversível, pois evita a fecundação de forma definitiva, e não somente quando em uso.
+  D) Os métodos químicos denominados espermicidas são irreversíveis e eliminam os espermatozoides e os óvulos de forma definitiva, e não somente quando em uso.
 ```
 
 ---
-## P8083-Q054 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q054_p12.jpg
+## P8058-Q059 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q059_p12.jpg
 ```
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
+Em relação aos mamíferos, escreva V ou F, conforme seja verdadeiro ou falso o que se afirma nos itens abaixo.  
+( ) Os roedores têm dentes incisivos de crescimento  
+contínuo, a exemplo de ratos, camundongos, capivara e  
+cutia.  
+( ) Os quirópteros são voadores, possuem os membros  
+anteriores transformados em asas membranosas, como o morcego.  
+( ) Os cetáceos são aquáticos, os membros anteriores são
 
-{{img:1}}
+transformados em nadadeiras, e os posteriores são  
+ausentes, a exemplo da baleia, do golfinho e do boto.
 
-Pesquisadores de um instituto químico precisam preparar  
-uma solução diluída de ácido sulfúrico para uma análise de reação lenta. Eles têm 0,4 L de uma solução concentrada de 8 mol/L e  
-querem reduzir a concentração para 2 mol/L. Sendo assim, o  
-volume de água que deve ser adicionado é
-  A) 1,2 L.
-  B) 0,6 L.
-  C) 0,8 L.
-  D) 1,6 L.
-```
+( ) Os sirênios, como o peixe-boi, são aquáticos, têm os  
+membros posteriores transformados em nadadeiras, os
 
----
-## P8083-Q055 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q055_p12.jpg
-```
-O Laboratório de Fisiologia e Controle da Reprodução (LFCR) da Universidade Estadual do Ceará (Uece), por meio do projeto  
-Inovafauna, produz embriões clones de veado-catingueiro, espécie em risco de extinção em alguns estados brasileiros. A clonagem de indivíduos utiliza células da pele do veado-catingueiro e óvulos de  
-animais domésticos, como vacas e cabras.
-
-Fonte: https://www.uece.br/noticias/uece-se-prepara-para-reiniciar-
-
-producao-de-embrioes-clones-de-veado-catingueiro.
-
-Assinale com **V** ou **F** conforme seja verdadeiro ou falso o que se  
-afirma a seguir sobre reprodução animal.
-
-( ) A clonagem reprodutiva é uma técnica capaz de fazer  
-cópias idênticas de indivíduos multicelulares a partir de  
-uma única célula, o que altera a variabilidade genética  
-da população.  
-( ) A fragmentação é um tipo de reprodução assexuada
-
-em que o corpo do animal se divide em partes e cada  
-parte se regenera em novo indivíduo, como nas
-
-estrelas-do-mar.  
-( ) A reprodução sexuada envolve a formação de gametas  
-e a fecundação, o que garante a variabilidade genética
-
-em função dos fenótipos diferentes da geração
-
-parental.  
-( ) Na partenogênese ocorre o desenvolvimento de um  
-gameta feminino sem a necessidade de fecundação por
-
-um gameta masculino, resultando em novo ser.
+anteriores são ausentes, e a nadadeira é caudal.
 
 Está correta, de cima para baixo, a seguinte sequência:
-  A) V, V, F, F.
-  B) V, F, V, F.
-  C) F, V, F, V.
-  D) F, F, V, V.
+  A) V, V, V, F.
+  B) V, F, V, V.
+  C) F, V, F, F.
+  D) F, F, F, V.
 ```
 
 ---
-## P8083-Q056 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q056_p12.jpg
+## P8058-Q060 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q060_p12.jpg
 ```
-Julho Roxo é a campanha de conscientização sobre o câncer de bexiga. A Sociedade Brasileira de Urologia (SBU) aproveita a data para alertar sobre a importância da detecção precoce deste tipo de tumor, quando as chances de cura são maiores.
-
-Fonte: Agência Brasil (2024) - Câncer de bexiga ultrapassa 19 mil mortes.
-
-Sobre a anatomia e fisiopatologia do sistema excretor, é correto afirmar que
-  A) os rins, além de serem responsáveis pela filtração do sangue e pela formação da urina, têm papel importante na regulação do equilíbrio ácido-base por meio do controle dos íons bicarbonato e hidrogênio no sangue.
-  B) o sistema renina-angiotensina-aldosterona (SRAA) desempenha um papel fundamental no controle da pressão arterial. A renina, liberada pelos rins em resposta à alta perfusão renal, atua na conversão do angiotensinogênio, produzido pelo fígado, em angiotensina I.
-  C) a uretra, um tubo membranoso que apresenta diferenças anatômicas entre homens e mulheres, é responsável por transportar a urina dos rins diretamente para a bexiga, desempenhando papel fundamental na excreção.
-  D) a bexiga, com capacidade de armazenar em média um litro de urina, está conectada ao sistema nervoso por meio de reflexos medulares que regulam tanto o esfíncter interno quanto o externo, ambos involuntários.
-```
-
----
-## P8083-Q057 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q057_p12.jpg
-```
-Em um avanço histórico na pesquisa médica, o Brasil produziu uma vacina inovadora contra a Covid-19, que utiliza tecnologia de RNA mensageiro (RNAm) desenvolvida pela Fundação Oswaldo Cruz. A tecnologia de RNAm é vista como uma revolução na medicina, pois além de ter se mostrado eficaz no combate à Covid-19, apresenta-se como tecnologia potencialmente mais segura, rápida e eficaz para o desenvolvimento de novas vacinas e tratamentos.
-
-Fonte: Agência BNDES de Notícias. **Brasil desenvolve vacina contra Covid-**
-
-**19 com tecnologia de RNA mensageiro**. (2023). No que diz respeito às vacinas de RNA mensageiro, assinale a afirmação verdadeira.
-  A) As vacinas de RNA mensageiro são menos eficientes em indivíduos imunocomprometidos, pois seu mecanismo de ação depende da capacidade do sistema imunológico em responder a antígenos, o que é prejudicado pela imunossupressão.
-  B) O RNA mensageiro das vacinas é convertido em DNA dentro das células, o que permite que o material genético do vírus se integre ao genoma humano, resultando em uma imunidade mais duradoura.
-  C) O uso de RNA mensageiro na formulação das vacinas contra a Covid-19 permite uma adaptação rápida à mutação do vírus, uma vez que o código genético viral pode ser alterado sem a necessidade de processos complexos de fabricação.
-  D) As vacinas de RNA mensageiro requerem temperaturas extremamente baixas para garantir sua estabilidade, mas, uma vez aplicadas, oferecem proteção duradoura, dispensando qualquer necessidade de reforços.
+Em relação ao sistema excretor humano, escreva V ou F  
+conforme seja verdadeiro ou falso o que se afirma nos itens abaixo. ( ) Os néfrons são estruturas presentes nos rins em grande  
+quantidade.  
+( ) A uretra faz a comunicação dos rins com a bexiga.  
+( ) Ureia, ácido úrico e amônia são substâncias encontradas  
+na urina.  
+( ) A bexiga é um órgão muscular com capacidade elástica  
+que armazena a urina.  
+Está correta, de cima para baixo, a seguinte sequência:
+  A) V, V, V, F.
+  B) V, F, V, V.
+  C) F, V, F, F.
+  D) F, F, F, V.
 ```
 
 ---
-## P8083-Q058 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q058_p12.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q058_p13.jpg
+## P8058-Q061 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q061_p12.jpg
 ```
-Um experimento realizado pela Universidade Federal do Pará “mostrou que as mudanças climáticas e a poluição por microplásticos podem afetar diretamente os processos de decomposição nos igarapés amazônicos, com possíveis consequências para a biodiversidade, o ciclo do carbono e a qualidade da água”.
-
-https://ufpa.br/pesquisa-aponta-os-riscos-das-mudancas-climaticas-e-da-poluicao-por-microplasticos-para-a-saude-dos-igarapes-da-amazonia/.
-
-Em relação ao excerto e aos conceitos biológicos relacionados, é  
-correto afirmar que
-  A) as mudanças climáticas alteram fatores ambientais como temperatura e regime de chuvas, que influenciam diretamente os processos de decomposição da matéria orgânica nos igarapés.
-  B) o microplástico é considerado poluidor porque, sendo um composto inorgânico, não há espécie que o decomponha, e por acumular-se nos ambientes aquáticos ameaçando a biodiversidade local.
-  C) as mudanças climáticas aceleram o ciclo do carbono nos igarapés amazônicos ao aumentar a fixação de carbono pelas plantas aquáticas, reduzindo o impacto na liberação de gases do efeito estufa.
-  D) as mudanças climáticas e a poluição por microplásticos aumentam a disponibilidade de nutrientes essenciais para os organismos aquáticos e o pH da água, melhorando sua qualidade.
+Em relação ao ciclo do nitrogênio, é correto afirmar que
+  A) a nitrificação é o processo que transforma a ureia em amônia.
+  B) a fixação ocorre quando a amônia é transformada em ureia.
+  C) as bactérias fixadoras transformam o nitrogênio atmosférico em amônia e nitrato.
+  D) a amonificação ocorre quando a amônia é degradada em nitrato.
 ```
 
 ---
-## P8083-Q059 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q059_p13.jpg
+## P8058-Q062 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q062_p13.jpg
 ```
-Com base nas propriedades bioquímicas da água, é correto  
-afirmar que essa substância orgânica essencial para os organismos vivos
-  A) é um solvente apolar, o que facilita a dissolução de lipídios e outras moléculas apolares nas células.
-  B) tem alta capacidade térmica, o que é importante para manter a estabilidade térmica desses organismos.
-  C) não participa diretamente de reações bioquímicas, sendo apenas um meio de transporte para os reagentes.
-  D) atua como uma molécula de baixa reatividade, por isso não é utilizada em reações de hidrólise ou síntese nos seres vivos.
-```
+Considerando doenças e seus sintomas, numere os
 
----
-## P8083-Q060 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q060_p13.jpg
-```
-Analise as seguintes proposições sobre conceitos genéticos:
+parênteses de acordo com a seguinte indicação.
 
-I. Fenótipo é a manifestação observável das características  
-de um organismo, que resultam da interação entre seus  
-genes e o ambiente.  
-II. O genótipo é a constituição genética de um organismo, o  
-conjunto de todos os seus genes.  
-III. Os genes alelos são pares de genes que ocupam o mesmo  
-lócus em cromossomos homólogos e determinam  
-variantes para um mesmo caráter.  
-É correto o que se afirma em
-  A) I, II e III.
-  B) I e II apenas.
-  C) II e III apenas.
-  D) I e III apenas.
-```
+1. Cólera
 
----
-## P8083-Q061 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q061_p13.jpg
-```
-A mucopolissacaridose (MPS) é uma doença que não tem  
-cura, mas pode ser controlada. Pertencente ao grupo de doenças  
-conhecidas como erros inatos do metabolismo, tem foco principal  
-nos lisossomos, afeta cerca de uma em cada 25.000 pessoas e  
-provoca problemas em diversos órgãos e sistemas, além de  
-comprometer as funções cognitivas. Essa patologia ocorre,  
-primariamente, devido a alterações em
-  A) ácidos nucleicos.
-  B) carboidratos.
-  C) enzimas.
-  D) lipídios.
+2. Sífilis
+
+3. Hanseníase
+
+4. Tuberculose
+
+( ) Infecção sexualmente transmissível causada por  
+Treponema pallidum.
+
+( ) Causa diarreia aguda, vômito e pode provocar câimbra e  
+olhos turvos.
+
+( ) Transmitida pela inalação de gotículas contendo o bacilo  
+de Koch.
+
+( ) Afeta pele e nervos periféricos e é causada por  
+Mycobacterium leprae.
+
+A sequência correta, de cima para baixo, é
+  A) 2, 3, 1, 4
+  B) 1, 2, 3, 4
+  C) 3, 4, 1, 2
+  D) 2, 1, 4, 3
 ```
 
 ---
-## P8083-Q062 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q062_p13.jpg
+## P8058-Q064 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q064_p13.jpg
 ```
-“EUA proíbem importação de gado do México devido à disseminação de praga carnívora”. Esta é a manchete da ABC News após o Departamento de Agricultura dos EUA (USDA) proibir todas as importações de gado vivo, cavalos e bisões da fronteira sul devido à disseminação de uma praga carnívora no México, a larva-bicheira-do-Novo-Mundo (NWS) (*Cochliomyia hominivorax*). Tomando por base os aspectos biológicos dessa patologia, assinale a afirmação verdadeira.
-  A) A eclosão dos ovos da NWS é endotérmica, dependente do calor do corpo do hospedeiro para se iniciar, o que garante um controle sobre a temperatura ideal de desenvolvimento larval dentro da ferida.
-  B) O desenvolvimento larval da NWS ocorre em hospedeiros invertebrados, utilizando feridas abertas apenas como local de oviposição para que as larvas se dispersem no ambiente e encontrem seu hospedeiro final.
-  C) A NWS secreta enzimas proteolíticas específicas que liquefazem o tecido vivo do hospedeiro, permitindo que as larvas se aprofundem na musculatura em uma infestação progressiva e invasiva, uma característica ausente em espécies miásicas secundárias.
-  D) As larvas da NWS são necrófagas primárias, alimentando-se de tecidos mortos e, por isso, sua infestação em feridas abertas é um processo de limpeza biológica que impede infecções secundárias.
-```
-
----
-## P8083-Q063 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q063_p13.jpg
-```
-A Educação Física na escola possui o objetivo central de apresentar aos alunos a cultura corporal do movimento, além de favorecer a aquisição de uma vida ativa e saudável. Os professores desta disciplina devem desenvolver seus conteúdos por meio das unidades temáticas propostas pela Base Nacional Comum Curricular (BNCC), quais sejam: Brincadeiras e Jogos, Lutas e Danças, Esportes, Ginásticas e Práticas de Aventura. Especificamente, a unidade temática Esportes possui classificação própria. De acordo com a classificação da BNCC, dentre as categorias de esportes, encontram-se as seguintes:
-  A) esportes de precisão e esportes de tabuleiro.
-  B) esportes de rede/parede e esportes de bola.
-  C) esportes aquáticos e esportes de combate.
-  D) esportes de marca e esportes de invasão.
-```
-
----
-## P8083-Q064 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q064_p13.jpg
-```
-A imigração japonesa no Brasil começou em 18 de junho de 1908, com a chegada de imigrantes japoneses que aqui se estabeleceram. Esses imigrantes foram os principais responsáveis pela difusão do Karatê e do Judô em nosso país. O Karatê preza pela defesa, mas, quando atacado, o karateca busca golpear o adversário, utilizando-se de golpes com as mãos, cotovelos, pernas e joelhos. Já o Judô, que foi criado por Jigoro Kano, por meio de projeções, busca levar o adversário ao solo. Na Educação Física, ambos esportes são classificados quanto à distância entre os adversários. Considerando esse aspecto, é correto afirmar que o Karatê e o Judô são lutas cujas distâncias entre os adversários são, respectivamente,
-  A) curta e longa.
-  B) média e curta.
-  C) longa e média.
-  D) curta e média.
+Colecionar álbuns de figurinhas de jogadores de futebol é  
+uma prática antiga, especialmente no Brasil. Os álbuns lançados em anos de Copa do Mundo (futebol masculino) são sucesso absoluto  
+de vendas. Crianças, adolescentes e adultos se envolvem buscando as figurinhas mais difíceis e focando em completar o álbum. Esses  
+álbuns existem desde a primeira Copa do Mundo, em 1930,  
+disputada no Uruguai. Porém, o futebol feminino só foi  
+contemplado com seus álbuns nas últimas três Copas do Mundo –  
+2011, 2015 e 2019. A venda dos álbuns e das figurinhas de Copas  
+do Mundo de mulheres, quando comparados aos álbuns da  
+modalidade masculina, não chegam nem perto do sucesso de  
+vendas e, muitas vezes, beira o prejuízo para as editoras. Tal  
+comparação reflete como o futebol feminino – e o esporte  
+feminino em geral – é visto e considerado pela imprensa, pelo  
+público e pelos patrocinadores. Referente ao exposto, entende-se que
+  A) o resultado reflete a cultura e os hábitos do brasileiro, que já é acostumado a consumir produtos do futebol masculino, e, historicamente, não valoriza a prática e o envolvimento das mulheres com o esporte.
+  B) apesar de a mídia dedicar mais tempo e importância para o futebol feminino em relação ao masculino, com diversos programas específicos da modalidade, transmissões em canais abertos e fechados, o interesse do público ainda é menor quando comparado à prática masculina.
+  C) mesmo com os investimentos da Confederação Brasileira de Futebol (CBF) para o crescimento da modalidade feminina, com o incentivo financeiro de patrocínios e com a valorização dos salários das jogadoras (maiores quando comparados aos do futebol masculino), ainda não há sucesso na prática e no consumo da modalidade feminina.
+  D) tal situação se compreende apenas pelo gosto do público, pois não há reflexos no Brasil de ausência de equidade entre os gêneros no esporte. Homens e mulheres possuem as mesmas oportunidades, historicamente, na prática dos esportes.
 ```
 
 ---
-## P8083-Q065 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q065_p14.jpg
+## P8058-Q065 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q065_p13.jpg
 ```
-Trabalho e lazer são duas esferas essenciais da vida humana, e encontrar um equilíbrio entre elas é fundamental para o bem-estar e a produtividade. Por exemplo, Pelé, que foi considerado o  
-maior jogador de futebol do mundo, quando jogava uma partida  
-oficial pelo seu clube, estava em um momento de
-  A) lazer, pois estava realizando uma atividade voluntária e prazerosa.
-  B) trabalho, pois correspondia ao seu tempo de folga, de passatempo, de ócio, de descanso e distração.
-  C) lazer, pois era seu entretenimento favorito e o fazia de livre vontade para se divertir.
-  D) trabalho, pois era uma atividade com o objetivo de obter remuneração e sustento, envolvendo responsabilidades e obrigações.
+João é um jogador de futebol de final de semana; adora “jogar uma bolinha” com os amigos após o churrasco regado a cerveja. Passa a semana no trabalho, sentado em frente ao computador, em um escritório, de 8h às 17h. Vai de carro, estaciona na porta do local de labuta e pede o almoço em uma lanchonete, do tipo fast food. Lancha salgadinhos e frituras, sempre acompanhado de refrigerante. Após chegar em casa, no final do expediente, sobe para seu apartamento, de elevador, toma um banho, janta sempre uma massa e vai assistir televisão na cama até dormir. O nível de atividade física de uma pessoa é um método numérico de expressar um gasto de energia diária. Isso quer dizer que esse nível é um número atribuído ao que é feito em um dia. A quantidade de esforço físico em um dia determina quantas calorias devem ser consumidas no mesmo período para manter a atividade e perder ou ganhar peso, se desejar. Observando o retrato da rotina semanal de João, pode-se concluir que
+  A) seu nível de atividade física é baixo; ele consome mais calorias do que gasta e pode, em um futuro próximo, ser acometido de sedentarismo, obesidade, diabetes ou algum mal cardíaco.
+  B) seu nível de atividade física é alto; ele consome menos calorias do que gasta e pode, em um futuro próximo, ser acometido de sedentarismo, obesidade, diabetes ou algum mal cardíaco.
+  C) seu nível de atividade física é insuficiente; ele consome menos calorias do que gasta e pode, em um futuro próximo, ser acometido de sedentarismo, obesidade, diabetes ou algum mal cardíaco.
+  D) seu nível de atividade física é além do normal; ele consome mais calorias do que gasta e pode, em um futuro próximo, não ser acometido de sedentarismo, obesidade, diabetes ou algum mal cardíaco.
 ```
 
 ---
-## P8083-Q066 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q066_p14.jpg
+## P8058-Q066 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q066_p13.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q066_p14.jpg
 ```
-“Cada ser humano possui uma estrutura e formação física e  
-psíquica própria, neste sentido, o treinamento físico tem melhores resultados quando obedece às características e necessidades de  
-cada pessoa.” O princípio do treinamento desportivo a que essa  
-afirmação se refere é o Princípio da
-  A) Interdependência Volume-Intensidade.
-  B) Adaptação.
-  C) Sobrecarga.
-  D) Individualidade Biológica.
-```
-
----
-## P8083-Q067 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q067_p14.jpg
-```
-Os primeiros nomes dos times de futebol que deram origem  
-ao Ceará Sporting Club, ao Fortaleza Esporte Clube e ao Ferroviário Atlético Clube têm raízes interessantes, ligadas à história social e  
-cultural da cidade de Fortaleza no início do século XX. Atente para  
-o que se afirma a seguir sobre esses times e assinale com **V** o que  
-for verdadeiro e com **F** o que for falso.  
-( ) O Ceará Sporting Club foi fundado em 2 de junho de  
-1914, mas originalmente se chamava Rio Branco Foot-
-
-Ball Club. Esse nome foi inspirado em uma figura  
-histórica brasileira, o Barão do Rio Branco.
-
-( ) O Fortaleza Esporte Clube foi fundado em 18 de
-
-outubro de 1918 por Alcides Santos. Antes disso,  
-Alcides havia fundado o Stella Foot-Ball Club, que é
-
-considerado o embrião do Fortaleza.  
-( ) O Ferroviário Atlético Clube teve uma origem ligada
-
-diretamente aos operários da antiga Rede de Viação  
-Cearense. O clube surgiu da junção de dois times de
-
-trabalhadores que consertavam locomotivas e vagões:  
-o Matapasto e o Jurubeba. A união dessas duas equipes  
-levou à fundação, em 9 de maio de 1933, do Ferroviário
-
-Football Club, que mais tarde foi alterado para
-
-Ferroviário Atlético Clube.  
-A sequência correta, de cima para baixo, é:
-  A) V, F, V.
-  B) F, F, F.
-  C) V, V, V.
-  D) F, V, F.
+A boneca Barbie possui um corpo de adulto extremamente magro, seios grandes e cintura muito estreita. As proporções corporais da Barbie, em uma mulher de verdade, seria algo perigoso, do ponto de vista fisiológico. Se transformadas em humanas, as bonecas teriam índices de massa corporal aproximadamente abaixo de 10, o que é incompatível com a vida. Se possuísse o tamanho de uma mulher normal, suas medidas seriam um risco à vida: seu pescoço seria duas vezes mais longo e 15 centímetros mais fino, o que a impediria de sustentar a cabeça  
+erguida; sua cintura mediria 40 centímetros (seria menor do que a sua cabeça). Assim, se fosse uma mulher de verdade, ela só teria  
+espaço para metade de um rim e alguns centímetros de intestino. A influência das bonecas do tipo Barbie no imaginário corporal  
+feminino, principalmente de crianças até 12 anos, pode gerar
+  A) uma noção de beleza consciente, pois, ao brincar com bonecas desse tipo, a criança não se deixa influenciar pela imagem corporal do brinquedo.
+  B) a assunção, com orgulho, de uma aparência diferente da imposta pela ditadura da imagem corporal da Barbie.
+  C) a busca por um corpo diferente da boneca, valorizando a forma corporal de cada um, e não se comparando a outras crianças.
+  D) o desejo por uma imagem corporal que considera bonita ou desejável, ou seja, um corpo magro ao extremo, fora da realidade.
 ```
 
 ---
-## P8083-Q068 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q068_p14.jpg
+## P8058-Q067 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q067_p14.jpg
 ```
-Sobre a interpretação das pinturas rupestres de Várzea  
-Grande, no Piauí, a arqueóloga brasileira Niède Guidon (1933-  
-2025) afirma: “cada cultura tem sua própria maneira de ver,  
-reconhecer e representar seres ou coisas. Em outras palavras,  
-quando um homem desenha um determinado animal, ele o faz de acordo com convenções geralmente aceitas em sua cultura. Assim,  
-um desenho inclui características significativas para identificação, mas também pode incluir outras que representam uma contribuição pessoal do designer e, por isso, são incomuns”.
-
-GUIDON, Niède. *Peintures rupestres de Várzea Grande: Piauí, Brésil*. Paris: Ecole des Hautes Etudes en Sciences Sociales, 1975., p.42. (Adaptado).
-
-No que diz respeito à epistemologia apresentada por Guidon, é correto afirmar que
-  A) há estruturas fundamentais do entendimento em toda agência intelectual humana, o que garante que possamos nos entender sobre o mundo que nos cerca e sobre a verdade desse entendimento.
-  B) as formas animais são universais válidos para todos os povos; o que varia é a fauna com a qual o homem lida em cada caso, mas que logo pode ser superada pela ciência dos novos espécimes.
-  C) a consciência do mundo não é determinada universalmente, mas por estruturas culturais compartilhadas e localizadas no tempo e no espaço e, em algum grau, por perspectivas subjetivas.
-  D) a consciência que temos do mundo é uma relação subjetiva nossa com o mundo, não sendo possível uma identidade entre as perspectivas e experiências particulares dos diversos sujeitos.
-```
-
----
-## P8083-Q069 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q069_p14.jpg
-```
-“Mas assim como o navio nada mais é do que madeira, se se lhe retira a forma de vaso, a quilha que sustenta os bordos, a proa, a popa e o convés, assim também a República, sem a soberania, que une todos os membros e partes desta e todos os lares e colégios num corpo, não é mais República”.
-
-BODIN, Jean. *Os seis livros da República*. Livro I. Trad. José Carlos Orsi Morel. São Paulo: Ed. Ícone, 2011., p. 83. (Adaptado).
-
-Sobre o conceito de República, que se deixa ver na analogia feita por Jean Bodin (1530-1596), é correto afirmar que
-  A) a soberania da República, particularmente, se confunde com o interesse de uma família.
-  B) a República se sustenta no sentimento de patriotismo que os particulares professam.
-  C) a República, submetida a uma potência estrangeira, continua a existir, mas sem sua soberania.
-  D) a forma da República é a soberania, sem a qual sobram apenas partes desconexas.
+A dança é uma das unidades temáticas da Educação Física  
+na escola, de acordo com a Base Nacional Comum Curricular.  
+Existem diversas formas de expressão de dança, dentre elas, a  
+dança de salão. Além de ser uma forma de lazer, é uma excelente  
+atividade física, já que desenvolve habilidades motoras e se  
+apresenta como um potente exercício aeróbio. Os ritmos mais  
+comuns no Brasil são soltinho, forró, samba de gafieira, tango,  
+bolero e salsa. As danças de salão possuem diversas origens. Com  
+base no exposto, assinale a questão que apresenta corretamente o tipo de dança de salão e seu local de origem.
+  A) Rumba – surgiu na Argentina, levada pelos escravos contrabandeados para aquele país.
+  B) Paso-doble – surgiu na Espanha, tem grande semelhança com o One-Step.
+  C) Merengue – é a dança tradicional do Chile, embora seja popular em outros países da Europa.
+  D) Cha-cha-cha – ligado ao mambo, o cha-cha-cha é originário do Samba. Surgiu no Brasil.
 ```
 
 ---
-## P8083-Q070 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q070_p14.jpg
+## P8058-Q068 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q068_p14.jpg
 ```
-Atente para o seguinte trecho original da música *Almirante* *Negro*, censurada pela Ditadura Militar e gravada, com modificações, como “O Mestre-Sala dos Mares”, por Elis Regina, no álbum *Elis*, em 1974. Essa canção foi escrita em homenagem a João Cândido, militar brasileiro também conhecido como Almirante Negro, que, em 1910, liderou a Revolta da Chibata, erguendo-se contra os castigos corporais, remanescentes do passado escravocrata, dentro da Marinha brasileira:
+“Hobbes parte do estado de natureza, no qual não existiria lei, não existiria indústria humana, não existiria nada, e o homem é o lobo do próprio homem; e pelo fato de o homem ser antissocial  
+por natureza, só se torna possível ele viver em sociedade com um  
+Estado extremamente forte. Com Locke, a coisa é diferente. Locke diz que o homem não é um ser rebelde à vida política. No estado  
+de natureza, mesmo com ausência de Estado, mesmo com  
+ausência de leis, existe uma vida econômica que torna possível a  
+integração dos indivíduos entre si. Então o Estado nasce para  
+complementar, para tornar possível essa sociabilidade originária,  
+que é a sociabilidade de mercado”.
 
-“Rubras cascatas jorravam das costas  
-Dos negros pelas pontas das chibatas  
-Inundando o coração do pessoal do porão  
-Que a exemplo do marinheiro gritava não!”
+TEIXEIRA, F. J. S. Liberalismo clássico e neoliberalismo: Duas faces da mesma moeda?. Curso on line, aula 02, em 12.09.2022. Disponível em: https://www.youtube.com/watch?v=TA9MUFoRtOo&t=2009s. Acesso em:
 
-Bosco, João; Blanc, Aldir. *Almirante Negro* (Censurada). 1974.
+9 out. 2022. (Texto adaptado)
 
-Nesse trecho da canção, identifica-se um princípio ético, a saber,
-  A) a obediência intransigente da norma legal.
-  B) a postura de negação diante das injustiças.
-  C) o cálculo da felicidade produzida pela ação.
-  D) a honra individual e as virtudes do agente.
-```
-
----
-## P8083-Q071 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q071_p15.jpg
-```
-O filósofo inglês George Boole (1815 – 1864) propôs, em 1847, que “toda proposição lógica, categórica ou hipotética, deveria poder ser formulada por meio de uma expressão exata e rigorosa. Por isso pretendo estabelecer o cálculo da lógica e reivindico para ele um lugar entre as formas conhecidas de análise matemática”.
-
-BOOLE, George. *The mathematical analysis of logic*: being an essay towards a calculus of deductive reasoning. Cambridge: Cambridge University Press,
-
-2009. p. 4ss. (Adaptado). Atente para a seguinte sintaxe lógica: x ⊃ y = 1  
-y ⊃ z = 1
-
-Se aceitarmos a sintaxe proposta acima, sabendo que as proposições têm um valor de verdade binário – verdadeiro (1) ou falso (0) –, a conclusão e a demonstração do silogismo acima é
-  A) y ⊃ z = 0, pois, se a primeira premissa é 1 e a segunda é 0, o consequente é 0 (1.0 = 0).
-  B) x ⊃ z = 1, pois, se a primeira premissa é 1 e a segunda é 1, o consequente é 1 (1.1 = 1).
-  C) x ⊃ z = 0, pois, se a primeira premissa é 0 e a segunda é 0, o consequente é 0 (0.0 = 0).
-  D) z ⊃ y = 1, pois, se a primeira premissa é 1 e a segunda é 1, o consequente é 1 (1.1 = 1).
+Essas duas concepções políticas são
+  A) ambas liberais.
+  B) ambas absolutistas.
+  C) absolutista, a primeira, e liberal, a segunda.
+  D) liberal, a primeira, e absolutista, a segunda.
 ```
 
 ---
-## P8083-Q072 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q072_p15.jpg
+## P8058-Q069 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q069_p14.jpg
 ```
-“As teorias do contrato social consideram o Estado-nação sua unidade básica. São obrigadas a fazer isso em função de razões internas à estrutura de suas teorias. Tais teorias não podem fornecer abordagens adequadas a problemas de justiça global, isto é, de justiça que lide com desigualdades entre nações ricas e pobres, e entre seres humanos de qualquer nação. Para solucionar esses problemas, devemos avaliar a complexa interdependência de cidadãos de diversas nações, as obrigações morais tanto de indivíduos quanto de nações com relação a outras nações, e o papel das entidades transnacionais (corporações, mercados, organizações não governamentais, acordos internacionais) em assegurar às pessoas as oportunidades mais básicas para uma vida humana completa.”
+“A explicação de que foi a ‘ideia’ de independência que
 
-NUSSBAUM, Martha. *Fronteiras da justiça*: deficiência, nacionalidade, pertencimento à espécie. Trad. Susana de Castro. São Paulo:
+constituiu a força propulsora da renovação que se operava no seio da colônia parece, no mínimo, arriscada. Mais coerente com os acontecimentos é que as várias ideias de ‘se livrar’ do português comerciante ou taberneiro, bem como outras que também se agitavam, embora fossem menos faladas, tais como a libertação dos escravos, a supressão das barreiras de cor e de classe, não fossem mais que reflexos, no pensamento dos indivíduos, de situações objetivas, exteriores a seu cérebro, situações que estão nos fatos, nas relações e oposições dos indivíduos entre si: o senhor de engenho ou fazendeiro devedor que é perseguido pelo comerciante português credor; o pés-descalço que o comerciante português não quer como vendedor; o mulato que o branco exclui da maior parte das funções e o despreza, o humilha; o agricultor pobre que se sente espoliado pelo senhor de engenho que mói sua cana; o escravo que se quer libertar...”
 
-Martins Fontes, 2013, p.112.
+PRADO JUNIOR, C. Formação do Brasil contemporâneo. São Paulo:
 
-Na sua crítica ao modelo contratualista de tratar a relação das nações, Martha Nussbaum propõe uma teoria capaz de
-  A) articular a relação entre as diversas capacidades dos povos dentro de uma estrutura de justiça transnacional.
-  B) defender as fronteiras e soberania nacional, organizando a cidadania como fundamento.
-  C) restaurar a paz e a harmonia entre os povos, que costumavam ser o lastro das relações nacionais no passado.
-  D) reconhecer a impossibilidade de haver uma norma universal que possa envolver os múltiplos modos de vida.
-```
+Brasiliense, 2000, p. 387 (Texto adaptado)
 
----
-## P8083-Q073 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q073_p15.jpg
-```
-A estrutura das sociedades e o modo como a mudança social se dá em cada sociedade são temas importantes da sociologia desde o seu início. A estrutura de uma sociedade é o modo como diferentes grupos, estratos ou classes sociais estão organizados, divididos e classificados, em geral, de forma hierárquica ou piramidal, a partir de critérios econômicos de distinção. A mudança social para os estudos sociológicos, por sua vez, diz respeito aos modos de transformação de uma sociedade e, por vezes, isto significa a modificação da estrutura social e de suas hierarquias e divisões. Assim, estrutura e mudança sociais são temas sociológicos intrinsecamente correlatos.
-
-Partindo do exposto, é correto afirmar que
-  A) a estratificação social determina a mudança de uma sociedade dividida em castas, como na Índia.
-  B) as sociedades capitalistas estruturam-se por classes sociais estratificadas pelo poder econômico.
-  C) a mudança social é a manutenção da estrutura de uma sociedade hierarquizada em classes.
-  D) as sociedades comunistas estruturam-se a partir das diferenças entre as classes capitalista e trabalhadora.
+A orientação filosófica dessa interpretação do filósofo e historiador brasileiro Caio Prado Junior (1907-1990) acerca da declaração formal da independência brasileira, em 1822, é
+  A) idealista, pois reconhece o papel das ideias nos acontecimentos históricos.
+  B) materialista histórico, pois diz que as ideias se formam nas relações sociais.
+  C) empirista, pois os fatos empíricos constituem as ideias na mente humana.
+  D) racionalista, pois mostra que os homens agem com ideias claras e evidentes.
 ```
 
 ---
-## P8083-Q074 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q074_p15.jpg
+## P8058-Q070 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q070_p14.jpg
 ```
-Leia o seguinte trecho de uma reportagem:
+“O medo é a causa que origina, conserva e alimenta a
 
-A cidade de Fortaleza pode ficar 4 °C mais quente e ter 40% mais chuvas extremas até 2100, segundo informa o portal de estudos científicos sobre meteorologia e hidrologia *Climate Information*. Os moradores de áreas próximas às desembocaduras de rios, com terrenos mais rebaixados e as comunidades mais pobres serão os mais afetados, afirma o professor-pesquisador Paulo Sousa do Instituto de Ciências do Mar da Universidade Federal do Ceará. Nas ruas e becos do Pirambu, um dos bairros mais vulneráveis de Fortaleza, a população já sente as dores das chuvas intensas e da elevação do nível do mar. Algumas comunidades do bairro se formaram em cima das dunas e atualmente muitas casas ainda estão em situação de precariedade. Contudo, existem ações do poder público para a remoção de moradias coladas com a faixa de areia do mar e construção de calçadão vinculado ao projeto Vila do Mar.
+superstição. Poderíamos acrescentar muitos exemplos que provam com toda a clareza o seguinte: os homens só se deixam dominar pela superstição enquanto têm medo; todas essas coisas que alguma vez foram inutilmente objeto de culto religioso não são mais do que fantasmas e delírios de um ânimo triste e amedrontado; finalmente, é quando o Estado se encontra em maiores dificuldades que os adivinhos detêm o maior poder sobre a plebe e são mais temidos pelos seus reis”.
 
-FALCONERY, Lucas. 9 bairros de Fortaleza já estão com índices mais altos de
+SPINOZA, B. Tratado teológico-político. Tradução de Diogo Pires Aurélio. Lisboa: Casa da moeda, 2004, p. 126. (Texto adaptado)
 
-riscos para mudanças climáticas. **Diário do Nordeste**, Fortaleza, 17 de
-
-outubro de 2023.
-
-Considerando o trecho acima apresentado, é correto afirmar que
-  A) a questão da moradia nos grandes centros urbanos se resolve com a conscientização das pessoas para que se retirem de áreas de risco ambiental.
-  B) a questão ambiental em Fortaleza se reduz às lutas por direitos ambientais que revelam a culpa daqueles que ocupam áreas urbanas de modo irregular.
-  C) as populações mais pobres não podem ser responsabilizadas por se defrontarem com as situações de desastres e tragédias climáticas que as atingem.
-  D) as chuvas extremas afetam os moradores de residências menos resistentes construídas em terrenos com maior permeabilidade do solo.
+Conforme Spinoza, o sentimento de medo conduz o homem à superstição. Por isso, os momentos em que os adivinhos têm grande influência sobre a população e os governos são aqueles de grandes dificuldades. A superstição é uma incerteza dos bens desejados, e se desenvolve na
+  A) imaginação.
+  B) sensibilidade.
+  C) razão.
+  D) intuição.
 ```
 
 ---
-## P8083-Q075 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q075_p15.jpg
+## P8058-Q071 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q071_p14.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q071_p15.jpg
 ```
-A Lei de Diretrizes e Bases da Educação Brasileira de 1996 sofreu alterações com a Lei 11.645/2008, que ordenou a obrigatoriedade do ensino de história e cultura afro-brasileira e indígena nas redes regulares de educação básica. Essa legislação determina que o conteúdo programático das escolas deve incluir o estudo da história da África e dos africanos, a luta dos negros e dos povos indígenas no Brasil, a cultura negra e indígena brasileira e o negro e o índio na formação da sociedade nacional. O objetivo é lançar luz sobre as diversas contribuições dos negros e dos povos indígenas nas áreas social, econômica e política, pertinentes à história do Brasil.
+“A relação que constatamos entre o nascimento do filósofo e o aparecimento do cidadão não é para nos surpreender. A Cidade (pólis) realiza no plano das formas sociais uma separação entre a sociedade e a natureza; e essa separação pressupõe, no plano das formas mentais, o exercício de um pensamento racional. Com a Cidade, a ordem política se separou da organização cósmica; a Cidade aparece como objeto de uma constante indagação e reflexão, de uma discussão apaixonada e, ao mesmo tempo, argumentada”.
 
-Sobre o enunciado acima, assinale a afirmação verdadeira.
-  A) Uma das consequências dessa ordenação é educar cidadãos conscientes para relações étnico-raciais positivas.
-  B) Essa lei é importante por valorizar a história e a cultura dos povos que foram extintos na formação do Brasil.
-  C) O foco desses estudos na educação básica é contar a história a partir das falas dos negros e dos índios.
-  D) A legislação procura garantir que os filhos e as filhas dos negros e dos povos indígenas permaneçam nas escolas.
-```
-
----
-## P8083-Q076 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q076_p16.jpg
-```
-O Estado-nação moderno é soberano quando estabelece normas e condutas para pautar e organizar a vida coletiva de seus cidadãos em nível interno bem como o seu comportamento externo com o objetivo de promover o bem-estar destes e protege-los de ameaças internas ou externas. E para garantir a soberania, a organização nacional do Estado não pode estar submetida aos interesses particulares de grupos sociais intermediários internos e/ou externos de vontades estrangeiras de outros Estados ou entidades.
-
-MODERNA PLUS – Sociologia em Movimento. 1ª ed. São Paulo: Moderna,
-
-2024. Considerando o exposto, assinale a afirmação verdadeira.
-  A) Um Estado-Nação é soberano quando impõe seus interesses contra os interesses de outros estados nacionais e saí vitorioso nesta disputa.
-  B) O Estado-nação soberano estabelece normas e regras para outros Estados sem soberania e submetidos ao julgo de órgãos econômicos exteriores.
-  C) A soberania nacional é uma prerrogativa dos estados modernos e não significa uma declaração de guerra a outros estados, mas de autonomia.
-  D) As características de um Estado-nação soberano são a existência de um povo, um exército e uma política de expansões territoriais e comerciais.
+VERNANT, J.-P. A formação do pensamento positivo na Grécia arcaica. In: Mito e pensamento entre os gregos. Tradução de Haiganuch Sarian. Rio de Janeiro: Paz e Terra, 1990, p. 462-263. (Texto adaptado) Com base na citação anterior, é correto afirmar que a filosofia  
+grega nasceu
+  A) do pensamento racional exercitado no debate e na argumentação na Cidade.
+  B) quando se abandonou a discussão sobre o Cosmo, voltando-se para a política.
+  C) do prolongamento da tradição mito-poética rural na nova realidade urbana.
+  D) do afastamento do cidadão da vida na Cidade e seu interesse pelo Cosmo.
 ```
 
 ---
-## P8083-Q077 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q077_p16.jpg
+## P8058-Q072 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q072_p15.jpg
 ```
-A interseccionalidade nos estudos de gênero nas ciências sociais significa que, de forma geral, é preciso considerar fatores como os de raça, de classe social e de idade, por exemplo, na compreensão e explicação das diferenças entre homens, mulheres e pessoas de outras identidades de gênero. Em síntese, a lógica é a de que as mulheres negras e pobres não vivenciam, numa sociedade como a brasileira, as mesmas condicionalidades sociais que mulheres brancas de classe alta, por exemplo, e o mesmo vale para as pessoas LGBTQIAPN+ que se diferenciam umas das outras por variados fatores que se interseccionam.
+“Consideramos que o saber e o entender são mais próprios da técnica do que da experiência, e julgamos os que possuem a  
+técnica mais sábios do que os que só possuem a experiência. E isso porque os primeiros conhecem a causa, enquanto os outros não a  
+conhecem...”
 
-Partindo desse enunciado, avalie as seguintes afirmações:
+ARISTÓTELES. Metafísica, 981a25. Tradução do italiano por Marcelo Perine.
 
-I. A perspectiva da interseccionalidade considera que as mulheres podem passar pelas mesmas experiências de violência, independente de classe social.
+São Paulo: Loyola, 2002.
 
-II. Os estudos de gênero nas ciências sociais demonstram que a interseccionalidade confirma as categorias “mulher” e “homem” como universais.
-
-III. A noção de interseccionalidade aponta que as opressões que mulheres e pessoas trans sofrem se diferenciam por classe, raça e sexualidade.
-
-IV. A análise das diferenças entre homens e mulheres é insuficiente quando não incluir as desigualdades entre brancos e negros e brancas e negras.
-
-É correto o que se afirma em
-  A) I, II e III apenas.
-  B) III e IV apenas.
-  C) I, II e IV apenas.
-  D) I, II, III e IV.
+Em diálogo com a citação acima, é correto afirmar que
+  A) a experiência não é um tipo de saber, pois não conhece a causa.
+  B) a experiência é superior à técnica, pois é conhecimento prático.
+  C) a experiência é saber, pois possui o conhecimento da causa.
+  D) a experiência é um tipo de saber que não conhece a causa.
 ```
 
 ---
-## P8083-Q078-ESP (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q078-ESP_p16.jpg
+## P8058-Q073 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q073_p15.jpg
 ```
-[... texto-base omitido ...] El hallazgo a que se refiere el texto se trata de
-  A) un temible cocodrilo que habita los lagos de Patagonia.
-  B) una especie de dinosaurio carnívoro, ya en extinción.
-  C) huesos de un cocodrilo, antepasado de los cocodrilos actuales.
-  D) restos fosilizados de un feroz cocodrilo.
+A pesquisa Perfil dos Entregadores Ciclistas de Apps da  
+cidade de São Paulo, realizada pela Associação Brasileira do Setor  
+de Bicicletas, Aliança Bike, em 2019, feita com 270 pessoas,  
+revelou, dentre outros resultados, o seguinte: a maioria desses  
+trabalhadores autônomos, à época, possuíam uma jornada diária  
+de 12 horas pelos 7 dias da semana, eram majoritariamente  
+homens jovens e ganhavam em média R$ 936,00 mensais. Desse  
+perfil, conclui-se que há uma grande disparidade de ganho desses  
+entregadores comparados com os trabalhadores empregados  
+legalmente e com direitos e, mais ainda, se considerarmos que o  
+salário mínimo no emprego formal no Brasil, em 2019, era de R$  
+998,00 mensais com uma jornada diária de 8 horas por 6 dias  
+semanais. No ano de 2021, a Prosus, investidora da plataforma  
+Ifood no Brasil, declarou ter faturado 10 milhões apenas com o  
+ramo de entregas para restaurantes parceiros da companhia.
+
+Na perspectiva de Karl Marx, todos os trabalhadores nas  
+economias capitalistas são explorados, pois trabalham bem mais  
+do que ganham. Isso porque o Capital apenas existe e persiste  
+produzindo Mais-Valia na relação com o Trabalho. A Mais-Valia  
+resulta do tempo gasto no trabalho pelo trabalhador e não pago  
+pelos empregadores. Em resumo, ocorre quando os valores pagos  
+aos trabalhadores são bem menores do que os valores que eles  
+produzem.
+
+Partindo do exposto, marque a alternativa correta.
+  A) Os trabalhadores de call centers não estão submetidos à produção de Mais-Valia como os entregadores de apps, pois escolhem suas jornadas de trabalho.
+  B) A Mais-Valia na relação dos entregadores ciclistas com essas plataformas digitais é maior em comparação com os trabalhadores com carteira assinada.
+  C) O perfil desses entregadores, como demonstra a pesquisa, aponta como a juventude tem escolhido essas novas ocupações no lugar das tradicionais.
+  D) A compensação pelas longas jornadas de trabalho que esses entregadores de apps possuem ocorre por conta de benefícios, como as férias remuneradas.
+```
+
+---
+## P8058-Q074 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q074_p15.jpg
+```
+Em um estudo de pesquisa sociológica dos mais
+
+importantes na história das Ciências Sociais, Émile Durkheim analisou os índices de suicídio em diferentes segmentos da população na Europa do século XIX. Para ele, a soma total de suicídios em uma dada sociedade e em dado período de tempo é um fato social ou um fenômeno sociológico, e não psicológico. De outra forma, existem causas sociais para esse trágico ato humano, e tais causas estão, assim, na sociedade, e não no indivíduo. Durkheim, nesse estudo, demonstrou que o envolvimento dos indivíduos nos meios sociais a que pertencem ou o nível de integração moral em que estão com a sociedade afeta a variação desse índice. No mundo moderno, Durkheim classificou dois tipos de suicídio mais comuns: o Egoísta e o Anômico. O primeiro se caracteriza pelo isolamento social dos indivíduos, e o segundo, pela crescente ausência de referências morais para as pessoas.
+
+Acerca das causas sociológicas que contribuem para a manutenção da taxa de suicídios, é correto afirmar que
+  A) os índices de suicídios do tipo egoísta tendem a se elevar quando os indivíduos se sentem menos integrados a seus grupos sociais e quando há menos vínculos sociais.
+  B) o indivíduo que comete tal ato combate toda dominação moral que o ultrapassa, afastando o peso social sobre si e contribuindo para a baixa da taxa de suicídios anômicos.
+  C) as crises econômicas que afetam a vida de muitas pessoas nas sociedades atuais não interferem na variação desse índice de suicídios, mas, sim, as crises de valores morais.
+  D) esse índice de suicídios tende a diminuir bastante em sociedades em que as normas morais e os costumes não correspondem às condutas e aos objetivos de vida das pessoas.
+```
+
+---
+## P8058-Q076 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q076_p16.jpg
+```
+[... texto-base omitido ...] âncias variadas.  
+Castells entende as Redes como sendo estruturas abertas capazes  
+de se expandir de forma ilimitada, integrando novos Nódulos desde que consigam compartilhar os mesmos códigos de comunicação.
+
+Partindo do exposto sobre a Era da Informação e da Sociedade em Rede, atente para o que se diz a seguir e assinale com V o que for  
+verdadeiro e com F o que for falso.
+
+( ) A Era da Informação e da Sociedade em Rede são  
+impulsionadas, de modo predominante, pela economia  
+mundial, que já está embasada no desenvolvimento das  
+novas tecnologias de comunicação.
+
+( ) Uma das consequências econômicas da Sociedade em
+
+Rede é que as grandes empresas, em conjunto com os  
+Estados nacionais, modificam o processo produtivo de
+
+vários países pelo mundo.
+
+( ) As elites econômicas mundiais estabelecem agora sua
+
+dominação mundial a partir dos países desenvolvidos
+
+onde se encontram fisicamente os grandes computadores  
+que redirecionam as informações.
+
+( ) As novas tecnologias de comunicação e os processos de
+
+interconexões globais fazem com que as identidades
+
+culturais estejam mais ligadas às comunidades tradicionais  
+e menos às Nações.
+
+A sequência correta, de cima para baixo, é
+  A) V, F, V, F.
+  B) F, V, F, V.
+  C) V, V, F, F.
+  D) F, V, V, F.
+```
+
+---
+## P8058-Q077 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q077_p16.jpg
+```
+Atente para o trecho a seguir.
+
+“Tornamo-nos conscientes de que o ‘pertencimento’ e a  
+‘identidade’ não têm a solidez de uma rocha, não são garantidos  
+para toda a vida, são bastante negociáveis e revogáveis, e de que  
+as decisões que o próprio indivíduo toma, os caminhos que  
+percorre, a maneira como age – e a determinação de se manter  
+firme a tudo isso – são fatores cruciais tanto para o  
+‘pertencimento’ quanto para a ‘identidade’. Em outras palavras, a  
+ideia de ‘ter uma identidade’ não vai ocorrer às pessoas enquanto  
+o ‘pertencimento’ continua sendo o seu destino, uma condição  
+sem alternativa. Só começarão a ter essa ideia na forma de uma  
+tarefa a ser realizada, e realizada vezes e vezes sem conta, e não de uma só.
+
+Essa concepção sobre “identidade” se refere a qual dos seguintes  
+sociólogos e das teorias?
+  A) O trecho está se referindo à teoria da Alienação de Karl Marx, a qual aponta como os indivíduos se perdem de si mesmos nas sociedades capitalistas.
+  B) O texto trata da Sociologia Formal, de Georg Simmel, que sugere como as relações sociais são duráveis e irredutíveis às realidades intersubjetivas.
+  C) O fragmento de texto indica a teoria da Ação Social, de Max Weber, a qual diz que as identidades são orientadas subjetivamente por sentidos sociais.
+  D) O enunciado se refere à teoria da Modernidade Líquida, de Zygmunt Bauman, que faz com que tudo, inclusive as identidades, se reconstitua continuamente.
+```
+
+---
+## P8058-Q078-ESP (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q078-ESP_p17.jpg
+```
+[... texto-base omitido ...] De acuerdo con el texto, Rachel Saunders y Rod Saunders
+  A) estudiaban las plantas.
+  B) buscaban piedras preciosas.
+  C) eran expertos en animales.
+  D) participaban en una cacería.
+```
+
+---
+## P8058-Q079-ESP (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q079-ESP_p17.jpg
+```
+[... texto-base omitido ...] El primer párrafo nos dice que los cuerpos de la pareja  
+Saunders
+  A) fueron encontrados por pescadores.
+  B) habían sido tirados al agua.
+  C) ya descompuestos, fueron reconocidos en 2018.
+  D) se esfumaron sin ninguna identificación.
+```
+
+---
+## P8058-Q080-ESP (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q080-ESP_p17.jpg
+```
+[... texto-base omitido ...] Los presuntos asesinos de los Saunders
+  A) jamás fueron encontrados.
+  B) huyeron de la cárcel en Ngoye.
+  C) eran miembros de un grupo terrorista.
+  D) en juicio, no confirmaron las acusaciones.
+```
+
+---
+## P8058-Q081-ESP (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q081-ESP_p17.jpg
+```
+[... texto-base omitido ...] El texto nos dice todavía que
+  A) la Señora Saunders tenía 30 años.
+  B) el Señor Saunders era un “no creyente”.
+  C) Rachel Saunders era una kuffar.
+  D) la pareja Saunders tenía negocios en Ciudad del Cabo.
+```
+
+---
+## P8058-Q082-ESP (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q082-ESP_p17.jpg
+```
+[... texto-base omitido ...] Podemos inferir también que los cuerpos de los Saunders  
+fueron
+  A) inhumados en una reserva forestal.
+  B) totalmente comidos por los cocodrilos.
+  C) identificados 4 años después.
+  D) descubiertos por pescadores.
+```
+
+---
+## P8058-Q083-ESP (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q083-ESP_p17.jpg
+```
+[... texto-base omitido ...] Según la policía, los sospechosos del crimen
+  A) vivían todos en Daesh.
+  B) sólo 3 participaron en el asesinato.
+  C) habían robado los móviles de las víctimas.
+  D) eran miembros de una asociación secreta.
+```
+
+---
+## P8058-Q084-ESP (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q084-ESP_p17.jpg
+```
+[... texto-base omitido ...] La palabra arrestados (línea 47) puede ser sustituida, sin  
+perder su sentido original, por
+  A) apresados.
+  B) intimados.
+  C) presionados.
+  D) destrozados.
+```
+
+---
+## P8058-Q085-ESP (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q085-ESP_p17.jpg
+```
+[... texto-base omitido ...] La palabra mensaje (línea 26) es considerada un
+  A) heterotónico.
+  B) heterogenérico.
+  C) heterosemántico.
+  D) sustantivo neutro.
+
+{{img:1}}
 ```

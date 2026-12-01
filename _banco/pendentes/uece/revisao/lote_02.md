@@ -10,439 +10,493 @@ Fórmulas em KaTeX entre \\( \\) (como já está no texto). NÃO use \A no come�
 a questão em "duvida":{"origem":"o que não deu para ler"}. Nunca mude gabarito. Resposta final: só diga quantas ok/corrigir/dúvida.
 
 ---
-## P8083-Q027 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q027_p7.jpg
+## P8058-Q030 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q030_p7.jpg
 ```
-Itororó, Curuzu, Riachuelo e Tuiuti são exemplos de batalhas ocorridas entre 1866 e 1868 durante a
-  A) Guerra de Canudos, em que o exército da República atacou a comunidade de Belo Monte, localizada no sertão da Bahia.
-  B) Guerra do Prata ou Guerra contra Oribe e Rosas, em que o império brasileiro e seus aliados enfrentaram o governo argentino de Juan Manuel Rosas.
-  C) Guerra do Paraguai, em que a tríplice Aliança formada por Brasil, Argentina e Uruguai enfrentou o governo do ditador Solano López do Paraguai.
-  D) Guerra dos Farrapos ou Revolução Farroupilha, ocorrida nas províncias de São Pedro do Rio Grande do Sul e Santa Catarina.
+“[...] Como observou o grande filósofo Thomas Hobbes, a guerra consiste não só na Batalha, ou no ato de lutar: mas num período [...]. A Guerra Fria entre os EUA e a URSS, que dominou o cenário internacional na segunda metade do breve século XX, foi sem dúvida um desses períodos. Gerações inteiras se criaram à sombra de batalhas nucleares globais que, acreditava-se firmemente, podiam estourar a qualquer momento e devastar a humanidade”.
+
+Hobsbawm, Eric. A Era dos Extremos: o breve século XX: 1914-1991. São
+
+Paulo: Companhia das Letras, 1995.
+
+Sobre o período conhecido como Guerra Fria, assinale a alternativa correta.
+  A) Em 1947, os Estados Unidos formularam a Doutrina Truman, que previa a ajuda econômica para reconstruir a Europa devastada pela guerra.
+  B) Em 1947, foi aprovada uma nova orientação para a política externa dos Estados Unidos, de que o comunismo deveria ser combatido a qualquer custo, configurando o Plano Marshall.
+  C) A corrida armamentista entre os Estados Unidos e a União Soviética reforçou o complexo militar americano, que já era grande desde antes da Primeira Guerra Mundial.
+  D) Em 1946, Winston Churchill, cunhou o termo “cortina de ferro” para designar o controle da URSS sobre a Europa Oriental.
+
+{{img:1}}
 ```
 
 ---
-## P8083-Q028 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q028_p7.jpg
+## P8058-Q031 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q031_p7.jpg
 ```
-Durante o regime de Getúlio Vargas no Brasil, após a Revolução de 1930, as ações de grupos católicos na vida política foram acirradas, como forma de conter o avanço das doutrinas por eles consideradas nocivas. No Ceará, no período citado, destacou-se
-  A) a atividade dos COC, Círculos Operários Católicos, que difundiam o socialismo e o comunismo entre trabalhadores cearenses.
-  B) a ação da LEC, Liga Eleitoral Católica, responsável pela eleição de representantes parlamentares cearenses para a Assembleia Nacional Constituinte de 1934.
-  C) a atuação da LCT, Legião Cearense do Trabalho, em favor dos trabalhadores cearenses, que era baseada nos ideais socialistas.
-  D) a ação política da LOC, Liga Operária e Camponesa, que utilizou um discurso de matriz fascista e corporativista na organização dos trabalhadores.
+“O termo Campos Sulinos é utilizado para denominar as
+
+regiões campestres nos três estados da região Sul do Brasil, Rio Grande do Sul (RS), Santa Catariana (SC) e Paraná (PR). Apesar de ocupar menos de 7% da superfície terrestre do Brasil, essa região é bastante heterogênea, tanto em suas condições climáticas e de solo, quanto em relação às suas fisionomias vegetais, e a contribuição da vegetação campestre em termos de área.”
+
+Overbeck, G. E. et al. Fisionomia dos Campos. Capítulo 3. In: Os Campos do Sul/Editores: Valério De Patta Pillar e Omara Lange. Porto Alegre: Rede
+
+Campos Sulinos – UFRGS, 2015.
+
+Sobre os Campos Sulinos, suas características e correlações ambientais, analise as afirmações a seguir.
+
+I. A diversidade dos Campos Sulinos é evidenciada  
+quando se observa a sua ocorrência em outros biomas, como o Pampa na metade sul e oeste do Rio Grande  
+do Sul, e na vegetação campestre do Planalto Sul- Brasileiro, onde faz parte do bioma Mata Atlântica.
+
+II. O termo “estepe” é utilizado para designar campos  
+sob a ação do clima onde a baixa precipitação durante  
+a estação quente impede o crescimento de vegetação florestal, o que não é o caso no Sul do Brasil.
+
+III. A aparência geral dos Campos, ou seja, sua fisionomia,  
+é determinada, em grande parte, pela estrutura da vegetação e, de modo particular, pelo grau de  
+cobertura, pela altura do estrato arbóreo e pela  
+presença de espécies lenhosas.
+
+Está correto o que se afirma em
+  A) I, II e III.
+  B) II e III apenas.
+  C) I e III apenas.
+  D) I e II apenas.
 ```
 
 ---
-## P8083-Q029 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q029_p7.jpg
+## P8058-Q033 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q033_p8.jpg
 ```
-O acontecimento histórico da República brasileira em que Carlos Marighella, cofundador da ALN (Ação Libertadora Nacional), Carlos Lamarca, um dos principais líderes da VPR (Vanguarda Popular Revolucionária) e a Guerrilha do Araguaia estão diretamente relacionados corresponde
-  A) ao movimento que derrubou o ciclo da Política dos Governadores e instituiu a Era Vargas, após a vitória na Revolução de 1930.
-  B) ao movimento que levou à implantação da Ditadura Militar em 1964, quando os personagens e organizações citados lutaram contra a ameaça comunista no Brasil.
-  C) à luta para pôr fim ao governo ditatorial de Getúlio Vargas, no Estado Novo, no qual grupos de oposição, como os citados, foram proibidos de participar da vida política.
-  D) à luta armada, promovida por grupos de esquerda brasileiros, contra a Ditadura Militar estabelecida após o golpe de 1964, que derrubou o governo de João Goulart.
+No Ceará, as chamadas serras úmidas representam
+
+expressões dos principais maciços residuais cristalinos que consistem significativamente em brejos de altitude. Nesse contexto, estão as serras de Baturité e da Meruoca, por exemplo. Sobre as serras úmidas do Ceará, é correto afirmar que
+  A) a Serra úmida de Uruburetama está posicionada a aproximadamente 500 km a oeste de Fortaleza e consiste em um maciço montanhoso de formato circular, sendo um pouco alongado na direção E-W.
+  B) a Serra da Meruoca está posicionada a oeste do baixo vale do rio Acaraú, próximo à cidade de Sobral, com altimetria entre 700 e 930 metros, e consiste em um maciço montanhoso em forma de losango, delimitado por antigos rifts de idade eopaleozoica.
+  C) a Serra de Baturité está posicionada ao sul da cidade de Fortaleza e consiste em um modesto maciço montanhoso de formato alongado com cotas altimétricas médias que variam em torno dos 250 metros, mas com elevações esporádicas, como o Pico Alto, com 370 metros.
+  D) a análise geossistêmica e ecodinâmica das serras úmidas, como a Serra do Machado, das Matas e da Pedra Branca, aponta que esses ambientes ainda não se apresentam como áreas vulneráveis aos processos de desertificação.
 ```
 
 ---
-## P8083-Q030 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q030_p7.jpg
+## P8058-Q034 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q034_p8.jpg
 ```
-“[...] Mas nem a TV Globo nem os partidos de oposição, nem mesmo Ulysses Guimarães, [...], nada fazia prever a onda dos gigantescos comícios que se seguiram. O primeiro, em Belo Horizonte, reuniu cerca de 300 mil manifestantes na praça Rio Branco; o segundo, no Rio de Janeiro, levou 1 milhão de pessoas para a Candelária; o último, em São Paulo, bateu a marca de 1,5 milhão de participantes. O palanque desses comícios reunia as principais lideranças da frente suprapartidária — Ulysses Guimarães, Leonel Brizola, Lula, Tancredo Neves, Fernando Henrique Cardoso, Franco Montoro —, e [...] o engajamento de intelectuais do porte de Antonio Candido, Lygia Fagundes Telles e Celso Furtado, de jogadores de futebol como Sócrates e Reinaldo, e de artistas como Chico Buarque, Maria Bethânia, Paulinho da Viola, Juca de Oliveira, Fernanda Montenegro e Fafá de Belém foi decisivo para difundir as representações e os ideais de um projeto democrático.”
+A energia e suas fontes de geração são elementos que têm se mostrado determinantes para o desenvolvimento das atividades humanas ao longo do tempo. Sobre as principais fontes de energia, analise as afirmações.
 
-SCHWARCZ, Lilia M.; STARLING, Heloisa M. **Brasil: uma biografia**. São Paulo:
+I. Apesar de ser mais sustentável, a produção de energia eólica ainda realiza emissões de CO<sub>2</sub> superiores a 80 toneladas por km<sup>2</sup>.
 
-Companhia das Letras, 2015, p. 663.
+II. Brasil e EUA são, respectivamente, os maiores produtores de energia fotovoltaica do mundo, com  
+uma capacidade instalada que ultrapassa os 253,8 GW.
 
-Considerando a história do Brasil República, é correto afirmar que esse excerto se refere ao movimento
-  A) das *Diretas Já*, ocorrido entre 1983 e 1984, que tinha como objetivo a volta da eleição direta para o cargo de presidente da república, em apoio à emenda constitucional proposta pelo deputado Dante de Oliveira.
-  B) *Vem pra Rua*, criado em 2014, que dizia lutar contra a corrupção, e se definia como apartidário, sendo parte dos movimentos sociais que contribuíram para o impeachment da Presidenta Dilma Roussef.
-  C) denominado *Marcha da Família Com Deus pela Liberdade*, que em 1964 apoiava a intervenção militar que depôs o governo do Presidente João Goulart, considerado contrário aos seus valores.
-  D) dos caras-pintadas, ou à campanha *Fora Collor*, que reuniu milhões de estudantes pelo Brasil, em manifestações contra o Presidente Fernando Collor de Mello exigindo o seu impeachment por corrupção.
-```
+III. Os biocombustíveis são combustíveis não fósseis produzidos a partir de uma origem biológica. O etanol utilizado nos automóveis brasileiros é um exemplo.
 
----
-## P8083-Q031 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q031_p8.jpg
-```
-Em um “mapa do mundo” a ser construído utilizando-se como base a projeção de Mercator, o principal efeito a ser observado na representação cartográfica das áreas localizadas em altas latitudes será
-  A) a manutenção das proporções reais das áreas, sem causar distorções significativas.
-  B) a preservação das formas dos territórios com apenas pequenas variações nas distâncias entre pontos.
-  C) a ampliação das áreas, com os polos e regiões adjacentes parecendo excessivamente maiores do que realmente são.
-  D) o aumento das distorções angulares somente, sem alteração na escala das áreas.
+Está correto o que se afirma em
+  A) II e III, apenas.
+  B) I e III, apenas.
+  C) III, apenas.
+  D) II, apenas.
 ```
 
 ---
-## P8083-Q032 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q032_p8.jpg
+## P8058-Q035 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q035_p8.jpg
 ```
-A geologia e a geomorfologia do estado do Ceará são marcadas pelas etapas da tectônica de placas, em particular os dois últimos episódios que atingiram o Nordeste, que são a junção do Gondwana, entre 750 e 540 milhões de anos atrás, através da chamada Orogênese Brasiliana, e da divisão do Pangeia, que no Nordeste setentrional ocorreu por volta de 100 milhões de anos atrás.
+“Lixo oceânico de diferentes países lançados ao longo dos anos em milhares de cursos d'água deságuam no mar e vão parar na região que fica entre a costa do estado norte-americano da Califórnia e o Havaí. A incidência de correntes marítimas do Oceano Pacífico favorece o acúmulo do lixo nessa região do planeta, cuja mancha de 80 mil toneladas de lixo resulta do acúmulo de detritos, principalmente de plásticos, a qual se concentra em uma área de 1,6 milhão de km<sup>2</sup>, equivalente a cerca de mais de duas vezes o território da França. Estudo divulgado em 2016 pelo Fórum Econômico Mundial de Davos afirmou que até 2050 os oceanos terão mais pedaços de microplásticos do que de peixes.”
 
-Claudino-Sales, 2018. Megagemorfologia do Nordeste Setentrional Brasileiro. **Revista de Geografia**, vol. 35, n. 4, p. 442-454). Sobre o Pangeia, é correto afirmar que
-  A) diz respeito a um megacontinente que agregou as massas continentais existentes na Terra, exceto a Antártida.
-  B) corresponde à mais antiga das junções continentais que ocorreram ao longo da história geológica, tendo sido circundado por quatro oceanos.
-  C) sua divisão separou a África da Oceania, criando o Oceano Pacífico entre esses continentes.
-  D) tinha a América do Sul e a África coligadas como uma única massa continental que foi separada para dar surgimento ao Oceano Atlântico.
-```
+Ilha de lixo no Oceano Pacífico é 16 vezes maior do que se imaginava.
 
----
-## P8083-Q033 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q033_p8.jpg
-```
-Em áreas mais elevadas, próximo à costa litorânea do Ceará, como é o caso da serra de Baturité, massas de ar úmidas originadas do oceano são constantemente impelidas contra as maiores altitudes. À medida que essas massas de ar sobem a encosta voltada para o mar, expandem-se, resfriam-se e perdem sua umidade na forma de intensas precipitações. No entanto, ao cruzar o topo e descer pela encosta oposta, o ar se torna mais quente e seco, criando uma área com características de semiárido, como é o caso da região de Canindé. Esse padrão climático específico é resultado direto do mecanismo denominado de precipitação
-  A) convectiva, que causa o aumento da umidade na vertente de sotavento, favorecendo biomas úmidos.
-  B) orográfica, que resulta na formação de uma área de sombra de chuva na vertente de sotavento.
-  C) de monção, influenciada por mudanças sazonais na direção dos ventos dominantes.
-  D) frontal, originada pelo choque de massas de ar com características térmicas e de umidade iguais.
+Galileu, 28 mar. 2018.
+
+Com base na descrição geográfica do exemplo do grave problema ambiental citado no texto, assinale a assertiva que contém a perspectiva geográfica e política adequada ao enfrentamento dessa problemática.
+  A) A problemática do lixo oceânico diz respeito eminentemente à origem dos resíduos, devendo unicamente cada país adotar sérias políticas de resíduos sólidos, mediante a impossibilidade de rastreamento dos resíduos.
+  B) A impossibilidade de rastreamento da origem dos resíduos que são levados pelas correntes marítimas impede medidas e enfrentamentos consorciados entre nações com extensas zonas costeiras.
+  C) Ainda que seja difícil ou até impossível detectar a origem de grande parte desses resíduos e culpabilizar e responsabilizar seus originadores, o enfrentamento dessa problemática deve recair sobre as indústrias geradoras de tais resíduos.
+  D) Essa problemática adquiriu escalas transfronteiriças em águas oceânicas, e seu enfrentamento envolve responsabilidades ambientais de cada país e imprescindíveis políticas ambientais entre diferentes agentes da sociedade civil e nações com zonas costeiras.
 ```
 
 ---
-## P8083-Q034 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q034_p8.jpg
+## P8058-Q036 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q036_p8.jpg
 ```
-Os processos naturais responsáveis pela modelagem da superfície terrestre, através da ação contínua da água da chuva, dos rios, do vento e das variações de temperatura, que provocam a quebra das rochas e o transporte de sedimentos e, consequentemente, transformam a paisagem ao longo do tempo são denominados
-  A) intemperismo e erosão.
-  B) magmatismo e soerguimento.
-  C) tectonismo e dobramentos.
-  D) abalos sísmicos e vulcanismo.
+A respeito da área de litígio entre os estados do Ceará e Piauí, o geógrafo Silvio Morais afirma que "A imprecisão dos limites em questão, por força da lei, gera controvérsias e cria uma série de interpretações errôneas sobre a divisa desses territórios, o que levou a um processo de ocupação irregular e incerto ao longo do tempo". Face ao exposto, assinale a assertiva correta do ponto de vista geográfico, no que diz respeito aos sujeitos envolvidos nessa disputa.
+
+Litígio CE/PI: questão técnica e de bom-senso. Silvio Morais, Jornal O Povo,
+
+Fortaleza. 17 ago. 2022.
+  A) Novas tecnologias, como imagens de satélites e drones, levantamentos com GPS e programas de modelagem tridimensional de terreno etc., permitem definir os limites estaduais com precisão, dispensando quaisquer outras discussões.
+  B) A disputa judicial pelo território na área de litígio deve envolver as populações diretamente afetadas, seu sentimento de pertença e sua cultura e considerar a malha infraestrutural que atende à população, de cerca de 245 mil habitantes, dispersa por 13 municípios cearenses e 8 piauienses, em uma área de cerca de 13 mil km<sup>2</sup>.
+  C) A melhor definição geográfica dos limites foi dada em 1920 com base em uma linha traçada no topo dos espigões divisores de águas, uma aresta geomorfologicamente denominada cimeira ou cumeada, a qual divide os dois estados na área de litígio em questão.
+  D) Os limites corretos foram precisamente fundamentados e definidos em um memorial descritivo, tendo por base uma lei original (Carta Régia) da época do Império, criada por Dom Pedro II, em 1880.
 ```
 
 ---
-## P8083-Q035 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q035_p8.jpg
+## P8058-Q037 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q037_p8.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q037_p9.jpg
 ```
-Considerando o processo de conurbação, é correto afirmar que
-  A) se trata de um processo que está ligado à falta de habitação para a maior parte da população da cidade.
-  B) se refere ao processo por meio do qual uma cidade se articula a outras distantes, por vias de comunicação instantânea, formando redes de cidades hierarquizadas.
-  C) se refere a um processo de expansão espacial de uma ou mais cidades que se encontram e passam a constituir um único tecido urbano, formando uma mancha urbana única de espaço construído.
-  D) se trata da expulsão das classes sociais mais pobres dos centros das cidades ou de áreas desvalorizadas, visando investimentos públicos e privados para revitalização.
+Leia atentamente o excerto a seguir e assinale a alternativa correta atinente à representação cartográfica da geografia eleitoral.
+
+“Para contribuir para a compreensão do voto no primeiro turno para presidência de 2022, o LabCidade produziu leituras cartográficas que abrangem dimensões não exploradas nos mapas que foram publicados na imprensa [...]. As maiores diferenças a favor de Lula ocorrem no Amazonas e no interior da região Nordeste, mas também há áreas com mais votos em Lula no Rio Grande do Sul e em Minas Gerais. Nas áreas rurais de São Paulo, Mato Grosso do Sul e Goiás, o voto bolsonarista tem uma vantagem menor sobre o voto em Lula. Bolsonaro tem vantagem mais ampla na chamada fronteira agrícola (norte de Mato Grosso e Rondônia) e também nos estados de Roraima e no litoral de Santa Catarina”.
+
+Mapas eleitorais mostram vitórias de Lula e Bolsonaro, mas escondem
+
+disputas, Labcidade. 5 out. 2022.
+  A) Um método de representação amplamente empregado é a classificação de regiões pelo candidato vitorioso, em que municípios ou estados são coloridos com uma única cor, representando o candidato que obteve o maior número de votos. Esse procedimento revela que os territórios identificados com uma única cor foram total e definitivamente conquistados por um dos candidatos.
+  B) É necessário reconhecer que não existem municípios nem bairros completamente conquistados por um candidato, mas que todos os territórios estão em constante disputa, e tais territórios inteiros de municípios ou estados, quando representados coloridos por uma ou outra cor, podem ter seu “peso eleitoral” distorcido, já que “o peso do voto” não se trata do tamanho da área em extensão, mas, sim, da densidade do número de eleitores nela existente.
+  C) As formas tradicionais de representação cartográfica comunicam que vastas áreas têm uma expressividade muito grande na eleição de um candidato ao demonstrar que, em estados e municípios muito extensos em área, o candidato que obteve o maior número de votos logra condições de êxito regional e nacional em disputas acirradas.
+  D) Não importa quão acirrada ou concentrada seja uma disputa eleitoral dentro de territórios representados, pois, uma vez que áreas identificadas com uma única cor foram definitivamente “conquistadas” por um dos candidatos, tal tendência se reproduzirá e/ou se reforçará em eventuais segundos turnos.
 ```
 
 ---
-## P8083-Q036 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q036_p8.jpg
+## P8058-Q038 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q038_p9.jpg
 ```
-No âmbito da geografia política e da geopolítica, o conceito de território é central para a compreensão das disputas territoriais e dos papéis dos Estados na organização dos espaços. Diversas escolas de pensamento na geografia pautaram o território como conceito central, desde a formulação pioneira de Frederich Ratzel, no século XIX, até as abordagens mais contemporâneas ligadas ao conceito do ponto de vista cultural e simbólico. No início do século XX, inspirado nos estudos de Ratzel sobre geografia política, o termo “geopolítica” foi criado por
-  A) Halford John Mackinder.
-  B) Karl Haushofer.
-  C) Isaiah Bowman.
-  D) Rudolf Kjéllen.
+Assinale a alternativa que contém a afirmativa correta
+
+atinente ao processo de urbanização.
+  A) A urbanização como processo passou a existir após a Revolução Industrial sob o modo de produção capitalista, pois, antes dessa revolução, as formas como se produziam as cidades não eram expressivas.
+  B) Apesar de a urbanização ser um processo que, há muito tempo, vem ocorrendo no mundo à medida que o homem produz e se reproduz enquanto sociedade, foi somente no século XX que mais da metade da população global passou a habitar em áreas urbanas.
+  C) Ao completar seu curso histórico planetário, a urbanização foi ultrapassada pelo processo de metropolização, tanto em dimensão, como em ritmo, intensidade e vetores territoriais, generalizando-se nos mais diversos territórios e rincões do país.
+  D) Apesar do avanço do processo de urbanização e, mesmo, da metropolização, o espaço geográfico não é somente urbano, existindo, para além da cidade (espaço urbano), o campo (espaço rural), não como espaços separados, mas integrados dentro do modo de produção capitalista.
+
+{{img:1}}
 ```
 
 ---
-## P8083-Q037 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q037_p8.jpg
+## P8058-Q039 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q039_p9.jpg
 ```
-“Espaço vital” é um dos conceitos que caracterizam a chamada Escola Alemã de Geografia, que corresponde a uma das escolas nacionais do período da Geografia Clássica (1870-1950). Tal conceito influenciou a leitura nazista de expansão territorial, uma vez que trazia no seu cerne a necessidade de espaço para o desenvolvimento de Estados e povos, isto é, expansão espaço-territorial, o que implica rivalidades geopolíticas e disputas por territórios. Esse conceito foi formulado por
-  A) Frederich Ratzel.
-  B) Vidal de la Blache.
-  C) Alexander von Humboldt.
-  D) Milton Santos.
-```
-
----
-## P8083-Q038 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q038_p8.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q038_p9.jpg
-```
-A questão agrária no Brasil tem sido alvo de debates constantes no âmbito acadêmico, político e midiático, em razão de temas importantes como o agronegócio e a reforma agrária. No que diz respeito aos conceitos de agronegócio e reforma agrária, avalie as seguintes afirmações:
-
-I. O agronegócio é definido como modelo econômico da agropecuária industrial capitalista cujo objetivo é garantir  
-a alimentação da população brasileira, especialmente dos mais pobres, configurando-se como o principal mecanismo de erradicação da fome no Brasil.
-
-II. A Reforma Agrária tem como objetivo a democratização  
-do acesso à terra, através de uma distribuição mais equitativa para a população, o que beneficia o Movimento dos Trabalhadores Rurais Sem-Terra (MST) e o Movimento dos Trabalhadores Sem-Teto (MTST). III. A luta por Reforma Agrária no Brasil, para além do acesso  
-à terra, é um projeto de desenvolvimento social, político,  
-educacional e de soberania alimentar para todos. É um  
-projeto de enfrentamento à lógica do agronegócio.
-
-IV. O desenvolvimento do agronegócio no Brasil se deu  
-através da substituição do modelo tradicional de  
-agricultura familiar por um sistema agropecuário industrial  
-e globalizado, em que o alimento é tratado como  
-mercadoria a ser comercializada no mercado externo, com  
-objetivo de gerar lucro para os latifundiários, empresários  
-e capitalistas.  
-É correto o que se afirma somente em
-  A) I e II.
-  B) III.
-  C) III e IV.
-  D) I, II e IV.
+Um motociclista trafega pela avenida Rogaciano Leite em sua motocicleta Harley-Davidson. Ao entrar em um túnel, o motociclista percebe uma diferença no som produzido pelo escapamento de sua motocicleta em virtude da reflexão do som nas paredes do túnel. O fenômeno físico associado a essa percepção do som é explicado pela
+  A) reverberação.
+  B) difração.
+  C) absorção.
+  D) interferência.
 ```
 
 ---
-## P8083-Q039 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q039_p9.jpg
+## P8058-Q040 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q040_p9.jpg
 ```
-Um tubo em formato de U, com extremidades abertas e de  
-seção reta uniforme, encontra-se parcialmente preenchido com um líquido de densidade d. Nesta situação, os níveis do líquido de  
-densidade d são iguais em ambos os ramos de U (nível primitivo).  
-Derrama-se lentamente, no ramo da direita, um segundo líquido de densidade d’<d, que não se mistura com o primeiro, e espera-se o  
-equilíbrio. Nessa situação, observa-se que a superfície horizontal  
-livre do segundo líquido de densidade d’ encontra-se a uma  
-distância vertical Y acima da superfície horizontal livre do líquido de densidade d presente no ramo oposto. Sabendo que os líquidos são incompressíveis e que a superfície livre do líquido de densidade d  
-no ramo esquerdo elevou-se a uma altura H, em relação ao seu  
-nível primitivo, a razão d’/d é
-  A) H/(H+Y).
-  B) 2H/(2H+Y).
-  C) H/Y.
-  D) Y/(2H+Y).
+Com as frequentes reduções de temperatura no Sul do
+
+Brasil, consumidores passam a procurar por aquecedores elétricos. Dentre os diversos modelos de aquecedores disponíveis, destacam-se os termoventiladores cerâmicos ou halógenos. De modo a manter um ambiente aquecido a 20ºC, um consumidor faz uso de um aquecedor elétrico de 2000W. Suponha que a temperatura é uniforme através de toda a sala e que o calor é cedido para o meio exterior unicamente devido à presença de uma janela de vidro de 1m² e de 10mm de espessura. Sabendo que o vidro apresenta uma condutividade térmica típica de 0,2cal/(s.°C.m) e que, para efeito de cálculo, 1cal = 4J, a temperatura no meio exterior à sala em °C é de
+  A) – 5.
+  B) – 20.
+  C) – 15.
+  D) – 30.
 ```
 
 ---
-## P8083-Q040 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q040_p9.jpg
+## P8058-Q041 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q041_p9.jpg
 ```
-Uma partícula executa um MHS (movimento harmônico  
-simples) de amplitude A ao longo do eixo Ox, com o centro de  
-oscilações situado em O. No instante em que a partícula passa pela posição x igual a A/2, a razão entre sua energia cinética K e energia potencial U é dada por R. Desconsiderando a ação de forças  
-resistivas, é correto afirmar que o valor de R² é
-  A) 1/9.
-  B) 9.
-  C) 4.
-  D) 1/4.
+A Sociedade Astronômica Brasileira (SAB) promove
+
+anualmente dois eventos educacionais: a Olimpíada Brasileira de Astronomia (OBA) e a Mostra Brasileira de Foguetes (MOBFOG). A MOBFOG é uma olimpíada inteiramente experimental e tem como um de seus objetivos a construção e o lançamento, de forma oblíqua, de foguetes a partir de uma base de lançamento. Os foguetes e suas bases de lançamento são confeccionados de forma individual ou em equipes com até três componentes que, em geral, fazem uso de material de baixo custo. Durante um evento da MOBFOG, duas equipes resolveram adotar como estratégia de competição a utilização, em seus lançamentos, de foguetes de mesma massa, mesma velocidade de lançamento e ângulos de lançamento complementares, ou seja, uma vez conhecido o ângulo de lançamento de uma das equipes, a equipe rival utilizará o complementar desse ângulo. Desprezando-se a resistência do ar e considerando que os foguetes utilizados pelas duas equipes tenham dimensões desprezíveis, é correto dizer que
+  A) os foguetes terão alcances diferentes.
+  B) o tempo de permanência no ar é o mesmo para os dois foguetes.
+  C) o foguete com maior ângulo de lançamento possui maior energia cinética na altura máxima.
+  D) a soma das alturas máximas atingidas pelos foguetes independe dos ângulos de lançamento.
 ```
 
 ---
-## P8083-Q041 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q041_p9.jpg
+## P8058-Q042 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q042_p9.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q042_p10.jpg
 ```
-Um entusiasta em eletrônica possui a sua disposição uma  
-caixa com capacitores comerciais dos tipos A e B. Os capacitores do tipo A e do tipo B apresentam, respectivamente, em seus corpos as especificações 100uF/25V e 1000uF/25V. Ao retirar da caixa M  
-capacitores do tipo A e N capacitores do tipo B, o entusiasta  
-desenvolve dois experimentos simples. No primeiro experimento,  
-mede a capacitância equivalente de um circuito obtido a partir da  
-associação, em paralelo, de todos os capacitores, resultando em  
-2300uf. No segundo experimento, com todos os capacitores  
-ligados em série, obtém, a partir do circuito montado, uma  
-capacitância equivalente de 31,25uF. Considere os valores dos  
-capacitores como exatos e ideais (sem tolerância), todos em  
-perfeito estado, e que todas as unidades foram efetivamente  
-utilizadas nas associações.
-
-Com base nos resultados obtidos pelo entusiasta, a razão M/N é dada por
-  A) 32/23.
-  B) 1/10.
-  C) 3/2.
-  D) 23/10.
+Blocos de construção são utilizados frequentemente em sessões de terapia ocupacional, de modo a desenvolver competências físicas e cognitivas em crianças. Esse tipo de brinquedo pode apresentar peças simples, coloridas ou de diferentes formas geométricas. Um terapeuta ocupacional, com o intuito de estimular a coordenação motora de uma criança, propõe como atividade a construção de uma torre com blocos cúbicos de peso P idênticos e de aresta A. A construção da torre deve ser realizada empilhando os blocos cúbicos que estão originalmente  
+espalhados no chão de forma individual uns sobre os outros. O  
+trabalho total realizado pela criança e necessário para a construção de uma torre formada por cinco blocos é expresso por
+  A) PA.
+  B) 15PA.
+  C) 10PA.
+  D) Nulo.
 ```
 
 ---
-## P8083-Q042 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q042_p10.jpg
+## P8058-Q043 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q043_p10.jpg
 ```
-Em um experimento de óptica, um estudante observa um  
-raio de luz monocromática que se propaga de um meio A (índice de refração n<sub>a</sub>) para um meio B (índice de refração n<sub>b</sub>), com n<sub>a</sub> > n<sub>b</sub>  
-separados por uma superfície plana. Considerando que ambos os  
-meios são transparentes, homogêneos e isotrópicos, sobre as  
-propriedades da luz nessa situação, é correto afirmar que
-  A) o comprimento de onda da luz no meio A é maior do que no meio B.
-  B) o raio de luz se aproxima da reta normal a superfície de separação entre os meios ao passar de A para B.
-  C) a frequência da luz se altera ao passar do meio A para o meio B.
-  D) a velocidade da luz no meio A é menor do que a velocidade da luz no meio B.
-```
-
----
-## P8083-Q043 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q043_p10.jpg
-```
-Duas partículas, A e B, partem simultaneamente da origem  
-do plano *xy* em Movimento Retilíneo Uniforme (MRU). A partícula  
-A desloca-se, ao longo do eixo *x* no sentido positivo, com  
-velocidade constante de módulo V<sub>a</sub>. A partícula B move-se no  
-primeiro quadrante, com velocidade constante de módulo V<sub>b</sub>, em  
-uma direção que forma um ângulo θ (onde 0<sup>∘</sup>< θ <90<sup>∘</sup>) com o  
-eixo *x* positivo. A razão, V<sub>a</sub>/V<sub>b</sub> , após o início do movimento, de  
-modo que o vetor A⃗⃗⃗⃗B⃗ que conecta as partículas A e B, com origem  
-na partícula A e extremidade na partícula B permaneça sempre  
-paralelo ao eixo *y,* ou seja, com componente horizontal nula, é
-  A) cos(θ).
-  B) sen(θ).
-  C) tg(θ).
-  D) cotg(θ).
+O sistema de unidades CGS (centímetro-grama-segundo) foi proposto em 1832 pelo matemático Carl Friedrich Gauss. Por ser  
+inconveniente do ponto de vista prático, esse sistema foi  
+substituído internacionalmente, para propósitos científicos, pelo  
+sistema MKS (metro-kilograma-segundo). Um estudante deseja  
+fazer uso de um novo sistema de unidades no qual a unidade  
+padrão de comprimento é 5 cm, ao passo que a unidade padrão  
+para massa é 20 g. Um objeto cuja densidade no sistema CGS seja  
+dada por 8 g/cm³ terá, no novo sistema adotado pelo estudante,  
+um valor numérico dado por
+  A) 4.
+  B) 50.
+  C) 8.
+  D) 100.
 ```
 
 ---
-## P8083-Q044 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q044_p10.jpg
+## P8058-Q044 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q044_p10.jpg
 ```
-Em um experimento didático de termodinâmica, um gás ideal monoatômico é submetido a um ciclo termodinâmico através de  
-um processo quase estático e reversível composto por três etapas  
-distintas: (i) uma expansão isobárica, na qual o volume do gás  
-aumenta de V<sub>1</sub> para V<sub>2</sub> sob pressão constante P<sub>1</sub>; (ii) um  
-resfriamento isocórico, em que o volume é mantido em V<sub>2</sub> e a  
-pressão é reduzida até um valor P<sub>2</sub> (P<sub>2</sub> < P<sub>1</sub>) por meio da troca de  
-calor com um reservatório térmico; (iii) uma compressão  
-adiabática, que retorna o gás ao seu estado inicial, caracterizado  
-pelo volume V<sub>1</sub> e pressão P<sub>1</sub>. Considerando o comportamento do  
-gás ideal e que todas as transformações são quase estáticas,  
-assinale a opção que corresponde à afirmação verdadeira sobre o  
-ciclo.
-  A) O trabalho total realizado pelo gás no ciclo é nulo.
-  B) A temperatura do gás no estado final é maior que no estado inicial.
-  C) O trabalho total realizado no ciclo é maior do que zero.
-  D) A variação da energia interna do gás ao longo do ciclo é positiva.
+Uma maneira de medir a massa em ambientes de
+
+microgravidade, isto é, na ausência de efeitos gravitacionais, é  
+fazer uso de uma balança inercial. Uma balança inercial é  
+constituída de uma suspensão elástica e um assento sobre o qual  
+repousa o objeto cuja massa se deseja determinar. O dispositivo  
+assim descrito funcionará como um sistema massa-mola usual e  
+terá sua frequência natural de oscilação modificada pela presença  
+do objeto colocado sobre o assento. Em estações espaciais, esse  
+equipamento é utilizado para medir a massa da tripulação. Na  
+ausência do tripulante, a balança oscila com uma frequência  
+natural de 2Hz. Sabendo que o assento do dispositivo tem massa  
+de 25kg e que, na presença do tripulante, este passa a oscilar com  
+uma frequência de 1Hz, a massa em kg do tripulante é
+  A) 125.
+  B) 75.
+  C) 100.
+  D) 50.
 ```
 
 ---
-## P8083-Q045 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q045_p10.jpg
+## P8058-Q045 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q045_p10.jpg
 ```
-Duas cargas pontuais q<sub>1</sub> e q<sub>2</sub> encontram-se no vácuo,  
-localizadas no plano xy nas coordenadas (0,0) e (0,d)  
-respectivamente. Essas cargas se atraem com uma força elétrica de módulo F. Em seguida, desloca-se a carga q<sub>1</sub> para a coordenada  
-(X, 0), com X ˃ 0, de forma que a força elétrica entre as cargas q<sub>1</sub> e q<sub>2</sub> passa a ser F/2. Nesse contexto, pode-se afirmar corretamente  
-que as cargas possuem
-  A) sinais contrários e X = d.
-  B) o mesmo sinal e X = d.
-  C) sinais contrários e X = 2d.
-  D) o mesmo sinal e X = d/2.
-```
-
----
-## P8083-Q046 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q046_p10.jpg
-```
-Em um sistema coerente de unidades em que as unidades fundamentais são representadas por L (comprimento), M (massa) e T (tempo), a unidade de trabalho é representada por W. Ao considerar um segundo sistema de unidades coerente no qual as novas unidades fundamentais correspondem a 2L, 3M e 2T do sistema anterior, a nova unidade de trabalho é dada por W’. Sendo assim, a razão W’/W é
-  A) 3.
-  B) 12.
-  C) 2.
-  D) 10.
+De modo a estudar os efeitos da presença dos dielétricos  
+em capacitores e sua influência sobre a diferença de potencial  
+entre os terminais deles, um estudante resolve montar um circuito simples com capacitores de valores C e 2C, ambos de placas  
+paralelas. O circuito consiste em conectar os capacitores C e 2C em paralelo e, em seguida, o conjunto assim formado é conectado aos terminais de uma bateria capaz de estabelecer uma diferença de  
+potencial V entre os terminais da associação. A seguir, a bateria é  
+desconectada do conjunto, e um material de constante dielétrica K é introduzido entre as placas do capacitor C, resultando em um  
+novo valor da diferença de potencial entre os terminais da  
+associação. A combinação que expressa o novo valor do potencial  
+em termos de K e V é dada por
+  A) 2V/(K+2).
+  B) 3V/(K+3).
+  C) V/(K+2).
+  D) 3V/(K+2).
 ```
 
 ---
-## P8083-Q047 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q047_p11.jpg
+## P8058-Q047 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q047_p11.jpg
 ```
 **DADOS QUE PODEM SER USADOS NESTA PROVA**
 
 {{img:1}}
 
-Considerando um elemento A, com massas 24, 25 e 26 e  
-abundâncias relativas de 79%, 10% e 11%, respectivamente, avalie as seguintes afirmações:
+As fórmulas estruturais dos compostos orgânicos revelam  
+que o elemento químico carbono poderá efetuar
 
-I. O elemento possui três isótopos.  
-II. A massa atômica média aproximada desse elemento é 26.  
-III. Esse elemento possui um isótopo de massa 25 com  
-abundância de 11%.  
-IV. Esse elemento é o magnésio.  
-É correto o que se afirma somente em
-  A) I e II.
-  B) III e IV.
-  C) I e IV.
-  D) II e III.
+I.  
+quatro ligações simples (carbono sp<sup>3</sup>).
+
+II. duas ligações simples e uma ligação dupla (carbono sp<sup>2</sup>)
+
+III. uma ligação simples e uma ligação tripla (carbono sp).
+
+IV. duas ligações duplas (carbono sp).
+
+Com relação aos tipos de átomo de carbono, assinale a opção  
+FALSA.
+  A) Carbono sp<sup>3</sup> – apresenta quatro orbitais híbridos, todos iguais, dispostos tetraedricamente, formando entre si ângulo de 109º28’ (são quatro ligações simples).
+  B) Carbono sp<sup>2</sup> – apresenta um orbital p puro e três orbitais híbridos, dispostos trigonalmente, formando entre si ângulo de 120º (são duas ligações simples e uma ligação dupla).
+  C) Carbono sp – apresenta dois orbitais p puros e dois orbitais híbridos, dispostos linearmente, formando entre si ângulo de 180º (uma ligação simples e uma ligação tripla).
+  D) Carbono sp – apresenta dois orbitais p puros e dois orbitais híbridos, dispostos tetraedricamente, formando entre si ângulo de 90º (são duas ligações duplas).
 ```
 
 ---
-## P8083-Q048 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q048_p11.jpg
+## P8058-Q048 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q048_p11.jpg
 ```
 **DADOS QUE PODEM SER USADOS NESTA PROVA**
 
 {{img:1}}
 
-Em processos industriais, a velocidade com que os metais  
-reagem com ácidos influencia diretamente a eficiência de  
-tratamentos químicos, como limpeza e remoção de impurezas.  
-Para estudar esse fenômeno, pesquisadores analisaram a  
-reatividade do zinco quando colocado em contato com uma  
-solução de ácido nítrico de mesma concentração em diferentes  
-ensaios. Em todos os testes, a quantidade de zinco e a  
-concentração do ácido foram mantidas constantes. A única variável foi a forma física do metal. Considerando os princípios da cinética  
-química, é correto afirmar que o zinco reagirá com maior rapidez  
-em
-  A) lã metálica.
-  B) pó fino.
-  C) barra maciça.
-  D) chapa fina.
+É comum, nas grandes comemorações, como aniversários e passagens de um ano para outro (Réveillon) usar fogos de artifício, cuja reação química é a seguinte:
+
+3KCℓO<sub>4</sub> + 8Aℓ → 3KCℓ + 4Aℓ<sub>2</sub>O<sub>3</sub> + energia luminosa
+
+Nessa reação, o
+  A) KCℓO<sub>4</sub> é oxidante.
+  B) Aℓ sofre redução.
+  C) KCℓ é redutor.
+  D) Aℓ<sub>2</sub>O<sub>3</sub> sofre oxidação.
 ```
 
 ---
-## P8083-Q049 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q049_p11.jpg
+## P8058-Q049 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q049_p11.jpg
 ```
 **DADOS QUE PODEM SER USADOS NESTA PROVA**
 
 {{img:1}}
 
-Existem compostos químicos que são muito importantes para a saúde do ser humano, com destaque para os carboidratos,  
-lipídios e ácidos nucléicos. Com relação a essas classes de  
-compostos, é correto afirmar que
-  A) carboidratos são glicídios, ou açúcares, formados fundamentalmente por átomos de carbono, hidrogênio e nitrogênio.
-  B) lipídios são moléculas formadas a partir da associação entre ácidos graxos e álcool, tais como óleos e gorduras, contendo em sua estrutura carbono, hidrogênio e oxigênio.
-  C) ácidos nucléicos são macromoléculas que formam dois importantes componentes: DNA, ácido desoxirribonucleico, e HDL, lipoproteína de alta densidade, contendo em sua estrutura carbono, hidrogênio, oxigênio e nitrogênio.
-  D) sacarose é um tipo de lipídio que se encontra em abundância na cana-de-açúcar e na beterraba, contendo em sua estrutura carbono, hidrogênio e oxigênio.
-```
+As funções orgânicas correspondem a conjuntos de
 
----
-## P8083-Q050 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q050_p11.jpg
-```
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
+compostos que apresentam características semelhantes, sendo tais características determinadas pelo grupo funcional de cada função. As afirmativas a seguir destacam aspectos importantes  
+relacionados à identificação de algumas funções orgânicas.
 
-{{img:1}}
+I. Os sais orgânicos correspondem a compostos derivados  
+dos ácidos carboxílicos pela substituição de hidrogênio  
+ionizável por metal ou pelo íon amônio e são identificados  
+pela fórmula geral R – COO<sup>–</sup> M<sup>+</sup> ou R – COO<sup>–</sup> NH<sub>4</sub><sup>+</sup>.
 
-Um químico realiza a reação de termita, onde o óxido de ferro (Fe₂O₃) reage com alumínio (Al) para produzir ferro metálico (Fe) e óxido de alumínio (Al₂O₃): Fe<sub>2</sub>O<sub>3</sub> + Al → Fe + Al<sub>2</sub>O<sub>3</sub>.
+II. Os ésteres correspondem a compostos orgânicos  
+derivados dos ácidos carboxílicos pela substituição do  
+hidrogênio ionizável por um radical e são identificados  
+pela fórmula geral R – COH – R.
 
-Para o experimento, ele utiliza 320 g de Fe₂O₃ com 70% de pureza. Após a reação, obtém 65 g de ferro metálico.
+III. Os nitrocompostos correspondem a compostos orgânicos  
+que apresentam, em sua estrutura, o grupo funcional NO<sub>2,</sub>  
+denominado grupo nitro, e são identificados pela fórmula geral R – NO<sub>2</sub>.
 
-Com base nesses dados, a massa teórica de ferro que poderia ser obtida considerando apenas o Fe₂O₃ puro e o rendimento percentual da reação, em valores aproximados, são respectivamente
-  A) 78,4g de Fe e 82,9%.
-  B) 16,8g de Fe e 25,9%.
-  C) 33,6g de Fe e 51,7%.
-  D) 156,8g de Fe e 41,5%.
-```
-
----
-## P8083-Q051 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q051_p11.jpg
-```
-**DADOS QUE PODEM SER USADOS NESTA PROVA**
-
-{{img:1}}
-
-Uma das ferramentas essenciais da química é a tabela periódica, que mostra uma representação organizada dos elementos químicos. Desde sua criação, ela evoluiu de forma significativa, mas seu princípio fundamental permanece: agrupar elementos com base em suas propriedades químicas e físicas. Considerando a tabela periódica, avalie as seguintes afirmações:
-
-I. O que existe no planeta Terra é constituído pelos elementos químicos, classificados e organizados na tabela periódica. Atualmente são 118 elementos químicos, distribuídos em 18 períodos e 7 grupos ou famílias.
-
-II. A classificação dos elementos da tabela periódica é baseada em várias propriedades, que incluem: número atômico, configuração eletrônica, propriedades químicas e propriedades físicas.
-
-III. A tabela periódica é considerada uma das mais importantes conquistas da ciência, não apenas da química, mas também da medicina e da biologia.
+IV. As isonitrilas correspondem a compostos orgânicos que  
+apresentam, em sua estrutura, o grupo funcional NC,  
+denominado isocianeto, e são identificados pela fórmula  
+geral R – NC.
 
 É correto o que se afirma em
-  A) I e II apenas.
-  B) I e III apenas.
-  C) II e III apenas.
-  D) I, II e III.
+  A) I e II, apenas.
+  B) II, III e IV, apenas.
+  C) I, III e IV, apenas.
+  D) I, II, III e IV.
 ```
 
 ---
-## P8083-Q052 (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q052_p11.jpg
+## P8058-Q050 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q050_p11.jpg
 ```
 **DADOS QUE PODEM SER USADOS NESTA PROVA**
 
 {{img:1}}
 
-A teoria atômica é um conjunto de ideias, princípios e modelos que descrevem a natureza e a estrutura dos átomos. Considerando a teoria atômica, numere os parênteses abaixo de acordo com a seguinte indicação:
+Quando praticamos exercícios físicos, nosso organismo  
+utiliza, como fonte de energia, a glicose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>), um carboidrato proveniente de outro carboidrato, o glicogênio (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub>. O  
+metabolismo da glicose leva à produção do ácido pirúvico  
+(CH<sub>3</sub>COCOOH), que é “queimado” na presença do ar, produzindo CO<sub>2</sub> e H<sub>2</sub>O. Com relação a esses compostos, assinale a opção  
+correta.
+  A) A glicose, obtida por meio da alimentação, é também chamada de “açúcar do sangue” e pertence ao grupo dos lipídios.
+  B) Carboidratos são macronutrientes muito importantes para nosso organismo, e muito desses compostos obedecem à fórmula geral C<sub>x</sub>(H<sub>2</sub>O)<sub>y</sub>.
+  C) O ácido pirúvico é um ácido carboxílico, cuja característica é conter, em sua estrutura, o grupo  
+– C = OH. ǀ O
+  D) O gás carbônico é um composto orgânico devido à presença do carbono em sua estrutura.
+```
 
-1. estrutura atômica;  
-2. núcleo atômico;  
-3. eletrosfera;  
-4. modelo atômico.
+---
+## P8058-Q051 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q051_p11.jpg
+```
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
 
-( ) Representação simplificada de teorias científicas que descrevem a estrutura interna e o comportamento dos átomos.
+{{img:1}}
 
-( ) Onde se encontram os elétrons, de carga negativa e
+No mês de setembro de 2022, uma vela de parafina acesa esquecida sobre uma mesa destruiu um casarão histórico em  
+Quixeramobim (CE). Analise as proposições abaixo, que tratam dos componentes da vela e seus comportamentos durante a  
+combustão, e marque, ao final, a única alternativa verdadeira.
 
-com massa muito menor do que a dos prótons e
+I. Parafina é constituída de hidrocarbonetos saturados,  
+funcionando como um combustível.
 
-nêutrons.
+II. Na combustão da vela, o oxigênio é o comburente, e o  
+pavio é seu único combustível.
 
-( ) Forma-se pelas regiões da composição do átomo, que é composto por um núcleo, positivo, envolto por uma região de carga negativa.
+III. A alta temperatura apenas muda o estado físico da  
+parafina de sólido para líquido.
 
-( ) Onde se encontram os prótons, de carga positiva, e os nêutrons, sem carga.
+IV. O calor da chama liquefaz a cera, que sobe por  
+capilaridade, é vaporizada e entra em combustão.
 
-A sequência correta, de cima para baixo, é:
-  A) 1, 2, 3, 4.
-  B) 3, 4, 2, 1.
-  C) 4, 3, 1, 2.
-  D) 4, 2, 3, 1.
+V. A parafina sobra ao final porque é constituída de  
+hidrocarbonetos que queimam em temperaturas  
+diferentes.
+
+VI. A combustão da vela é uma reação endotérmica que  
+produz energia luminosa e energia térmica.
+
+São verdadeiras as afirmações
+  A) II, IV e VI, apenas.
+  B) I, IV e V, apenas.
+  C) I, III e VI, apenas.
+  D) II, III e V, apenas.
+```
+
+---
+## P8058-Q052 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q052_p12.jpg
+```
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
+
+{{img:1}}
+
+Na comparação entre as famílias dos halogênios e dos
+
+metais alcalinos, os halogênios apresentam valores mais altos de
+  A) poder redutor.
+  B) ponto de fusão.
+  C) afinidade eletrônica.
+  D) densidade.
+```
+
+---
+## P8058-Q053 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q053_p12.jpg
+```
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
+
+{{img:1}}
+
+Nos carrinhos de venda, os picolés estão contidos em uma  
+caixa que está mergulhada em uma solução de sal de cozinha para evitar o seu derretimento. A propriedade que explica a  
+manutenção dos picolés no estado sólido é a
+  A) ebulioscopia.
+  B) osmometria.
+  C) tonoscopia.
+  D) crioscopia.
+```
+
+---
+## P8058-Q054 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q054_p12.jpg
+```
+**DADOS QUE PODEM SER USADOS NESTA PROVA**
+
+{{img:1}}
+
+A desintegração radioativa que ocorre observando as leis  
+de Frederic Soddy (1877 – 1956) e Kasimierz Fajans (1887 – 1975),  
+iniciando com <sub>92</sub>U<sup>235</sup> e finalizando em <sub>82</sub>Pb<sup>207</sup>, emite
+  A) 7 partículas alfa e 4 partículas beta.
+  B) 8 partículas alfa e 7 partículas beta.
+  C) 7 partículas alfa e 2 partículas beta
+  D) 8 partículas alfa e 4 partículas beta
+```
+
+---
+## P8058-Q055 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q055_p12.jpg
+```
+Na gametogênese humana masculina e feminina, é correto afirmar que
+  A) o produto da espermatogênese são 4 células (espermatozoides), sendo que 50% delas apresentarão um cromossomo Y, e 50%, um cromossomo X.
+  B) a espermatogênese gera quatro células diploides (espermatozoides) a partir de uma célula haploide (espermatogônia).
+  C) o cromossomo Y e o DNA mitocondrial são herdados exclusivamente pela via masculina.
+  D) o DNA mitocondrial é herdado maternalmente, passando de mãe para filhos de ambos os sexos, e o cromossomo Y é herdado paternalmente, passando de pai para filhos de ambos os sexos.
+```
+
+---
+## P8058-Q056 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q056_p12.jpg
+```
+Sobre as plantas terrestres, é correto afirmar que
+  A) a fase duradora e de vida livre do ciclo de vida das gimnospermas e angiospermas é o gametófito.
+  B) nas gimnospermas, ocorreu fechamento dos carpelos e, por isso, as sementes ficam dentro dos frutos.
+  C) em briófitas, pteridófitas, gimnospermas e angiospermas o embrião multicelular fica retido dentro do gametófito feminino.
+  D) os vasos condutores das briófitas possibilitam o transporte de água pelo corpo da planta.
+```
+
+---
+## P8058-Q057 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q057_p12.jpg
+```
+Em relação aos artrópodes, é correto afirmar que
+
+apresentam
+  A) patas desarticuladas e endoesqueleto segmentado.
+  B) patas articuladas e exoesqueleto segmentado.
+  C) apêndices articulados e endoesqueleto segmentado.
+  D) apêndices desarticulados e exoesqueleto não segmentado.
 ```

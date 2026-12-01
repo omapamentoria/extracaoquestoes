@@ -1,51 +1,34 @@
 {
  "ok": [
-  "P8083-Q055",
-  "P8083-Q056",
-  "P8083-Q057",
-  "P8083-Q058",
-  "P8083-Q059",
-  "P8083-Q060",
-  "P8083-Q061",
-  "P8083-Q062",
-  "P8083-Q063",
-  "P8083-Q064",
-  "P8083-Q065",
-  "P8083-Q066",
-  "P8083-Q067",
-  "P8083-Q068",
-  "P8083-Q069",
-  "P8083-Q070",
-  "P8083-Q071",
-  "P8083-Q072",
-  "P8083-Q073",
-  "P8083-Q074",
-  "P8083-Q075",
-  "P8083-Q076",
-  "P8083-Q077",
-  "P8083-Q078-ESP"
+  "P8058-Q058",
+  "P8058-Q059",
+  "P8058-Q060",
+  "P8058-Q061",
+  "P8058-Q062",
+  "P8058-Q064",
+  "P8058-Q065",
+  "P8058-Q066",
+  "P8058-Q067",
+  "P8058-Q068",
+  "P8058-Q069",
+  "P8058-Q070",
+  "P8058-Q071",
+  "P8058-Q072",
+  "P8058-Q073",
+  "P8058-Q074",
+  "P8058-Q076",
+  "P8058-Q077",
+  "P8058-Q078-ESP",
+  "P8058-Q079-ESP",
+  "P8058-Q080-ESP",
+  "P8058-Q081-ESP",
+  "P8058-Q082-ESP",
+  "P8058-Q083-ESP",
+  "P8058-Q084-ESP"
  ],
  "corrigir": {
-  "P8083-Q053": {
-   "motivo": "Recorte mostra só o enunciado e alternativas; o título 'DADOS QUE PODEM SER USADOS NESTA PROVA' e {{img:1}} (tabela periódica da página) não fazem parte da questão no recorte.",
-   "statement_sub": [
-    [
-     "\\*\\*DADOS QUE PODEM SER USADOS NESTA PROVA\\*\\*\\s*\\{\\{img:1\\}\\}\\s*",
-     ""
-    ]
-   ],
-   "remove_imagens": [
-    1
-   ]
-  },
-  "P8083-Q054": {
-   "motivo": "Recorte mostra só o enunciado e alternativas; o título 'DADOS QUE PODEM SER USADOS NESTA PROVA' e {{img:1}} (tabela periódica da página) não fazem parte da questão no recorte.",
-   "statement_sub": [
-    [
-     "\\*\\*DADOS QUE PODEM SER USADOS NESTA PROVA\\*\\*\\s*\\{\\{img:1\\}\\}\\s*",
-     ""
-    ]
-   ],
+  "P8058-Q085-ESP": {
+   "motivo": "{{img:1}} sobrando: o recorte mostra só o enunciado e as alternativas A-D, seguidos do cabeçalho LÍNGUA FRANCESA; nenhuma figura pertence à questão.",
    "remove_imagens": [
     1
    ]

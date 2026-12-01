@@ -1,4 +1,4 @@
-# Conferência UECE — lote 04 (26 questões)
+# Conferência UECE — lote 04 (23 questões)
 Para CADA questão abaixo: abra o(s) recorte(s) (imagem da página) e compare com o texto publicado. Procure: fórmula/símbolo/fração/raiz/expoente errado ou
 faltando, linha de sistema/equação faltando, alternativa errada/trocada/misturada com outro texto (nota, quadro), texto sobrando (RASCUNHO, título de
 outra disciplina), figura/tabela/gráfico que deveria estar e não está ({{img:N}}), palavra cortada com hífen (kantia- nas), lacuna sem traços.
@@ -10,300 +10,295 @@ Fórmulas em KaTeX entre \\( \\) (como já está no texto). NÃO use \A no come�
 a questão em "duvida":{"origem":"o que não deu para ler"}. Nunca mude gabarito. Resposta final: só diga quantas ok/corrigir/dúvida.
 
 ---
-## P8083-Q079-ESP (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q079-ESP_p16.jpg
+## P8058-Q078-FRA (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q078-FRA_p18.jpg
 ```
-[... texto-base omitido ...] Se comprende que el cocodrilo presentado en el texto era un
-  A) apacible carnívoro.
-  B) valiente depredador.
-  C) manso reptil.
-  D) feroz herbívoro.
+[... texto-base omitido ...] Lorsque le texte se rapporte à la formation d’une
+
+“personnalité suffisamment épanouie” (ligne 06) concernant  
+l’éducation, il fait référence à/au
+  A) un système de connaissance capable de mener les gens au développement intellectuel.
+  B) l’aspect jouissant de la formation qui contribue à une réalisation de vie.
+  C) la loi pour la création des écoles qui offrent un apprentissage tourné vers l’insertion professionnelle.
+  D) l’instruction obligatoire concernant aussi le service civique d’un pays.
 ```
 
 ---
-## P8083-Q080-ESP (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q080-ESP_p17.jpg
+## P8058-Q079-FRA (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q079-FRA_p18.jpg
 ```
-[... texto-base omitido ...] El texto nos dice también que dicho cocodrilo habitaba tierras
-  A) cubiertas de nieve el año entero.
-  B) con una pequeña diversidad de animales.
-  C) densamente montañosas.
-  D) calientes y húmedas.
-```
-
----
-## P8083-Q081-ESP (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q081-ESP_p17.jpg
-```
-[... texto-base omitido ...] Según Fernando Novas, la Patagonia actual es una región
-  A) con vientos constantes.
-  B) habitada por animales feroces.
-  C) cubierta por densos pantanales.
-  D) con escasa nieve en los campos.
+[... texto-base omitido ...] Le sujet sur l’éducation qui est traité dans le texte concerne
+  A) le Programme international PISA sur des études menées par l'Organisation de coopération et de développement économiques (OCDE).
+  B) la distinction entre enseignement, l’instruction au cours d'un cycle d'étude précis, et éducation.
+  C) l’accord pour considérer que certains savoirs essentiels font partie du bagage minimal du citoyen.
+  D) l’éducation se présente comme un atout essentiel pour permettre à la société et à l’humanité de progresser et d’atteindre le bien être.
 ```
 
 ---
-## P8083-Q082-ESP (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q082-ESP_p17.jpg
+## P8058-Q080-FRA (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q080-FRA_p18.jpg
 ```
-[... texto-base omitido ...] El cocodrilo a que se refiere el texto
-  A) pertenece a una familia integralmente extinta.
-  B) puede ser encontrado en todos los continentes.
-  C) era un animal totalmente acuático.
-  D) se caracterizaba por hábitos nocturnos.
-```
-
----
-## P8083-Q083-ESP (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q083-ESP_p17.jpg
-```
-[... texto-base omitido ...] Los kostensuchos se diferenciaban de los cocodrilos actuales principalmente por
-  A) la manera de alimentarse.
-  B) el tamaño de las patas.
-  C) la forma de locomoción.
-  D) el uso de las patas delanteras.
+[... texto-base omitido ...] Dans la phrase “On peut affirmer que l’éducation nous  
+ouvre sur la civilisation et sur toute l’humanité” (lignes 16-17), le  
+verbe “ouvrir” correspond à
+  A) défaire ce qui est plié.
+  B) se caractériser.
+  C) donner accès à.
+  D) dégager ce qui est fermé.
 ```
 
 ---
-## P8083-Q084-ESP (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q084-ESP_p17.jpg
+## P8058-Q081-FRA (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q081-FRA_p18.jpg
 ```
-[... texto-base omitido ...] El alimento preferido del “cocodrilo feroz” era los
-  A) peirosáuridos.
-  B) isasicursores.
-  C) eusuquios.
-  D) cocodriliformes.
-```
-
----
-## P8083-Q085-ESP (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q085-ESP_p17.jpg
-```
-[... texto-base omitido ...] De acuerdo con el texto, el Señor Fernando Novas
-  A) es un investigador científico para el gobierno español.
-  B) encabeza un renombrado equipo de arqueólogos.
-  C) ha ayudado a escribir el artículo que estamos estudiando.
-  D) estudia los dinosaurios de origen africano.
+[... texto-base omitido ...] D’après le texte, l’éducation aide à l’œuvre d’humanisation
+  A) en menant l’être humain à prendre conscience de lui-même.
+  B) face à la possibilité d’offrir un système universel de compétences.
+  C) vu son rôle de transformer le monde d’aujourd’hui.
+  D) par la lutte contre la pauvreté et la misère.
 ```
 
 ---
-## P8083-Q078-FRA (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q078-FRA_p17.jpg
+## P8058-Q082-FRA (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q082-FRA_p18.jpg
 ```
-[... texto-base omitido ...] L’idée centrale du texte, autour de laquelle toute les autres composent l’organisation thématique textuelle, est la/l’
-  A) histoire de la création de Tour de France qui a une longue durée.
-  B) dimension du parcours géographique de l’événement situé en France.
-  C) présentation des paysages mythiques et des lieux incontournables.
-  D) expression d’une compétition de dimension mondiale avec renforcement du lien social.
-```
-
----
-## P8083-Q079-FRA (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q079-FRA_p17.jpg
-```
-[... texto-base omitido ...] Avec la proposition "Le Tour, ce n'est pas que du sport" (ligne 32) il est confirmé que Le Tour de France
-  A) est simplement un sport.
-  B) préserve son caractère de sport.
-  C) va au-delà de la simple compétition cycliste.
-  D) est un sport comme le cyclisme.
+[... texto-base omitido ...] Les mots du texte qui expriment des idées métaphoriques  
+par rapport à l’éducation
+  A) “façon” (ligne 04) et “sujets” (ligne 07).
+  B) “semblables” (ligne 08) et “innovations” (ligne 11).
+  C) “moteur” (ligne 14) et “clé” (ligne 22).
+  D) “nature” (ligne 24) et “droit universel” (ligne 35).
 ```
 
 ---
-## P8083-Q080-FRA (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q080-FRA_p18.jpg
+## P8058-Q083-FRA (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q083-FRA_p18.jpg
 ```
-[... texto-base omitido ...] La phrase du texte qui mieux justifie la réponse correcte de  
-la question précédente est
-  A) "Depuis sa création en 1903, le peloton du Tour de France arpente les routes de la région." (lignes 4 et 5)
-  B) "Le Tour de France est une compétition cycliste par étapes masculine qui traverse la France, avec des incursions occasionnelles dans les pays voisins." (lignes 15, 16 et 17)
-  C) "Cette compétition nous rassemble tous au-delà de nos origines, de nos convictions ou de nos parcours." (lignes 36, 37 et 38)
-  D) "Je lui dois des moments de grâce, des éblouissements, des bonheurs dont je n’ai jamais oublié la douceur." (lignes 49 et 50)
-```
-
----
-## P8083-Q081-FRA (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q081-FRA_p18.jpg
-```
-[... texto-base omitido ...] Ce qui **NE FAIT PAS** partie de la séquence thématique du  
-premier paragraphe du texte est
-  A) annoncer les endroits où doivent passer les cyclistes pour les orienter sur les spécificités de la région visitée.
-  B) présenter la dimension de l’événement valorisant la diversité des paysages traversés.
-  C) insister sur la variété des parcours et des décors naturels et urbains que la course permet de découvrir.
-  D) lier la course à la découverte des lieux emblématiques de la région, comme destination de choix, tant pour les coureurs que pour le public.
+[... texto-base omitido ...] Le déterminant possessif “leur” (ligne 12) a la fonction de
+  A) montrer l’appartenance de l’homme et de la femme à l’importance et à la grandeur de l’éducation.
+  B) registrer la présence des innovations éducatives pour la société, indispensables au développement.
+  C) se rapporter aux rôles de l’éducation dans le monde avec les perspectives de changements.
+  D) s’adresser à l’être humain par le biais du sens de pluralité explicitant l’idée de solidarité et de fraternité.
 ```
 
 ---
-## P8083-Q082-FRA (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q082-FRA_p18.jpg
+## P8058-Q084-FRA (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q084-FRA_p18.jpg
 ```
-[... texto-base omitido ...] Outre la voix de l’auteur, il y a plusieurs autres voix dans le  
-texte. Ces mécanismes responsables de l’énonciation textuelle  
-permettent de dire que
-  A) le premier paragraphe n’est pas clairement marqué par la voix de l’auteur qui annonce le texte.
-  B) au cinquième et au sixième paragraphes une voix sociale est représentée par la voix des parlementaires avec les pronoms "nous" et "nos".
-  C) dans la phrase "Je lui dois des moments de grâce, des éblouissements, des bonheurs dont je n’ai jamais oublié la douceur" (lignes 49 et 50), l’auteur ne distingue pas sa voix de celle d’Erik Orsenna.
-  D) dans la dernière phrase il y a une voix qui invite les lecteurs à connaître le Tour de France et à comprendre ceux qui aiment ce sport.
+[... texto-base omitido ...] L’expression “ainsi que” (lignes 29) a le but d’exprimer une argumentation de/d’
+  A) conséquence/effet.
+  B) addition/inclusion.
+  C) cause/ inclusion.
+  D) antithèse/effet.
 ```
 
 ---
-## P8083-Q083-FRA (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q083-FRA_p18.jpg
+## P8058-Q085-FRA (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q085-FRA_p18.jpg
 ```
-[... texto-base omitido ...] La nostalgie littéraire à laquelle se rapporte le texte
-  A) figure au préface de l’ouvrage d’art d’un académicien français.
-  B) suscite toutes sortes de sentiments pour les amateurs du cyclisme.
-  C) rapproche les madeleines des amateurs du cyclisme.
-  D) suscite une indulgence amusée de la part des cyclistes.
+[... texto-base omitido ...] L’affirmation qui N’A PAS DE LIEN avec la phrase “Personne ne peut éviter de recevoir une éducation comme droit universel.“ (lignes 34-35), est
+  A) “Personne” fait partie de la structure negative.
+  B) le verbe pouvoir est au présent.
+  C) le verbe recevoir a le sens d’acquérir.
+  D) “comme” est synonyme de “de la même façon”.
+
+{{img:1}}
 ```
 
 ---
-## P8083-Q084-FRA (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q084-FRA_p18.jpg
+## P8058-Q078-ING (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q078-ING_p19.jpg
 ```
-[... texto-base omitido ...] D’après les informations du texte, la phrase - “Le tour de  
-France est un événement français” - peut être complétée par le  
-modalisateur adverbial
-  A) exclusivement.
-  B) principalement.
-  C) fréquemment.
-  D) récemment.
+[... texto-base omitido ...] The research referred to in the text was carried out in
+  A) the United States.
+  B) England.
+  C) Scotland.
+  D) Glasgow and London.
 ```
 
 ---
-## P8083-Q085-FRA (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q085-FRA_p18.jpg
+## P8058-Q079-ING (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q079-ING_p19.jpg
 ```
-[... texto-base omitido ...] La demande des parlementaires français pour inscrire le Tour de France au Patrimoine culturel immatériel de l’Unesco est due au fait que/qu’
-  A) il y a un lien charnel entre le Tour et la France.
-  B) cette compétition est comme une image caractéristique des Français.
-  C) le public du Tour connaît profondément son histoire commencée en 1903.
-  D) la défense de cette motion a été unanime au Parlement.
-```
-
----
-## P8083-Q078-ING (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q078-ING_p19.jpg
-```
-[... texto-base omitido ...] According to the text, a lawsuit against Amazon Prime has  
-brought into question the idea of ‘buying’ because the word  
-implicitly contains the notion of
-  A) temporary possession.
-  B) permanent ownership.
-  C) fickle presence.
-  D) lasting quality.
+[... texto-base omitido ...] According to Dr. Ziyad Al-Aly, long Covid is a health disorder that affects
+  A) especially the lungs.
+  B) mostly heart arteries.
+  C) mainly the brain.
+  D) a multitude of systems.
 ```
 
 ---
-## P8083-Q079-ING (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q079-ING_p19.jpg
+## P8058-Q080-ING (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q080-ING_p19.jpg
 ```
-[... texto-base omitido ...] It is mentioned in the text that, in the early days of  
-streaming, people were assured they would get access to all types of materials of their choice the moment they wanted. That
-  A) is exactly what is happening.
-  B) seems to be only a dream.
-  C) will never happen in our lifetime.
-  D) is not exactly what is going on.
-```
-
----
-## P8083-Q080-ING (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q080-ING_p19.jpg
-```
-[... texto-base omitido ...] According to the author, because of constraints related to  
-streamings as reported in the text, what seemed to be an  
-improbable thing is happening now: the revival of physical media.  
-Mentioned as an example is the opening of
-  A) video stores in London and New York.
-  B) fancy video stores in London lately.
-  C) a new video store in New York this year.
-  D) vinyl record stores all over New York.
+[... texto-base omitido ...] The study found that people at higher risk of having long  
+Covid, of going through long-term problems, are those who
+  A) were asymptomatic.
+  B) were given one dose of Covid vaccine.
+  C) had severe Covid infection.
+  D) had mild Covid infection.
 ```
 
 ---
-## P8083-Q081-ING (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q081-ING_p19.jpg
+## P8058-Q081-ING (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q081-ING_p19.jpg
 ```
-[... texto-base omitido ...] The text explains what really happens when a person decides to buy a film from a streaming platform, exemplifying with Amazon Prime. In such a dealing, the person
-  A) downloads it and may keep it forever.
-  B) is granted access to it for a clear period of time.
-  C) downloads it and may keep it for a specific period.
-  D) has a license to access it but not a definite time limit.
-```
-
----
-## P8083-Q082-ING (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q082-ING_p19.jpg
-```
-[... texto-base omitido ...] In the circumstance of purchasing a film from a streaming platform, in case the access to the product is interrupted, according to the text, the customer is
-  A) partially refunded.
-  B) fully refunded.
-  C) never refunded.
-  D) refunded with interest.
+[... texto-base omitido ...] Another finding of the research refers to groups of people more seriously affected by long Covid. Among those groups are
+  A) women and poor people.
+  B) men and middle-aged people.
+  C) teenagers and older people.
+  D) wealthy people of any age.
 ```
 
 ---
-## P8083-Q083-ING (gabarito C)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q083-ING_p19.jpg
+## P8058-Q082-ING (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q082-ING_p19.jpg
 ```
-[... texto-base omitido ...] The author of the text looked for examples of practices in the streaming platforms that were similar to what the mentioned lawsuit labels as ‘deceptive practice’ and
-  A) did not find any example either in Amazon Prime or others.
-  B) discovered similar practices in music platforms only.
-  C) found examples in Amazon Prime and other platforms too.
-  D) was able to get examples only from Funimation.
-```
-
----
-## P8083-Q084-ING (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q084-ING_p19.jpg
-```
-[... texto-base omitido ...] The author makes it clear that there was an attempt to elicit a comment from Amazon, which
-  A) did not respond until the time of the article publication.
-  B) responded denying that anything of the kind ever happened.
-  C) argumented that those are standard procedures in sales.
-  D) sent an answer that cannot be displayed until the lawsuit is over.
+[... texto-base omitido ...] The text mentions that in the United States, according to statistics, people affected by long Covid reach the mark of
+  A) hundreds.
+  B) thousands.
+  C) millions.
+  D) billions.
 ```
 
 ---
-## P8083-Q085-ING (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8083/revisao/Q085-ING_p19.jpg
+## P8058-Q083-ING (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q083-ING_p19.jpg
 ```
-[... texto-base omitido ...] Because the author is a fan of physical media in the age of streamings, he admits being considered
-  A) eccentric.
-  B) insane.
-  C) sophisticated.
-  D) outdated.
-```
-
----
-## P8086-Q001 (gabarito B)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8086/revisao/Q001_p3.jpg
-```
-[... texto-base omitido ...] O texto I aborda os profetas da chuva, que são guardiões de saberes ancestrais. Assinale a opção que apresenta corretamente o objetivo do texto.
-  A) Anunciar a chegada das chuvas como fenômeno meteorológico surpreendente que contrasta o clima frequente da região com ondas de frio.
-  B) Ressaltar os saberes dos profetas da chuva, a partir de indícios não necessariamente atestados pela ciência, reafirmando a esperança do sertanejo.
-  C) Analisar a atuação da Funceme em relação ao trabalho dos profetas da chuva, cujos saberes são considerados crendices populares.
-  D) Denunciar os profetas da chuva pelo seu comportamento anticientífico em relação às previsões sobre a qualidade das chuvas.
+[... texto-base omitido ...] Among the recurrent symptoms reported by people with long Covid who participated in the study, the text mentions, among others, problems related to
+  A) breathing and concentration.
+  B) exercise and feeding.
+  C) motor coordination.
+  D) vision and hearing.
 ```
 
 ---
-## P8086-Q002 (gabarito A)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8086/revisao/Q002_p3.jpg
+## P8058-Q084-ING (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q084-ING_p19.jpg
 ```
-[... texto-base omitido ...] De acordo com o texto, a expectativa dos profetas da chuva sobre a qualidade das chuvas é possível de ser entendida
-  A) a partir da coincidência na relação entre a chuva em determinada época do ano e a atuação dos fenômenos climáticos que ocasionam as precipitações no Ceará.
-  B) a partir da oposição entre ciência e tradição para a explicação do fenômeno como forma de reafirmar os rituais típicos liderados por eles.
-  C) a partir da intensificação do folclore em torno de crendices e rituais contraditórios aos princípios da fé católica.
-  D) a partir da comemoração de personagens sagrados relacionados com fenômenos climáticos e questões ambientais.
+[... texto-base omitido ...] Dr. Jill Pell, who conducted the research, states that long Covid patients need assistance that goes beyond the health system reach and involves areas such as
+  A) housing and entertainment.
+  B) education and employment.
+  C) security and leisure.
+  D) parenting and social interaction.
 ```
 
 ---
-## P8086-Q003 (gabarito D)
-recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2026/P8086/revisao/Q003_p4.jpg
+## P8058-Q085-ING (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q085-ING_p19.jpg
 ```
-[... texto-base omitido ...] Ao discutir os saberes dos profetas da chuva, o texto I adota  
-procedimentos discursivos diversos. Entre eles,
-  A) centraliza argumentos científicos para a explicação da qualidade das chuvas no Ceará.
-  B) elenca as informações, distribuindo-as em forma de listas dos acontecimentos que incidem sobre as chuvas no Ceará.
-  C) discute a opinião da autora sobre sua descrença na atuação dos profetas da chuva.
-  D) conta a história de personagens nordestinos e sua relação com a fé para explicar os fenômenos da natureza.
+[... texto-base omitido ...] At a global level, according to the director of the World  
+Health Organization, the effects of long Covid on people’s lives is considered
+  A) not so serious.
+  B) a little worrying.
+  C) easy to treat.
+  D) devastating.
+```
+
+---
+## P8058-Q016 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q016_p5.jpg
+```
+Se z é o número complexo tal que \(2z+\bar{z}\,i-1=0\), onde \(\bar{z}\) é o conjugado de z e i é o número complexo tal que i<sup>2</sup> = – 1, então o módulo de z é igual a
+  A) \(\frac{\sqrt{5}}{3}\).
+  B) \(\frac{\sqrt{5}}{5}\).
+  C) \(\frac{\sqrt{5}}{2}\).
+  D) \(\frac{\sqrt{5}}{4}\).
+```
+
+---
+## P8058-Q018 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q018_p5.jpg
+```
+Em um plano, considere duas circunferências concêntricas  
+C<sub>1</sub> e C<sub>2</sub> cujas medidas dos raios, em cm, são respectivamente r<sub>1</sub> e r<sub>2</sub> com r<sub>1</sub> > r<sub>2</sub>. Se a corda XY da circunferência C<sub>1</sub> tangencia a  
+circunferência C<sub>2</sub> e se a medida do segmento XY é 16 cm, então  
+podemos afirmar corretamente que a medida, em cm<sup>2</sup>, da área da região do plano interior à circunferência C<sub>1</sub> e exterior à  
+circunferência C<sub>2</sub> é
+  A) 64π.
+  B) 40π.
+  C) 56π.
+  D) 49π.
+```
+
+---
+## P8058-Q022 (gabarito B)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q022_p5.jpg
+```
+Sejam a e b números reais positivos e distintos.
+
+Se 0 < a < 1, e, se a função f: R → R é definida por f(x) = ba<sup>x</sup>, então o valor da “soma infinita” f(1) + f(2) + f(3) + ⋯ + f(n) + ⋯ é
+  A) \(\frac{a^{2}b}{1-a}\).
+  B) \(\frac{ab}{1-a}\).
+  C) \(\frac{b}{1-a}\).
+  D) \(\frac{b^{2}}{1-a}\).
+```
+
+---
+## P8058-Q032 (gabarito A)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q032_p7.jpg
+```
+“Imagens de satélite revelam que a caatinga perdeu 10% da sua vegetação nativa nos últimos 37 anos (período em que o monitoramento passou a ser feito), segundo relatório divulgado pelo MapBiomas. O levantamento mostra que o bioma sofreu modificações em um quarto (25,59%) de seu território em decorrência da ação do homem. Problemas como queimadas e perda de superfície de água têm acelerado a expansão das áreas de desertificação.”
+
+PUTINI, Júlia. Caatinga perdeu mais de 10% de vegetação nativa nos últimos
+
+37 anos, aponta MapBiomas. G1, 2022. Disponível em: https://g1.globo.com/meio-ambiente/noticia/2022/10/11/caatinga-perdeu-mais-de-10percent-de-vegetacao-nativa-nos-ultimos-37-anos-aponta-mapbiomas.ghtml. Acesso em: 18 out. 2022.
+
+Analisando o excerto, observa-se que a relação entre os elementos geográficos que compõem essa porção do espaço representa o resultado de uma combinação dinâmica e instável entre variáveis físicas, bióticas e antrópicas que se comportam e evoluem dialeticamente de maneira indissociável e que, por isso, podem ser associadas
+  A) à aplicação e à interpretação do conceito de paisagem.
+  B) à posse de terras no Brasil e à escalada dos conflitos agrários.
+  C) à aplicação do geoprocessamento para identificação de crimes ambientais.
+  D) a modificações no padrão de distribuição de chuvas no Nordeste.
+```
+
+---
+## P8058-Q046 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q046_p10.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q046_p11.jpg
+```
+Espelhos esféricos são amplamente utilizados em nosso cotidiano. Como exemplo, é possível citar o espelho retrovisor de um carro ou, mesmo, o espelho utilizado pelo dentista ao examinar os dentes de um paciente. Um estudante deseja montar um sistema óptico para uma feira de ciências. Tal sistema consiste em dois cilindros metálicos idênticos (objetos), porém de cores diferentes sendo um deles preto, e o outro branco, que serão colocados um sobre o outro perpendicularmente ao eixo principal de um espelho esférico côncavo, em uma sala iluminada apenas com luz monocromática verde. Sobre a imagem dos cilindros formada pelo espelho côncavo, podemos afirmar que
+  A) pode ser direita, menor que a soma das alturas dos cilindros e vista nas cores verde e branco.
+  B) caso os cilindros estejam posicionados no centro de curvatura do espelho, a imagem também estará posicionada no centro de curvatura, mas será invertida em relação ao objeto e vista nas cores preto e branco.
+  C) pode ser invertida, menor que a soma das alturas dos cilindros e observada nas cores preto e verde.
+  D) existe a possibilidade de a imagem ser virtual e menor que a soma das alturas dos cilindros.
+```
+
+---
+## P8058-Q063 (gabarito D)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q063_p13.jpg
+```
+O jogador brasileiro de futebol Viny Jr., atleta da seleção  
+brasileira e do Real Madrid, time da Espanha, sofreu, há pouco  
+tempo, racismo por parte da imprensa esportiva do país onde joga e de torcidas adversárias. Em muitas partidas, Viny, ao comemorar seus gols faz uma dança. Em um programa de TV espanhol,  
+intitulado "Chiringuito Show", o jornalista Pedro Bravo citou: “Tem que deixar de ser macaco”. O atleta recebeu a solidariedade de ex-jogadores, como Pelé, jogadores que estão na ativa, como Neymar, e instituições, como a CBF e o próprio Real Madri. A hashtag  
+#bailaviny alcançou enorme popularidade na internet.  
+Considerando a narrativa e conhecimentos sobre racismo,  
+preconceito e discriminação no esporte, assinale a alternativa  
+correta.
+  A) Nessa situação, o jogador recebeu uma injúria, porque a antropologia atual considera os negros representantes de raças inferiores.
+  B) O caso pode ser considerado como irreal, um exemplo de fake news, pois não existe racismo no futebol.
+  C) A ocorrência do racismo no caso Viny é uma exceção, pois a história do esporte sempre foi ancorada em ideais de igualdade e respeito entre raças e etnias.
+  D) As desigualdades do trato respeitoso entre brancos e negros no futebol são resultantes de processos históricos que excluem os negros e seus descendentes da sociedade como um todo.
+```
+
+---
+## P8058-Q075 (gabarito C)
+recortes: /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q075_p15.jpg, /home/user/extracaoquestoes/_banco/questoes/UECE/2023/P8058/revisao/Q075_p16.jpg
+```
+[... texto-base omitido ...] racia. Dentre as características desse tipo de democracia da globalização hegemônica, estão a apatia política com a premissa de que o cidadão comum não participa de modo ativo de decisões e de questões políticas, a não ser exclusivamente na escolha de seus representantes por meio do voto, e um pluralismo político resumido no sistema representativo-partidário que não retrata as diferenças sociais e a imensa diversidade cultural que é encontrada nas sociedades democráticas contemporâneas.
+
+Partindo do exposto, avalie as seguintes proposições.
+
+I. O tipo de democracia da globalização hegemônica contribui para o surgimento de problemas de participação e de representação políticas nas sociedades atuais.
+
+II. Movimentos sociais reivindicativos e propositivos de mudanças reais nas sociedades atuais indicam uma concepção contra-hegemônica de democracia.
+
+III. Na democracia Neoliberal, o sistema representativo-partidário é limitado para atender as demandas de sociedades desiguais e de diversidade cultural. IV. Na democracia contra-hegemônica, limita-se a  
+participação cidadã aos dias das eleições e desestimula-se  
+um ambiente social com mais sociodiversidade.
+
+É correto o que se afirma em
+  A) I e II, apenas.
+  B) III e IV, apenas.
+  C) I, II e III, apenas.
+  D) I, III e IV, apenas.
 ```

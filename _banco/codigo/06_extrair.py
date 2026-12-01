@@ -1840,6 +1840,10 @@ CAB_OK = _cad[ESTILO_Q][2] if ESTILO_Q in ("solto", "grande", "lead") else None
 PRIMEIRA_Q, PAG_Q1 = _cad[ESTILO_Q][1] if ESTILO_Q else (1, 1)
 if P.get("vestibular") == "UECE":      # a pagina de instrucoes tem itens "1.", "2."...: a 1a questao de verdade e a 1a "01." depois delas
     for _pg in paginas:
+        if any(re.fullmatch(r"\s*L[ÍI]NGUA PORTUGUESA\s*", txt_puro(_l)) for _l in _pg["linhas"]):
+            PAG_Q1 = _pg["n"]; break
+    else:
+      for _pg in paginas:
         if any(re.match(r"^\s*0?1\s*[.)]\s*\S", txt_puro(_l)) and not re.search(r"(?i)candidato|prova|caderno", txt_puro(_l)[:60]) for _l in _pg["linhas"]):
             PAG_Q1 = _pg["n"]; break
 _letras = collections.Counter(letra_alt(l) for *_, l in _ord_l)
@@ -2086,6 +2090,10 @@ def novo_bloco():
     return {"partes": [], "paginas": set(), "caixas": collections.defaultdict(list)}
 
 ordem_idioma = []; passagem = 0
+if P.get("vestibular") == "UECE":       # 3 linguas em sequencia (espanhol, frances, ingles) na faixa de "Lingua Estrangeira (08 questoes: 78-85)" da capa
+    _cv0 = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    _m0 = re.search(r"(?is)l[íi]ngua\s+estrangeira\s*\(\s*\d+\s*quest\S*\s*:\s*(\d+)\s*[-–]\s*(\d+)", _cv0)
+    if _m0: faixa_idioma = (int(_m0.group(1)), int(_m0.group(2))); ordem_idioma[:] = ["espanhol", "francês", "inglês"]
 def idioma_de(n):
     if not (faixa_idioma and faixa_idioma[0] <= n <= faixa_idioma[1] and ordem_idioma): return None
     return ordem_idioma[min(passagem, len(ordem_idioma) - 1)]

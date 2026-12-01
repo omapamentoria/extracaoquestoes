@@ -93,3 +93,34 @@ for qf in sorted(glob.glob(f'{R}/_banco/questoes/UECE/*/P*/textos_base.json')):
         novo,n=reflow(t['texto'])
         if n>=20: t['texto']=novo; t['reflow_ok']=n; mud=True; tot+=1; print(os.path.basename(os.path.dirname(qf)),t['id'],'linhas numeradas:',n)
     if mud: json.dump(tbs,open(qf,'w'),ensure_ascii=False,indent=1)
+
+# 5. Tabela "DADOS QUE PODEM SER USADOS NESTA PROVA" (massas atômicas) que o extrator colou no fim da última questão de Física: vira texto-base
+#    das questões de Química (recorte da página pelo bbox da tabela). Idempotente (marca "dados_uece").
+import pdfplumber
+for qf in sorted(glob.glob(f'{R}/_banco/questoes/UECE/*/P*/questoes.json')):
+    D=os.path.dirname(qf); pid=os.path.basename(D)
+    if CAT[pid].get('papel')!='prova' or not os.path.exists(D+'/textos_base.json'): continue
+    qs=json.load(open(qf)); tbs=json.load(open(D+'/textos_base.json'))
+    if any(t.get('dados_uece') or ('DADOS QUE PODEM' in t['texto'] and t.get('imagens')) for t in tbs): continue
+    F=faixas(pid) or ({'Química':(47,54)} if max(q['numero'] for q in qs)==85 else {})
+    if 'Química' not in F: continue
+    pdf=pdfplumber.open(R+'/'+CAT[pid]['caminho']); achou=None
+    for i,pg in enumerate(pdf.pages,1):
+        for w in pg.extract_words():
+            if w['text']=='DADOS' and 'QUE PODEM' in (pg.extract_text() or ''): achou=(i,pg,w); break
+        if achou: break
+    if not achou: print(pid,'sem tabela DADOS'); continue
+    i,pg,w=achou; tabs=[t for t in pg.find_tables() if t.bbox[1]>=w['top']-4]
+    if not tabs: print(pid,'tabela DADOS não achada'); continue
+    tb=min(tabs,key=lambda t:t.bbox[1]); x0,y0,x1,y1=min(tb.bbox[0],w['x0'])-3,w['top']-4,tb.bbox[2]+3,tb.bbox[3]+3
+    os.makedirs(D+'/img',exist_ok=True)
+    s=150/72; subprocess.run(['pdftoppm','-f',str(i),'-l',str(i),'-r','150','-x',str(int(x0*s)),'-y',str(int(y0*s)),'-W',str(int((x1-x0)*s)),'-H',str(int((y1-y0)*s)),'-png','-singlefile',R+'/'+CAT[pid]['caminho'],D+'/img/T_dados'],check=True)
+    nid=max([int(t['id'].split('-T')[1]) for t in tbs]+[0])+1; tid=f'{pid}-T{nid}'
+    a,b=F['Química']; ql=[q for q in qs if a<=q['numero']<=b]
+    tbs.append({'id':tid,'texto':'**DADOS QUE PODEM SER USADOS NESTA PROVA**\n\n{{img:1}}','fontes':[],'imagens':[{'id':1,'arquivo':'img/T_dados.png','pagina':i,'bbox':[x0,y0,x1,y1]}],'alertas':[],'paginas':[i],'faixa_questoes':None,'questoes':[q['id'] for q in ql],'recortes':[],'dados_uece':True})
+    for q in ql: q['textos_base_ids']=(q.get('textos_base_ids') or [])+[tid]; q['texto_base_id']=q['textos_base_ids'][0]
+    for q in qs:      # tira o resto colado no fim da alternativa
+        if q['numero']<a and q['alternativas'] and '{{img:' in q['alternativas'][-1]['texto'] and q['numero']>=a-3:
+            q['alternativas'][-1]['texto']=re.sub(r'\s*\{\{img:\d+\}\}\s*$','',q['alternativas'][-1]['texto']); q['imagens']=[x for x in q['imagens'] if x['id']!=1] if False else q['imagens']
+            print(pid,'Q',q['numero'],'imagem da tabela tirada da alternativa')
+    salva(D,qs,tbs); print(pid,'tabela DADOS -> Química',a,'a',b)

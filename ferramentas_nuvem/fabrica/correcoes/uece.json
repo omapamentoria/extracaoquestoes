@@ -311,5 +311,81 @@
     "negativa e com massa muito menor do que a dos prótons e nêutrons."
    ]
   ]
+ },
+ "P8058-Q032": {
+  "motivo": "endereço (link) quebrado em dois parágrafos no hífen da quebra de linha: junto; demais hífens conferidos",
+  "statement_sub": [
+   [
+    "anos-\\n\\naponta-mapbiomas",
+    "anos-aponta-mapbiomas"
+   ]
+  ]
+ },
+ "P8058-Q063": {
+  "motivo": "hífen conferido no texto do PDF (compostos/ênclise mantêm o hífen)"
+ },
+ "P8058-Q075": {
+  "motivo": "hífen conferido no texto do PDF (compostos/ênclise mantêm o hífen)"
+ },
+ "P8058-Q016": {
+  "motivo": "conjugado (barra sobre z) e alternativas lidos no recorte: A √5/3, B √5/5, C √5/2, D √5/4; fórmula solta no fim do enunciado removida",
+  "statement_sub": [
+   [
+    "(?s)Se z é o número complexo.*\\Z",
+    "Se z é o número complexo tal que \\(2z+\\bar{z}\\,i-1=0\\), onde \\(\\bar{z}\\) é o conjugado de z e i é o número complexo tal que i<sup>2</sup> = – 1, então o módulo de z é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{\\sqrt{5}}{3}\\).",
+   "B": "\\(\\frac{\\sqrt{5}}{5}\\).",
+   "C": "\\(\\frac{\\sqrt{5}}{2}\\).",
+   "D": "\\(\\frac{\\sqrt{5}}{4}\\)."
+  }
+ },
+ "P8058-Q018": {
+  "motivo": "π desenhado lido no recorte: 64π, 40π, 56π, 49π",
+  "statement_sub": [
+   [
+    "  \\n\\uf070\\.\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "64π.",
+   "B": "40π.",
+   "C": "56π.",
+   "D": "49π."
+  }
+ },
+ "P8058-Q022": {
+  "motivo": "seta da função, reticências e frações das alternativas lidas no recorte: a²b/(1−a), ab/(1−a), b/(1−a), b²/(1−a)",
+  "statement_sub": [
+   [
+    "  \\n\\uf0ae\\n\\n",
+    "\n\n"
+   ],
+   [
+    "(?s)Se 0 < a < 1, e,.*\\Z",
+    "Se 0 < a < 1, e, se a função f: R → R é definida por f(x) = ba<sup>x</sup>, então o valor da “soma infinita” f(1) + f(2) + f(3) + ⋯ + f(n) + ⋯ é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{a^{2}b}{1-a}\\).",
+   "B": "\\(\\frac{ab}{1-a}\\).",
+   "C": "\\(\\frac{b}{1-a}\\).",
+   "D": "\\(\\frac{b^{2}}{1-a}\\)."
+  }
+ },
+ "P8058-Q046": {
+  "motivo": "a imagem 1 é a tabela de dados da Química (agora texto-base da Química), colada no fim da questão; removida",
+  "texto_sub": [
+   [
+    "\\n+\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
  }
 }

@@ -1,88 +1,45 @@
 {
  "ok": [
-  "P8083-Q001",
-  "P8083-Q002",
-  "P8083-Q003",
-  "P8083-Q004",
-  "P8083-Q005",
-  "P8083-Q006",
-  "P8083-Q007",
-  "P8083-Q008",
-  "P8083-Q009",
-  "P8083-Q010",
-  "P8083-Q011",
-  "P8083-Q012",
-  "P8083-Q013",
-  "P8083-Q014",
-  "P8083-Q016",
-  "P8083-Q017",
-  "P8083-Q018",
-  "P8083-Q019",
-  "P8083-Q021",
-  "P8083-Q023",
-  "P8083-Q024",
-  "P8083-Q026"
+  "P8058-Q001",
+  "P8058-Q002",
+  "P8058-Q003",
+  "P8058-Q004",
+  "P8058-Q005",
+  "P8058-Q006",
+  "P8058-Q007",
+  "P8058-Q008",
+  "P8058-Q009",
+  "P8058-Q010",
+  "P8058-Q011",
+  "P8058-Q012",
+  "P8058-Q013",
+  "P8058-Q014",
+  "P8058-Q017",
+  "P8058-Q020",
+  "P8058-Q021",
+  "P8058-Q023",
+  "P8058-Q024",
+  "P8058-Q025",
+  "P8058-Q026",
+  "P8058-Q027",
+  "P8058-Q028",
+  "P8058-Q029"
  ],
  "corrigir": {
-  "P8083-Q015": {
-   "motivo": "Alternativas A-D com \\widehat{√3} no lugar de raiz de 3 simples; recorte mostra \\(\\sqrt{3}\\).",
-   "alt_sub": {
-    "A": [
-     "\\\\widehat\\{√3\\}",
-     "\\\\sqrt{3}"
-    ],
-    "B": [
-     "\\\\widehat\\{√3\\}",
-     "\\\\sqrt{3}"
-    ],
-    "C": [
-     "\\\\widehat\\{√3\\}",
-     "\\\\sqrt{3}"
-    ],
-    "D": [
-     "\\\\widehat\\{√3\\}",
-     "\\\\sqrt{3}"
-    ]
-   }
-  },
-  "P8083-Q020": {
-   "motivo": "Alternativa B tem texto sobrando da nota ('Veja que o segmento YP está contido'); a nota completa (na diagonal YW do quadrado) fica no enunciado, conforme recorte.",
-   "alt_sub": {
-    "B": [
-     "\\s*Veja que o segmento YP está contido\\s*$",
-     ""
-    ]
-   },
-   "statement_sub": [
-    [
-     "prolongamento do lado WX do quadrado, é igual a",
-     "prolongamento do lado WX do quadrado, é igual a\n\nNota: Veja que o segmento YP está contido na diagonal YW do quadrado."
-    ]
-   ]
-  },
-  "P8083-Q022": {
-   "motivo": "Alternativas com fração quebrada e '29' solto no enunciado; recorte: A) -29/12, B) -7/12, C) -5/12, D) -19/12.",
-   "statement_sub": [
-    [
-     "é igual a\\s*29\\s*",
-     "é igual a\n\n"
-    ]
-   ],
+  "P8058-Q015": {
+   "motivo": "Recorte mostra raiz quadrada normal (5625√2 etc.); texto usa \\overline{√2}, que é codificação errada da raiz.",
    "alternativas": {
-    "A": "\\(-\\frac{29}{12}\\).",
-    "B": "\\(-\\frac{7}{12}\\).",
-    "C": "\\(-\\frac{5}{12}\\).",
-    "D": "\\(-\\frac{19}{12}\\)."
+    "A": "5625\\(\\sqrt{2}\\).",
+    "B": "5620\\(\\sqrt{3}\\).",
+    "C": "5615\\(\\sqrt{2}\\).",
+    "D": "5625\\(\\sqrt{3}\\)."
    }
   },
-  "P8083-Q025": {
-   "motivo": "Itens III e IV colados na mesma linha; recorte mostra IV em linha própria.",
-   "statement_sub": [
-    [
-     "judiciário\\. IV\\.",
-     "judiciário.\n\nIV."
-    ]
-   ]
+  "P8058-Q019": {
+   "motivo": "A caixa 'Nota: 1 litro equivale a 1 dm3' no recorte fica ao lado do enunciado e entrou misturada na alternativa A.",
+   "alternativas": {
+    "A": "25.000."
+   }
   }
  },
  "duvida": {}

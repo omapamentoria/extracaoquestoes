@@ -37,7 +37,7 @@ def _tabela(t,cor):
 def le(pdf,cor=None):
     cor=str(cor) if cor and str(cor).isdigit() else "1"
     t=subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
-    if re.search(r"Gab\.\s*1\s+Gab\.\s*2",t): return _fecha(_tabela(t,cor),3)
+    if re.search(r"Gab\.?\s*1\s+Gab\.?\s*2",t): return _fecha(_tabela(t,cor),3)
     b={}; n_g=None; pag_lang=None; heads=[]
     paginas=t.split("\f")
     for pg in paginas:
@@ -89,7 +89,7 @@ def le2(pdf,cor=None):
     b={}
     with pdfplumber.open(pdf) as P:
         txt="\n".join((p.extract_text() or "") for p in P.pages)
-        if re.search(r"Gab\.\s*1\s+Gab\.\s*2",txt):
+        if re.search(r"Gab\.?\s*1\s+Gab\.?\s*2",txt):
             col=int(cor)-1
             for p in P.pages:
                 ws=p.extract_words(use_text_flow=False,keep_blank_chars=False)
