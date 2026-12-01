@@ -1,0 +1,315 @@
+{
+ "P6589-Q012": {
+  "motivo": "figura cortada (faltava o rótulo (I) da 1ª equação): recorte novo da pág. 4 a 200 dpi com as duas equações e rótulos (I) e (II); rótulo solto \"(I)\" removido do texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A *vimblastina* é utilizada no tratamento do câncer sob a forma de sulfato de vimblastina, que é obtido pela reação desse alcaloide com ácido sulfúrico. Este, por sua vez, é obtido pela seguinte *série de reações*:\n\n{{imgx:1}}\n\nPara cada mol de H<sub>2</sub>SO<sub>4</sub> formado são consumidos de SO<sub>2</sub> (g), em mol, o correspondente a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_fig_hif_tab_img/P6589_Q012_fig.png"
+  ]
+ },
+ "P6589-Q019": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q024": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q036": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q045": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6602-Q032": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6602-Q047": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q047": {
+  "motivo": "imagens 1-3 cortadas/fragmentadas (nylon 66 partido, texto solto \"H O\"); recorte novo da pág. 11 com as 4 estruturas e legendas; texto-base \"Atenção: ... 47 a 49\" (Revista Geo) incluído a partir da página; traços removidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 47 a 49, considere o texto abaixo.\n\n*Provavelmente todos escutaram falar do catastrófico vazamento de petróleo no Golfo do México. Mas o que se esquece facilmente diante de suas gigantescas proporções é que, diariamente, ocorrem contaminações muito menores ao redor do mundo. Por exemplo, no delta do rio Niger, na África Ocidental, onde, nos últimos 50 anos, cerca de 1,5 milhão de toneladas de petróleo escorreram de dutos esburacados, destruições causadas por sabotagem e descuidos durante roubo, diretamente para a natureza. Foi assim, por exemplo, na Bacia Amazônica, junto ao Equador:* ali*, o gigante petrolífero Texaco é acusado de, nas últimas três décadas, ter contaminado gigantescas áreas da floresta tropical, donas de bilhões de litros de águas residuais, com 60 000 toneladas de óleo pesado. Ou ainda na Rússia, cuja imensa rede de oleodutos revelou, só em 2005, perto de 22 000 pontos de vazamento.*\n\n*De acordo com estimativas cautelosas, essas instalações antiquadas e decadentes deixam escapar na tundra e na taiga, anualmente, entre 100 000 e 300 000 toneladas de petróleo bruto. (...)*\n\n*(...) Mas o consumidor final também tem sua fatia de culpa: só nos Estados Unidos pingam, anualmente, cerca de 48 000 toneladas de petróleo e derivados; eles escoam por pequenos vazamentos em veículos e tanques de armazenamento.*\n\n(**Revista Geo** n. 20, p. 19)\n\nDo *petróleo* pode-se obter vários *derivados*, como, por exemplo, os plásticos. A seguir estão alguns exemplos desses materiais.\n\n{{imgx:1}}\n\nOs plásticos obtidos por mecanismo de adição são SOMENTE"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_fig_hif_tab_img/P6589_Q047_fig.png"
+  ]
+ },
+ "P6602-Q011": {
+  "motivo": "statement trazia a tabela periódica (imagens 1 e 2 e texto solto, que são do cabeçalho da página) e não o texto-base; reescrito a partir da pág. 4: Atenção (11 a 15) + texto do líquen + Revista Quanta + estrutura do ácido norstíctico (imagem 3, com os rótulos I a V dentro) + pergunta",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 11 a 15, considere o texto abaixo.\n\n*Uma nova espécie de líquen* −*resultante da simbiose de um fungo e algas verdes* −*foi encontrado no litoral paulista. (...) O fungo* <u>*Pyxine jolyana*</u> *foi descrito na revista Mycotaxon. (...) uma das principais características desse fungo é a presença de ácido norstíctico no talo do líquen. Tal ácido é uma substância rara em espécies desse gênero na América do Sul.*\n\n(**Revista Quanta**, nov/dez 2011. p. 15)\n\n{{img:3}}\n\nÁcido norstíctico\n\nA função aldeído está representada pelo grupo"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6686-Q018": {
+  "motivo": "texto lido por OCR reescrito do recorte (texto \"Some Benefits of Coffee\" inteiro); alternativas desenhadas transcritas em texto (inglês/português do recorte), imagens das alternativas removidas; título de seção \"História – Geografia\" é rodapé da seção, descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Some Benefits of Coffee**\n\n*Coffee is a beloved beverage known for its ability to fine-tune your focus and boost your energy levels.*\n\n*In addition to its energizing effects, coffee has been linked to a long list of potential health benefits, giving you all the more reason to get brewing. Here are a couple of them.*\n\n1. Coffee may be linked to a lower risk of type 2 diabetes\n\n*Some research suggests that consuming coffee regularly could be associated with a decreased risk of developing type 2 diabetes over the long term.*\n\n*In fact, one review of 30 studies found that each cup of coffee people consumed per day was linked to a 6% lower risk of developing type 2 diabetes.*\n\n*This is thought to be due to coffee’s ability to preserve the function of the beta cells in your pancreas, which are responsible for producing insulin to regulate blood sugar levels.*\n\n*Plus, it’s rich in antioxidants and may affect insulin sensitivity, inflammation, and metabolism – all of which are involved in the development of type 2 diabetes.*\n\n2. Coffee could support brain health\n\n*Although studies have turned up mixed results, some research suggests that coffee may help protect against certain neurodegenerative disorders, including Alzheimer’s disease and Parkinson’s disease.*\n\n*According to one review of 13 studies, people who regularly consumed caffeine had a significantly lower risk of developing Parkinson’s disease. What’s more, caffeine consumption also slowed the progression of Parkinson’s disease over time.*\n\n*Another review of 11 observational studies in more than 29,000 people also found that the more coffee people consumed, the lower their risk of Alzheimer’s disease.*\n\n*Additionally, several studies have demonstrated that moderate coffee consumption could be associated with a lower risk of dementia and cognitive decline.*\n\n(Adapted from **https://www.healthline.com**)\n\nDe acordo com o texto,"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "trinta estudos publicados em revista especializada revelaram que o consumo diário de café pode diminuir em 6% a possibilidade de desenvolver diabetes tipo 2."
+   ],
+   [
+    "B",
+    "os antioxidantes contidos no café podem afetar as células beta do pâncreas aumentando a produção de insulina."
+   ],
+   [
+    "C",
+    "alguns estudos comprovaram que o café pode retardar a progressão do mal de Parkinson no longo prazo."
+   ],
+   [
+    "D",
+    "quanto mais café a pessoa consumir, menor o risco de desenvolver doenças neurodegenerativas."
+   ],
+   [
+    "E",
+    "estudos empíricos com mais de 29.000 sujeitos atestaram que o café é um poderoso estimulante para combater a fadiga."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6698-Q049": {
+  "motivo": "texto-base 1 reescrito a partir do recorte (início do enunciado estava cortado); gráfico (imagem 1) íntegro com título e barras; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere às informações **1** e **2**, sobre o trabalho informal no Brasil na atualidade.\n\n**1**\n\n***CLT 80 anos: modernização como justificativa para redução de direitos.***\n\n*De estabilidade para trabalhadores com 10 anos de serviço para a criação do Fundo de Garantia do Tempo de Serviço (FGTS). De horas extras pagas no salário para banco de horas. De carteira assinada com garantias trabalhistas para contrato por demanda. Essas foram algumas das alterações da Consolidação das Leis do Trabalho (CLT) ao longo do tempo.*\n\n*São celebrados os 80 anos da CLT. A legislação foi criada pelo Decreto-Lei nº 5.452 de 1943 e sancionada pelo presidente Getúlio Vargas, durante o Estado Novo. A CLT unificou a legislação trabalhista existente no país até então.*\n\n*[...] Especialistas analisam a legislação trabalhista do país e ressaltam a deterioração de direitos com a Reforma Trabalhista de 2017, apontada como uma das mais drásticas da história.*\n\n*Na avaliação da socióloga Maria Aparecida Bridi, pesquisadora da Rede de Estudos e Monitoramento da Reforma Trabalhista (Remir), a modernização é “falsa”. “Retiraram-se direitos, fragilizaram-se direitos, buscou-se enfraquecer. A legislação trabalhista, a CLT, tem esse papel contra a exploração, colocando limites na exploração do trabalho. E houve uma fragilização dessa legislação. Você retoma uma situação de exploração sem limite, reduzindo conquistas que foram arduamente conquistadas pela classe trabalhadora ao longo de todo esse tempo”, avalia.*\n\n*No contexto das políticas de privatização e abertura de mercados, as alterações incluíram a demissão sem justa causa, eliminando mecanismos de inibição de demissão imotivada; uma legislação para favorecer cooperativas profissionais ou de prestação de serviços que permitiu trabalhadores desempenharem funções sem vínculo empregatício; introdução do banco de horas como alternativa ao pagamento de horas extras; e a remuneração com a participação nos lucros e resultados.*\n\n(AGÊNCIA BRASIL. CLT 80 anos: modernização como justificativa para redução de direitos. Disponível em: **https://agenciabrasil.ebc.com.br**)\n\n**2**\n\n{{img:1}}\n\n(Disponível em: **https://www.fundobrasil.org.br.** p. 32)\n\nA partir da análise das informações **1** e **2** sobre a reforma trabalhista:"
+   ]
+  ]
+ },
+ "P6589-Q009": {
+  "motivo": "hífen de quebra \"exces-são\" (alt. E) unido; demais conferem; traços removidos",
+  "alt_sub": {
+   "E": [
+    "(?s)exces-são(.*?)\\s*_{5,}\\s*$",
+    "excessão\\1"
+   ]
+  }
+ },
+ "P6589-Q014": {
+  "motivo": "conferido com o recorte: foto da vinca íntegra; hífens são reais (células-guarda, afirmou-se); traços removidos",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6597-Q022": {
+  "motivo": "hífen de quebra \"eri-çamento\" unido; \"homeostasia\" confere; traços removidos",
+  "statement_sub": [
+   [
+    "eri-çamento",
+    "eriçamento"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6602-Q008": {
+  "motivo": "texto-base (Jorge Amado, \"Atenção: ... 7 a 9\") incluído a partir da página; cabeçalho de página \"PUCCAMP-13-Língua Portuguesa\" removido; alternativas reescritas com hífens de quebra unidos (emaranhados, traços, subordinada, particularizando-o) e itálico/sublinhado/negrito do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 7 a 9, considere o trecho abaixo, de Jorge Amado.\n\n*Só Gabriela parecia não sentir a caminhada, seus pés como que deslizando pela picada muitas vezes aberta na hora a golpes de facão, na mata virgem. Como se não existissem as pedras, os tocos, os cipós emaranhados. A poeira dos caminhos da caatinga a cobrira tão por completo que era impossível distinguir seus traços. Nos cabelos já não penetrava o pedaço de pente, tanto pó se acumulara. Parecia uma demente perdida nos caminhos. Mas Clemente sabia como ela era deveras e o sabia em cada partícula de seu ser, na ponta dos dedos e na pele do peito. Quando os dois grupos se encontraram, no começo da viagem, a cor do rosto de Gabriela e de suas pernas era ainda visível e os cabelos rolavam sobre o cangote, espalhando perfume. Ainda agora, através da sujeira a envolvê-la, ele a enxergava como a vira no primeiro dia, encostada numa árvore, o corpo esguio, o rosto sorridente, mordendo uma goiaba.*\n\n(**Gabriela, cravo e canela**: crônica de uma cidade do interior. 2. ed. São Paulo: Companhia das Letras, 2012. p.76)\n\nO trecho justifica a seguinte assertiva:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Para produzir o efeito estilístico de intensa superação de dificuldades, a sequência *Como se não existissem as pedras, os tocos, os cipós emaranhados* é construída do menor para o maior obstáculo.",
+   "B": "A frase *A poeira dos caminhos da caatinga a cobrira tão por completo que era impossível distinguir seus traços* exemplifica emprego de forma verbal expressando ação que ocorreu antes de outra já passada, esta, porém, não indicada no mesmo período.",
+   "C": "Em *A poeira dos caminhos da caatinga a cobrira tão por completo que era impossível* <u>*distinguir seus traços*</u>, o segmento grifado constitui oração subordinada objetiva direta.",
+   "D": "Em *Mas Clemente sabia como ela era deveras* ***e*** *o sabia em cada partícula de seu ser, na ponta dos dedos e na pele do peito*, o conectivo destacado estabelece uma adição mantendo o tema, mas particularizando-o.",
+   "E": "Em *Mas Clemente sabia* <u>*como*</u> *ela era deveras e o sabia em cada partícula de seu ser, na ponta dos dedos e na pele do peito*, a palavra grifada estabelece relação de natureza comparativa entre termos."
+  }
+ },
+ "P6602-Q010": {
+  "motivo": "conferido com o recorte: hífens reais (recém-formados, lugar-comum) e de quebra (concorrentes) já corretos"
+ },
+ "P6602-Q049": {
+  "motivo": "figura do ovo íntegra (rótulos 1-8); hífen de quebra na URL da fonte (embrio-narios) unido; traços removidos",
+  "statement_sub": [
+   [
+    "anexos-embrio-narios-dos",
+    "anexos-embrionarios-dos"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6657-Q005": {
+  "motivo": "hífen de quebra \"transnacionalida-de\" (alt. C) unido; demais conferem",
+  "alt_sub": {
+   "C": [
+    "transnacionalida-de",
+    "transnacionalidade"
+   ]
+  }
+ },
+ "P6657-Q011": {
+  "motivo": "hífen de quebra \"problematica-mente\" unido; alternativas conferem",
+  "statement_sub": [
+   [
+    "problematica-mente",
+    "problematicamente"
+   ]
+  ]
+ },
+ "P6701-Q041": {
+  "motivo": "hífens de quebra unidos: aparentemente, dólar (citação), conversibilidade (alt. E); itálicos da citação reunidos",
+  "statement_sub": [
+   [
+    "apa-\\* \\*rentemente",
+    "aparentemente"
+   ],
+   [
+    "dó-\\* \\*lar",
+    "dólar"
+   ],
+   [
+    "economia\\* \\*dos",
+    "economia dos"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "conversibi-lidade",
+    "conversibilidade"
+   ]
+  }
+ },
+ "P6704-Q020": {
+  "motivo": "hífen de quebra \"supervisio-nadas\" (alt. B) unido; texto-base não está nesta página (fica em páginas anteriores), nada a incluir daqui",
+  "alt_sub": {
+   "B": [
+    "supervisio-nadas",
+    "supervisionadas"
+   ]
+  }
+ },
+ "P6597-Q011": {
+  "motivo": "tabela de enzimas confere com o recorte; tabela periódica (imagem 1) é cabeçalho da página, não da questão: removida; traços removidos",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n(?=As \\*enzimas)",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6597-Q027": {
+  "motivo": "tabela Grupo/Especialização/Principal excreta confere célula por célula"
+ },
+ "P6657-Q029": {
+  "motivo": "tabela Bolo/Ovos/Farinha/Açúcar confere célula por célula"
+ },
+ "P6698-Q026": {
+  "motivo": "tabela confere; alternativas (frações com fatoriais, ilegíveis) reescritas em KaTeX a partir do recorte",
+  "alternativas": {
+   "A": "\\(\\frac{2\\cdot 34!\\cdot 12!}{(15!\\cdot 5!)^2\\cdot 4!}\\)",
+   "B": "\\(\\frac{34!\\cdot 12!}{(15!\\cdot 5!)^2\\cdot 4!\\cdot 2!}\\)",
+   "C": "\\(\\frac{4\\cdot 34!\\cdot 12!}{4!\\cdot 2!}\\)",
+   "D": "\\(\\frac{2\\cdot 34!\\cdot 12!}{4!\\cdot 2!}\\)",
+   "E": "\\(\\frac{34!\\cdot 12!}{4!\\cdot 2!}\\)"
+  }
+ },
+ "P6704-Q023": {
+  "motivo": "enunciado e alternativas reescritos em KaTeX a partir do recorte (cabeçalho de página removido; alternativas A e C eram ilegíveis, B e D idênticas na extração)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(f(x) = -\\frac{3}{4}x^2 + 18x - 60\\) uma função quadrática e \\(\\log_n m\\) o logaritmo do valor máximo de \\(f(x)\\) na base igual ao valor de \\(x\\) para o qual \\(f(x)\\) é máximo. Adotando \\(\\log 2 = 0{,}30\\) e \\(\\log 3 = 0{,}48\\), o valor de \\(\\log_n m\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{9}{5}\\)",
+   "B": "\\(\\frac{16}{9}\\)",
+   "C": "\\(\\frac{5}{3}\\)",
+   "D": "\\(\\frac{14}{9}\\)",
+   "E": "\\(\\frac{4}{3}\\)"
+  }
+ }
+}

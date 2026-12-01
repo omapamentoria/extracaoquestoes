@@ -21,6 +21,7 @@ for f in sorted(glob.glob(D+"/parciais/*.json")): junta(f,True)
 for f in sorted(glob.glob(D+"/parciais2/*.json")): junta(f,False)
 for k in list(fora):
     if k in out: del fora[k]
+for k in ("P6570-Q021","P6686-Q009"): out.pop(k,None)   # transcritas em _banco/transcricoes/<PID>.json (questao que o extrator nao achou)
 out["_fora"]=fora
 json.dump(out,open(R+"/ferramentas_nuvem/fabrica/correcoes/puc_camp.json","w"),ensure_ascii=False,indent=1)
 print("correções:",len(out)-1,"_fora:",len(fora),sorted(fora))

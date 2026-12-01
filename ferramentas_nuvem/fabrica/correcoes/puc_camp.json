@@ -306,9 +306,6 @@
    ]
   ]
  },
- "P6570-Q021": {
-  "motivo": "questão visível no PDF PUC-CAMP_2008_1D_MEDICINA.pdf, página 4 do arquivo (impressa como página 6), coluna da direita, no topo, antes das 'Instruções: ... questões 22 a 25'; enunciado 'A parte da molécula cis-9-tricoseno mais indicada para ocorrer uma reação de adição é' (A) formada por ligações simples. (B) a que apresenta insaturação. (C) o grupo octila. (D) o grupo – (CH2)12 – (E) o grupo metila. Usa o texto-base das questões 20 e 21 (feromônio cis-9-tricoseno, coluna da esquerda)"
- },
  "P6585-Q031": {
   "motivo": "conferido com o recorte: enunciado, figura e tabela (alternativas em imagem) conferem"
  },
@@ -875,11 +872,2103 @@
    2
   ]
  },
- "_fora": {
-  "P6570-Q019": "o enunciado traz, colado depois da pergunta, o cabeçalho das questões 20 e 21 com a estrutura do cis-9-tricoseno desenhada (texto desfeito: faltam as ligações e o trecho entre CH e (CH2)); precisa de recorte novo da figura para ser movida para as questões 20/21; a tabela da questão está em 6 imagens (cabeçalho + 5 linhas)",
-  "P6577-Q039": "o esquema taxonômico está partido: a imagem traz só Hydroida/Campanulariidae/Aequoreidae e o resto (Cnidaria, Hydrozoa, Obelia, Aequorea, nomes das espécies) ficou como texto solto, com Aequorea/Obelia em ordem trocada em relação ao desenho; precisa de recorte novo do esquema inteiro",
-  "P6581-Q036": "o enunciado perdeu o fim do cabeçalho 'Atenção: Para responder às questões de números 36 a 38, con-' (a linha seguinte e o texto-base não aparecem no recorte, que só tem a questão 36); a tabela de alternativas (peixes/homem, I e II) está em imagem sem alternativas em texto; precisa de recorte novo da página para conferir o texto-base",
-  "P6577-Q040": "alternativas são desenhos: a alternativa C (esteroide) não tem imagem nenhuma, a imagem 1 (B) vem com um 'O' solto embaixo e a imagem 2 junta D e E num recorte só; só A é texto simples; precisa de recortes novos de B, C, D e E",
-  "P6593-Q011": "figuras partidas: a vitamina C (imagem 1) perdeu o 'CH2OH' e o 'H' (ficaram como texto solto), a glicose (imagem 3) perdeu a legenda, e o etanol IV não tem imagem (só texto desfeito 'H H / H C C O H / H H'); precisa de recorte novo das 4 estruturas"
- }
+ "P6570-Q019": {
+  "motivo": "lido na página (recorte maior, 200 dpi): o enunciado é só a pergunta; o cabeçalho \"Atenção... 20 e 21\" e a estrutura do cis-9-tricoseno pertencem às questões 20 e 21 e saíram daqui; a tabela (Lagarto/Sapo/Jacaré, 5 linhas) foi transcrita em texto nas alternativas A a E (hifenização \"ventrí-culo\" desfeita) e as 6 imagens de tabela removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na tabela abaixo, a alternativa que compara corretamente o coração de um lagarto com o de um sapo e o de um jacaré é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Lagarto: dois ventrículos completamente divididos; sapo: um único ventrículo; jacaré: dois ventrículos parcialmente divididos."
+   ],
+   [
+    "B",
+    "Lagarto: dois ventrículos parcialmente divididos; sapo: um único ventrículo; jacaré: dois ventrículos completamente divididos."
+   ],
+   [
+    "C",
+    "Lagarto: dois ventrículos parcialmente divididos; sapo: dois ventrículos incompletamente divididos; jacaré: um único ventrículo."
+   ],
+   [
+    "D",
+    "Lagarto: dois ventrículos completamente divididos; sapo: dois ventrículos parcialmente divididos; jacaré: um único ventrículo."
+   ],
+   [
+    "E",
+    "Lagarto: um único ventrículo; sapo: dois ventrículos parcialmente divididos; jacaré: dois ventrículos completamente divididos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6577-Q039": {
+  "motivo": "lido na página 9 (recorte maior): o esquema taxonômico inteiro (Cnidaria, Hydrozoa, Hydroida, Campanulariidae/Aequoreidae, Obelia/Aequorea, Obelia comissuralis/Aequorea victoria) foi recortado como uma imagem só; os rótulos soltos no texto foram retirados; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o esquema abaixo, referente à classificação de duas espécies de cnidários.\n\n{{imgx:1}}\n\nA classificação dessas duas espécies começa a divergir a partir da categoria taxonômica de"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q039_fig.png"
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6577-Q040": {
+  "motivo": "lido na página 9 (recorte maior): as 5 estruturas (A éter, B artesunato de sódio, C esteroide, D glicerol, E dipeptídeo) foram recortadas uma a uma como imagem, na ordem A-E; a C não tinha imagem e a E vinha misturada; imagens antigas removidas; enunciado confere",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As proteínas são formadas por vários aminoácidos ligados. Quando existem poucos aminoácidos, essas estruturas são chamadas de peptídeos. A estrutura que representa um dipeptídeo é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_E.png"
+  ]
+ },
+ "P6581-Q036": {
+  "motivo": "lido na página 11 (recorte maior): enunciado refeito com o cabeçalho completo \"Atenção: ... questões 36 a 38, considere o texto abaixo\", o texto-base (itálico), a fonte, o esquema (imagem 1, conferida: caixas I e II, sangue rico em CO2/O2) e a pergunta; a tabela de alternativas (Peixes/Homem, I e II) foi transcrita em texto nas alternativas A a E e a imagem da tabela (2) removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 36 a 38, considere o texto abaixo.\n\n*Os benefícios da atividade física para ajudar a conter a epilepsia podem ser ampliados por meio de uma segunda terapia complementar: o consumo de combinações de ácidos graxos poliinsaturados do tipo ômega-3, encontrados em nozes e peixes e adotado como suplemento alimentar para fortalecer o coração. (...) doses diárias de um a três gramas de ômega-3 podem proteger ou mesmo estimular a formação de neurônios do hipocampo, uma área do córtex cerebral associada ao aprendizado e à aquisição da memória, danificada em alguns tipos de epilepsia.*\n\n(Adaptado: Tremores sob controle. **Revista Pesquisa FAPESP**, março de 2010, p. 43)\n\nPelo texto, verifica-se que o ômega-3 é importante para o sistema circulatório. Considere o esquema abaixo que se aplica tanto aos peixes como ao homem.\n\n{{img:1}}\n\nA alternativa que indica corretamente o significado de I e II para peixes e para o homem é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Peixes: I tecidos, II brânquias; homem: I tecidos, II pulmões."
+   ],
+   [
+    "B",
+    "Peixes: I brânquias, II tecidos; homem: I pulmões, II tecidos."
+   ],
+   [
+    "C",
+    "Peixes: I tecidos, II coração; homem: I tecidos, II coração."
+   ],
+   [
+    "D",
+    "Peixes: I coração, II tecidos; homem: I coração, II tecidos."
+   ],
+   [
+    "E",
+    "Peixes: I coração, II brânquias; homem: I coração, II pulmões."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6593-Q011": {
+  "motivo": "lido na página 5 (recorte maior): as 4 estruturas (I vitamina C, II dimetilbenzeno, III glicose, IV etanol, com suas legendas) foram recortadas numa imagem só, no lugar das 3 imagens partidas e dos rótulos soltos; cabeçalho de página removido, hifenização do texto-base desfeita; texto-base \"Atenção: ... 11 a 15\" mantido como no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 11 a 15, considere o texto apresentado abaixo.\n\n*A pelagem das preguiças parece ser realmente um bom meio de cultura de algas. Tem estrias e fissuras e, ao contrário do pelo de outros mamíferos, absorve água. Além de fornecer um despiste cromático para os mamíferos, as algas talvez sejam uma pequena fonte extra de nutrientes que seriam absorvidos por difusão pela pele das preguiças. Outras hipóteses ainda não testadas têm sido propostas para explicar essa estreita ligação entre algas e preguiças. As algas poderiam, por exemplo, produzir substâncias que deixariam os pelos com a textura mais apropriada para o crescimento de bactérias benéficas. Ou ainda produzir certos tipos de aminoácidos que absorveriam raios ultravioleta, ou seja, atuariam como protetores solares para as preguiças.*\n\n(Adaptado: **Revista Pesquisa Fapesp**, junho de 2010, p. 61)\n\nOs seguintes materiais foram misturados à *água*.\n\n{{imgx:1}}\n\nOcorre a dissolução das substâncias"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{2,}.*",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6593_Q011_fig.png"
+  ]
+ },
+ "P6686-Q005": {
+  "motivo": "refeito do recorte da página 4 (OCR tinha linhas fora de ordem e alternativas perdidas): cabeçalho \"Atenção: ... 5 a 8\", título, os 3 parágrafos do texto-base (itálico), fonte, pergunta e alternativas A-E; imagens soltas removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 5 a 8, baseie-se no texto abaixo.\n\n**[Na infância da humanidade]**\n\n*A maior parte da história humana está irremediavelmente perdida para nós. O Homo sapiens existe pelo menos há 200 mil anos, mas quase não temos ideia do que aconteceu durante grande parte desse tempo. No norte da Espanha, por exemplo, há pinturas e entalhes na caverna de Altamira que foram sendo criadas ao longo de uns 10 mil anos, entre 25.000 e 15.000 a.C. aproximadamente. Julga-se que ocorreram muitos eventos dramáticos durante esse período. Não temos como saber o que foi a grande maioria deles.*\n\n*Isso não tem muita importância para as pessoas em geral: raramente se pensa sobre a magnitude da história humana. Se e quando a questão chega a surgir, costuma ser quando alguém está se perguntando por que o mundo parece ser tão caótico e por que tantas vezes os seres humanos destratam uns aos outros, quais, enfim, as razões da guerra, da ganância, da exploração, da indiferença sistemática ao sofrimento alheio. Sempre fomos assim ou, em algum momento, algo deu errado?*\n\n*No fundo, a pergunta é: os seres humanos são inerentemente bons ou inerentemente maus? Mas, pensando bem, um questionamento nesses termos faz pouquíssimo sentido. “Bem” e “mal” são conceitos que dizem respeito apenas aos seres humanos. Jamais passaria pela cabeça de alguém discutir se um peixe ou uma árvore são bons ou maus, porque “bom” e “mau” são conceitos humanos que criamos para nos comparar uns aos outros. Por isso, discutir se no princípio éramos bons em nossa essência faz tanto sentido quanto discutir se os seres humanos são naturalmente gordos ou magros.*\n\n(Adaptado de: GRAEBER, David, e WENGROW, David. **O despertar de tudo. Uma nova história da humanidade**. Trad. Denise Bottmann e Claudio Marcondes. São Paulo: Companhia das Letras, 2022, pp. 16-17)\n\nSegundo entende o autor do texto, quando se pensa nas desconhecidas origens e no percurso da nossa história, pretende-se saber"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "como foi que os caminhos primitivos da humanidade resultaram na magnitude da nossa contemporaneidade."
+   ],
+   [
+    "B",
+    "quais exatamente os fatores que nos impuseram a condição caótica, violenta e injusta de nossa caminhada."
+   ],
+   [
+    "C",
+    "em que momento perdemos as contingências de uma vida paradisíaca e entramos num tempo tormentoso."
+   ],
+   [
+    "D",
+    "por que decidimos substituir a segurança feliz das antigas comunidades pela meta de algum progresso a qualquer preço."
+   ],
+   [
+    "E",
+    "se a nossa maldade foi sempre a mesma ou se foi se desdobrando e se intensificando até os nossos dias."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6695-Q033": {
+  "motivo": "lido na página 11 (recorte maior): incluído o texto-base \"Atenção: ... 32 a 34\" (parágrafo e figura do neurônio, recortada da página; fonte em texto); lacunas I, II e III (sublinhadas no recorte); alternativas A-E transcritas (D e E não eram texto); imagens antigas removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 32 a 34, considere o texto a seguir.\n\n*A figura a seguir mostra a ocorrência da despolarização, inversão e repolarização, ao longo da membrana excitável de um neurônio. Logo que um canal voltagem-dependente é aberto, além de permitir o movimento de seu íon, é gerada uma pequena corrente que se propaga para as regiões adjacentes, promovendo nessas regiões a abertura de mais canais voltagem-dependentes, e, assim, o potencial de ação vai se propagando ao longo da membrana. Pode-se dizer que os canais voltagem-dependentes são os responsáveis pela condução nervosa.*\n\n{{imgx:1}}\n\n(Disponível em: **http://portal.virtual.ufpb.br**)\n\nOs íons que se movimentam pertencem ao grupo dos metais <u>**I**</u> e possuem, em relação aos seus números atômicos, <u>**II**</u> elétron(s) a <u>**III**</u>, cada um.\n\nAs lacunas **I**, **II** e **III** são preenchidas, correta e respectivamente, por:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "alcalinos – 1 – mais"
+   ],
+   [
+    "B",
+    "alcalinos – 1 – menos"
+   ],
+   [
+    "C",
+    "alcalinos terrosos – 1 – menos"
+   ],
+   [
+    "D",
+    "alcalinos terrosos – 2 – menos"
+   ],
+   [
+    "E",
+    "alcalinos terrosos – 2 – mais"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6695_Q033_fig.png"
+  ]
+ },
+ "P6589-Q012": {
+  "motivo": "figura cortada (faltava o rótulo (I) da 1ª equação): recorte novo da pág. 4 a 200 dpi com as duas equações e rótulos (I) e (II); rótulo solto \"(I)\" removido do texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A *vimblastina* é utilizada no tratamento do câncer sob a forma de sulfato de vimblastina, que é obtido pela reação desse alcaloide com ácido sulfúrico. Este, por sua vez, é obtido pela seguinte *série de reações*:\n\n{{imgx:1}}\n\nPara cada mol de H<sub>2</sub>SO<sub>4</sub> formado são consumidos de SO<sub>2</sub> (g), em mol, o correspondente a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_fig_hif_tab_img/P6589_Q012_fig.png"
+  ]
+ },
+ "P6589-Q019": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q024": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q036": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q045": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6602-Q032": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6602-Q047": {
+  "motivo": "conferido com o recorte: figura íntegra, rótulo/legenda é legenda real fora da imagem; removidos traços após a alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6589-Q047": {
+  "motivo": "imagens 1-3 cortadas/fragmentadas (nylon 66 partido, texto solto \"H O\"); recorte novo da pág. 11 com as 4 estruturas e legendas; texto-base \"Atenção: ... 47 a 49\" (Revista Geo) incluído a partir da página; traços removidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 47 a 49, considere o texto abaixo.\n\n*Provavelmente todos escutaram falar do catastrófico vazamento de petróleo no Golfo do México. Mas o que se esquece facilmente diante de suas gigantescas proporções é que, diariamente, ocorrem contaminações muito menores ao redor do mundo. Por exemplo, no delta do rio Niger, na África Ocidental, onde, nos últimos 50 anos, cerca de 1,5 milhão de toneladas de petróleo escorreram de dutos esburacados, destruições causadas por sabotagem e descuidos durante roubo, diretamente para a natureza. Foi assim, por exemplo, na Bacia Amazônica, junto ao Equador:* ali*, o gigante petrolífero Texaco é acusado de, nas últimas três décadas, ter contaminado gigantescas áreas da floresta tropical, donas de bilhões de litros de águas residuais, com 60 000 toneladas de óleo pesado. Ou ainda na Rússia, cuja imensa rede de oleodutos revelou, só em 2005, perto de 22 000 pontos de vazamento.*\n\n*De acordo com estimativas cautelosas, essas instalações antiquadas e decadentes deixam escapar na tundra e na taiga, anualmente, entre 100 000 e 300 000 toneladas de petróleo bruto. (...)*\n\n*(...) Mas o consumidor final também tem sua fatia de culpa: só nos Estados Unidos pingam, anualmente, cerca de 48 000 toneladas de petróleo e derivados; eles escoam por pequenos vazamentos em veículos e tanques de armazenamento.*\n\n(**Revista Geo** n. 20, p. 19)\n\nDo *petróleo* pode-se obter vários *derivados*, como, por exemplo, os plásticos. A seguir estão alguns exemplos desses materiais.\n\n{{imgx:1}}\n\nOs plásticos obtidos por mecanismo de adição são SOMENTE"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_fig_hif_tab_img/P6589_Q047_fig.png"
+  ]
+ },
+ "P6602-Q011": {
+  "motivo": "statement trazia a tabela periódica (imagens 1 e 2 e texto solto, que são do cabeçalho da página) e não o texto-base; reescrito a partir da pág. 4: Atenção (11 a 15) + texto do líquen + Revista Quanta + estrutura do ácido norstíctico (imagem 3, com os rótulos I a V dentro) + pergunta",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 11 a 15, considere o texto abaixo.\n\n*Uma nova espécie de líquen* −*resultante da simbiose de um fungo e algas verdes* −*foi encontrado no litoral paulista. (...) O fungo* <u>*Pyxine jolyana*</u> *foi descrito na revista Mycotaxon. (...) uma das principais características desse fungo é a presença de ácido norstíctico no talo do líquen. Tal ácido é uma substância rara em espécies desse gênero na América do Sul.*\n\n(**Revista Quanta**, nov/dez 2011. p. 15)\n\n{{img:3}}\n\nÁcido norstíctico\n\nA função aldeído está representada pelo grupo"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6686-Q018": {
+  "motivo": "texto lido por OCR reescrito do recorte (texto \"Some Benefits of Coffee\" inteiro); alternativas desenhadas transcritas em texto (inglês/português do recorte), imagens das alternativas removidas; título de seção \"História – Geografia\" é rodapé da seção, descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Some Benefits of Coffee**\n\n*Coffee is a beloved beverage known for its ability to fine-tune your focus and boost your energy levels.*\n\n*In addition to its energizing effects, coffee has been linked to a long list of potential health benefits, giving you all the more reason to get brewing. Here are a couple of them.*\n\n1. Coffee may be linked to a lower risk of type 2 diabetes\n\n*Some research suggests that consuming coffee regularly could be associated with a decreased risk of developing type 2 diabetes over the long term.*\n\n*In fact, one review of 30 studies found that each cup of coffee people consumed per day was linked to a 6% lower risk of developing type 2 diabetes.*\n\n*This is thought to be due to coffee’s ability to preserve the function of the beta cells in your pancreas, which are responsible for producing insulin to regulate blood sugar levels.*\n\n*Plus, it’s rich in antioxidants and may affect insulin sensitivity, inflammation, and metabolism – all of which are involved in the development of type 2 diabetes.*\n\n2. Coffee could support brain health\n\n*Although studies have turned up mixed results, some research suggests that coffee may help protect against certain neurodegenerative disorders, including Alzheimer’s disease and Parkinson’s disease.*\n\n*According to one review of 13 studies, people who regularly consumed caffeine had a significantly lower risk of developing Parkinson’s disease. What’s more, caffeine consumption also slowed the progression of Parkinson’s disease over time.*\n\n*Another review of 11 observational studies in more than 29,000 people also found that the more coffee people consumed, the lower their risk of Alzheimer’s disease.*\n\n*Additionally, several studies have demonstrated that moderate coffee consumption could be associated with a lower risk of dementia and cognitive decline.*\n\n(Adapted from **https://www.healthline.com**)\n\nDe acordo com o texto,"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "trinta estudos publicados em revista especializada revelaram que o consumo diário de café pode diminuir em 6% a possibilidade de desenvolver diabetes tipo 2."
+   ],
+   [
+    "B",
+    "os antioxidantes contidos no café podem afetar as células beta do pâncreas aumentando a produção de insulina."
+   ],
+   [
+    "C",
+    "alguns estudos comprovaram que o café pode retardar a progressão do mal de Parkinson no longo prazo."
+   ],
+   [
+    "D",
+    "quanto mais café a pessoa consumir, menor o risco de desenvolver doenças neurodegenerativas."
+   ],
+   [
+    "E",
+    "estudos empíricos com mais de 29.000 sujeitos atestaram que o café é um poderoso estimulante para combater a fadiga."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6698-Q049": {
+  "motivo": "texto-base 1 reescrito a partir do recorte (início do enunciado estava cortado); gráfico (imagem 1) íntegro com título e barras; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere às informações **1** e **2**, sobre o trabalho informal no Brasil na atualidade.\n\n**1**\n\n***CLT 80 anos: modernização como justificativa para redução de direitos.***\n\n*De estabilidade para trabalhadores com 10 anos de serviço para a criação do Fundo de Garantia do Tempo de Serviço (FGTS). De horas extras pagas no salário para banco de horas. De carteira assinada com garantias trabalhistas para contrato por demanda. Essas foram algumas das alterações da Consolidação das Leis do Trabalho (CLT) ao longo do tempo.*\n\n*São celebrados os 80 anos da CLT. A legislação foi criada pelo Decreto-Lei nº 5.452 de 1943 e sancionada pelo presidente Getúlio Vargas, durante o Estado Novo. A CLT unificou a legislação trabalhista existente no país até então.*\n\n*[...] Especialistas analisam a legislação trabalhista do país e ressaltam a deterioração de direitos com a Reforma Trabalhista de 2017, apontada como uma das mais drásticas da história.*\n\n*Na avaliação da socióloga Maria Aparecida Bridi, pesquisadora da Rede de Estudos e Monitoramento da Reforma Trabalhista (Remir), a modernização é “falsa”. “Retiraram-se direitos, fragilizaram-se direitos, buscou-se enfraquecer. A legislação trabalhista, a CLT, tem esse papel contra a exploração, colocando limites na exploração do trabalho. E houve uma fragilização dessa legislação. Você retoma uma situação de exploração sem limite, reduzindo conquistas que foram arduamente conquistadas pela classe trabalhadora ao longo de todo esse tempo”, avalia.*\n\n*No contexto das políticas de privatização e abertura de mercados, as alterações incluíram a demissão sem justa causa, eliminando mecanismos de inibição de demissão imotivada; uma legislação para favorecer cooperativas profissionais ou de prestação de serviços que permitiu trabalhadores desempenharem funções sem vínculo empregatício; introdução do banco de horas como alternativa ao pagamento de horas extras; e a remuneração com a participação nos lucros e resultados.*\n\n(AGÊNCIA BRASIL. CLT 80 anos: modernização como justificativa para redução de direitos. Disponível em: **https://agenciabrasil.ebc.com.br**)\n\n**2**\n\n{{img:1}}\n\n(Disponível em: **https://www.fundobrasil.org.br.** p. 32)\n\nA partir da análise das informações **1** e **2** sobre a reforma trabalhista:"
+   ]
+  ]
+ },
+ "P6589-Q009": {
+  "motivo": "hífen de quebra \"exces-são\" (alt. E) unido; demais conferem; traços removidos",
+  "alt_sub": {
+   "E": [
+    "(?s)exces-são(.*?)\\s*_{5,}\\s*$",
+    "excessão\\1"
+   ]
+  }
+ },
+ "P6589-Q014": {
+  "motivo": "conferido com o recorte: foto da vinca íntegra; hífens são reais (células-guarda, afirmou-se); traços removidos",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6597-Q022": {
+  "motivo": "hífen de quebra \"eri-çamento\" unido; \"homeostasia\" confere; traços removidos",
+  "statement_sub": [
+   [
+    "eri-çamento",
+    "eriçamento"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6602-Q008": {
+  "motivo": "texto-base (Jorge Amado, \"Atenção: ... 7 a 9\") incluído a partir da página; cabeçalho de página \"PUCCAMP-13-Língua Portuguesa\" removido; alternativas reescritas com hífens de quebra unidos (emaranhados, traços, subordinada, particularizando-o) e itálico/sublinhado/negrito do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 7 a 9, considere o trecho abaixo, de Jorge Amado.\n\n*Só Gabriela parecia não sentir a caminhada, seus pés como que deslizando pela picada muitas vezes aberta na hora a golpes de facão, na mata virgem. Como se não existissem as pedras, os tocos, os cipós emaranhados. A poeira dos caminhos da caatinga a cobrira tão por completo que era impossível distinguir seus traços. Nos cabelos já não penetrava o pedaço de pente, tanto pó se acumulara. Parecia uma demente perdida nos caminhos. Mas Clemente sabia como ela era deveras e o sabia em cada partícula de seu ser, na ponta dos dedos e na pele do peito. Quando os dois grupos se encontraram, no começo da viagem, a cor do rosto de Gabriela e de suas pernas era ainda visível e os cabelos rolavam sobre o cangote, espalhando perfume. Ainda agora, através da sujeira a envolvê-la, ele a enxergava como a vira no primeiro dia, encostada numa árvore, o corpo esguio, o rosto sorridente, mordendo uma goiaba.*\n\n(**Gabriela, cravo e canela**: crônica de uma cidade do interior. 2. ed. São Paulo: Companhia das Letras, 2012. p.76)\n\nO trecho justifica a seguinte assertiva:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Para produzir o efeito estilístico de intensa superação de dificuldades, a sequência *Como se não existissem as pedras, os tocos, os cipós emaranhados* é construída do menor para o maior obstáculo.",
+   "B": "A frase *A poeira dos caminhos da caatinga a cobrira tão por completo que era impossível distinguir seus traços* exemplifica emprego de forma verbal expressando ação que ocorreu antes de outra já passada, esta, porém, não indicada no mesmo período.",
+   "C": "Em *A poeira dos caminhos da caatinga a cobrira tão por completo que era impossível* <u>*distinguir seus traços*</u>, o segmento grifado constitui oração subordinada objetiva direta.",
+   "D": "Em *Mas Clemente sabia como ela era deveras* ***e*** *o sabia em cada partícula de seu ser, na ponta dos dedos e na pele do peito*, o conectivo destacado estabelece uma adição mantendo o tema, mas particularizando-o.",
+   "E": "Em *Mas Clemente sabia* <u>*como*</u> *ela era deveras e o sabia em cada partícula de seu ser, na ponta dos dedos e na pele do peito*, a palavra grifada estabelece relação de natureza comparativa entre termos."
+  }
+ },
+ "P6602-Q010": {
+  "motivo": "conferido com o recorte: hífens reais (recém-formados, lugar-comum) e de quebra (concorrentes) já corretos"
+ },
+ "P6602-Q049": {
+  "motivo": "figura do ovo íntegra (rótulos 1-8); hífen de quebra na URL da fonte (embrio-narios) unido; traços removidos",
+  "statement_sub": [
+   [
+    "anexos-embrio-narios-dos",
+    "anexos-embrionarios-dos"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6657-Q005": {
+  "motivo": "hífen de quebra \"transnacionalida-de\" (alt. C) unido; demais conferem",
+  "alt_sub": {
+   "C": [
+    "transnacionalida-de",
+    "transnacionalidade"
+   ]
+  }
+ },
+ "P6657-Q011": {
+  "motivo": "hífen de quebra \"problematica-mente\" unido; alternativas conferem",
+  "statement_sub": [
+   [
+    "problematica-mente",
+    "problematicamente"
+   ]
+  ]
+ },
+ "P6701-Q041": {
+  "motivo": "hífens de quebra unidos: aparentemente, dólar (citação), conversibilidade (alt. E); itálicos da citação reunidos",
+  "statement_sub": [
+   [
+    "apa-\\* \\*rentemente",
+    "aparentemente"
+   ],
+   [
+    "dó-\\* \\*lar",
+    "dólar"
+   ],
+   [
+    "economia\\* \\*dos",
+    "economia dos"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "conversibi-lidade",
+    "conversibilidade"
+   ]
+  }
+ },
+ "P6704-Q020": {
+  "motivo": "hífen de quebra \"supervisio-nadas\" (alt. B) unido; texto-base não está nesta página (fica em páginas anteriores), nada a incluir daqui",
+  "alt_sub": {
+   "B": [
+    "supervisio-nadas",
+    "supervisionadas"
+   ]
+  }
+ },
+ "P6597-Q011": {
+  "motivo": "tabela de enzimas confere com o recorte; tabela periódica (imagem 1) é cabeçalho da página, não da questão: removida; traços removidos",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n(?=As \\*enzimas)",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6597-Q027": {
+  "motivo": "tabela Grupo/Especialização/Principal excreta confere célula por célula"
+ },
+ "P6657-Q029": {
+  "motivo": "tabela Bolo/Ovos/Farinha/Açúcar confere célula por célula"
+ },
+ "P6698-Q026": {
+  "motivo": "tabela confere; alternativas (frações com fatoriais, ilegíveis) reescritas em KaTeX a partir do recorte",
+  "alternativas": {
+   "A": "\\(\\frac{2\\cdot 34!\\cdot 12!}{(15!\\cdot 5!)^2\\cdot 4!}\\)",
+   "B": "\\(\\frac{34!\\cdot 12!}{(15!\\cdot 5!)^2\\cdot 4!\\cdot 2!}\\)",
+   "C": "\\(\\frac{4\\cdot 34!\\cdot 12!}{4!\\cdot 2!}\\)",
+   "D": "\\(\\frac{2\\cdot 34!\\cdot 12!}{4!\\cdot 2!}\\)",
+   "E": "\\(\\frac{34!\\cdot 12!}{4!\\cdot 2!}\\)"
+  }
+ },
+ "P6704-Q023": {
+  "motivo": "enunciado e alternativas reescritos em KaTeX a partir do recorte (cabeçalho de página removido; alternativas A e C eram ilegíveis, B e D idênticas na extração)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(f(x) = -\\frac{3}{4}x^2 + 18x - 60\\) uma função quadrática e \\(\\log_n m\\) o logaritmo do valor máximo de \\(f(x)\\) na base igual ao valor de \\(x\\) para o qual \\(f(x)\\) é máximo. Adotando \\(\\log 2 = 0{,}30\\) e \\(\\log 3 = 0{,}48\\), o valor de \\(\\log_n m\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{9}{5}\\)",
+   "B": "\\(\\frac{16}{9}\\)",
+   "C": "\\(\\frac{5}{3}\\)",
+   "D": "\\(\\frac{14}{9}\\)",
+   "E": "\\(\\frac{4}{3}\\)"
+  }
+ },
+ "P6686-Q001": {
+  "motivo": "enunciado confere; alternativa D reescrita do recorte (OCR tinha juntado/embaralhado pedaços das alternativas A–D)",
+  "alternativas": {
+   "A": "à incorporação de termos estrangeiros que tenham um sentido original bastante específico.",
+   "B": "ao uso indevido de termos técnicos, sobretudo quando utilizados fora do contexto de origem.",
+   "C": "à utilização de palavras do nosso idioma para designar costumes já nomeados numa cultura estrangeira.",
+   "D": "ao exibicionismo dos letrados que preferem substituir termos simples por locuções mais elaboradas do Português.",
+   "E": "à importação de termos estrangeiros que pretendem referir o que já nasceu referido em nossa cultura."
+  }
+ },
+ "P6686-Q002": {
+  "motivo": "alternativas reescritas do recorte: trechos em itálico, ordinais (1º, 2º, 3º) e final de D e E (OCR trocou/omitiu palavras)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento do texto em"
+   ]
+  ],
+  "alternativas": {
+   "A": "*por vezes até mesmo indispensável* (1º parágrafo) = conquanto seja inadmissível",
+   "B": "*a ostentação provinciana de termos* (1º parágrafo) = o exibicionismo purista de vocábulos",
+   "C": "*para além da encenação “culta”* (1º parágrafo) = em consonância com o uso erudito",
+   "D": "*vira uma empinada ostentação* (2º parágrafo) = torna-se um afetado exibicionismo",
+   "E": "*como momento de sociabilidade* (3º parágrafo) = qual uma súbita associação"
+  }
+ },
+ "P6686-Q004": {
+  "motivo": "enunciado e alternativas reescritos do recorte (frase em itálico com trecho sublinhado; a E vinha com resto da questão 3)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Uma nova redação da frase *uma simples “pausa pro café” <u>vira uma</u> empinada ostentação* permanecerá coerente e correta caso se substitua o elemento sublinhado por"
+   ]
+  ],
+  "alternativas": {
+   "A": "culmina de uma",
+   "B": "redunda numa",
+   "C": "orienta-se com uma",
+   "D": "provém para uma",
+   "E": "resulta por uma"
+  }
+ },
+ "P6686-Q007": {
+  "motivo": "enunciado reescrito do recorte da página (recorte original cortava o fim da frase); termos em negrito-itálico",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "No último parágrafo, é adequado o emprego de ***bem*** e ***mal***, ***bom*** e ***mau,*** assim como ocorre nesta frase:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Não há mau que sempre dure nem bem que nunca se acabe.",
+   "B": "Contra o mal propósito de um homem mal não há homem que, sendo bom, o convença.",
+   "C": "Afetado pelo mal humor do amigo, salvou-o seu próprio bom humor.",
+   "D": "Bem-vindos sejam, apesar de nos considerarem portadores do mal.",
+   "E": "Houve por bom dispensar aqueles que lhe fizeram tanto mau."
+  }
+ },
+ "P6686-Q008": {
+  "motivo": "item continha a questão 8 misturada com o enunciado e as alternativas da questão 9; reescrito só com a questão 8 (as alternativas são os pares de construções verbais); conferido na página",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Constituem duas formas de voz passiva as seguintes construções verbais:"
+   ]
+  ],
+  "alternativas": {
+   "A": "está irremediavelmente perdida / entendemos como perdida",
+   "B": "há pinturas e entalhes / representam-se pinturas e entalhes",
+   "C": "foram sendo criadas / criaram-se",
+   "D": "os homens são inerentemente bons / consideram-se bons",
+   "E": "faz tanto sentido / sente-se"
+  }
+ },
+ "P6686-Q010": {
+  "motivo": "enunciado reescrito do recorte (OCR embaralhava as linhas do trecho de Machado de Assis); trecho em itálico",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "No início de um dos contos de Machado de Assis, o narrador assim se pronuncia diante de um interessado interlocutor:\n\n*Parece-lhe então que o que se deu comigo em 1860 pode entrar numa página de livro? [...] Pediu-me um documento humano, ei-lo aqui. Não me peça também o império do Grão-Mogol, nem a fotografia dos Macabeus; peça, porém, os meus sapatos de defunto e não os dou a ninguém mais.*\n\nManifesta-se nessa fala do narrador uma das características essenciais do escritor Machado de Assis, qual seja,"
+   ]
+  ],
+  "alternativas": {
+   "A": "o desapego das experiências cotidianas em favor da imaginação mais fantasiosa.",
+   "B": "o compromisso com a restauração de valores clássicos da nossa civilização.",
+   "C": "a tendência naturalista de desgarrar-se do âmbito pessoal em nome do coletivo.",
+   "D": "a transmissão de experiências reais e exemplares representa um legado valioso.",
+   "E": "o emprego da ironia dissolve a possibilidade da análise crítica de um fato vivido."
+  }
+ },
+ "P6686-Q012": {
+  "motivo": "enunciado reescrito da página (recorte cortado à direita; OCR embaralhava o trecho em itálico); títulos das obras em negrito",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*Os regionalistas nordestinos são bastante diversos uns dos outros, quanto ao estilo e em virtude da multiplicidade de experiências de cada um, desde o seco e lapidar Graciliano Ramos até o lírico Jorge Amado.*\n\nEsse trecho crítico refere dois romancistas representativos do “romance de 30”, cujas características mais pessoais, acima referidas, encontram-se, respectivamente, em"
+   ]
+  ],
+  "alternativas": {
+   "A": "**Memórias sentimentais de João Miramar** e **Angústia**.",
+   "B": "**São Bernardo** e **Gabriela, cravo e canela**.",
+   "C": "**Macunaíma** e **Menino de engenho**.",
+   "D": "**Triste fim de Policarpo Quaresma** e **Vidas secas**.",
+   "E": "**Sagarana** e **A hora da estrela.**"
+  }
+ },
+ "P6686-Q016": {
+  "motivo": "conferido com o recorte e a página: confere"
+ },
+ "P6686-Q017": {
+  "motivo": "alternativas B–E estavam coladas na A; as cinco lidas do recorte da página",
+  "alternativas": {
+   "A": "o atual surto da varíola dos macacos já está sob controle graças às intervenções na saúde pública criadas pela OMS.",
+   "B": "os trabalhadores da saúde pública estão aptos a identificar os sintomas da varíola dos macacos.",
+   "C": "estudos recentes já identificaram as formas mais comuns de transmissão da varíola dos macacos.",
+   "D": "é preciso providenciar avisos públicos sobre como evitar a contaminação pela varíola dos macacos.",
+   "E": "é importante conscientizar as pessoas mais vulneráveis à varíola dos macacos sobre essa doença."
+  }
+ },
+ "P6686-Q019": {
+  "motivo": "alternativas D e E estavam truncadas; todas relidas da página (hífens de quebra de linha juntados)",
+  "alternativas": {
+   "A": "a adoção da Doutrina da Segurança Nacional para subsidiar o enfrentamento aos opositores internos e uma grande flexibilização da economia, sem participação estatal, por meio do incentivo à instalação de multinacionais e Parques Industriais especializados em bens de produção.",
+   "B": "o uso de métodos baseados na chamada contra-insurgência para identificar e reprimir suspeitos de atividades de oposição ao regime e a criação de grandes empresas estatais, como a Vale do Rio Doce e a Companhia Siderúrgica Nacional, ainda atuantes.",
+   "C": "a difusão midiática de um forte discurso de propaganda ufanista e o emprego de uma reforma agrária que estatizou latifúndios improdutivos, concedidos a empresas estrangeiras.",
+   "D": "o emprego do chamado “terrorismo de Estado” que incluía a prática da tortura e o fenômeno do Milagre Brasileiro, um crescimento exponencial da economia que permitiu, ao final do regime, saldar a dívida externa contraída com o FMI.",
+   "E": "o uso de estratégias de controle e repressão violenta, por meio de organismos como o Sistema Nacional de Investigação e os Departamentos de Ordem Política e Social, e uma forte interferência do Estado nos setores estratégicos da economia."
+  }
+ },
+ "P6686-Q020": {
+  "motivo": "texto-base (itálico) reescrito da página com a chamada 'Atenção' (OCR tinha erros e cortes: 'japones—apsara'); alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 20 e 21, considere o texto abaixo.\n\n*No período de 1930 a 1945, a sociedade brasileira passou de uma economia agroexportadora para uma economia urbano-industrial, ao mesmo tempo em que se assiste à mudança de uma política de imigração e colonização com populações estrangeiras – europeias não-portuguesas e japonesas – para uma política de orientação das correntes migratórias internas. Essas migrações dirigem-se para as cidades do litoral, em todas as regiões, simultaneamente ao início de uma política de colonização de novas terras com populações nacionais. [...]*\n\n*Esta política de colonização, no quadro da estratégia da “Marcha para o Oeste”, configurou-se por uma orientação das correntes migratórias das populações de pobres rurais, potencialmente protagonistas de situações de tensão social, para dois alvos bem demarcados. O primeiro destino das correntes migratórias foi definido como sendo as cidades do Sudeste, onde se iniciava a industrialização brasileira; o segundo destino consistiu nas terras públicas do Oeste e da Amazônia, nas quais o Estado organizou programas de assentamento, sob a responsabilidade de órgãos oficiais e de empresas de colonização.*\n\n(Adaptado de: SANTOS, José Vicente Tavares dos. Efeitos sociais da modernização da agricultura. In: SZMRECSÁNYL, Tamás e SUZIGAN, Wilson (orgs). **História econômica do Brasil contemporâneo**. São Paulo: Hucitec, 1997)\n\nNo Brasil, o processo de substituição da mão de obra escrava pelo trabalho livre"
+   ]
+  ]
+ },
+ "P6686-Q029": {
+  "motivo": "índices das lentes (L₁, L₂) e P' lidos do recorte; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A figura mostra duas lentes esféricas, delgadas, convergentes e de distâncias focais iguais a 12 cm, cujos eixos principais são coincidentes, e um objeto luminoso P colocado sobre o eixo principal das lentes. Sabe-se que o objeto se encontra a 20 cm da lente L<sub>1</sub>, a qual está a 40 cm da lente L<sub>2</sub>.\n\n{{img:1}}\n\nA imagem do objeto P conjugada pela lente L<sub>1</sub> encontra-se entre as duas lentes e se comporta como objeto P' para a lente L<sub>2</sub>. Assim, a imagem de P' conjugada pela lente L<sub>2</sub> está localizada"
+   ]
+  ],
+  "alternativas": {
+   "A": "à esquerda do objeto P.",
+   "B": "na mesma posição em que se encontra o objeto P.",
+   "C": "entre o objeto P e a lente L<sub>1</sub>.",
+   "D": "entre as lentes L<sub>1</sub> e L<sub>2</sub>.",
+   "E": "à direita da lente L<sub>2</sub>."
+  }
+ },
+ "P6686-Q032": {
+  "motivo": "símbolos P_B e P_L com subscrito e travessões lidos do recorte; figura mantida; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A figura abaixo apresenta a projeção, ao longo dos anos, de parâmetros de um sistema de reflorestamento, desde o início de seu plantio. P<sub>B</sub> – produção primária bruta; P<sub>L</sub> – produção primária líquida; R – respiração; B – biomassa.\n\n{{img:1}}\n\nConsiderando o sequestro de carbono, a maior eficiência desse sistema ocorre"
+   ]
+  ]
+ },
+ "P6686-Q033": {
+  "motivo": "enunciado e alternativas relidos do recorte: faltavam 'I' na A, 'II/III' e 'é isotônica' lidos errado (1, éisotônica); figura e legenda mantidas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A figura abaixo apresenta o esquema de uma célula vegetal colocada em soluções com concentrações salinas distintas.\n\n{{img:1}}\n\n(Adaptado de: **https://depositphotos.com**)\n\nDe acordo com a figura, é correto concluir que, em relação ao meio celular, a solução"
+   ]
+  ],
+  "alternativas": {
+   "A": "I apresenta menor concentração de sais.",
+   "B": "II apresenta menor concentração de sais.",
+   "C": "III apresenta maior concentração de sais.",
+   "D": "I é hipertônica.",
+   "E": "III é isotônica."
+  }
+ },
+ "P6686-Q034": {
+  "motivo": "OCR leu 'ei do uso' em vez de 'lei do uso'; demais conferido com o recorte",
+  "statement_sub": [
+   [
+    "“ei do uso",
+    "“lei do uso"
+   ]
+  ]
+ },
+ "P6686-Q035": {
+  "motivo": "enunciado reescrito: texto-base (título em negrito, corpo em itálico, fonte) lido da página com a chamada 'Atenção'; pergunta e alternativas conferem com o recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 35 a 37, considere o texto abaixo.\n\n**Experimento reaviva parcialmente órgãos**\n\n*A equipe do neurocientista Nenad Sestan conseguiu reavivar parcialmente as células em diferentes órgãos de porcos, uma hora após o coração dos animais parar de bater. Para isso, um fluido rico em oxigênio, anticoagulantes e outros compostos foi bombeado de maneira compassada com o uso de um dispositivo de perfusão – semelhante aos equipamentos que desempenham a função de coração e pulmão em certas cirurgias. Após 6 horas, foram detectados sinais de atividade elétrica e contrações no coração e de atividades metabólicas em órgãos vitais. Os pesquisadores vislumbram algumas aplicações: prolongar a vida de órgãos para transplante e recuperar tecidos lesados no infarto ou no acidente vascular encefálico.*\n\n(Adaptado de: **Revista Pesquisa Fapesp**, setembro de 2022, p. 11 e Disponível em: **https://www.nature.com**. Adaptado)\n\nNeste experimento, um indício de atividade em células do fígado seria a"
+   ]
+  ]
+ },
+ "P6686-Q037": {
+  "motivo": "fórmulas, expoentes e o 'Dado' lidos do recorte (OCR tinha 10^28 na E; correto 10^26; 'Dado' estava colado nas alternativas A e B)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A 37° C, a solubilidade do O<sub>2</sub> em água é 7 mg . L<sup>−1</sup>. Nessa temperatura, a quantidade máxima de moléculas de oxigênio que pode existir em 1,0 L de solução saturada desse gás, nessa temperatura, é, aproximadamente,"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,3 × 10<sup>20</sup>",
+   "B": "1,8 × 10<sup>23</sup>",
+   "C": "6,2 × 10<sup>20</sup>",
+   "D": "1,3 × 10<sup>24</sup>",
+   "E": "1,8 × 10<sup>26</sup>"
+  },
+  "apos_alternativas": "Dado:\nConstante de Avogadro = 6,0 × 10<sup>23</sup> mol<sup>−1</sup>"
+ },
+ "P6686-Q040": {
+  "motivo": "equações e ΔH lidos do recorte; a imagem 1 era só o quadro 'Dados: massas molares' (agora em apos_alternativas, como no recorte, ao lado das alternativas) e foi removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A substituição dos combustíveis tradicionais por hidrogênio tem ganhos energéticos e ambientais.\n\n**Dados:**  \nReações de combustão  \nGás natural (metano): CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O; ΔH°<sub>c</sub> = −802 kJ/mol de CH<sub>4</sub>  \nHidrogênio: 2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O; H°<sub>c</sub> = −286 kJ/mol de H<sub>2</sub>\n\nComparando-se a reação de combustão desse combustível com a do gás natural, conclui-se que, para cada 1,0 g de combustível consumido, em termos energéticos, a combustão do hidrogênio gera cerca de"
+   ]
+  ],
+  "apos_alternativas": "**Dados:**\nMassas molares (g/mol)\nH = 1,0\nC = 12,0\nO = 16,0"
+ },
+ "P6695-Q001": {
+  "motivo": "conferido com o recorte: confere (texto-base não aparece no recorte)"
+ },
+ "P6695-Q002": {
+  "motivo": "alternativa A: OCR omitiu o 'o' inicial ('o livre-arbítrio justificaria'); demais conferem",
+  "alternativas": {
+   "A": "o livre-arbítrio justificaria, para os dualistas, a existência do mal entre os homens."
+  }
+ },
+ "P6695-Q003": {
+  "motivo": "conferido com o recorte: confere"
+ },
+ "P6695-Q004": {
+  "motivo": "trechos em itálico e ordinais (2º, 3º, 4º, 5º) lidos do recorte",
+  "alternativas": {
+   "A": "*têm de praticar uma ginástica intelectual* (2º parágrafo) = precisam de uma grande elasticidade mental",
+   "B": "*dotar os humanos de livre-arbítrio* (2º parágrafo) = imputar aos homens a culpa da má escolha",
+   "C": "*Se Deus escolhesse de antemão* (3º parágrafo) = pudesse Deus deixar de prever",
+   "D": "*um poder maligno independente à solta no mundo* (4º parágrafo) = um mal disseminado sem método mundano",
+   "E": "*de acordo com essa visão* (5º parágrafo) = não obstante tal perspectiva"
+  }
+ },
+ "P6695-Q005": {
+  "motivo": "OCR leu 'monoteiistas' e 'monoteista'; enunciado e alternativas reescritos do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "As normas de concordância verbal estão plenamente observadas na frase:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Não se devem considerar que as religiões dualistas encerrem verdades absolutas.",
+   "B": "Cabem aos monoteístas adotar a tese do livre-arbítrio para justificar a existência do mal.",
+   "C": "Não se atribuam aos responsáveis por maus atos a justificativa do livre-arbítrio.",
+   "D": "Muitas opções haveriam se a cada encruzilhada dispuséssemos do livre-arbítrio.",
+   "E": "Opõe-se às nítidas divisões dualistas entre o bem e o mal a complexa síntese monoteísta."
+  }
+ },
+ "P6695-Q006": {
+  "motivo": "'Aforma' separado; trechos em itálico lidos do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A forma verbal ativa está transposta para a forma verbal correspondente na voz passiva em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "*reconhecem a existência de dois poderes opostos* = são reconhecidas",
+   "B": "*têm de praticar uma ginástica intelectual* = teriam praticado",
+   "C": "*a maneira que Deus encontrou* = foi encontrada",
+   "D": "*muitos escolhem o mal* = são escolhidos",
+   "E": "*O poder maligno faz coisas ruins* = tem sido feito"
+  }
+ },
+ "P6695-Q007": {
+  "motivo": "elementos sublinhados lidos do recorte",
+  "alternativas": {
+   "A": "Há religiões dualistas <u>aonde</u> se separam inteiramente as fontes do bem e do mal.",
+   "B": "A existência do mal é um fato <u>acerca do qual</u> muito se especula sem nada se concluir.",
+   "C": "O livre-arbítrio é uma prática <u>à que</u> muitos se valem para se inocentar diante dos homens.",
+   "D": "A distinção entre matéria e espírito é uma exigência <u>em cuja</u> muitas crenças se apoiam.",
+   "E": "Não há por que professar uma crença religiosa <u>que seu</u> caminho não nos leve longe."
+  }
+ },
+ "P6695-Q008": {
+  "motivo": "frase do enunciado em itálico; alternativas relidas do recorte (OCR: 'monoteiistas', 'monoteistas')",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*O que é inegável é que os monoteístas têm dificuldade de lidar com o problema do mal.*\n\nApresenta-se uma nova redação do período acima, clara, correta e coerente com seu sentido, em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "A dificuldade mesma de que os monoteístas tem de lidar com o problema do mal é que é inegável.",
+   "B": "Sendo tão inegável essa dificuldade, de lidar com o problema do mal, os monoteístas lidam mal com ela.",
+   "C": "O mal é por certo um problema com cujo os monoteístas tem dificuldade ao lidarem com o mesmo.",
+   "D": "É inegável, realmente, a dificuldade dos monoteístas ao lidarem com o problema do mal.",
+   "E": "Os monoteístas, tendo de lidar com o problema do mal, encontram-lhe uma inegável dificuldade."
+  }
+ },
+ "P6695-Q009": {
+  "motivo": "OCR omitiu 'XIX' e quebrou o enunciado; reescrito do recorte; alternativas relidas (E: aspas indevidas do OCR removidas)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Nos primeiros três séculos de nossa história, as letras e as artes sofrem influxo direto da colonização portuguesa e das culturas europeias. No século XIX, a partir da Independência, a literatura no Brasil"
+   ]
+  ],
+  "alternativas": {
+   "A": "emancipou-se de vez, rompendo os fortes laços das influências exteriores.",
+   "B": "propagou-se por meio das revoluções indianistas e republicanas.",
+   "C": "passou a adquirir paulatinamente características locais próprias.",
+   "D": "tornou-se estritamente regionalista, por influência do Naturalismo.",
+   "E": "adotou modelos internacionais de vanguarda e de experimentalismo estético."
+  }
+ },
+ "P6695-Q010": {
+  "motivo": "alternativas D e E estavam embaralhadas pelo OCR; reescritas do recorte, com títulos em negrito",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Sucedendo ao ficcionista José de Alencar, o prosador Machado de Assis"
+   ]
+  ],
+  "alternativas": {
+   "A": "aprimorou o teor romântico e poético já bastante acentuados do autor de **Iracema**.",
+   "B": "fez prevalecer a análise realista e o humor irônico na interpretação dos tipos sociais.",
+   "C": "atualizou o tom nostálgico e a mitologia indianista já atuantes em **O guarani**.",
+   "D": "evitou a representação do espaço urbano, substituindo-o pelo regionalismo rústico.",
+   "E": "impôs o peso de um naturalismo brutal sobre as sutilezas psicológicas de seu mestre."
+  }
+ },
+ "P6695-Q011": {
+  "motivo": "trecho do romance (itálico) estava embaralhado e o recorte o corta à direita; reescrito da página; título em negrito",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*À noite, fecho as portas, sento-me à mesa da sala de jantar, a munheca emperrada, o pensamento vadio longe do artigo que me pediram para o jornal. [...] E, inteiramente vazio, fico tempo sem fim ocupado em riscar as palavras e os desenhos. Engrosso as linhas, suprimo as curvas, até que deixo no papel alguns borrões compridos, umas tarjas.*\n\nNo excerto acima, que participa da abertura do romance **Angústia**, de Graciliano Ramos, nota-se que"
+   ]
+  ]
+ },
+ "P6695-Q012": {
+  "motivo": "OCR omitiu 'II' em 'II Guerra'; verso em itálico",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Ao tempo da II Guerra, Carlos Drummond de Andrade escreveu o poema “Carta a Stalingrado”, no qual desponta este verso:\n\n*“A poesia fugiu dos livros, agora está nos jornais.”*\n\nNo contexto referido, este verso deve ser entendido como"
+   ]
+  ]
+ },
+ "P6695-Q013": {
+  "motivo": "removido 'JANAINA' (lixo do OCR); chamada 'Atenção' lida da página; trecho a traduzir em itálico; alternativas em inglês relidas (OCR colava 'Ifthere')",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder à questão de número 13, considere o texto “A batalha entre o bem e o mal”.\n\nA melhor tradução em inglês para *Se não houvesse mal, os humanos não poderiam escolher entre o bem e o mal* é"
+   ]
+  ],
+  "alternativas": {
+   "A": "If there were no evil, humans would not be able to choose between good and evil.",
+   "B": "If there was no bad, humans could not chose among good and bad.",
+   "C": "If was no evil, the humans could not choose between good and evil.",
+   "D": "If had no bad, the humans would not chose between good and bad.",
+   "E": "If there had not been evil, humans would not have chosen between good and evil."
+  }
+ },
+ "P6695-Q015": {
+  "motivo": "conferido com o recorte: confere ('afalta' da D corrigido para 'a falta')",
+  "alternativas": {
+   "D": "a falta de segurança é responsável por grande parte dos erros médicos."
+  }
+ },
+ "P6695-Q016": {
+  "motivo": "conferido com o recorte: alternativas C e D estavam cortadas no OCR; reescritas",
+  "alternativas": {
+   "C": "o hospital identificou o problema decorrente do transplante e imediatamente tomou as medidas cabíveis.",
+   "D": "os novos órgãos foram obtidos com presteza e permitiram salvar a vida de Jesica."
+  }
+ },
+ "P6695-Q017": {
+  "motivo": "texto-base reescrito a partir da página (OCR embaralhado); imagem 1 era só 'June 20, 2023 / By Paige Warren', virou texto",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Atenção: Para responder à questão de número 17, considere o texto a seguir.\n\n**An Affordable Housing Innovation That Begins in a Garage**  \nJune 20, 2023  \nBy Paige Warren\n\n**A Conversation with Rebecca Möller**\n\n*Rebecca Möller is CEO and Founder of SYMBiHOM, a builder of prefabricated modular and kit conversion accessory dwelling units.*\n\n***Paige Warren:*** *Rebecca, after reading about your solution in the Business Insider, I was intrigued. You are innovating in affordable housing in California where creative solutions to the crisis of housing undersupply and affordability are desperately needed. You have developed a YIMBY (“yes in my back yard”) solution that’s even closer than in the back yard. It’s under the same roof. Please tell our readers about what you are doing at SYMBiHOM.*\n\n***Rebecca Möller:*** *In California, our working class simply cannot afford to live near their place of employment. Studies show that we have a shortage of 3.5 million in California. One in three renters in California spends over 50% of their income on rent.*\n\n*We’re not going to solve our way out of the problem with new construction; we can’t meet the demand, it’s too slow, and it’s too expensive! The math just doesn’t work.*\n\n*I made it my mission to create a scalable platform for affordable housing in existing communities and within existing building footprints. SYMBiHOM converts often under-utilized existing space in any of the 1.2 million garages located in the San Francisco Bay Area into upscale living units. We are offering a solution that can help meet the need for new affordable housing at scale while providing homeowners with an additional source of income.*\n\n*In summary, the factory build allows for a much more predictable build timeframe. Master permitting allows for certainty of approval across jurisdiction and as well as a much quicker install. Once we laser capture the site, analyze the existing structure, and create drawings for issuance to a city’s building department for permitting, I can deliver an order from the point of contract and escrow in about 8 weeks. We install with a certified, commercially trained workforce.*\n\n(Adapted from: **https://www.sir.advancedleadership.harvard.edu**)\n\nO texto informa que"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "metade da classe trabalhadora na Califórnia gasta mais de 50% de seu salário em aluguel.",
+   "B": "a demanda por moradia acessível na Califórnia motivou Möller a criar um projeto para transformar as garagens na cidade de São Francisco em moradias para a classe trabalhadora.",
+   "C": "o projeto de Möller prevê módulos pré-fabricados e equipados para serem instalados em garagens ociosas.",
+   "D": "as novas unidades de moradia projetadas por Möller também podem ser instaladas em espaços abertos.",
+   "E": "o objetivo principal do projeto de Möller é proporcionar uma renda extra aos proprietários de imóveis que tenham uma garagem ociosa por meio do aluguel desse espaço reformado."
+  }
+ },
+ "P6695-Q018": {
+  "motivo": "conferido com o recorte; removido o cabeçalho de seção 'História — Geografia', que não faz parte da questão",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A Região Sudeste do Brasil, segunda menor em extensão geográfica, mas responsável por 55,2% do PIB, teve o início da sua predominância econômica no país a partir da segunda metade do século XIX. Os primórdios desse desenvolvimento estão relacionados"
+   ]
+  ]
+ },
+ "P6695-Q019": {
+  "motivo": "enunciado e alternativas reescritos a partir do recorte (OCR embaralhado)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "No ano de 476 da Era Cristã, o imperador romano Rômulo Augusto foi deposto por Odoacro, chefe militar dos hérulos, povo germânico, antigo aliado de Roma. Esse evento teve o seguinte significado para a Europa Ocidental:"
+   ]
+  ],
+  "alternativas": {
+   "A": "A estruturação do sistema feudal europeu, que persistiu em todo o continente até o século XIX.",
+   "B": "A derrocada do Império Romano Ocidental, fato que a historiografia tradicional estabeleceu como o marco do fim da Idade Antiga e início da Idade Média.",
+   "C": "A formação do Império Franco (Carolíngio) por Carlos Magno, antigo governante romano, que se tornou a partir do episódio mencionado o Imperador do Ocidente.",
+   "D": "A centralização do poder político a cargo do imperador (Basileu) do Império Bizantino, que, na época do governo de Justiniano (século VII), reconquistou todas as áreas do antigo Império Ocidental.",
+   "E": "O enfraquecimento do poder da Igreja Católica, que passou a ter a sua autoridade contestada pelos povos invasores da Europa Ocidental – francos, normandos, anglo-saxões –, responsáveis pelo renascimento do paganismo religioso no continente."
+  }
+ },
+ "P6695-Q021": {
+  "motivo": "enunciado: trecho inicial em itálico e quebra de linha indevida corrigidos; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*Exposto pela primeira vez numa reunião ministerial realizada em 1956, o Plano de Metas, de Juscelino Kubitschek, foi o primeiro e o mais ambicioso programa de modernização já apresentado ao país.*\n\n(Adaptado de: SCHWARCZ, Lilia M. e STARLING, Heloisa M. **Brasil: uma biografia.** 2.ed. São Paulo: Companhia das Letras, 2018)\n\nEm termos de impactos sociais e territoriais, o Plano de Metas representou, para o Brasil,"
+   ]
+  ]
+ },
+ "P6695-Q022": {
+  "motivo": "conferido com o recorte; 'core' em itálico na alternativa A",
+  "alternativas": {
+   "A": "Na área *core*, as altitudes variam entre 300 a 1700 m, com drenagens perenes para os cursos d'água principais e secundários; extensos setores de climas subquentes e úmidos, com período de três a cinco meses secos."
+  }
+ },
+ "P6695-Q023": {
+  "motivo": "enunciado em itálico e hífens de quebra de linha removidos (modelo; ausência de)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*Esse grupo de países tem se destacado pelo rápido crescimento industrial desde a década de 1990, quando adotaram um modelo de industrialização voltado para as exportações, o que atraiu elevados investimentos de empresas multinacionais, sobretudo japonesas e estadunidenses. Essas grandes empresas beneficiaram-se dos baixos salários e da fragilidade ou da ausência de leis trabalhistas.*\n\n(Ser **protagonista:** geografia, 3 ano: ensino médio; organizadora Edições SM, 2016, p. 164)\n\nO texto faz referência ao grupo de países"
+   ]
+  ]
+ },
+ "P6695-Q030": {
+  "motivo": "conferido com o recorte: confere"
+ },
+ "P6695-Q031": {
+  "motivo": "alternativas reescritas (OCR sem vírgulas/espaços); enunciado e figura conferem",
+  "alternativas": {
+   "A": "4,5 m e 9,0 m, apenas.",
+   "B": "4,5 m e 7,5 m, apenas.",
+   "C": "3,0 m e 9,0 m, apenas.",
+   "D": "3,0 m, 6,0 m e 9,0 m, apenas.",
+   "E": "3,0 m, 4,5 m, 6,0 m, 7,5 m e 9,0 m."
+  }
+ },
+ "P6695-Q036": {
+  "motivo": "'E amplamente' corrigido para 'É amplamente'; alternativa D com ponto final conferido (sem ponto no recorte)",
+  "statement_sub": [
+   [
+    "E amplamente utilizado",
+    "É amplamente utilizado"
+   ]
+  ]
+ },
+ "P6695-Q037": {
+  "motivo": "alternativas com potências e bloco 'Dados' reescritos a partir do recorte",
+  "alternativas": {
+   "A": "\\(1{,}2 \\times 10^{24}\\)",
+   "B": "\\(3{,}2 \\times 10^{26}\\)",
+   "C": "\\(1{,}2 \\times 10^{25}\\)",
+   "D": "\\(3{,}8 \\times 10^{25}\\)",
+   "E": "\\(3{,}8 \\times 10^{24}\\)"
+  },
+  "apos_alternativas": "**Dados:**\n\nMassas molares (g.mol\\(^{-1}\\)):\n\nH = 1,0\n\nO = 16,0\n\nConstante de Avogadro = \\(6{,}0 \\times 10^{23}\\) mol\\(^{-1}\\)"
+ },
+ "P6695-Q039": {
+  "motivo": "texto-base reescrito a partir da página 13 (OCR embaralhado); alternativas C, D, E reescritas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Atenção: Para responder às questões de números 39 e 40, considere o texto a seguir.\n\n*Anomalias genéticas frequentemente causam problemas graves de saúde. Podemos citar, por exemplo, a Doença de Tay-Sachs. A descoberta dessa anormalidade deve-se a dois médicos, Warren Tay e Bernard Sachs, que estudaram, em anos diferentes, alguns sintomas da doença que hoje leva os seus nomes.*\n\n*Esse distúrbio incurável é uma* ***herança autossômica recessiva*** *que leva a uma deficiência na enzima conhecida por hexosaminidase A. A doença progride até que o portador se torne completamente cego, com atraso mental e completamente paralisado, passando a viver em estado vegetativo. É comum que o* ***óbito*** *aconteça até os quatro anos de idade, geralmente associado a um caso de broncopneumonia.*\n\n(Disponível em: **https://encurtador.com.br**)\n\nCom base nos estudos fundamentais da genética e em relação à doença de Tay-Sachs, um casal fenotipicamente normal para o caráter em questão, sendo"
+   ]
+  ],
+  "alternativas": {
+   "C": "ambos heterozigotos, não tem chance de gerar um descendente do sexo masculino portador da doença, já que não se trata de uma herança ligada ao sexo.",
+   "D": "ambos homozigotos, tem 75% de chance de gerar uma filha portadora da doença.",
+   "E": "ambos homozigotos, tem 50% de chance de gerar uma filha descendente portadora da anomalia, pois se trata de um caso de codominância."
+  }
+ },
+ "P6695-Q040": {
+  "motivo": "fragmentos das alternativas da Q39 removidos do enunciado; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A anomalia genética conhecida como “a doença de Tay-Sachs” caracteriza-se por uma deficiência na enzima hexosaminidase A, cuja ausência faz com que o gangliosídeo GM2 (componente da membrana do neurônio) não seja degradado, ficando, assim, acumulado no tecido nervoso. A consequência desse acúmulo é uma degeneração contínua desse tecido.\n\nAs organelas citoplasmáticas relacionadas diretamente ao processo que caracteriza essa doença são:"
+   ]
+  ]
+ },
+ "P6701-Q016": {
+  "motivo": "(cid:16) na página é travessão curto '–' entre 'benefit' e 'the more committed'; demais alternativas conferem com o recorte",
+  "statement_sub": [
+   [
+    "\\(cid:16\\)",
+    "–"
+   ]
+  ]
+ },
+ "P6701-Q019": {
+  "motivo": "(cid:16) na página é travessão curto '–' entre 'organ system' e 'and yet'; alternativas conferem",
+  "statement_sub": [
+   [
+    "\\(cid:16\\)",
+    "–"
+   ]
+  ]
+ },
+ "P6701-Q020": {
+  "motivo": "alternativa B: os travessões curtos '–' em 'o sono – ou a falta de – pode' ; demais conferem",
+  "alternativas": {
+   "B": "o estudo revelou o impacto que o sono – ou a falta de – pode ter sobre a saúde."
+  }
+ },
+ "P6701-Q023": {
+  "motivo": "segmento \\(\\overline{PQ}\\) no enunciado; alternativas lidas do recorte; figura conferida",
+  "statement_sub": [
+   [
+    "\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)PQ",
+    "\\(\\overline{PQ}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{-1 + 2\\sqrt{3}}{2}\\)",
+   "B": "\\(\\dfrac{1 + 2\\sqrt{3}}{2}\\)",
+   "C": "\\(1 + \\sqrt{3}\\)",
+   "D": "\\(\\dfrac{3 + 2\\sqrt{3}}{2}\\)",
+   "E": "\\(2 + \\sqrt{3}\\)"
+  }
+ },
+ "P6701-Q024": {
+  "motivo": "conferido com o recorte: confere (itens com travessão como marcador)"
+ },
+ "P6701-Q026": {
+  "motivo": "matrizes M e P e alternativas (inclusive C com P transposta) lidas do recorte",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Uma empresa de transportes urbanos possui duas rotas de metrô (rota Azul e rota Verde), que passam por três estações (Central-C, Norte-N e Sul-S). Em um dia útil, o número de passageiros que embarcam nessas estações para usar uma dessas rotas é dado pela matriz \\(M = \\begin{bmatrix} 8000 & 5000 & 7000 \\\\ 6000 & 9000 & 4000 \\end{bmatrix}\\) em que a primeira linha corresponde à rota Azul (C, N, S) e a segunda linha corresponde à rota Verde (C, N, S).\n\nO preço médio da passagem em cada estação é dado pelo vetor coluna \\(P = \\begin{bmatrix} 5 \\\\ 4 \\\\ 6 \\end{bmatrix}\\), com valores em reais. Sabendo-se que o preço médio mais caro de passagem é o da estação S e o mais barato é o da estação N, a operação matricial que fornece a receita, em milhares de reais, das duas rotas é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{1000} \\cdot M \\cdot P\\)",
+   "B": "\\(\\dfrac{1}{1000} \\cdot P \\cdot M\\)",
+   "C": "\\(\\dfrac{1}{1000} \\cdot M \\cdot P^{t}\\)",
+   "D": "\\(M \\cdot P\\)",
+   "E": "\\(M^{-1} \\cdot P\\)"
+  }
+ },
+ "P6701-Q028": {
+  "motivo": "segmento \\(\\overline{BC}\\) no enunciado; alternativas (imagens 2 a 6) transcritas em KaTeX; figura (imagem 1) mantida",
+  "statement_sub": [
+   [
+    "\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)\\(cid:3364\\)BC",
+    "\\(\\overline{BC}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{25 + 32\\cos^{2}40^\\circ - 40\\sqrt{2}\\cdot\\cos 40^\\circ\\cdot\\operatorname{sen}85^\\circ}}{\\cos 40^\\circ}\\)",
+   "B": "\\(\\dfrac{\\sqrt{25 + 32\\cos^{2}40^\\circ - 40\\sqrt{2}\\cdot\\operatorname{sen}40^\\circ\\cdot\\cos 85^\\circ}}{\\operatorname{sen}40^\\circ}\\)",
+   "C": "\\(\\dfrac{\\sqrt{25 + 32\\operatorname{sen}^{2}40^\\circ - 40\\sqrt{2}\\cdot\\operatorname{sen}40^\\circ\\cdot\\cos 85^\\circ}}{\\operatorname{sen}40^\\circ}\\)",
+   "D": "\\(\\dfrac{\\sqrt{25 + 32\\cos^{2}40^\\circ - 40\\sqrt{2}\\cdot\\cos 40^\\circ\\cdot\\cos 85^\\circ}}{\\cos 40^\\circ}\\)",
+   "E": "\\(\\dfrac{\\sqrt{25 + 32\\cos^{2}40^\\circ - 40\\sqrt{2}\\cdot\\operatorname{sen}40^\\circ\\cdot\\cos 85^\\circ}}{\\cos 40^\\circ}\\)"
+  }
+ },
+ "P6701-Q030": {
+  "motivo": "a fonte da foto estava colada na alternativa E; movida para depois das alternativas",
+  "alternativas": {
+   "E": "−30 J."
+  },
+  "apos_alternativas": "(Disponível em: **https://es-academic.com**)"
+ },
+ "P6701-Q040": {
+  "motivo": "travessões curtos '–' nas alternativas (no texto estavam como hífen); imagem e enunciado conferem",
+  "alternativas": {
+   "A": "Cordilheira – Grande massa de relevo saliente, produzida por orogenismo.",
+   "B": "Inselbergs – Afloramento residual de antigas superfícies erodidas.",
+   "C": "Cuesta – Cume com declives assimétricos gerados por erosão diferenciada.",
+   "D": "Domo – Elevação circular do relevo produzida por deformações tectônicas.",
+   "E": "Chapada – Planalto sedimentar típico talhado em rochas pré-cambrianas."
+  }
+ },
+ "P6701-Q043": {
+  "motivo": "texto em itálico, hífen de quebra de linha removido, cabeçalho de seção 'Filosofia' removido; travessões nas alternativas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*No mito, thaumázein é o “maravilhoso”; o efeito de assombro que ele provoca é o sinal da presença nele do sobrenatural. Para os milésios, a estranheza de um fenômeno, em vez de impor o sentimento do divino, propõe-no ao espírito em forma de problema. O insólito não fascina mais, ele mobiliza a inteligência. De silenciosa veneração, a admiração faz-se questionamento. Interrogação.*\n\n(Adaptado de: VERNANT, J. P. **Mito e pensamento entre os gregos: estudos de psicologia e história**. Trad. Haiganuch Sarian. Rio de Janeiro: Paz e Terra, 1990, p. 481)\n\nConstitui uma característica que marca a passagem do pensamento mítico ao filosófico:"
+   ]
+  ],
+  "alternativas": {
+   "A": "Transição – o assombro é ressignificado: de reverência no mito a questionamento na filosofia.",
+   "B": "Ruptura – a filosofia rompe com o mito e adota apenas a lógica.",
+   "C": "Continuidade – mito e filosofia mantêm os mesmos princípios de verdade.",
+   "D": "Afastamento – o assombro filosófico torna-se medo diante da irracionalidade.",
+   "E": "Visão divina – ambos veem o mundo regido por deuses, e o assombro é reverência."
+  }
+ },
+ "P6704-Q022": {
+  "motivo": "enunciado completo e alternativas A–E lidos do recorte (OCR não achou alternativas). ATENÇÃO: a imagem 1 já traz, no rodapé, a frase final do enunciado e a alternativa A (recorte largo): conferir/aparar a imagem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A figura representa uma pista plana de corrida com largada em H e chegada em J. Da largada até a chegada, existem dois caminhos possíveis da pista, sendo que um deles está indicado por uma sequência de setas simples e o outro por uma sequência de setas duplas. Na figura, PADRINHO, PALEST e PUC são polígonos regulares de 8, 6 e 3 lados, respectivamente. Sabe-se que o lado do triângulo PUC mede 2 km e que C é ponto médio de \\(\\overline{PT}\\).\n\n{{img:1}}\n\nSe os dois caminhos de H até J têm o mesmo comprimento, a medida de \\(\\overline{JL}\\), em km, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(2 - \\sqrt{5 - 2\\sqrt{2}}\\)"
+   ],
+   [
+    "B",
+    "\\(1 - \\sqrt{3 - 2\\sqrt{2}}\\)"
+   ],
+   [
+    "C",
+    "\\(2 - \\sqrt{3 - \\sqrt{2}}\\)"
+   ],
+   [
+    "D",
+    "\\(2 - \\sqrt{4 - 2\\sqrt{2}}\\)"
+   ],
+   [
+    "E",
+    "\\(4 - \\sqrt{10 - 2\\sqrt{2}}\\)"
+   ]
+  ]
+ },
+ "P6686-Q022": {
+  "motivo": "enunciado reescrito na ordem certa a partir do recorte (OCR embaralhado); imagem 1 era só fragmento de letras ('a', 's'), removida",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considere fatos ocorridos em agosto de 2022.\n\nI. *O Paquistão está experimentando um sério problema ambiental há muito tempo. Os satélites detectaram aproximadamente 86.600 quilômetros quadrados de áreas inundadas cumulativas no Paquistão, cerca de 10% da área total do país. Dois terços das áreas inundadas são terras agrícolas. As Nações Unidas estimam que trinta e três milhões de pessoas estão potencialmente expostas a essas inundações.*\n\n(Disponível em: **https://g1.globo.com**. Adaptado)\n\nII. *As inundações e deslizamentos de terra causados pelas chuvas na Índia já deixaram pelo menos 50 mortos nos últimos três dias, segundo informações divulgadas ontem por autoridades locais.*\n\n(Disponível em: **https://www.uol.com.br**. Adaptado)\n\nOs fatos divulgados estão relacionados"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6686-Q026": {
+  "motivo": "enunciado reescrito na ordem certa com a fórmula M = log A − log A₀ em KaTeX (OCR embaralhado); imagem 1 era só fragmento de letras, removida",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Atenção: Para responder às questões de números 26 e 27, considere o texto abaixo.\n\n**Terremoto de magnitude 7,6 atinge o México**\n\n*Um terremoto de magnitude 7,6 na escala Richter atingiu a costa oeste do México nesta segunda-feira (19/set/2022), danificou prédios e causou cortes de energia. Na Cidade do México, que fica a aproximadamente 440 km do epicentro do terremoto desta segunda, testemunhas disseram que sentiram os prédios tremerem. A prefeita Claudia Sheinbaum disse que não houve relatos imediatos de danos na capital após os tremores.*\n\n(Disponível em: **https://g1.globo.com**)\n\nA escala Richter (M), desenvolvida por Charles Richter em 1935, é uma escala logarítmica que mede a magnitude (em graus) de um terremoto. A magnitude depende da amplitude das ondas produzidas pela liberação de energia de um terremoto e é dada por:\n\n\\(M = \\log A - \\log A_0\\),\n\nem que M: magnitude, A: amplitude máxima, \\(A_0\\): amplitude de referência. Se compararmos um terremoto de magnitude de 7,6 graus com um de 8,6 graus, na escala Richter, podemos corretamente afirmar que as amplitudes das ondas do terremoto de 8,6 graus são"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6695-Q025": {
+  "motivo": "removido 'JJMAIA NAUM' do enunciado; alternativas A–E (frações) lidas do recorte; imagens 1 e 2 eram as frações. OBS: o enunciado fala em 'dessa estante' (figura da estante está em outra questão/página, não neste recorte) | texto-base e figura da estante (24 e 25) repetidos aqui",
+  "statement_sub": [
+   [
+    "^JJMAIA NAUM\\n\\n",
+    ""
+   ],
+   [
+    "Um estoquista preencheu",
+    "<u>Atenção:</u> Para responder às questões de números 24 e 25, considere o texto a seguir.\n\n*A figura mostra, em vista lateral, uma estante de 11 prateleiras, cada uma com capacidade de armazenamento de três caixas cúbicas idênticas, uma por compartimento. Os números marcados nos três compartimentos de cada prateleira indicam o tempo, em segundos, gasto por um estoquista para colocar ou retirar cada caixa no respectivo compartimento. Os 33 compartimentos estão divididos em quatro regiões, tendo em vista critérios ergonômicos. Considere que tal estante esteja inicialmente vazia e que, quando preenchida, qualquer compartimento possa ficar vazio ou ocupado com uma caixa.*\n\n{{imgx:1}}\n\nUm estoquista preencheu"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{1}{32!}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{6}{32!}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{1}{26!}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{1}{4960}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{3}{2480}\\)"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6695_Q024_fig.png"
+  ]
+ },
+ "P6704-Q025": {
+  "motivo": "alternativas A–E (frações, imagens 1 a 4 e E vazia) lidas do recorte e escritas em KaTeX",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{24}{31}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{4}{5}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{24}{29}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{6}{7}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{8}{9}\\)"
+   ]
+  ]
+ },
+ "P6704-Q028": {
+  "motivo": "alternativas lidas do recorte (A π/3, B 2π/5, C 5π/12, D 4π/9, E π/2); imagens 2 e 3 (B, C) removidas; figura (imagem 1) mantida",
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{\\pi}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{2\\pi}{5}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{5\\pi}{12}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{4\\pi}{9}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{\\pi}{2}\\)"
+   ]
+  ]
+ },
+ "P6657-Q025": {
+  "motivo": "recorte: símbolo desenhado é o ℓ (ele minúsculo cursivo) de Cℓ; fórmulas CaCℓ2, NaNO2, NaCℓ, KCℓO3, KCℓ; enunciado e gráfico (img1) conferem",
+  "alternativas_lista": [
+   [
+    "A",
+    "CaCℓ<sub>2</sub> e NaNO<sub>2</sub>"
+   ],
+   [
+    "B",
+    "NaNO<sub>2</sub> e NaCℓ"
+   ],
+   [
+    "C",
+    "NaCℓ e KCℓO<sub>3</sub>"
+   ],
+   [
+    "D",
+    "CaCℓ<sub>2</sub>, NaNO<sub>2</sub> e KCℓ"
+   ],
+   [
+    "E",
+    "KCℓ, KCℓO<sub>3</sub> e NaCℓ"
+   ]
+  ]
+ },
+ "P6657-Q028": {
+  "motivo": "recorte: lacunas I a V são palavras sublinhadas em pontilhado (sem símbolo faltando); texto reescrito sem as quebras vazias; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considere a seguir o esquema de uma pilha lítio-iodo, usada em marcapasso.\n\n{{img:1}}\n\nComo a reação de **I** ocorre no compartimento 1 e a de **II** no compartimento 2, o fluxo dos elétrons nesse sistema segue do compartimento **III** para o **IV** . A proporção, em mol, do Li (lítio) e do I<sub>2</sub> (iodo) nessa reação é de **V** .\n\nCompletam as lacunas I, II, III, IV e V, correta e respectivamente:"
+   ]
+  ]
+ },
+ "P6686-Q003": {
+  "motivo": "OCR reescrito a partir do recorte e da página 3 do PDF (alternativas A-E inteiras; o recorte da questão não traz o texto-base, incluído da página); texto-base conferido na página",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 1 a 4, baseie-se no texto abaixo.\n\n**O cafezinho nosso de cada dia**\n\n*Acho interessante e necessário – por vezes até mesmo indispensável – incorporar palavras de outras línguas na nossa comunicação diária, como no caso do vocabulário tecnológico ou de alguns conceitos intraduzíveis. Mas também acho irritante a ostentação provinciana de termos em inglês como afetação de cultura superior, modernidade e internacionalismo. “Off”, em vez de “desconto”? “Free”, em vez de “grátis”? “Since 1998”, em fachada de loja ativa desde aquela data? Qual o ganho linguístico, para além da encenação “culta”?*\n\n*Nos programas de congressos acadêmicos, prevê-se, com muita frequência: “16 horas: coffee break”. Que tal? Sim, uma simples “pausa pro café” vira uma empinada ostentação...*\n\n*Desde o século XIX o Brasil teve boa parte de sua economia sustentada pelo café, exportou café para o mundo inteiro, ao mesmo tempo em que cultivou o hábito brasileiríssimo do “cafezinho” como momento de sociabilidade na rua e em casa, abriu “cafés” em mil esquinas pelo país, exportou, exportou, exportou – e de repente o café volta pra nós em nome importado, rebatizado pra parecer mais elegante... Uma grande potência econômica estrangeira importa nosso café e o devolve para nós, com o rótulo de prestígio de sua língua de exportação... Dá o que pensar, durante um cafezinho.*\n\n(PAULINELLI, Álvaro. **Linguagens**, a publicar)\n\nQuanto às normas de concordância verbal, está inteiramente adequada a redação da seguinte frase:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Tornam-se indispensável, quando se tratam de termos técnicos estrangeiros, a observância estrita do sentido original."
+   ],
+   [
+    "B",
+    "A incorporação de termos estrangeiros aos nossos costumes justificam-se apenas quando absolutamente necessários."
+   ],
+   [
+    "C",
+    "Consta em muitos dos nossos programas de eventos o emprego de termos para os quais há equivalentes mais claros em nossa língua."
+   ],
+   [
+    "D",
+    "Reconheçam-se como causas do desenvolvimento de nossa economia a exportação de café iniciada no século XIX."
+   ],
+   [
+    "E",
+    "Não faz sentido atribuírem-se a palavras estrangeiras o poder de designar hábitos sociais já designados em nossa terra."
+   ]
+  ]
+ },
+ "P6686-Q006": {
+  "motivo": "OCR reescrito a partir do recorte e da página 4 do PDF; alternativas A-E reconstruídas (estavam desordenadas/sem padrão); texto-base (questões 5 a 8) incluído da página",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 5 a 8, baseie-se no texto abaixo.\n\n**[Na infância da humanidade]**\n\n*A maior parte da história humana está irremediavelmente perdida para nós. O Homo sapiens existe pelo menos há 200 mil anos, mas quase não temos ideia do que aconteceu durante grande parte desse tempo. No norte da Espanha, por exemplo, há pinturas e entalhes na caverna de Altamira que foram sendo criadas ao longo de uns 10 mil anos, entre 25.000 e 15.000 a.C. aproximadamente. Julga-se que ocorreram muitos eventos dramáticos durante esse período. Não temos como saber o que foi a grande maioria deles.*\n\n*Isso não tem muita importância para as pessoas em geral: raramente se pensa sobre a magnitude da história humana. Se e quando a questão chega a surgir, costuma ser quando alguém está se perguntando por que o mundo parece ser tão caótico e por que tantas vezes os seres humanos destratam uns aos outros, quais, enfim, as razões da guerra, da ganância, da exploração, da indiferença sistemática ao sofrimento alheio. Sempre fomos assim ou, em algum momento, algo deu errado?*\n\n*No fundo, a pergunta é: os seres humanos são inerentemente bons ou inerentemente maus? Mas, pensando bem, um questionamento nesses termos faz pouquíssimo sentido. “Bem” e “mal” são conceitos que dizem respeito apenas aos seres humanos. Jamais passaria pela cabeça de alguém discutir se um peixe ou uma árvore são bons ou maus, porque “bom” e “mau” são conceitos humanos que criamos para nos comparar uns aos outros. Por isso, discutir se no princípio éramos bons em nossa essência faz tanto sentido quanto discutir se os seres humanos são naturalmente gordos ou magros.*\n\n(Adaptado de: GRAEBER, David, e WENGROW, David. **O despertar de tudo. Uma nova história da humanidade**. Trad. Denise Bottmann e Claudio Marcondes. São Paulo: Companhia das Letras, 2022, pp. 16-17)\n\nNo último parágrafo do texto, o autor **refuta** a ideia de que"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "há uma rigorosa moralidade natural, intrínseca à nossa espécie."
+   ],
+   [
+    "B",
+    "a natureza distribui igualmente o vício e a virtude para suas criaturas."
+   ],
+   [
+    "C",
+    "os nossos valores morais ultrapassam o âmbito da natureza animal."
+   ],
+   [
+    "D",
+    "os animais e as plantas regulam-se pelos ditames de sua natureza."
+   ],
+   [
+    "E",
+    "seria possível compararmos entre nós os valores morais que abraçamos."
+   ]
+  ]
+ },
+ "P6686-Q011": {
+  "motivo": "OCR reescrito a partir do recorte (poema em itálico, alternativas A-E reconstruídas; as duas últimas estavam misturadas)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Atente para este poema:\n\n*senhor feudal*\n\n*Se Pedro Segundo*\n\n*Vier aqui*\n\n*Com história*\n\n*Eu boto ele na cadeia*\n\nLinguagem e viés temático indicam tratar-se da poesia"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "marcadamente satírica e desabusada frequentada por Oswald de Andrade."
+   ],
+   [
+    "B",
+    "assumida em tom de irritado manifesto crítico pelo antimodernista Monteiro Lobato."
+   ],
+   [
+    "C",
+    "representativa da lírica mais confidencial do Manuel Bandeira moderno."
+   ],
+   [
+    "D",
+    "paródica exercida por um escritor parnasiano de índole republicana."
+   ],
+   [
+    "E",
+    "satírica habitualmente exercida com o humor cortante da escola barroca."
+   ]
+  ]
+ },
+ "P6686-Q013": {
+  "motivo": "OCR reescrito a partir do recorte; trecho crítico em itálico; alternativa A com XVIII (algarismo romano em fonte monoespaçada)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*Dentro de uma tendência gasta, como o regionalismo, conseguiu fazer um livro de valor universal, em que os elementos pitorescos são meros condutores de um senso profundo dos grandes problemas do homem.*\n\nO trecho crítico acima refere-se ao romance **Grande sertão: veredas**, de Guimarães Rosa, e pode ser acrescentado desta outra observação crítica:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a linguagem, de feitio clássico, remonta a obras marcantes do século XVIII."
+   ],
+   [
+    "B",
+    "genuíno exemplo de literatura épica, numa extraordinária retomada da época colonial."
+   ],
+   [
+    "C",
+    "o estilo confidencial e solene advém de influências da estética romântica."
+   ],
+   [
+    "D",
+    "um viés jornalístico e documental dá o tom a esse conjunto de narrativas."
+   ],
+   [
+    "E",
+    "expressões locais mesclam-se genialmente com achados linguísticos dos mais inventivos."
+   ]
+  ]
+ },
+ "P6686-Q014": {
+  "motivo": "OCR reescrito a partir do recorte e da página 6 do PDF: texto-base (questões 14 a 17) estava embaralhado, refeito na ordem; lacuna I é palavra sublinhada em pontilhado; alternativas em itálico",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 14 a 17, considere o texto abaixo.\n\n**What do we know about the outbreak of monkeypox in several countries in 2022?**\n\n*Many countries where monkeypox is not typically found have reported cases of monkeypox in 2022. In this current outbreak, we are seeing most (but not all) cases among men, particularly men who have sex with men and who have had recent sexual contact with a new partner or partners. Other recent cases have been confirmed among women and children. In many cases, fewer or different symptoms* **I** *than what has typically been seen in the past.*\n\n*We understand that this outbreak is concerning for many, especially people whose loved ones or community have been affected. What is most important right now is that we raise awareness about monkeypox among people who are most at risk and provide advice on how to limit further spread between people. It is also important that public health workers be able to identify, diagnose and care for patients. This will help us to end this outbreak and protect people’s health.*\n\n*It is essential that no one stigmatize anyone who is affected by this event because anyone can get monkeypox.*\n\n*Studies are underway in affected countries to best determine how people are being exposed to monkeypox. WHO (World Health Organization) is taking actions to offer medical care to those affected and establish public health interventions to limit further spread.*\n\n(Adaptado de: **https://www.who.int**)\n\nA alternativa que preenche corretamente a lacuna **I** é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "*reports*"
+   ],
+   [
+    "B",
+    "*reported*"
+   ],
+   [
+    "C",
+    "*have reported*"
+   ],
+   [
+    "D",
+    "*are being reported*"
+   ],
+   [
+    "E",
+    "*are going to report*"
+   ]
+  ]
+ },
+ "P6686-Q015": {
+  "motivo": "OCR reescrito a partir do recorte e da página 6; 'concerning' em itálico; texto-base (questões 14 a 17) incluído da página; alternativas em itálico",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 14 a 17, considere o texto abaixo.\n\n**What do we know about the outbreak of monkeypox in several countries in 2022?**\n\n*Many countries where monkeypox is not typically found have reported cases of monkeypox in 2022. In this current outbreak, we are seeing most (but not all) cases among men, particularly men who have sex with men and who have had recent sexual contact with a new partner or partners. Other recent cases have been confirmed among women and children. In many cases, fewer or different symptoms* **I** *than what has typically been seen in the past.*\n\n*We understand that this outbreak is concerning for many, especially people whose loved ones or community have been affected. What is most important right now is that we raise awareness about monkeypox among people who are most at risk and provide advice on how to limit further spread between people. It is also important that public health workers be able to identify, diagnose and care for patients. This will help us to end this outbreak and protect people’s health.*\n\n*It is essential that no one stigmatize anyone who is affected by this event because anyone can get monkeypox.*\n\n*Studies are underway in affected countries to best determine how people are being exposed to monkeypox. WHO (World Health Organization) is taking actions to offer medical care to those affected and establish public health interventions to limit further spread.*\n\n(Adaptado de: **https://www.who.int**)\n\nUm sinônimo para *concerning*, conforme empregado no texto, é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "*relating.*"
+   ],
+   [
+    "B",
+    "*worrying.*"
+   ],
+   [
+    "C",
+    "*regarding.*"
+   ],
+   [
+    "D",
+    "*interesting.*"
+   ],
+   [
+    "E",
+    "*neglecting.*"
+   ]
+  ]
+ },
+ "P6686-Q021": {
+  "motivo": "recorte: enunciado e alternativas A-E conferem (quebra 'eli-/minar' já estava junta); texto-base (questões 20 e 21) incluído da página 8",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 20 e 21, considere o texto abaixo.\n\n*No período de 1930 a 1945, a sociedade brasileira passou de uma economia agroexportadora para uma economia urbano-industrial, ao mesmo tempo em que se assiste à mudança de uma política de imigração e colonização com populações estrangeiras – europeias não-portuguesas e japonesas – para uma política de orientação das correntes migratórias internas. Essas migrações dirigem-se para as cidades do litoral, em todas as regiões, simultaneamente ao início da colonização de novas terras com populações nacionais. [...]*\n\n*Esta política de colonização, no quadro da estratégia da “Marcha para o Oeste”, configurou-se por uma orientação das correntes migratórias das populações de pobres rurais, potencialmente protagonistas de situações de tensão social, para dois alvos bem demarcados. O primeiro destino das correntes migratórias foi definido como sendo as cidades do Sudeste, onde se iniciava a industrialização brasileira; o segundo destino consistiu nas terras públicas do Oeste e da Amazônia, nas quais o Estado organizou programas de assentamento, sob a responsabilidade de órgãos oficiais e de empresas de colonização.*\n\n(Adaptado de: SANTOS, José Vicente Tavares dos. Efeitos sociais da modernização da agricultura. In: SZMRECSÁNYL, Tamás e SUZIGAN, Wilson (orgs). **História econômica do Brasil contemporâneo**. São Paulo: Hucitec, 1997)\n\nA economia urbano-industrial que se desenvolveu a partir da segunda metade do século XX"
+   ]
+  ]
+ },
+ "P6686-Q023": {
+  "motivo": "recorte: condições \\(x+y\\le 1;\\ 0\\le x\\le \\frac{3}{4};\\ y\\ge 0\\); alternativas eram imagem (img1) e foram transcritas: 1/64, 15/32, 1/18, 1/16, 1/24; removido o cabeçalho de seção 'Matemática e Raciocínio Lógico — Física'",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Considere a região R do plano cartesiano formada pelos pontos de coordenadas (x,y) satisfazendo \\(x+y\\le 1;\\ 0\\le x\\le \\frac{3}{4};\\ y\\ge 0\\).\n\nA área da região R é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{64}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{15}{32}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{1}{18}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{1}{16}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{1}{24}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6686-Q024": {
+  "motivo": "conferido com o recorte: confere (alternativas 0,1; 0,2; 0,9; 0,5; 0,4; aspas “falso positivo” corretas)"
+ },
+ "P6686-Q025": {
+  "motivo": "recorte: \\(\\binom{n}{2}-\\binom{n-1}{2}+\\binom{n-2}{2}-\\binom{n-3}{2}=86\\); alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O valor de \\(n\\) tal que \\(\\binom{n}{2}-\\binom{n-1}{2}+\\binom{n-2}{2}-\\binom{n-3}{2}=86\\) é:"
+   ]
+  ]
+ },
+ "P6686-Q027": {
+  "motivo": "recorte: alternativas 11,0 s; 17,6 s; 110 s; 176 s; 1 100 s (OCR tinha lido a vírgula/unidade errado); texto-base (questões 26 e 27, traz os 440 km) incluído da página 9",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 26 e 27, considere o texto abaixo.\n\n**Terremoto de magnitude 7,6 atinge o México**\n\n*Um terremoto de magnitude 7,6 na escala Richter atingiu a costa oeste do México nesta segunda-feira (19/set/2022), danificou prédios e causou cortes de energia. Na Cidade do México, que fica a aproximadamente 440 km do epicentro do terremoto desta segunda, testemunhas disseram que sentiram os prédios tremerem. A prefeita Claudia Sheinbaum disse que não houve relatos imediatos de danos na capital após os tremores.*\n\n(Disponível em: **https://g1.globo.com**)\n\nConsiderando que as ondas sísmicas se propagam pela superfície da Terra com velocidade média de 4.000 m/s, o intervalo de tempo entre a geração das ondas no epicentro e a chegada dessas ondas à Cidade do México foi de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "11,0 s"
+   ],
+   [
+    "B",
+    "17,6 s"
+   ],
+   [
+    "C",
+    "110 s"
+   ],
+   [
+    "D",
+    "176 s"
+   ],
+   [
+    "E",
+    "1 100 s"
+   ]
+  ]
+ },
+ "P6686-Q028": {
+  "motivo": "recorte: 'Astronomia nova ... de motibus stellae Martis' em itálico; lacunas I e II (II estava como img2, apagada: era só a linha 'relação ao Sol quando passa pelo ponto II'); alternativas S − R, S − V, T − X, U − R, U − X; parágrafo reunido",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Em 1609, Kepler publicou sua obra *Astronomia nova ... de motibus stellae Martis* (Nova Astronomia... Sobre o Movimento da Estrela Marte), na qual, a partir das medidas precisas que possuía dos movimentos de Marte, enunciou duas leis do movimento planetário que hoje levam seu nome. A primeira afirma que as órbitas dos planetas são elípticas e a segunda que o raio vetor que une o Sol a um determinado planeta varre áreas iguais em iguais intervalos de tempo. Embora Kepler tenha enunciado suas leis para os planetas, elas são válidas também para os corpos menores do Sistema Solar, que na época de Kepler não eram conhecidos.\n\nConsidere um asteroide que descreve a órbita representada na figura, na qual o ponto S representa o foco e o ponto U representa o centro da elipse.\n\n{{img:1}}\n\nDe acordo com as leis de Kepler, o Sol está localizado no ponto **I** e o asteroide apresenta maior velocidade escalar em relação ao Sol quando passa pelo ponto **II** .\n\nAs lacunas **I** e **II** da frase acima são preenchidas, correta e respectivamente, por:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "S − R"
+   ],
+   [
+    "B",
+    "S − V"
+   ],
+   [
+    "C",
+    "T − X"
+   ],
+   [
+    "D",
+    "U − R"
+   ],
+   [
+    "E",
+    "U − X"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6686-Q030": {
+  "motivo": "recorte: alternativas com espaços corrigidos (OCR colou 'zeroe', '0,20Ne0,40N'); enunciado confere",
+  "alternativas_lista": [
+   [
+    "A",
+    "zero e 0,40 N."
+   ],
+   [
+    "B",
+    "0,40 N e zero."
+   ],
+   [
+    "C",
+    "0,20 N e 0,40 N."
+   ],
+   [
+    "D",
+    "0,20 N e 0,20 N."
+   ],
+   [
+    "E",
+    "0,20 N e zero."
+   ]
+  ]
+ },
+ "P6686-Q031": {
+  "motivo": "recorte: alelo C, genótipos cc, BB, Bb, bb em itálico; removido o cabeçalho de seção 'Biologia — Química'; alternativas 80:40:40, 120:40:0, 90:60:10, 120:30:10, 90:30:40 conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A coloração do pelo de camundongos é determinada por 2 genes. No gene C, o alelo *C* determina pigmentação e o genótipo *cc* resulta em albinismo; o gene B determina a cor: os genótipos *BB* e *Bb* resultam na cor preta e o genótipo *bb*, na cor marrom. Em um cruzamento entre casais de camundongos heterozigotos para os dois lócus, espera-se encontrar, em 160 indivíduos da prole, animais pretos, marrons e albinos, respectivamente, nas seguintes proporções:"
+   ]
+  ]
+ },
+ "P6686-Q036": {
+  "motivo": "recorte: alternativas −5,64 V; +5,64 V; +1,64 V; −0,22 V; +0,22 V (OCR tinha misturado o quadro 'Dados' com as alternativas A-C); quadro Dados movido para após as alternativas: Na⁺ + e⁻ → Na E° = −2,71 V; K⁺ + e⁻ → K E° = −2,93 V",
+  "alternativas_lista": [
+   [
+    "A",
+    "−5,64 V"
+   ],
+   [
+    "B",
+    "+5,64 V"
+   ],
+   [
+    "C",
+    "+1,64 V"
+   ],
+   [
+    "D",
+    "−0,22 V"
+   ],
+   [
+    "E",
+    "+0,22 V"
+   ]
+  ],
+  "apos_alternativas": "**Dados:**\n\n\\(\\mathrm{Na^{+} + e^{-} \\rightarrow Na}\\)  \\(E^{\\circ} = -2{,}71\\ \\mathrm{V}\\)\n\n\\(\\mathrm{K^{+} + e^{-} \\rightarrow K}\\)  \\(E^{\\circ} = -2{,}93\\ \\mathrm{V}\\)"
+ },
+ "P6686-Q038": {
+  "motivo": "recorte: íon dicromato \\(\\mathrm{Cr_2O_7^{2-}}\\), sal \\(\\mathrm{Na_2Cr_2O_7}\\), \\(\\mathrm{O_2}\\) e semirreação \\(\\mathrm{Cr_2O_7^{2-} + 14H^+ + \\mathbf{x}\\,e^- \\rightarrow 2Cr^{3+} + 7H_2O}\\) (OCR tinha lido errado); alternativas 2, 3, 4, 5, 6 conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A DQO, Demanda Química de Oxigênio, é um dos parâmetros para avaliação da qualidade de uma água relacionados com a química de oxidação-redução. Usualmente o íon dicromato, \\(\\mathrm{Cr_2O_7^{2-}}\\), na forma de um de seus sais, como o \\(\\mathrm{Na_2Cr_2O_7}\\), é dissolvido em ácido sulfúrico, resultando em um poderoso agente oxidante. Esta solução preparada é usada no lugar do \\(\\mathrm{O_2}\\) para oxidar a matéria orgânica presente na amostra. A semirreação de redução do íon dicromato durante a oxidação da matéria orgânica pode ser representada por\n\n\\(\\mathrm{Cr_2O_7^{2-} + 14H^{+} + \\mathbf{x}\\,e^{-} \\rightarrow 2Cr^{3+} + 7H_2O}\\)\n\nNessa semirreação, o número que **x** está representando é:"
+   ]
+  ]
+ },
+ "P6686-Q039": {
+  "motivo": "recorte: alternativas 8,3 mL; 4,2 mL; 2,1 mL; 83 mL; 42 mL (OCR tinha perdido as vírgulas/duplicado); parágrafo em itálico; quadro 'Dados' (img2) movido para o fim do enunciado (no recorte fica ao lado das alternativas). OBS: a imagem da reação (img1) no banco está cortada na borda direita (aparece 'H2' e o 'O' pela metade)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*O ácido úrico nos animais é formado pelo metabolismo das bases purínicas, sendo a guanina e adenina convertidas em xantina e hipoxantina, respectivamente. Estas, por ação da xantina oxidase, resultarão em ácido úrico. Alteração nos processos de eliminação do ácido úrico gera como consequência a gota, condição patológica resultante do acúmulo de uratos nas articulações (gota articular) e nos órgãos (gota visceral) e muito comum em mamíferos, aves e répteis.*\n\n(Adaptado de: **https://www.scielo.br**)\n\nA formação dos uratos pode ocorrer por uma reação de neutralização, conforme representado a seguir:\n\n{{img:1}}\n\nSabendo que o valor de referência do ácido úrico em homens adultos é de 34 a 70 mg/L, o volume de NaOH 0,10 mol/L necessário para neutralizar o ácido do limite superior do valor de referência é de, aproximadamente,\n\n{{img:2}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "8,3 mL"
+   ],
+   [
+    "B",
+    "4,2 mL"
+   ],
+   [
+    "C",
+    "2,1 mL"
+   ],
+   [
+    "D",
+    "83 mL"
+   ],
+   [
+    "E",
+    "42 mL"
+   ]
+  ]
+ },
+ "P6695-Q014": {
+  "motivo": "OCR reescrito a partir do recorte e da página 5 do PDF: texto-base (questões 14 a 16) em itálico, lacuna I é palavra sublinhada em pontilhado ('To make matters I , the hospital...'); img1 era só essa lacuna e foi removida; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 14 a 16, considere o texto a seguir.\n\n**Most Famous Medical Malpractice Cases**\n\n*While we live in a time of great medical advances, serious medical mistakes take an enormous number of lives. By the last count, independent studies suggest that between 200,000 and 400,000 people die each year in the United States from preventable medical mistakes. That doesn’t even count the millions maimed and injured.*\n\n*Why are these mistakes continually occurring? Why are people dying each day from preventable medical errors?*\n\n*By examining some of the more famous medical malpractice cases – many of which were in the news – we can sometimes help our medical professionals improve safety and change their procedures. But nothing can help when there is just incompetent care provided. Some of these incidents are simply shocking and cause us to wonder “how could they make such terrible medical mistakes?”*\n\n*Below is just one of the most famous medical malpractice cases from recent years:*\n\n**Failure to obtain a blood type**\n\n*Duke University Hospital is a prestigious and respected medical facility. In 2003 it was the subject of national news when they performed a heart and lung transplant on 17 year-old Jesica Santilian without ever checking the blood type of the organ donors to see if they matched.*\n\n*This is standard medical procedure. After the Duke doctors transplanted the organs, Jesica experienced severe brain damage and her body went into shock and shut down. It was only after this that the health care providers realized that the donor of the new organs did not have the same blood type as Jesica.*\n\n*To make matters* **I** *, the hospital covered up this mistake for 11 days, then went public seeking another donor. By then it was too late as Jesica had sustained fatal brain damage. The doctor took responsibility for the error, and the hospital implemented a new system to double check transplants in order to prevent similar errors from occurring.*\n\n(Adapted from: **https://leightonlaw.com**)\n\nA palavra que preenche corretamente a lacuna **I** é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6695-Q020": {
+  "motivo": "conferido com o recorte: confere (quebras 'es-/trangeiro', 'du-/rante', 'cul-/turais' já estavam juntas; sigla (ANL) presente)"
+ },
+ "P6695-Q026": {
+  "motivo": "recorte: alternativas eram imagem (img2, cortada no E) e foram transcritas: 29π/8, 15π/4, 9π/2, 21π/4, 11π/2; figura (img1) mantida; unidade m²",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Um cachorro está preso por uma corda de 2 m a um cercado retangular fechado de 50 cm por 1,5 m, fixado no chão plano, como mostra a figura.\n\n{{img:1}}\n\nA área máxima que esse cachorro tem para circular, em m<sup>2</sup>, é igual a:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{29\\pi}{8}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{15\\pi}{4}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{9\\pi}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{21\\pi}{4}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{11\\pi}{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6695-Q027": {
+  "motivo": "recorte: alternativas \\(81\\pi+162\\sqrt{3}\\), \\(162\\pi+81\\sqrt{3}\\), \\(328\\pi+243\\sqrt{3}\\), \\(243\\pi+648\\sqrt{3}\\), \\(648\\pi+243\\sqrt{3}\\); unidade m³; figura (img1) mantida",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Um tanque cilíndrico possui 12 m de altura e 18 m de diâmetro em sua boca circular de centro C. O tanque está apoiado no chão por uma de suas geratrizes e possui líquido na altura de 13,5 m em relação ao chão (AB = 13,5 m), como mostra a figura.\n\n{{img:1}}\n\nO volume de líquido nesse tanque, em m<sup>3</sup>, é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(81\\pi+162\\sqrt{3}\\)"
+   ],
+   [
+    "B",
+    "\\(162\\pi+81\\sqrt{3}\\)"
+   ],
+   [
+    "C",
+    "\\(328\\pi+243\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(243\\pi+648\\sqrt{3}\\)"
+   ],
+   [
+    "E",
+    "\\(648\\pi+243\\sqrt{3}\\)"
+   ]
+  ]
+ },
+ "P6695-Q028": {
+  "motivo": "recorte: sistema \\(\\begin{cases}\\operatorname{sen}^2 x+\\cos^2 x=1\\\\ \\operatorname{sen} x+\\cos x=1\\end{cases}\\), com \\(0\\le x\\le 2\\pi\\); alternativas eram imagem (img1) e foram transcritas",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "O conjunto que contém todas as soluções do sistema de equações \\(\\begin{cases}\\operatorname{sen}^2 x+\\cos^2 x=1\\\\ \\operatorname{sen} x+\\cos x=1\\end{cases}\\), com \\(0\\le x\\le 2\\pi\\), e somente elas, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\{0,\\,2\\pi\\}\\)"
+   ],
+   [
+    "B",
+    "\\(\\left\\{0,\\,\\frac{3\\pi}{2},\\,2\\pi\\right\\}\\)"
+   ],
+   [
+    "C",
+    "\\(\\left\\{0,\\,\\frac{\\pi}{2},\\,2\\pi\\right\\}\\)"
+   ],
+   [
+    "D",
+    "\\(\\left\\{\\frac{\\pi}{2},\\,\\frac{3\\pi}{2}\\right\\}\\)"
+   ],
+   [
+    "E",
+    "\\(\\left\\{0,\\,\\frac{\\pi}{2},\\,\\frac{3\\pi}{2},\\,2\\pi\\right\\}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6695-Q029": {
+  "motivo": "recorte: 3º, 19º, 17º, 39º, 107º termos; alternativas 5x/2, 3x, 7x/2, 4x, 9x/2 (C e E eram imagens, A estava ilegível); removido o cabeçalho de seção 'Física — Química — Biologia' e restos de OCR",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "Uma progressão aritmética (PA) possui todos os termos diferentes. Nessa PA, a razão entre o 3º e 19º termos, nessa ordem, é igual à razão entre o 17º e o 39º termos, nessa ordem. Se o primeiro termo dessa PA é igual a x, então seu 107º termo é igual a:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{5x}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(3x\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{7x}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(4x\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{9x}{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6695-Q032": {
+  "motivo": "recorte e página 11: texto-base (questões 32 a 34) em itálico + figura (img1) + fonte; notação científica 5,0 × 10^9, 1,0 × 10^−3, 1,6 × 10^−19; alternativas 8,0×10^−13; 3,2×10^−7; 8,0×10^−7; 1,25×10^−6; 3,2×10^−6 A",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "<u>Atenção:</u> Para responder às questões de números 32 a 34, considere o texto a seguir.\n\n*A figura a seguir mostra a ocorrência da despolarização, inversão e repolarização, ao longo da membrana excitável de um neurônio. Logo que um canal voltagem-dependente é aberto, além de permitir o movimento de seu íon, é gerada uma pequena corrente que se propaga para as regiões adjacentes, promovendo nessas regiões a abertura de mais canais voltagem-dependentes, e, assim, o potencial de ação vai se propagando ao longo da membrana. Pode-se dizer que os canais voltagem-dependentes são os responsáveis pela condução nervosa.*\n\n{{img:1}}\n\n(Disponível em: **http://portal.virtual.ufpb.br**)\n\nConsidere que uma corrente elétrica seja produzida pelo deslocamento de 5,0 × 10<sup>9</sup> íons através da membrana excitável de um neurônio, em um intervalo de tempo de 1,0 × 10<sup>−3</sup> s, e que a carga elétrica de cada íon seja 1,6 × 10<sup>−19</sup> C. Essa corrente elétrica tem valor:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "8,0 × 10<sup>−13</sup> A"
+   ],
+   [
+    "B",
+    "3,2 × 10<sup>−7</sup> A"
+   ],
+   [
+    "C",
+    "8,0 × 10<sup>−7</sup> A"
+   ],
+   [
+    "D",
+    "1,25 × 10<sup>−6</sup> A"
+   ],
+   [
+    "E",
+    "3,2 × 10<sup>−6</sup> A"
+   ]
+  ]
+ },
+ "P6695-Q034": {
+  "motivo": "recorte: algarismos romanos I a V das afirmações e das alternativas (fonte monoespaçada no PDF) restaurados: A I, II e V; B III, IV e V; C II, III, IV e V; D I, III e V; E I, II e IV; 'repouso' em negrito; Na⁺ e K⁺",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A propagação do impulso nervoso relaciona-se com a movimentação de íons de sódio e potássio na célula. A abertura dos canais de sódio após o estímulo e a entrada rápida desse íon fazem com que ocorra uma mudança na diferença de potencial do neurônio. Na porção terminal do axônio, o impulso nervoso proporciona a liberação de vesículas que contêm mediadores químicos, os neurotransmissores que caem na fenda sináptica e dão origem ao impulso na célula seguinte.\n\nConsidere as afirmações complementares a seguir relacionadas aos neurônios e ao transporte do impulso nervoso:\n\nI. Os impulsos nervosos são alterações na diferença de potencial elétrico pela membrana plasmática de um neurônio.\n\nII. Em condições de **repouso**, observa-se maior concentração de sódio (Na<sup>+</sup>) no meio intracelular dos neurônios; no meio extracelular, há maior concentração de potássio (K<sup>+</sup>).\n\nIII. Os anestésicos impedem a propagação do impulso nervoso, impossibilitando a sensação de dor.\n\nIV. As fibras nervosas podem ser mielínicas, conduzindo o impulso nervoso com menor velocidade, ou amielínicas, que conduzem o impulso mais rapidamente.\n\nV. A acetilcolina, noradrenalina, serotonina e a dopamina são neurotransmissores comuns do sistema nervoso humano.\n\nEstá correto o que se afirma APENAS em"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I, II e V."
+   ],
+   [
+    "B",
+    "III, IV e V."
+   ],
+   [
+    "C",
+    "II, III, IV e V."
+   ],
+   [
+    "D",
+    "I, III e V."
+   ],
+   [
+    "E",
+    "I, II e IV."
+   ]
+  ]
+ },
+ "P6695-Q035": {
+  "motivo": "recorte: reações nucleares desenhadas, transcritas em KaTeX (x e X como aparecem no recorte; 239 e 239 etc. nas alternativas conferem)",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "A usina nuclear de Zaporizhzhia, localizada na Ucrânia, é a maior usina nuclear da Europa. Seu reator é do tipo PWR, como o das usinas de Angra dos Reis, no Brasil. Os combustíveis usados nesse tipo de reator podem ser o urânio e o plutônio. A produção de plutônio pode ser feita pela transmutação do urânio-238, conforme as reações a seguir:\n\n\\({}^{238}_{92}\\mathrm{U} + {}^{1}_{0}\\mathrm{n} \\rightarrow {}^{239}_{92}\\mathrm{U}\\)\n\n\\({}^{239}_{92}\\mathrm{U} \\rightarrow {}^{\\;0}_{-1}\\beta + {}^{x}_{93}\\mathrm{Np}\\)\n\n\\({}^{X}_{93}\\mathrm{Np} \\rightarrow {}^{\\;0}_{-1}\\beta + {}^{y}_{94}\\mathrm{Pu}\\)\n\nO número de nêutrons que os elementos Np (neptúnio) e Pu (plutônio) possuem nas reações apresentadas são, respectivamente:"
+   ]
+  ]
+ },
+ "P6695-Q038": {
+  "motivo": "recorte: texto-base em itálico com fonte; algarismos romanos I a IV das afirmações e das alternativas restaurados (A I, II, III e IV; B I, II e III, apenas; C III e IV, apenas; D II e IV, apenas; E I e III, apenas); removido 'JJMAIA'",
+  "statement_sub": [
+   [
+    "(?s)^.*$",
+    "*As células-tronco são células com capacidade de autorrenovação e de diferenciação em diversas categorias funcionais de células, pois têm capacidade de se dividir e se transformar em outros tipos de células. Elas podem ser programadas para desenvolver funções específicas, uma vez que se encontram em um estágio em que ainda não estão totalmente especializadas.*\n\n(Disponível em: **http://www.rntc.org.br**)\n\nConsidere as afirmativas em relação às células-tronco.\n\nI. A terapia celular, que consiste na substituição de células doentes por células saudáveis, é um dos potenciais usos das células-tronco no combate a certas doenças em que haja degeneração de tecidos.\n\nII. As células-tronco totipotentes são derivadas do zigoto e possuem potencial para originar um organismo completo.\n\nIII. As células-tronco pluripotentes, também chamadas embrionárias, são originadas da massa interna do blastocisto, de quatro a cinco semanas após a fecundação. Tais células têm a capacidade de se transformar em qualquer tipo de célula adulta.\n\nIV. As células-tronco multipotentes ou adultas são capazes de se dividir e gerar uma nova célula com o mesmo potencial, diferenciando-se em apenas alguns tipos celulares. Elas são mais versáteis que as células-tronco embrionárias e são encontradas na medula óssea, fígado, polpa dentária, vasos sanguíneos, pâncreas, córnea, retina e cérebro.\n\nSobre as células-tronco, está correto o que se afirma em"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I, II, III e IV."
+   ],
+   [
+    "B",
+    "I, II e III, apenas."
+   ],
+   [
+    "C",
+    "III e IV, apenas."
+   ],
+   [
+    "D",
+    "II e IV, apenas."
+   ],
+   [
+    "E",
+    "I e III, apenas."
+   ]
+  ]
+ },
+ "P6701-Q005": {
+  "motivo": "conferido com o recorte: confere (itálicos, '2º/3º/4º parágrafo' e sinal '=' corretos). Obs.: o texto-base está em página anterior do caderno, fora do enunciado extraído"
+ },
+ "P6695-Q024": {
+  "motivo": "figura da estante recortada da página 8 (a do banco estava danificada); texto-base 24 e 25 incluído; alternativas A–E (20%, 30%, 25%, 40%, 15%) lidas da página; a imagem 1 era só o marcador da alternativa",
+  "statement_sub": [
+   [
+    "Se um estoquista",
+    "<u>Atenção:</u> Para responder às questões de números 24 e 25, considere o texto a seguir.\n\n*A figura mostra, em vista lateral, uma estante de 11 prateleiras, cada uma com capacidade de armazenamento de três caixas cúbicas idênticas, uma por compartimento. Os números marcados nos três compartimentos de cada prateleira indicam o tempo, em segundos, gasto por um estoquista para colocar ou retirar cada caixa no respectivo compartimento. Os 33 compartimentos estão divididos em quatro regiões, tendo em vista critérios ergonômicos. Considere que tal estante esteja inicialmente vazia e que, quando preenchida, qualquer compartimento possa ficar vazio ou ocupado com uma caixa.*\n\n{{imgx:1}}\n\nSe um estoquista"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "20%"
+   ],
+   [
+    "B",
+    "30%"
+   ],
+   [
+    "C",
+    "25%"
+   ],
+   [
+    "D",
+    "40%"
+   ],
+   [
+    "E",
+    "15%"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6695_Q024_fig.png"
+  ]
+ },
+ "P6602-Q035": {
+  "motivo": "alternativas são pares de fórmulas estruturais desenhadas: cada alternativa recortada da página 10 (a letra fica no texto), conferida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "São representantes do grupo dos *álcoois* e das *cetonas*:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6602_Q035_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6602_Q035_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6602_Q035_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6602_Q035_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r3_img/P6602_Q035_E.png"
+  ]
+ },
+ "_fora": {}
 }
