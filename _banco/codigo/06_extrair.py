@@ -920,7 +920,7 @@ for pg in paginas:
         if not (re.fullmatch(r"(?i)quest[ãa]o", q0_["text"]) and (q0_["bold"] or QUESTAO_EMPILHADA_FINA)): continue
         if len(l["ws"]) > 1 and any(re.fullmatch(r"0*\d{1,3}", w["text"]) for w in l["ws"] if w is not q0_ and w["x0"] - q0_["x1"] < 2 * q0_["size"]): continue
         for m_ in pg["linhas"]:
-            if m_ is l or not m_["ws"] or not (-2 <= m_["top"] - l["bottom"] < 1.5 * l["size"]): continue
+            if m_ is l or not m_["ws"] or not ((-12 if QUESTAO_EMPILHADA_FINA else -2) <= m_["top"] - l["bottom"] < (6 if QUESTAO_EMPILHADA_FINA else 1.5) * l["size"]): continue
             w0_ = min(m_["ws"], key=lambda w: w["x0"])
             if re.fullmatch(r"0*\d{1,3}", w0_["text"]) and (w0_["bold"] or (QUESTAO_EMPILHADA_FINA and w0_["size"] >= 2 * q0_["size"])) and q0_["x0"] - 10 <= w0_["x0"] <= q0_["x1"] + 10:
                 l["ws"].insert(l["ws"].index(q0_) + 1, w0_); l["x1"] = max(l["x1"], w0_["x1"])
