@@ -22,3 +22,4 @@
 - 01/12 08h45 UTC: UERJ #81 mergeada PARCIAL (18 provas, 1.174 q: 1.033 novas + 141 antigas com prova_completa; fora: 2021 Exame Único, 2025 1º exame, francês).
 - 01/12 08h50 UTC: UFAM #82 mergeada (11 provas PSC/PSI, 663 q; fora: francês 8 provas). Pergunta menor ao Matheus: PSI 2022/2023 'prova 1/2 - dia 1' (PDF não diz o dia).
 - 01/12 09h20 UTC: abertas UFMS (88), UFGD (89), UFLA (90). Rodando: UFPEL, UFMS, UFGD, UFLA. Aguardam o Matheus: UNEMAT #75 e UFU #76 (gabaritos corrigidos > 10). Próximas: UFSM, UFT, UNIOESTE, UNIMONTES.
+- 01/12 09h40 UTC: UFGD #83 mergeada PARCIAL (2022–2024, 195 q com prova_completa; 2021 sem prova_completa por Q34 cortada). Corrigiu exatamente 10 gabaritos do banco antigo (dentro da regra de até 10): comentários apagados em final/comentarios_a_refazer_2026-12_ufgd.json.
