@@ -1,0 +1,89 @@
+{
+ "P8580-Q001": {
+  "motivo": "foto e texto da reportagem (Star Trek) conferidos no recorte; o 'texto base' solto era só o rótulo; nada a mudar"
+ },
+ "P8580-Q006": {
+  "motivo": "desenhos (reta s com A e B; letra R e as 4 alternativas) recortados do recorte da página e postos como imagens; texto solto ('s', 'A ↔ B', 'R') e o início da Q007 que grudou na alternativa D tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerando o conceito de simetria, observe o desenho abaixo:\n\n{{imgx:1}}\n\nOs pontos A e B são simétricos em relação à reta s, quando s é a mediatriz do segmento AB. Observe este novo desenho:\n\n{{imgx:2}}\n\nEm relação à reta s, a imagem simétrica da letra R apresentada no desenho é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:3}}",
+   "B": "{{imgx:4}}",
+   "C": "{{imgx:5}}",
+   "D": "{{imgx:6}}"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_fig1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_fig2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_D.png"
+  ]
+ },
+ "P8580-Q032": {
+  "motivo": "figura conferida; alternativas C (raiz de S1·S2) e D (raiz de (S1)²+(S2)²) lidas no recorte e transcritas em LaTeX; imagens 2 e 3 (as alternativas recortadas) e o rótulo 'matemática' tirados",
+  "alternativas": {
+   "C": "\\(\\sqrt{S_{1}\\,S_{2}}\\)",
+   "D": "\\(\\sqrt{(S_{1})^{2}\\,+\\,(S_{2})^{2}}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P8580-Q035": {
+  "motivo": "figura (4 retângulos) conferida e inteira; rótulos soltos I, II, III, IV (que estão sob as figuras no original) reunidos numa linha de legenda depois da imagem",
+  "statement_sub": [
+   [
+    "I  \\nII\\n\\nIII\\n\\nIV\\n\\n\\{\\{img:1\\}\\}",
+    "{{img:1}}\n\n*(figuras I, II, III e IV, da esquerda para a direita)*"
+   ]
+  ]
+ },
+ "P8580-Q049": {
+  "motivo": "os dois mapas (empregos de imigrantes e desemprego nos EUA) conferidos, inteiros e com legendas; fontes na legenda; nada a mudar"
+ },
+ "P8580-Q053": {
+  "motivo": "gráfico recortado inteiro da página (título, eixos, legenda litoral/interior e fonte, que faltavam na imagem) e rótulos soltos tirados; texto da Convenção refeito sem as intrusões",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**CONVENÇÃO RATIFICADA PELO BRASIL EM 2004**\n\nAplica-se aos povos tribais em países independentes, cujas condições culturais, sociais e econômicas os distingam de outros setores da coletividade nacional, e que estejam regidos, total ou parcialmente, por seus próprios costumes ou tradições; aos povos em países independentes, considerados indígenas pelo fato de descenderem de populações que habitavam o país ou uma região geográfica na época da conquista ou da colonização. A consciência de sua identidade indígena ou tribal deverá ser considerada como critério fundamental para determinar os grupos aos que se aplicam as disposições da presente Convenção.\n\n{{fonte:1}}\n\n{{imgx:1}}\n\nA partir do exposto no texto, a mudança nos dados demográficos apresentados no gráfico entre 2000 e 2010 está associada à seguinte atitude:"
+   ]
+  ],
+  "fontes": [
+   "ORGANIZAÇÃO INTERNACIONAL DO TRABALHO, 1989.  \nAdaptado de planalto.gov.br."
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q053_grafico.png"
+  ]
+ },
+ "P8580-Q057": {
+  "motivo": "primeira frase do enunciado ('A integração da União Europeia começou oficialmente em 1957 e durante décadas houve um') que estava perdida recolocada; crédito da charge (cvce.eu) posto sob a imagem; imagem conferida",
+  "statement_sub": [
+   [
+    "\\Amovimento contínuo",
+    "A integração da União Europeia começou oficialmente em 1957 e durante décadas houve um movimento contínuo"
+   ],
+   [
+    "\\{\\{img:1\\}\\}\\n\\n\\*\\*2016\\*\\*",
+    "{{img:1}}\n\nAdaptado de cvce.eu.\n\n**2016**"
+   ]
+  ],
+  "fontes": [
+   "Adaptado de g1.globo.com."
+  ]
+ }
+}

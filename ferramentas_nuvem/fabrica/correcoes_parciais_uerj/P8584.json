@@ -1,0 +1,107 @@
+{
+ "P8584-Q001": {
+  "motivo": "texto-base 'Três teses sobre o avanço da febre amarela' (Nathalia Passarinho) não estava na questão: recortado da página 3 da prova e posto no começo; rótulo solto 'texto base' conferido",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ]
+ },
+ "P8584-Q007": {
+  "motivo": "(irmã não pendente) texto-base 'Três teses sobre o avanço da febre amarela' (a questão pergunta sobre suas frases/parágrafos) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ]
+ },
+ "P8584-Q008": {
+  "motivo": "(irmã não pendente) texto-base 'Três teses sobre o avanço da febre amarela' (a questão pergunta sobre suas frases/parágrafos) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ]
+ },
+ "P8584-Q009": {
+  "motivo": "(irmã não pendente) texto-base 'Três teses sobre o avanço da febre amarela' (a questão pergunta sobre suas frases/parágrafos) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ],
+  "alt_sub": {
+   "D": [
+    " TEXTO BASE\\Z",
+    ""
+   ]
+  }
+ },
+ "P8584-Q011": {
+  "motivo": "fórmulas estruturais conferidas na imagem (4 estruturas inteiras); nomes das substâncias, que ficaram soltos fora da imagem, reunidos numa legenda em ordem da esquerda para a direita; rótulo de área tirado da alternativa D",
+  "statement_sub": [
+   [
+    "Citronelol  \\nCitronelal  \\nGeraniol\\n\\nLimoneno",
+    "*(da esquerda para a direita: citronelol, citronelal, geraniol e limoneno)*"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " LINGUAGENS\\Z",
+    ""
+   ]
+  }
+ },
+ "P8584-Q029": {
+  "motivo": "gráfico 'Média de desempregados por ano' conferido (inteiro, com valores 6,7 e 11,8 milhões); fonte IBGE mantida; nada a mudar"
+ },
+ "P8584-Q031": {
+  "motivo": "círculo conferido; coordenadas lidas no recorte: A (−1/2, √3/2), B (−1/2, √2/2), C (−√3/2, 1/2), D (−√2/2, 1/2), transcritas em LaTeX; resto solto do enunciado tirado",
+  "statement_sub": [
+   [
+    "\\n\\n\\( , \\\\\\(\\\\overline\\{3\\}\\\\\\)\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left(-\\frac{1}{2},\\ \\frac{\\sqrt{3}}{2}\\right)\\)",
+   "B": "\\(\\left(-\\frac{1}{2},\\ \\frac{\\sqrt{2}}{2}\\right)\\)",
+   "C": "\\(\\left(-\\frac{\\sqrt{3}}{2},\\ \\frac{1}{2}\\right)\\)",
+   "D": "\\(\\left(-\\frac{\\sqrt{2}}{2},\\ \\frac{1}{2}\\right)\\)"
+  }
+ },
+ "P8584-Q060": {
+  "motivo": "as quatro fotos (A a D) conferidas nas alternativas; a tabela periódica (imagem 5, página seguinte, não é da questão) e o título 'Classificação periódica' que grudou na alternativa D tirados; título do texto em negrito",
+  "statement_sub": [
+   [
+    "\\AFronteiras reais",
+    "**Fronteiras reais**"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\ACLASSIFICAÇÃO PERIÓDICA.*\\{\\{img:4\\}\\}\\Z",
+    "{{img:4}}"
+   ]
+  },
+  "remove_imagens": [
+   5
+  ]
+ }
+}

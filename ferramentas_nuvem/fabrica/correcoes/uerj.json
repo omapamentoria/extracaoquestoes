@@ -318,29 +318,47 @@
   ]
  },
  "P8584-Q060": {
-  "motivo": "Tabela Periódica (última página) e o título dela saem da Q60: não fazem parte da questão",
-  "texto_sub": [
+  "motivo": "as quatro fotos (A a D) conferidas nas alternativas; a tabela periódica (imagem 5, página seguinte, não é da questão) e o título 'Classificação periódica' que grudou na alternativa D tirados; título do texto em negrito",
+  "statement_sub": [
    [
-    "(?is)\\s*\\**cla\\w*ca\\w*\\s+peri\\w+\\s+dos\\s+elem\\w+\\**\\s*\\(Adaptado da IUPAC\\s*-\\s*20\\d\\d\\)(\\s*\\{\\{img:\\d+\\}\\})*",
-    ""
+    "\\AFronteiras reais",
+    "**Fronteiras reais**"
    ]
   ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\ACLASSIFICAÇÃO PERIÓDICA.*\\{\\{img:4\\}\\}\\Z",
+    "{{img:4}}"
+   ]
+  },
   "remove_imagens": [
    5
   ]
  },
  "P8595-Q060": {
-  "motivo": "Tabela Periódica (última página) e o título dela saem da Q60: não fazem parte da questão",
-  "texto_sub": [
-   [
-    "(?is)\\s*\\**cla\\w*ca\\w*\\s+peri\\w+\\s+dos\\s+elem\\w+\\**\\s*\\(Adaptado da IUPAC\\s*-\\s*20\\d\\d\\)(\\s*\\{\\{img:\\d+\\}\\})*",
-    ""
-   ]
+  "motivo": "imagens desencontradas: a foto vinha com o início do texto dentro da imagem e a tabela periódica/logos de outra página; foto recortada só com a legenda, texto do 1º parágrafo transcrito e juntado ao seguinte; rodapé da tabela removido da alternativa D",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q060_x1.png"
   ],
   "remove_imagens": [
+   1,
+   2,
    3,
    4
-  ]
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nhabitacionais",
+    "{{imgx:1}}\n\nQuando Carlos Lacerda assumiu a função de primeiro governador do estado da Guanabara, em 1960, as favelas estavam em expansão na cidade. Durante seu governo, iniciou-se a política de remoção, ou seja, o processo de transferência de algumas favelas para lugares distantes, o que gerou muito descontentamento e protestos. Surgiram conjuntos habitacionais"
+   ],
+   [
+    "assentada\\\n\\\nna\\ Vila",
+    "assentada na Vila"
+   ]
+  ],
+  "alternativas": {
+   "D": "hierarquização da distribuição demográfica – modernização de redes rodoviárias"
+  }
  },
  "P8589-Q060": {
   "motivo": "Tabela Periódica (última página) e o título dela saem da Q60: não fazem parte da questão",
@@ -520,6 +538,2202 @@
   ],
   "remove_imagens": [
    2
+  ]
+ },
+ "P8572-Q001": {
+  "motivo": "o texto-base 'Dicionário feito por crianças revela um mundo que os adultos não enxergam mais' (questões 01-05) não estava na questão (só linhas soltas): recortado da página 2 da prova e posto no começo do enunciado; Q001 conferida",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572_base_Q001-005.png"
+  ]
+ },
+ "P8572-Q002": {
+  "motivo": "(irmã não pendente) texto-base 'Dicionário feito por crianças' (questões 01-05) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572_base_Q001-005.png"
+  ]
+ },
+ "P8572-Q003": {
+  "motivo": "(irmã não pendente) texto-base 'Dicionário feito por crianças' (questões 01-05) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572_base_Q001-005.png"
+  ]
+ },
+ "P8572-Q004": {
+  "motivo": "(irmã não pendente) texto-base 'Dicionário feito por crianças' (questões 01-05) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572_base_Q001-005.png"
+  ]
+ },
+ "P8572-Q005": {
+  "motivo": "(irmã não pendente) texto-base 'Dicionário feito por crianças' posto no começo; a tirinha (imagem 1) que estava colada na alternativa D é da Q006 e saiu daqui",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572_base_Q001-005.png"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    "\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  }
+ },
+ "P8572-Q006": {
+  "motivo": "(irmã não pendente) tirinha de Fábio Moon e Gabriel Bá, que estava na imagem da Q005, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2016/P8572/img/Q005_img1.png"
+  ]
+ },
+ "P8572-Q012": {
+  "motivo": "texto-base 'Terrorismo lógico' (que tinha vazado para a alternativa D e para as fontes) transcrito do recorte e posto no enunciado; alternativa D limpa",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No segundo parágrafo, o emprego de certa estrutura encaminha a reflexão do leitor para os disfarces que a linguagem permite.\n\n**TERRORISMO LÓGICO**\n\nO TERRORISMO É DUPLAMENTE OBSCURANTISTA: PRIMEIRO NO ATENTADO, DEPOIS NAS REAÇÕES QUE DESENCADEIA.\n\nSaid e Chérif Kouachi eram descendentes de imigrantes. Said e Chérif Kouachi são suspeitos do ataque ao jornal *Charlie Hebdo*, na França. Se não houvesse imigrantes na França, não teria havido ataque ao *Charlie Hebdo*.\n\nSaid e Chérif Kouachi, suspeitos do ataque ao jornal *Charlie Hebdo*, eram filhos de argelinos. Zinedine Zidane é filho de argelinos. Zinedine Zidane é terrorista.\n\nZinedine Zidane é filho de argelinos. Said e Chérif Kouachi, suspeitos do ataque ao jornal *Charlie Hebdo*, eram filhos de argelinos. Said e Chérif Kouachi sabiam jogar futebol.\n\nMuçulmanos são uma minoria na França. Membros de uma minoria são suspeitos do ataque terrorista. Olha aí no que dá defender minoria...\n\nA esquerda francesa defende minorias. Membros de uma minoria são suspeitos pelo ataque terrorista. A esquerda francesa é culpada pelo ataque terrorista.\n\nA extrema direita francesa demoniza os imigrantes. O ataque terrorista fortalece a extrema direita francesa. A extrema direita francesa está por trás do ataque terrorista.\n\nMarine Le Pen é a líder da extrema direita francesa. “Le Pen” é “O Caneta”, se tomarmos o artigo em francês e o substantivo em inglês. Eis aí uma demonstração de apoio da extrema direita francesa à liberdade de expressão – e aos erros de concordância nominal.\n\nNuma democracia, é desejável que as pessoas sejam livres para se expressar. Algumas dessas expressões podem ofender indivíduos ou grupos. Numa democracia, é desejável que indivíduos ou grupos sejam ofendidos.\n\nOs terroristas que atacaram o jornal *Charlie Hebdo* usavam gorros pretos. “Black blocs” usam gorros pretos. “Black blocs” são terroristas.\n\nTodo abacate é verde. O Incrível Hulk é verde. O Incrível Hulk é um abacate.\n\n{{fonte:1}}\n\nEssa estrutura é caracterizada principalmente por:"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s) \\*\\*TERRORISMO.*",
+    ""
+   ]
+  },
+  "fontes": [
+   "Antonio Prata  \nAdaptado de *Folha de São Paulo*, 11/01/2015."
+  ]
+ },
+ "P8572-Q014": {
+  "motivo": "travessão (símbolo que o PDF não traduziu) lido no recorte nas 4 alternativas",
+  "texto_sub": [
+   [
+    "�",
+    "–"
+   ]
+  ]
+ },
+ "P8572-Q022": {
+  "motivo": "fórmulas da sequência (a1=1/3, a_n = a_{n-1}+3 e a lista de elementos) lidas no recorte e transcritas em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Admita a seguinte sequência numérica para o número natural *n*:\n\n\\(a_1 = \\frac{1}{3}\\) e \\(a_n = a_{n-1} + 3\\)\n\nSendo \\(2 \\le n \\le 10\\), os dez elementos dessa sequência, em que \\(a_1 = \\frac{1}{3}\\) e \\(a_{10} = \\frac{82}{3}\\), são:\n\n\\(\\left(\\frac{1}{3}, \\frac{10}{3}, \\frac{19}{3}, \\frac{28}{3}, \\frac{37}{3}, a_6, a_7, a_8, a_9, \\frac{82}{3}\\right)\\)\n\nA média aritmética dos quatro últimos elementos da sequência é igual a:"
+   ]
+  ]
+ },
+ "P8572-Q023": {
+  "motivo": "sinal de menos da função lido no recorte (x² − 2kx + 29)",
+  "texto_sub": [
+   [
+    "�",
+    "−"
+   ]
+  ]
+ },
+ "P8572-Q025": {
+  "motivo": "expoentes n ± 1/2 do enunciado lidos no recorte e transcritos em LaTeX; alternativas 10^14 a 10^17 com expoente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Admita que a ordem de grandeza de uma medida *x* é uma potência de base 10, com expoente *n* inteiro, para \\(10^{n-\\frac{1}{2}} \\le x < 10^{n+\\frac{1}{2}}\\).\n\nConsidere que um terremoto tenha liberado uma energia E, em joules, cujo valor numérico é tal que log<sub>10</sub> E = 15,3.\n\nA ordem de grandeza de E, em joules, equivale a:"
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "\\A1014\\Z",
+    "10<sup>14</sup>"
+   ],
+   "B": [
+    "\\A1015\\Z",
+    "10<sup>15</sup>"
+   ],
+   "C": [
+    "\\A1016\\Z",
+    "10<sup>16</sup>"
+   ],
+   "D": [
+    "\\A1017\\Z",
+    "10<sup>17</sup>"
+   ]
+  }
+ },
+ "P8572-Q032": {
+  "motivo": "travessão lido no recorte nas 4 alternativas; rótulo de área solto ('Ciências da natureza') tirado da alternativa D",
+  "texto_sub": [
+   [
+    "�",
+    "–"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8572-Q035": {
+  "motivo": "figura do esquema do cálcio conferida (inteira, com todos os rótulos); rótulos soltos que já estão dentro da imagem tirados do enunciado; travessão lido nas alternativas",
+  "statement_sub": [
+   [
+    "\\n\\nse o nível de cálcio\\s+ficar baixo demais\\n\\na glândula Y produz\\s+o hormônio B",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "�",
+    "–"
+   ]
+  ]
+ },
+ "P8572-Q039": {
+  "motivo": "expoente negativo (m^-3) lido no recorte; rótulo de área solto tirado da alternativa D",
+  "texto_sub": [
+   [
+    "<sup>�3</sup>",
+    "<sup>−3</sup>"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8572-Q040": {
+  "motivo": "expoentes negativos (10^-19 C e m×s^-1) lidos no recorte",
+  "texto_sub": [
+   [
+    "<sup>�19</sup>",
+    "<sup>−19</sup>"
+   ],
+   [
+    "<sup>�1</sup>",
+    "<sup>−1</sup>"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "vácuo;  \\n• a carga",
+    "vácuo;\n\n• a carga"
+   ]
+  ]
+ },
+ "P8572-Q041": {
+  "motivo": "alternativas A e B (fórmulas estruturais desenhadas) recortadas da página; C e D já tinham imagem; 'OH' solto tirado do enunciado",
+  "statement_sub": [
+   [
+    "\\n\\nOH\\Z",
+    ""
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572-Q041_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8572-Q041_B.png"
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{img:1}}",
+   "D": "{{img:2}}"
+  }
+ },
+ "P8572-Q043": {
+  "motivo": "expoente negativo (m×s^-2) lido no recorte; rótulo de área solto tirado da alternativa D",
+  "texto_sub": [
+   [
+    "<sup>�2</sup>",
+    "<sup>−2</sup>"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8572-Q045": {
+  "motivo": "letras das duas canções conferidas no recorte (verso colado separado, rótulos 'ciências humanas' soltos tirados, fontes corrigidas); travessão lido nas alternativas",
+  "statement_sub": [
+   [
+    "canções Que vivem",
+    "canções  \nQue vivem"
+   ],
+   [
+    "ciências humanas\\n\\n\\*\\*rio 40 graus\\*\\*",
+    "**Rio 40 graus**"
+   ]
+  ],
+  "fontes": [
+   "André Filho e Silva Sobreira, 1935",
+   "Fernanda Abreu, 1992  \nletras.mus.br"
+  ],
+  "texto_sub": [
+   [
+    "�",
+    "–"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " ciências humanas\\Z",
+    ""
+   ]
+  }
+ },
+ "P8572-Q051": {
+  "motivo": "texto e fonte conferidos no recorte; travessão lido nas alternativas; rótulo de área solto tirado da alternativa D",
+  "texto_sub": [
+   [
+    "�",
+    "–"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " ciências humanas\\Z",
+    ""
+   ]
+  }
+ },
+ "P8573-Q031": {
+  "motivo": "figura (reação) refeita a partir do recorte da página, com os nomes dos compostos dentro; rótulos soltos e alternativa D limpos",
+  "alternativas": {
+   "D": "3-aminopentanodioico"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8573_img/P8573-Q031_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O íon oxalacetato participa não só do ciclo de Krebs como também da produção do íon aspartato, segundo a equação abaixo:\n\n{{imgx:1}}\n\nCom base nessa reação, pode-se afirmar que o aspartato é o ânion correspondente ao ácido dicarboxílico denominado:"
+   ]
+  ]
+ },
+ "P8573-Q037": {
+  "motivo": "quadros das equações e potências conferidos na imagem: 10 elevado a menos 23 nas alternativas A e C",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para descrever o comportamento dos gases ideais em função do volume V, da pressão P e da temperatura T, podem ser utilizadas as seguintes equações:\n\n**Equação de Clapeyron**\n\nP × V = n × R × T  \nn – número de mols  \nR – constante dos gases\n\n**Equação de Boltzmann**\n\nP × V = N × k × T  \nN – número de moléculas  \nk – constante de Boltzmann\n\nDe acordo com essas equações, a razão \\(\\frac{R}{k}\\) é aproximadamente igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{6}\\) × 10<sup>–23</sup>",
+   "B": "\\(\\frac{1}{6}\\) × 10<sup>23</sup>",
+   "C": "6 × 10<sup>–23</sup>",
+   "D": "6 × 10<sup>23</sup>"
+  }
+ },
+ "P8573-Q043": {
+  "motivo": "equação do bromo (eteno + Br2 → 1,2-dibromoetano, fórmulas estruturais) recortada da página; alternativa D limpa",
+  "alternativas": {
+   "D": "0,4"
+  },
+  "statement_sub": [
+   [
+    "Br\\ Br\\ \\ \\\nH\\ \\ \\\nH\\ \\ \\\n\\+\\ \\ \\\nBr<sub>2</sub>\\ \\ \\\n\\\\\\(\\\\overline\\{C\\}\\\\\\)\\ C\\ \\ \\\n<sub>→</sub>\\ H\\ C\\ C\\ H\\ \\ \\\nH\\ \\ \\\nH\\ \\ \\\nH\\ H",
+    "{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8573_img/P8573-Q043_x1.png"
+  ]
+ },
+ "P8573-Q047": {
+  "motivo": "conferido no recorte: figura (dois cartões-postais com legendas) inteira; créditos das imagens ficam depois dela"
+ },
+ "P8576-Q001": {
+  "motivo": "texto-base (Eliane Brum, 'Pietro Brun...', questões 01-03) não estava na questão: recortado da página 3 da prova e posto no começo; rótulo solto 'LINGUAGENS' tirado da alternativa D",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8576_base_Q001-003.png"
+  ],
+  "alt_sub": {
+   "D": [
+    "  \\nLINGUAGENS\\Z",
+    ""
+   ]
+  }
+ },
+ "P8576-Q002": {
+  "motivo": "(irmã não pendente) texto-base (Eliane Brum) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8576_base_Q001-003.png"
+  ]
+ },
+ "P8576-Q003": {
+  "motivo": "texto-base (Eliane Brum, citado pelo enunciado, l. 6-7) posto no começo, recortado da página 3; o trecho para as questões 04 e 05 que aparece abaixo no recorte pertence à Q004/Q005 (já ligado)",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8576_base_Q001-003.png"
+  ]
+ },
+ "P8576-Q005": {
+  "motivo": "'releIa/abaIxo' corrigido; imagem 2 (poema de Ana Martins Marques, texto-base das questões 06-08 que vinha logo abaixo no recorte) tirada daqui e rótulo solto 'LINGUAGENS' da alternativa D tirado",
+  "statement_sub": [
+   [
+    "releIa o trecho abaIxo",
+    "Releia o trecho abaixo"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " LINGUAGENS\\n\\n\\{\\{img:2\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8576-Q006": {
+  "motivo": "(irmã não pendente) poema de Ana Martins Marques, texto-base das questões 06-08, que estava só na Q005, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q005_img1.png"
+  ],
+  "fontes": [
+   "ANA MARTINS MARQUES  \n*O livro das semelhanças*. São Paulo: Companhia das Letras, 2015."
+  ]
+ },
+ "P8576-Q007": {
+  "motivo": "(irmã não pendente) poema de Ana Martins Marques (texto-base das questões 06-08) posto no começo do enunciado; rótulo solto 'LINGUAGENS' da alternativa D tirado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q005_img1.png"
+  ],
+  "fontes": [
+   "ANA MARTINS MARQUES  \n*O livro das semelhanças*. São Paulo: Companhia das Letras, 2015."
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*LINGUAGENS\\Z",
+    ""
+   ]
+  }
+ },
+ "P8576-Q008": {
+  "motivo": "poema (que o enunciado cita) posto no começo, vindo da imagem que estava na Q005; a imagem 1 daqui era o texto de Umberto Eco (questões 09-12) e a fonte era a dele: trocadas; rótulo solto da alternativa D tirado",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}\\n\\n",
+    "\n\n"
+   ],
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\n\\nLINGUAGENS\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q005_img1.png"
+  ],
+  "fontes": [
+   "ANA MARTINS MARQUES  \n*O livro das semelhanças*. São Paulo: Companhia das Letras, 2015."
+  ]
+ },
+ "P8576-Q009": {
+  "motivo": "(irmã não pendente) texto de Umberto Eco (texto-base das questões 09-12), que estava só na imagem da Q008, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q008_img1.png"
+  ],
+  "fontes": [
+   "**UMBERTO ECO**  \n**Adaptado de** ***Seis passeios pelos bosques da ficção*****. Tradução: Hildegard Feist. São Paulo: Companhia das Letras, 1994.**"
+  ]
+ },
+ "P8576-Q010": {
+  "motivo": "(irmã não pendente) texto de Umberto Eco (texto-base das questões 09-12), que estava só na imagem da Q008, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q008_img1.png"
+  ],
+  "fontes": [
+   "**UMBERTO ECO**  \n**Adaptado de** ***Seis passeios pelos bosques da ficção*****. Tradução: Hildegard Feist. São Paulo: Companhia das Letras, 1994.**"
+  ]
+ },
+ "P8576-Q011": {
+  "motivo": "(irmã não pendente) texto de Umberto Eco (texto-base das questões 09-12), que estava só na imagem da Q008, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q008_img1.png"
+  ],
+  "fontes": [
+   "**UMBERTO ECO**  \n**Adaptado de** ***Seis passeios pelos bosques da ficção*****. Tradução: Hildegard Feist. São Paulo: Companhia das Letras, 1994.**"
+  ]
+ },
+ "P8576-Q012": {
+  "motivo": "texto de Umberto Eco (que o enunciado cita) posto no começo, vindo da imagem que estava na Q008; a imagem 1 daqui era o texto de Milton Santos (questões 13-16) e a fonte era a dele: trocadas; rótulo solto da alternativa D tirado",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}\\n\\n",
+    "\n\n"
+   ],
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " LINGUAGENS\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q008_img1.png"
+  ],
+  "fontes": [
+   "**UMBERTO ECO**  \n**Adaptado de** ***Seis passeios pelos bosques da ficção*****. Tradução: Hildegard Feist. São Paulo: Companhia das Letras, 1994.**"
+  ]
+ },
+ "P8576-Q013": {
+  "motivo": "(irmã não pendente) texto de Milton Santos (texto-base das questões 13-16), que estava só na imagem da Q012, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q012_img1.png"
+  ],
+  "fontes": [
+   "**MILTON SANTOS**  \n**Adaptado de** ***Por uma outra globalização:*** **do pensamento único à consciência universal. Rio de Janeiro: Record, 2004.**"
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*LINGUAGENS\\Z",
+    ""
+   ]
+  }
+ },
+ "P8576-Q014": {
+  "motivo": "(irmã não pendente) texto de Milton Santos (texto-base das questões 13-16), que estava só na imagem da Q012, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q012_img1.png"
+  ],
+  "fontes": [
+   "**MILTON SANTOS**  \n**Adaptado de** ***Por uma outra globalização:*** **do pensamento único à consciência universal. Rio de Janeiro: Record, 2004.**"
+  ]
+ },
+ "P8576-Q015": {
+  "motivo": "(irmã não pendente) texto de Milton Santos (texto-base das questões 13-16), que estava só na imagem da Q012, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q012_img1.png"
+  ],
+  "fontes": [
+   "**MILTON SANTOS**  \n**Adaptado de** ***Por uma outra globalização:*** **do pensamento único à consciência universal. Rio de Janeiro: Record, 2004.**"
+  ]
+ },
+ "P8576-Q016": {
+  "motivo": "texto de Milton Santos (que o enunciado cita) posto no começo, vindo da imagem da Q012; a imagem 1 daqui era o texto 'Caperucita Roja' das questões de espanhol (movido para elas) e o rótulo solto da alternativa D foi tirado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " espanhol linguagens\\n\\nlinguagens espanhol\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q012_img1.png"
+  ],
+  "fontes": [
+   "**MILTON SANTOS**  \n**Adaptado de** ***Por uma outra globalização:*** **do pensamento único à consciência universal. Rio de Janeiro: Record, 2004.**"
+  ]
+ },
+ "P8576-Q017-ESP": {
+  "motivo": "(irmã não pendente) texto 'Caperucita Roja' (texto-base das questões 17-21 de espanhol), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q016_img1.png"
+  ]
+ },
+ "P8576-Q018-ESP": {
+  "motivo": "(irmã não pendente) texto 'Caperucita Roja' (texto-base das questões 17-21 de espanhol), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q016_img1.png"
+  ]
+ },
+ "P8576-Q019-ESP": {
+  "motivo": "(irmã não pendente) texto 'Caperucita Roja' (texto-base das questões 17-21 de espanhol), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q016_img1.png"
+  ]
+ },
+ "P8576-Q020-ESP": {
+  "motivo": "(irmã não pendente) texto 'Caperucita Roja' (texto-base das questões 17-21 de espanhol), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q016_img1.png"
+  ]
+ },
+ "P8576-Q021-ESP": {
+  "motivo": "texto 'Caperucita Roja' (que o enunciado cita) posto no começo, vindo da imagem da Q016; a imagem 1 daqui era o texto em francês (de outras questões) e foi tirada com o rótulo solto da alternativa D",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " francês linguagens\\n\\nlinguagens francês\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8576/img/Q016_img1.png"
+  ]
+ },
+ "P8576-Q029": {
+  "motivo": "conjunto A = {0,...,9} lido no recorte e transcrito em LaTeX no lugar da imagem; rótulo solto da alternativa D tirado",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "\\(A = \\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8576-Q034": {
+  "motivo": "gráfico C x θ conferido (inteiro, com eixos e valores 20 e 40 a 50 ºC); rótulo solto da alternativa D tirado",
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8576-Q046": {
+  "motivo": "texto-base em imagem (com título e fonte dentro) conferido no recorte; nada a mudar"
+ },
+ "P8576-Q049": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte (Ata da OAB) fica na legenda; nada a mudar"
+ },
+ "P8576-Q053": {
+  "motivo": "charge, legenda e citação de Rodrigues Alves conferidas na imagem; fonte na legenda; nada a mudar"
+ },
+ "P8576-Q055": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte na legenda; nada a mudar"
+ },
+ "P8576-Q056": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte na legenda; nada a mudar"
+ },
+ "P8576-Q059": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte na legenda; nada a mudar"
+ },
+ "P8576-Q057": {
+  "motivo": "texto-base em imagem conferido; início da Q058 que tinha grudado na alternativa D tirado",
+  "alt_sub": {
+   "D": [
+    "(?s) O século XXI tem assistido.*",
+    ""
+   ]
+  }
+ },
+ "P8577-Q001": {
+  "motivo": "texto-base (Machado de Assis, 'Esaú e Jacó', questões 01-04) não estava na questão: recortado da página 2 da prova e posto no começo; Q001 conferida",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8577_base_Q001-004.png"
+  ]
+ },
+ "P8577-Q002": {
+  "motivo": "(irmã não pendente) texto-base de Machado de Assis (questões 01-04) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8577_base_Q001-004.png"
+  ]
+ },
+ "P8577-Q003": {
+  "motivo": "(irmã não pendente) texto-base de Machado de Assis (questões 01-04) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8577_base_Q001-004.png"
+  ]
+ },
+ "P8577-Q004": {
+  "motivo": "texto de Machado de Assis (citado pelo enunciado) posto no começo; a imagem 1 daqui (texto de Francisco Bosco, questões 05-08) e a fonte dele foram tiradas, junto com os rótulos soltos 'LINGUAGENS' da alternativa D",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}\\n\\n",
+    "\n\n"
+   ],
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "  \\nLINGUAGENS\\n\\nLINGUAGENS\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8577_base_Q001-004.png"
+  ],
+  "fontes": []
+ },
+ "P8577-Q005": {
+  "motivo": "(irmã não pendente) texto de Francisco Bosco (questões 05-08), que estava só na imagem da Q004, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q004_img1.png"
+  ],
+  "fontes": [
+   "**FRANCISCO BOSCO**  \n**Adaptado de** ***Alta ajuda.*** **Rio de Janeiro: Foz, 2012.**"
+  ]
+ },
+ "P8577-Q006": {
+  "motivo": "(irmã não pendente) texto de Francisco Bosco (questões 05-08), que estava só na imagem da Q004, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q004_img1.png"
+  ],
+  "fontes": [
+   "**FRANCISCO BOSCO**  \n**Adaptado de** ***Alta ajuda.*** **Rio de Janeiro: Foz, 2012.**"
+  ]
+ },
+ "P8577-Q007": {
+  "motivo": "(irmã não pendente) texto de Francisco Bosco (questões 05-08), que estava só na imagem da Q004, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q004_img1.png"
+  ],
+  "fontes": [
+   "**FRANCISCO BOSCO**  \n**Adaptado de** ***Alta ajuda.*** **Rio de Janeiro: Foz, 2012.**"
+  ]
+ },
+ "P8577-Q008": {
+  "motivo": "(irmã não pendente) texto de Francisco Bosco posto no começo; a tirinha da Mafalda (imagem 1, da Q009-Q011) que estava colada na alternativa D saiu daqui",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q004_img1.png"
+  ],
+  "fontes": [
+   "**FRANCISCO BOSCO**  \n**Adaptado de** ***Alta ajuda.*** **Rio de Janeiro: Foz, 2012.**"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    " LINGUAGENS\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  }
+ },
+ "P8577-Q009": {
+  "motivo": "(irmã não pendente) tirinha da Mafalda (questões 09-11), que estava só na Q008, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q008_img1.png"
+  ]
+ },
+ "P8577-Q010": {
+  "motivo": "(irmã não pendente) tirinha da Mafalda (questões 09-11), que estava só na Q008, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q008_img1.png"
+  ]
+ },
+ "P8577-Q011": {
+  "motivo": "tirinha da Mafalda (que o enunciado analisa) posto no começo, vinda da imagem da Q008; a imagem 1 daqui (texto de Mia Couto, questões 12-16) e a fonte dele foram tiradas, com o rótulo solto da alternativa D",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}\\n\\n",
+    "\n\n"
+   ],
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "  \\nLINGUAGENS\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q008_img1.png"
+  ],
+  "fontes": []
+ },
+ "P8577-Q012": {
+  "alt_sub": {
+   "D": [
+    "\\s*LINGUAGENS\\Z",
+    ""
+   ]
+  },
+  "motivo": "(irmã não pendente) texto de Mia Couto (questões 12-16), que estava só na imagem da Q011, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q011_img1.png"
+  ],
+  "fontes": [
+   "**MIA COUTO**  \n**Adaptado de fronteiras.com, 10/08/2014.**"
+  ]
+ },
+ "P8577-Q013": {
+  "motivo": "(irmã não pendente) texto de Mia Couto (questões 12-16), que estava só na imagem da Q011, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q011_img1.png"
+  ],
+  "fontes": [
+   "**MIA COUTO**  \n**Adaptado de fronteiras.com, 10/08/2014.**"
+  ]
+ },
+ "P8577-Q014": {
+  "motivo": "(irmã não pendente) texto de Mia Couto (questões 12-16), que estava só na imagem da Q011, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q011_img1.png"
+  ],
+  "fontes": [
+   "**MIA COUTO**  \n**Adaptado de fronteiras.com, 10/08/2014.**"
+  ]
+ },
+ "P8577-Q015": {
+  "motivo": "(irmã não pendente) texto de Mia Couto (questões 12-16), que estava só na imagem da Q011, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q011_img1.png"
+  ],
+  "fontes": [
+   "**MIA COUTO**  \n**Adaptado de fronteiras.com, 10/08/2014.**"
+  ]
+ },
+ "P8577-Q016": {
+  "motivo": "texto de Mia Couto (citado pelas alternativas) posto no começo, vindo da imagem da Q011; a imagem 1 daqui (texto em espanhol, das questões de espanhol) foi tirada com o rótulo solto da alternativa D",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " espanhol linguagens\\n\\nlinguagens espanhol\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q011_img1.png"
+  ],
+  "fontes": [
+   "**MIA COUTO**  \n**Adaptado de fronteiras.com, 10/08/2014.**"
+  ]
+ },
+ "P8577-Q017-ESP": {
+  "motivo": "(irmã não pendente) texto em espanhol (questões 17-21), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q016_img1.png"
+  ]
+ },
+ "P8577-Q018-ESP": {
+  "motivo": "(irmã não pendente) texto em espanhol (questões 17-21), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q016_img1.png"
+  ]
+ },
+ "P8577-Q019-ESP": {
+  "motivo": "(irmã não pendente) texto em espanhol (questões 17-21), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q016_img1.png"
+  ]
+ },
+ "P8577-Q020-ESP": {
+  "motivo": "(irmã não pendente) texto em espanhol (questões 17-21), que estava só na imagem da Q016, posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q016_img1.png"
+  ]
+ },
+ "P8577-Q021-ESP": {
+  "motivo": "texto em espanhol (citado pelo enunciado) posto no começo, vindo da imagem da Q016; a imagem 1 daqui (texto em francês, de outras questões) foi tirada com o rótulo solto da alternativa D",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " francês linguagens\\n\\nlinguagens francês\\n\\n\\{\\{img:1\\}\\}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2017/P8577/img/Q016_img1.png"
+  ]
+ },
+ "P8577-Q025": {
+  "motivo": "matriz A(nx9) conferida na imagem (inteira, com as 4 linhas e reticências); nada a mudar"
+ },
+ "P8577-Q029": {
+  "motivo": "conferido no recorte; rótulo solto de área tirado da alternativa D (o texto-base da Q030 que vem abaixo já está ligado à Q030)",
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8577-Q039": {
+  "motivo": "gráfico de musculatura conferido (inteiro); rótulo solto de área tirado da alternativa D",
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8577-Q041": {
+  "motivo": "imagem com as duas equações (dissolução e recuperação) conferida; rótulo solto de área tirado da alternativa D",
+  "alt_sub": {
+   "D": [
+    " CIênCIas da natureza\\Z",
+    ""
+   ]
+  }
+ },
+ "P8577-Q046": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte na legenda; nada a mudar"
+ },
+ "P8577-Q047": {
+  "motivo": "cartazes de Berlim 1936 e Tóquio 1964 conferidos (imagem inteira com os dois créditos); legenda www.tutoriart.com.br mantida; nada a mudar"
+ },
+ "P8577-Q048": {
+  "motivo": "foto de Mariana e texto-base conferidos na imagem; fonte na legenda; nada a mudar"
+ },
+ "P8577-Q050": {
+  "motivo": "foto e texto-base conferidos; título da figura da Q051 que grudou no fim da alternativa D tirado",
+  "alt_sub": {
+   "D": [
+    " disTriBuição das pessoas que vivem com menos de um dólar por dia\\Z",
+    ""
+   ]
+  }
+ },
+ "P8577-Q052": {
+  "motivo": "as duas letras de música (imagens 1 e 2) conferidas e completas; nada a mudar"
+ },
+ "P8577-Q053": {
+  "motivo": "mapa e texto-base conferidos na imagem; fonte na legenda; nada a mudar"
+ },
+ "P8577-Q054": {
+  "motivo": "mapa conferido (inteiro, com legendas); título em caixa baixa/mista corrigido para o título lido no recorte",
+  "statement_sub": [
+   [
+    "\\AimporTância do invesTimenTo exTerno direTo de origem chinesa enTre 2005 e 2013",
+    "**IMPORTÂNCIA DO INVESTIMENTO EXTERNO DIRETO DE ORIGEM CHINESA ENTRE 2005 E 2013**"
+   ]
+  ]
+ },
+ "P8577-Q055": {
+  "motivo": "mapa do IPS do Rio e texto conferidos na imagem; fonte na legenda; nada a mudar"
+ },
+ "P8577-Q056": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte na legenda; nada a mudar"
+ },
+ "P8577-Q057": {
+  "motivo": "gráfico conferido (inteiro, com eixos); título lido no recorte ('Ampliação da ONU')",
+  "statement_sub": [
+   [
+    "\\Aampliação da onu",
+    "**AMPLIAÇÃO DA ONU**"
+   ]
+  ]
+ },
+ "P8577-Q059": {
+  "motivo": "texto-base em imagem conferido no recorte; fonte na legenda; nada a mudar"
+ },
+ "P8580-Q001": {
+  "motivo": "foto e texto da reportagem (Star Trek) conferidos no recorte; o 'texto base' solto era só o rótulo; nada a mudar"
+ },
+ "P8580-Q006": {
+  "motivo": "desenhos (reta s com A e B; letra R e as 4 alternativas) recortados do recorte da página e postos como imagens; texto solto ('s', 'A ↔ B', 'R') e o início da Q007 que grudou na alternativa D tirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerando o conceito de simetria, observe o desenho abaixo:\n\n{{imgx:1}}\n\nOs pontos A e B são simétricos em relação à reta s, quando s é a mediatriz do segmento AB. Observe este novo desenho:\n\n{{imgx:2}}\n\nEm relação à reta s, a imagem simétrica da letra R apresentada no desenho é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:3}}",
+   "B": "{{imgx:4}}",
+   "C": "{{imgx:5}}",
+   "D": "{{imgx:6}}"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_fig1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_fig2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q006_D.png"
+  ]
+ },
+ "P8580-Q032": {
+  "motivo": "figura conferida; alternativas C (raiz de S1·S2) e D (raiz de (S1)²+(S2)²) lidas no recorte e transcritas em LaTeX; imagens 2 e 3 (as alternativas recortadas) e o rótulo 'matemática' tirados",
+  "alternativas": {
+   "C": "\\(\\sqrt{S_{1}\\,S_{2}}\\)",
+   "D": "\\(\\sqrt{(S_{1})^{2}\\,+\\,(S_{2})^{2}}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P8580-Q035": {
+  "motivo": "figura (4 retângulos) conferida e inteira; rótulos soltos I, II, III, IV (que estão sob as figuras no original) reunidos numa linha de legenda depois da imagem",
+  "statement_sub": [
+   [
+    "I  \\nII\\n\\nIII\\n\\nIV\\n\\n\\{\\{img:1\\}\\}",
+    "{{img:1}}\n\n*(figuras I, II, III e IV, da esquerda para a direita)*"
+   ]
+  ]
+ },
+ "P8580-Q049": {
+  "motivo": "os dois mapas (empregos de imigrantes e desemprego nos EUA) conferidos, inteiros e com legendas; fontes na legenda; nada a mudar"
+ },
+ "P8580-Q053": {
+  "motivo": "gráfico recortado inteiro da página (título, eixos, legenda litoral/interior e fonte, que faltavam na imagem) e rótulos soltos tirados; texto da Convenção refeito sem as intrusões",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**CONVENÇÃO RATIFICADA PELO BRASIL EM 2004**\n\nAplica-se aos povos tribais em países independentes, cujas condições culturais, sociais e econômicas os distingam de outros setores da coletividade nacional, e que estejam regidos, total ou parcialmente, por seus próprios costumes ou tradições; aos povos em países independentes, considerados indígenas pelo fato de descenderem de populações que habitavam o país ou uma região geográfica na época da conquista ou da colonização. A consciência de sua identidade indígena ou tribal deverá ser considerada como critério fundamental para determinar os grupos aos que se aplicam as disposições da presente Convenção.\n\n{{fonte:1}}\n\n{{imgx:1}}\n\nA partir do exposto no texto, a mudança nos dados demográficos apresentados no gráfico entre 2000 e 2010 está associada à seguinte atitude:"
+   ]
+  ],
+  "fontes": [
+   "ORGANIZAÇÃO INTERNACIONAL DO TRABALHO, 1989.  \nAdaptado de planalto.gov.br."
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8580-Q053_grafico.png"
+  ]
+ },
+ "P8580-Q057": {
+  "motivo": "primeira frase do enunciado ('A integração da União Europeia começou oficialmente em 1957 e durante décadas houve um') que estava perdida recolocada; crédito da charge (cvce.eu) posto sob a imagem; imagem conferida",
+  "statement_sub": [
+   [
+    "\\Amovimento contínuo",
+    "A integração da União Europeia começou oficialmente em 1957 e durante décadas houve um movimento contínuo"
+   ],
+   [
+    "\\{\\{img:1\\}\\}\\n\\n\\*\\*2016\\*\\*",
+    "{{img:1}}\n\nAdaptado de cvce.eu.\n\n**2016**"
+   ]
+  ],
+  "fontes": [
+   "Adaptado de g1.globo.com."
+  ]
+ },
+ "P8581-Q001": {
+  "motivo": "árvore genealógica e texto conferidos no recorte; título corrigido para maiúsculas/minúsculas normais; rótulo solto 'texto base' tirado da alternativa D",
+  "statement_sub": [
+   [
+    "\\*\\*Árvore GenealóGica: a linhaGem dos homens modernos\\*\\*",
+    "**ÁRVORE GENEALÓGICA: A LINHAGEM DOS HOMENS MODERNOS**"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " texto base\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q015": {
+  "motivo": "(irmã não pendente) enunciado completo restaurado ('Ao abordar estratégias... Em relação às falas silenciadas...'); o trecho 'essa dimensão do qualquer um (l. 32)' é da Q016",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao abordar estratégias de silenciamento, o autor considera que uma delas seria mais astuta.\n\nEm relação às falas silenciadas, essa estratégia consiste em:"
+   ]
+  ]
+ },
+ "P8581-Q016": {
+  "motivo": "a frase 'Ao abordar estratégias de silenciamento...' era da Q015 e saiu; a imagem 1 (manuscrito de Clarice Lispector) é da Q017 e foi tirada daqui; rótulo solto 'linguagens' da alternativa D tirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "***essa dimensão do “qualquer um” que faz parte de cada um de nós.*** (*l*. 32)\n\nNo parágrafo final, o uso da expressão indefinida destaca a seguinte tese presente na argumentação do autor:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    " linguagens\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q017": {
+  "motivo": "manuscrito 'Tudo no mundo começou com um sim...' (que estava na imagem da Q016) posto no lugar do {{img:1}} vazio; cabeçalho corrigido para maiúsculas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{img:1\\}\\}",
+    "**AS QUESTÕES 17 A 24 REFEREM-SE AO ROMANCE** ***A HORA DA ESTRELA*****,**  \n**DE CLARICE LISPECTOR.**\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2018/P8581/img/Q016_img1.png"
+  ]
+ },
+ "P8581-Q032": {
+  "motivo": "os dois gráficos de pizza e a legenda conferidos na imagem; rótulos soltos 'Cirurgias totais' / 'Cirurgias em homens' (que são títulos dos gráficos) mantidos junto da imagem",
+  "statement_sub": [
+   [
+    "Cirurgias totais\\n\\nCirurgias em homens\\n\\n\\{\\{img:1\\}\\}",
+    "{{img:1}}\n\n*(gráficos: «Cirurgias totais», à esquerda, e «Cirurgias em homens», à direita)*"
+   ]
+  ]
+ },
+ "P8581-Q033": {
+  "motivo": "fração 1/9 e alternativas lidas no recorte: enunciado 'volume da pirâmide ABCP seja exatamente 1/9 do volume total do prisma'; alternativas A h/9, B h/3, C 2h/3, D 5h/6 (as A e B estavam quebradas)",
+  "statement_sub": [
+   [
+    "(?s)seja\\n\\n1  \\nexatamente do volume total do prisma\\.\\n\\n9\\n\\nLogo, a medida de \\\\\\(\\\\overline\\{AP\\}\\\\\\) é igual a:\\n\\nh\\Z",
+    "seja exatamente \\(\\frac{1}{9}\\) do volume total do prisma.\n\nLogo, a medida de \\(\\overline{AP}\\) é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{h}{9}\\)",
+   "B": "\\(\\frac{h}{3}\\)"
+  },
+  "alt_sub": {
+   "D": [
+    " matemática\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q052": {
+  "motivo": "os cinco mapas (1888 a 2007) e a legenda dos municípios conferidos, inteiros; fonte na legenda; rótulo solto de área tirado da alternativa D",
+  "alt_sub": {
+   "D": [
+    " ciências humanas\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q058": {
+  "motivo": "as duas fotos (velório das 19 vítimas e ato às 10 vítimas) conferidas, inteiras, com legendas; fonte 'agenciabrasil.ebc.com.br' fica entre o texto e a imagem; rótulo solto de área tirado da alternativa D",
+  "alt_sub": {
+   "D": [
+    " ciências humanas\\Z",
+    ""
+   ]
+  }
+ },
+ "P8584-Q001": {
+  "motivo": "texto-base 'Três teses sobre o avanço da febre amarela' (Nathalia Passarinho) não estava na questão: recortado da página 3 da prova e posto no começo; rótulo solto 'texto base' conferido",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ]
+ },
+ "P8584-Q007": {
+  "motivo": "(irmã não pendente) texto-base 'Três teses sobre o avanço da febre amarela' (a questão pergunta sobre suas frases/parágrafos) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ]
+ },
+ "P8584-Q008": {
+  "motivo": "(irmã não pendente) texto-base 'Três teses sobre o avanço da febre amarela' (a questão pergunta sobre suas frases/parágrafos) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ]
+ },
+ "P8584-Q009": {
+  "motivo": "(irmã não pendente) texto-base 'Três teses sobre o avanço da febre amarela' (a questão pergunta sobre suas frases/parágrafos) posto no começo do enunciado",
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8584_base_Q001.png"
+  ],
+  "alt_sub": {
+   "D": [
+    " TEXTO BASE\\Z",
+    ""
+   ]
+  }
+ },
+ "P8584-Q011": {
+  "motivo": "fórmulas estruturais conferidas na imagem (4 estruturas inteiras); nomes das substâncias, que ficaram soltos fora da imagem, reunidos numa legenda em ordem da esquerda para a direita; rótulo de área tirado da alternativa D",
+  "statement_sub": [
+   [
+    "Citronelol  \\nCitronelal  \\nGeraniol\\n\\nLimoneno",
+    "*(da esquerda para a direita: citronelol, citronelal, geraniol e limoneno)*"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " LINGUAGENS\\Z",
+    ""
+   ]
+  }
+ },
+ "P8584-Q029": {
+  "motivo": "gráfico 'Média de desempregados por ano' conferido (inteiro, com valores 6,7 e 11,8 milhões); fonte IBGE mantida; nada a mudar"
+ },
+ "P8584-Q031": {
+  "motivo": "círculo conferido; coordenadas lidas no recorte: A (−1/2, √3/2), B (−1/2, √2/2), C (−√3/2, 1/2), D (−√2/2, 1/2), transcritas em LaTeX; resto solto do enunciado tirado",
+  "statement_sub": [
+   [
+    "\\n\\n\\( , \\\\\\(\\\\overline\\{3\\}\\\\\\)\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left(-\\frac{1}{2},\\ \\frac{\\sqrt{3}}{2}\\right)\\)",
+   "B": "\\(\\left(-\\frac{1}{2},\\ \\frac{\\sqrt{2}}{2}\\right)\\)",
+   "C": "\\(\\left(-\\frac{\\sqrt{3}}{2},\\ \\frac{1}{2}\\right)\\)",
+   "D": "\\(\\left(-\\frac{\\sqrt{2}}{2},\\ \\frac{1}{2}\\right)\\)"
+  }
+ },
+ "P8585-Q001": {
+  "motivo": "texto-base (letra da canção) e Q001 conferidos no recorte; 'TEXTO BASE' era só rodapé da página, removido da alternativa D",
+  "alternativas": {
+   "D": "descontinuidade"
+  }
+ },
+ "P8585-Q007": {
+  "motivo": "potências das alternativas conferidas no recorte (10 elevado a 3, 4, 5, 6); rodapé removido; gabarito não alterado",
+  "alternativas": {
+   "A": "10<sup>3</sup>",
+   "B": "10<sup>4</sup>",
+   "C": "10<sup>5</sup>",
+   "D": "10<sup>6</sup>"
+  },
+  "statement_sub": [
+   [
+    "o\\ que\\ não\\ é\\\n\\\npercebido",
+    "o que não é percebido"
+   ]
+  ]
+ },
+ "P8585-Q010": {
+  "motivo": "figura (prisma com raios e ângulo θ) está inteira e na posição certa; rodapé 'LINGUAGENS' removido da alternativa D",
+  "alternativas": {
+   "D": "120º"
+  }
+ },
+ "P8585-Q029": {
+  "motivo": "tabela cortada no extrator (faltava Kuwait 3,0/3,4): refeita a partir do recorte, com título; rótulo solto removido",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8585_img/P8585-Q029_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nDe acordo com a projeção apresentada na tabela, no período de 2011 a 2020, o país com maior aumento percentual na produção de petróleo seria o Iraque.\n\nO segundo país com maior aumento percentual seria:"
+   ]
+  ]
+ },
+ "P8585-Q037": {
+  "motivo": "figura do gel de eletroforese estava só com um pedaço (barras de legenda); refeita a partir do recorte, com os rótulos Mãe/Pai/Filhos dentro",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8585_img/P8585-Q037_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "Mãe\\ Pai\\ \\ \\\nFilho\\ 1\\ \\ \\\nFilho\\ 2\\ \\ \\\nFilho\\ 3\\ \\ \\\nFilho\\ 4\\\n\\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P8585-Q041": {
+  "motivo": "conferido no recorte: gráfico inteiro; 'tempo (s)' é o título do eixo x, que fica logo abaixo da figura"
+ },
+ "P8588-Q001": {
+  "motivo": "alternativas A–D refeitas (cada mapa de rota na letra certa: A=img1, B=img3, C=img2, D=img4, conferido nas imagens); rodapé 'TEXTO BASE' removido; texto-base conferido",
+  "alternativas_lista": [
+   [
+    "A",
+    "Cristóvão Colombo (1492)\n\n{{img:1}}"
+   ],
+   [
+    "B",
+    "Vasco da Gama (1497-1498)\n\n{{img:3}}"
+   ],
+   [
+    "C",
+    "Américo Vespúcio (1498-1499)\n\n{{img:2}}"
+   ],
+   [
+    "D",
+    "Fernão de Magalhães (1519-1522)\n\n{{img:4}}"
+   ]
+  ]
+ },
+ "P8588-Q034": {
+  "motivo": "conferido no recorte: figura do cone inteira; rodapé 'CIÊNCIAS DA NATUREZA' removido da alternativa D",
+  "alternativas": {
+   "D": "20π"
+  }
+ },
+ "P8589-Q001": {
+  "motivo": "conferido no recorte: enunciado e alternativas completos; 'TEXTO BASE' era só rótulo de rodapé da página"
+ },
+ "P8589-Q009": {
+  "motivo": "conferido no recorte: mapa inteiro com legenda e título; fontes depois da figura; rodapé 'LINGUAGENS' removido da alternativa D",
+  "alternativas": {
+   "D": "acentuada fragmentação fundiária da propriedade rural"
+  }
+ },
+ "P8589-Q041": {
+  "motivo": "conferido no recorte: glicose (img1) + hemoglobina ⇌ glicada + H2O (img2) na ordem certa; rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "aldeído"
+  }
+ },
+ "P8589-Q050": {
+  "motivo": "conferido no recorte: charge inteira; 'digital.bbm.usp.br' é o crédito, que fica logo abaixo da imagem (posição certa)"
+ },
+ "P8589-Q053": {
+  "motivo": "figura estava cortada (sem títulos e legendas): refeita a partir do recorte da página (duas imagens com títulos e créditos)",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8589_img/P8589-Q053_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\n\\{\\{fonte:1\\}\\}\\\n\\\n",
+    "{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P8593-Q001": {
+  "motivo": "conferido no recorte: Q001 completa; 'texto base' era só rótulo de rodapé da página"
+ },
+ "P8593-Q025": {
+  "motivo": "parágrafo partido no meio da frase ('sobre' / 'uma') juntado; hífens (choca-se, chocando-se) conferidos no recorte; rodapé 'biologia' removido da alternativa D",
+  "alternativas": {
+   "D": "\\(\\frac{7}{12}\\)"
+  },
+  "statement_sub": [
+   [
+    "sobre\\\n\\\numa\\ superfície",
+    "sobre uma superfície"
+   ]
+  ]
+ },
+ "P8593-Q041": {
+  "motivo": "tabela das densidades e as 4 alternativas (pares de tubos de ensaio) refeitas a partir do recorte; frase final do enunciado ('Tendo em vista...') que faltava incluída",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x4.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8593_img/P8593-Q041_x5.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para uma experiência de misturas, há três líquidos disponíveis em um laboratório: X, Y e Z. Em dois recipientes transparentes, foram adicionados volumes iguais de dois desses líquidos, à temperatura ambiente. Observe a tabela:\n\n{{imgx:1}}\n\nTendo em vista as propriedades dos líquidos, as misturas heterogêneas possíveis são as representadas em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:2}}",
+   "B": "{{imgx:3}}",
+   "C": "{{imgx:4}}",
+   "D": "{{imgx:5}}"
+  }
+ },
+ "P8593-Q050": {
+  "motivo": "conferido no recorte: mapa inteiro (título, legendas); crédito na fonte depois da figura; rodapé 'geografia' removido da alternativa D",
+  "alternativas": {
+   "D": "britânico"
+  }
+ },
+ "P8593-Q052": {
+  "motivo": "conferido no recorte: figura com os dois mapas inteiros (máxima e mínima anual); rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "latitude e continentalidade"
+  }
+ },
+ "P8593-Q053": {
+  "motivo": "marcador de imagem quebrado ('{img:1}}') consertado; título 'ETNIAS NO AFEGANISTÃO' posto acima do mapa; texto-base com maiúsculas corrigidas (estava em versaletes); rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "Vietnã"
+  },
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "ETNIAS NO AFEGANISTÃO\n\n{{img:1}}\n\nAqui está um mapa do Afeganistão. A primeira pergunta que ele suscita é: por que o Afeganistão existe? O país contém cerca de uma dúzia de grupos étnicos, cuja distribuição é mostrada aqui de forma simplificada. Devem-se ter em mente também as divisões tribais afegãs, que se subdividem em numerosos clãs e grupos familiares menores.\n\n{{fonte:1}}\n\nA partir do mapa e do texto, depreende-se a dificuldade de construção de uma identidade nacional em contextos socioespaciais como o afegão. Entretanto, há um país asiático, com diversidade semelhante, que logrou preservar sua unidade territorial e seu regime democrático desde sua independência.  \nEsse país asiático é:"
+   ]
+  ]
+ },
+ "P8593-Q059": {
+  "motivo": "conferido no recorte: figura com as duas fotos e legendas inteira; fonte depois dela; rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "garantir investimentos estrangeiros"
+  }
+ },
+ "P8595-Q001": {
+  "motivo": "conferido no recorte: 'TEXTO BASE' era só rótulo de rodapé; frase partida em dois parágrafos ('chamar' / '“humanidade”') juntada",
+  "statement_sub": [
+   [
+    "chamar\\\n\\\n“humanidade”",
+    "chamar “humanidade”"
+   ]
+  ]
+ },
+ "P8595-Q020": {
+  "motivo": "fórmulas lidas no recorte: 0 ≤ α < π/2, cos α = 4/5, sen(2π − α); alternativas A e B (frações) refeitas; rodapé 'MATEMÁTICA' removido da D",
+  "alternativas": {
+   "D": "\\(\\frac{–1}{2}\\)",
+   "A": "\\(\\frac{3}{5}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{–3}{5}\\)"
+  },
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o ângulo central α do círculo trigonométrico a seguir:\n\n{{img:1}}\n\nAdmitindo que \\(0 \\le \\alpha < \\frac{\\pi}{2}\\) e \\(\\cos \\alpha = \\frac{4}{5}\\), o valor de \\(\\operatorname{sen}(2\\pi - \\alpha)\\) é igual a:"
+   ]
+  ]
+ },
+ "P8595-Q022": {
+  "motivo": "letras soltas dos vértices removidas (já estão dentro das figuras); alternativas lidas no recorte: 1/6, 1/5, 1/4, 1/3 (D estava vazia)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cubo de base ABCD, com arestas laterais AE, BF, CG e DH, foi seccionado por um plano BDG, como indica o esquema:\n\n{{img:1}}\n\nCom a secção do cubo, formou-se o sólido S, de vértices BCDG, representado a seguir:\n\n{{img:2}}\n\nSabendo que o cubo tem aresta 1, o volume do sólido S é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{6}\\)",
+   "B": "\\(\\frac{1}{5}\\)",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{3}\\)"
+  }
+ },
+ "P8595-Q023": {
+  "motivo": "equação lida no recorte: x + x/3 + x/9 + ... = 18, x ∈ ℝ; cabeçalho 'MATEMÁTICA' solto removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a seguinte equação:\n\n\\(x + \\frac{x}{3} + \\frac{x}{9} + \\ldots = 18,\\ x \\in \\mathbb{R}\\)\n\nSabendo que o primeiro membro dessa equação é a soma dos termos de uma progressão geométrica infinita, o valor de x é igual a:"
+   ]
+  ]
+ },
+ "P8595-Q037": {
+  "motivo": "tabela conferida com o recorte (4 aparelhos, potências e tensões batem); rodapé 'FÍSICA' removido da alternativa D",
+  "alternativas": {
+   "D": "chuveiro elétrico"
+  }
+ },
+ "P8595-Q039": {
+  "motivo": "figura do escorrega estava sem a marcação de altura ('2,0 m' e linhas pontilhadas): refeita a partir do recorte; rótulo solto removido; rodapé removido da D",
+  "alternativas": {
+   "D": "8,0"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q039_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\n2,0\\ m",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P8595-Q053": {
+  "motivo": "climogramas A–D refeitos como imagens a partir do recorte (a extração tinha só 3 figuras e alternativa A com lixo); estrofes da letra separadas; '(B)' solto removido",
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8595_img/P8595-Q053_x4.png"
+  ],
+  "statement_sub": [
+   [
+    "\\\n\\\n\\(B\\)",
+    ""
+   ],
+   [
+    "era\\ carnaval\\ No\\ fogo",
+    "era carnaval\n\nNo fogo"
+   ],
+   [
+    "até\\ melhorar\\ \\ \\\nChoveu",
+    "até melhorar\n\nChoveu"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ]
+  ]
+ },
+ "P8595-Q058": {
+  "motivo": "conferido no recorte: gráfico (img1) e legenda (img2) inteiros, título acima e fonte depois"
+ },
+ "P8598-Q001": {
+  "motivo": "conferido no recorte: 'TEXTO BASE' era só rótulo de rodapé da página"
+ },
+ "P8598-Q004": {
+  "motivo": "enunciado estava contaminado com o começo da questão 5 (parágrafo 'O próprio conceito de tempo...' e alternativa A com texto de outra questão): removido; alternativas A–D refeitas com as 4 fotos na ordem certa (A=img2 Lapa, B=img1 Brasília, C=img3, D=img4, conferido nas imagens)",
+  "statement_sub": [
+   [
+    "\\*\\*\\*O\\ próprio\\ conceito\\ de\\ tempo\\ passou\\ por\\ revoluções\\.\\ Até\\ o\\ começo\\ do\\ século\\ 20,\\ a\\ física\\ o\\*\\*\\*\\\n\\\n",
+    ""
+   ],
+   [
+    "\\\n\\\n\\(B\\)",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:2}}"
+   ],
+   [
+    "B",
+    "{{img:1}}"
+   ],
+   [
+    "C",
+    "{{img:3}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ]
+  ]
+ },
+ "P8598-Q032": {
+  "motivo": "gráfico conferido; '5' solto no fim do enunciado (é o rótulo do eixo, já dentro da figura) removido; alternativas lidas no recorte: 5/2, 3, 7/2, 4; rodapé removido",
+  "statement_sub": [
+   [
+    "cujo\\ valor\\ é:\\\n\\\n5",
+    "cujo valor é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{5}{2}\\)",
+   "B": "3",
+   "C": "\\(\\frac{7}{2}\\)",
+   "D": "4"
+  }
+ },
+ "P8598-Q047": {
+  "motivo": "a imagem tinha o título e o texto ao lado dentro dela: foto recortada só com crédito, título e parágrafos transcritos na ordem; alternativa D limpa (tinha começo da questão seguinte)",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q047_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\nIanomâmi\\.\\ Talvez\\ você\\ nunca\\ tenha\\ ouvido\\ falar\\ nesse\\ nome\\.\\ Pois\\ saiba\\ que\\\n\\\na\\ proteger",
+    "**NÃO DEIXEM ACABAR COM OS IANOMÂMIS**\n\n{{imgx:1}}\n\nIanomâmi. Talvez você nunca tenha ouvido falar nesse nome. Pois saiba que é o nome genérico de cerca de 8 400 brasileiros, gente boa que vive em 203 cabanas, no interior da floresta tropical, bem na fronteira com a Venezuela. Formam 14% da população de Roraima e encontram-se ainda no Amazonas.\n\nOs ianomâmis correm no momento um grande risco e estão precisando de você. Cabe a você interessar-se pelo projeto de um grupo de antropólogos, juristas, médicos e jornalistas, que visa a proteger"
+   ]
+  ],
+  "alternativas": {
+   "D": "lucratividade de empresas privadas"
+  }
+ },
+ "P8598-Q050": {
+  "motivo": "começo do texto-base ('Segundo as projeções da ONU, a população mundial') que faltava incluído; título 'MEGACIDADES NO MUNDO' fica acima do mapa (posição certa), mapa e legenda inteiros",
+  "statement_sub": [
+   [
+    "\\A",
+    "Segundo as projeções da Organização das Nações Unidas (ONU), a população mundial "
+   ]
+  ]
+ },
+ "P8598-Q051": {
+  "motivo": "conferido no recorte: cartaz inteiro, crédito 'memorialdademocracia.com.br' logo abaixo; alternativa D limpa (tinha título da questão seguinte)",
+  "alternativas": {
+   "D": "supervisão administrativa da mão de obra, de treinamentos e da terceirização"
+  }
+ },
+ "P8598-Q054": {
+  "motivo": "começo do texto ('Há quem desdenhe das imagens...') que faltava incluído; alternativas A–D refeitas como imagens recortadas da página (cada pintura com sua legenda); lixo na alternativa A removido",
+  "statement_sub": [
+   [
+    "\\A",
+    "Há quem desdenhe das imagens e das representações visuais. Há quem alegue que elas não "
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x1.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x2.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x3.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8598_img/P8598-Q054_x4.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ]
+  ]
+ },
+ "P8599-Q001": {
+  "motivo": "conferido no recorte: 'TEXTO BASE' era só rótulo de rodapé"
+ },
+ "P8599-Q041": {
+  "motivo": "a imagem pequena era a seta da reação (→): trocada por '→' no texto da equação; rodapé removido da alternativa D",
+  "statement_sub": [
+   [
+    "\\ \\(g\\)\\ P<sub>4</sub>O<sub>10</sub>\\ \\(s\\)\\\n\\\n\\{\\{img:1\\}\\}",
+    " (g) → P<sub>4</sub>O<sub>10</sub> (s)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8599-Q053": {
+  "motivo": "título do gráfico que faltava incluído ('Custo médio de envio de um contêiner...' + '(em dólares)'); gráfico inteiro; rodapé da questão seguinte removido da alternativa D",
+  "statement_sub": [
+   [
+    "\\(em\\ dólares\\)\\\n\\\n\\{\\{img:1\\}\\}",
+    "**CUSTO MÉDIO DE ENVIO DE UM CONTÊINER EM ROTAS MARÍTIMAS INTERNACIONAIS**  \n(em dólares)\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "D": "durabilidade do produto"
+  }
+ },
+ "P8647-Q001": {
+  "motivo": "conferido no recorte: Q001 completa; 'Texto Base' era só rótulo de rodapé"
+ },
+ "P8647-Q031": {
+  "motivo": "fórmula lida no recorte: sen α = 3/4; alternativas A–D (±√7/4 e ±1/4) refeitas em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o seno e o cosseno de um ângulo α do segundo quadrante do círculo trigonométrico representado a seguir.\n\n{{img:1}}\n\nSe \\(\\operatorname{sen}\\,\\alpha = \\frac{3}{4}\\), o valor de \\(\\cos \\alpha\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{\\sqrt{7}}{4}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(-\\frac{\\sqrt{7}}{4}\\)",
+   "D": "\\(-\\frac{1}{4}\\)"
+  }
+ },
+ "P8647-Q048": {
+  "motivo": "conferido no recorte: foto inteira (com legenda dentro); crédito 'fotografia.folha.uol.com.br' logo abaixo dela, posição certa"
+ },
+ "P8647-Q053": {
+  "motivo": "conferido no recorte: mapa inteiro com legendas; título acima, fonte depois"
+ },
+ "P8647-Q059": {
+  "motivo": "mapa inteiro; '(B)' solto removido; alternativas A–D refeitas com as 4 curvas na ordem certa (A=img3, B=img2, C=img4, D=img5, conferido nas imagens)",
+  "statement_sub": [
+   [
+    "\\\n\\\n\\(B\\)",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:3}}"
+   ],
+   [
+    "B",
+    "{{img:2}}"
+   ],
+   [
+    "C",
+    "{{img:4}}"
+   ],
+   [
+    "D",
+    "{{img:5}}"
+   ]
+  ]
+ },
+ "P8649-Q001": {
+  "motivo": "conferido no recorte: Q001 completa; 'Texto Base' era só rótulo de rodapé"
+ },
+ "P8649-Q035": {
+  "motivo": "parágrafo partido no meio da frase ('em' / 'função') juntado; figura conferida; gabarito não alterado",
+  "statement_sub": [
+   [
+    "em\\\n\\\nfunção",
+    "em função"
+   ]
+  ]
+ },
+ "P8649-Q036": {
+  "motivo": "conferido no recorte: fórmula do fentanil é imagem inteira; gabarito não alterado"
+ },
+ "P8649-Q037": {
+  "motivo": "conferido; rodapé removido da alternativa D; gabarito não alterado",
+  "alternativas": {
+   "D": "hemocianina"
+  }
+ },
+ "P8649-Q038": {
+  "motivo": "conferido no recorte: figura do túnel e trens; gabarito não alterado"
+ },
+ "P8649-Q039": {
+  "motivo": "equação da reação reordenada (H2 + CO2 → HCOOH, estava com a seta e os termos embaralhados); tabela de entalpias está na imagem; rodapé removido; gabarito não alterado",
+  "alternativas": {
+   "D": "+ 818,5"
+  },
+  "statement_sub": [
+   [
+    "→\\ \\ \\\nHCOOH\\ \\(l\\)\\ \\ \\\nH<sub>2</sub>\\ \\(g\\)\\ \\+\\ CO<sub>2</sub>\\ \\(g\\)",
+    "H<sub>2</sub> (g) + CO<sub>2</sub> (g) → HCOOH (ℓ)"
+   ]
+  ]
+ },
+ "P8649-Q040": {
+  "motivo": "nome da espécie corrigido para 'Callithrix kuhlii' (estava sem espaço), em itálico; foto com crédito dentro da imagem; gabarito não alterado",
+  "statement_sub": [
+   [
+    "Callithrixkuhlii",
+    "*Callithrix kuhlii*"
+   ]
+  ]
+ },
+ "P8649-Q041": {
+  "motivo": "conferido: título do gráfico, gráfico e fontes; rodapé removido da D; gabarito não alterado",
+  "alternativas": {
+   "D": "1,74"
+  }
+ },
+ "P8649-Q042": {
+  "motivo": "conferido: texto-base (envenenamento por arsênio) e alternativas completos; gabarito não alterado"
+ },
+ "P8649-Q043": {
+  "motivo": "conferido: fórmulas das alternativas corretas (As2O3 etc.); usa o texto-base da Q042; gabarito não alterado"
+ },
+ "P8649-Q044": {
+  "motivo": "conferido: figura do circuito; rodapé removido da D; gabarito não alterado",
+  "alternativas": {
+   "D": "desaparece totalmente"
+  }
+ },
+ "P8649-Q045": {
+  "motivo": "conferido: enunciado e alternativas completos; gabarito não alterado"
+ },
+ "P8649-Q046": {
+  "motivo": "conferido: figura das forças e alternativas A–D (setas img2 a img5 na ordem certa); gabarito não alterado"
+ },
+ "P8649-Q057": {
+  "motivo": "'(B)' solto removido do enunciado; alternativas A–D refeitas com as fotos na ordem certa (A=img2 notisul, B=img1 g1, C=img3, D=img4; créditos dentro das imagens)",
+  "statement_sub": [
+   [
+    "\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n\\(B\\)",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:2}}"
+   ],
+   [
+    "B",
+    "{{img:1}}"
+   ],
+   [
+    "C",
+    "{{img:3}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ]
+  ]
+ },
+ "P8672-Q001": {
+  "motivo": "conferido no recorte: fotografia inteira e Q001 completa; 'TEXTO BASE' era só rótulo de rodapé"
+ },
+ "P8672-Q029": {
+  "motivo": "raiz lida no recorte: √5 = 2,24 (estava com símbolo sem tradução); rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "11%"
+  },
+  "statement_sub": [
+   [
+    "Utilizando\\ \\\\\\(\\\\overline\\{\\(cid:151\\)5\\}\\\\\\)\\ =\\ 2,24",
+    "Utilizando \\(\\sqrt{5}\\) = 2,24"
+   ]
+  ]
+ },
+ "P8672-Q031": {
+  "motivo": "símbolos lidos no recorte: arco ACB, segmentos OA e OB, ângulo AÔB e π = 3,14; rodapé removido da alternativa D",
+  "alternativas": {
+   "D": "175,6"
+  },
+  "statement_sub": [
+   [
+    "setor\\\n\\\n\\^\\ circular\\ definido\\ pelo\\ arco\\ ACB,\\ com\\ raio\\ OA\\ =\\ OB\\ =\\ 20\\ m\\.\\ O\\ menor\\ ângulo\\ desse\\ arco,\\ AOB,\\ mede",
+    "setor circular definido pelo arco \\(\\overset{\\frown}{ACB}\\), com raio \\(\\overline{OA} = \\overline{OB}\\) = 20 m. O menor ângulo desse arco, \\(A\\hat{O}B\\), mede"
+   ],
+   [
+    "Utilizando\\ \\(cid:83\\)\\ =\\ 3,14",
+    "Utilizando \\(\\pi\\) = 3,14"
+   ]
+  ]
+ },
+ "P8672-Q032": {
+  "motivo": "figura dos três quadrados refeita a partir do recorte, com os rótulos 2 cm, 4 cm e 7 cm dentro (o '7 cm' estava solto no texto)",
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8672_img/P8672-Q032_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\\n\\\n7\\ cm",
+    "{{imgx:1}}"
+   ]
+  ]
+ },
+ "P8672-Q033": {
+  "motivo": "símbolos lidos no recorte: ângulos com acento circunflexo = 60°, 24√3 e alternativas 10√3, 12√3, 15√3, 16√3; rodapé removido",
+  "alternativas": {
+   "A": "10\\(\\sqrt{3}\\)",
+   "B": "12\\(\\sqrt{3}\\)",
+   "C": "15\\(\\sqrt{3}\\)",
+   "D": "16\\(\\sqrt{3}\\)"
+  },
+  "statement_sub": [
+   [
+    "\\^\\ \\^\\ \\^\\ \\^\\ \\^\\ \\^\\ \\ \\\nA\\ =\\ B\\ =\\ C\\ =\\ D\\ =\\ E\\ =\\ F\\ =\\ 60°\\.",
+    "\\(\\hat{A} = \\hat{B} = \\hat{C} = \\hat{D} = \\hat{E} = \\hat{F} = 60^\\circ\\)."
+   ],
+   [
+    "24\\\\\\(\\\\overline\\{\\(cid:151\\)3\\}\\\\\\)\\ cm",
+    "24\\(\\sqrt{3}\\) cm"
+   ]
+  ]
+ },
+ "P8672-Q039": {
+  "motivo": "símbolo (cid:74) lido no recorte como γ (coeficiente de dilatação volumétrica): alternativas refeitas",
+  "alternativas": {
+   "A": "\\(\\gamma_{C} = \\gamma_{B} = \\gamma_{A}\\)",
+   "B": "\\(\\gamma_{C} < \\gamma_{B} < \\gamma_{A}\\)",
+   "C": "\\(\\gamma_{C} > \\gamma_{B} > \\gamma_{A}\\)",
+   "D": "\\(\\gamma_{C} < \\gamma_{B} = \\gamma_{A}\\)"
+  }
+ },
+ "P8672-Q040": {
+  "motivo": "equação reordenada (NaClO + 2 HCl → NaCl + Cl2 + H2O: a seta estava solta no começo); frase partida em dois parágrafos juntada; rodapé removido",
+  "statement_sub": [
+   [
+    "→\\ \\ \\\nNaClO\\ \\(aq\\)\\ \\+\\ 2\\ HCl\\ \\(aq\\)\\ NaCl",
+    "NaClO (aq) + 2 HCl (aq) → NaCl"
+   ],
+   [
+    "\\(l\\)\\\n\\\nPara\\ demonstrar",
+    "(ℓ)\n\nPara demonstrar"
+   ],
+   [
+    "aula\\ de\\\n\\\nnatação",
+    "aula de natação"
+   ]
+  ]
+ },
+ "P8672-Q050": {
+  "motivo": "figuras com títulos e créditos (Debret 1835 / Gê Viana 2020) refeitas como uma imagem recortada da página; itálico da série 'Atualizações traumáticas de Debret' corrigido",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/P8672_img/P8672-Q050_x1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\*\\*EXECUÇÃO\\ DA\\ PUNIÇÃO\\*\\*\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n\\{\\{img:2\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "\\*Atualizações\\ traumáticas\\*\\ \\*de\\ Debret\\*",
+    "*Atualizações traumáticas de Debret*"
+   ]
+  ]
+ },
+ "P8672-Q056": {
+  "motivo": "dois quadros (reportagem e artigo de opinião) estavam com as colunas embaralhadas: texto reescrito na ordem certa, lendo o recorte; tabela 'Horas trabalhadas semanais' (img1) conferida; 'justi!car'/'tra!cados' (ligatura fi) corrigidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Reportagem**\n\n**BRASILEIRO TRABALHA MENOS QUE A MÉDIA MUNDIAL**\n\nEm comparação com o resto do mundo, o brasileiro não trabalha muito. Nem pode ser considerado particularmente esforçado. Veja os *rankings* a seguir:\n\n{{img:1}}\n\nAdaptado de folha.uol.com.br, 21/02/2026.\n\n**Artigo de opinião**\n\n**O BRASILEIRO É PREGUIÇOSO?**\n\nPara o estudo que fundamenta a reportagem publicada na *Folha de S. Paulo*, em 21/02/2026, o que explicaria o “desvio brasileiro” por menos trabalho seria, nota-se, uma “questão cultural”, isto é, “uma preferência por mais quantidade de lazer”. Da literatura à colonização, o mito da preguiça do brasileiro foi historicamente cunhado para justificar a exploração do trabalho alheio ou dela zombar. Massacrados, povos indígenas foram gradualmente substituídos no Brasil por africanos e seus descendentes não por uma inaptidão daqueles ao trabalho escravo, mas por ser mais conveniente controlar africanos traficados ao Brasil do que povos originários.\n\nNas entrelinhas da objetividade econométrica, encontra-se escondido o reavivamento acrítico do mito colonial da preguiça em pleno século XXI. Deixo aos economistas e técnicos a crítica aos números: brasileiro trabalha mais do que países desenvolvidos europeus, mais do que os E.U.A., mais do que o esperado contando determinantes institucionais. E a pesquisa ignora tempo de deslocamento, que, em São Paulo, chega a mais de duas horas. Quando deixamos os números falarem sem contexto, o que nos resta é o mito, não a verdade.\n\n{{fonte:1}}\n\nO *ranking* retirado da reportagem despertou críticas e reações, como a de Thiago Amparo, no artigo de opinião, que chamou a atenção para duas narrativas recorrentes na história brasileira.  \nEssas narrativas são:"
+   ]
+  ]
+ },
+ "P8673-Q001": {
+  "motivo": "conferido no recorte: Q001 completa; 'TEXTO BASE' era só rótulo de rodapé"
+ },
+ "P8673-Q047": {
+  "motivo": "'(B)' solto removido do enunciado; alternativas A–D refeitas com as 4 fotografias na ordem certa (A=img2 foices, B=img1, C=img3, D=img4, conferido nas imagens)",
+  "statement_sub": [
+   [
+    "\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n\\(B\\)",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:2}}"
+   ],
+   [
+    "B",
+    "{{img:1}}"
+   ],
+   [
+    "C",
+    "{{img:3}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ]
   ]
  }
 }

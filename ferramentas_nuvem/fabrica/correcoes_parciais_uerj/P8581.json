@@ -1,0 +1,102 @@
+{
+ "P8581-Q001": {
+  "motivo": "árvore genealógica e texto conferidos no recorte; título corrigido para maiúsculas/minúsculas normais; rótulo solto 'texto base' tirado da alternativa D",
+  "statement_sub": [
+   [
+    "\\*\\*Árvore GenealóGica: a linhaGem dos homens modernos\\*\\*",
+    "**ÁRVORE GENEALÓGICA: A LINHAGEM DOS HOMENS MODERNOS**"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    " texto base\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q015": {
+  "motivo": "(irmã não pendente) enunciado completo restaurado ('Ao abordar estratégias... Em relação às falas silenciadas...'); o trecho 'essa dimensão do qualquer um (l. 32)' é da Q016",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao abordar estratégias de silenciamento, o autor considera que uma delas seria mais astuta.\n\nEm relação às falas silenciadas, essa estratégia consiste em:"
+   ]
+  ]
+ },
+ "P8581-Q016": {
+  "motivo": "a frase 'Ao abordar estratégias de silenciamento...' era da Q015 e saiu; a imagem 1 (manuscrito de Clarice Lispector) é da Q017 e foi tirada daqui; rótulo solto 'linguagens' da alternativa D tirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "***essa dimensão do “qualquer um” que faz parte de cada um de nós.*** (*l*. 32)\n\nNo parágrafo final, o uso da expressão indefinida destaca a seguinte tese presente na argumentação do autor:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    " linguagens\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q017": {
+  "motivo": "manuscrito 'Tudo no mundo começou com um sim...' (que estava na imagem da Q016) posto no lugar do {{img:1}} vazio; cabeçalho corrigido para maiúsculas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{img:1\\}\\}",
+    "**AS QUESTÕES 17 A 24 REFEREM-SE AO ROMANCE** ***A HORA DA ESTRELA*****,**  \n**DE CLARICE LISPECTOR.**\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2018/P8581/img/Q016_img1.png"
+  ]
+ },
+ "P8581-Q032": {
+  "motivo": "os dois gráficos de pizza e a legenda conferidos na imagem; rótulos soltos 'Cirurgias totais' / 'Cirurgias em homens' (que são títulos dos gráficos) mantidos junto da imagem",
+  "statement_sub": [
+   [
+    "Cirurgias totais\\n\\nCirurgias em homens\\n\\n\\{\\{img:1\\}\\}",
+    "{{img:1}}\n\n*(gráficos: «Cirurgias totais», à esquerda, e «Cirurgias em homens», à direita)*"
+   ]
+  ]
+ },
+ "P8581-Q033": {
+  "motivo": "fração 1/9 e alternativas lidas no recorte: enunciado 'volume da pirâmide ABCP seja exatamente 1/9 do volume total do prisma'; alternativas A h/9, B h/3, C 2h/3, D 5h/6 (as A e B estavam quebradas)",
+  "statement_sub": [
+   [
+    "(?s)seja\\n\\n1  \\nexatamente do volume total do prisma\\.\\n\\n9\\n\\nLogo, a medida de \\\\\\(\\\\overline\\{AP\\}\\\\\\) é igual a:\\n\\nh\\Z",
+    "seja exatamente \\(\\frac{1}{9}\\) do volume total do prisma.\n\nLogo, a medida de \\(\\overline{AP}\\) é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{h}{9}\\)",
+   "B": "\\(\\frac{h}{3}\\)"
+  },
+  "alt_sub": {
+   "D": [
+    " matemática\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q052": {
+  "motivo": "os cinco mapas (1888 a 2007) e a legenda dos municípios conferidos, inteiros; fonte na legenda; rótulo solto de área tirado da alternativa D",
+  "alt_sub": {
+   "D": [
+    " ciências humanas\\Z",
+    ""
+   ]
+  }
+ },
+ "P8581-Q058": {
+  "motivo": "as duas fotos (velório das 19 vítimas e ato às 10 vítimas) conferidas, inteiras, com legendas; fonte 'agenciabrasil.ebc.com.br' fica entre o texto e a imagem; rótulo solto de área tirado da alternativa D",
+  "alt_sub": {
+   "D": [
+    " ciências humanas\\Z",
+    ""
+   ]
+  }
+ }
+}
