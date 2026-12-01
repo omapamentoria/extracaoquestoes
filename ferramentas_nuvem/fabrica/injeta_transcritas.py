@@ -24,7 +24,9 @@ def run(pid):
                 _g=_gu.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"]); _o=_g.get((q["numero"],novo))
                 if _o is not None: q["gabarito"]=None if _o=="anulada" else _o; q["anulada"]=(_o=="anulada")
     import gab_upe
-    g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
+    if c.get("vestibular")=="PUC-SP":   # PUC-SP: leitor proprio do gabarito (duas letras = anulada, decisao do Matheus)
+        import gab_puc_sp; g=gab_puc_sp.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,restart=(pid=="P7026"))
+    else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     n=0
     for num,t in T.items():
         num=int(str(num).split("-")[0]); idi=t.get("idioma")
