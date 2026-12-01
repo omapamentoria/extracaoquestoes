@@ -54,6 +54,9 @@ def run(pid):
         qs=[x for x in qs if not (x["numero"]==num and x.get("idioma")==idi)]+[q]; n+=1
     # "_tb": {"ESP1": {"texto": "...", "imagens": [], "questoes": ["1-ESP","2-ESP"]}}: texto-base compartilhado (id <PID>-T<chave>), ligado as questoes injetadas (so UFMS ate agora)
     TB=J.get("_tb") or {}
+    for n_ in (J.get("_sem_tb_num") or []):   # questao sem idioma cujo texto-base ligado pelo extrator estava errado
+        for x in qs:
+            if x["numero"]==n_ and not x.get("idioma"): x["texto_base_id"]=None; x["textos_base_ids"]=[]
     for k,nums in (J.get("_liga_tb") or {}).items():   # texto-base que o extrator ja criou, mas nao ligou a todas as questoes: {"T6": [11]} (questoes sem idioma)
         tid=f"{pid}-{k}"
         for x in qs:
@@ -67,7 +70,7 @@ def run(pid):
         for k,v in TB.items():
             tid=f"{pid}-T{k}"; ids=[]
             for ref in v["questoes"]:
-                nn,ss=str(ref).split("-"); idi_={"ESP":"espanhol","ING":"inglês"}[ss]
+                nn,_,ss=str(ref).partition("-"); idi_={"ESP":"espanhol","ING":"inglês","":None}[ss]
                 for x in qs:
                     if x["numero"]==int(nn) and x.get("idioma")==idi_:
                         ids.append(x["id"]); x["texto_base_id"]=x["texto_base_id"] if (x.get("textos_base_ids") and x["texto_base_id"]!=tid and False) else tid
