@@ -16,7 +16,7 @@ Se qualquer item falhar: **não é 100%** → perguntar ao Matheus.
 
 ## Como abrir a próxima banca
 Sessão nova (tag "BANCO DE QUESTÕES", título `BANCO DE QUESTÕES · <banca>`), com o mesmo roteiro das anteriores (FAMERP/UEA/Unesp/Einstein/SSA UPE são o modelo), **parte e faixa de ids próprias, sem repetir**. No máximo 8 sessões de banca ao mesmo tempo.
-Próximo livre (atualizar a cada sessão aberta): **PARTE=60, ID_BASE=630000**; cada banca recebe uma parte e 20.000 ids (banca grande: duas partes e 40.000 ids). Já usados: partes 38–59 (FAMEMA 56, FCM-MG 57, UNIMES 58, UNISA 59); antes: 38–55 (FAMERP 38, UEA 39, Unesp 40, Unifesp 41, UNICAMP 42, Einstein 43, Santa Casa 44, Santa Marcelina 45, São Camilo 46, SSA UPE 47, FACISB 48, FMJ 49, Fameca 50, Humanitas 51, FMABC 52, PUC-SP 53, PUC-Campinas 54, UECE 55).
+Próximo livre (atualizar a cada sessão aberta): **PARTE=64, ID_BASE=690000**; cada banca recebe uma parte e 20.000 ids (banca grande: duas partes e 40.000 ids). Já usados: partes 38–59 (FAMEMA 56, FCM-MG 57, UNIMES 58, UNISA 59); antes: 38–55 (FAMERP 38, UEA 39, Unesp 40, Unifesp 41, UNICAMP 42, Einstein 43, Santa Casa 44, Santa Marcelina 45, São Camilo 46, SSA UPE 47, FACISB 48, FMJ 49, Fameca 50, Humanitas 51, FMABC 52, PUC-SP 53, PUC-Campinas 54, UECE 55).
 
 ## Sessões em andamento — atualizado em 30/11 20h35
 Rodando: UNISA (59/610000), UNIMES (58/590000), Fameca (50), Humanitas (51, PR #48 aberto, sessão ainda conferindo), PUC-SP (53), PUC-Campinas (54), UECE (55), FAMEMA (56/550000), FCM-MG (57/570000).
@@ -37,3 +37,9 @@ Rodando: UNISA (59/610000), UNIMES (58/590000), Fameca (50), Humanitas (51, PR #
 - PUC-SP: só 2014–2027 agora; as provas mais antigas viram bloco separado depois.
 - Banca com prova faltando por falta de gabarito (FMJ 2015, Humanitas 2019): pode publicar sem a prova; a pendência fica registrada.
 - Plano: Supabase Pro só quando chegar perto de 1 GB; cancelar o plano do Lovable antes do dia 16/12; a cópia das 8.463 imagens que faltam no Supabase deve ser pedida ao Lovable ANTES de cancelar.
+
+## Andamento (01/12, ~02h30 UTC)
+- No banco (merge pelo coordenador): FMABC, FACISB, FMJ (sem 2015), Humanitas (sem 2019), Fameca (13 provas), UNIMES (sem 2020), FCM-MG (15 provas), UNISA (9 provas), SSA UPE #44.
+- Abertas: Sírio-Libanês (parte 61/630000), Moinhos de Vento (62/650000), Beneficência Portuguesa (63/670000). Próximo livre: PARTE=64, ID_BASE=690000. SSA UPE bloco 2 usa PARTE=60 e ids 370945+.
+- Aguardando o Matheus: FAMEMA #54 (publicar sem 2016–2020, escaneadas?); UECE #49 (aguardando resposta do Claude da plataforma sobre idioma 'francês'); blocos antigos da UECE em andamento.
+- Regra: `nota_revisao` é NÚMERO; explicações de gabarito vão em arquivos laterais final/notas_gabarito_<banca>.json.
