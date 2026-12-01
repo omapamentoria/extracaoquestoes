@@ -18,3 +18,4 @@
 - 01/12 08h10 UTC: UFRGS #79 mergeada (2022–2023, 4 provas, 270 q). #77 (2024 + 2014): pedi à sessão reformatar 2014 (nomes por disciplina fora do padrão) ou tirá-lo; merge depois. Pergunta ao Matheus (pendências): gabaritos oficiais UFRGS 2017–2020 e 2025.
 - 01/12 08h15 UTC: UFRGS #77 mergeada (2024 dias 1 e 2, 135 q; 2014 fora por cadernos deduzidos). UFRGS total no banco: 6 provas (2022, 2023, 2024).
 - 01/12 08h20 UTC: abertas UFG (85), UFAM (86), UFPEL (87). Rodando: UERJ, UFG, UFAM, UFPEL. Próximas: UFMS, UFGD, UFLA, UFSM, UFT.
+- 01/12 08h40 UTC: UFG #80 mergeada PARCIAL (2026 e 2027, 204 q; fora: francês e cadernos B de 2026). Gabarito preliminar tratado como oficial. Cuidado: 2026 Q60 e Q62 têm 2 alternativas idênticas na própria prova (cópia fiel).
