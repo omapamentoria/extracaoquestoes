@@ -42,6 +42,7 @@ else:
     # letras das alternativas como imagens embutidas (ENEM 2012 regular): caixas achadas por ferramentas_nuvem/enem/bolhas_img.py
     _bj = os.path.join(B, "bolhas", PID + ".json")
     if os.path.exists(_bj): BOLHAS = {int(k): v for k, v in json.load(open(_bj)).items()}; print("bolinhas-imagem:", _bj)
+QUESTAO_EMPILHADA_FINA = bool(os.environ.get("QUESTAO_EMPILHADA_FINA")) or P["vestibular"] == "UERJ"   # UERJ: "QUESTÃO" em fonte fina + numero grande empilhado
 OUT = os.path.join(B, "questoes", P["vestibular"] or "outros", P["ano"] or "sem_ano", PID)
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True); os.makedirs(os.path.join(OUT, "revisao"), exist_ok=True)
 DPI_FIG = 300; DPI_DET = 100
@@ -135,6 +136,7 @@ def cand_cabecalho(l):
     m = RE_Q_ENEM.match(t)
     if m and widehat: out.append(("questao", int(m.group(1))))
     elif m and ws[0]["bold"] and (len(ws) < 2 or ws[1]["bold"]): out.append(("questao", int(m.group(1))))
+    elif m and QUESTAO_EMPILHADA_FINA and ws[0]["text"].upper().startswith("QUEST"): out.append(("questao", int(m.group(1))))   # UERJ: QUESTÃO em fonte fina + numero grande empilhado
     t_j = junta_dig(t)      # digitos do numero separados pelo espacamento da fonte ("Questao 9 2", "0 1")
     m = RE_Q_ENEM.match(t_j)
     # "QUESTAO 4" sem negrito (simulado UNESP): estilo proprio, que so vence se formar sequencia MAIOR que a dos outros
@@ -915,12 +917,12 @@ for pg in paginas:
     for l in list(pg["linhas"]):
         if not l["ws"]: continue
         q0_ = min(l["ws"], key=lambda w: w["x0"])
-        if not (re.fullmatch(r"(?i)quest[ãa]o", q0_["text"]) and q0_["bold"]): continue
+        if not (re.fullmatch(r"(?i)quest[ãa]o", q0_["text"]) and (q0_["bold"] or QUESTAO_EMPILHADA_FINA)): continue
         if len(l["ws"]) > 1 and any(re.fullmatch(r"0*\d{1,3}", w["text"]) for w in l["ws"] if w is not q0_ and w["x0"] - q0_["x1"] < 2 * q0_["size"]): continue
         for m_ in pg["linhas"]:
             if m_ is l or not m_["ws"] or not (-2 <= m_["top"] - l["bottom"] < 1.5 * l["size"]): continue
             w0_ = min(m_["ws"], key=lambda w: w["x0"])
-            if re.fullmatch(r"0*\d{1,3}", w0_["text"]) and w0_["bold"] and q0_["x0"] - 10 <= w0_["x0"] <= q0_["x1"] + 10:
+            if re.fullmatch(r"0*\d{1,3}", w0_["text"]) and (w0_["bold"] or (QUESTAO_EMPILHADA_FINA and w0_["size"] >= 2 * q0_["size"])) and q0_["x0"] - 10 <= w0_["x0"] <= q0_["x1"] + 10:
                 l["ws"].insert(l["ws"].index(q0_) + 1, w0_); l["x1"] = max(l["x1"], w0_["x1"])
                 m_["ws"] = [w for w in m_["ws"] if w is not w0_]
                 if m_["ws"]: m_["x0"] = min(w["x0"] for w in m_["ws"]); m_["x1"] = max(w["x1"] for w in m_["ws"])
@@ -1669,6 +1671,7 @@ def detecta_figuras(pg):
         ws_l = sorted([w for w in l["ws"] if not w["sup"] and not w["sub"]], key=lambda w: w["x0"])
         for a_, b_ in zip(ws_l, ws_l[1:]):
             if b_["x0"] - a_["x1"] < 0.5 * l["size"]: continue
+            if QUESTAO_EMPILHADA_FINA and re.fullmatch(r"0*\d{1,3}", a_["text"]) and a_["size"] >= 1.8 * CORPO: continue   # numero grande do cabecalho UERJ
             if LETRA_CIRCULO and a_ is ws_l[0] and letra_alt(l): continue   # bolinha desenhada da alternativa (ENEM 2020 digital)
             y0_, y1_ = int((l["top"] + 0.2 * (l["bottom"] - l["top"])) * s), int((l["bottom"] - 0.1 * (l["bottom"] - l["top"])) * s)
             x0_, x1_ = int(a_["x1"] * s) + 2, int(b_["x0"] * s) - 1
@@ -3351,6 +3354,9 @@ for q in saida_q + saida_t:
         arq = render(pn, 110, x0 * s, y0 * s, (x1 - x0) * s, (y1 - y0) * s, "jpg", os.path.join(OUT, "revisao", nome))
         q["recortes"].append(os.path.relpath(arq, OUT))
 
+if QUESTAO_EMPILHADA_FINA:
+    for _q in saida_q:
+        if isinstance(_q.get("enunciado"), str): _q["enunciado"] = re.sub(r"^QUEST[ÃA]O\s*0*\d{1,3}\s+", "", _q["enunciado"])
 json.dump(saida_q, open(os.path.join(OUT, "questoes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(saida_t, open(os.path.join(OUT, "textos_base.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump([{k: t[k] for k in ("id", "texto", "paginas")} for t in nao_ligados], open(os.path.join(OUT, "textos_nao_ligados.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
