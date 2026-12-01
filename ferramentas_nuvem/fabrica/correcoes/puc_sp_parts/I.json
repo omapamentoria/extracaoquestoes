@@ -1,0 +1,833 @@
+{
+ "P7011-Q001": {
+  "motivo": "conferido no PDF: texto-base (quadro) reposicionado e expoentes em fórmula; alternativas com expoentes",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o número regular N e o número natural k, com k ≠ 0.\n\n**Um número N é chamado de regular se \\(N = 2^a.3^b.5^c\\), com a, b e c, números inteiros não negativos e não nulos.**\n\n{{fonte:1}}\n\nSabe-se que:\n\n• \\(\\dfrac{N}{k}\\) também é um número regular cuja soma dos expoentes é igual a 6;\n\n• \\(k = 2^c.3^{a-b}\\), com a, b e c, expoentes do número N;\n\n• a.b.c = 30;\n\n• a > c\n\n**Nessas condições, N é igual a**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2^3.3^3.5^5\\)",
+   "B": "\\(2^3.3^2.5^2\\)",
+   "C": "\\(2^5.3^2.5^3\\)",
+   "D": "\\(2^5.3^3.5^2\\)"
+  }
+ },
+ "P7011-Q003": {
+  "motivo": "conferido no PDF: imagem era recorte das questões 4 e 5 (removida); índices em fórmula; alternativa A sem a imagem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um professor de matemática, observando a tabela de classificação de um campeonato de futebol, percebeu que a pontuação dos 4 primeiros colocados, \\(a_1\\), \\(a_2\\), \\(a_3\\) e \\(a_4\\), formava, nesta ordem, uma progressão aritmética de razão -3. Percebeu também, que o número de gols sofridos por eles formava a sequência \\(b_1\\), \\(b_2\\), \\(b_3\\) e \\(b_4\\), sendo que, \\(b_2\\), \\(b_3\\) e \\(b_4\\), nesta ordem, era uma progressão geométrica crescente.\n\nSabe-se que:\n\n• \\(b_1 = 0\\);\n\n• \\(b_2 = a_4\\);\n\n• \\(a_2 + a_4 = b_2 . b_3 . b_4 = 8\\)\n\n**Nessas condições, a soma do número de gols sofridos pelos 4 primeiros colocados era**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "6.",
+   "B": "7.",
+   "C": "8.",
+   "D": "9."
+  }
+ },
+ "P7011-Q004": {
+  "motivo": "enunciado reconstruído do PDF (pág. 3) com a figura recortada; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere, em um plano cartesiano de origem O, a parábola descrita pela função **\\(f(x) = x^2\\)** e a reta **r**, de equação **y = x**, paralela à reta **s**, conforme mostra a figura.\n\n{{imgx:1}}\n\nSabe-se que o ponto C é a intersecção da reta **s** com o eixo das ordenadas, e que os pontos **O** e **A** são as intersecções da reta r com a parábola. **A área do quadrilátero OABC, destacado na figura é igual a**"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q004_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "3 u.a.",
+   "B": "4 u.a.",
+   "C": "5 u.a.",
+   "D": "6 u.a."
+  }
+ },
+ "P7011-Q005": {
+  "motivo": "enunciado reconstruído do PDF (pág. 3): quadro das listas A e B recortado; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma nutricionista forneceu a um de seus pacientes 2 listas, A e B, contendo os ingredientes que podem ser utilizados por ele, no preparo de uma salada de frutas.\n\n{{imgx:1}}\n\n**Sabendo que esse paciente deverá escolher no mínimo 4 ingredientes da lista A e somente 2 ingredientes da lista B, o número de maneiras diferentes dele preparar essa salada de frutas é**"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q005_listas.png.png"
+  ],
+  "alternativas": {
+   "A": "64",
+   "B": "128",
+   "C": "192",
+   "D": "256"
+  }
+ },
+ "P7011-Q006": {
+  "motivo": "enunciado reconstruído do PDF (pág. 4): matrizes em KaTeX; imagens extraídas removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as matrizes \\(A = \\begin{pmatrix} 2^{x+3} & 1 \\\\ 0 & 1/4 \\end{pmatrix}\\), \\(B = \\begin{pmatrix} \\log_6 4 & -1 \\\\ \\log_6 9 & 1 \\end{pmatrix}\\) e C = A<sup>2</sup>. Sabendo que det A = det B, **o produto dos elementos da diagonal principal da matriz C é igual a**"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas": {
+   "A": "4",
+   "B": "6",
+   "C": "8",
+   "D": "10"
+  }
+ },
+ "P7011-Q007": {
+  "motivo": "enunciado reconstruído do PDF (pág. 4): fração em KaTeX; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os números complexos \\(z_1 = a + i\\), \\(z_2 = b + i\\), \\(z_3 = a + 6i\\) e \\(z_4 = 3i\\), com a e b números reais e b>0. Se \\(\\dfrac{z_1}{z_2} = \\dfrac{z_3}{z_4}\\), **o número complexo \\(z_5\\) = a+3bi é igual a**"
+   ]
+  ],
+  "alternativas": {
+   "A": "-2 - i",
+   "B": "2 - 3i",
+   "C": "3 + i",
+   "D": "3 + 3i"
+  }
+ },
+ "P7011-Q008": {
+  "motivo": "enunciado reconstruído do PDF (pág. 4); figura recortada; alternativas (frações) em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o quadrado ABCD, com 6 cm de lado, e o triângulo retângulo DEF, cujos vértices E e F pertencem, respectivamente, ao lado \\(\\overline{CD}\\) e à diagonal \\(\\overline{AC}\\), conforme mostra a figura.\n\n{{imgx:1}}\n\nSendo \\(E\\hat{D}F = \\alpha\\), \\(D\\hat{F}A = \\beta\\), \\(\\cos\\alpha = \\dfrac{\\sqrt{5}}{5}\\) e EF = 4 cm, o valor de \\(\\operatorname{sen}\\beta\\) é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q008_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3\\sqrt{5}}{10}\\)",
+   "B": "\\(\\dfrac{3\\sqrt{10}}{10}\\)",
+   "C": "\\(\\dfrac{6\\sqrt{2}}{5}\\)",
+   "D": "\\(\\dfrac{6\\sqrt{5}}{5}\\)"
+  }
+ },
+ "P7011-Q048": {
+  "motivo": "enunciado reconstruído do PDF (pág. 19): texto-base completo; imagem extraída era recorte de página (removida); alternativas completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para avaliar adequadamente como a ordem global vai evoluir nas próximas décadas, nós precisamos ir além da visão de mundo ocidentocêntrica. Considerando o quanto esse viés ocidentocêntrico está enraizado (tanto no ocidente como em outras partes do mundo) isso propõe um desafio considerável.\n\n{{fonte:1}}\n\nO fragmento acima se aplica a uma tentativa de interpretação da ordem global, para o século 21. **Assinale a alternativa que vai ao encontro do que foi dito acima.**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "Os Estados Unidos se apoiam em uma interpretação de mundo anti-ocidentocêntrica, sobretudo pelo seu passado colonial de subserviência à coroa britânica.",
+   "B": "O fortalecimento de potências como China e Índia torna necessária a difusão de ideias de analistas e intelectuais que estão fora da linha do pensamento dominante ocidentocêntrico.",
+   "C": "O desafio citado no texto se refere à penetração da cultura ocidental nos países islâmicos, provocando um enfrentamento cultural entre ocidente e oriente, principalmente nos países majoritariamente islâmicos sunitas.",
+   "D": "Os grandes grupos estatais de comunicação, também chamados de “donos da velocidade”, são os principais atores responsáveis para a perpetuação do pensamento ocidentocêntrico no mundo."
+  }
+ },
+ "P7011-Q049": {
+  "motivo": "enunciado reconstruído do PDF (pág. 19): texto-base completo; alternativas completas; texto depois das alternativas pertencia à alternativa D (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As pessoas mais pobres do mundo vêm de muitas terras longínquas e acabam perecendo no Triângulo de Afar, na Etiópia, um dos desertos mais quentes da Terra. (...) Em algumas das sepulturas de imigrantes sem dúvida jazem somalis: refugiados de guerra. Outras provavelmente contêm desertores da Eritréia. Ou oromos etíopes enfraquecidos pela seca. (...) Há quanto tempo depomos nossos ossos nessas trilhas desoladas do Chifre da África?\n\n{{fonte:1}}\n\nAs afirmações seguintes adotam caminhos distintos na evolução sobre o que foi dito acima. **Assinale a única alternativa que segue um caminho CORRETO.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Os refugiados somalis são uma consequência de grupos terroristas que atuam no país, sendo o mais importante deles o Boko Haram, grupo fundamentalista islâmico xiita.",
+   "B": "O Triângulo de Afar, ou Depressão de Afar, abrange Etiópia, Eritréia, Djibuti e avança pelo Sahel até a base da cadeia do Atlas, em território líbio. Possui as temperaturas médias mais elevadas do mundo, sobretudo no deserto de Danakil.",
+   "C": "Entre os países que formam o Chifre da África, estão Etiópia, Eritréia e Somália. Este último passa por uma guerra civil, desde meados dos anos 1980, com disputas territoriais entre Clãs e grupos terroristas, entre eles a Al Shabab.",
+   "D": "A movência da população subsaariana encontra na rota de Afar o percurso mais curto e, relativamente, seguro na tentativa de chegar à Europa. Por isso essa é a rota mais utilizada pelos retirantes que tentam se afastar de guerras, seca e perseguições religiosas."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q054": {
+  "motivo": "enunciado reconstruído do PDF (págs. 21-22): notícia transcrita em texto (imagens desencontradas removidas) e comando; alternativas A–D transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Tecnologia vai tirar 7 milhões de empregos até 2021, afirma estudo**\n\nEstudo do Fórum Econômico Mundial aponta que as revoluções tecnológicas encerrarão 7 milhões de vagas até 2021. Pessoas de meia idade devem ser as mais afetadas e população nessa faixa etária crescerá ainda mais nos próximos anos.\n\n{{fonte:1}}\n\nA pesquisa revela que, se por um lado, a tecnologia é o motor fundamental para o desenvolvimento, por outro, vai criar um abismo ainda maior de desigualdade.\n\n{{fonte:2}}\n\n**A notícia ao lado revela corretamente**"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas": {
+   "A": "o fortalecimento do desemprego conjuntural, impulsionado pela segunda revolução industrial e consequente avanço tecnológico, permitindo o fortalecimento da substituição do trabalho repetitivo humano pela máquina.",
+   "B": "o desemprego temporário, comum nas mudanças de fase da Divisão Internacional do Trabalho, leva à reacomodação dos desempregados ao início do novo período tecnológico, o que deve acontecer após 2021.",
+   "C": "o avanço do desemprego estrutural, onde postos de trabalho são eliminados e não retornam, criando uma massa de desempregados com poucas perspectivas de realocação no setor em que atuavam.",
+   "D": "a realidade e capilarização da indústria 4.0 em, praticamente, todo o planeta. Essa nova proposta industrial avança a passos largos e sua principal consequência é a eliminação de postos de trabalho, principalmente os relacionados à média qualificação."
+  }
+ },
+ "P7011-Q055": {
+  "motivo": "enunciado reconstruído do PDF (págs. 22): texto-base completo (só metade estava no enunciado) + comando; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\n{{fonte:1}}\n\nNo parágrafo 2, o pronome ***she*** refere-se"
+   ]
+  ],
+  "alternativas": {
+   "A": "a uma mulher.",
+   "B": "a Courtney.",
+   "C": "à esposa.",
+   "D": "ao homem."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q056": {
+  "motivo": "questão não extraída (enunciado vazio): transcrita do PDF (pág. 22) com o texto-base",
+  "statement_sub": [
+   [
+    "\\A",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\nLorna Thornber  \nIn: https://www.traveller.com.au/man-who-stood-up-for-six-hours-on-flight-so-wife-could-sleep-goes-viral-h1hw2q\n\nNo parágrafo 3, a palavra ***while*** significa"
+   ]
+  ],
+  "alternativas": {
+   "A": "enquanto.",
+   "B": "nesse interim.",
+   "C": "ao mesmo tempo.",
+   "D": "embora."
+  }
+ },
+ "P7011-Q057": {
+  "motivo": "enunciado reconstruído do PDF (pág. 23) com o texto-base; imagem extraída removida; alternativas completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\nLorna Thornber  \nIn: https://www.traveller.com.au/man-who-stood-up-for-six-hours-on-flight-so-wife-could-sleep-goes-viral-h1hw2q\n\nNo parágrafo 4, a sentença ***Can't she just place her head on his shoulders and sleep?*** teria o mesmo significado se dita da seguinte maneira:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "Might she just place her head on his shoulder and sleep?",
+   "B": "Couldn’t she have placed her head on his shoulders to sleep?",
+   "C": "May she have placed her head on his shoulders and slept?",
+   "D": "Wouldn’t she have been able to place her head on his shoulders and slept?"
+  }
+ },
+ "P7011-Q058": {
+  "motivo": "questão não extraída (enunciado vazio): transcrita do PDF (pág. 23) com o texto-base",
+  "statement_sub": [
+   [
+    "\\A",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\nLorna Thornber  \nIn: https://www.traveller.com.au/man-who-stood-up-for-six-hours-on-flight-so-wife-could-sleep-goes-viral-h1hw2q\n\nNo parágrafo 6, a sentença ***If that is love then I rather be lonely*** expressa"
+   ]
+  ],
+  "alternativas": {
+   "A": "afetividade.",
+   "B": "indecisão.",
+   "C": "preferência.",
+   "D": "amabilidade."
+  }
+ },
+ "P7011-Q059": {
+  "motivo": "enunciado reconstruído do PDF (pág. 23) com o texto-base; alternativas A–D completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\nLorna Thornber  \nIn: https://www.traveller.com.au/man-who-stood-up-for-six-hours-on-flight-so-wife-could-sleep-goes-viral-h1hw2q\n\nNo parágrafo 7, quando a mulher diz ***My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!***, podemos inferir que ela"
+   ]
+  ],
+  "alternativas": {
+   "A": "domina o marido.",
+   "B": "não confia plenamente no marido.",
+   "C": "trata o marido como se ele fosse um joguete.",
+   "D": "respeita o marido."
+  }
+ },
+ "P7011-Q062": {
+  "motivo": "questão não extraída (enunciado vazio): transcrita do PDF (pág. 23) com o texto-base",
+  "statement_sub": [
+   [
+    "\\A",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\nLorna Thornber  \nIn: https://www.traveller.com.au/man-who-stood-up-for-six-hours-on-flight-so-wife-could-sleep-goes-viral-h1hw2q\n\nNo parágrafo 11 – ***Others were supportive*** –, others refere-se a"
+   ]
+  ],
+  "alternativas": {
+   "A": "passengers.",
+   "B": "one commenter.",
+   "C": "obese passengers.",
+   "D": "flight attendants."
+  }
+ },
+ "P7011-Q063": {
+  "motivo": "enunciado reconstruído do PDF (págs. 23-24): continha o poema da Q64 por engano; imagem removida; texto-base + comando; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Responda as **questões 55 a 63** de acordo com o texto abaixo.\n\n**Man who stood up for six hours on flight so wife could sleep goes viral**\n\n1- A man who stood on a plane for six hours so his wife could sleep across three seats has divided opinion online, with some describing the gesture as \"romantic\" and others as \"selfish\" on the wife's part.\n\n2- Courtney Lee Johnson shared a picture on social media of the man standing in the aisle of the cabin and leaning on the tops of two seats as a woman lay across an entire row with her feet up.\n\n\"This guy stood up the whole 6 hours so his wife could sleep. Now that is love,\" she claimed in the caption.\n\n3- While some commenters expressed disbelief that cabin crew had allowed the man to stand for six hours, others said they thought the wife was wrong to expect or allow him to do so.\n\n4- \"That's not love. That's selfishness on the woman's part,\" one commenter said. \"Can't she just place her head on his shoulders and sleep? Love doesn't work like that.\"\n\n5- \"Unless she's sick and this is the only rest position in the circumstance that will make her stay alive. If not, it does not make sense\", said another.\n\n6- \"If that is love then I rather be lonely,\" said a third.\n\n7- Another said: \"I won't judge their marriage. My hubs is the kind of man who would do this for me, but I am not the kind of wife to ask this of him!\"\n\n8- It's not the first time plane etiquette sparked debate online.\n\n9- In March, a US man's $220 compensation demand from an obese passenger for taking up part of his seat proved controversial.\n\nReddit user Big Bawluh had been booked on a five-hour flight, which he said he endured uncomfortably \"pressed up against\" the other man and wanted to be \"compensated\".\n\n10- \"The problem here was that this large dude stuck you with being uncomfortable on your flight, right? Well, the [US]$150 didn't make you any less squished in your seat, so it really feels like you just blackmailed this guy for being fat,\" one said.\n\n11- Others were supportive.\n\n12- \"You had every right to ask the flight attendant for a solution, and between the man and you, a solution was agreed upon. Everyone else can relax, because it wasn't their seat being overtaken on a flight.\"\n\n13- However, another said the real problem was with the airlines themselves.\n\n14- \"But until consumers organize and demand that airlines stop cramming more and more people into smaller and smaller spaces, most of us have decided to just grit our teeth and deal with how uncomfortable air travel is.\"\n\nLorna Thornber  \nIn: https://www.traveller.com.au/man-who-stood-up-for-six-hours-on-flight-so-wife-could-sleep-goes-viral-h1hw2q\n\nIn paragraph 13, the word ***however*** in ***However, another said the real problem was with the airlines themselves*** means"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "apesar de.",
+   "B": "no entanto.",
+   "C": "embora.",
+   "D": "portanto."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q064": {
+  "motivo": "texto-base (poema XXIV) e frase introdutória acrescentados do PDF (pág. 24); texto depois das alternativas ('Leia o poema... Claro enigma') era das Q65-66 (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema a seguir, extraído de *O guardador de rebanhos*, de Alberto Caeiro, heterônimo de Fernando Pessoa, para responder à **questão 64**.\n\n**XXIV**\n\nO que nós vemos das coisas são as coisas.  \nPorque veríamos nós uma coisa se houvesse outra?  \nPorque é que ver e ouvir seriam iludirmo-nos  \nSe ver e ouvir são ver e ouvir?\n\nO essencial é saber ver,  \nSaber ver sem estar a pensar,  \nSaber ver quando se vê,  \nE nem pensar quando se vê,  \nNem ver quando se pensa.\n\nMas isso (triste de nós que trazemos a alma vestida!),  \nIsso exige um estudo profundo,  \nUma aprendizagem de desaprender  \nE uma sequestração na liberdade daquele convento  \nDe que os poetas dizem que as estrelas são as freiras eternas  \nE as flores as penitentes convictas de um só dia,  \nMas onde afinal as estrelas não são senão estrelas  \nNem as flores senão flores,  \nSendo por isso que lhes chamamos estrelas e flores.\n\n(PESSOA, Fernando. **Poesia completa de Alberto Caeiro**. São Paulo: Companhia das Letras, 2005, p.49.)\n\n**Segundo Alberto Caeiro, no poema XXIV de *O guardador de rebanhos*,**"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7011-Q066": {
+  "motivo": "texto-base (poema de Drummond) acrescentado do PDF (pág. 24); texto depois das alternativas era das Q67-68 (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema a seguir, extraído de *Claro enigma*, de Carlos Drummond de Andrade, para responder às questões **65 e 66**.\n\n**Um boi vê os homens**\n\nTão delicados (mais que um arbusto) e correm  \ne correm de um para o outro lado, sempre esquecidos  \nde alguma coisa. Certamente falta-lhes  \nnão sei que atributo essencial, posto se apresentem nobres  \ne graves, por vezes. Ah, espantosamente graves,  \naté sinistros. Coitados, dir-se-ia não escutam  \nnem o canto do ar nem os segredos do feno,  \ncomo também parecem não enxergar o que é visível  \ne comum a cada um de nós, no espaço. E ficam tristes  \ne no rasto da tristeza chegam à crueldade.  \nToda a expressão deles mora nos olhos – e perde-se  \na um simples baixar de cílios, a uma sombra.  \nNada nos pelos, nos extremos de inconcebível fragilidade,  \ne como neles há pouca montanha,  \ne que secura e que reentrâncias e que  \nimpossibilidade de se organizarem em formas calmas,  \npermanentes e necessárias. Têm, talvez,  \ncerta graça melancólica (um minuto) e com isto se fazem  \nperdoar a agitação incômoda e o translúcido  \nvazio interior que os torna tão pobres e carecidos  \nde emitir sons absurdos e agônicos: desejo, amor, ciúme  \n(que sabemos nós?), sons que se despedaçam e tombam no campo  \ncomo pedras aflitas e queimam a erva e a água,  \ne difícil, depois disto, é ruminarmos nossa verdade.\n\n{{fonte:1}}\n\n**É correto afirmar que no fragmento “Coitados, dir-se-ia não escutam / nem o canto do ar nem os segredos do feno, / como também parecem não enxergar o que é visível / e comum a cada um de nós, no espaço”, o eu lírico de Drummond parece dialogar com**"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7011-Q068": {
+  "motivo": "texto-base (fragmento de Mayombe) mantido com a frase introdutória; texto depois das alternativas (alt. D) era das Q69-70, corrigido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A seguir, leia o fragmento de *Mayombe*, romance de Pepetela, para responder às questões **67 e 68**:\n\n***EU, O NARRADOR, SOU MUATIÂNVUA.***\n\n(...)\n\nOnde eu nasci, havia homens de todas as línguas vivendo nas casas comuns e miseráveis da Companhia. Onde eu cresci, no Bairro Benfica, em Benguela, havia homens de todas as línguas, sofrendo as mesmas amarguras. O primeiro bando a que pertenci tinha mesmo meninos brancos, e tinha miúdos nascidos de pai umbundo, tchokue, kimbundo, fiote, kuanhama.\n\n(...)\n\nEu sou o que é posto de lado, porque não seguiu o sangue da mãe kimbando ou o sangue do pai umbando. Também Sem Medo, também Teoria, também o Comissário, e tantos outros mais.\n\nA imensidão do mar que nada pode modificar ensinou-me a paciência. O mar une, o mar estreita, o mar liga. Nós também temos o nosso mar interior, que não é o Kuanza, nem o Loje, nem o Kunene. O nosso mar, feito de gotas-diamante, suores e lágrimas esmagados, o nosso mar é o brilho da arma bem oleada que faísca no meio da verdura do Mayombe, lançando fulgurações de diamante ao sol da Lunda.\n\n{{fonte:1}}\n\n**A estrutura narrativa de *Mayombe* é um dos aspectos que singularizam o romance de Pepetela. A esse respeito, o fragmento em questão manifesta**"
+   ]
+  ],
+  "alternativas": {
+   "D": "a multiplicidade de vozes que caracteriza o romance, uma vez que o discurso do narrador é frequentemente interrompido por depoimentos dos guerrilheiros."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q070": {
+  "motivo": "texto-base (fragmento de 'Corpo fechado') acrescentado do PDF (pág. 26); alternativa D sem o texto das Q71-72 (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, extraído de “Corpo fechado”, narrativa de *Sagarana*, de João Guimarães Rosa, para responder às questões **69 e 70**:\n\nE, a que horas a Bela seria procurada pela Fera, não se podia saber.\n\nMas, de fato, cartas dadas, a história começa mesmo é aqui. Porque: era uma vez um pedreiro Antonico das Pedras ou Antonico das Águas, que tinha alma de pajé; e tinha também uma sela mexicana, encostada por falta de animal, e cobiçava ainda a Beija-Fulô, a qual, mesmo sendo nhata, custara um conto e trezentos, na baixa, e era o grande amor do meu amigo Manuel Fulô. Pois o Antônio curandeiro-feiticeiro, apesar de meu concorrente, lá me entrou de repente em casa, exigindo o Manuel Fulô a um canto – para assunto secretíssimo.\n\n{{fonte:1}}\n\n**A respeito do foco narrativo de “Corpo fechado”, é CORRETO afirmar que o conto é narrado em**"
+   ]
+  ],
+  "alternativas": {
+   "D": "1ª pessoa por um médico cuja visão de mundo contrasta com o caráter sobrenatural do episódio protagonizado por Manuel Fulô."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q072": {
+  "motivo": "texto-base (fragmento de Iracema) acrescentado do PDF (pág. 27); texto depois das alternativas era do texto de Pierre Lévy (apagado); imagem removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o fragmento a seguir, extraído do capítulo IV de *Iracema, lenda do Ceará*, para responder às questões **71 e 72.**\n\nO maior chefe da nação tabajara, Irapuã, descera do alto da serra Ibiapaba, para levar as tribos do sertão contra o inimigo pitiguara. Os guerreiros do vale festejam a vinda do chefe e o próximo combate.\n\nO mancebo cristão viu longe o clarão da festa; passou além e olhou o céu azul sem nuvens. A estrela morta que então brilhava sobre a cúpula da floresta guiou seu passo firme para as frescas margens do rio das garças.\n\nQuando ele transmontou o vale e ia penetrar na mata, surgiu o vulto de Iracema. A virgem seguira o estrangeiro como a brisa sutil que resvala sem murmurejar por entre a ramagem.\n\n- Por que, disse ela, o estrangeiro abandona a cabana hospedeira sem levar o presente da volta? Quem fez mal ao guerreiro branco na terra dos tabajaras?\n\nO cristão sentiu quanto era justa a queixa e achou-se ingrato.\n\n- Ninguém fez mal ao teu hóspede, filha de Araquém. Era o desejo de ver seus amigos que o afastava dos campos dos tabajaras. Não levava o presente da volta; mas leva em sua alma a lembrança de Iracema.\n\n- Se a lembrança de Iracema estivesse n'alma do estrangeiro, ela não o deixaria partir. O vento não leva a areia da várzea, quando a areia bebe a água da chuva.\n\n{{fonte:1}}\n\nNa elaboração do romance *Iracema*, a fim de imprimir a visão de mundo e o modo de expressão comuns ao indígena, José de Alencar empregou diversas modalidades de figuras de pensamento, dentre as quais se destaca a *perífrase*, que consiste no emprego de várias palavras para representar uma ideia. **A seguir, assinale a alternativa cujo fragmento contém *perífrase.***"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "D": "“O vento não leva a areia da várzea, quando a areia bebe a água da chuva”."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q073": {
+  "motivo": "questão reconstruída do PDF (pág. 29) com o texto-base (Lévy, pág. 28); imagem extraída removida; alternativas (coladas) corrigidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O texto a seguir servirá de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Tecnologia pode tirar ciências humanas da Idade Média, diz Pierre Lévy**\n\n*Raphael Hernandes*\n\n*Folha de S.Paulo, 10 de setembro de 2019. Caderno Ilustrado, p. C6*\n\n**SÃO PAULO** – Quando Pierre Lévy, 63, começou a escrever sobre cibercultura, a internet era mato. O filósofo é dos pioneiros a tratar da relação entre sociedade e computador. Para **ele**, as ciências humanas precisam passar por uma revolução, como passaram as naturais, e a tecnologia é a chave para atingir um “patamar mínimo”. “Nas humanidades ainda estamos na Idade Média.”\n\n“Em vez de desenvolver máquinas inteligentes, deveríamos usar os computadores para nos tornar mais inteligentes”, diz. O filósofo quer reorganizar o conhecimento. Trabalha numa linguagem que faria humanos conversarem com máquinas sem o intermédio da programação. Em 2020, deve lançar um livro explicando a gramática dessa língua (sem data e editora definidos).\n\nLévy nasceu na Tunísia, mas desenvolveu carreira na França. Ele falou à **Folha** antes de vir ao Brasil, onde participa do Fronteiras do Pensamento, em Salvador, nesta terça-feira (10), com ingressos esgotados.\n\n\\*\n\n• Pergunta 1: **Vivemos em um mundo conectado. O que isso muda para a sociedade?**\n\nA chegada de computadores pessoais, depois, a internet, o smartphone e por aí vai, transformam o sistema de comunicação da nossa sociedade.\n\nEm nosso novo sistema de comunicação toda informação é acessível e onipresente. As pessoas estão interconectadas, o que é ainda mais importante. E temos robôs capazes de automaticamente transformar símbolos, como fazer traduções ou cálculos estatísticos. Isso é novo. Aconteceu em apenas 20 ou 30 anos. É muito difícil pensar no que serão as implicações dessa mudança na comunicação, estamos só no começo dessa nova civilização.\n\n• Pergunta 2: **O que é inteligência coletiva?**\n\nÉ algo muito velho, de antes da espécie humana. Abelhas acumulam mel para **si** e para a comunidade. Formigas conseguem sinalizar onde estão as coisas boas para comer. Comunicação, coordenação e colaboração entre animais sociais é frequente. Isso é ainda mais forte entre mamíferos e primatas. Temos essa inteligência coletiva, mas temos algo que os outros animais não têm: linguagem.\n\nEla permite que acumulemos conhecimento de geração para geração, e serve para criar novas formas de coordenar e cooperar, mais complexas do que no mundo animal.\n\nCada vez que somos capazes de fortalecer nossa habilidade linguística, agora, com a comunicação digital, aumentamos a inteligência coletiva.\n\nÉ quase o oposto de inteligência artificial. Não sou contra, mas o objetivo geral deveria ser inteligência coletiva.\n\nHá muita memória em comum à disposição. Podemos aumentá-la [com o conteúdo disponível digitalmente]. Podemos aumentar nossa habilidade de coordenar e colaborar, por exemplo, pelo uso de redes sociais. Não só para o público geral, mas também para empresas, governos.\n\n• Pergunta 3: **Inteligência coletiva está amarrada à internet?**\n\nA biblioteca era a forma antiga de memória coletiva. A internet é a nova forma. Em vez de ter palavras escritas em papel, você tem códigos que não são totalmente materiais, mas que têm que estar em um computador em algum lugar. Falta habilidade e educação para tirar o melhor disso.\n\n• Pergunta 4: **E o que seria tirar o melhor dessas possibilidades?**\n\nVocê tem de aprender a controlar ou gerenciar sua atenção. Precisa poder categorizar dados corretamente, avaliar a confiança que pode dar a fontes de informação, ser capaz de comparar diferentes fontes. E aprender a se comportar numa inteligência coletiva para trabalhar com outros a fim de transformar todos esses dados em conhecimento.\n\n• Pergunta 5: **E onde entra o big data?**\n\nÉ a nova forma de memória. Hoje, temos toda a realidade representada por um mar de dados. Tudo gera dados. Agora, há o problema de o que faremos com isso e como extraímos conhecimento útil **deles**.\n\nE é toda a metodologia científica que está em jogo aqui. Não acho que a estatística sozinha seja o que a gente precise. Precisamos categorizar todos os dados com hipóteses, modelos causais e estatística para testar nossas hipóteses.\n\nÉ uma reprodução do método científico, mas para todos. É só o começo da transformação de dados em conhecimento.\n\n• Pergunta 6: **E onde a linguagem artificial IEML (sigla em inglês para Metalinguagem da Economia da Informação) se encaixa?**\n\nIEML é uma língua, que tem a característica de ter semântica computável e de ter significado unívoco.\n\nHoje, os algoritmos são capazes de entender a linguagem natural, mas só com cálculos estatísticos. Com IEML o significado é acessível e pode ser usado como sistema semântico universal. **Ele** faria a análise de big data e a extração de conhecimento de dados muito mais fácil do que quando os dados estão categorizados em linguagem natural. Porque línguas naturais são irregulares e diversas.\n\n• Pergunta 7: **Uma linguagem para fazer a conexão entre humanos e máquinas?**\n\nExatamente. Criada para ser uma linguagem que máquinas podem entender. Mas pode ser traduzida em línguas naturais para que humanos entendam, diferente de uma linguagem de programação.\n\nA grande revolução científica que está na nossa frente é nas ciências humanas. Já fizemos a revolução das ciências naturais, mas para as humanidades estamos na Idade Média. É só por meio do uso dos dados que estão disponíveis, com todo o poder computacional e usando ferramentas como IEML para categorizar os dados, e expressar fatos e teorias de forma rigorosa, que poderíamos alcançar um patamar mínimo no tratamento científico das humanidades.\n\n• Pergunta 8: **Como o sr. vê o futuro dessa sociedade digital e conectada?**\n\nDuas coisas não vão acontecer. Primeiro, todo problema ser resolvido pela tecnologia. **Isso** nunca vai acontecer. Sempre vão surgir novos problemas. A segunda é que robôs não vão assumir o poder. É simplesmente impossível. Nossa civilização vai evoluir de forma que é difícil de prever.\n\n[Adaptado.]\n\n**Os três parágrafos iniciais da matéria jornalística de Raphael Hernandes têm a função de**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "reproduzir para o leitor trechos do livro do filósofo Pierre Lévy.",
+   "B": "advertir o leitor acerca da necessidade do desenvolvimento de máquinas inteligentes.",
+   "C": "contextualizar o leitor sobre o tema da entrevista, a vida e o trabalho de Lévy.",
+   "D": "explicar ao leitor como a tecnologia pode atingir um \"patamar mínimo\" nas ciências naturais."
+  }
+ },
+ "P7011-Q075": {
+  "motivo": "questão reconstruída do PDF (pág. 29) com o texto-base (Lévy, pág. 28); alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O texto a seguir servirá de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Tecnologia pode tirar ciências humanas da Idade Média, diz Pierre Lévy**\n\n*Raphael Hernandes*\n\n*Folha de S.Paulo, 10 de setembro de 2019. Caderno Ilustrado, p. C6*\n\n**SÃO PAULO** – Quando Pierre Lévy, 63, começou a escrever sobre cibercultura, a internet era mato. O filósofo é dos pioneiros a tratar da relação entre sociedade e computador. Para **ele**, as ciências humanas precisam passar por uma revolução, como passaram as naturais, e a tecnologia é a chave para atingir um “patamar mínimo”. “Nas humanidades ainda estamos na Idade Média.”\n\n“Em vez de desenvolver máquinas inteligentes, deveríamos usar os computadores para nos tornar mais inteligentes”, diz. O filósofo quer reorganizar o conhecimento. Trabalha numa linguagem que faria humanos conversarem com máquinas sem o intermédio da programação. Em 2020, deve lançar um livro explicando a gramática dessa língua (sem data e editora definidos).\n\nLévy nasceu na Tunísia, mas desenvolveu carreira na França. Ele falou à **Folha** antes de vir ao Brasil, onde participa do Fronteiras do Pensamento, em Salvador, nesta terça-feira (10), com ingressos esgotados.\n\n\\*\n\n• Pergunta 1: **Vivemos em um mundo conectado. O que isso muda para a sociedade?**\n\nA chegada de computadores pessoais, depois, a internet, o smartphone e por aí vai, transformam o sistema de comunicação da nossa sociedade.\n\nEm nosso novo sistema de comunicação toda informação é acessível e onipresente. As pessoas estão interconectadas, o que é ainda mais importante. E temos robôs capazes de automaticamente transformar símbolos, como fazer traduções ou cálculos estatísticos. Isso é novo. Aconteceu em apenas 20 ou 30 anos. É muito difícil pensar no que serão as implicações dessa mudança na comunicação, estamos só no começo dessa nova civilização.\n\n• Pergunta 2: **O que é inteligência coletiva?**\n\nÉ algo muito velho, de antes da espécie humana. Abelhas acumulam mel para **si** e para a comunidade. Formigas conseguem sinalizar onde estão as coisas boas para comer. Comunicação, coordenação e colaboração entre animais sociais é frequente. Isso é ainda mais forte entre mamíferos e primatas. Temos essa inteligência coletiva, mas temos algo que os outros animais não têm: linguagem.\n\nEla permite que acumulemos conhecimento de geração para geração, e serve para criar novas formas de coordenar e cooperar, mais complexas do que no mundo animal.\n\nCada vez que somos capazes de fortalecer nossa habilidade linguística, agora, com a comunicação digital, aumentamos a inteligência coletiva.\n\nÉ quase o oposto de inteligência artificial. Não sou contra, mas o objetivo geral deveria ser inteligência coletiva.\n\nHá muita memória em comum à disposição. Podemos aumentá-la [com o conteúdo disponível digitalmente]. Podemos aumentar nossa habilidade de coordenar e colaborar, por exemplo, pelo uso de redes sociais. Não só para o público geral, mas também para empresas, governos.\n\n• Pergunta 3: **Inteligência coletiva está amarrada à internet?**\n\nA biblioteca era a forma antiga de memória coletiva. A internet é a nova forma. Em vez de ter palavras escritas em papel, você tem códigos que não são totalmente materiais, mas que têm que estar em um computador em algum lugar. Falta habilidade e educação para tirar o melhor disso.\n\n• Pergunta 4: **E o que seria tirar o melhor dessas possibilidades?**\n\nVocê tem de aprender a controlar ou gerenciar sua atenção. Precisa poder categorizar dados corretamente, avaliar a confiança que pode dar a fontes de informação, ser capaz de comparar diferentes fontes. E aprender a se comportar numa inteligência coletiva para trabalhar com outros a fim de transformar todos esses dados em conhecimento.\n\n• Pergunta 5: **E onde entra o big data?**\n\nÉ a nova forma de memória. Hoje, temos toda a realidade representada por um mar de dados. Tudo gera dados. Agora, há o problema de o que faremos com isso e como extraímos conhecimento útil **deles**.\n\nE é toda a metodologia científica que está em jogo aqui. Não acho que a estatística sozinha seja o que a gente precise. Precisamos categorizar todos os dados com hipóteses, modelos causais e estatística para testar nossas hipóteses.\n\nÉ uma reprodução do método científico, mas para todos. É só o começo da transformação de dados em conhecimento.\n\n• Pergunta 6: **E onde a linguagem artificial IEML (sigla em inglês para Metalinguagem da Economia da Informação) se encaixa?**\n\nIEML é uma língua, que tem a característica de ter semântica computável e de ter significado unívoco.\n\nHoje, os algoritmos são capazes de entender a linguagem natural, mas só com cálculos estatísticos. Com IEML o significado é acessível e pode ser usado como sistema semântico universal. **Ele** faria a análise de big data e a extração de conhecimento de dados muito mais fácil do que quando os dados estão categorizados em linguagem natural. Porque línguas naturais são irregulares e diversas.\n\n• Pergunta 7: **Uma linguagem para fazer a conexão entre humanos e máquinas?**\n\nExatamente. Criada para ser uma linguagem que máquinas podem entender. Mas pode ser traduzida em línguas naturais para que humanos entendam, diferente de uma linguagem de programação.\n\nA grande revolução científica que está na nossa frente é nas ciências humanas. Já fizemos a revolução das ciências naturais, mas para as humanidades estamos na Idade Média. É só por meio do uso dos dados que estão disponíveis, com todo o poder computacional e usando ferramentas como IEML para categorizar os dados, e expressar fatos e teorias de forma rigorosa, que poderíamos alcançar um patamar mínimo no tratamento científico das humanidades.\n\n• Pergunta 8: **Como o sr. vê o futuro dessa sociedade digital e conectada?**\n\nDuas coisas não vão acontecer. Primeiro, todo problema ser resolvido pela tecnologia. **Isso** nunca vai acontecer. Sempre vão surgir novos problemas. A segunda é que robôs não vão assumir o poder. É simplesmente impossível. Nossa civilização vai evoluir de forma que é difícil de prever.\n\n[Adaptado.]\n\n**No início da matéria jornalística, o discurso direto está delimitado pelo uso de**"
+   ]
+  ],
+  "alternativas": {
+   "A": "travessões.",
+   "B": "negrito.",
+   "C": "aspas.",
+   "D": "parênteses."
+  }
+ },
+ "P7011-Q076": {
+  "motivo": "questão reconstruída do PDF (pág. 29) com o texto-base (Lévy, pág. 28); trechos sublinhados conferidos; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O texto a seguir servirá de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Tecnologia pode tirar ciências humanas da Idade Média, diz Pierre Lévy**\n\n*Raphael Hernandes*\n\n*Folha de S.Paulo, 10 de setembro de 2019. Caderno Ilustrado, p. C6*\n\n**SÃO PAULO** – Quando Pierre Lévy, 63, começou a escrever sobre cibercultura, a internet era mato. O filósofo é dos pioneiros a tratar da relação entre sociedade e computador. Para **ele**, as ciências humanas precisam passar por uma revolução, como passaram as naturais, e a tecnologia é a chave para atingir um “patamar mínimo”. “Nas humanidades ainda estamos na Idade Média.”\n\n“Em vez de desenvolver máquinas inteligentes, deveríamos usar os computadores para nos tornar mais inteligentes”, diz. O filósofo quer reorganizar o conhecimento. Trabalha numa linguagem que faria humanos conversarem com máquinas sem o intermédio da programação. Em 2020, deve lançar um livro explicando a gramática dessa língua (sem data e editora definidos).\n\nLévy nasceu na Tunísia, mas desenvolveu carreira na França. Ele falou à **Folha** antes de vir ao Brasil, onde participa do Fronteiras do Pensamento, em Salvador, nesta terça-feira (10), com ingressos esgotados.\n\n\\*\n\n• Pergunta 1: **Vivemos em um mundo conectado. O que isso muda para a sociedade?**\n\nA chegada de computadores pessoais, depois, a internet, o smartphone e por aí vai, transformam o sistema de comunicação da nossa sociedade.\n\nEm nosso novo sistema de comunicação toda informação é acessível e onipresente. As pessoas estão interconectadas, o que é ainda mais importante. E temos robôs capazes de automaticamente transformar símbolos, como fazer traduções ou cálculos estatísticos. Isso é novo. Aconteceu em apenas 20 ou 30 anos. É muito difícil pensar no que serão as implicações dessa mudança na comunicação, estamos só no começo dessa nova civilização.\n\n• Pergunta 2: **O que é inteligência coletiva?**\n\nÉ algo muito velho, de antes da espécie humana. Abelhas acumulam mel para **si** e para a comunidade. Formigas conseguem sinalizar onde estão as coisas boas para comer. Comunicação, coordenação e colaboração entre animais sociais é frequente. Isso é ainda mais forte entre mamíferos e primatas. Temos essa inteligência coletiva, mas temos algo que os outros animais não têm: linguagem.\n\nEla permite que acumulemos conhecimento de geração para geração, e serve para criar novas formas de coordenar e cooperar, mais complexas do que no mundo animal.\n\nCada vez que somos capazes de fortalecer nossa habilidade linguística, agora, com a comunicação digital, aumentamos a inteligência coletiva.\n\nÉ quase o oposto de inteligência artificial. Não sou contra, mas o objetivo geral deveria ser inteligência coletiva.\n\nHá muita memória em comum à disposição. Podemos aumentá-la [com o conteúdo disponível digitalmente]. Podemos aumentar nossa habilidade de coordenar e colaborar, por exemplo, pelo uso de redes sociais. Não só para o público geral, mas também para empresas, governos.\n\n• Pergunta 3: **Inteligência coletiva está amarrada à internet?**\n\nA biblioteca era a forma antiga de memória coletiva. A internet é a nova forma. Em vez de ter palavras escritas em papel, você tem códigos que não são totalmente materiais, mas que têm que estar em um computador em algum lugar. Falta habilidade e educação para tirar o melhor disso.\n\n• Pergunta 4: **E o que seria tirar o melhor dessas possibilidades?**\n\nVocê tem de aprender a controlar ou gerenciar sua atenção. Precisa poder categorizar dados corretamente, avaliar a confiança que pode dar a fontes de informação, ser capaz de comparar diferentes fontes. E aprender a se comportar numa inteligência coletiva para trabalhar com outros a fim de transformar todos esses dados em conhecimento.\n\n• Pergunta 5: **E onde entra o big data?**\n\nÉ a nova forma de memória. Hoje, temos toda a realidade representada por um mar de dados. Tudo gera dados. Agora, há o problema de o que faremos com isso e como extraímos conhecimento útil **deles**.\n\nE é toda a metodologia científica que está em jogo aqui. Não acho que a estatística sozinha seja o que a gente precise. Precisamos categorizar todos os dados com hipóteses, modelos causais e estatística para testar nossas hipóteses.\n\nÉ uma reprodução do método científico, mas para todos. É só o começo da transformação de dados em conhecimento.\n\n• Pergunta 6: **E onde a linguagem artificial IEML (sigla em inglês para Metalinguagem da Economia da Informação) se encaixa?**\n\nIEML é uma língua, que tem a característica de ter semântica computável e de ter significado unívoco.\n\nHoje, os algoritmos são capazes de entender a linguagem natural, mas só com cálculos estatísticos. Com IEML o significado é acessível e pode ser usado como sistema semântico universal. **Ele** faria a análise de big data e a extração de conhecimento de dados muito mais fácil do que quando os dados estão categorizados em linguagem natural. Porque línguas naturais são irregulares e diversas.\n\n• Pergunta 7: **Uma linguagem para fazer a conexão entre humanos e máquinas?**\n\nExatamente. Criada para ser uma linguagem que máquinas podem entender. Mas pode ser traduzida em línguas naturais para que humanos entendam, diferente de uma linguagem de programação.\n\nA grande revolução científica que está na nossa frente é nas ciências humanas. Já fizemos a revolução das ciências naturais, mas para as humanidades estamos na Idade Média. É só por meio do uso dos dados que estão disponíveis, com todo o poder computacional e usando ferramentas como IEML para categorizar os dados, e expressar fatos e teorias de forma rigorosa, que poderíamos alcançar um patamar mínimo no tratamento científico das humanidades.\n\n• Pergunta 8: **Como o sr. vê o futuro dessa sociedade digital e conectada?**\n\nDuas coisas não vão acontecer. Primeiro, todo problema ser resolvido pela tecnologia. **Isso** nunca vai acontecer. Sempre vão surgir novos problemas. A segunda é que robôs não vão assumir o poder. É simplesmente impossível. Nossa civilização vai evoluir de forma que é difícil de prever.\n\n[Adaptado.]\n\n**Considere esta passagem que se encontra no último parágrafo da segunda resposta: “<u>Não só</u> para o público geral, <u>mas também</u> para empresas, governos”. Os elementos evidenciados estabelecem relação de sentido de**"
+   ]
+  ],
+  "alternativas": {
+   "A": "contraposição.",
+   "B": "inclusão.",
+   "C": "exceção.",
+   "D": "condição."
+  }
+ },
+ "P7011-Q080": {
+  "motivo": "questão não extraída: transcrita do PDF (pág. 30), com o texto-base (Lévy); destaque amarelo em negrito",
+  "statement_sub": [
+   [
+    "\\A",
+    "O texto a seguir servirá de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Tecnologia pode tirar ciências humanas da Idade Média, diz Pierre Lévy**\n\n*Raphael Hernandes*\n\n*Folha de S.Paulo, 10 de setembro de 2019. Caderno Ilustrado, p. C6*\n\n**SÃO PAULO** – Quando Pierre Lévy, 63, começou a escrever sobre cibercultura, a internet era mato. O filósofo é dos pioneiros a tratar da relação entre sociedade e computador. Para **ele**, as ciências humanas precisam passar por uma revolução, como passaram as naturais, e a tecnologia é a chave para atingir um “patamar mínimo”. “Nas humanidades ainda estamos na Idade Média.”\n\n“Em vez de desenvolver máquinas inteligentes, deveríamos usar os computadores para nos tornar mais inteligentes”, diz. O filósofo quer reorganizar o conhecimento. Trabalha numa linguagem que faria humanos conversarem com máquinas sem o intermédio da programação. Em 2020, deve lançar um livro explicando a gramática dessa língua (sem data e editora definidos).\n\nLévy nasceu na Tunísia, mas desenvolveu carreira na França. Ele falou à **Folha** antes de vir ao Brasil, onde participa do Fronteiras do Pensamento, em Salvador, nesta terça-feira (10), com ingressos esgotados.\n\n\\*\n\n• Pergunta 1: **Vivemos em um mundo conectado. O que isso muda para a sociedade?**\n\nA chegada de computadores pessoais, depois, a internet, o smartphone e por aí vai, transformam o sistema de comunicação da nossa sociedade.\n\nEm nosso novo sistema de comunicação toda informação é acessível e onipresente. As pessoas estão interconectadas, o que é ainda mais importante. E temos robôs capazes de automaticamente transformar símbolos, como fazer traduções ou cálculos estatísticos. Isso é novo. Aconteceu em apenas 20 ou 30 anos. É muito difícil pensar no que serão as implicações dessa mudança na comunicação, estamos só no começo dessa nova civilização.\n\n• Pergunta 2: **O que é inteligência coletiva?**\n\nÉ algo muito velho, de antes da espécie humana. Abelhas acumulam mel para **si** e para a comunidade. Formigas conseguem sinalizar onde estão as coisas boas para comer. Comunicação, coordenação e colaboração entre animais sociais é frequente. Isso é ainda mais forte entre mamíferos e primatas. Temos essa inteligência coletiva, mas temos algo que os outros animais não têm: linguagem.\n\nEla permite que acumulemos conhecimento de geração para geração, e serve para criar novas formas de coordenar e cooperar, mais complexas do que no mundo animal.\n\nCada vez que somos capazes de fortalecer nossa habilidade linguística, agora, com a comunicação digital, aumentamos a inteligência coletiva.\n\nÉ quase o oposto de inteligência artificial. Não sou contra, mas o objetivo geral deveria ser inteligência coletiva.\n\nHá muita memória em comum à disposição. Podemos aumentá-la [com o conteúdo disponível digitalmente]. Podemos aumentar nossa habilidade de coordenar e colaborar, por exemplo, pelo uso de redes sociais. Não só para o público geral, mas também para empresas, governos.\n\n• Pergunta 3: **Inteligência coletiva está amarrada à internet?**\n\nA biblioteca era a forma antiga de memória coletiva. A internet é a nova forma. Em vez de ter palavras escritas em papel, você tem códigos que não são totalmente materiais, mas que têm que estar em um computador em algum lugar. Falta habilidade e educação para tirar o melhor disso.\n\n• Pergunta 4: **E o que seria tirar o melhor dessas possibilidades?**\n\nVocê tem de aprender a controlar ou gerenciar sua atenção. Precisa poder categorizar dados corretamente, avaliar a confiança que pode dar a fontes de informação, ser capaz de comparar diferentes fontes. E aprender a se comportar numa inteligência coletiva para trabalhar com outros a fim de transformar todos esses dados em conhecimento.\n\n• Pergunta 5: **E onde entra o big data?**\n\nÉ a nova forma de memória. Hoje, temos toda a realidade representada por um mar de dados. Tudo gera dados. Agora, há o problema de o que faremos com isso e como extraímos conhecimento útil **deles**.\n\nE é toda a metodologia científica que está em jogo aqui. Não acho que a estatística sozinha seja o que a gente precise. Precisamos categorizar todos os dados com hipóteses, modelos causais e estatística para testar nossas hipóteses.\n\nÉ uma reprodução do método científico, mas para todos. É só o começo da transformação de dados em conhecimento.\n\n• Pergunta 6: **E onde a linguagem artificial IEML (sigla em inglês para Metalinguagem da Economia da Informação) se encaixa?**\n\nIEML é uma língua, que tem a característica de ter semântica computável e de ter significado unívoco.\n\nHoje, os algoritmos são capazes de entender a linguagem natural, mas só com cálculos estatísticos. Com IEML o significado é acessível e pode ser usado como sistema semântico universal. **Ele** faria a análise de big data e a extração de conhecimento de dados muito mais fácil do que quando os dados estão categorizados em linguagem natural. Porque línguas naturais são irregulares e diversas.\n\n• Pergunta 7: **Uma linguagem para fazer a conexão entre humanos e máquinas?**\n\nExatamente. Criada para ser uma linguagem que máquinas podem entender. Mas pode ser traduzida em línguas naturais para que humanos entendam, diferente de uma linguagem de programação.\n\nA grande revolução científica que está na nossa frente é nas ciências humanas. Já fizemos a revolução das ciências naturais, mas para as humanidades estamos na Idade Média. É só por meio do uso dos dados que estão disponíveis, com todo o poder computacional e usando ferramentas como IEML para categorizar os dados, e expressar fatos e teorias de forma rigorosa, que poderíamos alcançar um patamar mínimo no tratamento científico das humanidades.\n\n• Pergunta 8: **Como o sr. vê o futuro dessa sociedade digital e conectada?**\n\nDuas coisas não vão acontecer. Primeiro, todo problema ser resolvido pela tecnologia. **Isso** nunca vai acontecer. Sempre vão surgir novos problemas. A segunda é que robôs não vão assumir o poder. É simplesmente impossível. Nossa civilização vai evoluir de forma que é difícil de prever.\n\n[Adaptado.]\n\n“Nossa civilização vai evoluir **de forma que** é difícil de prever.”\n\n**O que está destacado nesse trecho, ao final da entrevista, pode ser substituído com equivalência de sentido por**"
+   ]
+  ],
+  "alternativas": {
+   "A": "como.",
+   "B": "assim.",
+   "C": "talvez.",
+   "D": "afinal."
+  }
+ },
+ "P7011-Q081": {
+  "motivo": "questão não extraída: transcrita do PDF (pág. 30), com o texto-base (Lévy) com os pronomes destacados em negrito",
+  "statement_sub": [
+   [
+    "\\A",
+    "O texto a seguir servirá de base para a realização das nove questões objetivas de **Língua Portuguesa** e da **Redação**.\n\n**Tecnologia pode tirar ciências humanas da Idade Média, diz Pierre Lévy**\n\n*Raphael Hernandes*\n\n*Folha de S.Paulo, 10 de setembro de 2019. Caderno Ilustrado, p. C6*\n\n**SÃO PAULO** – Quando Pierre Lévy, 63, começou a escrever sobre cibercultura, a internet era mato. O filósofo é dos pioneiros a tratar da relação entre sociedade e computador. Para **ele**, as ciências humanas precisam passar por uma revolução, como passaram as naturais, e a tecnologia é a chave para atingir um “patamar mínimo”. “Nas humanidades ainda estamos na Idade Média.”\n\n“Em vez de desenvolver máquinas inteligentes, deveríamos usar os computadores para nos tornar mais inteligentes”, diz. O filósofo quer reorganizar o conhecimento. Trabalha numa linguagem que faria humanos conversarem com máquinas sem o intermédio da programação. Em 2020, deve lançar um livro explicando a gramática dessa língua (sem data e editora definidos).\n\nLévy nasceu na Tunísia, mas desenvolveu carreira na França. Ele falou à **Folha** antes de vir ao Brasil, onde participa do Fronteiras do Pensamento, em Salvador, nesta terça-feira (10), com ingressos esgotados.\n\n\\*\n\n• Pergunta 1: **Vivemos em um mundo conectado. O que isso muda para a sociedade?**\n\nA chegada de computadores pessoais, depois, a internet, o smartphone e por aí vai, transformam o sistema de comunicação da nossa sociedade.\n\nEm nosso novo sistema de comunicação toda informação é acessível e onipresente. As pessoas estão interconectadas, o que é ainda mais importante. E temos robôs capazes de automaticamente transformar símbolos, como fazer traduções ou cálculos estatísticos. Isso é novo. Aconteceu em apenas 20 ou 30 anos. É muito difícil pensar no que serão as implicações dessa mudança na comunicação, estamos só no começo dessa nova civilização.\n\n• Pergunta 2: **O que é inteligência coletiva?**\n\nÉ algo muito velho, de antes da espécie humana. Abelhas acumulam mel para **si** e para a comunidade. Formigas conseguem sinalizar onde estão as coisas boas para comer. Comunicação, coordenação e colaboração entre animais sociais é frequente. Isso é ainda mais forte entre mamíferos e primatas. Temos essa inteligência coletiva, mas temos algo que os outros animais não têm: linguagem.\n\nEla permite que acumulemos conhecimento de geração para geração, e serve para criar novas formas de coordenar e cooperar, mais complexas do que no mundo animal.\n\nCada vez que somos capazes de fortalecer nossa habilidade linguística, agora, com a comunicação digital, aumentamos a inteligência coletiva.\n\nÉ quase o oposto de inteligência artificial. Não sou contra, mas o objetivo geral deveria ser inteligência coletiva.\n\nHá muita memória em comum à disposição. Podemos aumentá-la [com o conteúdo disponível digitalmente]. Podemos aumentar nossa habilidade de coordenar e colaborar, por exemplo, pelo uso de redes sociais. Não só para o público geral, mas também para empresas, governos.\n\n• Pergunta 3: **Inteligência coletiva está amarrada à internet?**\n\nA biblioteca era a forma antiga de memória coletiva. A internet é a nova forma. Em vez de ter palavras escritas em papel, você tem códigos que não são totalmente materiais, mas que têm que estar em um computador em algum lugar. Falta habilidade e educação para tirar o melhor disso.\n\n• Pergunta 4: **E o que seria tirar o melhor dessas possibilidades?**\n\nVocê tem de aprender a controlar ou gerenciar sua atenção. Precisa poder categorizar dados corretamente, avaliar a confiança que pode dar a fontes de informação, ser capaz de comparar diferentes fontes. E aprender a se comportar numa inteligência coletiva para trabalhar com outros a fim de transformar todos esses dados em conhecimento.\n\n• Pergunta 5: **E onde entra o big data?**\n\nÉ a nova forma de memória. Hoje, temos toda a realidade representada por um mar de dados. Tudo gera dados. Agora, há o problema de o que faremos com isso e como extraímos conhecimento útil **deles**.\n\nE é toda a metodologia científica que está em jogo aqui. Não acho que a estatística sozinha seja o que a gente precise. Precisamos categorizar todos os dados com hipóteses, modelos causais e estatística para testar nossas hipóteses.\n\nÉ uma reprodução do método científico, mas para todos. É só o começo da transformação de dados em conhecimento.\n\n• Pergunta 6: **E onde a linguagem artificial IEML (sigla em inglês para Metalinguagem da Economia da Informação) se encaixa?**\n\nIEML é uma língua, que tem a característica de ter semântica computável e de ter significado unívoco.\n\nHoje, os algoritmos são capazes de entender a linguagem natural, mas só com cálculos estatísticos. Com IEML o significado é acessível e pode ser usado como sistema semântico universal. **Ele** faria a análise de big data e a extração de conhecimento de dados muito mais fácil do que quando os dados estão categorizados em linguagem natural. Porque línguas naturais são irregulares e diversas.\n\n• Pergunta 7: **Uma linguagem para fazer a conexão entre humanos e máquinas?**\n\nExatamente. Criada para ser uma linguagem que máquinas podem entender. Mas pode ser traduzida em línguas naturais para que humanos entendam, diferente de uma linguagem de programação.\n\nA grande revolução científica que está na nossa frente é nas ciências humanas. Já fizemos a revolução das ciências naturais, mas para as humanidades estamos na Idade Média. É só por meio do uso dos dados que estão disponíveis, com todo o poder computacional e usando ferramentas como IEML para categorizar os dados, e expressar fatos e teorias de forma rigorosa, que poderíamos alcançar um patamar mínimo no tratamento científico das humanidades.\n\n• Pergunta 8: **Como o sr. vê o futuro dessa sociedade digital e conectada?**\n\nDuas coisas não vão acontecer. Primeiro, todo problema ser resolvido pela tecnologia. **Isso** nunca vai acontecer. Sempre vão surgir novos problemas. A segunda é que robôs não vão assumir o poder. É simplesmente impossível. Nossa civilização vai evoluir de forma que é difícil de prever.\n\n[Adaptado.]\n\n**De acordo com a ordem em que são empregados, indique a que se referem os pronomes destacados no texto.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Computador; abelhas; conhecimentos; Metalinguagem da Economia da Informação; surgimento de novos problemas.",
+   "B": "Lévy; formigas e abelhas; dados; linguagem natural; futuro de toda a sociedade digital.",
+   "C": "Filósofo; abelhas; dados; sistema semântico universal; resolução de todo problema pela tecnologia.",
+   "D": "Entrevistado; comunidade; elementos; significado unívoco; robôs assumirem o poder."
+  }
+ },
+ "P7011-Q010": {
+  "motivo": "enunciado reconstruído do PDF (pág. 5); gráfico recortado; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico a seguir, descreve o comportamento da temperatura de uma amostra de certo material, em função do tempo. **Determine, na escala Fahrenheit, a variação de temperatura sofrida pela amostra, desde 1h30min até 5h30min.**\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q010_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "40",
+   "B": "55",
+   "C": "72",
+   "D": "90"
+  }
+ },
+ "P7011-Q011": {
+  "motivo": "enunciado reconstruído do PDF (pág. 5); figura recortada; alternativas completas (texto cortado na extração)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As linhas de um campo elétrico uniforme atravessam um trapézio de altura h, conforme mostra a figura. **Com relação a essa disposição podemos afirmar que:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q011_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "A ddp entre os pontos **J** e **a** é menor que a ddp entre os pontos **M** e **d**.",
+   "B": "A ddp entre os pontos **J** e **a** é maior que a ddp entre os pontos **M** e **d**.",
+   "C": "A ddp entre os pontos **J** e **a** é igual a ddp entre os pontos **M** e **d** e ambas são diferentes de zero.",
+   "D": "A ddp entre os pontos **J** e **a** é igual a ddp entre os pontos **M** e **d** e ambas são nulas."
+  }
+ },
+ "P7011-Q013": {
+  "motivo": "enunciado reconstruído do PDF (pág. 6); figura da mola recortada; alternativas (fórmulas) em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sistema mecânico representado pela figura, quando na Terra, de raio **R<sub>T</sub>** e volume **V<sub>T</sub>**, permanece em equilíbrio estático, após a mola sofrer uma deformação de 2 cm. Esse mesmo sistema, quando colocado em um planeta **P**, de raio **R<sub>P</sub>** e cuja densidade é 4 vezes a densidade da Terra, entra em equilíbrio estático, após a mola se deformar de 8cm. **Considerando ambos os planetas esféricos e de densidades uniformes, podemos afirmar que o volume V<sub>P</sub> do planeta P vale:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q013_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "\\(V_P = V_T\\cdot\\left(\\dfrac{R_T}{R_P}\\right)^2\\)",
+   "B": "\\(V_P = V_T\\cdot(R_T\\cdot R_P)^2\\)",
+   "C": "\\(V_P = V_T\\cdot\\dfrac{(R_T)^2}{R_P}\\)",
+   "D": "\\(V_P = V_T\\cdot\\left(\\dfrac{R_P}{R_T}\\right)^2\\)"
+  }
+ },
+ "P7011-Q014": {
+  "motivo": "enunciado reconstruído do PDF (pág. 6); figura recortada; alternativas (fórmulas) em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma partícula negativa de massa **m** e carga de módulo igual a **q** parte do repouso e descreve uma trajetória retilínea, sob ação exclusiva de um campo elétrico uniforme, produzido por uma diferença de potencial igual a **U**. Num dado ponto da trajetória cessa a ação do campo elétrico e passa a atuar sobre a partícula apenas um campo magnético uniforme de intensidade **B**, fazendo-a descrever uma semicircunferência de raio **r**. **A expressão algébrica que permite calcular a intensidade do campo magnético (B) é a contida na alternativa:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q014_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "\\(B = 2.U.m.q^{-1}.r^{-1}\\)",
+   "B": "\\(B = r.(2.U.m.q)^{-\\frac{1}{2}}\\)",
+   "C": "\\(B = r^{-1}.(2.U.m.q^{-1})^{\\frac{1}{2}}\\)",
+   "D": "\\(B = 2.U.m.q.r\\)"
+  }
+ },
+ "P7011-Q016": {
+  "motivo": "enunciado reconstruído do PDF (pág. 7); figura do esquiador recortada (a extraída era página inteira); alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um esquiador de massa 77,0kg, portando uma arma de massa 3,0kg, encontra-se em repouso e em pé sobre uma pista de gelo perfeitamente lisa. Ele faz um único disparo horizontal com a arma. No momento do disparo, essa arma pode ser considerada uma máquina térmica que recebe energia térmica igual a 160,0kJ do propelente. Considerando que, após o disparo do projétil de massa 50,0g, o conjunto (esquiador + arma) recue com velocidade de módulo 0,5m/s, **determine, em porcentagem, o rendimento dessa arma.** Despreze a massa dos esquis e considere o sistema isolado de forças externas na direção horizontal.\n\n{{imgx:1}}\n\n{{fonte:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q016_esq.png.png"
+  ],
+  "alternativas": {
+   "A": "5,0",
+   "B": "7,5",
+   "C": "10,0",
+   "D": "12,5"
+  }
+ },
+ "P7011-Q017": {
+  "motivo": "enunciado reconstruído do PDF (pág. 7) (palavras coladas na extração); figura recortada; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um carrinho executa um movimento uniforme ao longo de uma trajetória retilínea, que coincide com o eixo principal de um espelho esférico cujo módulo do raio de curvatura é de 100cm. O cronômetro é zerado, quando o carrinho passa exatamente sobre o centro de curvatura (**C**) do espelho. A partir daí verifica-se que, no instante 2,5s, o espelho esférico conjuga uma imagem invertida e aumentada de 2 vezes do carrinho. Adotando o referencial no vértice (**V**) do espelho esférico e a orientação positiva, conforme indicado na figura, **a função horária do espaço em função do tempo para o movimento do carrinho, em unidades do SI, está corretamente expressa na alternativa:**\n\n{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q017_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "S = 1,0 + 0,3.t",
+   "B": "S = 1,0 – 0,1.t",
+   "C": "S = 1,0 – 0,3.t",
+   "D": "S = 1,0 + 0,6.t"
+  }
+ },
+ "P7011-Q019": {
+  "motivo": "enunciado reconstruído do PDF (pág. 8): tabela e afirmativas I–IV; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela abaixo apresenta o número atômico e o número de elétrons de 5 espécies.\n\n| Espécie | Número Atômico | Número de Elétrons |\n|---|---|---|\n| A | 12 | 12 |\n| B | 16 | 16 |\n| C | 12 | 10 |\n| D | 16 | 18 |\n| E | 10 | 10 |\n\nSobre essa tabela foram feitas as seguintes afirmativas:\n\nI. A é cátion de C.\n\nII. B é cátion de D.\n\nIII. C e E são isoeletrônicos.\n\nIV. D é ânion de B.\n\n**As afirmativas CORRETAS são:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "I e II.",
+   "B": "II e III.",
+   "C": "III e IV.",
+   "D": "I e III."
+  }
+ },
+ "P7011-Q020": {
+  "motivo": "enunciado reconstruído do PDF (pág. 8); a imagem extraída era recorte da página (removida); alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma massa fixa de gás foi submetida a uma transformação isobárica. **Qual das alternativas abaixo apresenta uma característica CORRETA dessa transformação?**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "Temperatura constante.",
+   "B": "Pressão constante.",
+   "C": "Volume constante.",
+   "D": "Número de mol variável."
+  }
+ },
+ "P7011-Q022": {
+  "motivo": "enunciado reconstruído do PDF (pág. 9); diagrama recortado; alternativas B e C completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A equação química **A + B** → **C + D** pode ocorrer por meio de dois caminhos reacionais diferentes: um na presença e outro na ausência de catalisador. Esses dois caminhos estão representados no diagrama abaixo.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n**A respeito do diagrama é CORRETO afirmar que:**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q022_fig.png.png"
+  ],
+  "alternativas": {
+   "A": "É uma reação endotérmica.",
+   "B": "A curva representada em preto corresponde à reação na presença de catalisador.",
+   "C": "A entalpia dos produtos é maior que a entalpia dos reagentes.",
+   "D": "A energia de ativação, na presença de catalisador, é 15 kJ."
+  }
+ },
+ "P7011-Q023": {
+  "motivo": "enunciado reconstruído do PDF (pág. 9): estrutura recortada, afirmativas I–III; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O aldrin, cuja estrutura está representada abaixo, é um composto sintético que foi muito utilizado como inseticida, entre as décadas de 50 e 70. Devido sua alta persistência no ambiente e sua capacidade de bioacumulação, seu uso foi banido. Porém, devido sua alta persistência, ainda pode ser encontrado no ambiente. Esse composto é teratogênico e carcinogênico.\n\n{{imgx:1}}\n\nSobre esse composto são feitas as seguintes afirmações:\n\nI. É um organoclorado.\n\nII. Possui, aproximadamente, 39,5% em massa de carbono.\n\nIII. Forma ligações de hidrogênio com moléculas de água.\n\n**As afirmativas CORRETAS são:**"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q023_est.png.png"
+  ],
+  "alternativas": {
+   "A": "I e III.",
+   "B": "I e II.",
+   "C": "II e III.",
+   "D": "I, II e III."
+  }
+ },
+ "P7011-Q024": {
+  "motivo": "enunciado reconstruído do PDF (pág. 10) (palavras coladas na extração); alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A oxidação de uma molécula de glicose produz duas moléculas de piruvato. O piruvato pode ter vários destinos, dependendo do tipo celular, da disponibilidade de oxigênio e nutrientes, dentre outros fatores. Em células que não apresentam mitocôndrias e nas fibras musculares submetidas a esforço intenso, o piruvato produz lactato (ácido 2-hidróxi-propanoico) e em algumas espécies de bactérias e em leveduras, o piruvato produz etanol.\n\n**Qual o número médio de oxidação dos carbonos presentes nas moléculas de lactato e etanol, respectivamente?**"
+   ]
+  ],
+  "alternativas": {
+   "A": "0 e 0",
+   "B": "0 e -2",
+   "C": "-2 e -2",
+   "D": "-4 e -4"
+  }
+ },
+ "P7011-Q026": {
+  "motivo": "enunciado reconstruído do PDF (pág. 10): quadro com as soluções A, B e C transcrito em texto (imagem removida); alternativas com fórmulas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Foram feitas três soluções de mesma concentração, utilizando a água como solvente. As temperaturas de ebulição (\\(t_E\\)) e congelamento (\\(t_C\\)) dessas soluções foram medidas à pressão de 1 atm e foram obtidos os seguintes resultados:\n\nSolução A: \\(t_E\\) = 100,052°C e \\(t_C\\) = -0,186°C\n\nSolução B: \\(t_E\\) = 100,104°C e \\(t_C\\) = -0,372°C\n\nSolução C: \\(t_E\\) = 100,156°C e \\(t_C\\) = -0,558°C\n\n**Assinale a alternativa que apresenta os solutos que causariam essas alterações de temperatura nas soluções A, B e C, respectivamente.**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "Glicose, KCl e \\(\\mathrm{MgCl_2}\\)",
+   "B": "KCl, glicose e \\(\\mathrm{MgCl_2}\\)",
+   "C": "\\(\\mathrm{CaCl_2}\\), NaCl, glicose",
+   "D": "NaCl, glicose, \\(\\mathrm{CaCl_2}\\)"
+  }
+ },
+ "P7011-Q027": {
+  "motivo": "enunciado reconstruído do PDF (pág. 10): equação do quadro em KaTeX; alternativas com fórmulas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a reação química, não balanceada, representada abaixo:\n\n\\(\\mathrm{Al_2(SO_4)_3 + BaCl_2 \\rightarrow AlCl_3 + BaSO_4}\\)\n\nForam misturados 15,55 g de sulfato de alumínio e 22,5 g de cloreto de bário, ambos em soluções aquosas. **Assinale a alternativa que apresenta, respectivamente, o reagente limitante e a quantidade aproximada de sulfato de bário produzido.**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(\\mathrm{BaCl_2}\\) e 31,5 g",
+   "B": "\\(\\mathrm{BaCl_2}\\) e 25,2 g",
+   "C": "\\(\\mathrm{Al_2(SO_4)_3}\\) e 31,5 g",
+   "D": "\\(\\mathrm{Al_2(SO_4)_3}\\) e 25,2 g"
+  }
+ },
+ "P7011-Q030": {
+  "motivo": "enunciado reconstruído do PDF (pág. 12): início do texto recuperado, foto e heredograma recortados (heredograma é a imagem original embutida no PDF); texto 'Os corais...' depois das alternativas era da Q31 (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nO ator Peter Dinklage, que interpretou o anão Tyrion Lannister, na série de TV *Game of Thrones*, apresenta uma forma de nanismo conhecida como acondroplasia. A acondroplasia é uma condição genética de herança autossômica dominante. Os pais de Peter, assim como seu irmão, sua esposa e sua filha têm estatura normal, como representado no heredograma a seguir. **Considerando essas informações, é CORRETO afirmar que**\n\n{{imgx:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q030_foto.png.png",
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q030_heredograma.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P7011-Q031": {
+  "motivo": "enunciado completo reconstruído do PDF (pág. 12), incluindo o início 'Os corais...' que estava fora; foto recortada; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os corais são organismos marinhos que podem viver em associação com zooxantelas, algas microscópicas. Essas algas, que vivem no interior dos tecidos de corais construtores de recifes (corais hermatípicos), realizam fotossíntese e abastecem o coral com compostos nutritivos, ao mesmo tempo em que se beneficiam de substâncias provenientes do metabolismo do coral. A pigmentação das zooxantelas é a responsável pela variedade de cores exibidas pelos corais nos recifes. O declínio na quantidade de zooxantelas nos tecidos é responsável por um fenômeno conhecido como branqueamento dos corais, associado a um aumento na mortalidade desses organismos. A presença de compostos tóxicos derramados no mar, como aqueles presentes nas manchas de óleo que atingiram o litoral de nove estados brasileiros nordestinos, em 2019, é um dos fatores que levam ao declínio das zooxantelas.\n\n{{imgx:1}}\n\nMancha de óleo sobre recife de corais em São José da Coroa Grande, no litoral pernambucano.\n\n**Sendo assim, um branqueamento de corais, eventualmente associado às enormes manchas de óleo que atingiram o litoral nordestino, seria decorrente de um impacto ambiental sobre uma relação ecológica estabelecida entre corais hermatípicos e zooxantelas, que, de acordo com a descrição, é classificada como**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q031_foto.png.png"
+  ],
+  "alternativas": {
+   "A": "sociedade.",
+   "B": "inquilinismo.",
+   "C": "mutualismo.",
+   "D": "comensalismo."
+  }
+ },
+ "P7011-Q032": {
+  "motivo": "enunciado reconstruído do PDF (pág. 12): a questão não tem figura (imagem extraída era recorte de página, removida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Floresta Amazônica tem sofrido historicamente com desmatamentos e queimadas. Em 2019, esses eventos atingiram proporções alarmantes. O fogo, quando se alastra pela floresta, provoca elevada mortandade de árvores, especialmente por causa das lesões provocadas pelas chamas em seus vasos condutores, entre outros motivos. Por se tratar de um ecossistema caracterizado pela grande umidade e, portanto, pouco sujeito, naturalmente, aos efeitos do fogo, a vegetação amazônica não é adaptada a incêndios. **Um exemplo desse tipo de adaptação vegetal, comum em outros ecossistemas, seria**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "casca grossa nos troncos das árvores.",
+   "B": "raízes que crescem a grandes profundidades.",
+   "C": "caules verdes, com folhas modificadas em espinhos.",
+   "D": "perda sazonal das folhas."
+  }
+ },
+ "P7011-Q034": {
+  "motivo": "enunciado reconstruído do PDF (pág. 13): início do texto ('Negadores da evolução...') recuperado; alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Negadores da evolução biológica costumam argumentar que a evolução é “só uma teoria”. Na linguagem popular, a palavra “teoria” soa como um palpite ou suposição, mas, no âmbito científico que se aplica à evolução das espécies, teoria é o nome dado a um conjunto de explicações bem fundamentadas em evidências, a respeito de determinado aspecto estudado. A existência de parentesco evolutivo entre diferentes espécies, por exemplo, é baseada em evidências obtidas a partir de estudos comparativos de anatomia, embriologia e bioquímica. Nesse contexto, considere as seguintes comparações:\n\n**I –** Asas de aves e asas de insetos.  \n**II –** O formato do corpo de tubarões e golfinhos.  \n**III –** Organização dos ossos no esqueleto dos membros anteriores de morcegos e baleias.  \n**IV –** A presença de notocorda nos embriões de peixes e sapos.\n\n**Nas comparações identificadas pelos algarismos acima, há evidência de parentesco evolutivo**"
+   ]
+  ],
+  "alternativas": {
+   "A": "em I e II, apenas.",
+   "B": "em II e III, apenas.",
+   "C": "em III e IV, apenas.",
+   "D": "em I e IV, apenas."
+  }
+ },
+ "P7011-Q035": {
+  "motivo": "enunciado reconstruído do PDF (pág. 13): início do texto recuperado; gráfico recortado com a fonte; alternativas com espaços (colados na extração); texto depois das alternativas era da Q36 (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Historicamente conhecida como lepra, a hanseníase é uma doença cujo número de casos registrados no Brasil voltou a crescer, após uma década de declínio, como pode ser observado no gráfico a seguir:\n\n{{imgx:1}}\n\n**Uma possível explicação para o aumento do número de casos observado no gráfico seria**"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/PUC-SP/2020/P7011/img/P7011_Q035_graf.png.png"
+  ],
+  "alternativas": {
+   "A": "a proliferação incontrolável de vetores nas cidades.",
+   "B": "a mudança nos hábitos alimentares dos brasileiros.",
+   "C": "a resistência bacteriana aos antibióticos usados no tratamento.",
+   "D": "a falta do uso de preservativos em relações sexuais."
+  },
+  "apos_alternativas": ""
+ },
+ "P7011-Q036": {
+  "motivo": "enunciado reconstruído do PDF (págs. 13-14): colunas desembaralhadas; quadro 1 mantido como imagem; tabela de códons conferida; alternativas sem a imagem espúria",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em humanos adultos, a hemoglobina normal é denominada hemoglobina A (HbA), composta por duas cadeias polipeptídicas de alfa-globina e duas de beta-globina. Existem mutações que alteram a composição de aminoácidos da beta-globina, originando as formas variantes HbS, HbC e HbG. O quadro a seguir mostra os sete primeiros aminoácidos que compõem a beta-globina da HbA e as variações encontradas na composição de HbS, HbC e HbG.\n\n{{img:1}}\n\nA seguir, são fornecidas as sequências de bases nitrogenadas de quatro fitas-molde de DNA responsáveis por codificar para esses sete primeiros aminoácidos da beta-globina. A primeira sequência (DNA 1) corresponde àquela responsável por determinar o trecho inicial da beta-globina encontrada na HbA.\n\nDNA 1: CAC GTG GAC TGA GGA CTC CTC\n\nDNA 2: CAC GTG GAC TGA GGA CTC CCC\n\nDNA 3: CAC GTG GAC TGA GGA TTC CTC\n\nDNA 4: CAC GTG GAC TGA GGA CAC CTC\n\nConsidere, também, a seguinte equivalência entre códons e aminoácidos do código genético:\n\n| Códons (RNA-m) | Aminoácidos |\n|---|---|\n| GGU, GGC, GGA, GGG | Glicina |\n| AAA, AAG | Lisina |\n| GUU, GUC, GUA, GUG | Valina |\n| GAA, GAG | Ácido Glutâmico |\n\n**Pode-se afirmar que as hemoglobinas produzidas a partir dos DNA 2, 3 e 4 são, respectivamente,**"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "alternativas": {
+   "A": "HbG, HbC e HbS.",
+   "B": "HbC, HbG e HbS.",
+   "C": "HbS, HbC e HbG.",
+   "D": "HbG, HbS e HbC."
+  }
+ },
+ "P7011-Q037": {
+  "motivo": "enunciado reconstruído do PDF (pág. 14): texto-base completo, comando da questão ('A obra ao lado citada...') que estava na Q39, alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quando, no final do século XVIII, isto é, no início do romantismo, as formas da cultura medieval começaram a ser percebidas como valores legítimos, a primeira coisa que se descobriu foi a cavalaria. O primeiro romantismo tendia a identificar Idade Média e cavalaria, com olhos apenas para as plumas tremulantes sobre os capacetes. E, por paradoxal que possa parecer, tinha certa razão. Estudos mais profundos nos ensinaram que a cavalaria é apenas uma fração da cultura daquela época e que o desenvolvimento político e social se deu majoritariamente fora dessa forma cultural.\n\n{{fonte:1}}\n\nA obra ao lado citada é considerada uma das melhores contribuições historiográficas referente ao tema Idade Média. Seu autor, o holandês Johan Huizinga, só a considerou completa em sua quinta edição, em 1940, após várias revisões. **Nesta obra, Huizinga faz uma profunda análise do final da Idade Média e, como ilustra bem o trecho selecionado,**"
+   ]
+  ],
+  "alternativas": {
+   "A": "compara o movimento romântico à valorização da ordem burguesa, que surgia durante o chamado Outono da Idade Média.",
+   "B": "aponta a Idade Média como uma época exclusivamente nobiliárquica, sem outros componentes culturais relevantes.",
+   "C": "entende a Idade Média como uma natural continuidade da Antiguidade, com predomínio da razão sobre o espiritualismo.",
+   "D": "Mostra como a visão romântica foi sendo substituída por uma percepção mais abrangente da sociedade medieval."
+  }
+ },
+ "P7011-Q038": {
+  "motivo": "enunciado reconstruído do PDF (pág. 14): texto-base, comando da questão e alternativas A–D",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Depois que Roma expulsou os reis, ficou ao abrigo dos perigos que germinavam em seu seio, e que a ameaçariam se um príncipe fraco ou viciado subisse ao trono. A autoridade suprema passou, de fato, para as mãos dos cônsules, que não a recebiam por herança, pela intriga ou pela violência, mas pelo livre sufrágio dos cidadãos. Eram os homens de maior virtude: sua virtude – e algumas vezes também sua boa sorte – esteve sempre a serviço de Roma. Para chegar aos limites extremos da glória, a cidade não precisou de mais tempo do que aquele em que viveu sob a monarquia.\n\n{{fonte:1}}\n\n**A partir da leitura atenta do texto, assinale a alternativa que expressa o sentimento do autor sobre o momento histórico retratado.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "Maquiavel, por se tratar de um dos defensores do poder absolutista, faz, neste texto, veemente crítica ao golpe republicano que derrubou a Monarquia Romana.",
+   "B": "Nicolau Maquiavel sempre foi adepto da Monarquia como forma mais bem-sucedida de governo.",
+   "C": "Maquiavel expressa, neste texto, um apreço pelo sistema republicano, tendo Roma como seu grande exemplo.",
+   "D": "Maquiavel deixa claro nesta, como em outras de suas obras, seu desprezo pela participação popular nas decisões políticas."
+  }
+ },
+ "P7011-Q039": {
+  "motivo": "enunciado reconstruído do PDF (pág. 14): texto-base completo, comando e alternativas A–D; o texto depois das alternativas era das Q37/Q38 (apagado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na iminência da Primeira Guerra, entre 16 e 18 de maio de 1914, ocorreu o Terceiro Congresso da ANI (Associação Nacionalista Italiana). (...)\n\nProtagonista inegável do Congresso é Alfredo Rocco. (...)\n\nSe no Congresso de Roma definiu-se a relação entre democracia e nacionalismo, no de Milão afirma-se a diferença entre nacionalismo e liberalismo (...) A questão fundamental, agora, é a relação entre Estado e indivíduo. (...) O Estado não pode ser dividido em partidos e sindicatos; deve ser orgânico e, no interior da construção orgânica da sociedade, o indivíduo deve deixar de estar na base da construção social, como na tradição liberal. As únicas coletividades orgânicas para Rocco são a família e a nação.\n\n{{fonte:1}}\n\n**A partir da leitura atenta do texto, podemos inferir que, na Itália:**"
+   ]
+  ],
+  "alternativas": {
+   "A": "O nacionalismo foi sendo construído como ideia, a partir do século XX e teve, como base de sua lógica política, a liberdade individual e a livre concorrência, ideais absorvidos nas primeiras décadas daquele século.",
+   "B": "O Estado Orgânico, assim como o nacionalismo, foram ideais mais tarde absorvidos pelo fascismo italiano, tidos como importantes na eliminação da luta de classes, no unipartidarismo e no controle dos sindicatos.",
+   "C": "Nacionalismo e liberalismo eram componentes importantes para a construção do regime democrático italiano, que se consolidou no início do século XX e serviu como base para outros sistemas políticos europeus.",
+   "D": "O Estado orgânico, defendido por Alfredo Rocco, deveria levar em consideração o pluripartidarismo na construção de valores nacionais, já que a diversidade era vista como base fundamental de uma nação forte."
+  },
+  "apos_alternativas": ""
+ }
+}
