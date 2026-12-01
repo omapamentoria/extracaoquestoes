@@ -4,3 +4,4 @@
 - 01/12 03h UTC: FASEH (#64, 3 provas, 120 questões) mergeada. Sem pendência.
 - 01/12 03h UTC: UNIFUNEC (#65, 5 provas, 200 questões) mergeada; aberta UNIFACEF (parte 72). UNICID aberta (parte 71).
 - 01/12 03h UTC: FAMINAS (#67, 2 provas 2018–2019, 110 questões; PARCIAL: 2017 fora) mergeada; aberta UNICEUB (parte 73).
+- 01/12 06h UTC: mergeadas UNIFIMES #66 (13 provas, 520 q), FEMA #63 (4 provas, 240 q), UNIP #62 (3 provas, 150 q), UECE #49 (4 provas, 372 q, sem francês). UECE #57 em conflito: sessão refazendo. Sessões UNICEUB, UNIFACEF, UNICID, UNILUS caíram por limite às 03h14 UTC; retomadas às 06h18.
