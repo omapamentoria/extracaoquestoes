@@ -26,9 +26,13 @@ def run(pid):
     import gab_upe
     if c.get("vestibular")=="PUC-SP":   # PUC-SP: leitor proprio do gabarito (duas letras = anulada, decisao do Matheus)
         import gab_puc_sp; g=gab_puc_sp.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,restart=(pid=="P7026"))
+    elif c.get("vestibular")=="UFMS":
+        import gab_ufms; g=gab_ufms.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     elif c.get("vestibular")=="UNEMAT":
         import gab_unemat; g=gab_unemat.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,pid)
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
+    if c.get("vestibular")=="UFMS" and any(isinstance(t,dict) and t.get("idioma") for t in T.values()):
+        qs=[x for x in qs if not (x["numero"]<=5 and not x.get("idioma"))]
     n=0
     for num,t in T.items():
         num=int(str(num).split("-")[0]); idi=t.get("idioma")
@@ -47,6 +51,21 @@ def run(pid):
                  status_revisao="transcrita à mão",recortes=[])
         if "paginas" in t: q["paginas"]=t["paginas"]
         qs=[x for x in qs if not (x["numero"]==num and x.get("idioma")==idi)]+[q]; n+=1
+    # "_tb": {"ESP1": {"texto": "...", "imagens": [], "questoes": ["1-ESP","2-ESP"]}}: texto-base compartilhado (id <PID>-T<chave>), ligado as questoes injetadas (so UFMS ate agora)
+    TB=J.get("_tb") or {}
+    if TB:
+        tp2=pasta+"/textos_base.json"; tbs=json.load(open(tp2)) if os.path.exists(tp2) else []
+        for k,v in TB.items():
+            tid=f"{pid}-T{k}"; ids=[]
+            for ref in v["questoes"]:
+                nn,ss=str(ref).split("-"); idi_={"ESP":"espanhol","ING":"inglês"}[ss]
+                for x in qs:
+                    if x["numero"]==int(nn) and x.get("idioma")==idi_:
+                        ids.append(x["id"]); x["texto_base_id"]=x["texto_base_id"] if (x.get("textos_base_ids") and x["texto_base_id"]!=tid and False) else tid
+                        x["textos_base_ids"]=[y for y in x.get("textos_base_ids",[]) if not y.startswith(pid+"-T")]+[tid] if x.get("_tb_ok") else [tid]
+                        x["_tb_ok"]=True; x["texto_base_id"]=x["textos_base_ids"][0]
+            tbs=[y for y in tbs if y["id"]!=tid]+[{"id":tid,"texto":v["texto"],"fontes":v.get("fontes",[]),"imagens":v.get("imagens",[]),"alertas":[],"paginas":v.get("paginas",[]),"caixas":{},"faixa_questoes":[min(int(r.split("-")[0]) for r in v["questoes"]),max(int(r.split("-")[0]) for r in v["questoes"])],"questoes":ids,"recortes":[],"idioma":idi_}]
+        json.dump(tbs,open(tp2,"w"),ensure_ascii=False,indent=1)
     qs.sort(key=lambda x:(x["numero"],x.get("idioma") or ""))
     json.dump(qs,open(pasta+"/questoes.json","w"),ensure_ascii=False,indent=1); return n
 if __name__=="__main__":
