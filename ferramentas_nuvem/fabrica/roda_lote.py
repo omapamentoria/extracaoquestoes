@@ -138,6 +138,15 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+        if CAT[pid].get("vestibular")=="UFRGS":   # UFRGS: gabarito por disciplina (nome do arquivo da prova); leitura A (pdftotext) grava, leitura B (pdfplumber) confere
+            import gab_ufrgs
+            gur=gab_ufrgs.le(R+"/"+CAT[g]["caminho"],None,CAT[pid]["arquivo"])
+            for x in qs:
+                o=gur.get((x["numero"],None))
+                if o is not None:
+                    x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
+                    x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
         UFU_MAP=None
         if CAT[pid].get("vestibular")=="UFU":   # UFU: tabela por tipo (o caderno do Drive e o Tipo 1); inglês/espanhol repetem os numeros (gab_ufu.py)
             import gab_ufu
@@ -161,7 +170,7 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
-        for nome,le in ((("gab_puc_sp",lambda p,c:gab_puc_sp.le(p,c,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((("gab_famema",lambda p,c:gab_famema.le_b(p,gab_famema.TIPO[pid])),) if pid in gab_famema.TIPO else ())+((("gab_puc",lambda p,c:gab_puc.le(p,c,pid)),) if pid in gab_puc._spec() else ())+((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+((("gab_fuvest",lambda p,c:gab_fuvest.le(p,gab_fuvest.VERSAO[pid])),) if pid in gab_fuvest.VERSAO else ())+((("gab_fcm",gab_fcm.le),) if LOTE=="fcm_mg" else ())+((("gab_uece2",gab_uece.le2),) if CAT[pid].get("vestibular")=="UECE" else ())+((("gab_faminas_b",gab_faminas.le_b),) if CAT[pid].get("vestibular")=="FAMINAS" else ())+((("gab_unemat_b",lambda p,c:gab_unemat.le_b(p,c,pid)),) if CAT[pid].get("vestibular")=="UNEMAT" else ())+((("gab_ufu",lambda p,c:UFU_MAP),) if UFU_MAP is not None else ())+((("gab_ufjf",gab_ufjf.le),("gab_ufjf_b",gab_ufjf.le_b)) if CAT[pid].get("vestibular")=="UFJF" else ())+((("gab_uerj",gab_uerj.le),) if CAT[pid].get("vestibular")=="UERJ" else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
+        for nome,le in ((("gab_puc_sp",lambda p,c:gab_puc_sp.le(p,c,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((("gab_famema",lambda p,c:gab_famema.le_b(p,gab_famema.TIPO[pid])),) if pid in gab_famema.TIPO else ())+((("gab_puc",lambda p,c:gab_puc.le(p,c,pid)),) if pid in gab_puc._spec() else ())+((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+((("gab_fuvest",lambda p,c:gab_fuvest.le(p,gab_fuvest.VERSAO[pid])),) if pid in gab_fuvest.VERSAO else ())+((("gab_fcm",gab_fcm.le),) if LOTE=="fcm_mg" else ())+((("gab_uece2",gab_uece.le2),) if CAT[pid].get("vestibular")=="UECE" else ())+((("gab_faminas_b",gab_faminas.le_b),) if CAT[pid].get("vestibular")=="FAMINAS" else ())+((("gab_unemat_b",lambda p,c:gab_unemat.le_b(p,c,pid)),) if CAT[pid].get("vestibular")=="UNEMAT" else ())+((("gab_ufu",lambda p,c:UFU_MAP),) if UFU_MAP is not None else ())+((("gab_ufjf",gab_ufjf.le),("gab_ufjf_b",gab_ufjf.le_b)) if CAT[pid].get("vestibular")=="UFJF" else ())+((("gab_ufrgs_b",lambda p,c:__import__("gab_ufrgs").le_b(p,c,CAT[pid]["arquivo"])),("gab_ufrgs_a",lambda p,c:__import__("gab_ufrgs").le(p,c,CAT[pid]["arquivo"]))) if CAT[pid].get("vestibular")=="UFRGS" else ())+((("gab_uerj",gab_uerj.le),) if CAT[pid].get("vestibular")=="UERJ" else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
             try: gg=le(R+"/"+CAT[g]["caminho"],cor)
             except (SystemExit,Exception) as e: continue
             dif=[]
@@ -315,6 +324,16 @@ def classifica():
         N={"língua portuguesa":"portugues","literaturas":"literatura","matemática":"matematica","química":"quimica","física":"fisica","biologia":"biologia","geografia":"geografia","história":"historia"}
         seq=[N[m.lower()] for m in re.findall(r"(?i)língua portuguesa|literaturas|matemática|química|física|biologia|geografia|história",t)][:4]
         return seq[(num-1)//5] if len(seq)==4 and 1<=num<=20 else None
+    def ufrgs_materia(pid,num):   # UFRGS: a materia de cada questao vem do titulo da secao do gabarito oficial (disciplinas do nome do arquivo)
+        import gab_ufrgs,subprocess as _sp
+        g=gab_id(pid); t=_sp.run(["pdftotext","-layout",R+"/"+CAT[g]["caminho"],"-"],capture_output=True,text=True).stdout
+        N={"biologia":"biologia","espanhol":"espanhol","fisica":"fisica","geografia":"geografia","historia":"historia","ingles":"ingles","literatura":"literatura","matematica":"matematica","quimica":"quimica","portugues":"portugues"}
+        pads=[gab_ufrgs.TIT[d.lower()] for d in gab_ufrgs.disciplinas(CAT[pid]["arquivo"])]
+        for tit,mp in gab_ufrgs._parse(t,None):
+            n_=gab_ufrgs._n(tit)
+            if num in mp and any(re.fullmatch(p_,n_) or (p_=="literatura" and n_.startswith("literatura")) for p_ in pads):
+                return next((v for k,v in N.items() if n_.startswith(k) or (k=="portugues" and "portugues" in n_)),None)
+        return None
     REL["classificacao"]=cl={}
     for pid in PIDS:
         if P[pid]["estado"]!="verde": continue
@@ -326,6 +345,9 @@ def classifica():
             if ar: sims=sims*[a==ar for a in areas]
             if CAT[r["origem_texto"].split("-")[0]].get("vestibular")=="UFJF":
                 _m=ufjf_materia(r["origem_texto"].split("-")[0],int(r["origem_texto"][-3:]))
+                if _m: sims=sims*[m==_m for m in mats]
+            if CAT[r["origem_texto"].split("-")[0]].get("vestibular")=="UFRGS":
+                _m=ufrgs_materia(r["origem_texto"].split("-")[0],int(r["origem_texto"][-3:]))
                 if _m: sims=sims*[m==_m for m in mats]
             top=sims.argsort()[::-1][:10]; voto=collections.Counter()
             for i in top: voto[base[i]["subassunto_codigo"]]+=sims[i]

@@ -143,7 +143,7 @@ def cand_cabecalho(l):
     # (ou "Questao 92 - Ciencias da Natureza...", ENEM digital)
     if m and (len(ws) <= 3 or re.match(r"\s*[-–—]\s", t_j[m.end():])): out.append(("questao_nb", int(m.group(1))))
     m = RE_Q_NUM.match(t)
-    if m and not l.get("pequena"): out.append(("ponto", int(m.group(1))))
+    if m and not l.get("pequena") and (P.get("vestibular") != "UFRGS" or ws[0]["bold"]): out.append(("ponto", int(m.group(1))))   # UFRGS: a numeracao de linhas dos textos (01. 02. ...) nao e negrito; so o cabecalho da questao e
     # (ou "24." sozinho na linha, ENEM 2004)
     if len(ws) == 1 and re.fullmatch(r"0*\d{1,3}\.?", t) and (ws[0]["bold"] or os.environ.get("NUM_SOZINHO")) and 0.85 * CORPO <= l["size"] <= 2 * CORPO: out.append(("solto", int(t.rstrip("."))))
     # numero entre chaves "{ 02 }" em negrito (FUVEST 2025-2026)
@@ -2198,7 +2198,7 @@ for i_it, it in enumerate(itens):
             continue
         if PERFIL == "ssa":
             if not iniciou:
-                if re.match(r"(?i)^texto\s*(0?1|i)\b|^texto para", t) or eh_cabecalho(l) == PRIMEIRA_Q or (rotulo_de(i_it) or [0])[0] == PRIMEIRA_Q:
+                if re.match(r"(?i)^texto\s*(0?1|i)\b|^texto para", t) or eh_cabecalho(l) == PRIMEIRA_Q or (rotulo_de(i_it) or [0])[0] == PRIMEIRA_Q or (P.get("vestibular") == "UFRGS" and re.match(r"(?i)^instru[çc][ãa]o\s*:", t)):   # UFRGS: o 1o grupo ("Instrução: As questões de 01 a 09 ...") vem antes da questao 1
                     iniciou = True
                 elif negrito and RE_AREA.match(t):
                     # o 1o titulo de area ("LINGUAGENS...", "Questoes de 01 a 23") marca o inicio do conteudo:

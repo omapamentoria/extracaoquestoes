@@ -112,3 +112,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UFU (1ª fase):** 21 provas completas no PR #76 (parte 76, ids 930000+), aguardando aprovação (58 gabaritos corrigidos). Fora: dia 2 de 2009–2013, 2014 (sem gabarito), 2019 dia 2, 2026; ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
 
 - **UEL (PR #78):** 12 provas completas publicadas; fora: 2011, 2013, 2019, 2023-1, 2024, 2025 (detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md).
+
+- **UFRGS (PARCIAL):** faltam 2017–2020 e 2025 (gabarito oficial), 2007–2016 (escaneadas/OCR ruim, 2009 gabarito ilegível), dia 2 só em inglês. Detalhe em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
