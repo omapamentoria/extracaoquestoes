@@ -12,6 +12,14 @@ FORA=set(); DECISAO={}
 for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/ferramentas_nuvem/fabrica/correcoes/*.json"):
     _j=json.load(open(cf)); FORA|=set(_j.get("_fora",{})); DECISAO.update(_j.get("_gabarito_decisao",{}))
 def oficial(pid,nums):
+    c=CAT[pid]
+    if c.get("vestibular")=="UFU":   # UFU: tabela por tipo; inglês/espanhol repetem os numeros (gab_ufu.py): o bloco vem da ordem dos rótulos no gabarito
+        import gab_ufu
+        gp=(c["gabarito_ids"] or "").split()[0]; gpdf=R+"/"+CAT[gp]["caminho"]; g=gab_ufu.le_g(gp,gpdf,gab_ufu.TIPO.get(pid,1),c.get("dia")); ls=gab_ufu.langs_unicas(gpdf); out={}
+        for (n,b),v in g.items():
+            if b==1: out[(n,None)]=v
+            if b>=1 and len(ls)>=b and n in {k for k,bb in g if bb==2}: out[(n,ls[b-1])]=v
+        return out
     c=CAT[pid]; g=R+"/"+CAT[(c["gabarito_ids"] or "P9572").split()[0]]["caminho"]; melhor={}
     import gab_puc_sp
     import gab_fuvest
