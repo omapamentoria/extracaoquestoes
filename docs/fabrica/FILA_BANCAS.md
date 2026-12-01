@@ -43,3 +43,9 @@ Rodando: UNISA (59/610000), UNIMES (58/590000), Fameca (50), Humanitas (51, PR #
 - Abertas: Sírio-Libanês (parte 61/630000), Moinhos de Vento (62/650000), Beneficência Portuguesa (63/670000). Próximo livre: PARTE=64, ID_BASE=690000. SSA UPE bloco 2 usa PARTE=60 e ids 370945+.
 - Aguardando o Matheus: FAMEMA #54 (publicar sem 2016–2020, escaneadas?); UECE #49 (aguardando resposta do Claude da plataforma sobre idioma 'francês'); blocos antigos da UECE em andamento.
 - Regra: `nota_revisao` é NÚMERO; explicações de gabarito vão em arquivos laterais final/notas_gabarito_<banca>.json.
+
+## Modo madrugada (autorizado pelo Matheus em 01/12)
+- Manter 8 sessões de banca trabalhando ao mesmo tempo; sessão que fica esperando o Matheus não segura a fila.
+- Banca 100% nas provas resolvíveis: merge direto. Prova que não dá para completar (gabarito, figura, escaneada, francês) fica FORA e vai para `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md` (numerada, com pergunta e recomendação). Nunca publicar o incerto.
+- Resumo do que foi feito: `docs/fabrica/RESUMO_MADRUGADA.md`.
+- Próximo livre: PARTE=70, ID_BASE=810000 (UNIFIMES 64, UNIP 65, FEMA 66, FAMINAS 67, FASEH 68, UNIFUNEC 69).
