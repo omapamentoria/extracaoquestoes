@@ -180,6 +180,7 @@ for q in qs:
 por[5]['enunciado']=por[5]['enunciado'].replace('no\n\nBrasil','no Brasil')
 por[31]['enunciado']=por[31]['enunciado'].replace('no tubo I,\n\n10,0','no tubo I, 10,0')
 por[8]['alternativas'][2]['texto']=por[8]['alternativas'][2]['texto'].replace('**as fundações.”**','**as fundações**.”')
+por[48]['alertas']=[]   # equação conferida na página (texto já correto)
 por[8]['_fcm_refeito']=True
 for q in qs:
     if q['numero']<=8 and q['id'].startswith(PID): q['_fcm_refeito']=True
