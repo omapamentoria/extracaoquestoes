@@ -302,5 +302,748 @@
     "À temperatura ambiente: heptano; a quente: água"
    ]
   ]
+ },
+ "_fora": {
+  "P7678-Q016": "todas as alternativas (estruturas químicas) estão em uma única imagem sem recorte por alternativa; extrator não separou A-E",
+  "P7678-Q019": "alternativas (esquemas de ligação de hidrogênio) só existem na imagem única da tabela; sem recorte por alternativa",
+  "P7678-Q021": "alternativas A/B (estruturas químicas) só existem na imagem única da tabela; sem recorte por alternativa",
+  "P7678-Q041": "alternativas são árvores filogenéticas, só existem em imagem única sem recorte por alternativa",
+  "P7678-Q067": "alternativas (esquemas de circulação dos ventos) só existem em imagem única da tabela; sem recorte por alternativa",
+  "P7678-Q068": "recorte contém só o gráfico; enunciado e alternativas não aparecem (texto da pergunta não está no recorte nem no extraído)",
+  "P7683-Q049": "alternativas (heredogramas) só existem em imagem única da tabela; sem recorte por alternativa",
+  "P7683-Q057": "alternativas (cinco gráficos) só existem em imagem única; sem recorte por alternativa",
+  "P7683-Q058": "alternativas (setas/vetores) só existem em imagem única; sem recorte por alternativa",
+  "P7683-Q078": "alternativas (fórmulas estruturais) só existem em imagem única; sem recorte por alternativa"
+ },
+ "P7678-Q023": {
+  "motivo": "item III com razão de pontos restaurado; quebras de linha corrigidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma dieta de emagrecimento atribui a cada alimento um certo número de pontos, que equivale ao valor calórico do alimento ao ser ingerido. Assim, por exemplo, as combinações abaixo somam, cada uma, 85 pontos:\n\n▪ 4 colheres de arroz + 2 colheres de azeite + 1 fatia de queijo branco.\n\n▪ 1 colher de arroz + 1 bife + 2 fatias de queijo branco.\n\n▪ 4 colheres de arroz + 1 colher de azeite + 2 fatias de queijo branco.\n\n▪ 4 colheres de arroz + 1 bife.\n\n{{img:1}}\n\nCom base nas informações fornecidas, e na composição nutricional dos alimentos, considere as seguintes afirmações:\n\nI. A pontuação de um bife de 100 g é 45.\n\nII. O macronutriente presente em maior quantidade no arroz são os carboidratos.\n\nIII. Para uma mesma massa de lipídeo de origem vegetal e de carboidrato, a razão \\(\\dfrac{\\text{número de pontos do lipídeo}}{\\text{número de pontos do carboidrato}}\\) é 1,5.\n\nÉ correto o que se afirma em"
+   ]
+  ]
+ },
+ "P7678-Q024": {
+  "motivo": "fórmulas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bola de massa \\(m\\) é solta do alto de um edifício. Quando está passando pela posição \\(y = h\\), o módulo de sua velocidade é \\(v\\). Sabendo-se que o solo, origem para a escala de energia potencial, tem coordenada \\(y = h_0\\), tal que \\(h > h_0 > 0\\), a energia mecânica da bola em \\(y = (h - h_0)/2\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{1}{2}mg(h-h_0)+\\dfrac{1}{4}mv^2\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{1}{2}mg(h-h_0)+\\dfrac{1}{2}mv^2\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{1}{2}mg(h-h_0)+2mv^2\\)"
+   ],
+   [
+    "D",
+    "\\(mgh+\\dfrac{1}{2}mv^2\\)"
+   ],
+   [
+    "E",
+    "\\(mg(h-h_0)+\\dfrac{1}{2}mv^2\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nDesconsidere a resistência do ar.\n\n\\(g\\) é a aceleração da gravidade."
+ },
+ "P7678-Q025": {
+  "motivo": "vetores e cargas transcritos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os centros de quatro esferas idênticas, I, II, III e IV, com distribuições uniformes de carga, formam um quadrado. Um feixe de elétrons penetra na região delimitada por esse quadrado, pelo ponto equidistante dos centros das esferas III e IV, com velocidade inicial \\(\\vec{v}\\) na direção perpendicular à reta que une os centros de III e IV, conforme representado na figura.\n\n{{img:1}}\n\nA trajetória dos elétrons será retilínea, na direção de \\(\\vec{v}\\), e eles serão acelerados com velocidade crescente dentro da região plana delimitada pelo quadrado, se as esferas I, II, III e IV estiverem, respectivamente, eletrizadas com cargas"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(+Q, -Q, -Q, +Q\\)"
+   ],
+   [
+    "B",
+    "\\(+2Q, -Q, +Q, -2Q\\)"
+   ],
+   [
+    "C",
+    "\\(+Q, +Q, -Q, -Q\\)"
+   ],
+   [
+    "D",
+    "\\(-Q, -Q, +Q, +Q\\)"
+   ],
+   [
+    "E",
+    "\\(+Q, +2Q, -2Q, -Q\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\n\\(Q\\) é um número positivo."
+ },
+ "P7678-Q026": {
+  "motivo": "fórmulas do enunciado e alternativas (imagens) transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um pêndulo simples, constituído por um fio de comprimento \\(L\\) e uma pequena esfera, é colocado em oscilação. Uma haste horizontal rígida é inserida perpendicularmente ao plano de oscilação desse pêndulo, interceptando o movimento do fio na metade do seu comprimento, quando ele está na direção vertical. A partir desse momento, o período do movimento da esfera é dado por"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(2\\pi\\sqrt{\\dfrac{L}{g}}\\)"
+   ],
+   [
+    "B",
+    "\\(2\\pi\\sqrt{\\dfrac{L}{2g}}\\)"
+   ],
+   [
+    "C",
+    "\\(\\pi\\sqrt{\\dfrac{L}{g}+\\dfrac{L}{2g}}\\)"
+   ],
+   [
+    "D",
+    "\\(2\\pi\\sqrt{\\dfrac{L}{g}+\\dfrac{L}{2g}}\\)"
+   ],
+   [
+    "E",
+    "\\(\\pi\\left(\\sqrt{\\dfrac{L}{g}}+\\sqrt{\\dfrac{L}{2g}}\\right)\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": "Note e adote:\n\nA aceleração da gravidade é \\(g\\).\n\nIgnore a massa do fio.\n\nO movimento oscilatório ocorre com ângulos pequenos.\n\nO fio não adere à haste horizontal."
+ },
+ "P7678-Q028": {
+  "motivo": "alternativas e apoio transcritos",
+  "alternativas_lista": [
+   [
+    "A",
+    "nula."
+   ],
+   [
+    "B",
+    "\\(g_T\\left(\\dfrac{h}{R_T}\\right)^2\\)"
+   ],
+   [
+    "C",
+    "\\(g_T\\left(\\dfrac{R_T-h}{R_T}\\right)^2\\)"
+   ],
+   [
+    "D",
+    "\\(g_T\\left(\\dfrac{R_T}{R_T+h}\\right)^2\\)"
+   ],
+   [
+    "E",
+    "\\(g_T\\left(\\dfrac{R_T-h}{R_T+h}\\right)^2\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\n\\(g_T\\) é a aceleração da gravidade na superfície da Terra.\n\n\\(R_T\\) é o raio da Terra."
+ },
+ "P7678-Q031": {
+  "motivo": "expoentes do Note e adote restaurados",
+  "apos_alternativas": "Note e adote:\n\nRelação de Einstein entre energia (\\(E\\)) e massa (\\(m\\)): \\(E = mc^2\\)\n\nMassa do elétron = \\(9 \\times 10^{-31}\\) kg\n\nVelocidade da luz \\(c = 3{,}0 \\times 10^{8}\\) m/s\n\n1 eV = \\(1{,}6 \\times 10^{-19}\\) J\n\n1 MeV = \\(10^{6}\\) eV\n\nNo processo de aniquilação, toda a massa das partículas é transformada em energia dos fótons."
+ },
+ "P7678-Q032": {
+  "motivo": "ângulo θ restaurado; quadro Note e adote (imagem) transcrito",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma moeda está no centro do fundo de uma caixa d’água cilíndrica de 0,87 m de altura e base circular com 1,0 m de diâmetro, totalmente preenchida com água, como esquematizado na figura.\n\n{{img:1}}\n\nSe um feixe de luz *laser* incidir em uma direção que passa pela borda da caixa, fazendo um ângulo \\(\\theta\\) com a vertical, ele só poderá iluminar a moeda se"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\theta = 20^\\circ\\)"
+   ],
+   [
+    "B",
+    "\\(\\theta = 30^\\circ\\)"
+   ],
+   [
+    "C",
+    "\\(\\theta = 45^\\circ\\)"
+   ],
+   [
+    "D",
+    "\\(\\theta = 60^\\circ\\)"
+   ],
+   [
+    "E",
+    "\\(\\theta = 70^\\circ\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": "Note e adote:\n\nÍndice de refração da água: 1,4\n\n\\(n_1\\,\\mathrm{sen}(\\theta_1) = n_2\\,\\mathrm{sen}(\\theta_2)\\)\n\n\\(\\mathrm{sen}(20^\\circ) = \\cos(70^\\circ) = 0{,}35\\)\n\n\\(\\mathrm{sen}(30^\\circ) = \\cos(60^\\circ) = 0{,}50\\)\n\n\\(\\mathrm{sen}(45^\\circ) = \\cos(45^\\circ) = 0{,}70\\)\n\n\\(\\mathrm{sen}(60^\\circ) = \\cos(30^\\circ) = 0{,}87\\)\n\n\\(\\mathrm{sen}(70^\\circ) = \\cos(20^\\circ) = 0{,}94\\)"
+ },
+ "P7678-Q033": {
+  "motivo": "símbolos Δm, Δt, α restaurados; expoente da alternativa C corrigido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma gota de chuva se forma no alto de uma nuvem espessa. À medida que vai caindo dentro da nuvem, a massa da gota vai aumentando, e o incremento de massa \\(\\Delta m\\), em um pequeno intervalo de tempo \\(\\Delta t\\), pode ser aproximado pela expressão: \\(\\Delta m = \\alpha\\, v\\, S\\, \\Delta t\\), em que \\(\\alpha\\) é uma constante, \\(v\\) é a velocidade da gota, e \\(S\\), a área de sua superfície. No sistema internacional de unidades (SI), a constante \\(\\alpha\\) é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "expressa em kg.m<sup>3</sup>"
+   ],
+   [
+    "B",
+    "expressa em kg.m<sup>-3</sup>"
+   ],
+   [
+    "C",
+    "expressa em m<sup>3</sup>.s.kg<sup>-1</sup>"
+   ],
+   [
+    "D",
+    "expressa em m<sup>3</sup>.s<sup>-1</sup>"
+   ],
+   [
+    "E",
+    "adimensional."
+   ]
+  ]
+ },
+ "P7678-Q034": {
+  "motivo": "potências de 10 restauradas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Chumaços de algodão embebidos em uma solução de vermelho de cresol, de cor rosa, foram colocados em três recipientes de vidro, I, II e III, idênticos e transparentes. Em I e II, havia plantas e, em III, rãs. Os recipientes foram vedados e iluminados durante um mesmo intervalo de tempo com luz de mesma intensidade, sendo que I e III foram iluminados com luz de frequência igual a \\(7{,}0 \\times 10^{14}\\) Hz, e II, com luz de frequência igual a \\(5{,}0 \\times 10^{14}\\) Hz. O gráfico mostra a taxa de fotossíntese das clorofilas a e b em função do comprimento de onda da radiação eletromagnética. Considere que, para essas plantas, o ponto de compensação fótica corresponde a 20% do percentual de absorção.\n\n{{img:1}}\n\nÉ correto afirmar que, após o período de iluminação, as cores dos chumaços de algodão embebidos em solução de cresol dos recipientes I, II e III ficaram, respectivamente,"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nAs plantas e as rãs permaneceram vivas durante o experimento.\n\nAs cores da solução de cresol em ambientes com dióxido de carbono com concentração menor, igual e maior que a da atmosfera são, respectivamente, roxa, rosa e amarela.\n\nVelocidade da luz = \\(3 \\times 10^{8}\\) m/s\n\n1 nm = \\(10^{-9}\\) m"
+ },
+ "P7678-Q037": {
+  "motivo": "conferido no recorte, nada a mudar"
+ },
+ "P7678-Q049": {
+  "motivo": "ligação \"ti\" perdida na palavra política",
+  "statement_sub": [
+   [
+    "da\\ polí\\ ca:",
+    "da política:"
+   ]
+  ]
+ },
+ "P7678-Q043": {
+  "motivo": "alternativas em tabela passadas para texto",
+  "alternativas_lista": [
+   [
+    "A",
+    "Mamíferos: embrião diploide; Fanerógamas: embrião diploide + tecido de reserva diploide ou triploide"
+   ],
+   [
+    "B",
+    "Mamíferos: embrião diploide; Fanerógamas: embrião triploide + tecido de reserva triploide"
+   ],
+   [
+    "C",
+    "Mamíferos: embrião diploide; Fanerógamas: embrião triploide + tecido de reserva diploide"
+   ],
+   [
+    "D",
+    "Mamíferos: embrião triploide; Fanerógamas: embrião diploide + tecido de reserva diploide ou triploide"
+   ],
+   [
+    "E",
+    "Mamíferos: embrião triploide; Fanerógamas: embrião diploide ou triploide + tecido de reserva triploide"
+   ]
+  ]
+ },
+ "P7678-Q045": {
+  "motivo": "alternativas (tabela) transcritas em texto, incluindo a E que faltava",
+  "alternativas_lista": [
+   [
+    "A",
+    "A: 1; B: 1; C: 1 ou 0"
+   ],
+   [
+    "B",
+    "A: 1; B: 2; C: 1 ou 0"
+   ],
+   [
+    "C",
+    "A: 1; B: 2; C: 1"
+   ],
+   [
+    "D",
+    "A: 2; B: 2; C: 1"
+   ],
+   [
+    "E",
+    "A: 2; B: 1; C: 1"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7678-Q070": {
+  "motivo": "alternativas (tabela) passadas para texto; mapa mantido como imagem",
+  "alternativas_lista": [
+   [
+    "A",
+    "1: Histórico-cultural; 2: Ecoturismo; 3: Hidromineral"
+   ],
+   [
+    "B",
+    "1: Ecoturismo; 2: Histórico-cultural; 3: Hidromineral"
+   ],
+   [
+    "C",
+    "1: Hidromineral; 2: Ecoturismo; 3: Histórico-cultural"
+   ],
+   [
+    "D",
+    "1: Ecoturismo; 2: Hidromineral; 3: Histórico-cultural"
+   ],
+   [
+    "E",
+    "1: Hidromineral; 2: Histórico-cultural; 3: Ecoturismo"
+   ]
+  ]
+ },
+ "P7678-Q090": {
+  "motivo": "rodapé da prova (\"FUVEST 2016 1ª Fase...\") removido; alternativas conferidas (hífens de on-demand corretos)",
+  "apos_alternativas": ""
+ },
+ "P7683-Q010": {
+  "motivo": "hífen de ênclise (abotoou-se) restaurado; alternativas conferidas no recorte",
+  "statement_sub": [
+   [
+    "abotoou\\-\\*\\ \\*se\\ a\\ flor",
+    "abotoou-se* *a flor"
+   ]
+  ]
+ },
+ "P7683-Q045": {
+  "motivo": "título da figura da Q046 removido do enunciado; alternativas (tabela) transcritas em texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em julho de 2016, a Unesco reconheceu o conjunto da Pampulha, situado em Belo Horizonte (MG), como patrimônio cultural da humanidade, em função de sua importância como exemplar de arquitetura moderna. No Brasil, há outros exemplos de patrimônio da humanidade reconhecidos pela Unesco.\n\nO patrimônio da humanidade situado no Brasil, cuja localização, bioma e importância estão corretamente identificados, é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Patrimônio: Parque Nacional do Iguaçu; localização: Paraná; bioma: Pampa; importância: Sítio arqueológico (pintura rupestre)"
+   ],
+   [
+    "B",
+    "Patrimônio: Parque Nacional de Monte Pascoal; localização: Pernambuco; bioma: Caatinga; importância: Sítio natural científico"
+   ],
+   [
+    "C",
+    "Patrimônio: Centro Histórico de Diamantina; localização: Goiás; bioma: Pampa; importância: Arquitetura colonial/barroca"
+   ],
+   [
+    "D",
+    "Patrimônio: Parque Nacional Serra da Capivara; localização: Piauí; bioma: Caatinga; importância: Sítio arqueológico (pintura rupestre)"
+   ],
+   [
+    "E",
+    "Patrimônio: Ruínas de São Miguel das Missões; localização: Santa Catarina; bioma: Cerrado; importância: Arquitetura colonial/barroca"
+   ]
+  ]
+ },
+ "P7683-Q046": {
+  "motivo": "figura com título e texto introdutório está na imagem; alternativas conferidas no recorte"
+ },
+ "P7683-Q051": {
+  "motivo": "alternativas (tabela em imagens) transcritas em texto",
+  "alternativas_lista": [
+   [
+    "A",
+    "Transporte, entrada no floema: transporte ativo; fluxo no floema: unidirecional ↓; armazenamento: apenas nos órgãos subterrâneos"
+   ],
+   [
+    "B",
+    "Transporte, entrada no floema: transporte ativo; fluxo no floema: unidirecional ↓; armazenamento: em todos os órgãos"
+   ],
+   [
+    "C",
+    "Transporte, entrada no floema: transporte ativo; fluxo no floema: bidirecional ↑↓; armazenamento: em todos os órgãos"
+   ],
+   [
+    "D",
+    "Transporte, entrada no floema: transporte passivo; fluxo no floema: bidirecional ↑↓; armazenamento: em todos os órgãos"
+   ],
+   [
+    "E",
+    "Transporte, entrada no floema: transporte passivo; fluxo no floema: unidirecional ↓; armazenamento: apenas nos órgãos subterrâneos"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7683-Q052": {
+  "motivo": "lacunas I e II restauradas; alternativas (tabela) passadas para texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os primeiros vertebrados que conquistaram definitivamente o ambiente terrestre foram os ______ **I** ______, que possuem ______ **II** ______, aquisição evolutiva que permitiu o desenvolvimento do embrião fora da água.\n\nIndique a alternativa que completa corretamente essa frase."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I: mamíferos; II: anexos extraembrionários"
+   ],
+   [
+    "B",
+    "I: anfíbios; II: ovo com casca impermeável"
+   ],
+   [
+    "C",
+    "I: anfíbios; II: fertilização interna"
+   ],
+   [
+    "D",
+    "I: répteis; II: ovo com casca impermeável"
+   ],
+   [
+    "E",
+    "I: répteis; II: fertilização externa"
+   ]
+  ]
+ },
+ "P7683-Q054": {
+  "motivo": "alternativas (tabela) passadas para texto",
+  "alternativas_lista": [
+   [
+    "A",
+    "Planta: plastos; Fungo: ribossomos; Animal: ribossomos e mitocôndrias"
+   ],
+   [
+    "B",
+    "Planta: plastos e ribossomos; Fungo: plastos e ribossomos; Animal: ribossomos"
+   ],
+   [
+    "C",
+    "Planta: mitocôndrias; Fungo: mitocôndrias e plastos; Animal: ribossomos e mitocôndrias"
+   ],
+   [
+    "D",
+    "Planta: mitocôndrias e plastos; Fungo: mitocôndrias e plastos; Animal: mitocôndrias"
+   ],
+   [
+    "E",
+    "Planta: mitocôndrias e plastos; Fungo: mitocôndrias; Animal: mitocôndrias"
+   ]
+  ]
+ },
+ "P7683-Q059": {
+  "motivo": "vetores e símbolos restaurados; expoentes das alternativas corrigidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Objetos em queda sofrem os efeitos da resistência do ar, a qual exerce uma força que se opõe ao movimento desses objetos, de tal modo que, após um certo tempo, eles passam a se mover com velocidade constante. Para uma partícula de poeira no ar, caindo verticalmente, essa força pode ser aproximada por \\(\\vec{F}_a = -b\\vec{v}\\), sendo \\(\\vec{v}\\) a velocidade da partícula de poeira e \\(b\\) uma constante positiva. O gráfico mostra o comportamento do módulo da força resultante sobre a partícula, \\(F_R\\), como função de \\(v\\), o módulo de \\(\\vec{v}\\).\n\n{{img:1}}\n\nO valor da constante \\(b\\), em unidades de N•s/m, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(1{,}0\\times10^{-14}\\)"
+   ],
+   [
+    "B",
+    "\\(1{,}5\\times10^{-14}\\)"
+   ],
+   [
+    "C",
+    "\\(3{,}0\\times10^{-14}\\)"
+   ],
+   [
+    "D",
+    "\\(1{,}0\\times10^{-10}\\)"
+   ],
+   [
+    "E",
+    "\\(3{,}0\\times10^{-10}\\)"
+   ]
+  ]
+ },
+ "P7683-Q064": {
+  "motivo": "expoentes das alternativas e do Note e adote corrigidos",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(1{,}2\\times10^{7}\\) anos."
+   ],
+   [
+    "B",
+    "\\(1{,}6\\times10^{8}\\) anos."
+   ],
+   [
+    "C",
+    "\\(2{,}0\\times10^{9}\\) anos."
+   ],
+   [
+    "D",
+    "\\(2{,}4\\times10^{10}\\) anos."
+   ],
+   [
+    "E",
+    "\\(2{,}8\\times10^{11}\\) anos."
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\n\\(M(t) = M(0)\\,10^{-\\lambda t}\\); \\(M(t)\\) é a massa de um isótopo radioativo no instante \\(t\\).\n\n\\(\\lambda\\) descreve a probabilidade de desintegração por unidade de tempo. Para o \\(^{238}\\)U, \\(\\lambda_{238} \\approx 0{,}8\\times10^{-10}\\) ano\\(^{-1}\\).\n\nPara o \\(^{235}\\)U, \\(\\lambda_{235} \\approx 4{,}0\\times10^{-10}\\) ano\\(^{-1}\\).\n\n\\(\\log_{10}(0{,}23) \\approx -0{,}64\\)"
+ },
+ "P7683-Q065": {
+  "motivo": "conferido no recorte, nada a mudar (figura mantida)"
+ },
+ "P7683-Q066": {
+  "motivo": "conferido no recorte, nada a mudar"
+ },
+ "P7683-Q067": {
+  "motivo": "expoente da intensidade corrigido (10^-11 A)",
+  "statement_sub": [
+   [
+    "10\\-<sup>11</sup>\\ A",
+    "10<sup>-11</sup> A"
+   ]
+  ]
+ },
+ "P7683-Q068": {
+  "motivo": "equação (imagem) transcrita; expoentes das alternativas corrigidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na estratosfera, há um ciclo constante de criação e destruição do ozônio. A equação que representa a destruição do ozônio pela ação da luz ultravioleta solar (UV) é\n\n\\(\\mathrm{O_3} \\xrightarrow{\\;UV\\;} \\mathrm{O_2} + \\mathrm{O}\\)\n\nO gráfico representa a energia potencial de ligação entre um dos átomos de oxigênio que constitui a molécula de O<sub>3</sub> e os outros dois, como função da distância de separação r.\n\n{{img:2}}\n\nA frequência dos fótons da luz ultravioleta que corresponde à energia de quebra de uma ligação da molécula de ozônio para formar uma molécula de O<sub>2</sub> e um átomo de oxigênio é, aproximadamente,"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(1\\times10^{15}\\) Hz"
+   ],
+   [
+    "B",
+    "\\(2\\times10^{15}\\) Hz"
+   ],
+   [
+    "C",
+    "\\(3\\times10^{15}\\) Hz"
+   ],
+   [
+    "D",
+    "\\(4\\times10^{15}\\) Hz"
+   ],
+   [
+    "E",
+    "\\(5\\times10^{15}\\) Hz"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7683-Q071": {
+  "motivo": "alternativas (tabela) passadas para texto; figuras mantidas",
+  "alternativas_lista": [
+   [
+    "A",
+    "Pb: 0,44; Zn: 1,07; Fe: 0,75"
+   ],
+   [
+    "B",
+    "Pb: 0,44; Zn: 0,75; Fe: 1,07"
+   ],
+   [
+    "C",
+    "Pb: 0,75; Zn: 0,44; Fe: 1,07"
+   ],
+   [
+    "D",
+    "Pb: 0,75; Zn: 1,07; Fe: 0,44"
+   ],
+   [
+    "E",
+    "Pb: 1,07; Zn: 0,44; Fe: 0,75"
+   ]
+  ]
+ },
+ "P7683-Q072": {
+  "motivo": "alternativas B, C, D, E limpas do quadro Note e adote que tinha grudado; quadro passou para apos_alternativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "0,14; 0,20 e 0,25"
+   ],
+   [
+    "B",
+    "0,14; 0,34 e 0,60"
+   ],
+   [
+    "C",
+    "0,34; 0,48 e 0,60"
+   ],
+   [
+    "D",
+    "0,34; 0,48 e 0,88"
+   ],
+   [
+    "E",
+    "0,62; 0,88 e 1,10"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nmassa molar do CO<sub>2</sub>: 44 g/mol;\n\nvolume molar do CO<sub>2</sub>: 24 L/mol;\n\ndesconsidere a solubilidade do CO<sub>2</sub> em água."
+ },
+ "P7683-Q074": {
+  "motivo": "Note e adote tirado da alternativa E e posto em apos_alternativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "ClSi(CH<sub>3</sub>)<sub>2</sub>OH"
+   ],
+   [
+    "B",
+    "ClSi(CH<sub>3</sub>)<sub>2</sub>O(CHOH)CH<sub>2</sub>NH<sub>2</sub>"
+   ],
+   [
+    "C",
+    "ClSi(CH<sub>3</sub>)<sub>2</sub>O(CHOH)<sub>5</sub>CH<sub>3</sub>"
+   ],
+   [
+    "D",
+    "ClSi(CH<sub>3</sub>)<sub>2</sub>OCH<sub>2</sub>(CH<sub>2</sub>)<sub>2</sub>CO<sub>2</sub>H"
+   ],
+   [
+    "E",
+    "ClSi(CH<sub>3</sub>)<sub>2</sub>OCH<sub>2</sub>(CH<sub>2</sub>)<sub>10</sub>CH<sub>3</sub>"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nR = grupo de átomos ligado ao átomo de silício."
+ },
+ "P7683-Q075": {
+  "motivo": "conferido no recorte, nada a mudar"
+ },
+ "P7683-Q076": {
+  "motivo": "Note e adote tirado da alternativa E",
+  "alternativas_lista": [
+   [
+    "A",
+    "3,32."
+   ],
+   [
+    "B",
+    "6,43."
+   ],
+   [
+    "C",
+    "12,9."
+   ],
+   [
+    "D",
+    "386."
+   ],
+   [
+    "E",
+    "772."
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nCarga de um mol de elétrons = 96.500 coulomb."
+ },
+ "P7683-Q077": {
+  "motivo": "seta de equilíbrio (imagem) e fração da saturação transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A hemoglobina (Hb) é a proteína responsável pelo transporte de oxigênio. Nesse processo, a hemoglobina se transforma em oxi-hemoglobina (Hb(O<sub>2</sub>)<sub>n</sub>). Nos fetos, há um tipo de hemoglobina diferente da do adulto, chamada de hemoglobina fetal. O transporte de oxigênio pode ser representado pelo seguinte equilíbrio:\n\n\\(\\mathrm{Hb} + n\\,\\mathrm{O_2} \\rightleftharpoons \\mathrm{Hb(O_2)}_n\\),\n\nem que Hb representa tanto a hemoglobina do adulto quanto a hemoglobina fetal.\n\nA figura mostra a porcentagem de saturação de Hb por O<sub>2</sub> em função da pressão parcial de oxigênio no sangue humano, em determinado pH e em determinada temperatura.\n\n{{img:2}}\n\nA porcentagem de saturação pode ser entendida como:\n\n\\(\\%\\text{ de saturação} = \\dfrac{[\\mathrm{Hb(O_2)}_n]}{[\\mathrm{Hb(O_2)}_n]+[\\mathrm{Hb}]} \\times 100\\)\n\nCom base nessas informações, um estudante fez as seguintes afirmações:\n\nI. Para uma pressão parcial de O<sub>2</sub> de 30 mmHg, a hemoglobina fetal transporta mais oxigênio do que a hemoglobina do adulto.\n\nII. Considerando o equilíbrio de transporte de oxigênio, no caso de um adulto viajar do litoral para um local de grande altitude, a concentração de Hb em seu sangue deverá aumentar, após certo tempo, para que a concentração de Hb(O<sub>2</sub>)<sub>n</sub> seja mantida.\n\nIII. Nos adultos, a concentração de hemoglobina associada a oxigênio é menor no pulmão do que nos tecidos.\n\nÉ correto apenas o que o estudante afirmou em"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7683-Q080": {
+  "motivo": "conferido no recorte, nada a mudar"
+ },
+ "P7683-Q081": {
+  "motivo": "seno e fração restaurados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O paralelepípedo reto-retângulo \\(ABCDEFGH\\), representado na figura, tem medida dos lados \\(AB = 4\\), \\(BC = 2\\) e \\(BF = 2\\).\n\n{{img:1}}\n\nO seno do ângulo \\(H\\widehat{A}F\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{1}{2\\sqrt{5}}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{1}{\\sqrt{5}}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{2}{\\sqrt{10}}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{2}{\\sqrt{5}}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{3}{\\sqrt{10}}\\)"
+   ]
+  ]
+ },
+ "P7683-Q082": {
+  "motivo": "vírgulas dos valores em reais sem negrito",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "João tem R$ 150,00 para comprar canetas em 3 lojas. Na loja *A*, as canetas são vendidas em dúzias, cada dúzia custa R$ 40,00 e há apenas 2 dúzias em estoque. Na loja *B*, as canetas são vendidas em pares, cada par custa R$ 7,60 e há 10 pares em estoque. Na loja *C*, as canetas são vendidas avulsas, cada caneta custa R$ 3,20 e há 25 canetas em estoque. O maior número de canetas que João pode comprar nas lojas *A*, *B* e *C* utilizando no máximo R$ 150,00 é igual a"
+   ]
+  ]
+ },
+ "P7683-Q083": {
+  "motivo": "conferido no recorte (amigo-secreto/amigo-oculto com hífen correto)"
+ },
+ "P7683-Q084": {
+  "motivo": "ponto Q, segmento TQ, retângulo ARQT, triângulos CQP/DQS e intervalo ]0,3[ restaurados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O retângulo \\(ABCD\\), representado na figura, tem lados de comprimento \\(AB = 3\\) e \\(BC = 4\\). O ponto \\(P\\) pertence ao lado \\(\\overline{BC}\\) e \\(BP = 1\\). Os pontos \\(R\\), \\(S\\) e \\(T\\) pertencem aos lados \\(\\overline{AB}\\), \\(\\overline{CD}\\) e \\(\\overline{AD}\\), respectivamente. O segmento \\(\\overline{RS}\\) é paralelo a \\(\\overline{AD}\\) e intercepta \\(\\overline{DP}\\) no ponto \\(Q\\). O segmento \\(\\overline{TQ}\\) é paralelo a \\(\\overline{AB}\\).\n\n{{img:1}}\n\nSendo \\(x\\) o comprimento de \\(\\overline{AR}\\), o maior valor da soma das áreas do retângulo \\(ARQT\\), do triângulo \\(CQP\\) e do triângulo \\(DQS\\), para \\(x\\) variando no intervalo aberto \\(]0,3[\\), é"
+   ]
+  ]
+ },
+ "P7683-Q085": {
+  "motivo": "enunciado reordenado e fórmulas restauradas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, o retângulo \\(ABCD\\) tem lados de comprimento \\(AB = 4\\) e \\(BC = 2\\). Sejam \\(M\\) o ponto médio do lado \\(\\overline{BC}\\) e \\(N\\) o ponto médio do lado \\(\\overline{CD}\\). Os segmentos \\(\\overline{AM}\\) e \\(\\overline{AC}\\) interceptam o segmento \\(\\overline{BN}\\) nos pontos \\(E\\) e \\(F\\), respectivamente.\n\n{{img:1}}\n\nA área do triângulo \\(AEF\\) é igual a"
+   ]
+  ]
  }
 }

@@ -84,7 +84,12 @@
  },
  "_fora": {
   "P7697-Q008": "alternativas A-E são linhas de uma única figura sem letras (img1) e o extrator deixou as 5 alternativas vazias; não há como separar sem inventar",
-  "P7697-Q010": "alternativa A (estrutura) não foi extraída como imagem (só B-E existem) e a equação img1 está fora de ordem no enunciado"
+  "P7697-Q010": "alternativa A (estrutura) não foi extraída como imagem (só B-E existem) e a equação img1 está fora de ordem no enunciado",
+  "P7709-Q006": "alternativas A, B, C e E são pirâmides etárias que não foram extraídas como imagem (só a D existe) e a lista de alternativas veio incompleta",
+  "P7709-Q023": "alternativas A-E são estruturas desenhadas (cátion/neutro, com e sem carga) que não foram extraídas como imagem; texto das alternativas vazio",
+  "P7709-Q059": "alternativas A-E são reações desenhadas (estruturas químicas) que não foram extraídas como imagem; lista de alternativas vazia",
+  "P7719-Q069": "alternativas A-E são cinco gráficos empilhados numa única imagem sem letras, com a lista de alternativas vazia; não dá para separar sem risco",
+  "P7738-Q071": "alternativa E (imagem) não foi extraída corretamente: a alternativa A recebeu img1 e img5, e img5 é um recorte sujo com o rótulo '(E)' e parte da questão 72; as imagens das alternativas não separam com segurança"
  },
  "P7697-Q016": {
   "statement_sub": [
@@ -272,5 +277,781 @@
    ]
   ],
   "apos_alternativas": "Note e adote:\nDespreze a massa do elástico, as forças dissipativas e as dimensões da pessoa;\nAceleração da gravidade = 10 m/s\\(^2\\)."
+ },
+ "P7697-Q075": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um fabricante projetou resistores para utilizar em uma lâmpada de resistência \\(L\\). Cada um deles deveria ter resistência \\(R\\). Após a fabricação, ele notou que alguns deles foram projetados erroneamente, de forma que cada um deles possui uma resistência \\(R_D = R/2\\). Tendo em vista que a lâmpada queimará se for percorrida por uma corrente elétrica **superior** a \\(V/(R+L)\\), em qual(is) dos circuitos a lâmpada queimará?\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "fórmulas lidas no recorte; figura dos circuitos (1), (2), (3) movida para depois do enunciado, como na prova"
+ },
+ "P7697-Q077": {
+  "motivo": "Símbolos (cid) lidos no recorte (I, q, v, F_E, F_B); imagens das alternativas reatribuídas A-E conforme o recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um solenoide muito longo é percorrido por uma corrente elétrica \\(I\\), conforme mostra a figura 1.\n\n{{img:1}}\n\nEm um determinado instante, uma partícula de carga \\(q\\) positiva desloca-se com velocidade instantânea \\(\\vec{v}\\) perpendicular ao eixo do solenoide, na presença de um campo elétrico na direção do eixo do solenoide. A figura 2 ilustra essa situação, em uma seção reta definida por um plano que contém o eixo do solenoide.\n\n{{img:2}}\n\nO diagrama que representa corretamente as forças elétrica \\(\\vec{F_E}\\) e magnética \\(\\vec{F_B}\\) atuando sobre a partícula é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:3}}"
+   ],
+   [
+    "B",
+    "{{img:5}}"
+   ],
+   [
+    "C",
+    "{{img:7}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ],
+   [
+    "E",
+    "{{img:6}}"
+   ]
+  ]
+ },
+ "P7697-Q079": {
+  "motivo": "Conferido no recorte; texto fiel."
+ },
+ "P7697-Q088": {
+  "motivo": "Itens I da alternativa A estavam no enunciado e o restante deslocado; alternativas A-E (tabela I/II) reconstruídas do recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dois eventos marcaram a diplomacia brasileira em relação ao Oriente Médio no início de 2019. Um deles foi o voto contra a resolução da ONU que pedia a desocupação militar das Colinas de Golã e sua devolução à Síria. Outro evento foi o anúncio de transferência da embaixada brasileira de Tel Aviv para Jerusalém, mesmo não tendo sido levada adiante até setembro de 2019. Em relação a esses eventos, é correto afirmar que eles representam"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I - uma aproximação do Brasil em relação à posição dos EUA.\n\nII - um potencial distanciamento do Brasil em relação à posição da maioria dos países do Conselho de Segurança da ONU."
+   ],
+   [
+    "B",
+    "I - um distanciamento do Brasil em relação à posição da Palestina e uma aproximação em relação ao conjunto de países árabes.\n\nII - uma potencial aproximação do Brasil em relação à posição da maioria dos países do Conselho de Segurança da ONU."
+   ],
+   [
+    "C",
+    "I - um distanciamento do Brasil em relação à posição de Israel e uma aproximação em relação aos palestinos.\n\nII - uma potencial aproximação do Brasil em relação à posição da maioria dos países do Conselho de Segurança da ONU."
+   ],
+   [
+    "D",
+    "I - um distanciamento do Brasil em relação à posição dos EUA.\n\nII - uma potencial aproximação do Brasil em relação à posição da maioria dos países do Conselho de Segurança da ONU."
+   ],
+   [
+    "E",
+    "I - uma aproximação do Brasil em relação à posição da Síria.\n\nII - um potencial distanciamento do Brasil em relação à posição da maioria dos países do Conselho de Segurança da ONU."
+   ]
+  ]
+ },
+ "P7709-Q003": {
+  "motivo": "Quadro de alternativas (A-E) transcrito como tabela no enunciado e lista vazia; passou para as 5 alternativas, cada uma com os dois produtos. Imagens mantidas.",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\|  \\| Rosa/Vermelha.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Rosa/Vermelha: Açúcar; Azul/Verde: Sal de cozinha"
+   ],
+   [
+    "B",
+    "Rosa/Vermelha: Sal de cozinha; Azul/Verde: Bicarbonato de sódio"
+   ],
+   [
+    "C",
+    "Rosa/Vermelha: Bicarbonato de sódio; Azul/Verde: Vinagre"
+   ],
+   [
+    "D",
+    "Rosa/Vermelha: Açúcar; Azul/Verde: Soda cáustica"
+   ],
+   [
+    "E",
+    "Rosa/Vermelha: Suco de limão; Azul/Verde: Bicarbonato de sódio"
+   ]
+  ]
+ },
+ "P7709-Q005": {
+  "motivo": "Conferido no recorte: texto fiel."
+ },
+ "P7709-Q025": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura ilustra de maneira simplificada o fenômeno da dispersão da luz branca ao incidir sobre um prisma de vidro a partir do ar, mostrando apenas raios refratados correspondentes a três cores diferentes. Um fenômeno análogo é responsável pelo aparecimento do arco-íris após uma chuva.\n\n{{img:1}}\n\nNa base do fenômeno da dispersão está a refração de raios luminosos quando incidem sobre uma interface que separa dois meios físicos distintos. A descrição matemática da refração é feita pela lei de Snell, conforme apresentada a seguir:\n\n\\(n_{i,\\lambda}\\,\\mathrm{sen}\\,\\theta_i = n_{r,\\lambda}\\,\\mathrm{sen}\\,\\theta_r\\)\n\nem que:\n\n• \\(n_{i,\\lambda}\\) é o índice de refração da luz de comprimento de onda \\(\\lambda\\) no meio incidente,\n\n• \\(\\theta_i\\) é o ângulo que o raio incidente faz com a reta normal à interface,\n\n• \\(n_{r,\\lambda}\\) é o índice de refração da mesma luz no meio refratado e\n\n• \\(\\theta_r\\) é o ângulo que o raio refratado faz com a reta normal à interface.\n\nO índice de refração do ar pode ser tomado como igual a 1 para qualquer comprimento de onda. Com base nessas informações, a relação correta entre os índices de refração dos raios das cores 1 (\\(n_1\\)), 2 (\\(n_2\\)) e 3 (\\(n_3\\)) no vidro é dada por:"
+   ]
+  ],
+  "motivo": "símbolos (cid) e letras matemáticas lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(n_1 = n_2 = n_3 > 1\\)"
+   ],
+   [
+    "B",
+    "\\(n_1 > n_2 > n_3 > 1\\)"
+   ],
+   [
+    "C",
+    "\\(1 < n_1 < n_2 < n_3\\)"
+   ],
+   [
+    "D",
+    "\\(n_1 < n_2 < n_3 < 1\\)"
+   ],
+   [
+    "E",
+    "\\(1 > n_1 > n_2 > n_3\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nA função seno é crescente quando \\(\\theta\\) está entre 0 e 90 graus."
+ },
+ "P7709-Q026": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O telescópio espacial James Webb, lançado em dezembro de 2021, move-se nas proximidades de um ponto especial chamado *ponto de Lagrange*, sobre o qual um objeto orbita o Sol com o mesmo período de translação que a Terra. O esquema a seguir, fora de escala, representa o Sol, a Terra e o telescópio Webb, com as respectivas massas e distâncias indicadas.\n\n{{img:1}}\n\nA força resultante necessária para manter um objeto de massa \\(m\\) em uma órbita circular de raio \\(R\\) com velocidade angular \\(\\omega\\) é \\(F = m\\omega^2 R\\). Sendo \\(F_T\\) e \\(F_W\\) as intensidades das forças gravitacionais resultantes sobre a Terra e sobre o telescópio, respectivamente, assinale a alternativa que descreve a razão \\(F_W/F_T\\) entre essas forças."
+   ]
+  ],
+  "motivo": "fórmulas lidas no recorte; fórmulas das alternativas reconstruídas",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{F_W}{F_T} = \\dfrac{m_W R_T}{m_T R_W}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{F_W}{F_T} = \\dfrac{(m_T+m_S)R_W}{m_T R_T}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{F_W}{F_T} = \\dfrac{m_W R_W}{m_T R_T}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{F_W}{F_T} = \\dfrac{m_W(R_W-R_T)}{m_T R_T}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{F_W}{F_T} = \\dfrac{m_T(R_W-R_T)}{m_W R_T}\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nDespreze os efeitos gravitacionais da Lua e suponha que \\(m_W\\) seja desprezível frente às outras massas e que as órbitas sejam perfeitamente circulares. Suponha ainda que o telescópio se situe exatamente sobre o *ponto de Lagrange*."
+ },
+ "P7709-Q029": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico mostra a variação no número de folhas de uma espécie de árvore ao longo do ano, bem como a variação da temperatura mínima e da pluviosidade no local em que há presença dessa planta.\n\n{{img:1}}\n\nCom base na variação no número de folhas, essa planta é característica de clima \\_\\_\\_I\\_\\_\\_, e tal variação está relacionada a \\_\\_\\_II\\_\\_\\_.\n\nAs lacunas I e II são corretamente preenchidas por"
+   ]
+  ],
+  "motivo": "Lacunas I e II restauradas; tabela de alternativas passou para as 5 alternativas (I / II).",
+  "alternativas_lista": [
+   [
+    "A",
+    "I: tropical; II: temperaturas mínimas altas e muita chuva nos meses mais frios"
+   ],
+   [
+    "B",
+    "I: temperado; II: temperaturas mínimas baixas e pouca chuva nos meses mais quentes"
+   ],
+   [
+    "C",
+    "I: tropical; II: temperaturas mínimas altas e pouca chuva nos meses mais quentes"
+   ],
+   [
+    "D",
+    "I: temperado; II: temperaturas mínimas baixas e pouca chuva nos meses mais frios"
+   ],
+   [
+    "E",
+    "I: equatorial; II: temperaturas mínimas baixas e muita chuva nos meses mais quentes"
+   ]
+  ]
+ },
+ "P7709-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na teoria musical, o intervalo entre duas notas é medido pela razão entre suas frequências (medidas em Hz). Na escala pitagórica, os intervalos de um *tom* e de um *semitom* correspondem, respectivamente, às razões \\(\\frac{9}{8}\\) e \\(\\frac{256}{243}\\). A soma de intervalos corresponde ao produto das razões. Por exemplo, no intervalo de dois tons, a razão entre as frequências é de \\(\\frac{9}{8}\\cdot\\frac{9}{8}=\\frac{81}{64}\\).\n\n{{img:1}}\n\nEm um instrumento afinado de acordo com a escala pitagórica, se o intervalo entre uma nota de 220 Hz e outra de 990 Hz é composto por \\(n\\) tons e \\(m\\) semitons, a soma \\(m+n\\) é igual a:"
+   ]
+  ],
+  "motivo": "enunciado reordenado e fórmulas conforme o recorte (frações estavam fora de lugar)"
+ },
+ "P7709-Q042": {
+  "motivo": "Conferido no recorte: texto e tabela fiéis."
+ },
+ "P7709-Q054": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma das apostas para a produção de energia limpa, sem emissão de gases de efeito estufa e sem geração de resíduos radioativos, é a fusão nuclear, como a que ocorre nas estrelas. Em laboratório, são utilizados os isótopos de hidrogênio deutério (\\(^{2}_{1}H\\)) e trítio (\\(^{3}_{1}H\\)), que, dentro de um intenso campo magnético, são aquecidos a 150 milhões de graus Celsius. Nessas condições, \\(^{2}_{1}H\\) e \\(^{3}_{1}H\\) fundem-se formando \\(^{4}_{2}He\\) e um outro subproduto, além de liberar uma grande quantidade de energia.\n\nCom base nessas informações, assinale a alternativa que traz as informações corretas sobre qual é o subproduto formado e sobre a variação de entalpia desse processo."
+   ]
+  ],
+  "motivo": "símbolos (cid) dos isótopos lidos no recorte"
+ },
+ "P7709-Q057": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Diversos processos na indústria de óleo e gás podem envolver misturas de gases a diferentes temperaturas. Um sistema isolado é composto por dois compartimentos de mesmo volume: o primeiro é ocupado por \\(n_1 = 1\\) mol e o segundo é ocupado por \\(n_2 = 2\\) mols de um gás ideal monoatômico. Inicialmente cada compartimento encontra-se em equilíbrio térmico, com temperatura \\(T_1 = 4T\\) e \\(T_2 = T\\), respectivamente, conforme mostra a figura:\n\n{{img:1}}\n\nA partir de certo instante, a parede que separa os compartimentos é removida e, após algum tempo, o sistema atinge uma nova temperatura de equilíbrio \\(T_m\\). Supondo que não há trabalho realizado após a remoção da parede, nem troca de calor entre o sistema e o ambiente externo, a temperatura de equilíbrio \\(T_m\\) é dada por:"
+   ]
+  ],
+  "motivo": "símbolos (cid) lidos no recorte; alternativas e Note e adote conferidas",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(T\\)"
+   ],
+   [
+    "B",
+    "\\(3T/2\\)"
+   ],
+   [
+    "C",
+    "\\(2T\\)"
+   ],
+   [
+    "D",
+    "\\(5T/2\\)"
+   ],
+   [
+    "E",
+    "\\(4T\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nA energia interna de um gás ideal monoatômico é dada por \\(U = 3nRT/2\\), sendo \\(n\\) o número de mols, \\(R\\) a constante universal dos gases ideais e \\(T\\) a temperatura absoluta."
+ },
+ "P7709-Q074": {
+  "motivo": "Conferido no recorte: texto e tabela fiéis."
+ },
+ "P7709-Q080": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma feira de produtos orgânicos é vendido arroz a granel. A gerente da feira decidiu oferecer descontos progressivos na venda de arroz, de acordo com os seguintes critérios:\n\n• Quem comprar exatamente 1 kg de arroz paga R$ 5,00.\n\n• Quanto maior for a quantidade que o cliente comprar, maior será o total a pagar.\n\n• Quanto maior for a quantidade que o cliente comprar, menor será o valor por quilo.\n\nCada uma das alternativas listadas apresenta uma possível fórmula para o total que o cliente irá pagar, em reais, se comprar uma quantidade \\(x\\), em quilos, de arroz. A única alternativa que atende aos critérios estabelecidos é:"
+   ]
+  ],
+  "motivo": "fórmulas lidas no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(5x^2\\)"
+   ],
+   [
+    "B",
+    "\\(5\\sqrt{x}\\)"
+   ],
+   [
+    "C",
+    "\\(5/x\\)"
+   ],
+   [
+    "D",
+    "\\(5x\\)"
+   ],
+   [
+    "E",
+    "\\(5x - x^2\\)"
+   ]
+  ]
+ },
+ "P7709-Q082": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A FIFA (Federação Internacional de Futebol) implementou, em 2018, a versão mais recente do *ranking* das seleções. Suponha que as seleções A e B, com pontuações \\(P_A\\) e \\(P_B\\), respectivamente, disputarão uma final de Copa do Mundo. A pontuação atualizada da seleção A após a partida será dada por\n\n\\(P_A' = P_A + 60(V_A - E_A),\\)\n\nonde\n\n\\(E_A = \\dfrac{10^{\\frac{P_A - P_B}{600}}}{1 + 10^{\\frac{P_A - P_B}{600}}}\\)\n\ne o valor de \\(V_A\\) depende do resultado da partida de acordo com a tabela:\n\n| Resultado da partida | Valor de \\(V_A\\) |\n|---|---|\n| Vitória de A | 1 |\n| Empate | 0,5 |\n| Derrota de A | 0 |\n\nSabendo que \\(P_A - P_B = 360\\), se a seleção A vencer a partida, sua pontuação aumentará em"
+   ]
+  ],
+  "motivo": "fórmulas (cid) lidas no recorte",
+  "apos_alternativas": "Note e adote:\n\n\\(\\log_{10} 2 = 0{,}3\\)"
+ },
+ "P7709-Q088": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para medir o volume de uma pedra com formato irregular, Ana utilizou um recipiente cilíndrico de raio \\(r = 8\\ \\text{cm}\\) e com água até a altura de \\(20\\ \\text{cm}\\). Após colocar a pedra no recipiente, a altura da água subiu para \\(23{,}5\\ \\text{cm}\\).\n\n{{img:1}}\n\nO volume da pedra é:"
+   ]
+  ],
+  "motivo": "símbolos lidos no recorte (KaTeX)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(128\\pi\\ \\text{cm}^3\\)"
+   ],
+   [
+    "B",
+    "\\(224\\pi\\ \\text{cm}^3\\)"
+   ],
+   [
+    "C",
+    "\\(240\\pi\\ \\text{cm}^3\\)"
+   ],
+   [
+    "D",
+    "\\(282\\pi\\ \\text{cm}^3\\)"
+   ],
+   [
+    "E",
+    "\\(320\\pi\\ \\text{cm}^3\\)"
+   ]
+  ]
+ },
+ "P7709-Q089": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a região do plano cartesiano\n\n\\(A = \\{(x,y) \\in \\mathbb{R}^2 : |x| + |y| \\le 1\\}\\)\n\nesboçada na figura.\n\n{{img:1}}\n\nDado \\(B = \\{(x,y) \\in \\mathbb{R}^2 : (x+1)^2 + y^2 \\ge 1\\}\\), a área da região \\(A \\cap B\\) é:"
+   ]
+  ],
+  "motivo": "símbolos (cid) lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(2 - \\frac{\\pi}{4}\\)"
+   ],
+   [
+    "B",
+    "\\(2 - \\frac{\\pi}{2}\\)"
+   ],
+   [
+    "C",
+    "\\(4 + \\frac{\\pi}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(4 - \\frac{\\pi}{4}\\)"
+   ],
+   [
+    "E",
+    "\\(2 + \\frac{\\pi}{2}\\)"
+   ]
+  ]
+ },
+ "P7709-Q090": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, os pontos \\((3,2)\\) e \\((5,4)\\) pertencem ao gráfico da função dada por\n\n\\(y = \\log_2(ax + b).\\)\n\nO valor de \\(a + b\\) é:"
+   ]
+  ],
+  "motivo": "fórmulas conforme recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "-8"
+   ],
+   [
+    "B",
+    "-6"
+   ],
+   [
+    "C",
+    "0"
+   ],
+   [
+    "D",
+    "4"
+   ],
+   [
+    "E",
+    "8"
+   ]
+  ]
+ },
+ "P7719-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A construção de uma rampa que seja acessível a usuários de cadeira de rodas deve seguir a norma ABNT NBR 9050. Esse documento regulamenta a inclinação que a rampa deve ter a depender do desnível máximo de cada segmento de rampa, conforme o seguinte quadro:\n\n**Inclinação e desnível máximo de cada segmento de rampa**\n\n| Desnível \\(h\\) (em m) | Inclinação \\(i\\) admissível (em %) |\n|---|---|\n| \\(1 < h \\le 1{,}5\\) | 5 |\n| \\(0{,}8 < h \\le 1\\) | \\(5 < i \\le 6{,}25\\) |\n| \\(0 < h \\le 0{,}8\\) | \\(6{,}25 < i \\le 8{,}33\\) |\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nA inclinação \\(i\\) da rampa em porcentagem (%) é calculada dividindo a altura \\(h\\) do desnível do segmento da rampa, em metros, pelo comprimento da projeção horizontal \\(c\\), em metros, e multiplicando o resultado por 100. A figura a seguir mostra uma rampa de dois segmentos.\n\n{{img:1}}\n\nDeterminada rampa de dois segmentos foi construída da seguinte maneira:\n\n- o primeiro segmento possui projeção horizontal de 10 m e inclinação de 6%;\n- o segundo segmento possui projeção horizontal de 7 m e desnível de 0,5 m.\n\nCom base no que foi apresentado sobre a normativa, o que é correto afirmar sobre a adequação dessa rampa à norma de acessibilidade?"
+   ]
+  ],
+  "motivo": "desigualdades (cid) do quadro lidas no recorte: 1<h≤1,5; 0,8<h≤1; 0<h≤0,8; 5<i≤6,25; 6,25<i≤8,33"
+ },
+ "P7719-Q017": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A imagem a seguir mostra um cruzamento da Rua da Consolação, na região central da cidade de São Paulo, em que há faixas de pedestre em diferentes direções. Essas faixas agilizam a travessia das ruas. Uma pessoa parte do ponto O e deseja chegar ao ponto C. Para tanto, percorre o trajeto pela faixa que liga O a B e, em seguida, utiliza a faixa que liga B a C. Considere que as coordenadas dos pontos indicados na figura, em metros, são: O(0,0), B(13,-15) e C(29,-8).\n\n{{img:1}}\n\nSeja \\(d\\) a distância, em metros, que essa pessoa deixaria de percorrer se tivesse optado por fazer a travessia pela faixa de pedestre que liga O a C. Nesse contexto, é correto afirmar:"
+   ]
+  ],
+  "motivo": "símbolos (cid) lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(d < 2\\)"
+   ],
+   [
+    "B",
+    "\\(2 \\le d < 5\\)"
+   ],
+   [
+    "C",
+    "\\(5 \\le d \\le 8\\)"
+   ],
+   [
+    "D",
+    "\\(8 < d \\le 11\\)"
+   ],
+   [
+    "E",
+    "\\(11 < d\\)"
+   ]
+  ]
+ },
+ "P7719-Q018": {
+  "motivo": "Alternativas com expoentes corrigidas (10^-2, 10^0, 10^2, 10^4, 10^6); quadro Note e adote (que estava no início da Q019) trazido para esta questão.",
+  "alternativas_lista": [
+   [
+    "A",
+    "7 × 10\\(^{-2}\\) N."
+   ],
+   [
+    "B",
+    "7 × 10\\(^{0}\\) N."
+   ],
+   [
+    "C",
+    "7 × 10\\(^{2}\\) N."
+   ],
+   [
+    "D",
+    "7 × 10\\(^{4}\\) N."
+   ],
+   [
+    "E",
+    "7 × 10\\(^{6}\\) N."
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nConsidere que a força atuando sobre o navio durante a colisão seja constante e igual à força média.\n\nUtilize 1 m.p.h. = 0,5 m/s."
+ },
+ "P7719-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O efeito Compton, descoberto na década de 1920, é hoje amplamente utilizado durante tratamentos radioterápicos. O efeito relaciona-se à mudança no comprimento de onda de fótons de raios X quando interagem com partículas como elétrons ou prótons, conforme ilustrado na figura a seguir.\n\n{{img:1}}\n\nQuando um fóton com comprimento de onda \\(\\lambda_0\\) incide sobre uma partícula, ele emerge dessa interação formando um ângulo \\(\\theta\\) com sua direção inicial de movimento, e seu novo comprimento de onda \\(\\lambda'\\) é dado pela relação\n\n\\(\\lambda' = \\lambda_0 + \\dfrac{\\alpha}{m}(1 - \\cos\\theta),\\)\n\nem que \\(\\alpha\\) é uma constante positiva e \\(m\\) é a massa da partícula.\n\nCom base nessas informações e em seus conhecimentos sobre a propagação das ondas eletromagnéticas, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "Note e adote (da Q018) removido do início; fórmula e símbolos lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "A maior variação no comprimento de onda do fóton ocorre quando o ângulo \\(\\theta\\) é igual a 90°."
+   ],
+   [
+    "B",
+    "Se o ângulo \\(\\theta\\) é igual a 30°, o fóton emergente tem frequência menor do que a frequência inicial."
+   ],
+   [
+    "C",
+    "Quando \\(\\theta = 0\\), a velocidade do fóton emergente é menor do que a do fóton incidente, devido à conservação da quantidade de movimento."
+   ],
+   [
+    "D",
+    "Se o ângulo \\(\\theta\\) é igual a 60°, a variação no comprimento de onda do fóton é menor se a partícula for um elétron do que se a partícula for um próton."
+   ],
+   [
+    "E",
+    "Um fóton que emergiu perpendicularmente à sua direção inicial não sofreu mudança em sua frequência."
+   ]
+  ]
+ },
+ "P7719-Q021": {
+  "motivo": "Conferido no recorte; quadro Note e adote (que o extrator pôs no começo da Q022) trazido para esta questão (dados de Li e Na).",
+  "apos_alternativas": "Note e adote:\n\nDistribuição eletrônica: Li = 1s\\(^2\\), 2s\\(^1\\); Na = 1s\\(^2\\), 2s\\(^2\\), 2p\\(^6\\), 3s\\(^1\\).\nMassa atômica (u): Li = 7; Na = 23."
+ },
+ "P7719-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nUma das possíveis tecnologias para a produção de telas sensíveis ao toque aproveita a reflexão interna total da luz. Esse tipo de reflexão ocorre quando um raio luminoso viaja do interior de um meio 1, com índice de refração \\(n_1\\), em direção a um meio 2, com índice de refração \\(n_2\\), formando com a direção perpendicular à interface entre os meios um ângulo \\(\\theta\\) maior do que um certo valor limite \\(\\theta_L\\), tal que \\(\\mathrm{sen}\\,\\theta_L = n_2/n_1\\). Quando um objeto (como um dedo) se aproxima da interface entre os meios, a reflexão total não ocorre, o que é captado por sensores, revelando a posição do objeto. Suponha que se deseje projetar uma tela sensível ao toque que, conforme mostra a figura, funcione com uma fonte luminosa \\(F\\) fixa na borda. A tabela a seguir indica os índices de refração de alguns materiais candidatos à utilização no meio 1.\n\n| Material | Índice de refração \\(n_1\\) |\n|---|---|\n| A | 1,0002 |\n| B | 1,0003 |\n| C | 1,1503 |\n| D | 1,3204 |\n| E | 1,4889 |\n\nTratando o meio 2 sempre como tendo índice de refração \\(n_2 = 1{,}0003\\), o material que permite o maior intervalo de ângulos de incidência que produzem reflexão total é:"
+   ]
+  ],
+  "motivo": "Note e adote (da Q021) removido do início; símbolos (cid) lidos no recorte"
+ },
+ "P7719-Q031": {
+  "motivo": "Alternativas eram tabelas de uma linha com cabeçalho repetido; reescritas como texto (relação ecológica / impacto imediato), conforme o recorte.",
+  "alternativas_lista": [
+   [
+    "A",
+    "Relação ecológica: Predação. Impacto imediato: Formação das marés vermelhas e desoxigenação das águas oceânicas."
+   ],
+   [
+    "B",
+    "Relação ecológica: Mutualismo. Impacto imediato: Perda de habitat para diversas espécies marinhas, assim como diminuição de suas fontes de proteção e alimento."
+   ],
+   [
+    "C",
+    "Relação ecológica: Colônia. Impacto imediato: Aumento de habitats e nichos ecológicos para espécies que passam a viver no local antes ocupado pelos corais."
+   ],
+   [
+    "D",
+    "Relação ecológica: Competição. Impacto imediato: Invasão biológica por espécies que ocupam o nicho deixado vago pelos corais."
+   ],
+   [
+    "E",
+    "Relação ecológica: Comensalismo. Impacto imediato: Enriquecimento das águas oceânicas por cálcio e nitrogênio, favorecendo o desenvolvimento de algas marinhas."
+   ]
+  ]
+ },
+ "P7719-Q045": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere que a expectativa de vida no Brasil à idade de 19 anos pode ser calculada, de forma aproximada, como a média aritmética simples entre a expectativa de vida estimada à mesma idade dos homens e das mulheres. O mesmo pode ser feito à idade de 20 anos.\n\nSegundo dados do IBGE, em 2022, a expectativa de vida estimada no Brasil à idade de 19 anos era 58, e a expectativa de vida estimada dos homens à mesma idade era 54,7.\n\nSabe-se que a diferença entre a expectativa de vida estimada dos homens e a das mulheres se manteve à idade de 20 anos e que a expectativa de vida estimada dos homens a essa idade (EVH\\(_{20}\\)) era 53,8.\n\nCom base nos dados apresentados, assinale a alternativa que apresenta a expectativa de vida estimada das mulheres à idade de 19 anos (EVM\\(_{19}\\)) e a expectativa de vida estimada à idade de 20 anos no Brasil (EVB\\(_{20}\\)) em 2022."
+   ]
+  ],
+  "motivo": "Tabela de alternativas (EVM19 | EVB20) estava mal formada com só uma linha; alternativas A-E reconstruídas; imagem {{img:1}} era a tirinha da Q044 (não pertence a esta questão) e foi removida.",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "EVM\\(_{19}\\) = 54,7; EVB\\(_{20}\\) = 54,7"
+   ],
+   [
+    "B",
+    "EVM\\(_{19}\\) = 54,7; EVB\\(_{20}\\) = 58"
+   ],
+   [
+    "C",
+    "EVM\\(_{19}\\) = 60; EVB\\(_{20}\\) = 54"
+   ],
+   [
+    "D",
+    "EVM\\(_{19}\\) = 61,3; EVB\\(_{20}\\) = 56"
+   ],
+   [
+    "E",
+    "EVM\\(_{19}\\) = 61,3; EVB\\(_{20}\\) = 57,1"
+   ]
+  ]
+ },
+ "P7719-Q052": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As enchentes ocorridas no Rio Grande do Sul, em maio de 2024, prejudicaram a infraestrutura de comunicação. A população afetada era informada sobre as notícias relativas às enchentes ao sintonizar, por rádio de pilhas, frequências de onda AM, cujo alcance é maior.\n\nUma onda AM é modelada matematicamente por equações que envolvem a função cosseno, cuja variável independente é o tempo *t*, que aparece multiplicado pela frequência *f* da onda.\n\nComo exemplo, pode-se considerar a equação referente ao processo de modulação de uma onda AM:\n\n\\(s(t) = A\\,[1 + k\\,m(t)]\\cos(2\\pi f t),\\)\n\nem que \\(A\\) é a amplitude, \\(f\\) a frequência, \\(k\\) a constante da sensibilidade à amplitude e \\(m(t)\\) o sinal que contém a informação.\n\nQuando a frequência *f* é multiplicada por 3, o comprimento da onda sofre alteração. Por causa dessa multiplicação, qual transformação ocorre no gráfico da função cosseno original?"
+   ]
+  ],
+  "motivo": "fórmula (cid) lida no recorte; marcador **#####** removido da alternativa E",
+  "alternativas_lista": [
+   [
+    "A",
+    "Expansão vertical."
+   ],
+   [
+    "B",
+    "Translação horizontal."
+   ],
+   [
+    "C",
+    "Expansão horizontal."
+   ],
+   [
+    "D",
+    "Contração horizontal."
+   ],
+   [
+    "E",
+    "Contração vertical."
+   ]
+  ]
+ },
+ "P7719-Q059": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quando uma barra de um certo material é aquecida até uma temperatura \\(T\\) a partir de uma temperatura inicial \\(T_0\\), seu comprimento inicial \\(L_0\\) sofre um aumento \\(\\Delta L\\) dado por \\(\\Delta L = \\alpha\\, L_0\\,(T - T_0)\\), sendo \\(\\alpha\\) o coeficiente de expansão linear, que depende do material. O gráfico a seguir mostra curvas de expansão linear para barras feitas de três materiais distintos.\n\n{{img:1}}\n\nCom base no gráfico e nas informações apresentadas, é correto afirmar:"
+   ]
+  ],
+  "motivo": "Note e adote (Pb = 207, da Q058) e marcador **#####** removidos; fórmula lida no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "O gráfico mostra curvas para três barras que possuem o mesmo comprimento à temperatura de 30°C."
+   ],
+   [
+    "B",
+    "Em um processo de aquecimento entre 100°C e 200°C, o comprimento da barra de cobre aumenta em 0,1 m."
+   ],
+   [
+    "C",
+    "O coeficiente de expansão linear do alumínio é maior do que o do cobre."
+   ],
+   [
+    "D",
+    "Partindo de 0°C, aumentar em 10 cm o comprimento da barra de polietileno requer elevar sua temperatura até 50°C."
+   ],
+   [
+    "E",
+    "Duas barras de comprimentos 5 m e 10 m a 0°C, feitas do mesmo material, sofrem iguais incrementos de comprimento quando levadas de 0°C a 100°C."
+   ]
+  ]
+ },
+ "P7719-Q060": {
+  "motivo": "Figura das alternativas (tabela Ferro / Aço inoxidável, linhas A-E sem letras) mantida como imagem; imagem movida para depois do enunciado; alternativas descritas em texto conforme as linhas do gráfico.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As massas de duas barras, uma de ferro e outra de aço inoxidável, armazenadas em um mesmo ambiente úmido e na presença de oxigênio, foram monitoradas ao longo do tempo. Assinale a alternativa que representa a variação das massas de ambas as barras ao longo do tempo.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Ferro: massa constante ao longo do tempo; aço inoxidável: massa constante."
+   ],
+   [
+    "B",
+    "Ferro: massa crescente ao longo do tempo; aço inoxidável: massa crescente."
+   ],
+   [
+    "C",
+    "Ferro: massa decrescente ao longo do tempo; aço inoxidável: massa constante."
+   ],
+   [
+    "D",
+    "Ferro: massa crescente ao longo do tempo; aço inoxidável: massa constante."
+   ],
+   [
+    "E",
+    "Ferro: massa crescente ao longo do tempo; aço inoxidável: massa decrescente."
+   ]
+  ]
+ },
+ "P7719-Q070": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\((a_n)\\) uma progressão aritmética cujo primeiro termo é \\(a_1\\) e a razão \\(r\\), ambos números reais. É possível construir uma outra sequência \\((b_n)\\), em que o primeiro termo é um número real \\(b_1\\) e com a seguinte lei de formação\n\n\\(b_{n+1} = b_n + a_n,\\)\n\nsendo \\(n > 0\\) um número natural.\n\nPor exemplo, se \\(b_1 = 0\\) e\n\n\\((a_n) = (1, 3, 5, 7, 9, 11, \\dots),\\)\n\ntem-se\n\n\\((b_n) = (0, 1, 4, 9, 16, 25, \\dots).\\)\n\nCom base em tais informações, os valores de \\(a_1\\) e \\(r\\) foram escolhidos de forma que \\((b_n)\\) também seja uma progressão aritmética de razão \\(r'\\). Nessas condições, é correto afirmar:"
+   ]
+  ],
+  "motivo": "marcador **#####** removido; símbolos (cid) lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(r' = a_1\\)"
+   ],
+   [
+    "B",
+    "\\(r' = 2a_1\\)"
+   ],
+   [
+    "C",
+    "\\(r' = r\\)"
+   ],
+   [
+    "D",
+    "\\(r' = 2r\\)"
+   ],
+   [
+    "E",
+    "\\(r' = b_1 - a_1\\)"
+   ]
+  ]
+ },
+ "P7719-Q076": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere um cilindro \\(C\\) de altura \\(h > 0\\) e cujo raio das circunferências, do topo e da base, é \\(r > 0\\); um cilindro \\(C_1\\) cujo raio é igual ao de \\(C\\) e altura igual a \\(\\frac{h}{2}\\); e um cilindro \\(C_2\\) com altura \\(h\\) e raio igual a \\(\\frac{r}{2}\\).\n\nSendo \\(V\\), \\(V_1\\) e \\(V_2\\) os volumes e \\(A\\), \\(A_1\\) e \\(A_2\\) as áreas laterais dos cilindros \\(C\\), \\(C_1\\) e \\(C_2\\), respectivamente, é correto afirmar:"
+   ]
+  ],
+  "motivo": "enunciado reordenado e símbolos (cid) lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(V = V_1 + V_2\\) e \\(A = A_1 + A_2\\)"
+   ],
+   [
+    "B",
+    "\\(V = V_1 + V_2\\) e \\(A = A_1 + 2A_2\\)"
+   ],
+   [
+    "C",
+    "\\(V = V_1 + 2V_2\\) e \\(A = A_1 + 2A_2\\)"
+   ],
+   [
+    "D",
+    "\\(V = V_1 + 2V_2\\) e \\(A = A_1 + A_2\\)"
+   ],
+   [
+    "E",
+    "\\(V = 2V_1 + 2V_2\\) e \\(A = 2A_1 + 2A_2\\)"
+   ]
+  ]
+ },
+ "P7719-Q077": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação ao plano cartesiano *Oxy*, é correto afirmar que as equações \\(x^2 + y^2 - 4x = -3\\) e \\(x^2 + y^2 - 4y = -3\\) representam"
+   ]
+  ],
+  "motivo": "símbolos (cid) lidos no recorte"
+ },
+ "P7738-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Recentemente, políticos e personalidades têm debatido no Brasil a proposta de fim da jornada 6x1 (seis dias de trabalho por um de descanso), visando a reduzir o tempo total que o trabalhador permanece à disposição do empregador. Nas Seções III e IV do Livro I de *O Capital*, Karl Marx distingue duas formas fundamentais de ampliar a exploração da força de trabalho: a produção do mais-valor absoluto e a do mais-valor relativo. Considerando as categorias marxianas, a manutenção da jornada 6x1 e a resistência do setor patronal à sua redução fundamentam-se na lógica econômica da busca"
+   ]
+  ],
+  "motivo": "marcador decorativo '**{ }**' do início removido; resto conferido"
+ },
+ "P7738-Q014": {
+  "motivo": "Imagem decorativa (faixa colorida com o número 15, da próxima questão) estava grudada na alternativa E; removida. Texto conferido.",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "E": "O diálogo intertextual entre as personagens encontra-se obscurecido, o que torna a construção das personagens Pombinha e Martha pouco comparável."
+  }
+ },
+ "P7738-Q021": {
+  "motivo": "Conferido: imagem inclui gráfico e quadro interpretativo; texto e alternativas fiéis."
+ },
+ "P7738-Q042": {
+  "motivo": "Fórmula R ∝ ∛E lida no recorte; marcador **#####** removido do fim; Note e adote conferido.",
+  "statement_sub": [
+   [
+    "𝑅\\ ∝\\ <sup>3</sup>√𝐸",
+    "\\(R \\propto \\sqrt[3]{E}\\)"
+   ],
+   [
+    "9×10<sup>14</sup>\\ J",
+    "9×10\\(^{14}\\) J"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nVelocidade da luz: \\(c = 3\\times10^{8}\\) m/s\n\nA definição da energia da bomba (\\(E\\)) é igual à massa convertida em energia (\\(m\\)) multiplicada pelo quadrado da velocidade da luz (\\(c^2\\)), ou seja, \\(E = mc^2\\)."
+ },
+ "P7738-Q061": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nO ator Gaten Matarazzo, intérprete de Dustin Henderson na série *Stranger Things*, é portador da síndrome genética rara chamada displasia cleidocraniana. A síndrome tem herança autossômica dominante e é caracterizada por disfunção no desenvolvimento ósseo e dentário. Gaten é a única pessoa com a síndrome em sua família. Mutações patogênicas no gene *RUNX2* são frequentemente associadas a essa síndrome.\n\nCom base no texto e nos conhecimentos em genética, assinale a alternativa correta."
+   ]
+  ],
+  "motivo": "texto do enunciado faltava palavras (O ator Gaten Matarazzo, intérprete; displasia cleidocraniana; desenvolvimento ósseo e dentário) - restaurado pelo recorte; foto mantida"
+ },
+ "P7738-Q080": {
+  "motivo": "Conferido no recorte: texto fiel, sem hífen incerto."
+ },
+ "P7697-Q023": {
+  "motivo": "Conferido no recorte: texto e tabela fiéis."
  }
 }
