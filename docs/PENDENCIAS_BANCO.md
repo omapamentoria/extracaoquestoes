@@ -95,3 +95,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 
 - **UNICID (01/12):** nenhuma pendência nas provas objetivas 2017–2019 (Prova II, 180 questões). Prova I (discursiva) fora por decisão do Matheus. Classificação: sugestão do vizinho + 18 trocas à mão; subassuntos de Português/Inglês não conferidos um a um.
+
+- **UNILUS (01/12):** 3 provas objetivas (2025–2027) completas, 120 questões, sem pendências. Fora: 2022 (escaneada) e 2021 (só gabarito, sem prova); ver `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
