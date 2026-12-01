@@ -62,3 +62,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 
 - **UNISA Medicina (PR #55, sem merge):** 9 provas objetivas completas, 0 pendentes. Fora por decisão: Prova I discursiva e redação. Nada em aberto.
+
+- **Beneficência Portuguesa (01/12/2026, ramo `claude/fabrica-beneficencia`, parte 63, ids 670000+):** 1 prova objetiva completa (2027, Prova II, 40/40 questões, todas novas, gabarito 100% igual ao oficial). Fora por decisão: Prova I discursiva, critérios da discursiva e da redação. Nada em aberto.
