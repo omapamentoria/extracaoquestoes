@@ -50,5 +50,96 @@
  },
  "P8573-Q047": {
   "motivo": "conferido no recorte: figura (dois cartões-postais com legendas) inteira; créditos das imagens ficam depois dela"
+ },
+ "P8573-Q001": {
+  "motivo": "falso alarme: o trecho de João do Rio citado em itálico basta para responder"
+ },
+ "P8573-Q005": {
+  "motivo": "tirinha de André Dahmer (citada no enunciado), que estava anexada por engano à Q004, ligada à questão (imagem da própria pasta, já traz o crédito)",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2016/P8573/img/Q004_img1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P8573-Q007": {
+  "motivo": "(irmã) a tirinha de André Dahmer, citada no enunciado, ligada à questão",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UERJ/2016/P8573/img/Q004_img1.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P8573-Q013": {
+  "motivo": "texto-base \"A educação pela seda\" (Rosa Amanda Strausz, questões 13-16) não estava no enunciado (tinha ido parar na alternativa D da Q012): posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "**A EDUCAÇÃO PELA SEDA**\n\nVestidos muito justos são vulgares. Revelar formas é vulgar. Toda revelação é de uma vulgaridade abominável.\n\nOs conceitos a vestiram como uma segunda pele, e pode-se adivinhar a norma que lhe rege a vida ao primeiro olhar.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "ROSA AMANDA STRAUSZ  \n*Mínimo múltiplo comum:* contos. Rio de Janeiro: José Olympio, 1990."
+  ]
+ },
+ "P8573-Q014": {
+  "motivo": "texto-base \"A educação pela seda\" (Rosa Amanda Strausz, questões 13-16) não estava no enunciado (tinha ido parar na alternativa D da Q012): posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "**A EDUCAÇÃO PELA SEDA**\n\nVestidos muito justos são vulgares. Revelar formas é vulgar. Toda revelação é de uma vulgaridade abominável.\n\nOs conceitos a vestiram como uma segunda pele, e pode-se adivinhar a norma que lhe rege a vida ao primeiro olhar.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "ROSA AMANDA STRAUSZ  \n*Mínimo múltiplo comum:* contos. Rio de Janeiro: José Olympio, 1990."
+  ]
+ },
+ "P8573-Q015": {
+  "motivo": "texto-base \"A educação pela seda\" (Rosa Amanda Strausz, questões 13-16) não estava no enunciado (tinha ido parar na alternativa D da Q012): posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "**A EDUCAÇÃO PELA SEDA**\n\nVestidos muito justos são vulgares. Revelar formas é vulgar. Toda revelação é de uma vulgaridade abominável.\n\nOs conceitos a vestiram como uma segunda pele, e pode-se adivinhar a norma que lhe rege a vida ao primeiro olhar.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "ROSA AMANDA STRAUSZ  \n*Mínimo múltiplo comum:* contos. Rio de Janeiro: José Olympio, 1990."
+  ]
+ },
+ "P8573-Q016": {
+  "motivo": "texto-base \"A educação pela seda\" (Rosa Amanda Strausz, questões 13-16) não estava no enunciado (tinha ido parar na alternativa D da Q012): posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "**A EDUCAÇÃO PELA SEDA**\n\nVestidos muito justos são vulgares. Revelar formas é vulgar. Toda revelação é de uma vulgaridade abominável.\n\nOs conceitos a vestiram como uma segunda pele, e pode-se adivinhar a norma que lhe rege a vida ao primeiro olhar.\n\n{{fonte:1}}\n\n"
+   ]
+  ],
+  "fontes": [
+   "ROSA AMANDA STRAUSZ  \n*Mínimo múltiplo comum:* contos. Rio de Janeiro: José Olympio, 1990."
+  ]
+ },
+ "P8573-Q012": {
+  "motivo": "(irmã) texto \"A educação pela seda\" (questões 13-16) e sua fonte tinham sido colados na alternativa D e no enunciado desta questão: tirados",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*A EDUCAÇÃO PELA SEDA\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "fontes": []
  }
 }

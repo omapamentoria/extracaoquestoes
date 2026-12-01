@@ -25,5 +25,79 @@
   "alternativas": {
    "D": "20π"
   }
+ },
+ "P8588-Q006": {
+  "motivo": "texto-base \"Sobreviveremos na Terra?\" (Stephen Hawking, p.3), cujas linhas 7-9 o enunciado cita, não estava no banco: recortado e posto no começo",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8588_base_Hawking.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P8588-Q009": {
+  "motivo": "(irmã) texto de Stephen Hawking (último parágrafo, citado pelo enunciado), recortado da p.3 e posto no começo; fonte de Antonio Prata (de outra questão) e rótulo \"QUESTÃO09\" soltos tirados",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes_parciais_uerj/img/P8588_base_Hawking.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "{{imgx:1}}\n\n"
+   ],
+   [
+    "\\{\\{fonte:1\\}\\}\\n\\nQUESTÃO09 ",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*LINGUAGENS\\Z",
+    ""
+   ]
+  },
+  "fontes": []
+ },
+ "P8588-Q013": {
+  "motivo": "conto \"Cena antiga\" (Marina Colasanti), citado pelo enunciado, estava colado na alternativa D da Q012: posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "OS TRÊS CONTOS A SEGUIR FORAM RETIRADOS DO LIVRO *HORA DE ALIMENTAR SERPENTES*, DE MARINA COLASANTI.\n\n**CENA ANTIGA**\n\nAmanhece o dia entre neblinas, quando o Bem e o Mal se encontram para mais um duelo. Escolhem as armas nos estojos, aproximam-se para o encontro ritual, encaram-se. Os padrinhos que aguardam ao lado do campo, escuros como as gralhas que saltitam entre restolhos, são instados a partir. Que não haja testemunhas. **5** Afastados estes, Bem e Mal guardam as armas, se envolvem em suas capas e caminham até a taverna mais próxima. Ali, frente a canecos cheios, discutirão estratégias e trocarão conselhos durante dias ou séculos, até o próximo duelo.\n\n"
+   ]
+  ]
+ },
+ "P8588-Q014": {
+  "motivo": "conto \"Cena antiga\" (Marina Colasanti), citado pelo enunciado, estava colado na alternativa D da Q012: posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "OS TRÊS CONTOS A SEGUIR FORAM RETIRADOS DO LIVRO *HORA DE ALIMENTAR SERPENTES*, DE MARINA COLASANTI.\n\n**CENA ANTIGA**\n\nAmanhece o dia entre neblinas, quando o Bem e o Mal se encontram para mais um duelo. Escolhem as armas nos estojos, aproximam-se para o encontro ritual, encaram-se. Os padrinhos que aguardam ao lado do campo, escuros como as gralhas que saltitam entre restolhos, são instados a partir. Que não haja testemunhas. **5** Afastados estes, Bem e Mal guardam as armas, se envolvem em suas capas e caminham até a taverna mais próxima. Ali, frente a canecos cheios, discutirão estratégias e trocarão conselhos durante dias ou séculos, até o próximo duelo.\n\n"
+   ]
+  ]
+ },
+ "P8588-Q015": {
+  "motivo": "conto \"Cena antiga\" (Marina Colasanti), citado pelo enunciado, estava colado na alternativa D da Q012: posto no começo",
+  "statement_sub": [
+   [
+    "\\A",
+    "OS TRÊS CONTOS A SEGUIR FORAM RETIRADOS DO LIVRO *HORA DE ALIMENTAR SERPENTES*, DE MARINA COLASANTI.\n\n**CENA ANTIGA**\n\nAmanhece o dia entre neblinas, quando o Bem e o Mal se encontram para mais um duelo. Escolhem as armas nos estojos, aproximam-se para o encontro ritual, encaram-se. Os padrinhos que aguardam ao lado do campo, escuros como as gralhas que saltitam entre restolhos, são instados a partir. Que não haja testemunhas. **5** Afastados estes, Bem e Mal guardam as armas, se envolvem em suas capas e caminham até a taverna mais próxima. Ali, frente a canecos cheios, discutirão estratégias e trocarão conselhos durante dias ou séculos, até o próximo duelo.\n\n"
+   ]
+  ]
+ },
+ "P8588-Q012": {
+  "motivo": "(irmã) conto \"Cena antiga\" e imagem do cabeçalho, colados na alternativa D, tirados (agora estão nas Q013-015)",
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*LINGUAGENS\\n\\nCENA ANTIGA.*\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
  }
 }
