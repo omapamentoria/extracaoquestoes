@@ -313,7 +313,13 @@
   "P7683-Q049": "alternativas (heredogramas) só existem em imagem única da tabela; sem recorte por alternativa",
   "P7683-Q057": "alternativas (cinco gráficos) só existem em imagem única; sem recorte por alternativa",
   "P7683-Q058": "alternativas (setas/vetores) só existem em imagem única; sem recorte por alternativa",
-  "P7683-Q078": "alternativas (fórmulas estruturais) só existem em imagem única; sem recorte por alternativa"
+  "P7683-Q078": "alternativas (fórmulas estruturais) só existem em imagem única; sem recorte por alternativa",
+  "P7693-Q003": "alternativas (gráficos) só existem em imagens avulsas (4 imagens para 5 alternativas), sem separar A–E; sem recorte por alternativa",
+  "P7693-Q035": "alternativas (estruturas de Lewis) só em imagens avulsas misturadas (5 imagens fora de ordem, rótulos D/E dentro de A/B); sem recorte por alternativa",
+  "P7693-Q039": "alternativas (fórmulas estruturais do peptídeo) estão só no recorte e não foram extraídas; sem imagem por alternativa",
+  "P7693-Q041": "alternativas (5 gráficos) só em imagens avulsas misturadas com rótulos; sem recorte por alternativa",
+  "P7693-Q049": "alternativas (gráficos) só em imagens avulsas (3 imagens para 5 alternativas, rótulos D/E misturados); sem recorte por alternativa",
+  "P7693-Q056": "alternativas (gráficos) só em imagens avulsas com rótulos D/E misturados no enunciado; sem recorte por alternativa"
  },
  "P7678-Q023": {
   "motivo": "item III com razão de pontos restaurado; quebras de linha corrigidas",
@@ -1045,5 +1051,608 @@
     "Na figura, o retângulo \\(ABCD\\) tem lados de comprimento \\(AB = 4\\) e \\(BC = 2\\). Sejam \\(M\\) o ponto médio do lado \\(\\overline{BC}\\) e \\(N\\) o ponto médio do lado \\(\\overline{CD}\\). Os segmentos \\(\\overline{AM}\\) e \\(\\overline{AC}\\) interceptam o segmento \\(\\overline{BN}\\) nos pontos \\(E\\) e \\(F\\), respectivamente.\n\n{{img:1}}\n\nA área do triângulo \\(AEF\\) é igual a"
    ]
   ]
+ },
+ "P7683-Q086": {
+  "motivo": "fórmulas transcritas; alternativa B (8) restaurada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções \\(f(x) = x^2 + 4\\) e \\(g(x) = 1 + \\log_{\\frac{1}{2}} x\\), em que o domínio de \\(f\\) é o conjunto dos números reais e o domínio de \\(g\\) é o conjunto dos números reais maiores do que 0. Seja\n\n\\(h(x) = 3f(g(x)) + 2g(f(x))\\),\n\nem que \\(x > 0\\). Então, \\(h(2)\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "4"
+   ],
+   [
+    "B",
+    "8"
+   ],
+   [
+    "C",
+    "12"
+   ],
+   [
+    "D",
+    "16"
+   ],
+   [
+    "E",
+    "20"
+   ]
+  ]
+ },
+ "P7683-Q087": {
+  "motivo": "polinômio e raiz complexa restaurados; alternativas B (−7) e A (−11) restauradas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O polinômio \\(P(x) = x^3 - 3x^2 + 7x - 5\\) possui uma raiz complexa \\(\\xi\\) cuja parte imaginária é positiva. A parte real de \\(\\xi^3\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(-11\\)"
+   ],
+   [
+    "B",
+    "\\(-7\\)"
+   ],
+   [
+    "C",
+    "9"
+   ],
+   [
+    "D",
+    "10"
+   ],
+   [
+    "E",
+    "12"
+   ]
+  ]
+ },
+ "P7683-Q088": {
+  "motivo": "diâmetro (8 m), hífen de inicia-se e fórmula do volume (imagem) transcritos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um reservatório de água tem o formato de um cone circular reto. O diâmetro de sua base (que está apoiada sobre o chão horizontal) é igual a 8 m. Sua altura é igual a 12 m. A partir de um instante em que o reservatório está completamente vazio, inicia-se seu enchimento com água a uma vazão constante de 500 litros por minuto. O tempo gasto para que o nível de água atinja metade da altura do reservatório é de, aproximadamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": "Dados:\n\n\\(\\pi\\) é aproximadamente 3,14.\n\nO volume \\(V\\) do cone circular reto de altura \\(h\\) e raio da base \\(r\\) é\n\n\\(V = \\dfrac{1}{3}\\pi r^2 h\\)."
+ },
+ "P7683-Q089": {
+  "motivo": "coordenadas e expressão transcritas; alternativa B (7/2) restaurada",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas circunferências com raios 1 e 2 têm centros no primeiro quadrante do plano cartesiano e ambas tangenciam os dois eixos coordenados. Essas circunferências se interceptam em dois pontos distintos de coordenadas \\((x_1, y_1)\\) e \\((x_2, y_2)\\).\n\nO valor de \\((x_1 + y_1)^2 + (x_2 + y_2)^2\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{5}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{7}{2}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{9}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{11}{2}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{13}{2}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7683-Q090": {
+  "motivo": "fórmula (imagem) transcrita; alternativas restauradas; rodapé da prova removido da E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma quantidade fixa de um gás ideal é mantida a temperatura constante, e seu volume varia com o tempo de acordo com a seguinte fórmula:\n\n\\(V(t) = \\log_2\\left(5 + 2\\,\\mathrm{sen}(\\pi t)\\right),\\ 0 \\le t \\le 2,\\)\n\nem que \\(t\\) é medido em horas e \\(V(t)\\) é medido em m<sup>3</sup>. A pressão máxima do gás no intervalo de tempo \\([0, 2]\\) ocorre no instante"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(t = 0{,}4\\)"
+   ],
+   [
+    "B",
+    "\\(t = 0{,}5\\)"
+   ],
+   [
+    "C",
+    "\\(t = 1\\)"
+   ],
+   [
+    "D",
+    "\\(t = 1{,}5\\)"
+   ],
+   [
+    "E",
+    "\\(t = 2\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7693-Q004": {
+  "motivo": "conferido no recorte, nada a mudar (figura mantida)"
+ },
+ "P7693-Q007": {
+  "motivo": "conferido no recorte; tabela correta; nota de rodapé está em fonte:2"
+ },
+ "P7693-Q009": {
+  "motivo": "conferido no recorte; alternativas A–E são as imagens 2–6 (símbolos), corretas"
+ },
+ "P7693-Q011": {
+  "motivo": "conferido no recorte; tabela de alternativas correta"
+ },
+ "P7693-Q012": {
+  "motivo": "Note e adote tirado das alternativas; T1 e T2 com subscrito; subscritos",
+  "alternativas_lista": [
+   [
+    "A",
+    "8,0 e 26,0."
+   ],
+   [
+    "B",
+    "12,8 e 28,0."
+   ],
+   [
+    "C",
+    "12,0 e 26,0."
+   ],
+   [
+    "D",
+    "12,0 e 20,4."
+   ],
+   [
+    "E",
+    "11,6 e 20,4."
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nUtilize RAS ou RAU de acordo com a presença ou não de ar saturado.\n\n\\(T_{ar}\\): temperatura do ar.",
+  "statement_sub": [
+   [
+    "T1\\ e\\ T2",
+    "\\(T_1\\) e \\(T_2\\)"
+   ]
+  ]
+ },
+ "P7693-Q017": {
+  "motivo": "símbolos (cid) substituídos por m1, m2 e fórmulas das alternativas transcritos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um rapaz de massa \\(m_1\\) corre numa pista horizontal e pula sobre um *skate* de massa \\(m_2\\), que se encontra inicialmente em repouso. Com o impacto, o *skate* adquire velocidade e o conjunto rapaz+*skate* segue em direção a uma rampa e atinge uma altura máxima \\(h\\). A velocidade do rapaz, imediatamente antes de tocar no *skate,* é dada por"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{m_1+m_2}{m_2}\\sqrt{gh}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{m_1+m_2}{2m_1}\\sqrt{gh}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{m_1}{m_2}\\sqrt{2gh}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{m_1+m_2}{m_1}\\sqrt{2gh}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{2m_1+m_2}{m_1}\\sqrt{gh}\\)"
+   ]
+  ]
+ },
+ "P7693-Q018": {
+  "motivo": "símbolos (cid) substituídos por Q, q, d; potência de 10 do Note e adote",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Três pequenas esferas carregadas com carga positiva \\(Q\\) ocupam os vértices de um triângulo, como mostra a figura. Na parte interna do triângulo, está afixada outra pequena esfera, com carga negativa \\(q\\). As distâncias dessa carga às outras três podem ser obtidas a partir da figura.\n\n{{img:1}}\n\nSendo \\(Q = 2\\times10^{-4}\\) C, \\(q = -2\\times10^{-5}\\) C e \\(d = 6\\) m, a força elétrica resultante sobre a carga \\(q\\)"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nA constante \\(k_0\\) da lei de Coulomb vale \\(9\\times10^{9}\\) N m<sup>2</sup>/C<sup>2</sup>"
+ },
+ "P7693-Q020": {
+  "motivo": "símbolos (cid) substituídos por V; alternativas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bateria de tensão \\(V\\) e resistência interna \\(R_i\\) é ligada em série com um resistor de resistência \\(R\\). O esquema do circuito está apresentado na figura. A potência dissipada pelo resistor \\(R\\) é dada por\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{V^2}{R}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{V^2}{R+R_i}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{V^2R}{(R+R_i)^2}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{V^2R}{R+R_i}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{V^2}{R-R_i}\\)"
+   ]
+  ]
+ },
+ "P7693-Q023": {
+  "motivo": "alternativas A–E separadas do quadro Note e adote; quadro transcrito em apos_alternativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "75"
+   ],
+   [
+    "B",
+    "50"
+   ],
+   [
+    "C",
+    "25"
+   ],
+   [
+    "D",
+    "14"
+   ],
+   [
+    "E",
+    "7"
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nPara uma lente plano-convexa, \\(\\dfrac{1}{f} = (n-1)\\dfrac{1}{R}\\), sendo \\(n\\) o índice de refração da lente e \\(R\\) o raio de curvatura.\n\nÍndice de refração da água = 1,33."
+ },
+ "P7693-Q026": {
+  "motivo": "conferido no recorte; tabela e alternativas corretas"
+ },
+ "P7693-Q027": {
+  "motivo": "alternativas (tabela em imagem) transcritas em texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O aquecimento global resulta do seguinte fenômeno: parte da energia solar incidente sobre a Terra é irradiada de volta ao espaço, sendo bloqueada, em grande parte, por gases de efeito estufa, o que aumenta a temperatura do planeta. As alternativas apresentam: I- o motivo pelo qual os raios solares conseguem penetrar a atmosfera terrestre, mas, ao serem refletidos, são barrados, em grande parte, pelos gases de efeito estufa; II- uma das causas diretas do aumento da concentração de gases de efeito estufa na atmosfera.\n\nOs itens I e II estão corretamente indicados em:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I: A energia solar incide na atmosfera em comprimentos de onda menores e é refletida em comprimentos de onda maiores. II: Destruição de florestas nativas."
+   ],
+   [
+    "B",
+    "I: A energia solar incide na atmosfera em comprimentos de onda maiores e é refletida em comprimentos de onda menores. II: Represamento dos rios para abastecimento de hidrelétricas."
+   ],
+   [
+    "C",
+    "I: A energia solar incide na atmosfera e é refletida em ondas de mesmo comprimento. II: Plantio de árvores exóticas no lugar de árvores nativas."
+   ],
+   [
+    "D",
+    "I: A energia solar incide na atmosfera em comprimentos de onda maiores e é refletida em comprimentos de onda maiores. II: Uso de combustível fóssil."
+   ],
+   [
+    "E",
+    "I: A energia solar incide na atmosfera em comprimentos de onda menores e é refletida em comprimentos de onda maiores. II: Uso da água dos rios para o abastecimento domiciliar."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7693-Q030": {
+  "motivo": "alternativas separadas da tabela do enunciado (a tabela tinha ficado dentro do statement)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico representa a concentração de alguns hormônios observados durante a gravidez de uma mulher.\n\n{{img:1}}\n\nIdentifique os hormônios H1 e H2, respectivamente, e o motivo da queda abrupta de suas concentrações no sangue ao final do período de gestação."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "H1: progesterona; H2: FSH; Motivo: eliminação da placenta"
+   ],
+   [
+    "B",
+    "H1: FSH; H2: LH; Motivo: reinício da menstruação"
+   ],
+   [
+    "C",
+    "H1: FSH; H2: estrógeno; Motivo: reinício da menstruação"
+   ],
+   [
+    "D",
+    "H1: progesterona; H2: estrógeno; Motivo: eliminação da placenta"
+   ],
+   [
+    "E",
+    "H1: FSH; H2: progesterona; Motivo: início da lactação"
+   ]
+  ]
+ },
+ "P7693-Q032": {
+  "motivo": "alternativas (tabela em imagem) transcritas em texto; esquema mantido como imagem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O esquema representa, de maneira bastante simplificada, uma das possíveis hipóteses de relação de parentesco entre grupos animais, assinalados pelo nome comum de alguns de seus representantes. Na base do esquema, a característica que une todos em um mesmo grupo é a deuterostomia.\n\n{{img:1}}\n\nIdentifique quais seriam as características I, II, III, IV, V que justificariam os respectivos grupos."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I-notocorda; II-pulmão; III-âmnio; IV-pelo; V-ovo com casca."
+   ],
+   [
+    "B",
+    "I-escamas; II-encéfalo; III-pulmão; IV-glândulas mamárias; V-âmnio."
+   ],
+   [
+    "C",
+    "I-mandíbula; II-4 membros locomotores; III-pulmão; IV-ventrículo subdividido em 2 câmaras; V-ovo com casca."
+   ],
+   [
+    "D",
+    "I-notocorda; II-4 membros locomotores; III-pulmão; IV-glândulas mamárias; V-pena."
+   ],
+   [
+    "E",
+    "I-âmnio; II-pulmão; III-mandíbula; IV-ventrículo subdividido em 2 câmaras; V-escama."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P7693-Q034": {
+  "motivo": "alternativas (tabela com I e II) reconstruídas na ordem certa",
+  "alternativas_lista": [
+   [
+    "A",
+    "I: à baixa incidência dessas doenças atualmente, não representando mais riscos à saúde pública. II: anticorpos que estimulam uma resposta imunológica passiva contra uma doença específica, em pessoas saudáveis."
+   ],
+   [
+    "B",
+    "I: a movimentos antivacinação, que têm se expandido pelo mundo. II: vírus patogênicos modificados em laboratório, causando a cura pela competição com os vírus não modificados da pessoa doente."
+   ],
+   [
+    "C",
+    "I: a movimentos antivacinação, que têm se expandido pelo mundo. II: antígenos do agente patogênico, estimulando uma resposta imunológica ativa, em pessoas saudáveis."
+   ],
+   [
+    "D",
+    "I: ao alto custo dessas vacinas, não coberto pelo sistema público, o que as torna inacessíveis a grande parte da população. II: antígenos do agente patogênico para garantir a cura em um curto espaço de tempo, em pessoas doentes."
+   ],
+   [
+    "E",
+    "I: à baixa incidência dessas doenças atualmente, não representando mais riscos à saúde pública. II: anticorpos específicos produzidos em outro organismo, que se multiplicam e eliminam o agente patogênico, em pessoas doentes."
+   ]
+  ]
+ },
+ "P7693-Q036": {
+  "motivo": "Note e adote tirado das alternativas e passado para apos_alternativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "alumínio."
+   ],
+   [
+    "B",
+    "bronze."
+   ],
+   [
+    "C",
+    "chumbo."
+   ],
+   [
+    "D",
+    "ferro."
+   ],
+   [
+    "E",
+    "titânio."
+   ]
+  ],
+  "apos_alternativas": "Note e adote:\n\nDensidades (g/cm<sup>3</sup>):\n\nágua = 1,0; alumínio = 2,7; bronze = 8,8; chumbo = 11,3; ferro = 7,9; titânio = 4,5."
+ },
+ "P7693-Q037": {
+  "motivo": "conferido no recorte; tabela e alternativas corretas"
+ },
+ "P7693-Q040": {
+  "motivo": "alternativas A–E separadas e transcritas da tabela; quadro Note e adote (imagem) transcrito",
+  "alternativas_lista": [
+   [
+    "A",
+    "I saturadas; II acetona; III aumenta; IV diferentes; V sólido; VI líquido"
+   ],
+   [
+    "B",
+    "I homogêneas; II ácido maleico; III diminui; IV iguais; V dissolvido; VI líquido"
+   ],
+   [
+    "C",
+    "I saturadas; II ácido maleico; III diminui; IV iguais; V dissolvido; VI sólido"
+   ],
+   [
+    "D",
+    "I heterogêneas; II acetona; III aumenta; IV diferentes; V sólido; VI sólido"
+   ],
+   [
+    "E",
+    "I saturadas; II ácido maleico; III diminui; IV iguais; V sólido; VI líquido"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": "Note e adote:\n\n| Composto | Ponto de fusão (°C) | Ponto de ebulição (°C) |\n|---|---|---|\n| Ácido maleico | 138 | 202 |\n| Acetona | -95 | 56 |\n\nConsidere que não houve perda do solvente durante a filtração."
+ },
+ "P7693-Q047": {
+  "motivo": "símbolos (cid) substituídos; função e alternativas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se a função \\(f: \\mathbb{R} - \\{2\\} \\to \\mathbb{R}\\) é definida por \\(f(x) = \\dfrac{2x+1}{x-2}\\) e a função \\(g: \\mathbb{R} - \\{2\\} \\to \\mathbb{R}\\) é definida por \\(g(x) = f(f(x))\\), então \\(g(x)\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{x}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(x^2\\)"
+   ],
+   [
+    "C",
+    "\\(2x\\)"
+   ],
+   [
+    "D",
+    "\\(2x+3\\)"
+   ],
+   [
+    "E",
+    "\\(x\\)"
+   ]
+  ]
+ },
+ "P7693-Q048": {
+  "motivo": "símbolos (cid) substituídos; função, pontos e alternativas transcritos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a função polinomial \\(f: \\mathbb{R} \\to \\mathbb{R}\\) definida por\n\n\\(f(x) = ax^2 + bx + c\\),\n\nem que \\(a, b, c \\in \\mathbb{R}\\) e \\(a \\neq 0\\). No plano cartesiano \\(xy\\), a única intersecção da reta \\(y = 2\\) com o gráfico de \\(f\\) é o ponto \\((2; 2)\\) e a intersecção da reta \\(x = 0\\) com o gráfico de \\(f\\) é o ponto \\((0; -6)\\). O valor de \\(a + b + c\\) é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(-2\\)"
+   ],
+   [
+    "B",
+    "0"
+   ],
+   [
+    "C",
+    "2"
+   ],
+   [
+    "D",
+    "4"
+   ],
+   [
+    "E",
+    "6"
+   ]
+  ]
+ },
+ "P7693-Q052": {
+  "motivo": "conferido no recorte; figura mantida, nada a mudar"
+ },
+ "P7693-Q053": {
+  "motivo": "símbolos (cid) substituídos; função logarítmica e alternativas (imagem/fórmulas) transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se \\(\\log_2 y = -\\dfrac{1}{2} + \\dfrac{2}{3}\\log_2 x\\), para \\(x > 0\\), então"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(y = \\dfrac{\\sqrt[3]{x^2}}{\\sqrt{2}}\\)"
+   ],
+   [
+    "B",
+    "\\(y = \\sqrt{\\dfrac{x^3}{2}}\\)"
+   ],
+   [
+    "C",
+    "\\(y = -\\dfrac{1}{\\sqrt{2}} + \\sqrt[3]{x^2}\\)"
+   ],
+   [
+    "D",
+    "\\(y = \\sqrt{2}\\cdot\\sqrt[3]{x^2}\\)"
+   ],
+   [
+    "E",
+    "\\(y = \\sqrt{2x^3}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7693-Q054": {
+  "motivo": "símbolos (cid) substituídos; alternativas com π transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um triângulo retângulo com vértices denominados \\(A\\), \\(B\\) e \\(C\\) apoia-se sobre uma linha horizontal, que corresponde ao solo, e gira sem escorregar no sentido horário. Isto é, se a posição inicial é aquela mostrada na figura, o movimento começa com uma rotação em torno do vértice \\(C\\) até o vértice \\(A\\) tocar o solo, após o que passa a ser uma rotação em torno de \\(A\\), até o vértice \\(B\\) tocar o solo, e assim por diante.\n\n{{img:1}}\n\nUsando as dimensões indicadas na figura (\\(AB = 1\\) e \\(BC = 2\\)), qual é o comprimento da trajetória percorrida pelo vértice \\(B\\), desde a posição mostrada, até a aresta \\(BC\\) apoiar-se no solo novamente?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{3}{2}\\pi\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{3+\\sqrt{3}}{3}\\pi\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{13}{6}\\pi\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{3+\\sqrt{3}}{2}\\pi\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{8+2\\sqrt{3}}{3}\\pi\\)"
+   ]
+  ]
+ },
+ "P7693-Q084": {
+  "motivo": "conferido no recorte; tabela está na imagem 1, alternativas corretas"
  }
 }
