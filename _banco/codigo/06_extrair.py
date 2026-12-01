@@ -298,6 +298,15 @@ def palavras(page):
             if len(vis) < len(ws):
                 INVISIVEIS[page_orig.page_number] = len(ws) - len(vis)
             ws = vis
+        if os.environ.get("SEM_NUM_LINHA"):   # UFPEL/PAVE: numeracao de linhas dos textos (digitos pequenos, 1a palavra da linha) nao e numero de questao
+            _tam = float(os.environ["SEM_NUM_LINHA"]) if os.environ["SEM_NUM_LINHA"] not in ("1", "") else 8.6
+            _ls = collections.defaultdict(list)
+            for k_, w in enumerate(ws): _ls[round(w["top"] / 2.5)].append(k_)
+            _t = set()
+            for ks in _ls.values():
+                k0 = min(ks, key=lambda k_: ws[k_]["x0"]); w0 = ws[k0]
+                if len(ks) >= 1 and re.fullmatch(r"\d{1,3}", w0["text"]) and w0["size"] <= _tam: _t.add(k0)
+            if _t: ws = [w for k_, w in enumerate(ws) if k_ not in _t]
     except Exception:
         pass
     t3f = T3_FORMULA.get(page_orig.page_number, [])
@@ -2120,6 +2129,10 @@ def novo_bloco():
     return {"partes": [], "paginas": set(), "caixas": collections.defaultdict(list)}
 
 ordem_idioma = []; passagem = 0
+if P.get("vestibular") == "UFPEL":      # PAVE: "As questoes 30, 31 e 32 sao de Lingua Estrangeira (espanhol, frances e ingles)" na capa; cada lingua tem seu titulo ("ESPANHOL", "Frances", "Ingles") e repete os numeros
+    _cv0 = subprocess.run(["pdftotext", "-l", "2", os.path.join(RAIZ, P["caminho"]), "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    _m0 = re.search(r"(?is)quest\S*\s+(\d+)\s*,\s*(\d+)\s+e\s+(\d+)\s+s\S+\s+de\s+l[íi]ngua\s+estrangeira", _cv0)
+    if _m0: faixa_idioma = (int(_m0.group(1)), int(_m0.group(3))); ordem_idioma[:] = []
 if P.get("vestibular") == "UECE":       # 3 linguas em sequencia (espanhol, frances, ingles) na faixa de "Lingua Estrangeira (08 questoes: 78-85)" da capa
     _cv0 = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
     _m0 = re.search(r"(?is)l[íi]ngua\s+estrangeira\s*\(\s*\d+\s*quest\S*\s*:\s*(\d+)\s*[-–]\s*(\d+)", _cv0)
@@ -2152,8 +2165,15 @@ for i_it, it in enumerate(itens):
         if re.fullmatch(r"(?i)\W*(espa[çc]o\s+(reservado\s+)?(para|de)\s+)?rascunho\W*", t):
             l["uso"] = "rascunho"; continue          # area de rascunho do caderno: nao e conteudo
         mu = re.fullmatch(r"(?i)\W*L[ÍI]NGUA\s+(espanhola|francesa|inglesa)\W*", t) if P.get("vestibular") == "UECE" and iniciou else None
+        if mu is None and P.get("vestibular") == "UFPEL" and iniciou and faixa_idioma: mu = re.fullmatch(r"(?i)\W*(?:linguagens\W*)?(espanhol|franc[êe]s|ingl[êe]s)\W*", re.sub(r"\s+", "", t))   # titulo as vezes com letras espacadas ("FR A N C Ê S")
         if mu:      # UECE: a mesma faixa de questoes (ex.: 78-85) vem em 3 linguas, uma depois da outra
             lg = {"e": "espanhol", "f": "francês", "i": "inglês"}[mu.group(1)[0].lower()]
+            if P.get("vestibular") == "UFPEL":      # PAVE: a faixa vem da capa; cada titulo novo recomeca a contagem no 1o numero da faixa
+                if os.environ.get("DEBUGIDI"): print("IDI-TITULO", lg, "pg", it["pg"], "esperado", esperado, "ordem", ordem_idioma)
+                if lg not in ordem_idioma:
+                    ordem_idioma.append(lg); passagem = len(ordem_idioma) - 1
+                    if esperado is not None: esperado = faixa_idioma[0]
+                idioma = lg; l["uso"] = "titulo de idioma"; ult_linha, ult_it = l, it; continue
             if lg not in ordem_idioma:
                 if not ordem_idioma and lg != "espanhol":     # o titulo "LINGUA ESPANHOLA" nao virou linha: a espanhola veio antes
                     _cv = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
@@ -2169,6 +2189,7 @@ for i_it, it in enumerate(itens):
                     passagem += 1; esperado = faixa_idioma[0]
                 elif esperado is not None: faixa_idioma = (esperado, 999)
                 ordem_idioma.append(lg)
+            if os.environ.get("DEBUGIDI"): print("IDI-TITULO", lg, "pg", it["pg"], "esperado", esperado, "faixa", faixa_idioma, "ordem", ordem_idioma, "passagem", passagem)
             idioma = lg; l["uso"] = "titulo de idioma"; ult_linha, ult_it = l, it; continue
         # 2a linha de um titulo de area ("LINGUAGENS, CODIGOS E SUAS" / "TECNOLOGIAS"): continua sendo titulo
         if (negrito and ult_linha is not None and ult_linha.get("uso") == "titulo de area" and ult_it["pg"] == it["pg"]
@@ -2211,10 +2232,12 @@ for i_it, it in enumerate(itens):
                     l["uso"] = "antes do início das questões (capa/instruções)"
                     continue
             n_cab = eh_cabecalho(l)
+            if os.environ.get("DEBUGIDI") and re.fullmatch(r"\W*\d{1,3}\W*", t) and l["pg"] in (25, 26): print("IDI-NUM", l["pg"], repr(t), n_cab, esperado, ordem_idioma)
             if os.environ.get("DEBUGFLUXO") and re.match(r"(?i)\W*quest", t): print("FLX", l["pg"], repr(t[:40]), n_cab, esperado, [w["text"] for w in l["ws"][:3]])
             # linha so com o numero esperado ("21." e a figura embaixo, SSA 2018): tambem e cabecalho
             m_so = re.fullmatch(r"0*(\d{1,3})\s*[.)]", t) if ESTILO_Q == "ponto" and esperado is not None else None
             if n_cab is None and m_so and int(m_so.group(1)) == esperado: n_cab = esperado
+            if n_cab is not None and P.get("vestibular") == "UFPEL" and faixa_idioma and not ordem_idioma and n_cab >= faixa_idioma[0]: n_cab = None   # numero dentro da faixa de lingua ANTES do 1o titulo de lingua: nao e cabecalho (e linha de texto)
             if n_cab is not None:
                 n = n_cab
                 recomeco = faixa_idioma is not None and n == faixa_idioma[0] and esperado == faixa_idioma[1] + 1
@@ -2222,6 +2245,7 @@ for i_it, it in enumerate(itens):
                 # um numero pode faltar (nao existe como texto): a questao seguinte nao se perde (fica em "numeros faltando")
                 if (esperado is None and n == PRIMEIRA_Q) or n == esperado or (esperado is not None and n == esperado + 1) or recomeco:
                     atual = {"numero": n, "area": area, "idioma": idioma_de(n), **novo_bloco()}; questoes.append(atual); esperado = n + 1
+                    if os.environ.get("DEBUGIDI") and faixa_idioma: print("IDI-Q", n, "pg", it["pg"], atual["idioma"], "passagem", passagem, "faixa", faixa_idioma)
                     atual["base_ref"] = base_atual["id"] if base_atual is not None and not base_atual.get("congelado") and base_atual["partes"] else None
                     if base_atual is not None: base_atual["congelado"] = True
                     if re.fullmatch(r"(\{\s*)?((?i:quest[ãa]o)\s+)?0*\d{1,3}\s*[.)–-]?(\s*\})?", t): l["uso"] = "cabecalho da questao"   # so o numero

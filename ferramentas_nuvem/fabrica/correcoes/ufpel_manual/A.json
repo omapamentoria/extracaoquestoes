@@ -1,0 +1,322 @@
+{
+ "P8834-Q009": {
+  "motivo": "alternativas cortadas (faltava a 2ª linha); completadas conforme o recorte",
+  "alternativas": {
+   "A": "Planície Costeira; Escudo Sul-rio-grandense; Depressão Central; Planalto Meridional.",
+   "B": "Planalto Meridional; Planície Costeira; Depressão Central; Escudo Sul-rio-grandense.",
+   "C": "Planalto Meridional; Depressão Central; Escudo Sul-rio-grandense; Planície Costeira.",
+   "D": "Escudo Sul-rio-grandense; Depressão Central; Planalto Meridional; Planície Costeira.",
+   "E": "Depressão Central; Planalto Meridional; Planície Costeira; Escudo Sul-rio-grandense."
+  }
+ },
+ "P8835-Q005": {
+  "motivo": "faltavam o comando e as proposições I a IV (texto ao lado do anúncio); acrescentados conforme o recorte",
+  "statement_sub": [
+   [
+    "\\*\\*Estão corretas,\\*\\*",
+    "Analise as proposições abaixo sobre o anúncio:\n\nI) O público-alvo da campanha são as empresas.\n\nII) A função de linguagem utilizada nesse texto é a expressiva.\n\nIII) O verbo “Vencer”, apresentado na propaganda, está flexionado no Presente do Indicativo.\n\nIV) As expressões “além de” e “também” indicam uma ideia de soma/adição.\n\n**Estão corretas,**"
+   ]
+  ]
+ },
+ "P8835-Q010": {
+  "motivo": "conferido no recorte: enunciado, assertivas I a IV e alternativas iguais ao recorte"
+ },
+ "P8835-Q033": {
+  "motivo": "título cortado completado; texto solto da tabela (energias) reorganizado em tabela conforme o recorte",
+  "statement_sub": [
+   [
+    "\\*\\*MARINA MARTINS VENCEU CAMPEONATO NACIONAL NA\\*\\*",
+    "**MARINA MARTINS VENCEU CAMPEONATO NACIONAL NA CATEGORIA MINI-RAMP INFANTIL**"
+   ],
+   [
+    "(?s)hypeness\\.com\\.br/201403.*?\\n(?=\\*\\*Qual)",
+    "hypeness.com.br/201403/skate-sobre-as-aguas-bob-burnquist-constroi-rampa-flutuante-em-lago-americano\n\n| Ponto | Energia Potencial (J) | Energia Cinética (J) |\n|---|---|---|\n| A | 4000 | 0 |\n| B | 3500 | 500 |\n| C | 2000 | 2000 |\n\n"
+   ]
+  ]
+ },
+ "P8835-Q038": {
+  "motivo": "sobrava a palavra solta \"Marcela\" (início da fonte) no fim da citação",
+  "statement_sub": [
+   [
+    "\\.Marcela",
+    "."
+   ]
+  ]
+ },
+ "P8836-Q009": {
+  "motivo": "faltava o comando inicial \"Analise a imagem a seguir.\"; removido \"Geografia\" (cabeçalho de página) que invadia o item 2",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}",
+    "Analise a imagem a seguir.\n\n{{img:1}}"
+   ],
+   [
+    "\\*\\*Geografia\\*\\*\\s*",
+    ""
+   ]
+  ]
+ },
+ "_fora": {
+  "P8836-Q012": "o recorte está cortado à direita: enunciado sobre o carvão mineral e as assertivas I a IV não aparecem (o texto extraído tem sobras de outra questão); impossível transcrever com certeza",
+  "P8846-Q017": "o recorte está cortado à direita: faltam o fim do comando (\"A federação que resultou dessa grande aliança de ...\") e o fim das alternativas; texto extraído também tem palavras perdidas; impossível completar com certeza",
+  "P8838-Q010": "o texto extraído é continuação da questão 8 (tabelas); a questão 10 real (ciclista, Rota Pomerana) depende de mapa que não está disponível como imagem",
+  "P8836-Q006": "recorte termina nas assertivas I a III (sem a IV e sem alternativas); poema extraído começa no meio; impossível completar com certeza"
+ },
+ "P8837-Q020": {
+  "motivo": "fim da URL da fonte estava grudado no início do parágrafo; separado",
+  "statement_sub": [
+   [
+    "flash-1845950/ Na física",
+    "flash-1845950/\n\nNa física"
+   ]
+  ]
+ },
+ "P8844-Q009": {
+  "motivo": "expoente perdido em c = 3.10^8 m/s (conferido no recorte)",
+  "statement_sub": [
+   [
+    "c = 3\\.10\\s*m/s",
+    "c = \\(3.10^{8}\\) m/s"
+   ]
+  ]
+ },
+ "P8844-Q022": {
+  "motivo": "palavra \"bandeja\" partida (ban-/deja) no texto; unida. Resto igual ao recorte",
+  "statement_sub": [
+   [
+    "ban-\\s*deja",
+    "bandeja"
+   ]
+  ]
+ },
+ "P8845-Q013": {
+  "motivo": "conferido no recorte: enunciado e alternativas iguais ao recorte (imagem é a captura da matéria)"
+ },
+ "P8847-Q004": {
+  "motivo": "removido ponto solto no início (sobra do número) e traços de linha no fim da alternativa E",
+  "statement_sub": [
+   [
+    "\\A\\.\\s*",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_+\\s*$",
+    ""
+   ]
+  }
+ },
+ "P8847-Q029": {
+  "motivo": "conferido no recorte: enunciado e alternativas iguais ao recorte"
+ },
+ "P8850-Q015": {
+  "motivo": "faltava o início do texto (título e 1º parágrafo); palavras partidas unidas (Esta-do; e outras)",
+  "statement_sub": [
+   [
+    "\\Atados e países,",
+    "EMPRESAS CALÇADISTAS QUE DEIXARAM O RIO GRANDE DO SUL FECHAM FÁBRICAS FORA DO ESTADO\n\nEmpresas do setor calçadista que pararam de produzir no Rio Grande do Sul estão fechando unidades em outros Estados e países,"
+   ],
+   [
+    "voltando, e\\s+outras",
+    "voltando, e outras"
+   ],
+   [
+    "ao Esta\\s+do\\.",
+    "ao Estado."
+   ]
+  ]
+ },
+ "P8835-Q016": {
+  "motivo": "imagem 2 era só \"Considere √6 = 2,44\" (dado do enunciado); transcrito em KaTeX",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "Considere\\s*√",
+    "Considere \\(\\sqrt{6} = 2,44\\)"
+   ]
+  ]
+ },
+ "P8836-Q014": {
+  "motivo": "enunciado remontado (equações das retas eram imagens e o texto estava embaralhado); alternativas (pares ordenados) transcritas das imagens, cópia fiel (alt. D como impressa: 1/18)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos problemas cruciais no desenvolvimento de Drones é o cálculo do centro de massa. O centro de massa é o ponto de equilíbrio da estrutura onde as forças gravitacionais atuam. Admitindo que o centro de massa de um Drone triangular está situado no baricentro formado pela intersecção das retas \\(y + 2x - 1 = 0\\), \\(y - 4x - 2 = 0\\) e o eixo x, as medidas do baricentro são"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "alternativas": {
+   "A": "\\(\\left(-\\frac{5}{6}, \\frac{4}{9}\\right)\\)",
+   "B": "\\(\\left(0, \\frac{2}{3}\\right)\\)",
+   "C": "\\(\\left(-\\frac{1}{6}, \\frac{2}{3}\\right)\\)",
+   "D": "\\(\\left(\\frac{1}{18}, \\frac{4}{9}\\right)\\)",
+   "E": "\\(\\left(-\\frac{1}{6}, 0\\right)\\)"
+  }
+ },
+ "P8844-Q020": {
+  "motivo": "faltava o início do texto e a figura; palavra partida (pro-tocolos) unida; alternativas A, C, D, E eram imagens: transcritas em KaTeX",
+  "statement_sub": [
+   [
+    "\\Aeduzir a emissão",
+    "Figura: Esquema simplificado de funcionamento de uma usina nuclear.\n\n{{img:1}}\n\n{{fonte:1}}\n\nNo mundo todo, a preocupação com o meio ambiente e um futuro mais sustentável e verde comanda a pauta em 2021. Segundo o Instituto de Pesquisas Energéticas e Nucleares (IPEN), com diversos países se comprometendo a reduzir a emissão"
+   ],
+   [
+    "operação em\\s*\\{\\{fonte:1\\}\\}\\s*breve\\. Além disso, há diversos pro\\s*tocolos",
+    "operação em breve. Além disso, há diversos protocolos"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas": {
+   "A": "\\(100\\sqrt{3}\\) m.",
+   "C": "\\(200\\sqrt{3}\\) m.",
+   "D": "\\(\\frac{200\\sqrt{3}}{3}\\) m.",
+   "E": "\\(\\frac{100\\sqrt{3}}{3}\\) m."
+  }
+ },
+ "P8844-Q023": {
+  "motivo": "fórmula da área (imagem 1) transcrita em KaTeX e posta antes da figura (imagem 2, hexágonos, mantida); alternativas (imagens 3-5) transcritas em KaTeX",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s*\\{\\{img:2\\}\\}\\s*A área de um triângulo equilátero é\\s*\\Z",
+    "A área de um triângulo equilátero é \\(\\frac{l^{2}\\sqrt{3}}{4}\\).\n\n{{img:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(3\\sqrt{3}\\ m^{3}\\)."
+   ],
+   [
+    "B",
+    "\\(3{,}5\\sqrt{3}\\ m^{3}\\)."
+   ],
+   [
+    "C",
+    "\\(21\\sqrt{3}\\ m^{3}\\)."
+   ],
+   [
+    "D",
+    "\\(\\frac{42\\sqrt{3}}{3}\\ m^{3}\\)."
+   ],
+   [
+    "E",
+    "\\(7\\sqrt{3}\\ m^{3}\\)."
+   ]
+  ]
+ },
+ "P8838-Q008": {
+  "motivo": "questão 8 inteira transcrita do recorte (pág. 8-9): duas tabelas, assertivas I a IV e alternativas A-E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe as tabelas a seguir:\n\nComposição do Valor Adicionado Bruto do Rio Grande do Sul\n\n| Setor | Percentual (%) |\n|---|---|\n| Agropecuária | 10 |\n| Indústrias de transformação | 17 |\n| Indústrias extrativas, construção civil e serviços industriais de utilidade pública | 7 |\n| Serviços | 66 |\n\nComposição da Indústria de transformação do Rio Grande do Sul\n\n| Setor | Percentual (%) |\n|---|---|\n| Alimentos | 17 |\n| Máquinas e equipamentos | 11 |\n| Veículos, reboques e carrocerias | 10 |\n| Produtos químicos | 9 |\n| Couros e calçados | 7 |\n| Produtos de metal | 7 |\n| Derivados de petróleo e biocombustíveis | 6 |\n| Produtos de borracha e material plástico | 4 |\n| Produtos do fumo | 4 |\n| Móveis | 4 |\n| Outros | 21 |\n\nA partir da análise dos gráficos, considere as assertivas:\n\nI) Em função das cadeias produtivas envolvidas com o agronegócio, o Valor Adicionado Bruto do Rio Grande do Sul é oriundo predominantemente do setor agropecuário.\n\nII) Na indústria de transformação, o ramo de beneficiamento de matérias-primas agropecuárias responde por, ao menos, um quinto do total da produção industrial gaúcha.\n\nIII) O setor de serviços corresponde a dois terços da atividade econômica no estado, estando aí incluído o ramo da construção civil.\n\nIV) A cadeia produtiva da indústria automobilística e de maquinário tem importante participação na economia gaúcha. Ela é impulsionada pelos investimentos de empresas regionais – como Marcopolo e Guerra, na região de Caxias do Sul –, e multinacionais, como a GM, implantada em Gravataí.\n\n**Estão corretas,**"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "II e IV, apenas."
+   ],
+   [
+    "B",
+    "III e IV, apenas."
+   ],
+   [
+    "C",
+    "I e II, apenas."
+   ],
+   [
+    "D",
+    "II e III, apenas."
+   ],
+   [
+    "E",
+    "I e IV, apenas."
+   ]
+  ]
+ },
+ "P8842-Q020": {
+  "motivo": "faltava o início do texto; índices (subscritos) perdidos na tabela, na sequência da PG e em (f8)",
+  "statement_sub": [
+   [
+    "\\Ara, pois a relação",
+    "O Renascimento trouxe consigo novas ideias. Houve um grande avanço científico e tecnológico no período e também nas artes. Na música, em particular, havia a necessidade de se transporem melodias para outras tonalidades, o que na época não era possível, pois a escala pitagórica não favorecia tal procedimento. Com isso, uma peça composta para determinada tonalidade não poderia ser executada em outra, pois a relação"
+   ],
+   [
+    "\\|\\s*DÓ\\s+1\\s*\\|",
+    "| DÓ<sub>1</sub> |"
+   ],
+   [
+    "\\|\\s*1\\s*\\|\\s*f\\s+2\\s*\\|",
+    "| 1 | f<sub>2</sub> |"
+   ],
+   [
+    "\\(1, f\\s*, f<sub>3</sub>",
+    "(1, f<sub>2</sub>, f<sub>3</sub>"
+   ],
+   [
+    "\\(f\\s*\\) tem",
+    "(f<sub>8</sub>) tem"
+   ]
+  ]
+ },
+ "P8850-Q022": {
+  "motivo": "conferido no recorte: enunciado, tabela (A a E) e alternativas iguais ao recorte"
+ },
+ "P8835-Q030": {
+  "motivo": "enunciado e alternativas remontados conforme a página (assertivas I-III e alternativas A-E; antes havia texto de outras questões)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na cidade de Pelotas, em 2018, ocorreu um evento de balonismo, no qual os participantes tinham como objetivo elevar seus balões na atmosfera com os mais variados formatos e cores.\n\n**Considerando o balonismo e seus conhecimentos, analise as seguintes afirmações:**\n\nI) Podemos considerar o princípio de Arquimedes para um corpo imerso em um gás.\n\nII) O balão sobe na atmosfera pois o seu peso é maior que o empuxo do ar sobre ele.\n\nIII) O balão sobe na atmosfera pois o empuxo do ar sobre ele é maior que seu peso.\n\n**Está(ão) correta(s)**"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I, apenas."
+   ],
+   [
+    "B",
+    "II e III, apenas."
+   ],
+   [
+    "C",
+    "I e II, apenas."
+   ],
+   [
+    "D",
+    "II, apenas."
+   ],
+   [
+    "E",
+    "I e III, apenas."
+   ]
+  ]
+ },
+ "P8852-Q028": {
+  "motivo": "conferido na página: o pedaço solto \"cantata-nordestina-...\" é o meio da URL da fonte (fonte:1 + trecho + fonte:2); resto igual"
+ }
+}
