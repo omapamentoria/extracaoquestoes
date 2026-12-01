@@ -19,7 +19,7 @@ def monta(q):
         for j,fo in enumerate(p.get("fontes",[]),1): fontes.append(fo); mf[str(j)]=len(fontes)
         sub=lambda t,mi=mi,mf=mf: re.sub(r"\{\{fonte:(\d+)\}\}",lambda m:"{{fonte:%s}}"%mf.get(m.group(1),m.group(1)),
                  re.sub(r"\{\{img:(\d+)\}\}",lambda m:"{{img:%s}}"%mi.get(m.group(1),m.group(1)),t or ""))
-        txt.append(sub(p.get("texto") if k<len(partes)-1 else p["enunciado"]))
+        txt.append(sub(p.get("texto") if k<len(partes)-1 else CORR.get(q["id"],{}).get("enunciado_proprio",p["enunciado"])))   # "enunciado_proprio" (correcoes): troca so o enunciado da questao, mantendo o texto-base ligado
         if k==len(partes)-1: ult=sub
     alts=[{"letra":a["letra"],"texto":ult(a["texto"])} for a in q["alternativas"]]
     return "\n\n".join(txt).strip(),alts,ult(q.get("apos_alternativas","")),fontes,imgs
