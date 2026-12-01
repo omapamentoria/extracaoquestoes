@@ -69,3 +69,10 @@
 - **Gabarito do 2º exame de 2024:** o Drive só tinha o gabarito do 1º exame; usei o **gabarito retificado oficial** de vestibular.uerj.br (cópia em `_banco/gabaritos_extra/uerj_2024_2eq_gabarito_retificado.pdf`).
 - **Ferramentas:** `ferramentas_nuvem/fabrica/gab_uerj.py` (gabarito, 3 layouts), `uerj_prepara.py` (idiomas pela ordem do gabarito, francês em `_fora`), `uerj_textos.py` (textos-base), `uerj_correcoes.py` + `correcoes_parciais_uerj/` (mutirão), `uerj_pos.py` (rodapés nas alternativas), `mutirao_uerj/BRIEF.md`; extrator com cabeçalho UERJ (`QUESTAO_EMPILHADA_FINA`). Ordem para refazer: roda_lote com `--reextrai` (sem banco) → `uerj_prepara.py` → `uerj_textos.py` → `uerj_correcoes.py` → `roda_lote.py --lote uerj --banco …` (sem `--reextrai`) → `uerj_pos.py`.
 - **Recomendação:** mergear o PR #81 agora; retomar esta sessão (não arquivar) para 2021 e 2025.
+
+### UFAM (COMPEC) — PUBLICADA (só falta o francês) — PR #82 no Banco-de-questoes
+- **Entraram:** 11 provas objetivas completas (PSC 2022 3ª; PSC 2023 1ª, 2ª, 3ª; PSC 2024 3ª; PSI 2022, 2023 e 2026, provas 1 e 2), 663 questões, parte 86, ids 1130000+.
+- **Ficaram fora:** a versão em **francês** da língua estrangeira (5–6 questões por prova de 8 provas; francês não é aceito) e as redações. Não há outras provas da UFAM no Drive (2025 e 2024 PSI não existem no catálogo).
+- **Motivo:** decisão do Matheus sobre o francês. Gabaritos preliminares tratados como oficiais (anotado em `final/notas_gabarito_ufam.json`).
+- **Pergunta:** nas provas PSI 2022/2023 o PDF não diz o dia de cada prova; chamei de "PSI prova 1/prova 2 - dia 1" para não deduzir. Quer "dia 1/dia 2"? (2026 tem datas oficiais e está como dia 1/dia 2.)
+- **Recomendação:** merge do PR #82 (0 gabaritos corrigidos do banco antigo). Sessão: session_01LaGmkSeHzywGt4FEeLxSfc (fica ociosa para retomada).

@@ -119,3 +119,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 
 - **UERJ (PARCIAL, PR #81):** 18 provas objetivas completas; faltam 2021 Exame Único e 2025 1º exame (extrator não acha o cabeçalho das questões); francês fora. Detalhe em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+
+## UFAM (fábrica v2, parte 86, ids 1130000–1130662) — PR #82 no Banco-de-questoes (sem merge)
+11 provas objetivas completas, 663 questões, 0 pendentes, 0 gabaritos corrigidos. Fora: francês (decisão do Matheus) e redações. Nomes PSI 2022/2023 sem "dia" real (ver PENDENCIAS_PARA_MATHEUS).
