@@ -76,3 +76,10 @@
 - **Motivo:** decisão do Matheus sobre o francês. Gabaritos preliminares tratados como oficiais (anotado em `final/notas_gabarito_ufam.json`).
 - **Pergunta:** nas provas PSI 2022/2023 o PDF não diz o dia de cada prova; chamei de "PSI prova 1/prova 2 - dia 1" para não deduzir. Quer "dia 1/dia 2"? (2026 tem datas oficiais e está como dia 1/dia 2.)
 - **Recomendação:** merge do PR #82 (0 gabaritos corrigidos do banco antigo). Sessão: session_01LaGmkSeHzywGt4FEeLxSfc (fica ociosa para retomada).
+
+### UFGD — PUBLICADA PARCIAL — PR #83 no Banco-de-questoes
+- **Entraram:** 3 provas completas (UFGD 2022, 2023 e 2024 regular - dia 1: 60 questões + 5 inglês/5 espanhol cada) e 64 questões da 2021; 259 publicadas, 95 novas (parte 89, ids 1190000+), classificadas até o subassunto.
+- **Ficou fora:** a **prova de 2021 sem `prova_completa`**: a Q34 está cortada no PDF (alternativa E não existe em nenhuma página). Redação/discursivas não entram.
+- **Gabaritos:** oficial da própria prova (2022–2024 são preliminares, tratados como oficiais; `final/notas_gabarito_ufgd.json`). **10 gabaritos do banco antigo corrigidos** (comentário apagado; `final/comentarios_a_refazer_2026-12_ufgd.json`): o banco antigo tinha a letra da versão em inglês nas questões em espanhol.
+- **Pergunta:** o Matheus tem outro PDF da UFGD 2021 com a Q34 inteira? A 2024 do Drive é o vestibular da Educação do Campo (LEDUC), aplicado em 22/10/2023, nomeada "UFGD 2024 regular".
+- **Recomendação:** merge do PR #83 (corrige 10 gabaritos: pede aprovação). Sessão: session_01LaGmkTHLi6vR8P6y5rnPiX (fica ociosa para retomada).

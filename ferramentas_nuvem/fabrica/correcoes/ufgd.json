@@ -1,0 +1,341 @@
+{
+ "P8731-Q001-ING": {
+  "motivo": "conferido: hífens são do texto original (palavras compostas/ênclise)"
+ },
+ "P8731-Q020": {
+  "motivo": "conferido: hífens são do texto original (palavras compostas/ênclise); título de área no fim da alternativa E removido",
+  "alt_sub": {
+   "E": [
+    "\\s*CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS\\s+QUESTÕES DE 21 A 34\\s*$",
+    ""
+   ]
+  }
+ },
+ "P8731-Q024": {
+  "motivo": "conferido: hífens são do texto original (palavras compostas/ênclise); figura conferida: inteira"
+ },
+ "P8733-Q002-ING": {
+  "motivo": "conferido: hífens são do texto original (palavras compostas/ênclise)"
+ },
+ "P8735-Q034": {
+  "motivo": "conferido: hífens são do texto original (palavras compostas/ênclise); título de área no fim da alternativa E removido",
+  "alt_sub": {
+   "E": [
+    "\\s*CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS\\s+QUESTÕES DE 35 A 52\\s*$",
+    ""
+   ]
+  }
+ },
+ "P8733-Q057": {
+  "motivo": "conferido: hífens são do texto original (palavras compostas/ênclise); 'm3' refeito como m³ conforme a página",
+  "statement_sub": [
+   [
+    "200 kg/m3",
+    "200 kg/m³"
+   ]
+  ]
+ },
+ "P8733-Q058": {
+  "motivo": "conferido: a informação da figura está só na imagem e ela está inteira no recorte"
+ },
+ "P8735-Q019": {
+  "motivo": "conferido: a informação da figura está só na imagem e ela está inteira no recorte"
+ },
+ "P8735-Q055": {
+  "motivo": "conferido: a informação da figura está só na imagem e ela está inteira no recorte"
+ },
+ "P8737-Q060": {
+  "motivo": "conferido: a informação da figura está só na imagem e ela está inteira no recorte"
+ },
+ "P8735-Q002-ING": {
+  "motivo": "lacunas (6) e (7) recolocadas lendo a imagem; fragmento solto da imagem removido",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "really hard to\\n\\ntobacco",
+    "really hard to work out what should be regulated because **(6)**\n\ntobacco"
+   ],
+   [
+    "would it just be\\n\\n\\{\\{fonte:1\\}\\}",
+    "would it just be **(7)**\n\nred meat, or chicken too? What about organic?\n\n{{fonte:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8735-Q053": {
+  "motivo": "alternativas e 'depara-se' refeitos lendo a imagem; figura da torre mantida (a figura já vem cortada no topo na própria página, com h, α, β, A, B e d legíveis); imagem solta com alternativas removida e figura posta depois do enunciado",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "depara- -se",
+    "depara-se"
+   ],
+   [
+    "\\Z",
+    "\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(10\\ \\mathrm{m}\\)",
+   "B": "\\(\\frac{d}{\\sqrt{(\\operatorname{cotg}(\\alpha))^2+(\\operatorname{cotg}(\\beta))^2}}\\)",
+   "C": "\\(\\frac{d}{\\sqrt{(\\operatorname{cotg}(\\alpha))^2-(\\operatorname{cotg}(\\beta))^2}}\\)",
+   "D": "\\(\\frac{10}{\\sqrt{(\\operatorname{cotg}(\\alpha))^2+(\\operatorname{cotg}(\\beta))^2}}\\)",
+   "E": "\\(\\frac{10}{\\sqrt{(\\operatorname{cotg}(\\alpha))^2-(\\operatorname{cotg}(\\beta))^2}}\\)"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8735-Q058": {
+  "motivo": "enunciado, marcadores e alternativas transcritos lendo a imagem; imagem removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(A_1, A_2, A_3, \\ldots, A_n\\) \\(n\\) circunferências de centros \\(C_1, C_2, C_3, \\ldots, C_n\\) e raios \\(r_1=1, r_2=2, r_3=3, \\ldots, r_n=n\\) unidades de comprimento, respectivamente, suponha que essas \\(n\\) circunferências satisfazem as seguintes condições:\n\n- as abscissas dos centros \\(C_1, C_2, C_3, \\ldots, C_n\\) são todas positivas e as ordenadas têm o mesmo valor;\n- todas as circunferências \\(A_1, A_2, A_3, \\ldots, A_n\\) se tangenciam apenas no ponto \\(P=(0,1)\\).\n\nAdmitindo-se que \\(C_1=(1,1)\\), afirma-se que as equações das circunferências \\(A_4\\) e \\(A_n\\) são dadas, respectivamente, por:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\((x-4)^2+(y-1)^2=16\\) e \\((x-n)^2+(y+1)^2=n^2\\)"
+   ],
+   [
+    "B",
+    "\\((x+4)^2+(y+1)^2=16\\) e \\((x-n)^2+(y-1)^2=n^2\\)"
+   ],
+   [
+    "C",
+    "\\((x-4)^2+(y-1)^2=16\\) e \\((x+n)^2+(y+1)^2=n^2\\)"
+   ],
+   [
+    "D",
+    "\\((x-4)^2+(y+1)^2=16\\) e \\((x-n)^2+(y+1)^2=n^2\\)"
+   ],
+   [
+    "E",
+    "\\((x-4)^2+(y-1)^2=16\\) e \\((x-n)^2+(y-1)^2=n^2\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8731-Q003-ING": {
+  "motivo": "conferido: o trecho desenhado é só o traço da lacuna (2); fontes (partidas na quebra de página) reunidas numa só e conferidas na página",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "JOSEPH, Sipur. **3 of the Best Ethical Alternatives to Fossil Fuels**. Energy Central Pulse. The Energy Collective Group. Published in: 01 August 2019. Available in: https://energycentral.com/c/ee/3-best-ethical-alternatives-fossil-fuels Access in: July, 20 2020 (Adapted)."
+  ]
+ },
+ "P8731-Q004-ING": {
+  "motivo": "conferido: o trecho desenhado é só o traço da lacuna (01)"
+ },
+ "P8731-Q052": {
+  "motivo": "fórmula t=15.000/T refeita lendo a imagem; título de área no fim da alternativa E removido",
+  "statement_sub": [
+   [
+    "\\*t\\*=15\\.000/\\s*,",
+    "\\(t=15.000/T\\),"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*MATEMÁTICA E SUAS TECNOLOGIAS\\s+QUESTÕES DE 53 A 60\\s*$",
+    ""
+   ]
+  }
+ },
+ "P8735-Q046": {
+  "motivo": "expressões de RA(T) e RB(T) refeitas lendo a imagem",
+  "statement_sub": [
+   [
+    "RA\\(T\\) = T² e R<sub>.</sub>\\(T\\) = T",
+    "\\(R_A(T) = T^2\\) e \\(R_B(T) = T\\)"
+   ]
+  ]
+ },
+ "P8737-Q013": {
+  "motivo": "'pássaro' refeito lendo a imagem (o 'r' vinha em versalete sem tradução)",
+  "statement_sub": [
+   [
+    "pássa.o",
+    "pássaro"
+   ]
+  ]
+ },
+ "P8731-Q053": {
+  "motivo": "alternativas transcritas lendo a imagem",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\sqrt{3}\\,\\mathrm{m}\\)"
+   ],
+   [
+    "B",
+    "\\(3\\,\\mathrm{m}\\)"
+   ],
+   [
+    "C",
+    "\\(2+\\sqrt{3}\\,\\mathrm{m}\\)"
+   ],
+   [
+    "D",
+    "\\(4\\,\\mathrm{m}\\)"
+   ],
+   [
+    "E",
+    "\\(5+\\sqrt{2}\\,\\mathrm{m}\\)"
+   ]
+  ]
+ },
+ "P8733-Q042": {
+  "motivo": "alternativas (raízes) transcritas lendo a imagem; imagens removidas",
+  "alternativas": {
+   "A": "\\(\\sqrt[4]{\\frac{GMT^2}{2\\pi^2}}\\)",
+   "B": "\\(\\sqrt[3]{\\frac{4\\pi^2}{GMT^2}}\\)",
+   "C": "\\(\\sqrt[3]{\\frac{GMT^2}{4\\pi^2}}\\)",
+   "D": "\\(\\sqrt{\\frac{GMT^2}{4\\pi^2}}\\)",
+   "E": "\\(\\sqrt{\\frac{4\\pi^2}{GMT^2}}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P8735-Q043": {
+  "motivo": "g=10 m/s² e sen45°=cos45°=√2/2 recolocados no texto lendo a imagem; frase embaralhada refeita; imagens soltas removidas",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\n\\{\\{img:3\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "aceleração da gravidade é igual a sen45° = cos45° = \\.",
+    "aceleração da gravidade é igual a \\(10\\ \\mathrm{m/s^2}\\) e que \\(\\mathrm{sen}\\,45^\\circ = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}\\)."
+   ],
+   [
+    "velocidade10 m/s²,oblíquae quede lançamento",
+    "velocidade oblíqua de lançamento"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P8737-Q038": {
+  "motivo": "conferido: tabela bate com a página; alternativa B (palavras coladas) refeita",
+  "alternativas": {
+   "B": "No hipotético segmento de RNAm com sequência AUG-CGU-CGC-GGU-UAA, a cadeia de DNA correspondente seria UAC-GCA-GCG-CCA-AUU."
+  }
+ },
+ "P8737-Q055": {
+  "motivo": "conferido: alternativas B e E são ambas 5/36 no PDF da prova"
+ },
+ "P8731-Q002-ESP": {
+  "motivo": "o texto depois da alternativa E é o texto-base das questões 3 e 4 (espanhol), não desta; apagado; texto-base das questões 1 e 2 (espanhol) estava como texto solto depois da alternativa E de outra questão; recolocado no enunciado, cópia fiel",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\A",
+    "**¿LA INTELIGENCIA, SE ADQUIERE O SE HEREDA?**\n\nSupongamos por un instante que es innata, que nace con el niño, como su nariz o el dedo pulgar. Se iría formando en el vientre materno y el niño nacería con ella, puede ser, incluso, que hasta dependiera de la genética, algo así como de padres inteligentes nacerán niños inteligentes. De esta manera, naceríamos con el coeficiente que tendríamos toda la vida, como tenemos que soportar toda la vida una nariz aguileña o los ojos marrones. Pero la inteligencia no es inalterable, no es cierto que nacemos ya con la inteligencia que vamos a tener toda la vida. Puede que nazcamos con el genio y la habilidad de nuestros abuelos, pero no con su inteligencia.\n\nPor supuesto no se adquiere inteligencia como si fuéramos a comprar manzanas al mercado. La adquisición de inteligencia depende de muchos factores, factores que conciernen no sólo al individuo, sino al ambiente en el que vive. Incluso el mismo término de inteligencia puede producir cierta confusión, porque se ha usado para designar más de una cosa, quizás deberíamos haber empezado limitando qué entendemos por inteligencia.\n\nSi nos atenemos a su significado etimológico, inteligencia sería algo así como el saber elegir entre varias opciones. Y no está muy lejos el concepto que de ella se tiene en la actualidad. Pero es un tema tan amplio y tan tratado por disciplinas tan diversas que nos encontramos multitud de definiciones.\n\nPsicólogos y pedagogos, psiquiatras y científicos, coinciden en identificar a la inteligencia como la habilidad que nos permite hacer o entender algo. Y atendiendo a este sentido de la inteligencia, nos encontramos con una clasificación muy interesante facilitada por Howard Gardner, para el que hay ocho tipos de inteligencia, que atienden, precisamente, a las habilidades que podemos desarrollar.\n\n"
+   ]
+  ]
+ },
+ "P8731-Q005-ING": {
+  "motivo": "o texto depois da alternativa E é o texto-base em espanhol das questões 1 e 2; apagado, junto com a fonte dele",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Source: SCHULZ, Charles M. Comic strip Peanuts- Snoopy. Available in: https://weheartit.com/entry/119469395 Access: July, 22 2020."
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*LEIA O TEXTO A SEGUIR PARA RESPONDER AS QUESTÕES 1 E 2\\.\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P8733-Q034": {
+  "motivo": "o texto depois das alternativas é só o título de área (rodapé); apagado",
+  "apos_alternativas": ""
+ },
+ "P8735-Q052": {
+  "motivo": "o texto depois das alternativas é só o título de área (rodapé); apagado; figura conferida",
+  "apos_alternativas": ""
+ },
+ "P8733-Q001-ING": {
+  "motivo": "conferido: as linhas de cabeçalho da página (QUESTÕES DE 01 A 20 etc.) são ruído e não estão no enunciado"
+ },
+ "P8735-Q001-ING": {
+  "motivo": "conferido: as linhas de cabeçalho da página (QUESTÕES DE 01 A 20 etc.) são ruído e não estão no enunciado"
+ },
+ "P8737-Q001-ING": {
+  "motivo": "conferido: as linhas de cabeçalho da página (QUESTÕES DE 01 A 20 etc.) são ruído e não estão no enunciado"
+ },
+ "_fora": {
+  "P8731-Q034": "o PDF da prova está cortado: a alternativa D termina em 'e a condução' no fim da página e a alternativa E não existe no texto nem na página (conferido no PDF inteiro); não dá para completar sem inventar"
+ },
+ "P8731-Q001-ESP": {
+  "motivo": "texto-base das questões 1 e 2 (espanhol) estava como texto solto depois da alternativa E de outra questão; recolocado no enunciado, cópia fiel",
+  "statement_sub": [
+   [
+    "\\A",
+    "**¿LA INTELIGENCIA, SE ADQUIERE O SE HEREDA?**\n\nSupongamos por un instante que es innata, que nace con el niño, como su nariz o el dedo pulgar. Se iría formando en el vientre materno y el niño nacería con ella, puede ser, incluso, que hasta dependiera de la genética, algo así como de padres inteligentes nacerán niños inteligentes. De esta manera, naceríamos con el coeficiente que tendríamos toda la vida, como tenemos que soportar toda la vida una nariz aguileña o los ojos marrones. Pero la inteligencia no es inalterable, no es cierto que nacemos ya con la inteligencia que vamos a tener toda la vida. Puede que nazcamos con el genio y la habilidad de nuestros abuelos, pero no con su inteligencia.\n\nPor supuesto no se adquiere inteligencia como si fuéramos a comprar manzanas al mercado. La adquisición de inteligencia depende de muchos factores, factores que conciernen no sólo al individuo, sino al ambiente en el que vive. Incluso el mismo término de inteligencia puede producir cierta confusión, porque se ha usado para designar más de una cosa, quizás deberíamos haber empezado limitando qué entendemos por inteligencia.\n\nSi nos atenemos a su significado etimológico, inteligencia sería algo así como el saber elegir entre varias opciones. Y no está muy lejos el concepto que de ella se tiene en la actualidad. Pero es un tema tan amplio y tan tratado por disciplinas tan diversas que nos encontramos multitud de definiciones.\n\nPsicólogos y pedagogos, psiquiatras y científicos, coinciden en identificar a la inteligencia como la habilidad que nos permite hacer o entender algo. Y atendiendo a este sentido de la inteligencia, nos encontramos con una clasificación muy interesante facilitada por Howard Gardner, para el que hay ocho tipos de inteligencia, que atienden, precisamente, a las habilidades que podemos desarrollar.\n\n"
+   ]
+  ]
+ },
+ "P8731-Q003-ESP": {
+  "motivo": "texto-base das questões 3 e 4 (espanhol) estava como texto solto depois da alternativa E de outra questão; recolocado no enunciado, cópia fiel",
+  "statement_sub": [
+   [
+    "\\A",
+    "**DEFINIENDO LAS INTELIGENCIAS**\n\nLas personas no son poseedoras de una única y cuantificable inteligencia pues el ser humano tiene por lo menos, ocho inteligencias distintas. Triunfar en los negocios o en los deportes, requiere ser inteligente, pero en cada campo se utiliza un tipo de inteligencia peculiar. No mejor ni peor sino distinta. Es un hecho que un científico no es más inteligente que un deportista famoso y se sabe que sus intereses, capacidades y formas de aprender son diferentes. Las ocho inteligencias que se conocen son:\n\n1. Inteligencia lingüística, la que tienen los escritores, los poetas, los buenos redactores. Utiliza ambos hemisferios.\n\n2. Inteligencia lógica-matemática, la que se utiliza para resolver problemas de lógica y matemáticas. Es la inteligencia que tienen los científicos. Se corresponde con el modo de pensamiento del hemisferio lógico y con lo que la cultura occidental ha considerado siempre como la única inteligencia.\n\n3. Inteligencia espacial con ella somos capaces de representar un modelo mental del mundo en tres dimensiones; es la inteligencia que tienen los marineros, los pilotos, los ingenieros, los cirujanos, los escultores, los arquitectos o los decoradores.\n\n4. Inteligencia musical es aquella que permite desenvolverse adecuadamente a cantantes, compositores, músicos y bailarines.\n\n5. Inteligencia corporal-cinestésica, o la capacidad de utilizar el propio cuerpo para realizar actividades o resolver problemas. Es la inteligencia de los deportistas, los artesanos, los cirujanos y los bailarines. 6. Inteligencia intrapersonal, es la que permite entenderse a sí mismo. No está asociada a ninguna actividad concreta.\n\n7. Inteligencia interpersonal, la que permite entender a los demás; se suele encontrar en los buenos vendedores, políticos, profesores o terapeutas.\n\n8. Inteligencia naturalista, la utilizada cuando se observa y estudia la naturaleza, con el motivo de saber organizar, clasificar y ordenar. Es la que demuestran los biólogos o los herbolarios.\n\nEstos tipos no se dan aislados, suele suceder todo lo contrario, es decir, que aparezcan combinados y nos encontremos con personas muy dadas a las matemáticas y a la música y, además, con dotes para las relaciones sociales. También hay tipos que sería deseable que todos tuvieran, por ejemplo, la inteligencia intrapersonal o introspectiva, que nos ayuda a conocernos a nosotros mismos. En realidad, estos tipos de inteligencia están en todos los individuos en mayor o menor medida, **y sería ideal en el aprendizaje que conociéramos cuál de ellos tienen más desarrollado nuestros alumnos**. No para diversificar el curriculum, sino para diversificar la forma de enseñarlo, para algunos niños y niñas es más fácil clasificar y ordenar textos que redactarlos, por ejemplo.\n\nVolviendo al tema que llevábamos más arriba sobre la adquisición de la inteligencia, y tras ver la clasificación de Gardner, podríamos añadir que lo ideal sería saber qué intereses y particularidades tiene cada individuo, y a partir de ahí, ayudarles a desarrollar el tipo de inteligencia más próximo a estos.\n\n"
+   ]
+  ]
+ },
+ "P8731-Q004-ESP": {
+  "motivo": "texto-base das questões 3 e 4 (espanhol) estava como texto solto depois da alternativa E de outra questão; recolocado no enunciado, cópia fiel",
+  "statement_sub": [
+   [
+    "\\A",
+    "**DEFINIENDO LAS INTELIGENCIAS**\n\nLas personas no son poseedoras de una única y cuantificable inteligencia pues el ser humano tiene por lo menos, ocho inteligencias distintas. Triunfar en los negocios o en los deportes, requiere ser inteligente, pero en cada campo se utiliza un tipo de inteligencia peculiar. No mejor ni peor sino distinta. Es un hecho que un científico no es más inteligente que un deportista famoso y se sabe que sus intereses, capacidades y formas de aprender son diferentes. Las ocho inteligencias que se conocen son:\n\n1. Inteligencia lingüística, la que tienen los escritores, los poetas, los buenos redactores. Utiliza ambos hemisferios.\n\n2. Inteligencia lógica-matemática, la que se utiliza para resolver problemas de lógica y matemáticas. Es la inteligencia que tienen los científicos. Se corresponde con el modo de pensamiento del hemisferio lógico y con lo que la cultura occidental ha considerado siempre como la única inteligencia.\n\n3. Inteligencia espacial con ella somos capaces de representar un modelo mental del mundo en tres dimensiones; es la inteligencia que tienen los marineros, los pilotos, los ingenieros, los cirujanos, los escultores, los arquitectos o los decoradores.\n\n4. Inteligencia musical es aquella que permite desenvolverse adecuadamente a cantantes, compositores, músicos y bailarines.\n\n5. Inteligencia corporal-cinestésica, o la capacidad de utilizar el propio cuerpo para realizar actividades o resolver problemas. Es la inteligencia de los deportistas, los artesanos, los cirujanos y los bailarines. 6. Inteligencia intrapersonal, es la que permite entenderse a sí mismo. No está asociada a ninguna actividad concreta.\n\n7. Inteligencia interpersonal, la que permite entender a los demás; se suele encontrar en los buenos vendedores, políticos, profesores o terapeutas.\n\n8. Inteligencia naturalista, la utilizada cuando se observa y estudia la naturaleza, con el motivo de saber organizar, clasificar y ordenar. Es la que demuestran los biólogos o los herbolarios.\n\nEstos tipos no se dan aislados, suele suceder todo lo contrario, es decir, que aparezcan combinados y nos encontremos con personas muy dadas a las matemáticas y a la música y, además, con dotes para las relaciones sociales. También hay tipos que sería deseable que todos tuvieran, por ejemplo, la inteligencia intrapersonal o introspectiva, que nos ayuda a conocernos a nosotros mismos. En realidad, estos tipos de inteligencia están en todos los individuos en mayor o menor medida, **y sería ideal en el aprendizaje que conociéramos cuál de ellos tienen más desarrollado nuestros alumnos**. No para diversificar el curriculum, sino para diversificar la forma de enseñarlo, para algunos niños y niñas es más fácil clasificar y ordenar textos que redactarlos, por ejemplo.\n\nVolviendo al tema que llevábamos más arriba sobre la adquisición de la inteligencia, y tras ver la clasificación de Gardner, podríamos añadir que lo ideal sería saber qué intereses y particularidades tiene cada individuo, y a partir de ahí, ayudarles a desarrollar el tipo de inteligencia más próximo a estos.\n\n"
+   ]
+  ]
+ },
+ "_casa": {
+  "P8731-Q001-ESP": [
+   118137,
+   "mesma questão; o texto-base em espanhol foi recolocado no enunciado"
+  ],
+  "P8731-Q003-ESP": [
+   118139,
+   "idem"
+  ],
+  "P8731-Q004-ESP": [
+   118140,
+   "idem"
+  ]
+ }
+}

@@ -122,3 +122,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## UFAM (fábrica v2, parte 86, ids 1130000–1130662) — PR #82 no Banco-de-questoes (sem merge)
 11 provas objetivas completas, 663 questões, 0 pendentes, 0 gabaritos corrigidos. Fora: francês (decisão do Matheus) e redações. Nomes PSI 2022/2023 sem "dia" real (ver PENDENCIAS_PARA_MATHEUS).
+
+## UFGD (fábrica v2, parte 89, ids 1190000+) — PR #83 no Banco-de-questoes (sem merge)
+3 provas completas (2022–2024) + 2021 com 64/65 (Q34 cortada no PDF, sem prova_completa); 10 gabaritos do banco antigo corrigidos (comentários a refazer em `final/comentarios_a_refazer_2026-12_ufgd.json`).
