@@ -1,1 +1,401 @@
-{}
+{
+ "P8816-Q010": {
+  "motivo": "fonte do texto-base estava partida em várias linhas (endereço cortado); unida conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\(Fonte: GOMES.*?out\\.2021\\)",
+    "(Fonte: GOMES, Eduardo Biacchi; BOTH, Laura Jane Ribeiro Garbini. O direito das minorias em perspectiva antropológica. 2010. *In*: *Anais do XIX Encontro Nacional do CONPEDI*, Fortaleza-CE, 2010, [p. 2]. Com adaptações. Disponível em: http://www.publicadireito.com.br/conpedi/manaus/arquivos/anais/fortaleza/3082.pdf. Acesso em: 17 out.2021)"
+   ]
+  ]
+ },
+ "P8816-Q011": {
+  "motivo": "fonte do texto-base estava partida em várias linhas (endereço cortado); unida conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\(Fonte: GOMES.*?out\\.2021\\)",
+    "(Fonte: GOMES, Eduardo Biacchi; BOTH, Laura Jane Ribeiro Garbini. O direito das minorias em perspectiva antropológica. 2010. *In*: *Anais do XIX Encontro Nacional do CONPEDI*, Fortaleza-CE, 2010, [p. 2]. Com adaptações. Disponível em: http://www.publicadireito.com.br/conpedi/manaus/arquivos/anais/fortaleza/3082.pdf. Acesso em: 17 out.2021)"
+   ]
+  ]
+ },
+ "P8816-Q012": {
+  "motivo": "fonte do poema estava partida (“Livros do Brasil, 5)” fazia parte dela) e vírgula em negrito solta na alternativa B (página 7)",
+  "statement_sub": [
+   [
+    "1942\\.\\n\\nLivros do Brasil, 5\\)",
+    "1942. Livros do Brasil, 5)"
+   ]
+  ],
+  "alt_sub": {
+   "B": [
+    "contemplativa\\*\\*,\\*\\*",
+    "contemplativa,"
+   ]
+  }
+ },
+ "P8816-Q015": {
+  "motivo": "trecho estava cortado (faltava de “interrompido antes de terminar” até o fim da citação) e com quebras de linha; refeito pela página 8",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia atentamente o trecho abaixo.\n\n— “Precisamos começar a viver, Eduardo.\n\n— E não estamos vivendo? — mas ele se sentia fora de seu mundo, esquecido de tudo, pacificado, feliz. O regresso, o apartamento alugado, a mobília comprada, a vida em comum afinal feita realidade. Tudo acontecia numa sequência rápida, sem trégua, mal ele tinha tempo de acomodar-se a uma transformação em sua vida, e logo vinha outra, ainda maior. Que viria agora? — ele se interrogava, sem saber o que fazer de si, pela primeira vez sozinho, quando ela enfim, alegando cansaço, recolhera-se mais cedo. (...) A vida o afastava de sua origem, de seus amigos. Já nem sempre estaria presente na lembrança deles, o tempo o empurrava com força demais e isso era terrível. Mal podia sentir o gosto das novas experiencias, já não eram novas, ficavam logo para trás, o passado, ele que não tinha presente, não tinha nada, não fizera nada — por que não podia parar um pouco, descansar, não dar mais um passo? Queria adquirir seus hábitos também, certa maneira de ser, ele que era moço. (...) Pois então o que é que estou fazendo aqui, sozinho? Não sou um homem? Um marido, não sou? Há uma fresta em minha alma por onde a substância do que sou está sempre se escapando mas não vejo onde nem porquê. Depressa, não há tempo a perder. Também tenho o meu preço mas ninguém conseguirá me comprar, todo o dinheiro do mundo não basta, hei de escapar como água entre os dedos da Coisa que me aprisionar entre os dedos — hei de fluir como um rio, dia e noite, nem que tenha de dormir de pé porque esta é a cama estreita que conduz ao reino dos céus. (...) De tudo, ficaram três coisas: a certeza de que ele estava sempre começando, a certeza de que era preciso continua e a certeza de que seria interrompido antes de terminar. Fazer da interrupção um caminho novo. Fazer da queda um passo de dança, do medo uma escada, do sono uma ponte, da procura um encontro.”\n\n(SABINO, Fernando. *O encontro marcado*. 50. ed. Rio de Janeiro: Record, 1986)\n\nO narrador e personagem principal dirige-se ao seu amigo Frei e faz um resumo do que foi até aquele momento a sua trajetória e um projeto do que pretende realizar a seguir.\n\nAssinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8816-Q016": {
+  "motivo": "enunciado estava misturado com as alternativas D e E da questão 19 e símbolos de moeda ilegíveis; refeito pela página 9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A despesa mensal de uma família foi de R$ 6.240,00 durante os primeiros 3 meses, R$ 6.780,00 durante os próximos 4 meses e R$ 7.236,00 durante os últimos 5 meses de um ano. Se a economia total durante o ano foi de R$ 7.080,00, qual foi a renda média mensal da família?"
+   ]
+  ]
+ },
+ "P8816-Q017": {
+  "motivo": "números e frações em fonte de símbolos; transcritos em KaTeX lendo a página 9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma classe de 32 alunos, 16 alunos estudam inglês, 12 estudam francês e 7 alunos não estudam inglês e nem francês. Qual é a proporção de alunos que estudam francês e inglês em relação aos que não estudam nenhum dos dois?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{3}{7}\\).",
+   "B": "\\(\\dfrac{9}{7}\\).",
+   "C": "\\(\\dfrac{12}{7}\\).",
+   "D": "\\(\\dfrac{13}{7}\\).",
+   "E": "\\(\\dfrac{16}{7}\\)."
+  }
+ },
+ "P8816-Q018": {
+  "motivo": "ângulos, distâncias e raízes em fonte de símbolos; transcritos em KaTeX lendo a página 9 (figura mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para medir a altura da estátua do Cristo Redentor em Três Lagoas, uma pessoa, a uma distância de \\(20\\,m\\) da estátua, observa o topo sob um ângulo \\(\\theta\\). Caminhando em direção à estátua, quando o observador está a \\(5\\,m\\) da estátua, ele observa o topo sob um ângulo \\(2\\theta\\).\n\n{{img:1}}\n\nDesprezando a altura do pedestal, a altura da estátua em metros é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(5\\sqrt{2}\\).",
+   "B": "\\(10\\sqrt{2}\\).",
+   "C": "\\(15\\sqrt{2}\\).",
+   "D": "\\(20\\sqrt{2}\\).",
+   "E": "\\(25\\sqrt{2}\\)."
+  }
+ },
+ "P8816-Q019": {
+  "motivo": "símbolos em KaTeX (página 9); as alternativas D e E estavam na outra coluna e não tinham sido lidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\((a,b,c)\\) uma progressão geométrica de números reais. Suponha que \\(a+b+c=26\\) e \\(a^{2}+b^{2}+c^{2}=364\\). Nessas condições, qual o valor de \\(b\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "4.",
+   "B": "6.",
+   "C": "8.",
+   "D": "10.",
+   "E": "12."
+  }
+ },
+ "P8816-Q020": {
+  "motivo": "números complexos transcritos em KaTeX lendo a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(z_1, z_2, z_3, z_4\\) números complexos tais que, quando representados no plano complexo, estão no primeiro, segundo, terceiro e quarto quadrante, respectivamente. Além disso, são os vértices de um quadrado de centro na origem e lados paralelos aos eixos. Se o quadrado tem lado 2, qual o valor de \\(z_1-z_2-z_3+z_4\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "2.",
+   "B": "4.",
+   "C": "\\(4i\\).",
+   "D": "8.",
+   "E": "\\(8i\\)."
+  }
+ },
+ "P8816-Q021": {
+  "motivo": "funções e composição transcritas em KaTeX lendo a página 10 (gráfico mantido)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir representa o gráfico de uma função \\(y=f(x)\\), definida no intervalo \\([-3,4]\\). A função \\(f^{n}(x)\\) é definida pela função composta \\((f\\circ f\\circ\\cdots\\circ f)(x)\\), onde se aplica \\(n\\) vezes à função \\(f\\). Para \\(n=2\\) tem-se \\(f^{2}(x)=(f\\circ f)(x)=f\\big(f(x)\\big)\\).\n\n{{img:1}}\n\nCom base nos dados da figura acima, qual o valor de \\(f^{4}(0)\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "0.",
+   "B": "1.",
+   "C": "2.",
+   "D": "3.",
+   "E": "4."
+  }
+ },
+ "P8816-Q022": {
+  "motivo": "unidades e variáveis em fonte de símbolos; transcritas em KaTeX lendo a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um posto de combustível tem um tanque, de forma cilíndrica, que está disposto horizontalmente. Se o raio da base mede \\(5\\,m\\) e seu comprimento mede \\(24\\,m\\), qual é a altura máxima do combustível armazenado para que sua superfície seja \\(192\\,m^{2}\\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2\\,m\\).",
+   "B": "\\(3\\,m\\).",
+   "C": "\\(4\\,m\\).",
+   "D": "\\(5\\,m\\).",
+   "E": "\\(6\\,m\\)."
+  }
+ },
+ "P8816-Q023": {
+  "motivo": "letras dos atletas em itálico/símbolos; transcritas lendo a página 11 (o “fora” do último item é do original)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um determinado WOD (“Work Out of the Day” ou treino do dia, em português) está sendo executado sempre em dupla espelhada (dois atletas fazem o exercício juntos e só conta uma repetição) por uma turma de atletas (\\(A, B\\) e \\(C\\)). Sabe-se que:\n\n✓ foram executados 150 burpees;\n\n✓ \\(A\\) executou 10 a mais que \\(B\\) e 20 a mais que \\(C\\);\n\n✓ todos os atletas fizeram a mesma quantidade de air squats, sendo essa quantidade igual ao número de burpees feitos por \\(A\\);\n\n✓ o atleta \\(C\\) fez 10 Sit-Ups a mais que \\(A\\) e 10 a menos que \\(B\\);\n\n✓ fora, executados 120 sit-ups.\n\nAssim, sobre o total de execuções feitas por cada atleta:"
+   ]
+  ],
+  "alternativas": {
+   "A": "a soma delas é igual a 930.",
+   "B": "todos fizeram a mesma quantidade.",
+   "C": "quem fez mais execuções foi o atleta \\(C\\).",
+   "D": "elas são igual a 300, 310 e 320 para \\(A, B\\) e \\(C\\), respectivamente.",
+   "E": "a maior diferença do número de execuções foi entre os atletas \\(B\\) e \\(C\\)."
+  }
+ },
+ "P8816-Q025": {
+  "motivo": "equações transcritas em KaTeX lendo a página 11",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No estudo das retas e das circunferências, foi proposta a seguinte situação: uma reta \\(r\\) passa pelo ponto \\((2,5)\\) e é perpendicular à reta \\(PQ\\), onde: \\(Q\\) é o centro da circunferência \\(x^{2}+y^{2}-6x-8y=0\\) e \\(P=(2,2)\\). Assim, a equação da reta \\(r\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2x-y-2=0\\).",
+   "B": "\\(2x+y-10=0\\).",
+   "C": "\\(2x+2y-12=0\\).",
+   "D": "\\(2y+x-12=0\\).",
+   "E": "\\(2y-x-8=0\\)."
+  }
+ },
+ "P8816-Q027": {
+  "motivo": "lista de características estava desordenada e “π = 3” e “ml” ilegíveis; refeito pela página 12",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Copo Térmico Stanley é o copo que deve estar sempre pertinho de você! Para uso no seu acampamento, viagem ou até mesmo para acompanhar você nas suas atividades do trabalho ou sentado no sofá, vendo o seu programa predileto. Indicado para a conservação da temperatura gelada do seu suco, serve também para manter quentinha a sua bebida, como café, chá, chocolate quente ou outra da sua preferência.\n\nÉ feito em aço inox, é resistente, durável, fácil de limpar, naturalmente livre de BPA (Bisfenol A), que é nocivo à saúde, e muito prático.\n\nPor ter parede dupla isolada a vácuo, o copo mantém a sua bebida gelada por até 4 horas e, se adicionado gelo, até 15 horas.\n\nA compra do Copo Térmico Stanley é indicada para quem gosta de ter a sua bebida preferida sempre na temperatura desejada e sempre à mão e em alto estilo.\n\nCaracterísticas:\n\n- Material: aço inox;\n- Capacidade de volume: 473 ml;\n- Medidas: 14,6 cm altura x 6 cm base e 8,5 cm topo (diâmetro);\n- Capacidade térmica: até 45 horas extremamente quente, até 4 horas extremamente frio e até 15 horas com gelo;\n- Peso: aproximadamente 220 g.\n\nConsiderando \\(\\pi=3\\) e que o copo é um tronco de cone, o valor do volume ocupado pelo copo é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "473 ml.",
+   "B": "581 ml.",
+   "C": "743 ml.",
+   "D": "791 ml.",
+   "E": "847 ml."
+  }
+ },
+ "P8816-Q028": {
+  "motivo": "função transcrita em KaTeX lendo a página 13",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As raízes da função \\(f(x)=1-x+x^{2}-2x^{3}+4x^{4}\\) são os números de uma senha utilizada em um sistema de segurança. Assim, o valor da razão da soma pelo produto das raízes é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,25.",
+   "B": "0,50.",
+   "C": "2.",
+   "D": "4.",
+   "E": "8."
+  }
+ },
+ "P8816-Q029": {
+  "motivo": "expressão e valores transcritos em KaTeX lendo a página 13",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A depreciação de um carro ocorre segundo a expressão \\(y=V\\cdot a^{x}\\), em que \\(y\\) é o valor do bem e \\(x\\) é o tempo que passou em anos, com \\(V\\) e \\(a\\) constantes. Se hoje o valor do carro é R$ 200.000,00, daqui a quatro anos o valor será a metade. Logo, o seu valor daqui a oito anos será:"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 100.000,00.",
+   "B": "R$ 75.000,00.",
+   "C": "R$ 50.000,00.",
+   "D": "R$ 25.000,00.",
+   "E": "R$ 12.500,00."
+  }
+ },
+ "P8816-Q030": {
+  "motivo": "medidas, seno e raízes transcritos em KaTeX lendo a página 13 (figura mantida)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura a seguir, há dois pentágonos regulares, um losango, um quadrado e um triângulo isósceles.\n\n{{img:1}}\n\nSe um dos lados do losango é \\(20\\,cm\\), \\(sen\\,18^{\\circ}=0{,}36\\), o valor do segmento \\(\\overline{AB}\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(12\\,cm\\).",
+   "B": "\\(16\\,cm\\).",
+   "C": "\\(12\\sqrt{2}\\,cm\\).",
+   "D": "\\(16\\sqrt{2}\\,cm\\).",
+   "E": "\\(20\\,cm\\)."
+  }
+ },
+ "P8816-Q031": {
+  "motivo": "alternativas D e E estavam na outra coluna (página 13)",
+  "alternativas": {
+   "D": "corola (sépalas e anteras) e carpelos (pétalas, ovário e estilete).",
+   "E": "estames (filetes e estigma) e carpelos (ovário, estilete e anteras)."
+  }
+ },
+ "P8816-Q034": {
+  "motivo": "ponto final em negrito solto na alternativa C (página 14)",
+  "alt_sub": {
+   "C": [
+    "vírus\\*\\*\\.\\*\\*",
+    "vírus."
+   ]
+  }
+ },
+ "P8816-Q037": {
+  "motivo": "enunciado estava misturado com a alternativa E da questão 38 (outra coluna); refeito pela página 16",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os testes para a temporada 2022 da Fórmula 1 já começaram. Antes mesmo de a temporada 2021 terminar, as equipes estão se preparando para o novo desafio, o qual poderá decidir corridas e até mesmo o campeonato. Trata-se de conseguir uma arrancada mais ágil tanto na largada da corrida quanto na retomada do pit-stop. Os modelos 2021 fazem em média os 200 primeiros metros em 4,8 segundos, enquanto o novo modelo conseguiu fazer a mesma distância em 4,2 segundos. Determine a diferença de aceleração entre os carros de Fórmula 1, modelos 2021 e 2022, assinalando a alternativa correta, lembrando que eles partem do repouso."
+   ]
+  ]
+ },
+ "P8816-Q038": {
+  "motivo": "alternativa E estava na outra coluna e foi parar no enunciado da questão 37 (página 16)",
+  "alternativas": {
+   "E": "A densidade da espada é de 37,6 g/cm<sup>3</sup>, e ela afundou totalmente no líquido, pois é mais densa que o líquido."
+  }
+ },
+ "P8816-Q039": {
+  "motivo": "letras A e B, razão B/A, potência e newton em fonte de símbolos; transcritos lendo a página 17; endereço da fonte unido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura a seguir, o sistema de alavanca tem um fator de aumento de força em dez vezes a força aplicada pelo homem e que é transmitido para o êmbolo \\(A\\). Esse sistema é interligado a uma prensa \\(B\\).\n\n{{img:1}}\n\n(Disponível em: <https://static8.depositphotos.com/1041725/909/v/600/depositphotos_9090899-stock-illustration-hydraulic-press-or-bramah-press.jpg>. Acesso em: 20 out. 2021. Adaptado).\n\nConsiderando a razão entre as áreas de \\(\\dfrac{B}{A}=10^{4}\\), quando o homem aplica uma força de \\(600\\,N\\) na alavanca, a força exercida na prensa \\(B\\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(6\\cdot10^{5}\\,N\\).",
+   "B": "\\(6\\cdot10^{6}\\,N\\).",
+   "C": "\\(6\\cdot10^{7}\\,N\\).",
+   "D": "\\(6\\cdot10^{8}\\,N\\).",
+   "E": "\\(6\\cdot10^{9}\\,N\\)."
+  }
+ },
+ "P8816-Q040": {
+  "motivo": "massa, aceleração e unidades em fonte de símbolos; transcritos lendo a página 17; endereço da fonte unido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Wall Ball é um daqueles exercícios que se ama ou se odeia, pensando que é difícil encontrar um meio - termo para esse exercício. A situação mostrada a seguir apresenta o exercício em três estágios:\n\n{{img:1}}\n\n(Disponível em: <https://i.ytimg.com/vi/EqjGKsiIMCE/maxresdefault.jpg>. Acesso em: 20 out. 2021. Adaptado).\n\nSe considerarmos apenas o trabalho mínimo para lançar a bola \\((m=20\\,kg)\\) verticalmente para cima, da primeira posição agachada para a posição em que a bola atinge o alvo, o valor encontrado será:\n\n(Considere: a aceleração da gravidade igual \\(10\\,m/s^{2}\\), resistência do ar desprezível)."
+   ]
+  ]
+ },
+ "P8816-Q042": {
+  "motivo": "alternativas estavam trocadas de lugar com o enunciado (A e D misturadas, B e E vazias); refeitas lendo a página 18",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O eugenol (A) e a vanilina (B) são dois compostos orgânicos de origem natural. Ambos têm aromas bem acentuados e característicos, por isso são bastante apreciados pela indústria alimentícia e de cosmética. As duas estruturas químicas têm funções orgânicas semelhantes e diferem em uma. As funções semelhantes e a diferença de B em relação a A são, respectivamente:\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "fenol e álcool; aldeído.",
+   "B": "álcool e éster; alceno.",
+   "C": "enol e éter; cetona.",
+   "D": "fenol e éter; aldeído.",
+   "E": "aldeído e fenol; álcool."
+  },
+  "apos_alternativas": ""
+ },
+ "P8816-Q043": {
+  "motivo": "equação química (quadro) recortada inteira da página 18 e posta depois do enunciado, como no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um vaso reacional fechado, foram colocados 0,300mol/L de gás nitrogênio e 0,200mol/L de água, mantendo-se a temperatura em 55ºC e uma pressão de 123atm. Após um curto período de tempo, constatou-se que a reação atingiu o equilíbrio, com formação de 0,060mol/L do sal nitrito de amônio (NH<sub>4</sub>NO<sub>2</sub>), conforme demonstrado abaixo. Com o intuito de tornar a reação produto favorecida, foram feitas três intervenções, separadamente, seguidas de análise. Na primeira intervenção, adicionou-se catalisador de ródio (Rh) à reação. Na segunda, diminuiu-se a pressão do sistema e, na última intervenção, adicionou-se mais 0,100mol/L de NH<sub>4</sub>NO<sub>2</sub>. Assinale a alternativa correta em relação às três intervenções feitas na reação, de acordo com os Princípios de Le Chatelier.\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UFMS/2022/P8816/img/q43_equacao.png"
+  ],
+  "alt_sub": {
+   "D": [
+    "NH4NO2",
+    "NH<sub>4</sub>NO<sub>2</sub>"
+   ]
+  }
+ },
+ "P8816-Q044": {
+  "motivo": "enunciado cortado e alternativas lidas dentro de outro texto-base; refeito lendo a página 19 (gráfico mantido)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "De acordo com Bohr, cada linha do espectro atômico do hidrogênio correspondia a um decaimento quântico na eletrosfera do átomo. O gráfico a seguir representa possíveis decaimentos em um átomo de hidrogênio, considerando apenas os quatro primeiros níveis de energia.\n\n{{img:1}}\n\nQuais dessas transições eletrônicas correspondem, respectivamente, às linhas espectrais de maior e de menor frequência?"
+   ]
+  ],
+  "alternativas": {
+   "A": "n = 4 para n = 1 e n = 4 para n = 3.",
+   "B": "n = 4 para n = 3 e n = 4 para n = 1.",
+   "C": "n = 4 para n = 3 e n = 2 para n = 1.",
+   "D": "n = 3 para n = 1 e n = 3 para n = 2.",
+   "E": "n = 4 para n = 1 e n = 2 para n = 1."
+  }
+ },
+ "P8816-Q045": {
+  "motivo": "enunciado estava misturado com o texto da questão 44 e as alternativas são desenhos (hexágono, pentágono, cubo, anel aromático, heptágono): recortados da página 19",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O grupo nitro (-NO<sub>2</sub>) é utilizado na fabricação dos principais explosivos, como o TNT. Os explosivos são formados por moléculas que possuem uma grande densidade de energia, que é a quantidade de energia armazenada em um determinado sistema ou região do espaço por unidade de volume ou por unidade de massa. Moléculas que possuem “ligações tensionadas” possuem densidade de energia maior que as moléculas não tensionadas. Por esse motivo, os cientistas estão utilizando moléculas tensionadas como suporte para grupos nitro, produzindo explosivos violentíssimos. Qual das seguintes moléculas é mais adequada para ser utilizada como suporte para os grupos nitro?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UFMS/2022/P8816/img/q45_altA.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UFMS/2022/P8816/img/q45_altB.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UFMS/2022/P8816/img/q45_altC.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UFMS/2022/P8816/img/q45_altD.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UFMS/2022/P8816/img/q45_altE.png"
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  }
+ },
+ "P8816-Q046": {
+  "motivo": "fonte da reportagem estava partida em várias linhas; unida conforme a página 20",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o título de uma reportagem da imprensa sul-mato-grossense:\n\n“Pesquisadores comprovam acidez em chuvas do fim de semana em Campo Grande”\n\n(*Fonte:Correio do Estado*, Campo Grande, 30 ago. 2021. Seção Clima. Disponível em: https://correiodoestado.com.br/cidades/chuva-acida-do-fim-de-semana-em-campo-grande/390282. Acesso em: 31 ago. 2021)\n\nCom base nas características de chuva ácida, assinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8816-Q049": {
+  "motivo": "fonte partida em duas linhas; unida conforme a página 20 (endereço com hífens reais)",
+  "statement_sub": [
+   [
+    "Acesso em: 18 out\\.\\n\\n2021\\. Adaptado\\)",
+    "Acesso em: 18 out. 2021. Adaptado)"
+   ]
+  ]
+ }
+}
