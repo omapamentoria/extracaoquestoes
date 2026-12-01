@@ -1,0 +1,300 @@
+{
+ "P6570-Q019": {
+  "motivo": "lido na página (recorte maior, 200 dpi): o enunciado é só a pergunta; o cabeçalho \"Atenção... 20 e 21\" e a estrutura do cis-9-tricoseno pertencem às questões 20 e 21 e saíram daqui; a tabela (Lagarto/Sapo/Jacaré, 5 linhas) foi transcrita em texto nas alternativas A a E (hifenização \"ventrí-culo\" desfeita) e as 6 imagens de tabela removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na tabela abaixo, a alternativa que compara corretamente o coração de um lagarto com o de um sapo e o de um jacaré é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Lagarto: dois ventrículos completamente divididos; sapo: um único ventrículo; jacaré: dois ventrículos parcialmente divididos."
+   ],
+   [
+    "B",
+    "Lagarto: dois ventrículos parcialmente divididos; sapo: um único ventrículo; jacaré: dois ventrículos completamente divididos."
+   ],
+   [
+    "C",
+    "Lagarto: dois ventrículos parcialmente divididos; sapo: dois ventrículos incompletamente divididos; jacaré: um único ventrículo."
+   ],
+   [
+    "D",
+    "Lagarto: dois ventrículos completamente divididos; sapo: dois ventrículos parcialmente divididos; jacaré: um único ventrículo."
+   ],
+   [
+    "E",
+    "Lagarto: um único ventrículo; sapo: dois ventrículos parcialmente divididos; jacaré: dois ventrículos completamente divididos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6570-Q021": {
+  "motivo": "questão não extraída: lida na página 4 do PDF (topo da coluna da direita), recorte maior a 200 dpi. Inclui o texto-base \"Atenção: ... questões 20 e 21\" com a estrutura do cis-9-tricoseno (recortada da página como imagem, com a legenda), porque a questão depende dela",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 20 e 21 utilize as informações abaixo.\n\nOs feromônios são compostos liberados por um animal para, por exemplo, atrair outro da mesma espécie. O cis-9-tricoseno, representado abaixo, é uma dessas estruturas, sendo secretado pelas fêmeas das moscas domésticas como atrativo sexual.\n\n{{imgx:1}}\n\nA parte da molécula cis-9-tricoseno mais indicada para ocorrer uma reação de adição é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a formada por ligações simples."
+   ],
+   [
+    "B",
+    "a que apresenta insaturação."
+   ],
+   [
+    "C",
+    "o grupo octila."
+   ],
+   [
+    "D",
+    "o grupo – (CH<sub>2</sub>)<sub>12</sub> –"
+   ],
+   [
+    "E",
+    "o grupo metila."
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6570_Q021_fig.png"
+  ]
+ },
+ "P6577-Q039": {
+  "motivo": "lido na página 9 (recorte maior): o esquema taxonômico inteiro (Cnidaria, Hydrozoa, Hydroida, Campanulariidae/Aequoreidae, Obelia/Aequorea, Obelia comissuralis/Aequorea victoria) foi recortado como uma imagem só; os rótulos soltos no texto foram retirados; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o esquema abaixo, referente à classificação de duas espécies de cnidários.\n\n{{imgx:1}}\n\nA classificação dessas duas espécies começa a divergir a partir da categoria taxonômica de"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q039_fig.png"
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}.*",
+    ""
+   ]
+  }
+ },
+ "P6577-Q040": {
+  "motivo": "lido na página 9 (recorte maior): as 5 estruturas (A éter, B artesunato de sódio, C esteroide, D glicerol, E dipeptídeo) foram recortadas uma a uma como imagem, na ordem A-E; a C não tinha imagem e a E vinha misturada; imagens antigas removidas; enunciado confere",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As proteínas são formadas por vários aminoácidos ligados. Quando existem poucos aminoácidos, essas estruturas são chamadas de peptídeos. A estrutura que representa um dipeptídeo é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6577_Q040_E.png"
+  ]
+ },
+ "P6581-Q036": {
+  "motivo": "lido na página 11 (recorte maior): enunciado refeito com o cabeçalho completo \"Atenção: ... questões 36 a 38, considere o texto abaixo\", o texto-base (itálico), a fonte, o esquema (imagem 1, conferida: caixas I e II, sangue rico em CO2/O2) e a pergunta; a tabela de alternativas (Peixes/Homem, I e II) foi transcrita em texto nas alternativas A a E e a imagem da tabela (2) removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 36 a 38, considere o texto abaixo.\n\n*Os benefícios da atividade física para ajudar a conter a epilepsia podem ser ampliados por meio de uma segunda terapia complementar: o consumo de combinações de ácidos graxos poliinsaturados do tipo ômega-3, encontrados em nozes e peixes e adotado como suplemento alimentar para fortalecer o coração. (...) doses diárias de um a três gramas de ômega-3 podem proteger ou mesmo estimular a formação de neurônios do hipocampo, uma área do córtex cerebral associada ao aprendizado e à aquisição da memória, danificada em alguns tipos de epilepsia.*\n\n(Adaptado: Tremores sob controle. **Revista Pesquisa FAPESP**, março de 2010, p. 43)\n\nPelo texto, verifica-se que o ômega-3 é importante para o sistema circulatório. Considere o esquema abaixo que se aplica tanto aos peixes como ao homem.\n\n{{img:1}}\n\nA alternativa que indica corretamente o significado de I e II para peixes e para o homem é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Peixes: I tecidos, II brânquias; homem: I tecidos, II pulmões."
+   ],
+   [
+    "B",
+    "Peixes: I brânquias, II tecidos; homem: I pulmões, II tecidos."
+   ],
+   [
+    "C",
+    "Peixes: I tecidos, II coração; homem: I tecidos, II coração."
+   ],
+   [
+    "D",
+    "Peixes: I coração, II tecidos; homem: I coração, II tecidos."
+   ],
+   [
+    "E",
+    "Peixes: I coração, II brânquias; homem: I coração, II pulmões."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6593-Q011": {
+  "motivo": "lido na página 5 (recorte maior): as 4 estruturas (I vitamina C, II dimetilbenzeno, III glicose, IV etanol, com suas legendas) foram recortadas numa imagem só, no lugar das 3 imagens partidas e dos rótulos soltos; cabeçalho de página removido, hifenização do texto-base desfeita; texto-base \"Atenção: ... 11 a 15\" mantido como no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 11 a 15, considere o texto apresentado abaixo.\n\n*A pelagem das preguiças parece ser realmente um bom meio de cultura de algas. Tem estrias e fissuras e, ao contrário do pelo de outros mamíferos, absorve água. Além de fornecer um despiste cromático para os mamíferos, as algas talvez sejam uma pequena fonte extra de nutrientes que seriam absorvidos por difusão pela pele das preguiças. Outras hipóteses ainda não testadas têm sido propostas para explicar essa estreita ligação entre algas e preguiças. As algas poderiam, por exemplo, produzir substâncias que deixariam os pelos com a textura mais apropriada para o crescimento de bactérias benéficas. Ou ainda produzir certos tipos de aminoácidos que absorveriam raios ultravioleta, ou seja, atuariam como protetores solares para as preguiças.*\n\n(Adaptado: **Revista Pesquisa Fapesp**, junho de 2010, p. 61)\n\nOs seguintes materiais foram misturados à *água*.\n\n{{imgx:1}}\n\nOcorre a dissolução das substâncias"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{2,}.*",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6593_Q011_fig.png"
+  ]
+ },
+ "P6686-Q005": {
+  "motivo": "refeito do recorte da página 4 (OCR tinha linhas fora de ordem e alternativas perdidas): cabeçalho \"Atenção: ... 5 a 8\", título, os 3 parágrafos do texto-base (itálico), fonte, pergunta e alternativas A-E; imagens soltas removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 5 a 8, baseie-se no texto abaixo.\n\n**[Na infância da humanidade]**\n\n*A maior parte da história humana está irremediavelmente perdida para nós. O Homo sapiens existe pelo menos há 200 mil anos, mas quase não temos ideia do que aconteceu durante grande parte desse tempo. No norte da Espanha, por exemplo, há pinturas e entalhes na caverna de Altamira que foram sendo criadas ao longo de uns 10 mil anos, entre 25.000 e 15.000 a.C. aproximadamente. Julga-se que ocorreram muitos eventos dramáticos durante esse período. Não temos como saber o que foi a grande maioria deles.*\n\n*Isso não tem muita importância para as pessoas em geral: raramente se pensa sobre a magnitude da história humana. Se e quando a questão chega a surgir, costuma ser quando alguém está se perguntando por que o mundo parece ser tão caótico e por que tantas vezes os seres humanos destratam uns aos outros, quais, enfim, as razões da guerra, da ganância, da exploração, da indiferença sistemática ao sofrimento alheio. Sempre fomos assim ou, em algum momento, algo deu errado?*\n\n*No fundo, a pergunta é: os seres humanos são inerentemente bons ou inerentemente maus? Mas, pensando bem, um questionamento nesses termos faz pouquíssimo sentido. “Bem” e “mal” são conceitos que dizem respeito apenas aos seres humanos. Jamais passaria pela cabeça de alguém discutir se um peixe ou uma árvore são bons ou maus, porque “bom” e “mau” são conceitos humanos que criamos para nos comparar uns aos outros. Por isso, discutir se no princípio éramos bons em nossa essência faz tanto sentido quanto discutir se os seres humanos são naturalmente gordos ou magros.*\n\n(Adaptado de: GRAEBER, David, e WENGROW, David. **O despertar de tudo. Uma nova história da humanidade**. Trad. Denise Bottmann e Claudio Marcondes. São Paulo: Companhia das Letras, 2022, pp. 16-17)\n\nSegundo entende o autor do texto, quando se pensa nas desconhecidas origens e no percurso da nossa história, pretende-se saber"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "como foi que os caminhos primitivos da humanidade resultaram na magnitude da nossa contemporaneidade."
+   ],
+   [
+    "B",
+    "quais exatamente os fatores que nos impuseram a condição caótica, violenta e injusta de nossa caminhada."
+   ],
+   [
+    "C",
+    "em que momento perdemos as contingências de uma vida paradisíaca e entramos num tempo tormentoso."
+   ],
+   [
+    "D",
+    "por que decidimos substituir a segurança feliz das antigas comunidades pela meta de algum progresso a qualquer preço."
+   ],
+   [
+    "E",
+    "se a nossa maldade foi sempre a mesma ou se foi se desdobrando e se intensificando até os nossos dias."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6686-Q009": {
+  "motivo": "questão não extraída: lida na página 5 do PDF (P6686_GERAL.pdf), alternativas A-E conferidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nas artes e na literatura, designações como Romantismo, Realismo e Modernismo buscam definir"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "as particularidades da linguagem pela qual cada artista segue suas inclinações estéticas marcadamente pessoais."
+   ],
+   [
+    "B",
+    "as tendências estéticas em que as formas adotadas figuram valores sociais e culturais predominantes em certo período."
+   ],
+   [
+    "C",
+    "os compromissos que a arte estabelece com os valores políticos de uma época, adotando-os e refletindo-os."
+   ],
+   [
+    "D",
+    "as linguagens que a arte elege em seu próprio curso de expressão, refutando assim quaisquer ingerências de ordem histórica."
+   ],
+   [
+    "E",
+    "os valores estéticos que, por sua força intrínseca, passam a orientar os rumos da política cultural de uma época."
+   ]
+  ]
+ },
+ "P6695-Q033": {
+  "motivo": "lido na página 11 (recorte maior): incluído o texto-base \"Atenção: ... 32 a 34\" (parágrafo e figura do neurônio, recortada da página; fonte em texto); lacunas I, II e III (sublinhadas no recorte); alternativas A-E transcritas (D e E não eram texto); imagens antigas removidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "<u>Atenção:</u> Para responder às questões de números 32 a 34, considere o texto a seguir.\n\n*A figura a seguir mostra a ocorrência da despolarização, inversão e repolarização, ao longo da membrana excitável de um neurônio. Logo que um canal voltagem-dependente é aberto, além de permitir o movimento de seu íon, é gerada uma pequena corrente que se propaga para as regiões adjacentes, promovendo nessas regiões a abertura de mais canais voltagem-dependentes, e, assim, o potencial de ação vai se propagando ao longo da membrana. Pode-se dizer que os canais voltagem-dependentes são os responsáveis pela condução nervosa.*\n\n{{imgx:1}}\n\n(Disponível em: **http://portal.virtual.ufpb.br**)\n\nOs íons que se movimentam pertencem ao grupo dos metais <u>**I**</u> e possuem, em relação aos seus números atômicos, <u>**II**</u> elétron(s) a <u>**III**</u>, cada um.\n\nAs lacunas **I**, **II** e **III** são preenchidas, correta e respectivamente, por:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "alcalinos – 1 – mais"
+   ],
+   [
+    "B",
+    "alcalinos – 1 – menos"
+   ],
+   [
+    "C",
+    "alcalinos terrosos – 1 – menos"
+   ],
+   [
+    "D",
+    "alcalinos terrosos – 2 – menos"
+   ],
+   [
+    "E",
+    "alcalinos terrosos – 2 – mais"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_puc_camp/parciais2/r2_dificeis_img/P6695_Q033_fig.png"
+  ]
+ }
+}
