@@ -87,3 +87,9 @@
 ## Decisões do Matheus (01/12, manhã)
 - UFU #76 e UNEMAT #75: mesclados (gabaritos corrigidos aprovados).
 - UFRGS 2014, UFRGS 2017–2020 e 2025 (sem gabarito oficial) e UFAM PSI 2022/2023 (dia real desconhecido): deixar de fora, PENDENTES para depois. Atenção: UFAM PSI 2022/2023 já estão no banco com "dia 1"; se o Matheus quiser tirá-las, é mudança grande (pedir aprovação).
+### UFMS — PUBLICADA PARCIAL — PR #84 no Banco-de-questoes
+- **Entraram:** 5 provas objetivas completas (vestibular 2022, 2023 e 2024; PASSE 2022-24 2ª etapa; PASSE 2023-25 1ª etapa), 60 questões cada + 5 espanhol/5 inglês (65 registros), 325 no total (296 novos, parte 88, ids 1170000+; 29 já estavam no banco antigo), classificadas até o subassunto.
+- **Ficaram fora:** vestibular **2021** (P8814), PASSE **2019-21 2ª e 3ª etapas** (P8817, P8818) e PASSE **2022-24 1ª etapa** (P8828): sem gabarito oficial no Drive e a busca na internet não achou o edital nem duas fontes confiáveis; vestibular **digital 2024** (P8825, 67 páginas misturando edital, gabarito e prova base) e **digital 2026** (P8827, prova base + gabarito no mesmo PDF; extração com lixo): não feitos nesta rodada. Três arquivos do catálogo da UFMS (P8819–P8821) são da **UFSM** (outra instituição) e não entraram. Discursivas/redação não entram.
+- **Gabaritos:** oficial da própria prova (2022 e 2024 definitivos; 2023 e PASSE preliminares, tratados como oficiais; `final/notas_gabarito_ufms.json`). 8 anuladas. **0 gabaritos do banco antigo corrigidos.**
+- **Pergunta:** o Matheus tem o gabarito oficial (ou o edital) da UFMS 2021, do PASSE 2019-21 e do PASSE 2022-24 1ª etapa? E quer as provas digitais 2024/2026?
+- **Recomendação:** merge do PR #84 (sem correção de gabarito do banco antigo). Sessão: session_01LaGmkRWRDKhaXuabKT5sxQ (fica ociosa para retomada).
