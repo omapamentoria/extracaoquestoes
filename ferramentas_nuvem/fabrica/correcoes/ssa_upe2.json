@@ -1623,7 +1623,14 @@
   "apos_alternativas": ""
  },
  "P9926-Q043": {
-  "motivo": "recorte lido: o enunciado extraído começava no meio; texto completo e tabela G1-G5 transcritos do recorte",
+  "motivo": "Tabela GRUPO/PENSAMENTO da página 25: as 5 imagens extraídas são desencontradas; removidas; alternativas = linhas da tabela (G1 a G5)",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
   "statement_sub": [
    [
     "(?s)\\A.*\\Z",
@@ -1633,27 +1640,24 @@
   "alternativas_lista": [
    [
     "A",
-    "**G1:** A seleção viral pode ocorrer quando há diferenças entre as linhagens em sua capacidade de sobreviver e se reproduzir no interior de um determinado hospedeiro. Outro nível de seleção acontece pela capacidade de se deslocar de um hospedeiro para outro, pois as de fácil transmissão se tornarão mais comuns, e as outras terminarão desaparecendo."
+    "**G1** — A seleção viral pode ocorrer quando há diferenças entre as linhagens em sua capacidade de sobreviver e se reproduzir no interior de um determinado hospedeiro. Outro nível de seleção acontece pela capacidade de se deslocar de um hospedeiro para outro, pois as de fácil transmissibilidade se tornarão mais comuns, e as outras terminarão desaparecendo."
    ],
    [
     "B",
-    "**G2:** A letalidade da infecção pelo HIV é devida às características que predispõem as populações de HIV a matarem seus hospedeiros, como a lenta replicação do DNA viral, o escape do sistema imune e a manutenção de pequenas populações que, também, fortalecem sua capacidade de colonização do hospedeiro."
+    "**G2** — A letalidade da infecção pelo HIV é devida às características que predispõem as populações de HIV a matarem seus hospedeiros, como a lenta replicação do DNA viral, o escape do sistema imune e a manutenção de pequenas populações que, também, fortalecem sua capacidade de colonização do hospedeiro."
    ],
    [
     "C",
-    "**G3:** Um único genoma humano de referência, para triagem de indivíduos suscetíveis ao HIV, é suficiente para a representatividade da diversidade na população humana, afetando positivamente a descoberta de variantes, estudos de associação gene-doença e a precisão das análises genéticas usadas para nossa espécie."
+    "**G3** — Um único genoma humano de referência, para triagem de indivíduos suscetíveis ao HIV, é suficiente para a representatividade da diversidade na população humana, afetando positivamente a descoberta de variantes, estudos de associação gene-doença e a precisão das análises genéticas usadas para nossa espécie."
    ],
    [
     "D",
-    "**G4:** Por meio da rede de atendimento do SUS, preservativos, medicamentos e testes diagnósticos do retrovírus HIV chegaram à população, alterando o impacto ambiental/populacional em humanos e driblando a seleção artificial. Mas, se pessoas suscetíveis ao HIV morrerem em taxas mais altas do que os resistentes, a composição genética da população irá estabilizar."
+    "**G4** — Por meio da rede de atendimento do SUS, preservativos, medicamentos e testes diagnósticos do retrovírus HIV chegaram à população, alterando o impacto ambiental/populacional em humanos e driblando a seleção artificial. Mas, se pessoas suscetíveis ao HIV morrerem em taxas mais altas do que os resistentes, a composição genética da população irá estabilizar."
    ],
    [
     "E",
-    "**G5:** Existe uma enorme diversidade étnico-cultural-sexual humana, que pode se refletir em racismo. As populações periféricas, negras e de menor renda e escolaridade são as mais afetadas pelo HIV. Homens e mulheres cis figuram no extremo da vulnerabilidade social e econômica. Grávidas e crianças recebem ampla cobertura do SUS, minimizando os riscos do HIV."
+    "**G5** — Existe uma enorme diversidade étnico-cultural-sexual humana, que pode se refletir em racismo. As populações periféricas, negras e de menor renda e escolaridade são as mais afetadas pelo HIV. Homens e mulheres cis figuram no extremo da vulnerabilidade social e econômica. Grávidas e crianças recebem ampla cobertura do SUS, minimizando os riscos do HIV."
    ]
-  ],
-  "remove_imagens": [
-   1
   ],
   "apos_alternativas": ""
  },

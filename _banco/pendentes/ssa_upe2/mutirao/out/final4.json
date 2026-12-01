@@ -1,0 +1,53 @@
+{
+ "P9926-Q043": {
+  "motivo": "Tabela GRUPO/PENSAMENTO da página 25: as 5 imagens extraídas são desencontradas; removidas; alternativas = linhas da tabela (G1 a G5)",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma gincana, foi dado o seguinte texto sobre o tema Aids para análise de cinco grupos.\n\nInicialmente a epidemia de Aids atingiu sobretudo homens homossexuais. Eles eram vistos como “grupo de risco”, mesmo depois que a doença alcançou heterossexuais e se comprovaram outras vias de transmissão além da sexual, como a sanguínea. Depois que uma pessoa contrai o retrovírus HIV, leva cerca de oito anos para aparecerem os sintomas. Dá tempo para fazer o diagnóstico, iniciar o tratamento e permitir ao paciente ficar com carga viral indetectável. Mas o Brasil ainda enfrenta obstáculos, causados especialmente pelas desigualdades, que impedem que pessoas e grupos em situação de vulnerabilidade tenham pleno acesso aos recursos de prevenção e tratamento do HIV. Assim, nosso país terá de reforçar a atenção com os grupos ainda pouco atendidos se quiser atingir a meta “95-95-95” estabelecida pelo Programa Mundial de Aids das Nações Unidas (Unaids) para 2030 – diagnosticar 95% das pessoas soropositivas, tratar 95% delas com antirretrovirais e atingir carga viral indetectável em 95% das pessoas em tratamento. Até o momento atingiu 88-83-95, respectivamente. Hoje, o controle da doença não é mais questão de tecnologia, mas de cidadania e respeito aos direitos humanos.\n\n{{fonte:1}}\n\nCada grupo trouxe um pensamento evolucionista sobre a compreensão do HIV. Assinale a alternativa que registra o grupo que apresentou argumentos **CORRETOS**."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "**G1** — A seleção viral pode ocorrer quando há diferenças entre as linhagens em sua capacidade de sobreviver e se reproduzir no interior de um determinado hospedeiro. Outro nível de seleção acontece pela capacidade de se deslocar de um hospedeiro para outro, pois as de fácil transmissibilidade se tornarão mais comuns, e as outras terminarão desaparecendo."
+   ],
+   [
+    "B",
+    "**G2** — A letalidade da infecção pelo HIV é devida às características que predispõem as populações de HIV a matarem seus hospedeiros, como a lenta replicação do DNA viral, o escape do sistema imune e a manutenção de pequenas populações que, também, fortalecem sua capacidade de colonização do hospedeiro."
+   ],
+   [
+    "C",
+    "**G3** — Um único genoma humano de referência, para triagem de indivíduos suscetíveis ao HIV, é suficiente para a representatividade da diversidade na população humana, afetando positivamente a descoberta de variantes, estudos de associação gene-doença e a precisão das análises genéticas usadas para nossa espécie."
+   ],
+   [
+    "D",
+    "**G4** — Por meio da rede de atendimento do SUS, preservativos, medicamentos e testes diagnósticos do retrovírus HIV chegaram à população, alterando o impacto ambiental/populacional em humanos e driblando a seleção artificial. Mas, se pessoas suscetíveis ao HIV morrerem em taxas mais altas do que os resistentes, a composição genética da população irá estabilizar."
+   ],
+   [
+    "E",
+    "**G5** — Existe uma enorme diversidade étnico-cultural-sexual humana, que pode se refletir em racismo. As populações periféricas, negras e de menor renda e escolaridade são as mais afetadas pelo HIV. Homens e mulheres cis figuram no extremo da vulnerabilidade social e econômica. Grávidas e crianças recebem ampla cobertura do SUS, minimizando os riscos do HIV."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9938-Q008": {
+  "motivo": "Página 5 conferida: não existe figura do quadrilátero no PDF; a única imagem é o símbolo da raiz de 5 em 'Adote √5 = 2,24', trocado por LaTeX; imagem removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Qual é a medida, aproximada, das ***diagonais*** do quadrilátero OPRQ?\n\nAdote \\\\(\\\\sqrt{5}\\\\) = 2,24."
+   ]
+  ]
+ }
+}
