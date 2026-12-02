@@ -30,3 +30,4 @@
 - 02/12 02:30Z: UFT #86 mesclada (11 provas, 382 q, 0 gabaritos corrigidos). Nomes por turno (manhã/tarde) e áreas do Extravestibular: pergunta leve ao Matheus.
 - 02/12 02:42Z: UNIOESTE #87 mesclada PARCIAL (4 provas completas, 175 q + 246 questões soltas sem prova_completa; fora 2008, 2018 manhã, espanhol). Registrada em PENDENCIAS.
 - 02/12 02:43Z: UFSM #88 mesclada PARCIAL (5 provas, 229 q; fora Extraordinário 2023 e PSI 2022 por alternativas desenhadas). Aberta UESB (98).
+- 02/12 02:53Z: UEG #89 mesclada (7 provas completas, 401 q, 0 gabaritos corrigidos). Aberta UNEB (99).
