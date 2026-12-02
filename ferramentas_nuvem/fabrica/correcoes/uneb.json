@@ -1,0 +1,105 @@
+{
+ "P9506-Q006": {
+  "motivo": "alternativas A–E lidas no recorte (7/12, 8/12, 9/12, 10/12, 11/12); a fração 7/12 tinha ido para o fim do enunciado",
+  "statement_sub": [
+   [
+    "\\n\\n\\\\\\(\\\\frac\\{7\\}\\{12\\}\\\\\\)\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{7}{12}\\).",
+   "B": "\\(\\frac{8}{12}\\).",
+   "C": "\\(\\frac{9}{12}\\).",
+   "D": "\\(\\frac{10}{12}\\).",
+   "E": "\\(\\frac{11}{12}\\)."
+  }
+ },
+ "P9506-Q022": {
+  "motivo": "recorte: o gráfico v×t da alternativa C (imagem 2) estava no enunciado e faltava ' x tempo):'; imagem 1 = gráfico a×t do enunciado; A=3, B=4, C=2, D=5, E=6",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Considere o seguinte gráfico a** ***x*** **t (aceleração** ***x*** **tempo):**\n\n{{img:1}}\n\n**Assinale a alternativa que representa os quatro trechos do gráfico.**\n\n**[Obs.: Considere d = distância; v = velocidade; t = tempo]**"
+   ]
+  ],
+  "alternativas": {
+   "C": "{{img:2}}"
+  }
+ },
+ "P9506-Q002": {
+  "motivo": "matriz 2×2 desenhada (log x, 1 / log(x − 4,75), 2) e det A lidos no recorte; o extrator perdeu a matriz",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(A = \\begin{pmatrix} \\log x & 1 \\\\ \\log(x - 4{,}75) & 2 \\end{pmatrix}\\). Sabendo-se que \\(\\det A = 2\\), pode-se afirmar que"
+   ]
+  ]
+ },
+ "P9506-Q008": {
+  "motivo": "'conclui- se' = 'conclui-se' (hífen da palavra, conferido no recorte)",
+  "statement_sub": [
+   [
+    "conclui- se",
+    "conclui-se"
+   ]
+  ]
+ },
+ "P9506-Q010": {
+  "motivo": "alternativas A e B lidas no recorte: 2√5 e √5 (o extrator pôs um 'widehat' inexistente)",
+  "alternativas": {
+   "A": "\\(2\\sqrt{5}\\).",
+   "B": "\\(\\sqrt{5}\\)."
+  }
+ },
+ "P9506-Q012": {
+  "motivo": "barras de conjugado (ū, v̄) perdidas; lidas no recorte ampliado: 'ū e v̄ os conjugados', 'u² − v² = 6', 'u − v = 3 − 3i', 'ū + v̄'",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sejam \\(u\\) e \\(v\\) dois números complexos e \\(\\overline{u}\\) e \\(\\overline{v}\\) os conjugados de \\(u\\) e \\(v\\). Sabendo-se que \\(u^2 - v^2 = 6\\) e \\(u - v = 3 - 3i\\), o valor de \\(\\overline{u} + \\overline{v}\\) é igual a"
+   ]
+  ]
+ },
+ "P9506-Q013": {
+  "motivo": "expoentes perdidos (x², (x+2)², (a²−a−2)x², ax²) lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os polinômios\n\n\\(P(x) = -x^2 + (x+2)^2 - 4x\\),\n\n\\(Q(x) = ax^2 + 5\\) e\n\n\\(R(x) = (a^2 - a - 2)x^2 + (a - 1)x + (4 - a)\\), sendo \\(a\\) um número real, e assinale a alternativa correta."
+   ]
+  ]
+ },
+ "P9504-Q001": {
+  "motivo": "alternativa E: sublinhado em 'las' (avisá-las) perdido e 'se' (palavra) lido como arco; conferido no recorte",
+  "alternativas": {
+   "E": "Em “[...] nenhum sexto sentido entrou em ação para avisá-<u>las</u>.”, no último parágrafo, o item em destaque se refere à expressão “câmeras de vigilância”."
+  }
+ },
+ "_area": {
+  "P9504": [
+   [
+    1,
+    25,
+    "LINGUAGENS"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P9506": [
+   [
+    1,
+    15,
+    "MATEMÁTICA"
+   ],
+   [
+    16,
+    40,
+    "CIÊNCIAS DA NATUREZA"
+   ]
+  ]
+ }
+}
