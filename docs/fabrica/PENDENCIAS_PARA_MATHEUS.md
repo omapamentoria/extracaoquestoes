@@ -144,3 +144,10 @@
 - **Atenção:** classificação automática (vizinho mais parecido, com a matéria fixada pela seção da prova), sem conferência uma a uma; numeração de linha da margem dos textos-base está em `<sup>` (as questões citam "linha 13-14").
 - **Pergunta:** o Matheus consegue as provas de 2025 e 2026 das áreas Humanas, Sociais Aplicadas e Exatas (site da Unimontes/COTEC)? Com o PDF, a sessão fecha a banca.
 - **Recomendação:** merge do PR #92 (mudança grande: 539 questões novas, sem gabarito corrigido). Sessão: session_01LaGmkVDiEMfyMKC5cdyNVM (fica ociosa para retomada).
+
+## UEMS — PUBLICADA PARCIAL (sessão session_01LaGmkTPeUNh33A4cAfzYRE)
+- **Entraram:** PSV-UEMS 2021, 2022 e 2023 (60 questões objetivas cada, inglês/espanhol por `idioma`): 195 questões, 3 provas completas, ids 1450000+, parte 102. PR #95 no Banco (sem merge).
+- **Ficou fora:** UEMS 2024. **Motivo:** o Drive só tem o gabarito de 2024 (P8526), sem a prova; busca no Drive não achou o caderno.
+- **Gabaritos:** definitivos oficiais (Diário Oficial 2021 e 2022, lidos duas vezes na imagem; Edital 02/2023, duas leituras de texto). 2023: questões 47 e 52 anuladas (`final/notas_gabarito_uems.json`). 0 gabaritos do banco antigo corrigidos.
+- **Atenção:** classificação automática (vizinho mais parecido), sem conferência uma a uma.
+- **Pergunta:** o Matheus consegue o caderno de prova da UEMS 2024 (e anos anteriores a 2021, se existirem)? **Recomendação:** merge do PR #95 (195 questões novas, sem gabarito corrigido).
