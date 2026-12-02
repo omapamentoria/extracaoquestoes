@@ -45,3 +45,4 @@
 - 02/12 03:43Z: UNIVAS #99 mesclada (3 provas, 165 q). Aberta PUC-PR (110).
 - 02/12 03:46Z: UNICERRADO #100 mesclada (5 provas, 200 q). Aberta PUC-RJ (111).
 - 02/12 03:50Z: UNISUL #101 mesclada PARCIAL (2022, 2026, 2027; 120 q; 2023 gabarito não bate, 2024/2025 não estão no Drive). Aberta PUC-GO (112).
+- 02/12 03:54Z: PUC-PR sem publicar (alternativas A–E sem texto no PDF; precisa parser próprio; registrado nas pendências). Aberta Anhembi Morumbi (113).
