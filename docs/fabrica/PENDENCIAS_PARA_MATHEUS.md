@@ -256,7 +256,8 @@ Partes 120–128, ids 1810000–1827999. Todas as provas abaixo estão completas
 ### PUC-RS — PUBLICADA PARCIAL (sessão session_01LaGmkSmZJwkf6vDQi7tAST)
 - **Entraram (PRs #124, #125 mesclados; #126 aberto):** 2011–2015 verão/inverno (982 questões, 9 provas completas), 2016 regular (V1) d1 e d2 completas, 2023 verão completa, 2018 verão dia 1 completa. Demais questões publicadas sem `prova_completa`.
 - **Ficaram fora (por prova incompleta):** 11 provas de 2011–2015 (18 questões com figura/recorte ilegível), 2021, 2022, 2024 (6 questões: figuras/gráficos), 2018 dia 2 (1 questão: diagrama), 2020 (2 questões: figuras cortadas).
-- **Provas inteiras fora:** 2016 V2, 2017 e 2019 — sem gabarito oficial no Drive nem na internet (a PUCRS só aponta para vestibular.pucrs.br, hoje outro processo) e sem duas fontes confiáveis. Recomendação: Matheus enviar o PDF do gabarito oficial dessas provas (ou o link do arquivo do site da PUCRS).
+- **Lote 4 (PR #127, aberto):** inverno 2016 (V2) e verão 2017 entraram com o gabarito da cópia da página oficial (Educabras); 3 provas completas; inverno 2016 dia 2 incompleta (1 questão fora).
+- **Provas inteiras ainda fora:** 2017 V2 (PUCRS 360° dez/2017) e 2019 — sem gabarito (nem preliminar) achado; Wayback Machine bloqueada na sessão. Recomendação: Matheus enviar o PDF do gabarito dessas provas (ou o link do arquivo antigo do site da PUCRS).
 - **2020:** o gabarito é do "Caderno Azul" e o PDF da prova não traz cor; conferi 2 questões pelo conteúdo. Se o Matheus souber que a prova era outro caderno, reabrir.
 - **Recomendação:** mandar as páginas originais legíveis das 27 questões fora (lista em `ferramentas_nuvem/fabrica/correcoes/pucrs*.json`, chave `_fora`).
 

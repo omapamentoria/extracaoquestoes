@@ -1,0 +1,332 @@
+{
+ "P6918-Q003": {
+  "motivo": "Conferido com a imagem: alternativas e legendas batem; ajustado o rótulo h do enunciado e removida a linha de underscores da alternativa E.",
+  "statement_sub": [
+   [
+    "\\*\\*h\\*\\*\\*,\\*",
+    "**h**,"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6921-Q015": {
+  "motivo": "Removido o número de página solto no fim do enunciado e a linha de underscores da alternativa E; figura e texto conferidos.",
+  "statement_sub": [
+   [
+    "\\n\\n4\\Z",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6925-Q042": {
+  "motivo": "Fórmula \\(p\\left(\\frac{a+b}{2}\\right)\\) e alternativas D e E transcritas; removida a linha de underscores.",
+  "statement_sub": [
+   [
+    "(?s)p\\(b\\) = 0,.*\\Z",
+    "p(b) = 0, então podemos afirmar que o número \\(p\\left(\\frac{a+b}{2}\\right)\\) é"
+   ]
+  ],
+  "alternativas": {
+   "C": "zero",
+   "D": "igual a \\(p\\left(\\frac{a}{2}\\right)\\)",
+   "E": "igual a \\(p\\left(\\frac{b}{2}\\right)\\)"
+  }
+ },
+ "P6926-Q007": {
+  "motivo": "Equação de oxidação do aço e as cinco alternativas (A–E, com potenciais) transcritas da imagem; removidos pedaços de figura soltos.",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\n\\nEº = \\+ 0,44 V\\n\\nConsiderando.*\\Z",
+    "Fe<sub>(s)</sub> ⇌ Fe<sup>2+</sup><sub>(aq)</sub> + 2 e<sup>−</sup>        Eº = + 0,44 V\n\nConsiderando as informações, a equação associada a um processo adequado de proteção catódica de um casco de aço é:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "2H<sup>+</sup><sub>(aq)</sub> + 2 e<sup>−</sup> ⇌ H<sub>2(g)</sub>        Eº = 0,00 V"
+   ],
+   [
+    "B",
+    "Cu<sup>2+</sup><sub>(aq)</sub> + 2 e<sup>−</sup> ⇌ Cu<sup>o</sup><sub>(s)</sub>        Eº = + 0,34 V"
+   ],
+   [
+    "C",
+    "Al<sup>o</sup><sub>(s)</sub> ⇌ Al<sup>3+</sup><sub>(aq)</sub> + 3 e<sup>−</sup>        Eº = + 1,66 V"
+   ],
+   [
+    "D",
+    "2 Cl<sup>−</sup><sub>(aq)</sub> ⇌ Cl<sub>2(g)</sub> + 2 e<sup>−</sup>        Eº = − 1,36 V"
+   ],
+   [
+    "E",
+    "Ag<sup>o</sup><sub>(s)</sub> ⇌ Ag<sup>+</sup><sub>(aq)</sub> + e<sup>−</sup>        Eº = − 0,80 V"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6927-Q012": {
+  "motivo": "Removidos número de página e rótulos de coluna soltos; alternativas (tabela) separadas por travessão na ordem 1 a 5; removida linha de underscores.",
+  "statement_sub": [
+   [
+    "\\n\\n4\\n\\nOs táxons",
+    "\n\nOs táxons"
+   ],
+   [
+    "(?s)respectivamente:\\n\\n\\*\\*1\\*\\*.*\\Z",
+    "respectivamente:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Cnidaria – Echinodermata – Platyhelminthes – Crustacea – Annelida"
+   ],
+   [
+    "B",
+    "Echinodermata – Cnidaria – Annelida – Crustacea – Mollusca"
+   ],
+   [
+    "C",
+    "Echinodermata – Cnidaria – Annelida – Hexapoda – Platyhelminthes"
+   ],
+   [
+    "D",
+    "Cnidaria – Echinodermata – Platyhelminthes – Miriapoda – Annelida"
+   ],
+   [
+    "E",
+    "Mollusca – Porifera – Annelida – Miriapoda – Platyhelminthes"
+   ]
+  ]
+ },
+ "P6927-Q014": {
+  "motivo": "Conferido: gráfico e texto batem; URL da fonte reunida em uma linha e removida a linha de underscores da alternativa E.",
+  "statement_sub": [
+   [
+    "fig_\\n\\ntab/",
+    "fig_tab/"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6928-Q003": {
+  "motivo": "Conferido: gráfico, rótulos Q e v e alternativas batem; removida a linha de underscores da alternativa E.",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6928-Q009": {
+  "motivo": "Conferido: figuras e rótulos (ímã N S) batem com a prova; removida a linha de underscores da alternativa E.",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6929-Q030": {
+  "motivo": "Removido o texto da prova de Redação (e símbolo solto) que vinha depois das alternativas; enunciado e alternativas conferidos.",
+  "apos_alternativas": ""
+ },
+ "P6931-Q011": {
+  "motivo": "Alternativas (tabela de 5 localizações) transcritas da imagem; removidos rótulos soltos do enunciado.",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\*\\*1\\*\\*\\s*\\n\\*\\*2\\*\\*.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "País de Gales – Inglaterra – Escócia – Irlanda do Norte – República da Irlanda"
+   ],
+   [
+    "B",
+    "Escócia – República da Irlanda – Inglaterra – Irlanda do Norte – País de Gales"
+   ],
+   [
+    "C",
+    "República da Irlanda – Inglaterra – País de Gales – Escócia – Irlanda do Norte"
+   ],
+   [
+    "D",
+    "País de Gales – Irlanda do Norte – Escócia – Inglaterra – República da Irlanda"
+   ],
+   [
+    "E",
+    "República da Irlanda – País de Gales – Inglaterra – Escócia – Irlanda do Norte"
+   ]
+  ]
+ },
+ "P6931-Q016": {
+  "motivo": "Conferido: mapa e lista de grupos batem com a prova; removida a linha de underscores da alternativa E.",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6933-Q055": {
+  "motivo": "Alternativas (tabela verbo/significado) reconstruídas na ordem da prova, com travessão entre as colunas.",
+  "alternativas_lista": [
+   [
+    "A",
+    "spurred (line 06) – pushed"
+   ],
+   [
+    "B",
+    "lingers (line 09) – remains for a time"
+   ],
+   [
+    "C",
+    "springs (line 20) – haunts"
+   ],
+   [
+    "D",
+    "was whisked off (line 22) – was taken away fast"
+   ],
+   [
+    "E",
+    "not to self-indulge (lines 42 and 43) – not to relish oneself"
+   ]
+  ]
+ },
+ "P6933-Q059": {
+  "motivo": "Removida a instrução da questão 60, que estava colada depois das alternativas; removida a linha de underscores.",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6935-Q042": {
+  "motivo": "Tabela e gráfico conferidos com a prova; junção da palavra \"matrículas\" e remoção da linha de underscores da alternativa E.",
+  "statement_sub": [
+   [
+    "matrícu-\\n\\nlas",
+    "matrículas"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6935-Q045": {
+  "motivo": "Alternativas A–E transcritas da imagem (fórmulas em LaTeX); removido número de página após as alternativas.",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(1{,}5x^2 + \\pi r^2\\)"
+   ],
+   [
+    "B",
+    "\\((1{,}5 + \\pi)x^2\\)"
+   ],
+   [
+    "C",
+    "\\(1{,}5x^2 + \\frac{\\pi}{8}\\)"
+   ],
+   [
+    "D",
+    "\\(\\left(1{,}5 + \\frac{\\pi}{8}\\right)x^2\\)"
+   ],
+   [
+    "E",
+    "\\(1{,}5 + \\frac{\\pi}{8}x^2\\)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6935-Q048": {
+  "motivo": "Tabela conferida com a prova; corrigida a quebra \"bra- sileiras\" e removida a linha de underscores da alternativa E.",
+  "statement_sub": [
+   [
+    "bra- sileiras",
+    "brasileiras"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6935-Q050": {
+  "motivo": "Símbolo do conjunto dos números complexos (ℂ) transcrito no enunciado; removido número de página da alternativa E.",
+  "statement_sub": [
+   [
+    "em  , nessa ordem",
+    "em \\(\\mathbb{C}\\), nessa ordem"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\A4 19\\Z",
+    "4"
+   ]
+  }
+ },
+ "P6936-Q001": {
+  "motivo": "Setas das equações das afirmativas II e III transcritas (→); removida a linha de underscores da alternativa E.",
+  "statement_sub": [
+   [
+    "O<sub>\\(l\\)</sub> NH<sub>4</sub><sup>\\+</sup>",
+    "O<sub>(l)</sub> → NH<sub>4</sub><sup>+</sup>"
+   ],
+   [
+    "O<sub>2\\(g\\)</sub> 2 FeO",
+    "O<sub>2(g)</sub> → 2 FeO"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6936-Q006": {
+  "motivo": "Conferido: estrutura da artemisina e texto batem; removida a linha de underscores da alternativa E.",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "_fora": {
+  "P6925-Q043": "figura extraída só mostra o quadrado; eixos x e y (marcas 1 a 4) estão como texto solto e a imagem não os contém; precisaria remontar a figura"
+ }
+}
