@@ -28,3 +28,4 @@
 - 02/12 02:05Z: UFLA #85 mesclada (7 provas, 413 q). Abertas UFSM (91), UFT (92), UNIOESTE (93). UFPEL retomada; UFMS #84 aguardando ajuste de nomes.
 - 02/12 02:20Z: 8 em andamento: UFSM, UFT, UNIOESTE (iniciadas), UNIMONTES 94, UEMG 95, UEMA 96 (novas), UFPEL e UFMS (liberadas; haviam parado esperando 'o usuário'). Aberto: #84 UFMS.
 - 02/12 02:30Z: UFT #86 mesclada (11 provas, 382 q, 0 gabaritos corrigidos). Nomes por turno (manhã/tarde) e áreas do Extravestibular: pergunta leve ao Matheus.
+- 02/12 02:42Z: UNIOESTE #87 mesclada PARCIAL (4 provas completas, 175 q + 246 questões soltas sem prova_completa; fora 2008, 2018 manhã, espanhol). Registrada em PENDENCIAS.
