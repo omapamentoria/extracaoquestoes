@@ -61,3 +61,4 @@
 - 02/12 05:35Z: Casper #112 mesclada (1 prova, 50 q). Sessão 'pequenas': usar um ramo novo por instituição (ex.: claude/fabrica-barrobranco) porque o ramo claude/fabrica-pequenas já foi mesclado.
 - 02/12 05:40Z: UNIFADRA #113 mesclada (3 provas, 120 q).
 - 02/12 05:45Z: Barro Branco #114 mesclada (1 prova, 80 q + versões de idioma).
+- 02/12 05:50Z: ESPCEX #115 mesclada (2 provas: dia 1 e dia 2, 100 q).
