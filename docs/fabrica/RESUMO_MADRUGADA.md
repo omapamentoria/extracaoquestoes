@@ -79,3 +79,4 @@
 - 09:19Z Acordada: nenhuma sessão trabalhando; fila esgotada. PRs abertos só #118 (UNITAU) e #84 (UFMS), esperam Matheus. Nada a mesclar.
 - 10:07Z Merge #118 UNITAU (60 q, aprovado pelo Matheus). Retomadas por ordem do Matheus: UFMS, UFPEL, PUC-PR; PUC-RS procura preliminares.
 - 10:19Z Acordada: PR aberto só #84 UFMS (sessão ainda ajustando). Sessões retomadas por ordem do Matheus (UFMS, UFPEL, PUC-PR, PUC-RS) trabalhando; nada a mesclar.
+- 10:21Z Merge #127 PUC-RS lote 4: 199 q; provas completas inverno 2016 d1, verão 2017 d1 e d2. Gabarito = impressão da página oficial vestibular.pucrs.br (via Educabras), marcado 'fonte não oficial' em notas_gabarito_pucrs.json. Faltam 2017 V2 e 2019 (sem nem preliminar).
