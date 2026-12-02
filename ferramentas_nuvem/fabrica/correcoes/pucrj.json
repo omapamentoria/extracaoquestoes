@@ -20,8 +20,14 @@
   "apos_alternativas": ""
  },
  "P6783-Q045": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; título da prova discursiva tirado da alternativa E",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*PROVA DISCURSIVA DE (?:MATEMÁTICA|BIOLOGIA)\\*\\*",
+    ""
+   ]
+  ]
  },
  "P6785-Q002": {
   "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
@@ -32,12 +38,19 @@
   "apos_alternativas": ""
  },
  "P6785-Q030": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "apos_alternativas": "",
+  "junta_paragrafos": true
  },
  "P6785-Q050": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; título da prova discursiva tirado da alternativa E",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*PROVA DISCURSIVA DE (?:MATEMÁTICA|BIOLOGIA)\\*\\*",
+    ""
+   ]
+  ]
  },
  "P6789-Q013": {
   "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
@@ -48,20 +61,46 @@
   "apos_alternativas": ""
  },
  "P6789-Q025": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "alternativas B e C (a C, destacada, virou imagem) lidas na imagem; imagem removida; hífen de quebra de linha desfeito (conferido no texto do PDF): concentrada",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "B": "atuar como catalisador, tornando o processo de descarga mais acelerado.",
+   "C": "atuar como eletrólito, fundamental para manter o fluxo de corrente elétrica entre os eletrodos."
+  },
+  "texto_sub": [
+   [
+    "con\\-\\\n\\\ncentrada",
+    "concentrada"
+   ]
+  ]
  },
  "P6789-Q027": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "alternativas C e D (a D, destacada, virou imagem) lidas na imagem; imagem removida",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "C": "cobrança de um imposto global sobre operações *offshore*.",
+   "D": "punição dos paraísos fiscais que mantenham sigilo bancário de contas corporativas."
+  }
  },
  "P6789-Q032": {
   "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
   "apos_alternativas": ""
  },
  "P6789-Q042": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "alternativa B (destacada, virou imagem) lida na imagem; imagem 2 removida; gráfico mantido",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   2
+  ],
+  "alternativas": {
+   "B": "queda da introdução de africanos escravizados no Brasil está relacionada à Lei Eusébio de Queiroz, que contribuiu para a progressiva supressão do tráfico de escravizados."
+  }
  },
  "P6791-Q025": {
   "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
@@ -108,12 +147,32 @@
   "apos_alternativas": ""
  },
  "P6795-Q021": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
  },
  "P6795-Q030": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; hífen de quebra de linha desfeito (conferido no texto do PDF): simplificada, utilizados",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "simplifi\\-\\\n\\\ncada",
+    "simplificada"
+   ],
+   [
+    "utiliza\\-\\\n\\\ndos",
+    "utilizados"
+   ]
+  ]
  },
  "P6795-Q037": {
   "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
@@ -128,24 +187,34 @@
   "apos_alternativas": ""
  },
  "P6789-Q045": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "alternativa D (destacada, virou imagem) lida na imagem; imagem removida; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "D": "denunciam as dificuldades enfrentadas pelos trabalhadores rurais nordestinos em sua longa luta pela posse da terra."
+  },
+  "junta_paragrafos": true
  },
  "P6791-Q045": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "apos_alternativas": "",
+  "junta_paragrafos": true
  },
  "P6793-Q045": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "apos_alternativas": "",
+  "junta_paragrafos": true
  },
  "P6795-Q010": {
   "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
   "apos_alternativas": ""
  },
  "P6795-Q050": {
-  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido",
-  "apos_alternativas": ""
+  "motivo": "texto depois das alternativas era só a marca d'água RASCUNHO, o título da seção seguinte ou as questões discursivas de Matemática (fora do banco); removido; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "apos_alternativas": "",
+  "junta_paragrafos": true
  },
  "P6777-Q013": {
   "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): semies-férico → semiesférico",
@@ -166,13 +235,14 @@
   ]
  },
  "P6778-Q035": {
-  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): bro-mato → bromato",
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): bro-mato → bromato; marca d'água RASCUNHO, título e questões discursivas depois das alternativas (fora do banco) removidos",
   "texto_sub": [
    [
     "bro-mato",
     "bromato"
    ]
-  ]
+  ],
+  "apos_alternativas": ""
  },
  "P6781-Q020": {
   "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): neu-tralizá → neutralizá",
@@ -211,13 +281,26 @@
   ]
  },
  "P6785-Q023": {
-  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): neu-tralizá → neutralizá",
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): neu-tralizá → neutralizá; letras soltas da marca d'água RASCUNHO que entraram no texto removidas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
   "texto_sub": [
    [
     "neu-tralizá",
     "neutralizá"
+   ],
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
    ]
-  ]
+  ],
+  "junta_paragrafos": true
  },
  "P6785-Q032": {
   "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): federa-da → federada",
@@ -256,12 +339,24 @@
   ]
  },
  "P6777-Q045": {
-  "motivo": "o texto depois das alternativas e os alertas de figura/símbolo eram das questões DISCURSIVAS de Matemática que seguem a última objetiva (fora do banco); enunciado e alternativas conferidos",
-  "apos_alternativas": ""
+  "motivo": "o texto depois das alternativas e os alertas de figura/símbolo eram das questões DISCURSIVAS de Matemática que seguem a última objetiva (fora do banco); enunciado e alternativas conferidos; título da prova discursiva tirado da alternativa E",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*PROVA DISCURSIVA DE (?:MATEMÁTICA|BIOLOGIA)\\*\\*",
+    ""
+   ]
+  ]
  },
  "P6781-Q045": {
-  "motivo": "o texto depois das alternativas e os alertas de figura/símbolo eram das questões DISCURSIVAS de Matemática que seguem a última objetiva (fora do banco); enunciado e alternativas conferidos",
-  "apos_alternativas": ""
+  "motivo": "o texto depois das alternativas e os alertas de figura/símbolo eram das questões DISCURSIVAS de Matemática que seguem a última objetiva (fora do banco); enunciado e alternativas conferidos; título da prova discursiva tirado da alternativa E",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*PROVA DISCURSIVA DE (?:MATEMÁTICA|BIOLOGIA)\\*\\*",
+    ""
+   ]
+  ]
  },
  "P6781-Q012": {
   "motivo": "ângulos ABC e ABO eram símbolos desenhados; lidos no recorte; hífens de quebra de linha desfeitos",
@@ -449,5 +544,1634 @@
    "D": "\\(\\dfrac{1+\\sqrt{2}}{3}\\)",
    "E": "\\(\\sqrt{\\dfrac{2}{3}}\\)"
   }
+ },
+ "P6766-Q024": {
+  "motivo": "hífens conferidos no texto do PDF: todos são da palavra, nenhum de quebra",
+  "texto_sub": []
+ },
+ "P6767-Q024": {
+  "motivo": "hífens conferidos no texto do PDF: todos são da palavra, nenhum de quebra",
+  "texto_sub": []
+ },
+ "P6769-Q024": {
+  "motivo": "hífens conferidos no texto do PDF: todos são da palavra, nenhum de quebra",
+  "texto_sub": []
+ },
+ "P6767-Q020": {
+  "motivo": "símbolo π (ligações do tipo π) lido no recorte; título da seção seguinte (CIÊNCIAS HUMANAS) tirado da alternativa D",
+  "texto_sub": [
+   [
+    "\\(cid:83\\)",
+    "π"
+   ],
+   [
+    "\\s*\\*\\*CIÊNCIAS HUMANAS\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P6769-Q019": {
+  "motivo": "símbolo π (ligações do tipo π) lido no recorte; título da seção seguinte (CIÊNCIAS HUMANAS) tirado da alternativa D",
+  "texto_sub": [
+   [
+    "\\(cid:83\\)",
+    "π"
+   ],
+   [
+    "\\s*\\*\\*CIÊNCIAS HUMANAS\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P6768-Q002": {
+  "motivo": "símbolo π lido no recorte",
+  "texto_sub": [
+   [
+    "\\(cid:83\\)",
+    "π"
+   ]
+  ]
+ },
+ "P6768-Q007": {
+  "motivo": "sinais < entre as raízes lidos no recorte",
+  "alternativas": {
+   "A": "\\(3<1+\\sqrt{5}<\\sqrt{10}\\)",
+   "B": "\\(\\sqrt{10}<1+\\sqrt{5}<\\sqrt{11}\\)",
+   "C": "\\(\\sqrt{11}<1+\\sqrt{5}<\\sqrt{13}\\)",
+   "D": "\\(\\sqrt{13}<1+\\sqrt{5}<4\\)"
+  }
+ },
+ "P6768-Q009": {
+  "motivo": "símbolos (expoentes, índices e sinais) conferidos com o recorte: texto está correto"
+ },
+ "P6770-Q002": {
+  "motivo": "índices a1, a2, a3, a9, a7 lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a progressão aritmética cujos primeiros termos são \\(a_{1}=11\\), \\(a_{2}=21\\), \\(a_{3}=31\\).\n\nQuanto vale a diferença \\(a_{9}-a_{7}\\)?"
+   ]
+  ]
+ },
+ "P6770-Q003": {
+  "motivo": "frações de π lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(x=12\\cos\\left(\\dfrac{16\\pi}{3}\\right)+6\\operatorname{sen}\\left(\\dfrac{\\pi}{6}\\right)\\).\n\nAssinale o valor de x:"
+   ]
+  ],
+  "alternativas": {
+   "A": "–3",
+   "B": "–1",
+   "C": "0",
+   "D": "π"
+  }
+ },
+ "P6770-Q004": {
+  "motivo": "raízes das alternativas lidas no recorte",
+  "alternativas": {
+   "A": "\\(a=3b\\)",
+   "B": "\\(b=3a\\)",
+   "C": "\\(a=b\\sqrt{3}\\)",
+   "D": "\\(b=a\\sqrt{3}\\)"
+  }
+ },
+ "P6770-Q010": {
+  "motivo": "expoentes, coordenadas e equações lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A equação \\(x^{2}+y^{2}=5\\) admite exatamente 8 soluções inteiras distintas. Uma delas é (2,1), ou seja, \\(x=2\\) e \\(y=1\\).\n\nObserve que contamos (1,2) e (2,1) como soluções distintas e que soluções com coordenadas negativas como (–1,2) ou (1, –2) também devem ser contadas.\n\nQuantas soluções inteiras distintas admite a equação \\(x^{2}+y^{2}=65\\)?"
+   ]
+  ]
+ },
+ "P6768-Q001": {
+  "motivo": "capa (GRUPOS 1 e 3 / GABARITO / data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A\\*\\*GRUPOS 1 e 3\\*\\*\\s+\\*\\*GABARITO\\*\\*\\s+\\*\\*1 de novembro de 2020\\*\\*\\s+",
+    ""
+   ]
+  ]
+ },
+ "P6770-Q001": {
+  "motivo": "capa (GRUPOS 2, 4 e 5 / GABARITO / data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A\\*\\*GRUPOS 2, 4 e 5\\*\\*\\s+\\*\\*GABARITO\\*\\*\\s+\\*\\*1 de novembro de 2020\\*\\*\\s+",
+    ""
+   ]
+  ]
+ },
+ "P6768-Q004": {
+  "motivo": "alternativa D (2/√3) lida no recorte",
+  "alternativas": {
+   "A": "2",
+   "B": "3",
+   "C": "6",
+   "D": "\\(2/\\sqrt{3}\\)"
+  }
+ },
+ "P6768-Q005": {
+  "motivo": "alternativas com raiz lidas no recorte",
+  "alternativas": {
+   "A": "1/4",
+   "B": "\\(1/\\sqrt{5}\\)",
+   "C": "1/2",
+   "D": "\\(1/\\sqrt{2}\\)"
+  }
+ },
+ "P6770-Q005": {
+  "motivo": "alternativas com raiz lidas no recorte",
+  "alternativas": {
+   "A": "12",
+   "B": "6\\(\\sqrt{3}\\)",
+   "C": "4\\(\\sqrt{6}\\)",
+   "D": "8\\(\\sqrt{2}\\)"
+  }
+ },
+ "P6766-Q001": {
+  "motivo": "capa da prova (título \"E CIÊNCIAS HUMANAS\", grupo, GABARITO e data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{img:1\\}\\}\\n\\n)?\\*\\*GRUPOS? [^*]+\\*\\*\\n\\n\\*\\*GABARITO\\*\\*\\n\\n\\*\\*[^*]+\\*\\*\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6769-Q001": {
+  "motivo": "capa da prova (título \"E CIÊNCIAS HUMANAS\", grupo, GABARITO e data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{img:1\\}\\}\\n\\n)?\\*\\*GRUPOS? [^*]+\\*\\*\\n\\n\\*\\*GABARITO\\*\\*\\n\\n\\*\\*[^*]+\\*\\*\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6772-Q001": {
+  "motivo": "capa da prova (título \"E CIÊNCIAS HUMANAS\", grupo, GABARITO e data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{img:1\\}\\}\\n\\n)?\\*\\*GRUPOS? [^*]+\\*\\*\\n\\n\\*\\*GABARITO\\*\\*\\n\\n\\*\\*[^*]+\\*\\*\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6773-Q001": {
+  "motivo": "capa da prova (título \"E CIÊNCIAS HUMANAS\", grupo, GABARITO e data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{img:1\\}\\}\\n\\n)?\\*\\*GRUPOS? [^*]+\\*\\*\\n\\n\\*\\*GABARITO\\*\\*\\n\\n\\*\\*[^*]+\\*\\*\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6767-Q001": {
+  "motivo": "capa da prova (título \"E CIÊNCIAS HUMANAS\", grupo, GABARITO e data) tinha entrado no enunciado; removida",
+  "statement_sub": [
+   [
+    "(?s)\\A(?:\\{\\{img:1\\}\\}\\n\\n)?\\*\\*GRUPOS? [^*]+\\*\\*\\n\\n\\*\\*GABARITO\\*\\*\\n\\n\\*\\*[^*]+\\*\\*\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P6766-Q020": {
+  "motivo": "título da seção seguinte (CIÊNCIAS HUMANAS) tirado da última alternativa",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*CIÊNCIAS HUMANAS\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P6769-Q020": {
+  "motivo": "título da seção seguinte (CIÊNCIAS HUMANAS) tirado da última alternativa",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*CIÊNCIAS HUMANAS\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P6773-Q020": {
+  "motivo": "título da seção seguinte (CIÊNCIAS HUMANAS) tirado da última alternativa",
+  "texto_sub": [
+   [
+    "\\s*\\*\\*CIÊNCIAS HUMANAS\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "_area": {
+  "P6766": [
+   [
+    1,
+    20,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    21,
+    40,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6767": [
+   [
+    1,
+    20,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    21,
+    40,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6769": [
+   [
+    1,
+    20,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    21,
+    40,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6772": [
+   [
+    1,
+    20,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    21,
+    40,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6773": [
+   [
+    1,
+    20,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    21,
+    40,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6768": [
+   [
+    1,
+    10,
+    "MATEMÁTICA"
+   ]
+  ],
+  "P6770": [
+   [
+    1,
+    10,
+    "MATEMÁTICA"
+   ]
+  ],
+  "P6777": [
+   [
+    1,
+    25,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6781": [
+   [
+    1,
+    25,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6783": [
+   [
+    1,
+    25,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6791": [
+   [
+    1,
+    25,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6793": [
+   [
+    1,
+    25,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6778": [
+   [
+    1,
+    10,
+    "MATEMÁTICA"
+   ],
+   [
+    11,
+    35,
+    "CIÊNCIAS DA NATUREZA"
+   ]
+  ],
+  "P6785": [
+   [
+    1,
+    10,
+    "MATEMÁTICA"
+   ],
+   [
+    11,
+    30,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    31,
+    50,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6795": [
+   [
+    1,
+    10,
+    "MATEMÁTICA"
+   ],
+   [
+    11,
+    30,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    31,
+    50,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ],
+  "P6789": [
+   [
+    1,
+    25,
+    "CIÊNCIAS DA NATUREZA"
+   ],
+   [
+    26,
+    45,
+    "CIÊNCIAS HUMANAS"
+   ]
+  ]
+ },
+ "P6789-Q006": {
+  "motivo": "raiz e alternativas (uma com destaque) lidas no recorte; figura do loop mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma partícula é lançada ao longo da horizontal na direção de um *loop* com uma velocidade inicial V<sub>0</sub>, como mostrado na Figura. Devido ao atrito com a pista, ao chegar no topo da trajetória, metade da energia mecânica foi dissipada na forma de calor.\n\n{{img:1}}\n\nSabendo-se que a partícula tem exatamente a energia necessária para não descolar do *loop* no ponto mais alto, a velocidade V<sub>0</sub> é dada por"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "10 g R"
+   ],
+   [
+    "B",
+    "\\(\\sqrt{10\\,g\\,R}\\)"
+   ],
+   [
+    "C",
+    "\\(\\sqrt{5\\,g\\,R}\\)"
+   ],
+   [
+    "D",
+    "2 R/g"
+   ],
+   [
+    "E",
+    "2 g/R"
+   ]
+  ]
+ },
+ "P6789-Q007": {
+  "motivo": "alternativas (uma com destaque) lidas no recorte; a imagem 1 era só o destaque amarelo: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [],
+  "alternativas_lista": [
+   [
+    "A",
+    "54"
+   ],
+   [
+    "B",
+    "72"
+   ],
+   [
+    "C",
+    "90"
+   ],
+   [
+    "D",
+    "108"
+   ],
+   [
+    "E",
+    "120"
+   ]
+  ]
+ },
+ "P6789-Q008": {
+  "motivo": "enunciado e alternativas lidos no recorte (linhas quebradas e destaque); a imagem 1 era só o destaque: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Três partículas, que se movem sem atrito ao longo do eixo x horizontal, colidem entre si em sequência, de modo que, ao fim de cada colisão, as partículas grudam umas nas outras. As massas das partículas 1, 2 e 3 são, respectivamente: m<sub>1</sub> = 0,50 kg; m<sub>2</sub> = 0,50 kg; m<sub>3</sub> = 2,00 kg. As velocidades iniciais respectivas de tais partículas são: v<sub>1</sub> = 2,00 m/s; v<sub>2</sub> = 2,00 m/s; v<sub>3</sub> = 1,50 m/s. As colisões acontecem na seguinte ordem: primeiro 2 colide com 3; depois 1 colide com o conjunto {2,3}.\n\nA velocidade final, em m/s, do sistema grudado {1,2,3} será"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,50"
+   ],
+   [
+    "B",
+    "1,00"
+   ],
+   [
+    "C",
+    "1,67"
+   ],
+   [
+    "D",
+    "1,83"
+   ],
+   [
+    "E",
+    "2,00"
+   ]
+  ]
+ },
+ "P6789-Q011": {
+  "motivo": "enunciado, quadro de dados (em texto) e alternativas lidos no recorte; a imagem 1 era só o destaque: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Coloca-se 0,50 kg de gelo a uma temperatura desconhecida e 1,00 kg de água a 50 °C em um calorímetro perfeito.\n\nA temperatura inicial do gelo, em graus Celsius, para que, no equilíbrio, apenas haja água a 0 °C dentro do calorímetro é\n\nDado\n\ncalor específico da água: 1 cal/g °C\n\ncalor específico do gelo: 0,5 cal/g °C\n\ncalor latente de fusão do gelo: 80 cal/g"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0"
+   ],
+   [
+    "B",
+    "–10"
+   ],
+   [
+    "C",
+    "–20"
+   ],
+   [
+    "D",
+    "–40"
+   ],
+   [
+    "E",
+    "–50"
+   ]
+  ]
+ },
+ "P6789-Q012": {
+  "motivo": "enunciado, dado (em texto) e alternativas lidos no recorte; a imagem 1 era só o quadro do dado: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma caixa cúbica de aresta 4,0 cm e massa 12,8 g está flutuando em um líquido, e 25% do seu volume encontra-se submerso.\n\nQual é a densidade do líquido, em g/cm<sup>3</sup>?\n\nDado\n\ng = 10 m/s<sup>2</sup>"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,80"
+   ],
+   [
+    "B",
+    "0,96"
+   ],
+   [
+    "C",
+    "1,28"
+   ],
+   [
+    "D",
+    "1,60"
+   ],
+   [
+    "E",
+    "2,00"
+   ]
+  ]
+ },
+ "P6789-Q015": {
+  "motivo": "enunciado, quadro de dado (em texto) e alternativas lidos no recorte; a imagem 2 era só o quadro do dado: removida; figura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma lâmpada está no fundo de uma piscina de profundidade 2,0 m, a uma distância d da borda da piscina. Um rapaz vê a luz saindo da borda da piscina com um ângulo de mirada de 30<sup>o</sup> em relação à vertical (ver Figura).\n\n{{img:1}}\n\nQual é a posição d aproximada da lâmpada, em metros?\n\nDado\n\níndice de refração do ar = 1,0\n\níndice de refração da água 1,33 ≅ 4/3"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,2"
+   ],
+   [
+    "B",
+    "0,8"
+   ],
+   [
+    "C",
+    "1,1"
+   ],
+   [
+    "D",
+    "1,5"
+   ],
+   [
+    "E",
+    "2,0"
+   ]
+  ]
+ },
+ "P6789-Q016": {
+  "motivo": "enunciado, quadro de dados (em texto) e alternativas lidos no recorte; a imagem 1 era só o quadro: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sulfato de bário (BaSO<sub>4</sub>) é um sal que é precipitado quando o cloreto de bário é reagido com ácido sulfúrico em meio aquoso, conforme a reação apresentada a seguir.\n\nBaCl<sub>2(aq)</sub> + H<sub>2</sub>SO<sub>4(aq)</sub> → 2HCl<sub>(aq)</sub> + BaSO<sub>4(s)</sub>\n\nConsiderando-se que a reação é completa, a massa mais próxima, em kg, de BaCl<sub>2</sub> necessária para reagir completamente com 10 L de uma solução de H<sub>2</sub>SO<sub>4</sub> comercial é de\n\nDado\n\nM(H<sub>2</sub>SO<sub>4</sub>) = 98 g mol<sup>-1</sup>\n\nM(BaCl<sub>2</sub>) = 208 g mol<sup>-1</sup>\n\nO H<sub>2</sub>SO<sub>4</sub> comercial contém 98% do ácido em massa e densidade igual a 1,8 g mL<sup>-1</sup>"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "17,6"
+   ],
+   [
+    "B",
+    "37,4"
+   ],
+   [
+    "C",
+    "43,8"
+   ],
+   [
+    "D",
+    "55,2"
+   ],
+   [
+    "E",
+    "98,1"
+   ]
+  ]
+ },
+ "P6789-Q020": {
+  "motivo": "alternativas são estruturas desenhadas (imagens 1 a 5): destaque amarelo e rótulo (A) retirados da imagem 1; enunciado lido no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Qual o composto orgânico que apresenta maior basicidade em solução?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:1}}"
+   ],
+   [
+    "B",
+    "{{img:2}}"
+   ],
+   [
+    "C",
+    "{{img:3}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ],
+   [
+    "E",
+    "{{img:5}}"
+   ]
+  ]
+ },
+ "P6789-Q021": {
+  "motivo": "enunciado e alternativas lidos no recorte; a imagem 2 era só o destaque: removida; estrutura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A linezolida, cuja estrutura é mostrada na Figura abaixo, é um antibiótico sintético da classe das oxazolidinonas utilizado no tratamento de infecções causadas por micro-organismos multirresistentes.\n\n{{img:1}}\n\nConsiderando-se a estrutura da linezolida, verifica-se que essa molécula possui"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "15 carbonos"
+   ],
+   [
+    "B",
+    "20 hidrogênios"
+   ],
+   [
+    "C",
+    "as funções cetona e éter"
+   ],
+   [
+    "D",
+    "as funções aldeído e álcool"
+   ],
+   [
+    "E",
+    "pelo menos um carbono com hibridização sp"
+   ]
+  ]
+ },
+ "P6789-Q022": {
+  "motivo": "enunciado, reação, quadro de dados (em texto) e alternativas lidos no recorte; a imagem 1 era só o quadro: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Antoine-Laurent Lavoisier é considerado o Pai da Química. Baseada em experimentação, a sua citação “*Na natureza nada é criado, nada é destruído, tudo é transformado*” resumiu os conceitos fundamentais da conservação da matéria e da energia.\n\nLevando-se em conta tais conceitos, realizou-se um experimento no qual foi utilizado um comprimido efervescente que, além do ácido ascórbico (vitamina C), continha também bicarbonato de sódio e outras substâncias. Esse comprimido de 10 g foi colocado em água, onde somente o bicarbonato de sódio reagiu completamente, produzindo gás CO<sub>2</sub>, conforme a reação apresentada a seguir.\n\nNaHCO<sub>3(s)</sub> + H<sub>3</sub>O<sup>+</sup><sub>(aq)</sub> → Na<sup>+</sup><sub>(aq)</sub> + 2H<sub>2</sub>O<sub>(ℓ)</sub> + CO<sub>2(g)</sub>\n\nTal experimento foi feito em balança, e a massa, inicialmente medida para a água e para o comprimido efervescente, diminuiu em 1,32 g após a liberação total do gás.\n\nConsiderando-se o que Lavoisier evidenciou, tem-se que a massa mais próxima, em g, de bicarbonato de sódio no comprimido era de\n\nDado\n\nM(NaHCO<sub>3</sub>) = 84 g mol<sup>-1</sup>\n\nM(CO<sub>2</sub>) = 44 g mol<sup>-1</sup>"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "2,5"
+   ],
+   [
+    "B",
+    "3,2"
+   ],
+   [
+    "C",
+    "3,8"
+   ],
+   [
+    "D",
+    "4,8"
+   ],
+   [
+    "E",
+    "5,4"
+   ]
+  ]
+ },
+ "P6789-Q023": {
+  "motivo": "enunciado, equilíbrio e alternativas (expoentes) lidos no recorte; a imagem 1 era só o destaque: removida",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um corante orgânico, de característica ácida, produz uma solução vermelha quando está na forma protonada (CorH) em solução aquosa. Quando, porém, esse corante está na forma desprotonada (Cor<sup>-</sup>), produz uma solução incolor. Considere que uma solução do corante, na concentração de 5 × 10<sup>-5</sup> mol L<sup>-1</sup>, tem coloração 30% menos vermelha em solução com pH 6 do que quando a condição da solução favorece o deslocamento do equilíbrio para formação plena da espécie CorH, conforme mostrado no equilíbrio a seguir.\n\nCorH<sub>(aq)</sub> ⇌ Cor<sup>-</sup><sub>(aq)</sub> + H<sup>+</sup><sub>(aq)</sub>\n\nCom base nas informações apresentadas, o valor aproximado da constante de equilíbrio, K<sub>a</sub>, da reação de desprotonação do corante é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1,0 × 10<sup>-7</sup>"
+   ],
+   [
+    "B",
+    "2,3 × 10<sup>-7</sup>"
+   ],
+   [
+    "C",
+    "4,2 × 10<sup>-7</sup>"
+   ],
+   [
+    "D",
+    "2,3 × 10<sup>-6</sup>"
+   ],
+   [
+    "E",
+    "4,2 × 10<sup>-6</sup>"
+   ]
+  ]
+ },
+ "P6789-Q005": {
+  "motivo": "questão igual à Q5 do grupo 3 (P6791), já conferida: texto copiado de lá; o que o destaque amarelo estragou foi descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Saúde é um direito de todos e dever do Estado, garantido pela Constituição.\n\nNo que diz respeito aos princípios básicos de saúde, higiene e saneamento, verifica-se que"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "saúde é a ausência de doenças; higiene envolve apenas cuidados pessoais; saneamento refere-se apenas ao abastecimento de água potável."
+   ],
+   [
+    "B",
+    "saúde é um estado de completo bem-estar físico, mental e social; higiene inclui cuidados pessoais e ambientais; saneamento engloba medidas para garantir condições adequadas de água, esgoto e resíduos sólidos."
+   ],
+   [
+    "C",
+    "saúde é a prevenção de doenças; higiene envolve apenas cuidados com a limpeza do corpo; saneamento refere-se apenas ao tratamento de resíduos sólidos."
+   ],
+   [
+    "D",
+    "saúde é a cura de doenças; higiene inclui apenas a limpeza do ambiente; saneamento engloba medidas para garantir o fornecimento de energia elétrica."
+   ],
+   [
+    "E",
+    "saúde é o estado de equilíbrio físico; higiene envolve apenas cuidados com a alimentação; saneamento refere-se apenas ao controle de doenças transmissíveis."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6789-Q029": {
+  "motivo": "questão igual à Q29 do grupo 3 (P6791), já conferida: texto copiado de lá; o que o destaque amarelo estragou foi descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a imagem, na qual é representada a trajetória (ida e volta) da primeira viagem de Vasco da Gama até Calecute (Índia), atentando para os pontos de A a E.\n\n{{img:1}}\n\n{{fonte:1}}\n\nConsiderando-se as forças da natureza que atuaram na circunavegação do continente africano, tem-se que, no ponto"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "A, os ventos de Nordeste africanos facilitavam as naus no retorno à Europa."
+   ],
+   [
+    "B",
+    "B, a corrente do Brasil prejudicava a navegação de ida para as Índias."
+   ],
+   [
+    "C",
+    "C, a corrente de Benguela facilitava o retorno das naus para o norte do Atlântico."
+   ],
+   [
+    "D",
+    "D, a corrente das Agulhas prejudicava a direção das naus no retorno à Europa."
+   ],
+   [
+    "E",
+    "E, os ventos de Monção facilitavam a chegada às Índias durante todo o ano."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "fontes": [
+   "Disponível em: https://umpouquinhodecadalugar.com/africa/o-caminho-maritimo-para-as-indias/. Acesso em: 8 ago. 2023."
+  ]
+ },
+ "P6789-Q035": {
+  "motivo": "questão igual à Q35 do grupo 3 (P6791), já conferida: texto copiado de lá; o que o destaque amarelo estragou foi descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Com extensão de 800 mil km<sup>2</sup>, e abrangendo partes da Argentina, Bolívia, Paraguai e uma pequena porção no Brasil, a ecorregião destacada no cartograma a seguir corre sério risco de extinção em breve.\n\n{{img:1}}\n\n{{fonte:1}}\n\nTal ecorregião é denominada"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Estepe"
+   ],
+   [
+    "B",
+    "Grande Chaco"
+   ],
+   [
+    "C",
+    "Pampa"
+   ],
+   [
+    "D",
+    "Patagônia"
+   ],
+   [
+    "E",
+    "Savana"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "fontes": [
+   "Disponível em: https://ecoa.org.br. Acesso em: 4 jun. 2023. Adaptado."
+  ]
+ },
+ "P6789-Q037": {
+  "motivo": "questão igual à Q37 do grupo 3 (P6791), já conferida: texto copiado de lá; o que o destaque amarelo estragou foi descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O texto apresentado a seguir é uma passagem das “95 teses”, lista de proposições escritas em 1517, por Martinho Lutero.\n\n“[...] 5. O papa não quer nem pode dispensar de quaisquer penas senão daquelas que impôs por decisão própria ou dos cânones.\n\n6. O papa não pode remitir culpa alguma senão declarando e confirmando que ela foi perdoada por Deus, ou, sem dúvida, remitindo-a nos casos reservados para si; se estes forem desprezados, a culpa permanecerá por inteiro.”\n\n{{fonte:1}}\n\nO texto apresentado está relacionado à"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "defesa da razão filosófica associada ao Iluminismo."
+   ],
+   [
+    "B",
+    "defesa da ideia de progresso associada à Revolução Industrial."
+   ],
+   [
+    "C",
+    "crítica às ações do pontífice associada à Reforma Protestante."
+   ],
+   [
+    "D",
+    "afirmação do direito de justiça do Rei associada ao Absolutismo."
+   ],
+   [
+    "E",
+    "radicalização das posturas políticas da cristandade associadas à Contrarreforma."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [
+   "Disponível em: http://www.dominiopublico.gov.br/download/texto /95%20Teses%20de%20Lutero.pdf. Acesso em: 12 jul. 2023."
+  ]
+ },
+ "P6789-Q038": {
+  "motivo": "questão igual à Q38 do grupo 3 (P6791), já conferida: texto copiado de lá; o que o destaque amarelo estragou foi descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Entre 1780 e 1850, em menos de três gerações, uma ampla revolução, sem precedente na história da Humanidade, mudou a face da Inglaterra. Daí em diante, o mundo não foi mais o mesmo. [...] A Revolução Industrial transformou o Homem de um agricultor em um manipulador de máquinas movidas por energia inanimada”. (CIPOLLA, 1973, p.7)\n\n{{fonte:1}}\n\nDurante o período descrito no texto apresentado, as transformações vivenciadas na Inglaterra"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "geraram o colapso imediato da produção agrícola inglesa e a redução da oferta de mão de obra."
+   ],
+   [
+    "B",
+    "foram centradas na produção interna, o que impediu a Inglaterra de explorar novos mercados."
+   ],
+   [
+    "C",
+    "abriram espaço para que o trabalhador tivesse o conhecimento e o controle de todo o processo produtivo."
+   ],
+   [
+    "D",
+    "articularam-se com inovações tecnológicas simples que impediram o crescimento acelerado da produção."
+   ],
+   [
+    "E",
+    "impuseram uma nova rotina cotidiana, marcada pela desumanização das relações de trabalho e pela rígida disciplina."
+   ]
+  ],
+  "fontes": [
+   "SAES, F.; SAES, A.. **História econômica geral**. São Paulo: Sa- raiva, 2013. p.141."
+  ]
+ },
+ "P6789-Q041": {
+  "motivo": "questão igual à Q41 do grupo 3 (P6791), já conferida: texto copiado de lá; o que o destaque amarelo estragou foi descartado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Plano Real, implementado no Brasil em 1994, durante a presidência de Itamar Franco, foi uma(um)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "ação governamental que apostou no chamado bem-estar social, amparado pela proteção do trabalhador e de seus direitos previdenciários, intensificando a geração de novos empregos."
+   ],
+   [
+    "B",
+    "medida que atentou para a realidade de desigualdade social no país, impulsionando um inovador programa de reforma agrária que alterou a realidade fundiária brasileira."
+   ],
+   [
+    "C",
+    "política que teve como objetivo controlar a inflação a partir do confisco das poupanças das camadas enriquecidas da população, gerando uma violenta crise política e social no país."
+   ],
+   [
+    "D",
+    "plano econômico que teve como foco principal uma aposta na intervenção estatal, a partir do controle dos preços das mercadorias que compunham a cesta básica dos brasileiros."
+   ],
+   [
+    "E",
+    "plano econômico que proporcionou o aumento do poder de compra da população, a partir do controle inflacionário, do incentivo às importações e da livre concorrência, e que criou uma nova moeda."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6789-Q001": {
+  "motivo": "o texto depois das alternativas era a questão 2 (cabeçalho não achado), transcrita à parte; removido",
+  "apos_alternativas": ""
+ },
+ "P6789-Q009": {
+  "motivo": "quadro do dado e alternativa C (destacada, virou imagem) lidos no recorte; imagem 2 removida; figura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na Figura abaixo, há um sistema formado por duas partículas pontuais com cargas elétricas +2Q e –Q, unidas por uma pequena haste sem massa de comprimento *a*. Uma outra carga +Q é colocada a uma distância *a* de –Q.\n\n{{img:1}}\n\nSe F é a força eletrostática entre o sistema e a carga +Q, então F\n\nDado\n\nk é a constante eletrostática"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "é repulsiva e |F| = kQ<sup>2</sup>/a<sup>2</sup>"
+   ],
+   [
+    "B",
+    "é atrativa e |F| = 2 kQ<sup>2</sup>/a<sup>2</sup>"
+   ],
+   [
+    "C",
+    "é atrativa e |F| = kQ<sup>2</sup>/(2a<sup>2</sup>)"
+   ],
+   [
+    "D",
+    "é repulsiva e |F| = kQ<sup>3</sup>/(2a<sup>2</sup>)"
+   ],
+   [
+    "E",
+    "não é atrativa nem repulsiva e |F| = 0"
+   ]
+  ]
+ },
+ "P6789-Q010": {
+  "motivo": "quadro de dados e alternativa E (destacada, virou imagem) lidos no recorte; imagem 2 removida; figura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sistema representado na Figura abaixo é armado (e inicialmente sustentado) de tal forma que a caixa 1, de massa 1,0 kg, é colocada apoiada em uma rampa sem atrito. Sobre a caixa 1 é colocada a caixa 2 de massa 2,0 kg. A caixa 2 está presa a um fio fixo (ver figura). O coeficiente de atrito estático entre as duas caixas é 0,4, e a tensão máxima que o fio pode suportar é 20 N.\n\n{{img:1}}\n\nNessas condições, após os primeiros instantes, a(o)\n\nDado\n\ng = 10 m/s<sup>2</sup>\n\nsen 30<sup>o</sup> = 0,50\n\ncos 30<sup>o</sup> = 0,87"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "caixa 1 começa a deslizar, e a tensão na corda é 7 N."
+   ],
+   [
+    "B",
+    "corda se rompe, e as duas caixas começam a deslizar juntas."
+   ],
+   [
+    "C",
+    "conjunto se mantém em equilíbrio, e a força de atrito entre as caixas é 7 N."
+   ],
+   [
+    "D",
+    "conjunto se mantém em equilíbrio, e a tensão na corda é 7 N."
+   ],
+   [
+    "E",
+    "conjunto se mantém em equilíbrio, e a tensão na corda é 15 N."
+   ]
+  ]
+ },
+ "P6789-Q024": {
+  "motivo": "alternativa B (destacada, virou imagem) lida na imagem; imagem removida",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "B": "propor que os átomos deveriam ter elétrons, partículas com carga negativa, em sua estrutura."
+  }
+ },
+ "P6789-Q033": {
+  "motivo": "alternativas B e C (a C, destacada, virou imagem) lidas na imagem; imagem 2 removida; figura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "alternativas": {
+   "B": "poluição do ar atmosférico devido ao gás metano expelido pelo gado.",
+   "C": "expansão das atividades comerciais em biomas fundamentais para a humanidade."
+  }
+ },
+ "P6789-Q034": {
+  "motivo": "alternativas A e B (a B, destacada, virou imagem) lidas na imagem; imagem removida",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "retomada da atividade dos vulcões, destruindo as paisagens paradisíacas.",
+   "B": "elevação do nível do mar, contaminando com água salgada os poucos mananciais de água doce."
+  }
+ },
+ "P6789-Q040": {
+  "motivo": "alternativa D (destacada, virou imagem) lida na imagem; imagem 2 removida; figura mantida",
+  "remove_imagens": [
+   2
+  ],
+  "alternativas": {
+   "D": "as fronteiras coloniais foram traçadas segundo os interesses geopolíticos, econômicos e comerciais dos países europeus, desconsiderando a distribuição e a organização das populações africanas."
+  }
+ },
+ "P6789-Q044": {
+  "motivo": "alternativa A (destacada, virou imagem e foi parar no enunciado) lida na imagem; imagem 2 removida; charge mantida; hífen de quebra de linha desfeito (conferido no texto do PDF): sul-americanos",
+  "remove_imagens": [
+   2
+  ],
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n\\n\\{\\{img:2\\}\\}",
+    "{{fonte:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "ação coordenada pelos governos ditatoriais sul-americanos, com o apoio do governo dos Estados Unidos, que praticou atos de repressão e de perseguição a opositores políticos."
+  },
+  "texto_sub": [
+   [
+    "sul\\-\\ \\-americanos",
+    "sul-americanos"
+   ]
+  ]
+ },
+ "P6777-Q012": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6777-Q021": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6778-Q021": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6778-Q022": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6778-Q026": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; hífen de quebra de linha desfeito (conferido no texto do PDF): elétron; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "elé\\-\\\n\\\ntron",
+    "elétron"
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6778-Q028": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6778-Q029": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; hífen de quebra de linha desfeito (conferido no texto do PDF): respectivamente",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "res\\-\\\n\\\npectivamente",
+    "respectivamente"
+   ]
+  ]
+ },
+ "P6781-Q008": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6781-Q009": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6781-Q017": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6783-Q008": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6783-Q009": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6783-Q017": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6785-Q003": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6785-Q022": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6791-Q009": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6793-Q009": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6795-Q020": {
+  "motivo": "letras soltas da marca d'água RASCUNHO que entraram no texto removidas",
+  "texto_sub": [
+   [
+    "(?m)^\\*\\*[RASCUNHO]\\*\\*[ ]*\\n*",
+    ""
+   ],
+   [
+    "[ \\t]+\\*\\*[RASCUNHO]\\*\\*(?=[ ]*(?:\\n|\\Z))",
+    ""
+   ]
+  ]
+ },
+ "P6777-Q009": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): Quadruplicando; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "Qua\\-\\\n\\\ndruplicando",
+    "Quadruplicando"
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6777-Q017": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): porcentagem; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "por\\-\\\n\\\ncentagem",
+    "porcentagem"
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6777-Q018": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): coeficientes, análise; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "coe\\-\\\n\\\nficientes",
+    "coeficientes"
+   ],
+   [
+    "aná\\-\\\n\\\nlise",
+    "análise"
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6777-Q020": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): obtidos",
+  "texto_sub": [
+   [
+    "obti\\-\\\n\\\ndos",
+    "obtidos"
+   ]
+  ]
+ },
+ "P6778-Q001": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): esférica",
+  "texto_sub": [
+   [
+    "esfé\\-\\\n\\\nrica",
+    "esférica"
+   ]
+  ]
+ },
+ "P6781-Q019": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): ciclo-hexeno; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "ciclo\\-\\ \\-hexeno",
+    "ciclo-hexeno"
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6783-Q019": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): ciclo-hexeno; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "ciclo\\-\\ \\-hexeno",
+    "ciclo-hexeno"
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6785-Q012": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): constante; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "cons\\-\\\n\\\ntante",
+    "constante"
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6785-Q013": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): atmosfera, fechada, altura; linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "texto_sub": [
+   [
+    "atmos\\-\\\n\\\nfera",
+    "atmosfera"
+   ],
+   [
+    "fecha\\-\\\n\\\nda",
+    "fechada"
+   ],
+   [
+    "al\\-\\\n\\\ntura",
+    "altura"
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6785-Q020": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): trabalho; linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "tra\\-\\\n\\\nbalho",
+    "trabalho"
+   ],
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "junta_paragrafos": true
+ },
+ "P6791-Q018": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): verifica-se",
+  "texto_sub": [
+   [
+    "verifica\\-\\ \\-se",
+    "verifica-se"
+   ]
+  ]
+ },
+ "P6791-Q044": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): sul-americanos",
+  "texto_sub": [
+   [
+    "sul\\-\\ \\-americanos",
+    "sul-americanos"
+   ]
+  ]
+ },
+ "P6793-Q018": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): verifica-se",
+  "texto_sub": [
+   [
+    "verifica\\-\\ \\-se",
+    "verifica-se"
+   ]
+  ]
+ },
+ "P6793-Q044": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): sul-americanos",
+  "texto_sub": [
+   [
+    "sul\\-\\ \\-americanos",
+    "sul-americanos"
+   ]
+  ]
+ },
+ "P6795-Q049": {
+  "motivo": "hífen de quebra de linha desfeito (conferido no texto do PDF): sul-americanos",
+  "texto_sub": [
+   [
+    "sul\\-\\ \\-americanos",
+    "sul-americanos"
+   ]
+  ]
+ },
+ "P6778-Q024": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "junta_paragrafos": true,
+  "texto_sub": [
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ]
+ },
+ "P6778-Q034": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "junta_paragrafos": true,
+  "texto_sub": [
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ]
+ },
+ "P6781-Q013": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "junta_paragrafos": true,
+  "texto_sub": [
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ]
+ },
+ "P6781-Q015": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "junta_paragrafos": true
+ },
+ "P6783-Q013": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "junta_paragrafos": true,
+  "texto_sub": [
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ]
+ },
+ "P6783-Q015": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "junta_paragrafos": true
+ },
+ "P6785-Q015": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas; linhas da coluna que o extrator separou no meio da frase foram juntadas; linha partida no meio da frase juntada",
+  "junta_paragrafos": true,
+  "texto_sub": [
+   [
+    "(?<=[a-zà-úA-Z0-9,>])[ ]*\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ]
+ },
+ "P6785-Q017": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "junta_paragrafos": true
+ },
+ "P6785-Q019": {
+  "motivo": "linhas da coluna que o extrator separou no meio da frase foram juntadas",
+  "junta_paragrafos": true
  }
 }
