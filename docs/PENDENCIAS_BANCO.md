@@ -135,3 +135,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - 11 provas objetivas completas (382 questões), gabaritos 2022/2023 preliminares tratados como oficiais. Sem pendências; só a pergunta do nome por turno (manhã/tarde). Ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
 ## UFSM — 02/12/2026
 - 5 provas objetivas completas (229 questões, parte 91, ids 1230000+), PR #88 no Banco `claude/fabrica-ufsm`. Fora: extraordinário 2023 (2 provas) e PSI 2022 (alternativas desenhadas); PSS 2024 prova 1 = duplicata do vestibular prova 1. Classificação automática sem conferência.
+## UEG — 02/12/2026
+- 7 provas objetivas completas (401 questões, parte 97, ids 1350000+), PR no Banco `claude/fabrica-ueg` (sem merge). Nomes: `UEG 2022 1º semestre - dia 1` … `UEG 2026 medicina - dia 1` (2026 = Medicina, 65 questões). Espanhol/inglês na mesma prova (campo idioma). Gabaritos 2022/1, 2022/2, 2023/1, 2025/1 e 2026/1 são preliminares (tratados como oficiais; ver `final/notas_gabarito_ueg.json`); 2023/2 e 2024/1 são definitivos. 0 gabaritos do banco antigo corrigidos. Classificação automática (343 de confiança baixa, todas com subassunto válido). Sem pendências.
