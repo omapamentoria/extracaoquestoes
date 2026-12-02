@@ -44,3 +44,4 @@
 - 02/12 03:41Z: UERR #98 mesclada PARCIAL (3 provas, 185 q; 2022 e 2023 regular escaneadas fora). Aberta PUC-MG (109); lista B quase esgotada, segue lista C.
 - 02/12 03:43Z: UNIVAS #99 mesclada (3 provas, 165 q). Aberta PUC-PR (110).
 - 02/12 03:46Z: UNICERRADO #100 mesclada (5 provas, 200 q). Aberta PUC-RJ (111).
+- 02/12 03:50Z: UNISUL #101 mesclada PARCIAL (2022, 2026, 2027; 120 q; 2023 gabarito não bate, 2024/2025 não estão no Drive). Aberta PUC-GO (112).
