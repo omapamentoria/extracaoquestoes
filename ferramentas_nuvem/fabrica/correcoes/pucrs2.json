@@ -262,5 +262,158 @@
  "P6965-Q070": {
   "motivo": "texto depois das alternativas era só número de página, linha de underscores ou título de seção (cabeçalho do caderno); removido",
   "apos_alternativas": ""
+ },
+ "P6958-Q010-ING": {
+  "motivo": "texto depois das alternativas era só número de página, título de seção ou instrução geral do caderno (cabeçalho); removido",
+  "apos_alternativas": ""
+ },
+ "P6958-Q050": {
+  "motivo": "texto depois das alternativas era só número de página e a faixa de título da matéria (imagem de cabeçalho); removidos",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6960-Q010-ING": {
+  "motivo": "texto depois das alternativas era só número de página, título de seção ou instrução geral do caderno (cabeçalho); removido",
+  "apos_alternativas": ""
+ },
+ "P6960-Q020": {
+  "motivo": "texto depois das alternativas era só número de página e a faixa de título da matéria (imagem de cabeçalho); removidos",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6960-Q050": {
+  "motivo": "texto depois das alternativas era só número de página e a faixa de título da matéria (imagem de cabeçalho); removidos",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6962-Q010-ING": {
+  "motivo": "texto depois das alternativas era só número de página, título de seção ou instrução geral do caderno (cabeçalho); removido",
+  "apos_alternativas": ""
+ },
+ "P6962-Q020": {
+  "motivo": "texto depois das alternativas era só número de página e a faixa de título da matéria (imagem de cabeçalho); removidos",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6965-Q010-ESP": {
+  "motivo": "texto depois das alternativas era só número de página, título de seção ou instrução geral do caderno (cabeçalho); removido",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6965-Q010-ING": {
+  "motivo": "texto depois das alternativas era só número de página, título de seção ou instrução geral do caderno (cabeçalho); removido",
+  "apos_alternativas": ""
+ },
+ "P6965-Q020": {
+  "motivo": "texto depois das alternativas era só número de página e a faixa de título da matéria (imagem de cabeçalho); removidos",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6965-Q050": {
+  "motivo": "texto depois das alternativas era só número de página e a faixa de título da matéria (imagem de cabeçalho); removidos",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6962-Q056": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "bebe-ríamos",
+    "beberíamos"
+   ]
+  ]
+ },
+ "P6965-Q056": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "pa-ronomásias",
+    "paronomásias"
+   ]
+  ]
+ },
+ "P6962-Q046": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "rein-terpretado",
+    "reinterpretado"
+   ]
+  ]
+ },
+ "P6958-Q003-ING": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: os hífens que restam são da grafia (compostas, ênclise, endereço/URL, onomatopeia), mantidos"
+ },
+ "P6958-Q054": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: os hífens que restam são da grafia (compostas, ênclise, endereço/URL, onomatopeia), mantidos"
+ },
+ "P6962-Q055": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "Tim-borninhas",
+    "Timborninhas"
+   ]
+  ]
+ },
+ "P6914-Q032": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "hi-popótamo",
+    "hipopótamo"
+   ],
+   [
+    "hipopó-tamo",
+    "hipopótamo"
+   ]
+  ]
+ },
+ "P6958-Q024": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "instranspo-níveis",
+    "instransponíveis"
+   ]
+  ]
+ },
+ "P6960-Q042": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: os hífens que restam são da grafia (compostas, ênclise, endereço/URL, onomatopeia), mantidos"
+ },
+ "P6965-Q054": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "ficcio-nalidade",
+    "ficcionalidade"
+   ]
+  ]
+ },
+ "P6960-Q069": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: os hífens que restam são da grafia (compostas, ênclise, endereço/URL, onomatopeia), mantidos"
+ },
+ "P6962-Q051": {
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio, hífen removido (junção da grafia impressa)",
+  "texto_sub": [
+   [
+    "femi-nizavam",
+    "feminizavam"
+   ]
+  ]
  }
 }
