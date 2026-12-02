@@ -1,0 +1,195 @@
+{
+ "P6367-Q001": {
+  "motivo": "texto-base do ensaio (pág. 3) reconstruído como texto-base próprio (mutirao_bela_vista/tb_comum.py); conferido pelo texto do PDF"
+ },
+ "P6367-Q002": {
+  "motivo": "texto-base do ensaio (pág. 3) reconstruído como texto-base próprio (mutirao_bela_vista/tb_comum.py); conferido pelo texto do PDF"
+ },
+ "P6367-Q003": {
+  "motivo": "texto-base do ensaio (pág. 3) reconstruído como texto-base próprio (mutirao_bela_vista/tb_comum.py); conferido pelo texto do PDF"
+ },
+ "P6367-Q005": {
+  "motivo": "tirinha conferida (pág. 4); o conto 'Sequência' depois da alternativa E virou texto-base das Q6-10",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Leia um trecho do conto.*$",
+    ""
+   ]
+  }
+ },
+ "P6367-Q010": {
+  "motivo": "fact sheet depois da E é texto-base das Q11-15 (pág. 6): sai da questão",
+  "apos_alternativas": ""
+ },
+ "P6367-Q015": {
+  "motivo": "texto Pew (pág. 7) depois da E é texto-base das Q16-18: sai da questão; fonte solta apagada",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Read the text to answer.*$",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(https://cocaberks.org. Adapted.)"
+  ]
+ },
+ "P6367-Q018": {
+  "motivo": "gráfico da Pew (pág. 7) recortado como imagem do texto-base; quadrinho da pág. 8 é das Q19-20"
+ },
+ "P6367-Q029": {
+  "motivo": "'pactuadas' é quebra de linha (pág. 11)",
+  "texto_sub": [
+   [
+    "pac-tuadas",
+    "pactuadas"
+   ]
+  ]
+ },
+ "P6367-Q031": {
+  "motivo": "'urbanizou' é quebra de linha (pág. 11)",
+  "texto_sub": [
+   [
+    "urba-nizou",
+    "urbanizou"
+   ]
+  ]
+ },
+ "P6367-Q048": {
+  "motivo": "figura dos vetores Q1 e Q2 (grade) recortada do recorte da pág. 17; símbolos dos vetores escritos em KaTeX; alternativas são imagens",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um corpo esférico passa por um teste estrutural que consiste na detonação de uma carga explosiva em seu interior. Como resultado da explosão, o corpo, que se encontrava em repouso sobre o ponto P, rompe-se em três fragmentos. Na figura, estão desenhados os vetores quantidade de movimento linear, \\(\\vec{Q}_1\\) e \\(\\vec{Q}_2\\), de dois desses fragmentos.\n\n{{imgx:1}}\n\nO vetor quantidade de movimento linear correspondente ao terceiro fragmento, \\(\\vec{Q}_3\\), está representado em:"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Faculdade Bela Vista/2027/P6367/img/Q048_fig.png"
+  ]
+ },
+ "P6367-Q050": {
+  "motivo": "lacunas do texto (linhas desenhadas) escritas como ____ (pág. 17); texto, fontes e título da REDAÇÃO (págs. 18-19) apagados",
+  "statement_sub": [
+   [
+    "valor\\s*\\n\\nao peso da latinha, e quando",
+    "valor ______ ao peso da latinha, e quando"
+   ],
+   [
+    "valor\\s*\\n\\nao peso da esfera",
+    "valor ______ ao peso da esfera"
+   ],
+   [
+    "\\n\\n(\\{\\{fonte:\\d+\\}\\}\\s*)+As lacunas",
+    "\n\nAs lacunas"
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P6367-Q041": {
+  "motivo": "'temperatura' partida em duas linhas com parágrafo duplo: juntada",
+  "texto_sub": [
+   [
+    "tempera-\\n\\ntura",
+    "temperatura"
+   ]
+  ]
+ },
+ "P6368-Q001": {
+  "motivo": "texto-base do ensaio (pág. 3) reconstruído como texto-base próprio (mutirao_bela_vista/tb_comum.py)"
+ },
+ "P6368-Q002": {
+  "motivo": "texto-base do ensaio (pág. 3) reconstruído como texto-base próprio (mutirao_bela_vista/tb_comum.py)"
+ },
+ "P6368-Q003": {
+  "motivo": "texto-base do ensaio (pág. 3) reconstruído como texto-base próprio (mutirao_bela_vista/tb_comum.py)"
+ },
+ "P6368-Q008": {
+  "motivo": "tirinha (pág. 4) recortada como texto-base das Q7-8; conto depois da E virou texto-base das Q9-15",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Leia um trecho do conto.*$",
+    ""
+   ]
+  }
+ },
+ "P6368-Q010": {
+  "motivo": "hífens conferidos: 'madrugada-mente' é exemplo do próprio enunciado; demais são do conto (págs. 5-6)"
+ },
+ "P6368-Q015": {
+  "motivo": "fact sheet depois da E é texto-base das Q16-19 (pág. 7): sai da questão",
+  "apos_alternativas": ""
+ },
+ "P6368-Q019": {
+  "motivo": "texto da Pew (pág. 8) depois da E é texto-base das Q20-21: sai da questão",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Read the text to answer.*$",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(https://cocaberks.org. Adapted.)"
+  ]
+ },
+ "P6368-Q021": {
+  "motivo": "quadrinho (pág. 9) depois da E é texto-base das Q22-23: sai da questão",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Read the comic strip.*$",
+    ""
+   ]
+  }
+ },
+ "P6368-Q030": {
+  "motivo": "cartazes conferidos (pág. 11), fonte no texto"
+ },
+ "P6368-Q033": {
+  "motivo": "charge conferida (pág. 12), fonte no texto"
+ },
+ "P6368-Q039": {
+  "motivo": "pirâmide etária da Índia conferida (pág. 14), fonte no texto"
+ },
+ "P6368-Q050": {
+  "motivo": "texto, fontes e título da REDAÇÃO (págs. 18-19) não são da questão: apagados; conta conferida: (4056−2600)/6,5=224 L → 1680 km (C)",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*\\s*$",
+    ""
+   ]
+  }
+ }
+}
