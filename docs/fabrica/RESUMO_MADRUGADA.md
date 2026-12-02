@@ -60,3 +60,4 @@
 - 02/12 05:25Z: acordada. UFMS (#84) e UFPEL seguem paradas esperando autorização do próprio Matheus (recusam mensagem de outra sessão): registrar. Abertas PUC-RS (117), UNIUBE (118), UNIFADRA (119) e 'pequenas' (120+).
 - 02/12 05:35Z: Casper #112 mesclada (1 prova, 50 q). Sessão 'pequenas': usar um ramo novo por instituição (ex.: claude/fabrica-barrobranco) porque o ramo claude/fabrica-pequenas já foi mesclado.
 - 02/12 05:40Z: UNIFADRA #113 mesclada (3 provas, 120 q).
+- 02/12 05:45Z: Barro Branco #114 mesclada (1 prova, 80 q + versões de idioma).
