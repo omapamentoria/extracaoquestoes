@@ -1,0 +1,277 @@
+{
+ "P6960-Q038": {
+  "motivo": "Setas de equilíbrio (⇌) das três etapas e catalisador Pt sobre a seta da 1ª etapa transcritos da imagem.",
+  "statement_sub": [
+   [
+    "Pt\\s+1ª etapa: 4 NH<sub>3\\(g\\)</sub> \\+ 5 O<sub>2\\(g\\)</sub>\\s+4 NO",
+    "1ª etapa: 4 NH<sub>3(g)</sub> + 5 O<sub>2(g)</sub> ⇌<sup>Pt</sup> 4 NO"
+   ],
+   [
+    "\\+ O<sub>2\\(g\\)</sub>\\s+2 NO<sub>2\\(g\\)</sub>",
+    "+ O<sub>2(g)</sub> ⇌ 2 NO<sub>2(g)</sub>"
+   ],
+   [
+    "H<sub>2</sub>O<sub>\\(l\\)</sub>\\s+2 HNO<sub>3\\(l\\)</sub>",
+    "H<sub>2</sub>O<sub>(l)</sub> ⇌ 2 HNO<sub>3(l)</sub>"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6960-Q047": {
+  "motivo": "Figura da reação movida para logo após 'Observe a reação que segue.', antes das afirmativas, como na prova.",
+  "statement_sub": [
+   [
+    "Sobre a reação, afirma-se que\\s+I\\. se trata de uma síntese por desidratação\\.\\s+\\{\\{img:1\\}\\}\\s+",
+    "{{img:1}}\n\nSobre a reação, afirma-se que\n\nI. se trata de uma síntese por desidratação.\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6962-Q026": {
+  "motivo": "Alternativas A–D estavam coladas no enunciado (com o número da página); separadas e texto limpo.",
+  "statement_sub": [
+   [
+    "\\s+A\\) esternava[\\s\\S]*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "esternava – conserto – repercussão"
+   ],
+   [
+    "B",
+    "externava – conserto – repercurssão"
+   ],
+   [
+    "C",
+    "esternava – concerto – repercurssão"
+   ],
+   [
+    "D",
+    "externava – concerto – repercussão"
+   ]
+  ]
+ },
+ "P6962-Q031": {
+  "motivo": "Removido o texto da folha de Redação (instruções e temas) que veio colado antes do enunciado; fica só a questão de Física.",
+  "statement_sub": [
+   [
+    "\\A[\\s\\S]*?\\*\\*FÍSICA, QUÍMICA E BIOLOGIA\\*\\*\\s+",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6962-Q036": {
+  "motivo": "Tabela da função trabalho transcrita (imagem substituída por tabela); número de página solto apagado; sublinhado removido.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s+Sódio\\s+2,28\\s+Alumínio\\s+4,08\\s+Prata\\s+4,73",
+    "| Metal | \\(\\phi\\) (eV) |\n|---|---|\n| Sódio | 2,28 |\n| Alumínio | 4,08 |\n| Prata | 4,73 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6962-Q042": {
+  "motivo": "Tabela conferida com a imagem (correta); removido o traço de sublinhado colado na alternativa D.",
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6962-Q064": {
+  "motivo": "Quebras de linha no meio das frases (e hifenização de fim de linha) do texto corrigidas.",
+  "texto_sub": [
+   [
+    "-\\n\\n(?=[a-zà-ú])",
+    ""
+   ],
+   [
+    "(?<=[a-zç,])\\n\\n(?=[a-zà-ú])",
+    " "
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6965-Q016": {
+  "motivo": "Alternativas transcritas da imagem (potência ao quadrado e frações com fatoriais); resíduos de símbolos de parênteses removidos.",
+  "statement_sub": [
+   [
+    "\\s*<sup>2</sup>\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\left(\\frac{10!}{5!}\\right)^{2} \\cdot \\frac{15!}{25!}\\)"
+   ],
+   [
+    "B",
+    "\\(2 \\cdot \\frac{10!}{5!} \\cdot \\frac{15!}{25!}\\)"
+   ],
+   [
+    "C",
+    "\\(\\left(\\frac{5!}{10!}\\right)^{2} \\cdot \\frac{25!}{15!}\\)"
+   ],
+   [
+    "D",
+    "\\(2 \\cdot \\frac{5!}{10!} \\cdot \\frac{25!}{15!}\\)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6965-Q017": {
+  "motivo": "Gráfico da alternativa A (img 1) estava solto no enunciado com número de página; movido para a alternativa A.",
+  "statement_sub": [
+   [
+    "\\s+9\\s+\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}",
+   "D": "{{img:4}}"
+  }
+ },
+ "P6965-Q030": {
+  "motivo": "Apagado o texto da folha de Redação que veio depois das alternativas.",
+  "apos_alternativas": ""
+ },
+ "P6965-Q031": {
+  "motivo": "Removido o texto da folha de Redação (instruções e temas) que veio colado antes do enunciado; fica só a questão de Física.",
+  "statement_sub": [
+   [
+    "\\A[\\s\\S]*?\\*\\*FÍSICA, QUÍMICA E BIOLOGIA\\*\\*\\s+",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6965-Q032": {
+  "motivo": "Tabela conferida com a imagem (correta).",
+  "texto_sub": [
+   [
+    "Linha",
+    "Linha"
+   ]
+  ]
+ },
+ "P6965-Q039": {
+  "motivo": "Seta de reação (→) transcrita; sublinhado solto apagado.",
+  "statement_sub": [
+   [
+    "<sub>\\(aq\\)</sub>[^\\w<*]*\\*\\*\\*z\\*\\*\\*",
+    "<sub>(aq)</sub> → ***z***"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6965-Q041": {
+  "motivo": "Sequência de equações com as setas (→) numeradas I, II e III sobre elas transcrita da imagem.",
+  "statement_sub": [
+   [
+    "\\*\\*I\\*\\*\\s+\\*\\*II\\*\\*\\s+\\*\\*III\\*\\*\\s+H<sub>2\\(g\\)</sub>[^\\n]*",
+    "H<sub>2(g)</sub> + ½ O<sub>2(g)</sub> →<sup>**I**</sup> H<sub>2</sub>O<sub>(g)</sub> →<sup>**II**</sup> H<sub>2</sub>O<sub>(l)</sub> + NaCl<sub>(s)</sub> →<sup>**III**</sup> Na<sup>+</sup><sub>(aq)</sub> + Cl<sup>-</sup><sub>(aq)</sub>"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6965-Q042": {
+  "motivo": "Setas de equilíbrio (⇌) da equação transcritas da imagem.",
+  "statement_sub": [
+   [
+    "CO<sub>2\\(aq\\)</sub> \\+ H<sub>2</sub>O<sub>\\(l\\)</sub>[^\\w<]*H<sub>2</sub>CO<sub>3\\(aq\\)</sub>[^\\w<]*H<sup>\\+</sup>",
+    "CO<sub>2(aq)</sub> + H<sub>2</sub>O<sub>(l)</sub> ⇌ H<sub>2</sub>CO<sub>3(aq)</sub> ⇌ H<sup>+</sup>"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6965-Q047": {
+  "motivo": "Tabela de alternativas (colunas I, II, III) transcrita como alternativas A–D; cabeçalhos soltos removidos do enunciado.",
+  "statement_sub": [
+   [
+    "\\s+\\*\\*I\\*\\*\\s+\\*\\*II\\*\\*\\s+\\*\\*III\\*\\*\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "anelídeo – porífero – mamífero"
+   ],
+   [
+    "B",
+    "cnidário – anelídeo – mamífero"
+   ],
+   [
+    "C",
+    "cnidário – artrópode – anelídeo"
+   ],
+   [
+    "D",
+    "molusco – anelídeo – artrópode"
+   ]
+  ]
+ },
+ "_fora": {
+  "P6960-Q032": "figura do gráfico T x t extraída só como o segmento de reta, sem eixos/escala; não dá para reproduzir com fidelidade",
+  "P6965-Q007-ING": "alternativa D cortada na imagem (recorte termina no topo da D); não legível com certeza",
+  "P6965-Q009-ESP": "emojis das proposições desenhados em imagem pequena, não legíveis/identificáveis com certeza",
+  "P6965-Q034": "figura dos condutores dividida em duas imagens (i e 2i) sem o ponto P e a linha tracejada; figura incompleta"
+ }
+}

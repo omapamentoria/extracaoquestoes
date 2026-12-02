@@ -1,0 +1,281 @@
+{
+ "_fora": {
+  "P6958-Q044": "estruturas dos ácidos graxos (desenho em tabela) não extraídas como imagem; sem a figura não dá para transcrever a tabela com certeza",
+  "P6960-Q011": "figura da mesa de bilhar extraída partida em dois pedaços (img2 inclui a alternativa A) e enunciado/alternativas embaralhados; precisa reextrair o recorte inteiro"
+ },
+ "P6908-Q004": {
+  "motivo": "vetores (seta sobre P, E, T) transcritos; número solto e linha de sublinhado removidos",
+  "statement_sub": [
+   [
+    "\\n\\n1\\n\\nConsiderando que as forças que atuam na esfera\\n\\n[\\s\\S]*?alternativa",
+    "\n\nConsiderando que as forças que atuam na esfera sejam o peso (\\(\\vec{P}\\)), o empuxo (\\(\\vec{E}\\)) e a tensão (\\(\\vec{T}\\)), a alternativa"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6908-Q010": {
+  "motivo": "tabela Próton/Nêutron transcrita nas alternativas; imagem da tabela e rótulos soltos removidos do enunciado",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\n\\*\\*Próton\\*\\*  \\n\\*\\*Nêutron\\*\\*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "Próton: *up; up; down*; Nêutron: *up; up; up*",
+   "B": "Próton: *down; down; down*; Nêutron: *up; down; down*",
+   "C": "Próton: *up; down; down*; Nêutron: *up; up; down*",
+   "D": "Próton: *up; up; down*; Nêutron: *up; down; down*",
+   "E": "Próton: *up; down; down*; Nêutron: *down; down; down*"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6911-Q019": {
+  "motivo": "tabela (área, região, características) transcrita nas alternativas; hífen de fim de linha; imagem da tabela removida",
+  "statement_sub": [
+   [
+    "anali- se",
+    "analise"
+   ],
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\nD\\) 4 do Centro[\\s\\S]*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Área 1 – Região Ocidental - Xinjiang – Baixa industrialização e população de origem muçulmana"
+   ],
+   [
+    "B",
+    "Área 2 – Região Tibete – Conflitos étnicos e políticos, incentivos do governo de Pequim à natalidade e à migração de chineses de outras regiões"
+   ],
+   [
+    "C",
+    "Área 3 – Região Leste - Litoral – Maior densidade demográfica, área de intensa industrialização"
+   ],
+   [
+    "D",
+    "Área 4 – Região Planícies do Centro Oeste – Amplas planícies com sedimentos férteis, maior celeiro agrícola do país"
+   ],
+   [
+    "E",
+    "Área 5 – Região Sudeste – Regiões administrativas especiais, cidades com maior grau de liberdade política e econômica"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6915-Q043": {
+  "motivo": "parênteses grandes e fração da sequência b_n transcritos",
+  "statement_sub": [
+   [
+    "sequências numéricas[\\s\\S]*?onde n ≥ 1\\.",
+    "sequências numéricas\n\na<sub>n</sub> = (3x – 9, 4x – 9, 5x – 9, ...) e b<sub>n</sub> = (\\(\\frac{1}{x^{4}}\\), \\(\\frac{1}{x^{2}}\\), 1, ...),\n\nonde n ≥ 1."
+   ]
+  ]
+ },
+ "P6958-Q011": {
+  "motivo": "fórmula P = 1.960 · 2^(t/5) transcrita; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\*P = 1\\.960 2 <sup>t/5</sup>\\*",
+    "\\(P = 1.960 \\cdot 2^{t/5}\\)"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6958-Q013": {
+  "motivo": "número de página solto removido; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\n\\n6\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{img:1}}"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6958-Q015": {
+  "motivo": "número de página solto removido; cos β transcrito; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\n\\n7\\n\\nA distância",
+    "\n\nA distância"
+   ],
+   [
+    "Considere cosβ ≅ 0,8\\.",
+    "Considere \\(\\cos\\beta \\cong 0{,}8\\)."
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6958-Q019": {
+  "motivo": "gráfico de pizza conferido contra a imagem; apenas sublinhado removido da alternativa D",
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6958-Q020": {
+  "motivo": "sistemas de inequações (chaves) transcritos nas alternativas; resto de chave solto e rodapé removidos",
+  "statement_sub": [
+   [
+    "\\n\\n40\\*x\\* \\+ 50\\*y\\* ≤8\\.800\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{cases} 40x + 50y \\le 8.800 \\\\ 2{,}5x + 3y \\ge 540 \\end{cases}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{cases} 40x + 50y \\ge 8.800 \\\\ 2{,}5x + 3y \\ge 540 \\end{cases}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{cases} 40x + 50y \\le 8.800 \\\\ 2{,}5x + 3y \\le 540 \\end{cases}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{cases} 40x + 50y \\ge 8.800 \\\\ 2{,}5x + 3y \\le 540 \\end{cases}\\)"
+   ]
+  ],
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6958-Q029": {
+  "motivo": "texto solto (instrução da questão 30) depois das alternativas removido; sublinhado removido",
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6958-Q030": {
+  "motivo": "trecho da página de Redação (número de página, título e instruções) removido do fim da alternativa D e do pós-alternativas",
+  "alt_sub": {
+   "D": [
+    "\\s*12 \\*\\*R E D A Ç Ã O\\*\\*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6958-Q031": {
+  "motivo": "sobra da página de Redação (rodapé, temas e imagem) removida do início do enunciado; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\A[\\s\\S]*?(?=Em uma estrada plana)",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6958-Q037": {
+  "motivo": "rótulo solto i1 da figura removido do fim do enunciado; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\n\\ni<sub>1</sub>\\Z",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6958-Q042": {
+  "motivo": "dados (semirreações e potenciais) transcritos com seta de reação; rótulos soltos \"0\" removidos; sublinhado removido",
+  "statement_sub": [
+   [
+    "Dados: Potencial padrão de redução[\\s\\S]*?Com base na figura, são feitas",
+    "Dados: Potencial padrão de redução\n\nCu<sup>2+</sup><sub>(aq)</sub> + 2e<sup>–</sup> → Cu<sub>(s)</sub>  *E*<sup>0</sup><sub>*red*</sub> = +0,34 V\n\n2 H<sub>2</sub>O<sub>(l)</sub> + 2e<sup>–</sup> → H<sub>2(g)</sub> + 2 OH<sup>–</sup><sub>(aq)</sub>  *E*<sup>0</sup><sub>*red*</sub> = -0,83 V\n\nO<sub>2(g)</sub> + 4H<sup>+</sup><sub>(aq)</sub> + 4e<sup>–</sup> → 2H<sub>2</sub>O<sub>(l)</sub>  *E*<sup>0</sup><sub>*red*</sub> = +1,23 V\n\n{{img:1}}\n\nCom base na figura, são feitas"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6958-Q043": {
+  "motivo": "estruturas (a)–(d) postas na ordem e rotuladas (imagem 2 é o (a), imagem 1 é o (b), imagem 3 já traz (c)); número de página solto removido; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n\\{\\{img:2\\}\\}\\n\\n\\(\\*\\*a\\*\\*\\)  \\n\\(\\*\\*b\\*\\*\\)\\n\\n\\{\\{img:3\\}\\}\\n\\n\\{\\{img:4\\}\\}\\n\\n\\(\\*\\*d\\*\\*\\)\\n\\n18 Sobre",
+    "{{img:2}}\n\n(**a**)\n\n{{img:1}}\n\n(**b**)\n\n{{img:3}}\n\n{{img:4}}\n\n(**d**)\n\nSobre"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6960-Q030": {
+  "motivo": "trecho da página de Redação removido do pós-alternativas",
+  "apos_alternativas": ""
+ },
+ "P6960-Q031": {
+  "motivo": "sobra da página de Redação (rodapé, temas e imagem) removida do início do enunciado; sublinhado removido",
+  "statement_sub": [
+   [
+    "\\A[\\s\\S]*?(?=Duas partículas idênticas)",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ }
+}
