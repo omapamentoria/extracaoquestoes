@@ -141,3 +141,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UNEB (parte 99, PR #91):** publicada parcial. Fora: 2023 dia 1 e dia 2 (texto-base/idioma e revisão visual) e 2024 dia 1 e dia 2 (sem gabarito oficial). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
 ## UEMG — 02/12/2026
 - 15 provas objetivas completas (858 questões, parte 95, ids 1310000+), PR #90 no Banco `claude/fabrica-uemg`. Fora: 2009, 2010 (1º), 2018, 2019, 2022–2025 (duas colunas, livreto ou gabarito escaneado). Ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+- **UESB (parte 98, PR #93):** publicada parcial. Fora: 2020 e 2024 (dias 1 e 2): textos-base/alternativas (2020) e PDF com texto embaralhado + revisão visual (2024). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
