@@ -1,1 +1,536 @@
-{}
+{
+ "P9627-Q006": {
+  "motivo": "seta de metamorfose lida no recorte: larva → pupa → imago",
+  "alt_sub": {
+   "D": [
+    "larva\\s*\\W?\\s*pupa\\s*\\W?\\s*imago",
+    "larva \\(\\rightarrow\\) pupa \\(\\rightarrow\\) imago"
+   ]
+  }
+ },
+ "P9631-Q014": {
+  "motivo": "semirreações e valores de E° lidos no recorte; tabela reconstruída",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Tendo-se conhecimento das semi-reações e dos respectivos valores dos potenciais padrão de redução (\\(E^{o}_{red}\\)) é possível saber se uma reação de oxi-redução irá ocorrer espontaneamente ou não. Abaixo são dadas cinco reações não balanceadas, as semi-reações envolvidas e os respectivos \\(E^{o}_{red}\\).\n\nI. Au<sup>3+</sup> + Cu → Au + Cu<sup>2+</sup>\nII. Fe<sup>2+</sup> + Sn → Fe + Sn<sup>2+</sup>\nIII. Ag<sup>+</sup> + Ni → Ag + Ni<sup>2+</sup>\nIV. H<sup>+</sup> + Zn → H<sub>2</sub> + Zn<sup>2+</sup>\nV. I<sub>2</sub> + Cd → I<sup>-</sup> + Cd<sup>2+</sup>\n\n| semi-reação | E<sup>o</sup><sub>red</sub> (V) | semi-reação | E<sup>o</sup><sub>red</sub> (V) |\n|---|---|---|---|\n| Au<sup>3+</sup> + 3e → Au | + 1,50 | Sn<sup>2+</sup> + 2e → Sn | - 0,14 |\n| Ag<sup>+</sup> + 1e → Ag | + 0,8 | Ni<sup>2+</sup> + 2e → Ni | - 0,24 |\n| I<sub>2</sub> + 2e → 2 I<sup>-</sup> | + 0,54 | Cd<sup>2+</sup> + 2e → Cd | - 0,40 |\n| Cu<sup>2+</sup> + 2e → Cu | + 0,34 | Fe<sup>2+</sup> + 2e → Fe | - 0,44 |\n| 2H<sup>+</sup> + 2e → H<sub>2</sub> | 0 | Zn<sup>2+</sup> + 2e → Zn | - 0,76 |\n\nA única reação que NÃO ocorrerá espontaneamente será a de número"
+   ]
+  ]
+ },
+ "P9631-Q021": {
+  "motivo": "representação do núcleo filho e do núcleo pai lida no recorte",
+  "alternativas": {
+   "E": "Na emissão da partícula beta o núcleo filho terá a representação \\({}_{Z+1}^{A}Y\\), pois o núcleo pai tem a seguinte representação \\({}_{Z}^{A}X\\)."
+  }
+ },
+ "P9631-Q022": {
+  "motivo": "símbolo ΔH das reações lido no recorte (alternativas conferidas sem símbolo faltando)",
+  "statement_sub": [
+   [
+    "H = - 285,8",
+    "\\\\(\\\\Delta H\\\\) = - 285,8"
+   ],
+   [
+    "H = - 1411,0",
+    "\\\\(\\\\Delta H\\\\) = - 1411,0"
+   ],
+   [
+    "H = - 1560,0",
+    "\\\\(\\\\Delta H\\\\) = - 1560,0"
+   ]
+  ]
+ },
+ "P9631-Q023": {
+  "motivo": "tabela de leis de velocidade reconstruída a partir do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na tabela abaixo temos as leis de velocidades e as constantes de velocidades de algumas reações:\n\n| Reação | Lei de velocidade | Temperatura (K) | Constante de velocidade |\n|---|---|---|---|\n| **H<sub>2</sub> + I<sub>2</sub> → 2HI** | k[H<sub>2</sub>][I<sub>2</sub>] | 600 | 4,4 x 10<sup>-4</sup> L mol<sup>-1</sup> s<sup>-1</sup> |\n| **2HI → H<sub>2</sub> + I<sub>2</sub>** | k[HI]<sup>2</sup> | 600 | 9,7 x 10<sup>-6</sup> L mol<sup>-1</sup> s<sup>-1</sup> |\n| **2 NO<sub>2</sub> → 2NO + O<sub>2</sub>** | k[NO<sub>2</sub>]<sup>2</sup> | 600 | 0,54 L mol<sup>-1</sup> s<sup>-1</sup> |\n\nConsiderando a concentração de todos os reagentes de 0,1 mol L<sup>-1</sup>, assinale a alternativa INCORRETA."
+   ]
+  ],
+  "alternativas": {
+   "B": "Dentre as reações acima a de menor velocidade é a **H<sub>2</sub> + I<sub>2</sub> → 2HI.**"
+  }
+ },
+ "P9631-Q024": {
+  "motivo": "tabela de pressões parciais (A, B, C) reconstruída; título da tabela periódica removido da alternativa E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A lei da ação das massas estabelece que no equilíbrio a composição da mistura de reação é uma constante. Assim, a reação 2SO<sub>2</sub>(g)+O<sub>2</sub>(g) ↔ 2SO<sub>3</sub> (g) possui constante de equilíbrio de 5x10<sup>-2</sup>. Sabendo que em quatro estudos diferentes foram obtidos os valores mostrados na tabela abaixo. Assinale a resposta INCORRETA.\n\n| pSO<sub>2</sub> (bar) | pO<sub>2</sub> (bar) | pSO<sub>3</sub> (bar) |\n|---|---|---|\n| 5,0x10<sup>-2</sup> | 4,0x10<sup>-2</sup> | 5,0x10<sup>-4</sup> |\n| 4,0x10<sup>-3</sup> | A | 8,0x10<sup>-4</sup> |\n| B | 5,0x10<sup>-2</sup> | 5,0x10<sup>-2</sup> |\n| 0,1 | 0,2 | C |"
+   ]
+  ],
+  "alternativas": {
+   "E": "Ao aumentarmos a quantidade de um dos reagentes o equilíbrio químico é perturbado e para reduzir esta perturbação mais produto deve ser produzido (princípio de Le Chatalier)."
+  }
+ },
+ "P9633-Q017": {
+  "motivo": "cadeia de decaimento com números atômicos e de massa lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o seguinte decaimento radiativo \\({}^{218}_{84}Po \\rightarrow {}^{214}_{82}Pb \\rightarrow {}^{214}_{83}Bi \\rightarrow {}^{214}_{84}Po \\rightarrow {}^{210}_{82}Pb \\rightarrow {}^{210}_{83}Bi\\). Assinale a sequência correta de partículas emitidas."
+   ]
+  ]
+ },
+ "P9633-Q020": {
+  "motivo": "esquema da reação lido no recorte: CH3-CH2OH (1) -Cat-> CH2=CH2 (2) -> [-CH2-CH2-]n (3)",
+  "statement_sub": [
+   [
+    "(?s)Cat\\n\\n\\*\\*CH<sub>3</sub>.*?\\{\\{img:1\\}\\}",
+    "\\\\(\\\\underset{1}{\\\\mathrm{CH_3{-}CH_2OH}}\\\\ \\\\xrightarrow{\\\\text{Cat}}\\\\ \\\\underset{2}{\\\\mathrm{CH_2{=}CH_2}}\\\\ \\\\longrightarrow\\\\ \\\\underset{3}{\\\\mathrm{[{-}CH_2{-}CH_2{-}]_n}}\\\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9635-Q014": {
+  "motivo": "equações de decaimento do Rn com partículas lidas no recorte",
+  "alternativas": {
+   "A": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + \\gamma\\).",
+   "B": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + \\beta\\).",
+   "C": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + \\alpha\\).",
+   "D": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + 2\\beta\\).",
+   "E": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + 2\\alpha\\)."
+  }
+ },
+ "P9637-Q020": {
+  "motivo": "unidade da alternativa E é μJ (não J), lida no recorte",
+  "alternativas": {
+   "E": "O trabalho realizado pela força elétrica, quando uma carga pontual de 1,0 nC é transportada de B para D passando por C, é igual a 0,72 μJ."
+  }
+ },
+ "P9637-Q021": {
+  "motivo": "μF, μC e μJ lidos no recorte",
+  "statement_sub": [
+   [
+    "2,00 μ F",
+    "2,00 μF"
+   ],
+   [
+    "60,0 μ C",
+    "60,0 μC"
+   ],
+   [
+    "\\n\\nμ VI\\. A energia armazena no capacitor C é igual a 900 J\\.",
+    "\nVI. A energia armazena no capacitor C é igual a 900 μJ."
+   ]
+  ]
+ },
+ "P9637-Q036": {
+  "motivo": "fórmulas HBr, KBrO, Br2, KBrO3 e KBrO4 lidas no recorte (cabeçalho QUÍMICA removido)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os estados de oxidação do bromo nas substâncias HBr, KBrO, Br<sub>2</sub>, KBrO<sub>3</sub> e KBrO<sub>4</sub> são, respectivamente,"
+   ]
+  ]
+ },
+ "P9637-Q039": {
+  "motivo": "fórmulas moleculares das alternativas B a E lidas no recorte",
+  "alternativas": {
+   "B": "C<sub>18</sub>H<sub>36</sub>O<sub>2</sub>",
+   "C": "C<sub>18</sub>H<sub>34</sub>O<sub>2</sub>",
+   "D": "C<sub>18</sub>H<sub>32</sub>O<sub>2</sub>",
+   "E": "C<sub>18</sub>H<sub>30</sub>O<sub>2</sub>"
+  }
+ },
+ "P9637-Q041": {
+  "motivo": "densidade 2,4 g/cm³ lida no recorte",
+  "statement_sub": [
+   [
+    "de\\n\\n3  \\n2,4 g/cm \\.",
+    "de 2,4 g/cm<sup>3</sup>."
+   ]
+  ]
+ },
+ "P9637-Q037": {
+  "motivo": "texto conferido com o recorte; apenas junta a quebra de linha",
+  "statement_sub": [
+   [
+    "de\\n\\num alceno",
+    "de um alceno"
+   ]
+  ]
+ },
+ "P9639-Q020": {
+  "motivo": "unidade μC nas alternativas D e E lida no recorte",
+  "alt_sub": {
+   "D": [
+    "μ\\s*C",
+    "μC"
+   ],
+   "E": [
+    "μ\\s*C",
+    "μC"
+   ]
+  }
+ },
+ "P9639-Q039": {
+  "motivo": "enunciado completo e reações com ΔH lidos no recorte (texto estava cortado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Universidade de São Paulo (USP) anunciou, na tarde do dia 20/03/2014, que os alunos dos cursos da Escola de Artes, Ciências e Humanidades, localizada no campus da Zona Leste de São Paulo, iniciarão as aulas no dia 24/03/2014, mas alocados em prédios de outro campus da USP, em uma Fatec e em uma universidade privada. O motivo é o fato de o campus da USP Leste ainda estar interditado, depois que foram encontrados vestígios de gás metano e substâncias cancerígenas no terreno do local” (http://g1.globo.com/educacao/noticia). O gás metano pode ser originado da decomposição de matéria orgânica presente principalmente em lixões e aterro sanitário e é altamente prejudicial ao meio ambiente. Desta forma, costuma-se queimar esse gás, promovendo a sua combustão. No entanto, durante a queima pode ocorrer uma combustão incompleta, gerando CO, um gás altamente tóxico. Determine o valor do \\(\\Delta H\\) para a combustão incompleta do metano, a partir dos dados de \\(\\Delta H\\) das reações apresentadas abaixo.\n\n\\(\\mathrm{CH_{4(g)} + 3/2\\ O_{2(g)} \\rightarrow CO_{(g)} + 2\\ H_2O_{(g)}}\\)  \\(\\Delta H = ?\\)\n\n\\(\\mathrm{CH_{4(g)} + 2\\ O_{2(g)} \\rightarrow CO_{2(g)} + 2\\ H_2O_{(g)}}\\)  \\(\\Delta H = -890{,}4\\) kJ/mol\n\n\\(\\mathrm{2CO_{(g)} + O_{2(g)} \\rightarrow 2CO_{2(g)}}\\)  \\(\\Delta H = -283\\) kJ/mol"
+   ]
+  ]
+ },
+ "P9649-Q016": {
+  "motivo": "raiz de 2 na alternativa A lida no recorte",
+  "alternativas": {
+   "A": "O torque gerado por **F** tem módulo igual a \\(2{,}5\\sqrt{2}\\) N.m e orientação paralela à **F**."
+  }
+ },
+ "P9649-Q021": {
+  "motivo": "enunciado completo e unidades dos dados lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma jarra térmica com aquecimento elétrico e paredes adiabáticas pode ser utilizada para aquecer líquidos em seu interior utilizando um elemento resistivo que aquece devido ao Efeito Joule. Considere uma jarra térmica com aquecimento elétrico, projetada para operar a uma tensão de 100,0 V e corrente elétrica de 4,0 A através de seu elemento resistivo para produzir aquecimento. Deseja-se aquecer 0,50 litros de água da temperatura inicial de 15,0 °C até a temperatura final de 95,0 °C. Considere que não há troca de calor através das paredes da jarra e que o calor gerado pelo elemento resistivo é integralmente transferido para o líquido. Assinale a alternativa que mostra CORRETAMENTE o tempo necessário para causar esta variação de temperatura na água.\n\nDados: calor específico da água, \\(c = 1{,}00\\ \\frac{cal}{g\\,°C} = 4{,}20\\ \\frac{J}{g\\,°C}\\); densidade da água, \\(\\rho = 1{,}00\\ \\frac{g}{cm^3} = 1000\\ \\frac{kg}{m^3}\\)"
+   ]
+  ]
+ },
+ "P9649-Q036": {
+  "motivo": "enunciado e funções f(n) lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um supermercado faz uma promoção em um produto que custa \\(p\\) reais a unidade, da seguinte forma: na compra da segunda unidade, tem-se 50% de desconto e, assim sucessivamente, em todas as unidades pares compradas, ou seja, na quarta (sexta, oitava...) unidade há 50% de desconto. Assim, é INCORRETO afirmar"
+   ]
+  ],
+  "alternativas": {
+   "A": "uma função \\(f\\) que descreve o preço a pagar, \\(f(n)\\), na compra de \\(n\\) unidades, com \\(n\\) par, é \\(f(n) = \\frac{3n}{4}p\\).",
+   "B": "uma função \\(f\\) que descreve o preço a pagar, \\(f(n)\\), na compra de \\(n\\) unidades, com \\(n\\) ímpar, é \\(f(n) = \\left(\\frac{3n}{4} + \\frac{1}{4}\\right)p\\).",
+   "C": "uma função que descreve o preço a pagar, \\(f(n)\\), na compra de \\(n\\) unidades, com \\(n\\) natural qualquer, é \\(f(n) = \\left(\\frac{1+n}{2}\\right)p\\)."
+  }
+ },
+ "P9649-Q037": {
+  "motivo": "frações das alternativas A, B e C lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\frac{12}{50}\\).",
+   "B": "\\(\\frac{13}{50}\\).",
+   "C": "\\(\\frac{14}{50}\\)."
+  }
+ },
+ "P9649-Q039": {
+  "motivo": "polinômio, raízes e soma dos coeficientes lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As raízes do polinômio \\(P(x) = x^4 + bx^3 + cx^2 + dx + e\\), são iguais a \\(i\\), \\(-i\\), 3 e \\(\\frac{1}{2}\\). Sobre \\(P(x)\\), pode-se então afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "a soma dos coeficientes é igual a \\(\\frac{7}{2}\\).",
+   "B": "os coeficientes \\(b\\), \\(c\\), \\(d\\) e \\(e\\) são números inteiros pares.",
+   "C": "o coeficiente \\(e\\) é múltiplo de 3.",
+   "D": "os coeficientes \\(b\\), \\(c\\), \\(d\\) e \\(e\\) são números racionais.",
+   "E": "os coeficientes \\(b\\), \\(c\\), \\(d\\) e \\(e\\) não são números reais."
+  }
+ },
+ "P9649-Q040": {
+  "motivo": "A_1 do enunciado e expressões das alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    ":<sub>!</sub> é a área",
+    "\\\\(A_1\\\\) é a área"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{A_1}{3}\\left(\\frac{4^{30}-1}{4^{29}}\\right)\\).",
+   "B": "\\(A_1\\left(\\frac{4^{30}-1}{4^{29}}\\right)\\).",
+   "C": "\\(\\frac{A_1}{4}\\left(\\frac{2^{30}-1}{2^{29}}\\right)\\).",
+   "D": "\\(\\frac{A_1}{2}\\left(\\frac{4^{30}-1}{4^{29}}\\right)\\).",
+   "E": "\\(A_1\\left(\\frac{2^{30}-1}{2^{29}}\\right)\\)."
+  }
+ },
+ "P9649-Q041": {
+  "motivo": "função p(t) lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma área de proteção ambiental existe uma população de coelhos. Com o aumento natural da quantidade de coelhos, há muita oferta de alimento para os predadores. Os predadores com a oferta de alimento também aumentam seu número e abatem mais coelhos. O número de coelhos volta então a cair. Forma-se assim um ciclo de oscilação do número de coelhos nesta reserva. Considerando-se que a população \\(p(t)\\) de coelhos fica bem modelada por \\(p(t) = 1000 - 250\\,\\mathrm{sen}\\left(\\frac{2\\pi t}{360}\\right)\\), sendo \\(t \\geq 0\\) a quantidade de dias decorridos, e o argumento da função seno é medido em radianos, pode-se afirmar que"
+   ]
+  ]
+ },
+ "P9649-Q042": {
+  "motivo": "retas e alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas retas \\(y = ax\\) e \\(y = bx + c\\), com \\(a\\), \\(b\\) e \\(c\\) constantes reais, encontram-se no ponto \\((3,2)\\). Sabe-se ainda que \\(b = -3a\\). Assim, é CORRETO afirmar que as equações das retas são"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = \\frac{2}{3}x\\) e \\(y = -2x + 8\\).",
+   "B": "\\(y = \\frac{3}{2}x\\) e \\(y = -3x + 2\\).",
+   "C": "\\(y = \\frac{2}{3}x\\) e \\(y = -3x + 2\\).",
+   "D": "\\(y = -x\\) e \\(y = 3x - 3\\).",
+   "E": "\\(y = 3x\\) e \\(y = -9x + 2\\)."
+  }
+ },
+ "P9637-Q038": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\AUma\\ amostra\\ desconhecida\\ ",
+    "Uma amostra desconhecida "
+   ]
+  ]
+ },
+ "P9637-Q040": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\ARecentemente,\\ uma\\ fonte\\ d",
+    "Recentemente, uma fonte d"
+   ]
+  ]
+ },
+ "P9637-Q047": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\AAssinale\\ a\\ alternativa\\ CO",
+    "Assinale a alternativa CO"
+   ]
+  ]
+ },
+ "P9639-Q036": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\A\\*\\*QUÍMICA\\*\\*",
+    "**QUÍMICA**"
+   ]
+  ]
+ },
+ "_fora": {
+  "P9627-Q016": "estruturas químicas (projeções de Fischer de glicose e frutose) são desenho; sem a imagem o enunciado fica ilegível (e alternativas A e D são idênticas na prova)",
+  "P9627-Q019": "estruturas químicas desenhadas (glicina, eritrose, glicerol) necessárias para a questão; texto não reproduz a figura",
+  "P9633-Q016": "imagem 2 (produto) cortada: falta o HO e a figura está partida em pedaços; não dá para consertar por texto",
+  "P9631-Q015": "alternativas são estruturas desenhadas; E sem imagem",
+  "P9631-Q017": "alternativas são estruturas desenhadas; A e D sem imagem",
+  "P9635-Q021": "alternativas são estruturas desenhadas; A sem imagem",
+  "P9647-Q015": "alternativas são gráficos desenhados (cinco gráficos); não transcritas"
+ },
+ "P9627-Q017": {
+  "motivo": "figura conferida no recorte (esquema A -> B + C; '+' e 'C' são partes do esquema)"
+ },
+ "P9627-Q022": {
+  "motivo": "figura conferida no recorte ('(B)' é rótulo do produto)"
+ },
+ "P9633-Q015": {
+  "motivo": "figura/tabela conferida no recorte (pKa e reações conferem)"
+ },
+ "P9635-Q019": {
+  "motivo": "figura após a alternativa E pertence à questão 20; enunciado e alternativas conferem"
+ },
+ "P9637-Q034": {
+  "motivo": "figura após a alternativa E pertence à questão 35; texto confere"
+ },
+ "P9637-Q045": {
+  "motivo": "figura após a alternativa E é decoração/outra questão; texto confere"
+ },
+ "P9639-Q031": {
+  "motivo": "figura após a alternativa E pertence à questão seguinte; texto confere"
+ },
+ "P9639-Q034": {
+  "motivo": "figuras após a alternativa E pertencem à questão seguinte; texto confere"
+ },
+ "P9637-Q012": {
+  "motivo": "hífens conferidos no recorte: aplicando-as, conservar-se, fazendo-as são hífens da palavra; sem quebra errada"
+ },
+ "P9649-Q001": {
+  "motivo": "hífen da URL e de 'para-humanos' conferidos no recorte; texto confere"
+ },
+ "P9649-Q015": {
+  "motivo": "hífens (ação-reação) conferidos no recorte; texto confere"
+ },
+ "P9649-Q029": {
+  "motivo": "'mão-de-obra' é palavra composta (hífens mantidos); texto confere"
+ },
+ "P9631-Q019": {
+  "motivo": "imagem 1 é a questão 20 (outra questão) colada por engano; enunciado e alternativas conferem",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9639-Q004": {
+  "motivo": "imagem 1 é a questão 5 (outra questão); enunciado e alternativas conferem",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9635-Q010": {
+  "motivo": "enunciado reescrito do recorte (começava cortado); alternativas B e C são idênticas no impresso (Aninha e Paulo), copiadas fielmente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No tratamento da Gripe A (sinônimos: Influenza H1N1 ou Gripe suína) é utilizado o medicamento antiviral conhecido como Tamiflu (Roche®). O princípio ativo do medicamento é o fosfato de oseltamivir. Abaixo transcrevemos o mecanismo de ação deste medicamento:\n\n“O fosfato de oseltamivir é uma pró-droga do carboxilato de oseltamivir, um inibidor potente e seletivo das enzimas neuraminidases do vírus da gripe, que são glicoproteínas encontradas na superfície do vírus. A atividade da enzima viral, neuraminidase, é importante tanto para a entrada do vírus em células não infectadas quanto para a liberação de partículas virais formadas recentemente de células infectadas e a expansão posterior do vírus infeccioso no organismo. O carboxilato de oseltamivir reduz a proliferação de ambos os vírus das gripes A e B pela inibição da liberação de vírus infecciosos de células infectadas.”\n\nhttp://www.medicinanet.com.br/bula/4898/tamiflu.htm.\n\nNa aula de Biologia, a professora pediu para os alunos relacionarem as informações da bula com os conhecimentos que os alunos tinham sobre os vírus. O seguinte diálogo aconteceu na sala de aula:\n\nAninha: *- Os vírus são organismos celulares que causam várias doenças nos animais e também nas plantas.*  \nPaulo: *- A infecção viral tem início quando proteínas presentes na superfície do vírus ligam-se, de maneira específica, em receptores na membrana plasmática da célula hospedeira.*  \nAninha: *- E, dentro do nosso organismo, os vírus iniciam a produção de novos vírus diretamente a partir do RNA da célula hospedeira.*  \nClara: *- A bula diz que a neuraminidase é uma glicoproteína encontrada na superfície do vírus. Logo, o vírus da gripe é envelopado ou encapsulado, isto é, apresenta um envoltório proteico externo ao nucleocapsídeo.*  \nJoão: *- Os vírus são parasitas intracelulares obrigatórios. Assim ao impedir que novas células sejam infectadas impede-se que novos vírus sejam produzidos.*  \nPedro: *- Aninha só errou ao dizer que vírus são células. Eles são acelulares.*\n\nEstão corretos"
+   ]
+  ]
+ },
+ "P9637-Q042": {
+  "motivo": "alternativas lidas na tabela do recorte; imagem 1 e 'SOCIOLOGIA' são lixo",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Atualmente, encontra-se no mercado álcool grau 46<sup>o</sup> INPM. Esta medida baseia-se na porcentagem, em massa, de álcool presente na mistura. Para a mesma, pode-se afirmar que as concentrações de água e álcool, em mol L<sup>-1</sup>, estão apresentadas respectivamente abaixo. Para efeito de cálculos, considere a densidade da solução acima igual a 1,0 g/mL."
+   ]
+  ],
+  "alternativas": {
+   "A": "30 mol L<sup>-1</sup> e 46 mol L<sup>-1</sup>",
+   "B": "30 mol L<sup>-1</sup> e 10 mol L<sup>-1</sup>",
+   "C": "54 mol L<sup>-1</sup> e 46 mol L<sup>-1</sup>",
+   "D": "46 mol L<sup>-1</sup> e 54 mol L<sup>-1</sup>",
+   "E": "4,6 mol L<sup>-1</sup> e 5,4 mol L<sup>-1</sup>"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9649-Q019": {
+  "motivo": "alternativas lidas na tabela do recorte; imagem 1 é a questão 20",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação aos conteúdos de Física Moderna, assinale a alternativa INCORRETA entre as afirmações abaixo."
+   ]
+  ],
+  "alternativas": {
+   "A": "O modelo atômico de Bohr ficou historicamente conhecido como modelo do \"Pudim de Passas\".",
+   "B": "O decaimento beta é o processo pelo qual um núcleo instável emite uma partícula beta, que pode ser um elétron ou um pósitron.",
+   "C": "Quando um elétron de um átomo de hidrogênio passa do primeiro estado estacionário excitado (n = 2) para o estado fundamental (n = 1), ele emite um fóton.",
+   "D": "Partículas atômicas como elétrons, prótons e nêutrons possuem propriedades ondulatórias, como o comprimento de onda.",
+   "E": "Bons condutores de eletricidade são materiais com grande quantidade de partículas chamadas \"elétrons livres\"."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9649-Q024": {
+  "motivo": "enunciado e alternativas lidos no recorte; imagem 2 (caixa de alternativas) removida, imagem 1 (mapas) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1:**  \nO Brasil que, desde 2009, tornou-se o maior consumidor de agrotóxicos do Planeta, teve um aumento na taxa de crescimento das vendas desses produtos da ordem de 200%, no período de 2000 a 2010. A média de consumo de agrotóxicos no País por hectare era de 7kg em 2005 e passou para 10,1kg por hectare em 2011 (Valor Econômico, 30/07/2012), ou seja, um escandaloso aumento de 43% em um curto período de seis anos.\n\nDisponível em: BOMBARDI, Larissa Mies. Violência Silenciosa: o uso de Agrotóxicos no Brasil. *Anais do VI Simpósio Internacional de Geografia Agrária:* Universidade Federal da Paraíba. João Pessoa, 2013. Acesso em: 18 de agosto de 2017\n\n**Texto 2:**\n\nOs agrotóxicos têm dois grandes grupos de impactos sobre a saúde. O primeiro é o das intoxicações agudas, aquelas que acontecem logo após a exposição ao agrotóxico, de período curto, mas de concentração elevada. Por exemplo, quando se pulveriza uma plantação com aplicador costal, trator ou aérea. Esse tipo de intoxicação gera um quadro clínico que pode variar da dor de cabeça, náusea, alergias cutâneas e ardor na pele e nas mucosas das vias aéreas superiores até convulsão, coma e morte.\n\n[...]  \nO segundo grande grupo de impactos dos agrotóxicos sobre a saúde é o dos chamados efeitos crônicos, que são muito ampliados. Temos o que se chama de interferentes endócrinos, que é o fato de alguns agrotóxicos conseguirem se comportar como se fossem o hormônio feminino ou masculino dentro do nosso corpo; enganam os receptores das células para que aceitem uma mensagem deles.\n\nDisponível em: < https://www.cptne2.org.br/index.php/publicacoes/noticias/agrotoxicos/3023-entrevista-os-impactos-dos-agrotoxicos-no-pais>.  \nAcesso em: 18 de agosto de 2017.\n\n{{img:1}}\n\nFonte: BOMBARDI, Larissa Mies. Intoxicação e morte por agrotóxicos no Brasil: a nova versão do capitalismo oligopolizado. In: *Boletim Dataluta.* Presidente Prudente, Set. 2011.\n\nConsiderando-se as informações apresentadas nos textos e mapas e com base nos estudos sobre a utilização de agrotóxicos no Brasil, é INCORRETO afirmar."
+   ]
+  ],
+  "alternativas": {
+   "A": "Há um expressivo número de pessoas, em especial, agricultores, trabalhadores rurais e seus familiares sendo cotidianamente intoxicados e até mesmo vindo a óbito devido ao uso de agrotóxicos.",
+   "B": "O uso indiscriminado de agrotóxicos no Brasil está vinculado à expansão do agronegócio e à atuação dos monopólios fabricantes de agroquímicos, além de causar degradação ambiental e contaminação de cerca de 64% dos alimentos consumidos no País.",
+   "C": "Embora possam trazer riscos à saúde humana, a utilização de agrotóxicos no Brasil está submetida à rígida fiscalização pelo governo federal, através da Agência Nacional de Vigilância Sanitária (ANVISA) e outros mecanismos de controle, que testam, registram e impedem o uso de substâncias nocivas à saúde humana, inclusive daquelas proibidas em outros países.",
+   "D": "O consumo de alimentos contaminados com agrotóxicos pode ser responsável por diversos cânceres, alterações neurocomportamentais, asma, hepatopatias tóxicas, infertilidade masculina, abortos, malformações congênitas, além de desregulação endócrina e imunogenética.",
+   "E": "O uso de agrotóxicos no Brasil, inclusive de substâncias proibidas em outros países, garante à indústria química brasileira um mercado que supera os 12 bilhões de dólares e permite aos produtores de *commodities* agrícolas o aumento da produtividade e do lucro."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9649-Q038": {
+  "motivo": "equação matricial e alternativas lidas no recorte e escritas em KaTeX; imagens removidas (C: leitura de ∉ em α1 conferir)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Existem dois valores reais, \\(\\alpha_1\\) e \\(\\alpha_2\\), que \\(\\alpha\\) pode assumir de modo que a equação matricial \\(\\begin{bmatrix}10 & 4\\\\ 4 & 10\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\alpha\\begin{bmatrix}x\\\\ y\\end{bmatrix}\\) admita solução não trivial. Assim, é CORRETO afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 20\\).",
+   "B": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 100\\).",
+   "C": "\\(\\alpha_1 \\notin Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 20\\).",
+   "D": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 16\\).",
+   "E": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 84\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P9637-Q030": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre o período denominado de \"Idade Média Ocidental\", é INCORRETO afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "a literatura produzida entre os séculos XII e XIII, chamada de ciclo arturiano, é formada por um conjunto de textos que tratam do Rei Artur e dos Cavaleiros da Távola Redonda.",
+   "B": "uma grande transformação social ocorreu a partir das invasões germânicas, fenômeno que chamamos de *Feudalismo*. As suas principais características são: o poder descentralizado dos senhores feudais, uma economia baseada na agricultura e a utilização do trabalho dos servos.",
+   "C": "entre os séculos XI e XIII, expedições foram formadas sob o comando da Igreja. A tarefa dos cavaleiros foi o combate aos chamados \"Infiéis\" e a reunificação do mundo cristão.",
+   "D": "os trabalhadores do campo, que ocupavam e cultivavam a terra, eram proprietários das mesmas e não pagavam impostos.",
+   "E": "o florescimento da literatura de cavalaria se desenvolve concomitante ao aparecimento de um novo estilo na arquitetura e nas artes em geral: o gótico que surge como resposta à austeridade do estilo românico."
+  }
+ },
+ "P9649-Q014": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A neuroética é uma área de pesquisa interdisciplinar que se concentra nas questões éticas levantadas pelo entendimento cada vez maior acerca do cérebro e de nossa capacidade de monitorá-lo e influenciá-lo bem como examina as questões éticas que emergem do entendimento cada vez mais aprofundado das bases biológicas das ações e das escolhas éticas (ROSKIES, ADINA, 2016).\n\nDiante dessa definição do campo da neuroética, marque a alternativa que NÃO apresenta um problema especificamente neuroético."
+   ]
+  ],
+  "alternativas": {
+   "A": "Questões referentes à privacidade, decorrentes de tecnologias capazes de decodificar o conteúdo mental.",
+   "B": "A manipulação de consumidores mediante técnicas de *neuromarketing* que influenciam suas tomadas de decisão.",
+   "C": "Questões referentes à utilização de seres humanos como cobaias no teste de tecnologias da indústria cosmética.",
+   "D": "A preservação de identidades pessoais diante de procedimentos de alteração neurológica de memória, humor, desejos ou impulsividade.",
+   "E": "Questões referentes à autonomia, decorrentes do desenvolvimento de drogas capazes de levar a comportamentos estereotipados."
+  }
+ },
+ "P9649-Q025": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte; imagem 1 inexistente no recorte, removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Segundo dados do DATALUTA (Banco de Dados da Luta pela Terra), no ano de 2015, havia no Brasil, mais de 38 mil famílias lutando por acesso à terra, organizadas em 21 movimentos sociais. O DATALUTA revela ainda que as áreas ocupadas por latifúndios cresceram 375% nos últimos 30 anos. Já os dados divulgados pela Comissão Pastoral da Terra (CPT) evidenciam que 61 pessoas que estavam lutando pela terra foram assassinadas em 2016. Em 2017, somente nos primeiros cinco meses do ano, 36 pessoas foram assassinadas no campo brasileiro. Em relação à realização da reforma agrária, movimentos e organizações do campo denunciaram que no ano de 2016 nenhuma família foi assentada e nenhuma propriedade que descumpre a função social da terra foi desapropriada para este fim, como determina a Constituição Federal. O relatório “Terrenos da desigualdade: terra, agricultura e desigualdade no Brasil rural”, publicado pela Oxfam (2016), contribui para a compreensão dessas questões. Baseado em dados da Procuradoria-Geral da Fazenda Nacional, o relatório evidencia que 4.013 pessoas físicas e jurídicas detentoras de terra possuem dívidas individuais acima de R$ 50 milhões e que somadas chegam a R$ 906 bilhões, uma dívida maior que o PIB de 26 estados, ou da metade do que o Estado brasileiro arrecadou em 2015. As terras pertencentes a esse grupo abrangem mais de 6,5 milhões de hectares, segundo informações cadastradas no Sistema Nacional de Cadastro Rural. O Instituto Nacional de Colonização e Reforma Agrária (INCRA) estima que com essas terras seria possível assentar 214.827 famílias – considerando o tamanho médio do lote de 30,58 ha/famílias assentadas.\n\nDe acordo com a análise do texto e considerando-se a dinâmica da questão agrária brasileira, assinale a afirmação INCORRETA."
+   ]
+  ],
+  "alternativas": {
+   "A": "Os grandes proprietários rurais são os responsáveis pela produção da grande maioria dos produtos alimentícios e pelo sustento das contas públicas do Estado brasileiro. Eles geram a maioria dos empregos no meio rural e riquezas ao País, contraem empréstimos públicos a juros altos e pagam vultosas quantias em Imposto Sobre Circulação de Mercadorias (ICMS) na exportação de produtos primários, como a soja.",
+   "B": "A agricultura familiar representa 90,2% do total das unidades de produção no Brasil, e, embora ocupe a menor quantidade de área, aproximadamente 30% do total destinado à agricultura, é a que mais produz alimentos (cerca de 70%). E, apesar de ser responsável por 74,4% dos empregos gerados no campo (12,3 milhões de pessoas) é a menos assistida pelo Estado.",
+   "C": "Atualmente, menos de 1% dos grandes proprietários concentra 45% de toda a área rural do Brasil, enquanto os pequenos proprietários, com menos de 10 hectares, ocupam menos de 2,3% da área rural, ou seja, a concentração fundiária é um dos principais motivos para a violência no campo.",
+   "D": "A paralisação das ações da reforma agrária, a conjuntura política do País e as medidas postas em prática nos últimos 02 anos impulsionaram o contexto de violência vivido pelas comunidades camponesas.",
+   "E": "O crescimento da bancada ruralista no congresso nacional tem agravado a suspensão do conjunto das políticas públicas destinadas às comunidades camponesas e aos trabalhadores/as rurais no Brasil, paralisando ainda a reforma agrária, a demarcação de terras indígenas, quilombolas e unidades de conservação."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9649-Q049": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um episódio de uma série dos anos oitenta, chamada “MacGyver, profissão perigo”, o protagonista foi trancado em um quarto e conseguiu escapar de seus perseguidores ao fazer uma fumaça branca (NH<sub>4</sub>Cl) misturando vapores de HCl e NH<sub>3</sub>, presentes em produtos de limpezas. A relação CORRETA entre as velocidades médias V e as massas M das moléculas dos vapores envolvidos (HCl e NH<sub>3</sub>) neste experimento é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "V<sub>NH3</sub> = V<sub>HCl</sub> e M<sub>NH3</sub> > M<sub>HCl</sub>",
+   "B": "V<sub>NH3</sub> > V<sub>HCl</sub> e M<sub>NH3</sub> > M<sub>HCl</sub>",
+   "C": "V<sub>NH3</sub> > V<sub>HCl</sub> e M<sub>NH3</sub> < M<sub>HCl</sub>",
+   "D": "V<sub>NH3</sub> < V<sub>HCl</sub> e M<sub>NH3</sub> < M<sub>HCl</sub>",
+   "E": "V<sub>NH3</sub> = V<sub>HCl</sub> e M<sub>NH3</sub> < M<sub>HCl</sub>"
+  }
+ },
+ "P9649-Q006": {
+  "motivo": "tabela virou texto simples: enunciado e alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma viagem à Espanha, Ana foi a um típico restaurante e pediu um prato de Paella, muito tradicional na região. Gostou tanto do sabor que, ao voltar para o Brasil, resolveu fazer a receita para a sua família. Ao pesquisar na internet, encontrou a seguinte receita:\n\n**Paella tradicional - Ingredientes**  \n1 kg de polvo  \n1kg de lula  \n2 kg de mexilhões  \n½ kg de camarão médio  \n½ kg de arroz  \n400 g de pimentões  \n400 g tomates  \nSal, pimenta, azeite e açafrão a gosto.  \nAssim, pode-se dizer que esta receita"
+   ]
+  ],
+  "alternativas": {
+   "A": "tem como ingredientes representantes dos filos Mollusca e Arthropoda.",
+   "B": "tem como ingredientes apenas crustáceos e moluscos cefalópodes.",
+   "C": "tem como ingredientes apenas moluscos bivalves e crustáceos.",
+   "D": "tem como ingredientes moluscos gastrópodes e bivalves, além de crustáceos.",
+   "E": "tem como ingredientes apenas representantes do filo Mollusca."
+  }
+ }
+}

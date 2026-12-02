@@ -202,7 +202,7 @@ def main(pid,sel=None):
             a_,b_=map(int,re.search(r"(\d+)\s*(?:a|à|ao)\s*(\d+)",mm.group(0)).groups()); nums=list(range(a_,b_+1))
         tb[str(b["antes_de"])]={"texto":txt,"imagens":arq,"questoes":[str(x)+sufixo(pid,x) for x in nums if x in Q]}
     tp=f"{R}/_banco/transcricoes/{pid}.json"; J=json.load(open(tp)) if os.path.exists(tp) else {}
-    J.pop("_idioma",None); J["_novas"]=novas; J["_tb_auto"]=tb; J["_fora_auto"]=fora
+    J.pop("_idioma",None); J["_novas"]={**J.get("_novas",{}),**novas} if sel else novas; J["_tb_auto"]=tb; J["_fora_auto"]=fora
     json.dump(J,open(tp,"w"),ensure_ascii=False,indent=1)
     print(pid,"questoes",len(Q),"escritas",len(novas),"fora",fora,"textos-base",{k:v["questoes"] for k,v in tb.items()})
 if __name__=="__main__":
