@@ -1,0 +1,135 @@
+{
+ "_junta_linhas_global": true,
+ "P7420-Q003": {
+  "motivo": "texto-base de outras questões (Latim em pó; poema de Bilac) e hífens de quebra de linha arrumados em mutirao_unifadra/01_textos_base.py, conferido no recorte"
+ },
+ "P7420-Q007": {
+  "motivo": "texto-base de outras questões (Latim em pó; poema de Bilac) e hífens de quebra de linha arrumados em mutirao_unifadra/01_textos_base.py, conferido no recorte"
+ },
+ "P7420-Q011": {
+  "motivo": "conferido no recorte da página: nada a mudar (a fonte/legenda curta é a do próprio caderno)"
+ },
+ "P7420-Q016": {
+  "motivo": "conferido no recorte da página: nada a mudar (a fonte/legenda curta é a do próprio caderno)"
+ },
+ "P7424-Q021": {
+  "motivo": "conferido no recorte da página: nada a mudar (a fonte/legenda curta é a do próprio caderno)"
+ },
+ "P7427-Q025": {
+  "motivo": "conferido no recorte da página: nada a mudar (a fonte/legenda curta é a do próprio caderno)"
+ },
+ "P7420-Q040": {
+  "motivo": "a proposta de Redação (fora do banco) estava colada na alternativa E, nas fontes e depois das alternativas: removida; enunciado conferido no recorte"
+ },
+ "P7424-Q040": {
+  "motivo": "a proposta de Redação (fora do banco) estava colada na alternativa E, nas fontes e depois das alternativas: removida; enunciado conferido no recorte"
+ },
+ "P7427-Q040": {
+  "motivo": "a proposta de Redação (fora do banco) estava colada na alternativa E, nas fontes e depois das alternativas: removida; enunciado conferido no recorte"
+ },
+ "P7424-Q028": {
+  "motivo": "hífen de quebra de linha (satu-raram, espe-tada, embru-lhados, tropi-calistas) conferido no recorte e juntado"
+ },
+ "P7427-Q004": {
+  "motivo": "hífen de quebra de linha (satu-raram, espe-tada, embru-lhados, tropi-calistas) conferido no recorte e juntado"
+ },
+ "P7427-Q016": {
+  "motivo": "hífen de quebra de linha (satu-raram, espe-tada, embru-lhados, tropi-calistas) conferido no recorte e juntado"
+ },
+ "P7427-Q030": {
+  "motivo": "hífen de quebra de linha (satu-raram, espe-tada, embru-lhados, tropi-calistas) conferido no recorte e juntado"
+ },
+ "P7420-Q015": {
+  "motivo": "lido no recorte (p.6): AB̂C reto, AĈB=30°, AB=4 cm; alternativas 4√3, 8√3, 4√2, 6√2, 10√3 (desenhadas); figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\AA figura mostra.*?\\n\\n\\{\\{img:1\\}\\}",
+    "A figura mostra um triângulo retângulo ABC. O ângulo \\( A\\hat{B}C \\) é reto, o ângulo \\( A\\hat{C}B \\) é igual a 30° e AB = 4 cm.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( 4\\sqrt{3} \\)",
+   "B": "\\( 8\\sqrt{3} \\)",
+   "C": "\\( 4\\sqrt{2} \\)",
+   "D": "\\( 6\\sqrt{2} \\)",
+   "E": "\\( 10\\sqrt{3} \\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7420-Q019": {
+  "motivo": "lido no recorte (p.7): área de AECF é 1/4 da de ABCD; alternativas 3/4, 4/3, 3/2, 5/4, 5/3 (frações desenhadas); figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra um retângulo ABCD com AB = 3 cm e AD = 6 cm. Os pontos E e F pertencem a lados do retângulo, EC = 2x cm, CF = x cm e a área do quadrilátero AECF é \\( \\dfrac{1}{4} \\) da área do quadrilátero ABCD.\n\n{{img:2}}\n\nNessas condições, o valor de x, em cm, é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( \\dfrac{3}{4} \\)",
+   "B": "\\( \\dfrac{4}{3} \\)",
+   "C": "\\( \\dfrac{3}{2} \\)",
+   "D": "\\( \\dfrac{5}{4} \\)",
+   "E": "\\( \\dfrac{5}{3} \\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7420-Q036": {
+  "motivo": "lido no recorte (p.12): alternativas (T+1)/T, T+1, T−1, (T+1)/2, (T−1)/T (desenhadas)",
+  "alternativas": {
+   "A": "\\( \\dfrac{T+1}{T} \\)",
+   "B": "\\( T + 1 \\)",
+   "C": "\\( T - 1 \\)",
+   "D": "\\( \\dfrac{T+1}{2} \\)",
+   "E": "\\( \\dfrac{T-1}{T} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7424-Q019": {
+  "motivo": "lido no recorte (p.7): alternativas 1/21, 1/10, 3/10, 4/21, 10/21 (frações desenhadas)",
+  "alternativas": {
+   "A": "\\( \\dfrac{1}{21} \\)",
+   "B": "\\( \\dfrac{1}{10} \\)",
+   "C": "\\( \\dfrac{3}{10} \\)",
+   "D": "\\( \\dfrac{4}{21} \\)",
+   "E": "\\( \\dfrac{10}{21} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7427-Q014": {
+  "motivo": "lido no recorte (p.6): a linha final 'O cosseno do ângulo ADC...' estava desenhada (img 2) e 'a figura.' faltava; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O quadrilátero ABCD possui lados com as seguintes medidas: AB = 6 cm, AD = 8 cm e BC = CD = 4 cm, conforme a figura.\n\n{{img:1}}\n\n*fora de escala*\n\nO cosseno do ângulo \\( A\\hat{D}C \\) é um número real x tal que"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ }
+}

@@ -170,3 +170,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **Claretiano (02/12):** 4 provas objetivas de Medicina (2022–2025, `CLARETIANO ANO regular - dia 1`), 160 q (ids 1710000+, parte 115) no PR #110 do Banco. Todas completas, 0 pendentes, 0 gabaritos antigos corrigidos. Prova discursiva/redação fora por regra. Comentários a produzir pelo Gemini.
 
 - **PUC-RJ** (PR #108): fora o 1º dia (2022 Linguagens; 2023 Língua Estrangeira, inglês/espanhol, 10 questões por prova; ferramentas já leem o gabarito marcado). Discursivas/Redação não entram.
+- **UNIFADRA (02/12):** 3 provas objetivas completas (2025, 2026, 2027; 120 q, parte 119, ids 1790000–1790119) no PR #113 do Banco. Sem pendências, 0 anuladas, 0 gabaritos do banco antigo alterados. Prova II/Redação fora. Classificação automática.

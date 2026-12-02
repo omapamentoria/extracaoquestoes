@@ -225,3 +225,8 @@
 ## Sessões paradas esperando a sua palavra (02/12, madrugada)
 - **UFMS (PR #84)**: a sessão parou porque tinha recebido uma interrupção; não aceita mensagem de outra sessão como autorização. Falta: renomear as provas do PASSE (nome repetido "UFMS 2024 regular - dia 1"), juntar o conflito por id e dar push. Para retomar, basta você dizer "UFMS pode continuar" na sessão UFMS (ID session_01LaGmkRWRDKhaXuabKT5sxQ) ou aqui. O PR #84 NÃO foi mesclado.
 - **UFPEL**: a sessão parou porque o classificador de permissões negou o script roda_tudo.sh (apaga e regera a parte 87). Só P8850 e P8845 fecham inteiras; o resto depende de figuras/recortes. Nada publicado, sem PR. Para retomar: "UFPEL pode continuar" (ID session_01LaGmkVxpoYgKxEN9FzwTpB), e liberar a regra de permissão do script se quiser.
+
+## UNIFADRA (02/12/2026) — COMPLETA — PR #113 no Banco-de-questoes (ramo claude/fabrica-unifadra, sem merge) — sessão session_01LaGmkVRdb8gLs9k533kMuh
+- **Entraram (3 provas, 120 questões, parte 119, ids 1790000–1790119):** `UNIFADRA 2025 regular - dia 1`, `UNIFADRA 2026 regular - dia 1`, `UNIFADRA 2027 regular - dia 1` (40 objetivas cada). Nada ficou fora (Prova II/discursivas e Redação não entram).
+- **Gabaritos:** oficiais, duas leituras iguais, 0 anuladas, 0 do banco antigo corrigidos. **Atenção:** classificação automática, sem conferência uma a uma. A Redação estava colada na Q40 de cada prova e foi removida; textos-base de Q4–7 e Q8–10 (2025) recolocados.
+- **Recomendação:** merge do PR #113 (120 questões novas, mudança grande: aprovação do Matheus).
