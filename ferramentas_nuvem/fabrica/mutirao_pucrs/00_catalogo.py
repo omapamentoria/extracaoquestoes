@@ -18,5 +18,9 @@ for d in base:
 for d in base:
     if d["papel"]=="prova" and d["id"] in ("P6958","P6960","P6962","P6965"):
         x=dict(d); x["edicao"]="verão"; x["dia"]="1"; out.append(x)
+# 2018 (verao): HIS-GEO e POR = dia 1; ESP, ING, MAT-FIS, QUI-BIO = dia 2 (gabarito em imagem); 2020 (verao): prova unica de 60 questoes (ESP/ING 1-10 + 11-50)
+for d in base:
+    if d["papel"]=="prova" and d["id"] in ("P6943","P6944","P6945","P6946","P6947","P6948","P6956"):
+        x=dict(d); x["edicao"]="verão"; x["dia"]="1" if d["id"] in ("P6943","P6944","P6956") else "2"; out.append(x)
 json.dump(out,open(R+"/_banco/catalogo_drive2/2117_pucrs_ajustes.json","w"),ensure_ascii=False,indent=1)
 print(len(out),"provas ajustadas")

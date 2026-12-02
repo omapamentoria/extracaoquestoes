@@ -16,13 +16,19 @@ def oficial(pid,nums):
     if c.get("vestibular")=="PUC-RJ":   # PUC-RJ: marcas lidas do PDF com gabarito (mutirao_pucrj/gabaritos/<PID>.json)
         import json as _j; gg=_j.load(open(R+f"/ferramentas_nuvem/fabrica/mutirao_pucrj/gabaritos/{pid}.json"))["gab"]
         return {(int(k),None):v for k,v in gg.items()}
+    if c.get("vestibular")=="PUC-RS" and c.get("ano") in ("2018","2020"):   # PUC-RS 2018 (gabarito em imagem: transcricao visual) e 2020 (leitura B pdfplumber)
+        _d=R+"/ferramentas_nuvem/fabrica/mutirao_pucrs"; sys.path.insert(0,_d)
+        if c["ano"]=="2018": g_=json.load(open(_d+"/gabarito_2018_visual.json"))["tabelas"][pid]
+        else:
+            import gab_pucrs_2020 as _g0; g_=_g0.le_B(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"])
+        return {(int(k_.split("-")[0]),{"ESP":"espanhol","ING":"inglês"}.get(k_.split("-")[1] if "-" in k_ else "",None)):v_ for k_,v_ in g_.items()}
     if c.get("vestibular")=="PUC-RS" and (c.get("ano") or "0")>="2021":   # PUC-RS 2021-2024: releitura do PDF oficial (pdfplumber), chave N / N-ESP / N-ING
         sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_pucrs"); import gab_pucrs_2124 as _g2
         g_=_g2.le_B(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"]); out_={}
         for k_,v_ in g_.items():
             n_=int(k_.split("-")[0]); out_[(n_,{"ESP":"espanhol","ING":"inglês"}.get(k_.split("-")[1] if "-" in k_ else "",None))]=v_
         return out_
-    if c.get("vestibular")=="PUC-RS" and (c.get("ano") or "0")<"2021":   # PUC-RS 2011-2015: releitura do PDF oficial (pdfplumber, gab_pucrs_1116.py), filtrada por dia/idioma/bloco
+    if c.get("vestibular")=="PUC-RS" and (c.get("ano") or "0")<"2018":   # PUC-RS 2011-2015: releitura do PDF oficial (pdfplumber, gab_pucrs_1116.py), filtrada por dia/idioma/bloco
         sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_pucrs"); import gab_pucrs_1116 as _gp
         g_=_gp.le_B(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"]); idi_="espanhol" if "_ESP" in c["arquivo"] else "inglês" if "_ING" in c["arquivo"] else None
         _gj=json.load(open(R+f"/ferramentas_nuvem/fabrica/mutirao_pucrs/gabaritos/{pid}.json"))["gab"]

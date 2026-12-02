@@ -16,6 +16,14 @@ BLOCO={(1,'FIS'):(1,10),(1,'BIO'):(11,20),(1,'POR'):(21,30),(2,'QUI'):(1,10),(2,
 import gab_pucrs_2124 as G2
 for a in AJ:
     g=a["gabarito_ids"]
+    if a["ano"]=="2018":
+        V=json.load(open(D+"/gabarito_2018_visual.json"))["tabelas"][a["id"]]
+        json.dump({"gab":V,"fonte":"gabarito 2018 em imagem","leituras":"duas leituras visuais da imagem, iguais"},open(f"{D}/gabaritos/{a['id']}.json","w"),ensure_ascii=False,indent=1); continue
+    if a["ano"]=="2020":
+        import gab_pucrs_2020 as G0
+        f=baixa(CAT[g]); A=G0.le_A(f); B=G0.le_B(f)
+        if A!=B or len(A)!=60: print("DIVERGE/INCOMPLETO 2020",len(A),len(B)); continue
+        json.dump({"gab":A,"fonte":CAT[g]["arquivo"],"leituras":"pdftotext-layout == pdfplumber"},open(f"{D}/gabaritos/{a['id']}.json","w"),ensure_ascii=False,indent=1); continue
     if int(a["ano"])>=2021:
         f=baixa(CAT[g]); A=G2.le_A(f); B=G2.le_B(f)
         if A!=B or len(A)!=80: print("DIVERGE/INCOMPLETO",g,len(A),len(B)); continue
