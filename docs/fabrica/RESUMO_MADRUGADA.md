@@ -85,3 +85,4 @@
 - 10:45Z Merge #129 PUC-PR: 9 provas completas/432 q (parte 110). Gabarito = destaque da própria prova (2 leituras). Fora: 2021 (2), 2022 verão (2) alternativas embaralhadas; 2014–2020 (17) sem gabarito oficial. Nenhuma sessão ativa agora.
 - 11:19Z Acordada: sem PR de banca aberto, sem sessão trabalhando. Aguardando resposta do Matheus (UNEB 2023 revisão visual; busca de gabarito FAMINAS 2017/FMJ 2015/Humanitas 2019/UNIMES 2020).
 - 12:19Z Acordada: nada novo (só #15–#17). Sem sessões trabalhando; aguardando Matheus.
+- 12:52Z Matheus mandou pôr na pendência: UNEB 2023/24, provas sem gabarito (FAMINAS 2017, FMJ 2015, Humanitas 2019, UNIMES 2020, PUC-RS 2017V2/2019), PUC-PR 2014–2022. Descobri que USCS e UNIFAE (fila A) nunca foram abertas; listas D e E também.

@@ -187,3 +187,15 @@
 - **Gabaritos:** o gabarito é o destaque ciano na própria prova (2 leituras iguais; arquivo DEFINITIVO do site quando existe). 2024 verão medicina: 2 questões (Q24, Q43) diferem da cópia do Drive; vale o definitivo. Toledo 2024: sem arquivo no site para conferir. **0 gabaritos do banco antigo corrigidos** (não havia PUC-PR). Notas: `final/notas_gabarito_pucpr.json`.
 - **Ficaram fora:** (1) **2021 (2 provas) e 2022 verão (2)** — a prova "com gabarito" lista a alternativa certa sempre PRIMEIRA e sem letra (as outras com um "X"): a ordem original A–E se perdeu, não dá para publicar sem inventar; (2) **2014–2020 (17 provas)** — só têm o destaque na cópia, sem gabarito oficial nem 2ª fonte; (3) P6760 duplicada de P6758.
 - **Atenção:** classificação automática, sem conferência uma a uma. **Pergunta:** o Matheus consegue as provas 2021/2022 verão com as alternativas na ordem original (e os gabaritos 2014–2020)? **Recomendação:** merge do PR #129 (mudança grande: 432 questões novas). Sessão: session_01LaGmkV4gG4sgh9QXoz2wxi.
+
+## Decisões do Matheus (02/12, manhã, 2ª rodada) — tudo isto FICA NA PENDÊNCIA (nada a fazer agora)
+- UNEB 2023 (revisão visual das 85 questões) e UNEB 2024 (sem gabarito): pendência.
+- Provas sem nem o gabarito preliminar: FAMINAS 2017, FMJ 2015, Humanitas 2019, UNIMES 2020, PUC-RS 2017 V2 e 2019: pendência.
+- PUC-PR 2021 (2 provas) e 2022 verão (2 provas) com alternativas embaralhadas, e PUC-PR 2014–2020 (17, sem gabarito oficial): pendência.
+- UEMG (8 provas à mão): pendência. UFSM extraordinário 2023/PSI 2022: não fazer.
+
+## NUNCA ABERTAS da fila A/E do Drive (descobertas em 02/12, ao conferir a FILA_BANCAS.md contra o banco)
+- USCS (42 PDFs, fila A): não há sessão nem questões no banco.
+- UNIFAE (3 PDFs, fila A): idem.
+- Lista E (vermelhas, deixadas por último): gabarito de somatória (UEM 207, UFSC 121, UEPG 43), certo/errado (UnB 30), UFPR sem gabarito (144), escaneadas sem gabarito; discursivas nunca entram.
+- Lista D (ENEM): PPL 2019, 2021 e 2022; espanhol do ENEM 2020 digital (Q1–5 dia 1); 2010 regular (gabarito oficial).
