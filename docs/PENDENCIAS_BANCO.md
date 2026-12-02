@@ -142,3 +142,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 ## UEMG — 02/12/2026
 - 15 provas objetivas completas (858 questões, parte 95, ids 1310000+), PR #90 no Banco `claude/fabrica-uemg`. Fora: 2009, 2010 (1º), 2018, 2019, 2022–2025 (duas colunas, livreto ou gabarito escaneado). Ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
 - **UESB (parte 98, PR #93):** publicada parcial. Fora: 2020 e 2024 (dias 1 e 2): textos-base/alternativas (2020) e PDF com texto embaralhado + revisão visual (2024). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+## UNIMONTES — 02/12/2026
+- 11 provas objetivas completas (539 questões, parte 94, ids 1290000+), PR #92 no Banco `claude/fabrica-unimontes` (sem merge): 2024 (Biológicas, Exatas, Humanas e Sociais Aplicadas, manhã e tarde = 8 provas), 2025 (Biológicas manhã e tarde) e 2026 (Biológicas manhã). Nomes: `UNIMONTES 2024 Biológicas manhã - dia 1` etc. Espanhol/inglês (Q16–19) na mesma prova (campo idioma). 11 anuladas e 5 retificadas em `final/notas_gabarito_unimontes.json`. 0 gabaritos corrigidos do banco antigo.
+- **Publicada parcial:** faltam as provas de 2025 (Humanas, Sociais Aplicadas, Exatas; manhã e tarde) e de 2026 (Humanas, Sociais Aplicadas, Exatas): o Drive só tem a de Biológicas (o gabarito dessas áreas está no Drive). Classificação automática, sem conferência uma a uma.
