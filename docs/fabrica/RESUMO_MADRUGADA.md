@@ -24,3 +24,5 @@
 - 01/12 09h20 UTC: abertas UFMS (88), UFGD (89), UFLA (90). Rodando: UFPEL, UFMS, UFGD, UFLA. Aguardam o Matheus: UNEMAT #75 e UFU #76 (gabaritos corrigidos > 10). Próximas: UFSM, UFT, UNIOESTE, UNIMONTES.
 - 01/12 09h40 UTC: UFGD #83 mergeada PARCIAL (2022–2024, 195 q com prova_completa; 2021 sem prova_completa por Q34 cortada). Corrigiu exatamente 10 gabaritos do banco antigo (dentro da regra de até 10): comentários apagados em final/comentarios_a_refazer_2026-12_ufgd.json.
 - 01/12 09h55 UTC: UFU #76 (conflito resolvido por id com junta_json, 0 conflitos reais) e UNEMAT #75 mergeados com aprovação do Matheus. Faltam ~39 instituições (~680 PDFs) + 3 rodando (UFPEL, UFMS, UFLA).
+
+- 02/12 02:05Z: UFLA #85 mesclada (7 provas, 413 q). Abertas UFSM (91), UFT (92), UNIOESTE (93). UFPEL retomada; UFMS #84 aguardando ajuste de nomes.
