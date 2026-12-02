@@ -259,3 +259,9 @@ Partes 120–128, ids 1810000–1827999. Todas as provas abaixo estão completas
 - **Provas inteiras fora:** 2016 V2, 2017 e 2019 — sem gabarito oficial no Drive nem na internet (a PUCRS só aponta para vestibular.pucrs.br, hoje outro processo) e sem duas fontes confiáveis. Recomendação: Matheus enviar o PDF do gabarito oficial dessas provas (ou o link do arquivo do site da PUCRS).
 - **2020:** o gabarito é do "Caderno Azul" e o PDF da prova não traz cor; conferi 2 questões pelo conteúdo. Se o Matheus souber que a prova era outro caderno, reabrir.
 - **Recomendação:** mandar as páginas originais legíveis das 27 questões fora (lista em `ferramentas_nuvem/fabrica/correcoes/pucrs*.json`, chave `_fora`).
+
+## Decisões do Matheus (02/12, manhã)
+- UNITAU #118: mesclado. UFMS e UFPEL: "pode continuar" (sessões retomadas). PUC-PR: fazer de dia (sessão retomada).
+- UEMG (8 provas à mão): deixar na pendência. UFSM extraordinário 2023/PSI 2022: não precisa. UNEB 2023: aguardando resposta sobre a revisão visual.
+- REGRA NOVA: gabarito PRELIMINAR vale como oficial (anotar em notas_gabarito_<banca>.json). Se não houver nem o preliminar, a prova fica como pendência.
+- Ainda sem gabarito algum (pendência): FAMINAS 2017 caderno branco, FMJ 2015, Humanitas 2019, UNIMES 2020 (podem ser retomadas procurando o preliminar). PUC-RS 2016 V2/2017/2019 e UFMS 2021/PASSE: sessões mandadas procurar o preliminar.
