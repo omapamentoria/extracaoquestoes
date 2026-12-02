@@ -10,7 +10,7 @@
   "fase_etapa": "",
   "caderno": "",
   "papel": "prova",
-  "gabarito_ids": "",
+  "gabarito_ids": "PX001",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
@@ -30,7 +30,8 @@
   "cor_triagem": "vermelho",
   "triagem_motivos": [
    "sem gabarito ligado"
-  ]
+  ],
+  "edicao": "regular"
  },
  {
   "id": "P8815",
@@ -101,12 +102,12 @@
   "grupo": "UFMS",
   "vestibular": "UFMS",
   "topo": "Públicas",
-  "ano": "2022",
+  "ano": "2021",
   "dia": "",
   "fase_etapa": "2",
   "caderno": "",
   "papel": "prova",
-  "gabarito_ids": "P8815",
+  "gabarito_ids": "PX002",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
@@ -126,7 +127,8 @@
   "cor_triagem": "vermelho",
   "triagem_motivos": [
    "gabarito sem leitura automática (formato novo)"
-  ]
+  ],
+  "edicao": "PASSE 2019-2021 2ª etapa"
  },
  {
   "id": "P8818",
@@ -134,12 +136,12 @@
   "grupo": "UFMS",
   "vestibular": "UFMS",
   "topo": "Públicas",
-  "ano": "2022",
+  "ano": "2021",
   "dia": "",
   "fase_etapa": "3",
   "caderno": "",
   "papel": "prova",
-  "gabarito_ids": "P8815",
+  "gabarito_ids": "PX003",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
@@ -159,7 +161,8 @@
   "cor_triagem": "vermelho",
   "triagem_motivos": [
    "gabarito sem leitura automática (formato novo)"
-  ]
+  ],
+  "edicao": "PASSE 2018-2020 3ª etapa"
  },
  {
   "id": "P8819",
@@ -445,12 +448,12 @@
   "grupo": "UFMS",
   "vestibular": "UFMS",
   "topo": "Públicas",
-  "ano": "2024",
+  "ano": "2022",
   "dia": "",
   "fase_etapa": "1",
   "caderno": "",
   "papel": "prova",
-  "gabarito_ids": "",
+  "gabarito_ids": "PX004",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
@@ -469,7 +472,8 @@
   "cor_triagem": "vermelho",
   "triagem_motivos": [
    "sem gabarito ligado"
-  ]
+  ],
+  "edicao": "PASSE 2022-2024 1ª etapa"
  },
  {
   "id": "P8829",
@@ -594,5 +598,132 @@
    "gabarito sem leitura automática (formato novo)"
   ],
   "edicao": "PASSE 1ª etapa"
+ },
+ {
+  "id": "PX001",
+  "status": "apoio (usado com a prova)",
+  "grupo": "UFMS",
+  "vestibular": "UFMS",
+  "topo": "Públicas",
+  "ano": "2021",
+  "dia": "",
+  "fase_etapa": "",
+  "caderno": "",
+  "papel": "gabarito",
+  "gabarito_ids": "",
+  "resolucao_ids": "",
+  "padrao_ids": "",
+  "duplicata_de": "",
+  "tamanho_mb": 2.05,
+  "origem": "INGRESSO.UFMS.BR (oficial)",
+  "drive_id": "",
+  "conjunto": "DRIVE NOVO/Públicas/UFMS/2021",
+  "arquivo": "edital_44_2021_vestibular2021_definitivo.pdf",
+  "caminho": "_banco/gabaritos_oficiais/ufms/edital_44_2021_vestibular2021_definitivo.pdf",
+  "md5": "5f913047f55aedfc386709bab9ce620d",
+  "ja_no_drive_antigo": "P1762",
+  "texto": "ok",
+  "paginas_sem_texto": 0,
+  "questoes_faixa": "1-64",
+  "questoes_estimadas": 60,
+  "cor_triagem": "vermelho",
+  "triagem_motivos": [
+   "sem gabarito ligado"
+  ]
+ },
+ {
+  "id": "PX002",
+  "status": "apoio (usado com a prova)",
+  "grupo": "UFMS",
+  "vestibular": "UFMS",
+  "topo": "Públicas",
+  "ano": "2021",
+  "dia": "",
+  "fase_etapa": "2",
+  "caderno": "",
+  "papel": "gabarito",
+  "gabarito_ids": "",
+  "resolucao_ids": "",
+  "padrao_ids": "",
+  "duplicata_de": "",
+  "tamanho_mb": 1.33,
+  "origem": "INGRESSO.UFMS.BR (oficial)",
+  "drive_id": "",
+  "conjunto": "DRIVE NOVO/Públicas/UFMS/2022",
+  "arquivo": "edital_60_2021_passe2019-21_2etapa_definitivo.pdf",
+  "caminho": "_banco/gabaritos_oficiais/ufms/edital_60_2021_passe2019-21_2etapa_definitivo.pdf",
+  "md5": "165012ad761d55f02737c650a04dcea4",
+  "texto": "ok",
+  "paginas_sem_texto": 0,
+  "questoes_faixa": "1-60",
+  "questoes_estimadas": 58,
+  "gabarito_confere": "?",
+  "cor_triagem": "vermelho",
+  "triagem_motivos": [
+   "gabarito sem leitura automática (formato novo)"
+  ]
+ },
+ {
+  "id": "PX003",
+  "status": "apoio (usado com a prova)",
+  "grupo": "UFMS",
+  "vestibular": "UFMS",
+  "topo": "Públicas",
+  "ano": "2021",
+  "dia": "",
+  "fase_etapa": "3",
+  "caderno": "",
+  "papel": "gabarito",
+  "gabarito_ids": "",
+  "resolucao_ids": "",
+  "padrao_ids": "",
+  "duplicata_de": "",
+  "tamanho_mb": 2.84,
+  "origem": "INGRESSO.UFMS.BR (oficial)",
+  "drive_id": "",
+  "conjunto": "DRIVE NOVO/Públicas/UFMS/2022",
+  "arquivo": "edital_49_2021_passe2018-20_3etapa_definitivo.pdf",
+  "caminho": "_banco/gabaritos_oficiais/ufms/edital_49_2021_passe2018-20_3etapa_definitivo.pdf",
+  "md5": "028934a5d7e5650d7752d92ac43cfeb5",
+  "texto": "ok",
+  "paginas_sem_texto": 0,
+  "questoes_faixa": "1-60",
+  "questoes_estimadas": 59,
+  "gabarito_confere": "?",
+  "cor_triagem": "vermelho",
+  "triagem_motivos": [
+   "gabarito sem leitura automática (formato novo)"
+  ]
+ },
+ {
+  "id": "PX004",
+  "status": "apoio (usado com a prova)",
+  "grupo": "UFMS",
+  "vestibular": "UFMS",
+  "topo": "Públicas",
+  "ano": "2022",
+  "dia": "",
+  "fase_etapa": "1",
+  "caderno": "",
+  "papel": "gabarito",
+  "gabarito_ids": "",
+  "resolucao_ids": "",
+  "padrao_ids": "",
+  "duplicata_de": "",
+  "tamanho_mb": 0.82,
+  "origem": "INGRESSO.UFMS.BR (oficial)",
+  "drive_id": "",
+  "conjunto": "DRIVE NOVO/Públicas/UFMS/Passe 2022 - 2024",
+  "arquivo": "edital_26_2023_passe2022-24_1etapa_definitivo.pdf",
+  "caminho": "_banco/gabaritos_oficiais/ufms/edital_26_2023_passe2022-24_1etapa_definitivo.pdf",
+  "md5": "cf44d8f9bbe8cf43a0aad78016d6e123",
+  "texto": "ok",
+  "paginas_sem_texto": 2,
+  "questoes_faixa": "1-60",
+  "questoes_estimadas": 57,
+  "cor_triagem": "vermelho",
+  "triagem_motivos": [
+   "sem gabarito ligado"
+  ]
  }
 ]
