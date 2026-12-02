@@ -57,7 +57,7 @@ def run(pid):
                "formato":"objetiva","itens":[],"gabarito_discursivo":None,"imagens":[],"gabarito":None,"anulada":False,"paginas":[],"caixas":{},"arquivo_origem":c["caminho"],
                "gabarito_origem":[CAT[pid]["gabarito_ids"].split()[0]],"alertas":[],"status_revisao":"transcrita à mão","recortes":[]}
         suf={"inglês":"-ING","espanhol":"-ESP",None:""}[idi]
-        o=g.get((num,idi)) or g.get((num,None))
+        o=g.get((num,idi)) or g.get((num,None)) or t.get("gabarito")   # t["gabarito"]: lido à parte do gabarito oficial
         q.update(id=f"{pid}-Q{num:03d}"+suf,numero=num,idioma=idi,enunciado=t["enunciado"],fontes=t.get("fontes",[]),
                  alternativas=[{"letra":k,"texto":v} for k,v in sorted(t["alternativas"].items())],apos_alternativas=t.get("apos_alternativas",""),
                  imagens=[dict(i,pagina=i.get("pagina"),bbox=i.get("bbox")) for i in t.get("imagens",[])],gabarito=None if o in (None,"anulada") else o,anulada=(o=="anulada"),alertas=["ajuste à mão: "+t.get("nota","transcrita lendo a imagem da página")],

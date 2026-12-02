@@ -1,0 +1,190 @@
+{
+ "P7505-Q010": {
+  "motivo": "'sociologia' depois da E é cabeçalho da página seguinte (pág. 6): apagado",
+  "apos_alternativas": ""
+ },
+ "P7505-Q011": {
+  "motivo": "charge conferida no recorte: imagem inteira; '(https://fervuranoclima.com.br)' é a fonte"
+ },
+ "P7505-Q013": {
+  "motivo": "rótulos 'TEXTO 1/2' (versalete) refeitos; 'planejavam' era quebra de linha (pág. 7)",
+  "texto_sub": [
+   [
+    "pla-nejavam",
+    "planejavam"
+   ],
+   [
+    "\\*\\*T 1\\*\\*\\s*\\n\\*\\*exTo\\*\\*",
+    "**TEXTO 1**"
+   ],
+   [
+    "\\*\\*T 2\\*\\*\\s*\\n\\*\\*exTo\\*\\*",
+    "**TEXTO 2**"
+   ]
+  ]
+ },
+ "P7505-Q020": {
+  "motivo": "mapa do Brasil (pág. 10) conferido: título, imagem e fonte reordenados; cabeçalho 'Língua Portuguesa...' e 'LINGUAGENS E CÓDIGOS' não são da questão",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise o mapa publicado no perfil @espacialidade do Instagram em 24.05.2026.\n\nInfraestrutura para a transmissão de dados  \npor fibra óptica no Brasil\n\n{{img:1}}\n\n{{fonte:1}}\n\nA distribuição da infraestrutura para a transmissão de dados por fibra óptica é"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*LINGUAGENS E CÓDIGOS\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P7505-Q026": {
+  "motivo": "alternativa A lida no recorte (pág. 12): 'afirmam' sublinhado, 'vista na gramática'; hífens de quebra: sobressaltou-se, vadiar; 'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "alternativas": {
+   "A": "“Viver não é a mesma coisa que morrer; assim <u>afirmam</u> todos os joalheiros desse mundo, gente muito vista na gramática.” (Capítulo XVI)"
+  },
+  "texto_sub": [
+   [
+    "sobres-saltou-se",
+    "sobressaltou-se"
+   ],
+   [
+    "va-diar",
+    "vadiar"
+   ],
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q052": {
+  "motivo": "enunciado e intervalos lidos no recorte (pág. 19): f(x)=(21−8k)x+4k²−15, abscissa 2/3 → k=3/2, ordenada −6 ∈ ]−15/2,−11/2[ (A, confere com o oficial)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dada a constante real \\(k > 0\\), seja \\(f:\\mathbb{R}\\to\\mathbb{R}\\) a função definida por \\(f(x) = (21 - 8k)x + 4k^2 - 15\\). O gráfico dessa função intersecta o eixo x no ponto de abscissa \\(\\frac{2}{3}\\) e intersecta o eixo y no ponto cuja ordenada pertence ao intervalo:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(\\left]-\\frac{15}{2},\\, -\\frac{11}{2}\\right[\\)",
+   "B": "\\(\\left]-\\frac{11}{2},\\, -\\frac{7}{2}\\right[\\)",
+   "C": "\\(\\left]-\\frac{7}{2},\\, -\\frac{3}{2}\\right[\\)",
+   "D": "\\(\\left]-\\frac{3}{2},\\, \\frac{1}{2}\\right[\\)",
+   "E": "\\(\\left]\\frac{1}{2},\\, \\frac{5}{2}\\right[\\)"
+  },
+  "apos_alternativas": ""
+ },
+ "P7505-Q074": {
+  "motivo": "'CONHECIMENTOS ESPECÍFICOS' e 'Noções de Administração Pública' são cabeçalhos de página (pág. 26): apagados",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*CONHEC.*$",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P7505-Q080": {
+  "motivo": "fontes e textos da REDAÇÃO (págs. 28-29) não são da questão: apagados; imagem da captura de tela mantida",
+  "statement_sub": [
+   [
+    "(\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*T 2 e.*$",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P7505-Q021": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q022": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q023": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q024": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q025": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q027": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q028": {
+  "motivo": "'vadiar' era quebra de linha do texto-base (pág. 12)",
+  "texto_sub": [
+   [
+    "va-diar",
+    "vadiar"
+   ]
+  ]
+ },
+ "P7505-Q009": {
+  "motivo": "versos da canção: linhas partidas em parágrafo duplo juntadas (pág. 5); palavras cortadas com hífen são da letra",
+  "texto_sub": [
+   [
+    "(expos-|cos-|desgas-)\\n\\n",
+    "\\1  \\n"
+   ]
+  ]
+ },
+ "P7505-Q073": {
+  "motivo": "'cerejeira-brava' (hífen da palavra, quebra de linha em pág. 24)",
+  "texto_sub": [
+   [
+    "cerejeira- -brava",
+    "cerejeira-brava"
+   ]
+  ]
+ }
+}

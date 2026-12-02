@@ -1,0 +1,229 @@
+{
+ "P6039-Q004": {
+  "motivo": "hífens de quebra de linha conferidos na página 4: bem-acabados, sumiria, encachoeirado (palavra sem hífen)",
+  "texto_sub": [
+   [
+    "bem- ?-acabados",
+    "bem-acabados"
+   ],
+   [
+    "su-miria",
+    "sumiria"
+   ],
+   [
+    "encachoeira-do",
+    "encachoeirado"
+   ],
+   [
+    "des-pidas",
+    "despidas"
+   ],
+   [
+    "despi-das",
+    "despidas"
+   ],
+   [
+    "reas-sentamento",
+    "reassentamento"
+   ]
+  ]
+ },
+ "P6039-Q006": {
+  "motivo": "hífens de quebra de linha conferidos na página 4: bem-acabados, sumiria, encachoeirado (palavra sem hífen); encachoeirado (Q6, alternativa C)",
+  "texto_sub": [
+   [
+    "bem- ?-acabados",
+    "bem-acabados"
+   ],
+   [
+    "su-miria",
+    "sumiria"
+   ],
+   [
+    "encachoeira-do",
+    "encachoeirado"
+   ],
+   [
+    "des-pidas",
+    "despidas"
+   ],
+   [
+    "despi-das",
+    "despidas"
+   ],
+   [
+    "reas-sentamento",
+    "reassentamento"
+   ],
+   [
+    "en-cachoeirado",
+    "encachoeirado"
+   ]
+  ]
+ },
+ "P6039-Q014": {
+  "motivo": "hífens conferidos na página 6-7: despidas (quebra de linha); mega-varejista, sair-se, mal-estar, Verifica-se mantidos",
+  "texto_sub": [
+   [
+    "bem- ?-acabados",
+    "bem-acabados"
+   ],
+   [
+    "su-miria",
+    "sumiria"
+   ],
+   [
+    "encachoeira-do",
+    "encachoeirado"
+   ],
+   [
+    "des-pidas",
+    "despidas"
+   ],
+   [
+    "despi-das",
+    "despidas"
+   ],
+   [
+    "reas-sentamento",
+    "reassentamento"
+   ]
+  ]
+ },
+ "P6039-Q015": {
+  "motivo": "hífens conferidos na página 6-7: despidas (quebra de linha); mega-varejista, sair-se, mal-estar, Verifica-se mantidos",
+  "texto_sub": [
+   [
+    "bem- ?-acabados",
+    "bem-acabados"
+   ],
+   [
+    "su-miria",
+    "sumiria"
+   ],
+   [
+    "encachoeira-do",
+    "encachoeirado"
+   ],
+   [
+    "des-pidas",
+    "despidas"
+   ],
+   [
+    "despi-das",
+    "despidas"
+   ],
+   [
+    "reas-sentamento",
+    "reassentamento"
+   ]
+  ]
+ },
+ "P6039-Q036": {
+  "motivo": "'reas-sentamento' é quebra de linha de reassentamento (página 16)",
+  "texto_sub": [
+   [
+    "bem- ?-acabados",
+    "bem-acabados"
+   ],
+   [
+    "su-miria",
+    "sumiria"
+   ],
+   [
+    "encachoeira-do",
+    "encachoeirado"
+   ],
+   [
+    "des-pidas",
+    "despidas"
+   ],
+   [
+    "despi-das",
+    "despidas"
+   ],
+   [
+    "reas-sentamento",
+    "reassentamento"
+   ]
+  ]
+ },
+ "P6039-Q026": {
+  "motivo": "frações 2/3 e 1/3 eram imagens soltas; lidas no recorte e escritas em KaTeX (página 11)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "branco em \\. Em 1685",
+    "branco em \\(\\frac{2}{3}\\). Em 1685"
+   ],
+   [
+    "reexportava do açúcar",
+    "reexportava \\(\\frac{1}{3}\\) do açúcar"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "junta_paragrafos": true
+ },
+ "P6039-Q046": {
+  "motivo": "fração 9/10 era imagem solta; lida no recorte (página 20)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "é \\. Se o número",
+    "é \\(\\frac{9}{10}\\). Se o número"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6039-Q047": {
+  "motivo": "alternativas eram frações em imagem; lidas no recorte: 3/4, 2/3, 3/5, 1/2, 1/3 (página 20)",
+  "alternativas": {
+   "A": "\\(\\frac{3}{4}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{3}{5}\\)",
+   "D": "\\(\\frac{1}{2}\\)",
+   "E": "\\(\\frac{1}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6039-Q050": {
+  "motivo": "texto, fontes e título da REDAÇÃO depois da alternativa E (págs. 22-24) não são da questão: apagados",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P6039-Q028": {
+  "motivo": "charge de Angelo Agostini conferida no recorte: imagem inteira, fonte no enunciado"
+ },
+ "P6039-Q035": {
+  "motivo": "mapa de pressão atmosférica conferido no recorte: imagem inteira, fonte no enunciado"
+ }
+}
