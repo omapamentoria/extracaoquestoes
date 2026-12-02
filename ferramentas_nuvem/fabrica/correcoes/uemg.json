@@ -1,0 +1,530 @@
+{
+ "_fora": {},
+ "_gab_oficial": {},
+ "_gabarito_decisao": {},
+ "_casa": {},
+ "P8474-Q001": {
+  "motivo": "o texto-base (Boato forte, Peter Burke) entra como texto-base das Q1–Q6 (bases/P8474.json)"
+ },
+ "P8474-Q018": {
+  "apos_alternativas": "",
+  "motivo": "o texto depois das alternativas é o fragmento de 'Os Componentes da Banda', texto-base da Q19 (bases/P8474.json)"
+ },
+ "P8474-Q020": {
+  "apos_alternativas": "",
+  "motivo": "a chamada das questões 21 a 24 vira texto-base delas (bases/P8474.json)"
+ },
+ "P8474-Q044": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*AS QUESTÕES 45 E 46.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "o texto depois da Q44 (cidadania, Carvalho) é texto-base das Q45 e Q46 (bases/P8474.json); a charge é da própria Q44"
+ },
+ "P8474-Q029": {
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8474_Q029_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8474_Q029_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8474_Q029_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8474_Q029_D.png"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "as quatro alternativas são gráficos (p×T e V×T); recortados da página 18 cada um com o seu rótulo e eixos"
+ },
+ "P8474-Q032": {
+  "statement_sub": [
+   [
+    "\\n\\nsem lente\\n\\n\\{\\{img:1\\}\\}",
+    "\\n\\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8474_Q032.png"
+  ],
+  "motivo": "o rótulo 'sem lente' e a seta fazem parte da figura; recorte refeito da página 19 incluindo-os"
+ },
+ "P8476-Q045": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*LEIA, COM ATENÇÃO.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "o texto depois da Q45 (democracia, Chauí) é texto-base das Q46 e Q47 (bases/P8476.json); a charge é da própria Q45"
+ },
+ "P8476-Q029": {
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\n\\{\\{img:3\\}\\}",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}"
+  },
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8476_Q029_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8476_Q029_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8476_Q029_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8476_Q029_D.png"
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "as quatro alternativas são gráficos (p×t, V×t, p×t, p×V); recortados da página 20 cada um com os seus eixos (as imagens soltas no enunciado eram as alternativas)"
+ },
+ "P8476-Q006": {
+  "motivo": "hífens conferidos no PDF e no texto: leitura-escrita e não-reais levam hífen"
+ },
+ "P8476-Q048": {
+  "motivo": "hífen conferido no PDF: mão-de-obra leva hífen"
+ },
+ "P8476-Q026": {
+  "motivo": "o 't' solto é o rótulo do eixo do gráfico (conferido na página); figura e texto corretos"
+ },
+ "P8476-Q035": {
+  "motivo": "figura conferida na página: os dois fios, os pontos A e B e as setas estão inteiros no recorte"
+ },
+ "P8476-Q044": {
+  "motivo": "a tabela 'Evolução econômica' fica como imagem (conferida: tabela inteira, com a fonte no enunciado)"
+ },
+ "P8478-Q001": {
+  "motivo": "o texto-base (Os pássaros, a canção e a pressa) entra como texto-base das Q1–Q12 (bases/P8478.json)"
+ },
+ "P8478-Q012": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*PROVA DE LITERATURA BRASILEIRA\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "a chamada das Q13–16 vira texto-base delas (bases/P8478.json); sai o título da prova de literatura colado na alternativa D"
+ },
+ "P8490-Q001": {
+  "motivo": "título da prova solto na página; a Q1 está completa"
+ },
+ "P8490-Q048": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*PROVA DE LÍNGUA INGLESA\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:(?:2|3)\\}\\})+",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Folha com. Domingo, 15 de agosto de 2010. Adaptado."
+  ],
+  "apos_alternativas": "",
+  "motivo": "a prova de inglês (transcrita em separado) vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas e as fontes dela; a figura e a fonte da Q48 ficam"
+ },
+ "P8490-Q030": {
+  "alternativas": {
+   "A": "\\(23\\sqrt{3}\\,\\pi\\ \\mathrm{m}^{3}\\)",
+   "B": "\\(18\\sqrt{3}\\,\\pi\\ \\mathrm{m}^{3}\\)",
+   "C": "\\(41\\sqrt{3}\\,\\pi\\ \\mathrm{m}^{3}\\)",
+   "D": "\\(32\\sqrt{3}\\,\\pi\\ \\mathrm{m}^{3}\\)"
+  },
+  "remove_imagens": [
+   2
+  ],
+  "motivo": "alternativas com raiz e π lidas na imagem da página; a imagem 2 era só o rótulo 'A)'"
+ },
+ "P8490-Q027": {
+  "statement_sub": [
+   [
+    "\\n\\n3 2\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{3\\sqrt{2}}{6}\\) m.",
+   "B": "\\(\\frac{4\\sqrt{3}}{3}\\) m.",
+   "C": "\\(\\frac{\\sqrt{2}}{2}\\) m.",
+   "D": "1 m."
+  },
+  "motivo": "alternativas com fração e raiz lidas na imagem da página; sobra '3 2' tirada do enunciado"
+ },
+ "P8492-Q048": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*PROVA DE LÍNGUA INGLESA\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:(?:2|3)\\}\\})+",
+    ""
+   ]
+  ],
+  "fontes": [
+   "BOLIGIAN, Levon e MARTINEZ, Garcia. *Geografia – Espaço e Vivência.* São Paulo: Ed. Saraiva, v.9 , p.19"
+  ],
+  "apos_alternativas": "",
+  "motivo": "a prova de inglês (transcrita em separado) vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas e as fontes dela"
+ },
+ "P8492-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\n\\nA\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“Tenho passado a minha vida toda (...), tratando todo mundo bem, sem fazer mal a uma mosca, nem carne eu como ...”"
+   ],
+   [
+    "B",
+    "“ Liás, cabra safado não serve pra morrer, só serve pra apanhar. E apanhar entre os bicos do peito e o caroço do imbigo que é pra não deixar marcas da surra.”"
+   ],
+   [
+    "C",
+    "“Pois voincê agora me tirou um peso de cima. Ô homem dum juízo escanzinado. Por que é que voincê não assume essa delegacia?”"
+   ],
+   [
+    "D",
+    "“Não adianta, rapaz. Tenente Guedes Lima não está aqui, de modo que de maneiras tais, você está perdendo o seu latim.”"
+   ]
+  ],
+  "motivo": "as alternativas A–D estavam coladas no enunciado (e o título da prova de física depois); separadas e conferidas com a página"
+ },
+ "P8492-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\n\\nA\\) .*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Toninho e Ubirajara."
+   ],
+   [
+    "B",
+    "Felipe e Toninho."
+   ],
+   [
+    "C",
+    "apenas Ubirajara."
+   ],
+   [
+    "D",
+    "apenas Felipe."
+   ]
+  ],
+  "motivo": "as alternativas A–D estavam coladas no enunciado; separadas e conferidas com a página"
+ },
+ "P8492-Q029": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um arquiteto montou um projeto para construção de uma piscina, no formato de um hexágono regular, em um terreno disponível, com formato em semicírculo de raio \\(\\overline{OA}\\). Conforme mostra a figura abaixo, a medida de \\(\\overline{OA} = \\overline{OB} = 8\\,\\mathrm{m}\\), sendo que a parte hachurada será destinada ao plantio de grama.\n\n{{img:3}}\n\nSendo assim, a área reservada para o plantio da grama, em m<sup>2</sup>, corresponde a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(8(8\\pi-3)\\).",
+   "B": "\\(8(\\pi-\\sqrt{3})\\).",
+   "C": "\\(64\\pi\\).",
+   "D": "\\(8(4\\pi-3\\sqrt{3})\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "motivo": "o enunciado tinha símbolos (segmentos OA e OB, raiz de 3) soltos ou perdidos; reescrito lendo a imagem da página; a figura do hexágono fica"
+ },
+ "P8492-Q033": {
+  "motivo": "a tabela de percentagens fica como imagem (conferida: tabela inteira dentro do recorte)"
+ },
+ "P8494-Q004": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*O texto III é uma composição.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "o Texto III (Espelho) vinha colado depois da Q4; vira texto-base das Q5 e Q6 (bases/P8494.json)"
+ },
+ "P8494-Q006": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*PROVA DE LITERATURA BRASILEIRA\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "o texto de Ruffato vira texto-base das Q7 e Q8 (bases/P8494.json); sai o título da prova de literatura colado na alternativa D"
+ },
+ "P8494-Q007": {
+  "apos_alternativas": "",
+  "motivo": "a lista das obras da prova (rodapé de página) não é da Q7"
+ },
+ "P8494-Q048": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*PROVA DE LÍNGUA INGLESA\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:(?:3|4|5)\\}\\})+",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(www.ecodebate.com.br. Acesso: 13/7/2012. Adaptado.)",
+   "Publicado em 13 de julho de 2012 por HC. Adaptado."
+  ],
+  "apos_alternativas": "",
+  "motivo": "a prova de inglês e de espanhol (transcritas em separado) vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas e as fontes delas"
+ },
+ "P8496-Q001": {
+  "motivo": "o texto-base (Palavras de amor, Calligaris) entra como texto-base das Q1–Q6 (bases/P8496.json); as linhas soltas eram dele"
+ },
+ "P8496-Q010": {
+  "motivo": "hífens conferidos no PDF: natureza-mãe, amor-fatalidade, mulher-diva, herói-prometeu, anti-romântico são palavras com hífen"
+ },
+ "P8496-Q048": {
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}\\n\\n\\{\\{fonte:4\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(www.super.abril.com.br/blogs/superlistas . Acesso: 8/10/2012. Adaptado.)"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*ENGLISH TEST.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "depois da Q48 vinham as provas de inglês e espanhol (transcritas em separado): saem a sobra na alternativa D, o texto depois das alternativas, as fontes e as figuras delas; a tabela da Q48 conferida na página"
+ },
+ "P8498-Q001": {
+  "motivo": "o texto-base (Luft, 2014) entra como texto-base das Q1 e Q2 (bases/P8498.json); o título da prova solto na página não é texto da questão"
+ },
+ "P8498-Q014": {
+  "motivo": "hífen conferido no PDF: 'percorrê-la' leva hífen"
+ },
+ "P8498-Q048": {
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "http://internacional.estadao.com.br/noticias/geral,moscou-da-ultimato-a-ucrania-e-ue-ameaca-russia-com-san-coes,1136991- (texto e infográfico adaptados). Acesso em 23/9/2014 – 19h20’"
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*ENGLISH TEST\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "a prova de inglês (já transcrita) vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas, a fonte e a figura dela; o infográfico da Q48 fica"
+ },
+ "P8500-Q026": {
+  "alternativas": {
+   "A": "\\(2π\\)",
+   "B": "\\(3π\\)"
+  },
+  "motivo": "alternativas A e B (2π e 3π) lidas na imagem da página; o PDF não traduz o símbolo π"
+ },
+ "P8500-Q029": {
+  "statement_sub": [
+   [
+    "600 √3¯m<sup>2</sup>",
+    "\\(600\\sqrt{3}\\) m<sup>2</sup>"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "R$ 15.000,00."
+   ],
+   [
+    "B",
+    "R$ 17.000,00."
+   ],
+   [
+    "C",
+    "R$ 18.000,00."
+   ],
+   [
+    "D",
+    "R$ 20.000,00."
+   ]
+  ],
+  "motivo": "alternativas não extraídas, lidas na imagem da página; raiz de 3 transcrita em LaTeX"
+ },
+ "P8502-Q003": {
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*Instrução\\*\\*: Leia o texto II.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "depois da Q3 vinha o Texto II (vira texto-base das Q4–Q6, bases/P8502.json): saem a instrução colada na alternativa D e o texto depois das alternativas"
+ },
+ "P8502-Q048": {
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:\\d+\\}\\})+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*ENGLISH TEST\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "a prova de inglês vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas, as fontes e as figuras dela (nenhuma era da Q48)"
+ },
+ "P8502-Q026": {
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\nObserve a figura:",
+    "Observe a figura:"
+   ],
+   [
+    "hipotenusa\\n\\nmetros, Magali observa que todos os degraus da escada têm a mesma altura\\.\\n\\n√10\\s*\\n",
+    "hipotenusa \\(\\sqrt{10}\\) metros, Magali observa que todos os degraus da escada têm a mesma altura.\\n\\n"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "motivo": "√10 estava como imagem solta no começo; devolvido para o lugar (lido na imagem da página)"
+ },
+ "P8504-Q009": {
+  "apos_alternativas": "",
+  "motivo": "o texto depois das alternativas é a chamada das questões 10 a 12 (vira texto-base delas), não faz parte da Q9"
+ },
+ "P8504-Q038": {
+  "statement_sub": [
+   [
+    "I\\n\\nII\\n\\nIII\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8504_Q038.png"
+  ],
+  "motivo": "os rótulos I, II, III das gerações ficavam fora do recorte do heredograma; recorte refeito da página 41 incluindo-os"
+ },
+ "P8504-Q048": {
+  "statement_sub": [
+   [
+    "\\A\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "apos_alternativas": "",
+  "motivo": "depois da Q48 vinha a prova de inglês e de espanhol (transcritas em separado) e o rascunho do cartão; nada disso é da Q48 (fontes e figuras do inglês também saem)"
+ },
+ "P8504-Q001": {
+  "motivo": "o texto-base (crônica 'Diário alienígena', páginas 9–10) ficou fora da questão; entra como texto-base das Q1 e Q2 (monta_transcricoes.py, mutirao_uemg/bases/P8504.json)"
+ },
+ "P8496-Q025": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8496-Q040": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8496-Q046": {
+  "motivo": "o texto curto junto da figura é a linha de crédito/fonte da imagem (conferido), não rótulo da figura"
+ },
+ "P8498-Q043": {
+  "motivo": "o texto curto junto da figura é a linha de crédito/fonte da imagem (conferido), não rótulo da figura"
+ },
+ "P8500-Q025": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8500-Q043": {
+  "motivo": "o texto curto junto da figura é a linha de crédito/fonte da imagem (conferido), não rótulo da figura"
+ },
+ "P8502-Q032": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8502-Q033": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8502-Q044": {
+  "motivo": "o texto curto junto da figura é a linha de crédito/fonte da imagem (conferido), não rótulo da figura"
+ },
+ "P8492-Q014": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8494-Q026": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ }
+}

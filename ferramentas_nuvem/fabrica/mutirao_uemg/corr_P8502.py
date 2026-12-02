@@ -1,0 +1,5 @@
+CORR={
+ "P8502-Q003":{"alt_sub":{"D":["(?s)\\s*\\*\\*Instrução\\*\\*: Leia o texto II.*\\Z",""]},"apos_alternativas":"","motivo":"depois da Q3 vinha o Texto II (vira texto-base das Q4–Q6, bases/P8502.json): saem a instrução colada na alternativa D e o texto depois das alternativas"},
+ "P8502-Q048":{"statement_sub":[["(\\n\\n\\{\\{fonte:\\d+\\}\\})+",""]],"fontes":[],"remove_imagens":[1,2],"alt_sub":{"D":["(?s)\\s*\\*\\*ENGLISH TEST\\*\\*.*\\Z",""]},"apos_alternativas":"","motivo":"a prova de inglês vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas, as fontes e as figuras dela (nenhuma era da Q48)"},
+}
+CORR["P8502-Q026"]={"statement_sub":[["\\A\\{\\{img:2\\}\\}\\n\\nObserve a figura:","Observe a figura:"],["hipotenusa\\n\\nmetros, Magali observa que todos os degraus da escada têm a mesma altura\\.\\n\\n√10\\s*\\n","hipotenusa \\(\\sqrt{10}\\) metros, Magali observa que todos os degraus da escada têm a mesma altura.\\n\\n"]],"remove_imagens":[2],"motivo":"√10 estava como imagem solta no começo; devolvido para o lugar (lido na imagem da página)"}
