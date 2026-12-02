@@ -154,3 +154,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UERR (parte 103, PR #98):** publicada parcial. 3 provas completas (2021, 2023 EAD, 2024; 185 questões). Fora: 2022 e 2023 regular (escaneadas) e o espanhol das Q10–18 de 2021 (sem gabarito). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
 
 - **UNIVAS:** completa (PR #99, aguardando merge). Sem pendências.
+
+**UNICERRADO (02/12/2026):** 5 provas objetivas completas, PR #100 (Banco), 0 pendentes. Nada a decidir pelo Matheus além de aprovar o PR.
