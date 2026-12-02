@@ -1,0 +1,35 @@
+# Fábrica v2 — lote fai
+
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 02/12/2026 06:06 (sem IA).
+
+| Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
+|---|---|---|---|---|---|---|---|---|---|
+| P6143 | prova objetiva | verde | 60 | 60 | 0 | 60 | 0 (0) | 0 | sim |
+
+**Total:** 60 prontas sem IA, 0 pendentes, 60 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
+
+## Pendentes por tipo (o primeiro motivo de cada questão)
+
+
+Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/fai/`. Mutirão: `ferramentas_nuvem/fabrica/mutirao.py fai`.
+
+## Classificação automática (vizinho mais parecido)
+
+- classificadas: 60; confiança baixa (para confirmar): 40
+
+## Tempo de cada etapa
+
+- baixa: 0.0 s
+- extrai: 0.0 s
+- gabarito: 0.2 s
+- casa: 1.6 s
+- separa: 0.0 s
+- classifica: 27.7 s
+- publica: 4.7 s
+- verifica: 3.2 s
+
+## Verificação
+
+```
+OK P6143 publicadas 60/60 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+```
