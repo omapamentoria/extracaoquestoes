@@ -37,6 +37,8 @@ def run(pid):
         import gab_unioeste; g=gab_unioeste.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],2 if "grupo 2" in (c.get("prova_completa_nome") or "") else None)
     elif c.get("vestibular")=="UESB":
         import gab_uesb; g=gab_uesb.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
+    elif c.get("vestibular")=="UEMS":
+        import gab_uems; g=gab_uems.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     elif c.get("vestibular")=="UEMA":
         import gab_uema; g=gab_uema.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
