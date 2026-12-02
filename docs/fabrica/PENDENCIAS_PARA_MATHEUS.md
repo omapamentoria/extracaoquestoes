@@ -197,3 +197,9 @@
 - Pronto: extração das 18 provas com todas as questões (BH/MED com inglês+espanhol nas 46–50/66–70); leitor de gabarito `gab_pucmg.py` com duas leituras idênticas para as 18 (2021 é imagem, lida duas vezes à vista; MED 2013 usa a 2ª tabela, conferida pelo conteúdo nas Q1, Q2, Q44); nomes `PUC-MG 2013 V1 BH área 1 - dia 1` etc. em `_banco/catalogo_drive2/2109_pucmg_ajustes.json`.
 - Falta: texto-base (artigos e poemas em 2 colunas caem na questão errada, e o texto antes da Q1 some), idioma inglês/espanhol, tirar "Q U E S T Ã O n" do enunciado, correções, classificação, publicação.
 - Recomendação: continuar em nova rodada; nenhuma prova publicada por enquanto.
+## UNIFAL-MG (fábrica v2, parte 108, ids 1570000+) — COMPLETA — PR no Banco-de-questoes (ramo claude/fabrica-unifal, sem merge)
+- **Entraram:** 2 provas objetivas completas, 150 questões (70 + 5 do outro idioma por prova): `UNIFAL 2025 regular - dia 1` (PSV 2025, aplicada 19/10/2025) e `UNIFAL 2026 regular - dia 1` (PSV 2026, ingresso 2027, aplicada 11/10/2026). O Drive chama as pastas de 2026/2027 (ano de ingresso); usei o ano do edital.
+- **Ficaram fora:** nada (o Drive só tem essas 2 provas).
+- **Gabaritos:** só o PRELIMINAR existe; tratado como oficial (`final/notas_gabarito_unifal.json`). O de 2025 é uma FOTO: lido a olho duas vezes e conferido resolvendo 7 questões de Matemática/Química. 0 anuladas, 0 gabaritos do banco antigo corrigidos.
+- **Atenção:** classificação conferida à mão (45 trocas em `correcoes/unifal_classif.txt`). Ferramentas: `gab_unifal.py`, `mutirao_unifal/` (rodar `01_prepara.py` antes de `roda_lote.py --lote unifal`).
+- **Recomendação:** merge do PR (150 questões novas, mudança grande: precisa da aprovação do Matheus). Sessão: session_01LaGmkSpebUYr436mXy7GYN.

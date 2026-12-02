@@ -1,27 +1,28 @@
 [
  {
   "id": "P9604",
-  "status": "ignorar (não é PDF)",
+  "status": "apoio (usado com a prova)",
   "grupo": "UNIFAL",
   "vestibular": "UNIFAL",
   "topo": "Públicas",
-  "ano": "2026",
+  "ano": "2025",
   "dia": "",
   "fase_etapa": "",
   "caderno": "",
-  "papel": "nao_pdf",
+  "papel": "gabarito",
   "gabarito_ids": "",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
-  "paginas": 0,
+  "paginas": 1,
   "tamanho_mb": 0.04,
   "origem": "DRIVE2",
   "drive_id": "1kqav9Pole0-yiQpiUkpyH4_S-8qyBxhg",
   "conjunto": "DRIVE NOVO/Públicas/UNIFAL/2026",
   "arquivo": "gabarito da prova objetiva",
   "caminho": "DRIVE NOVO/Públicas/UNIFAL/2026/gabarito da prova objetiva",
-  "md5": "1e51133998248287a36a9f5d15c233f8"
+  "md5": "1e51133998248287a36a9f5d15c233f8",
+  "texto": "imagem"
  },
  {
   "id": "P9605",
@@ -29,12 +30,12 @@
   "grupo": "UNIFAL",
   "vestibular": "UNIFAL",
   "topo": "Públicas",
-  "ano": "2026",
+  "ano": "2025",
   "dia": "",
   "fase_etapa": "",
   "caderno": "",
   "papel": "prova",
-  "gabarito_ids": "",
+  "gabarito_ids": "P9604",
   "resolucao_ids": "",
   "padrao_ids": "",
   "duplicata_de": "",
@@ -43,7 +44,7 @@
   "origem": "DRIVE2",
   "drive_id": "1H7iCSDWBsk7ArTgVGlmliyQHa__UPuKk",
   "conjunto": "DRIVE NOVO/Públicas/UNIFAL/2026",
-  "arquivo": "prova objetiva",
+  "arquivo": "PSV 2025 - prova objetiva",
   "caminho": "DRIVE NOVO/Públicas/UNIFAL/2026/prova objetiva",
   "md5": "cd5084dcbc3691cc30d75d44cfda26ba",
   "texto": "ok",
@@ -53,7 +54,8 @@
   "cor_triagem": "vermelho",
   "triagem_motivos": [
    "sem gabarito ligado"
-  ]
+  ],
+  "nome_real": "UNIFAL PSV 2025 (aplicação 19/10/2025)"
  },
  {
   "id": "P9606",
@@ -61,7 +63,7 @@
   "grupo": "UNIFAL",
   "vestibular": "UNIFAL",
   "topo": "Públicas",
-  "ano": "2027",
+  "ano": "2026",
   "dia": "",
   "fase_etapa": "",
   "caderno": "",
@@ -89,7 +91,7 @@
   "grupo": "UNIFAL",
   "vestibular": "UNIFAL",
   "topo": "Públicas",
-  "ano": "2027",
+  "ano": "2026",
   "dia": "",
   "fase_etapa": "",
   "caderno": "",
@@ -103,7 +105,7 @@
   "origem": "DRIVE2",
   "drive_id": "1wByRHUIR3JuPcQ0v99Bz7FTnnditHaPa",
   "conjunto": "DRIVE NOVO/Públicas/UNIFAL/2027",
-  "arquivo": "unifal 2027 - prova objetiva",
+  "arquivo": "PSV 2026 - prova objetiva",
   "caminho": "DRIVE NOVO/Públicas/UNIFAL/2027/unifal 2027 - prova objetiva",
   "md5": "29134613dc4460d5ffe77cea06ce2889",
   "texto": "ok",
@@ -114,6 +116,7 @@
   "cor_triagem": "vermelho",
   "triagem_motivos": [
    "gabarito sem leitura automática (formato novo)"
-  ]
+  ],
+  "nome_real": "UNIFAL PSV 2026 (aplicação 11/10/2026)"
  }
 ]
