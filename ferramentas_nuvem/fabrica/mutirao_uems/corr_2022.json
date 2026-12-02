@@ -1,0 +1,318 @@
+{
+ "P8523-Q010": {
+  "motivo": "lido na página 5: o extrator colou no enunciado o texto-base e as questões 02 a 09 (espanhol, português) da prova; o enunciado real da questão 10 é só o parágrafo “Há, no texto, um enunciado...”; alternativas A–E conferidas; imagem 1 (quadrinho da Mafalda, de outra questão) removida; o texto-base é o de 09 a 11, transcrito em P8523.json (_tb T9)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Há, no texto, um enunciado que, embora compatível com a situação comunicativa em que é empregado, pode ser considerado um erro se levarmos em conta o papel social de quem o produz. Em qual alternativa se identifica esse enunciado?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8523-Q017": {
+  "motivo": "lido no recorte: polinômio x²−36 com x>6, perímetro 64 m e alternativas em m² (imagens pequenas viraram texto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A área de um terreno na forma retangular é expressa pelo polinômio \\( x^2-36 \\), com \\( x>6 \\). Ao fatorar o polinômio, encontram-se as medidas dos seus lados. Se o perímetro do retângulo é \\( 64\\ m \\), então sua área é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( 256\\ m^2 \\).",
+   "B": "\\( 220\\ m^2 \\).",
+   "C": "\\( 64\\ m^2 \\).",
+   "D": "\\( 36\\ m^2 \\).",
+   "E": "\\( 16\\ m^2 \\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P8523-Q019": {
+  "motivo": "lido no recorte: “o valor de x + y é” era imagem pequena; alternativa A = “40 m.”; figura (círculo, pontos A–F) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na cidade de Cassilândia, Glauber mora próximo da praça circular, conforme a ilustração a seguir:\n\n{{img:1}}\n\nAs distâncias medidas, em metros, da casa de Glauber (ponto A) a cinco pontos da praça estão representadas na ilustração. Assim, o valor de \\( x+y \\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "40 m."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8523-Q020": {
+  "motivo": "lido no recorte: a imagem 1 trazia, além da figura, o texto “As ruas r, s e t são segmentos de retas paralelas... valor de y/x é”; texto transcrito e figura recortada à parte (rótulos 3x, 12, 4, x + 6, y)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Cinco ruas de Campo Grande estão representadas na figura a seguir:\n\n{{imgx:1}}\n\nAs ruas \\( r, s \\) e \\( t \\) são segmentos de retas paralelas e são cortadas pelas ruas \\( m \\) e \\( n \\), que são segmentos de retas transversais. Assim, o valor de \\( \\dfrac{y}{x} \\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q020_fig.png"
+  ]
+ },
+ "P8523-Q021": {
+  "motivo": "lido no recorte: alternativas eram imagem (26,6̄%; 40%; 60%; 73,3̄%; 100%, com traço de dízima periódica sobre o 6 e o 3); figura das bolas mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma urna, são colocadas as bolas numeradas conforme a figura a seguir:\n\n{{img:1}}\n\nA probabilidade de se tirar, ao acaso, uma bola numerada com um número múltiplo de 2 e 3 é de:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( 26{,}\\overline{6}\\% \\).",
+   "B": "\\( 40\\% \\).",
+   "C": "\\( 60\\% \\).",
+   "D": "\\( 73{,}\\overline{3}\\% \\).",
+   "E": "\\( 100\\% \\)."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8523-Q023": {
+  "motivo": "lido no recorte: as alternativas NÃO são idênticas (o extrator perdeu os números): A) −2, B) −1, C) 0, D) 1, E) 2; enunciado “(f∘g − g∘f)(−1)” era fórmula; gráfico mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir representa o gráfico de duas funções reais \\( f, g \\).\n\n{{img:1}}\n\nCom base nos dados da figura, qual o valor para \\( (f \\circ g - g \\circ f)(-1) \\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( -2 \\).",
+   "B": "\\( -1 \\).",
+   "C": "\\( 0 \\).",
+   "D": "\\( 1 \\).",
+   "E": "\\( 2 \\)."
+  }
+ },
+ "P8523-Q024": {
+  "motivo": "lido no recorte: V(x)=π(25x³−65x²−29x−3), r(x)=5x+1; alternativas A–E eram fórmulas (o extrator só leu D/E truncadas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O volume de um cilindro é dado pelo polinômio \\( V(x)=\\pi(25x^3-65x^2-29x-3) \\) e o raio por \\( r(x)=5x+1 \\). Qual a altura do cilindro em função da variável \\( x \\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( h(x)=25x^2-30x+9 \\)",
+   "B": "\\( h(x)=5x^2-14x-3 \\)",
+   "C": "\\( h(x)=x^2-6x+9 \\)",
+   "D": "\\( h(x)=5x-3 \\)",
+   "E": "\\( h(x)=x-3 \\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P8523-Q025": {
+  "motivo": "lido no recorte: R$ 3.600,00 em 40 parcelas em PA, 30 pagas, um terço da dívida sem pagar; alternativas R$ 51,00 / 60,00 / 75,00 / 83,00 / 90,00 (eram imagens pequenas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um homem negociou uma dívida de R$ 3.600,00 em 40 parcelas mensais que formam uma Progressão Aritmética. Quando 30 parcelas foram pagas, ele morreu, deixando um terço da dívida sem pagar. Qual o valor da primeira parcela que foi paga?"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 51,00.",
+   "B": "R$ 60,00.",
+   "C": "R$ 75,00.",
+   "D": "R$ 83,00.",
+   "E": "R$ 90,00."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P8523-Q026": {
+  "motivo": "lido no recorte: inequação 1+log₅(x²+1) ≥ log₅(ax²+4x+a), intervalo (A,B], alternativas 1. a 5. (tudo era imagem)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre logaritmos, considere a inequação a seguir:\n\n\\( 1+\\log_5(x^2+1) \\ge \\log_5(ax^2+4x+a) \\).\n\nO conjunto dos valores de \\( a \\), para os quais a inequação é válida para todo \\( x \\in \\mathbb{R} \\), é descrito na forma \\( (A,B] \\). Qual o valor de \\( B-A \\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "2.",
+   "C": "3.",
+   "D": "4.",
+   "E": "5."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8523-Q027": {
+  "motivo": "lido no recorte: 1 hexágono regular e 6 triângulos de lado 1 cm; alternativas 7√3/4, 3√3, 7√3/2, 6√3, 7√3 (fórmulas que o extrator perdeu); figura da estrela mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Estrela de Davi, símbolo judaico, consiste em dois triângulos equiláteros iguais, mas de posições opostas com o mesmo baricentro, conforme mostra a figura a seguir:\n\n{{img:1}}\n\nA estrela é formada por \\( 1 \\) hexágono regular e \\( 6 \\) triângulos equiláteros nas pontas. Se os \\( 6 \\) triângulos das pontas possuem lados medindo \\( 1\\ \\mathit{cm} \\), qual a área da Estrela de Davi?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( \\dfrac{7\\sqrt{3}}{4} \\)",
+   "B": "\\( 3\\sqrt{3} \\)",
+   "C": "\\( \\dfrac{7\\sqrt{3}}{2} \\)",
+   "D": "\\( 6\\sqrt{3} \\)",
+   "E": "\\( 7\\sqrt{3} \\)"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8523-Q028": {
+  "motivo": "lido no recorte: 25 funcionários; tabela (Até 10 | 3; De 10 até 20 | 10; De 20 até 30 | 6; De 30 até 40 | 6); alternativas 13,2 / 17,2 / 21 / 23 / 26 (eram imagens)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um escritório de advocacia, existem 25 funcionários. Cada funcionário viaja para o trabalho, todas as manhãs, em seu próprio carro. A distribuição dos tempos de condução (em minutos) da casa ao trabalho dos funcionários é apresentada no quadro a seguir:\n\n| Tempo de condução (minutos) | Funcionários |\n|---|---|\n| Até 10 | 3 |\n| De 10 até 20 | 10 |\n| De 20 até 30 | 6 |\n| De 30 até 40 | 6 |\n\nCom base nos dados do quadro, qual a média dos tempos de condução?"
+   ]
+  ],
+  "alternativas": {
+   "A": "13,2.",
+   "B": "17,2.",
+   "C": "21.",
+   "D": "23.",
+   "E": "26."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P8523-Q029": {
+  "motivo": "lido no recorte: alternativas são as letras das figuras: A., B., C., D., E. (o extrator leu pedaços da figura como alternativa); enunciado e figura conferidos",
+  "alternativas": {
+   "A": "A.",
+   "B": "B.",
+   "C": "C.",
+   "D": "D.",
+   "E": "E."
+  }
+ },
+ "P8523-Q030": {
+  "motivo": "lido no recorte: R$ 15.000,00 em dois esquemas A e B a 10% e 15% ao ano (juros simples), juros em dois anos R$ 3.500,00; alternativas R$ 2.500,00 a R$ 12.500,00 (imagens); título “CIÊNCIAS DA NATUREZA” é cabeçalho da próxima seção, removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um investidor aplicou a quantia de R$ 15.000,00 em dois esquemas de investimentos diferentes \\( A \\) e \\( B \\) a uma taxa de juros simples de 10% e 15% ao ano, respectivamente. Qual o valor investido no plano \\( B \\) se o valor total dos juros ganhos em dois anos foi de R$ 3.500,00?"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 2.500,00.",
+   "B": "R$ 5.000,00.",
+   "C": "R$ 7.500,00.",
+   "D": "R$ 10.000,00.",
+   "E": "R$ 12.500,00."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8523-Q037": {
+  "motivo": "lido no recorte: “τ =” fica no meio de cada alternativa (o extrator jogou o símbolo para o fim); enunciado conferido, só sobrava “τ =” solto no fim",
+  "statement_sub": [
+   [
+    "\\n\\nτ =\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "Perfeitamente elástica e τ = 7,2 x 10<sup>8</sup>.",
+   "B": "Inelástica e τ = 3,5 x10<sup>7</sup>.",
+   "C": "Parcialmente elástica e τ = 5,2 x 10<sup>6</sup>.",
+   "D": "Inelástica e τ = 7,5 x 10<sup>5</sup>.",
+   "E": "Parcialmente elástica e τ = 5,0 x 10<sup>4</sup>."
+  }
+ },
+ "P8523-Q042": {
+  "motivo": "lido na página 16: o extrator misturou o texto com as letras D) e E) das estruturas; alternativas A–E são desenhos de moléculas com o nome impresso (IBUPROFENO, PARACETAMOL, ÁCIDO ACETIL SALICÍLICO, BENZOCAÍNA, Dipirona sódica) e foram recortadas; texto-base e comando reconstituídos na ordem impressa",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Prêmio Nobel de Química de 2021 foi para o alemão Benjamin List e para o norte-americano David MacMillan pelo desenvolvimento de uma nova ferramenta de construção de moléculas: **a organocatálise assimétrica**. Durante muito tempo, os cientistas pensavam que havia apenas dois tipos de catalisadores: os metais e as enzimas. Os organocatalisadores desenvolvidos, em geral, são moléculas pequenas, baratas, atóxicas, estáveis, comercialmente disponíveis ou fáceis de preparar. Isso traz muitas vantagens para o processo de catálise e para a sua aplicação. Mas por que se chama organocatálise assimétrica? Porque ela auxilia no preparo de **enantiômeros** de forma seletiva. Essa propriedade é extremamente importante na obtenção de produtos farmacêuticos.\n\n(Disponível em: <http://cfq.org.br/noticia/tema-vencedor-do-nobel-organocatalise-prepara-moleculas-de-forma-seletiva/>. Acesso em: 09 nov. 2021 adaptado.)\n\nCom base no texto, é correto afirmar que essa nova classe de catalisadores facilitará a obtenção do medicamento:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_A.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_B.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_C.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_D.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_E.png"
+  ]
+ },
+ "P8523-Q046": {
+  "motivo": "lido no recorte: URL da fonte quebrada em “plan / ta-da-suzano” (é “planta-da-suzano”, sem hífen) e “Jornal Folha de S. / Paulo”; alternativas conferidas (bem-estar tem hífen)",
+  "statement_sub": [
+   [
+    "plan ta-da-suzano",
+    "planta-da-suzano"
+   ],
+   [
+    "S\\.\\n\\nPaulo",
+    "S. Paulo"
+   ]
+  ]
+ },
+ "P8523-Q053": {
+  "motivo": "lido no recorte: “Centro-\\nOeste” é palavra composta (Centro-Oeste, mesmo hífen do enunciado) e “drogas-do-sertão” mantém hífens; o extrator tinha deixado “Centro- Oeste” com espaço",
+  "alt_sub": {
+   "E": [
+    "Centro- Oeste",
+    "Centro-Oeste"
+   ]
+  }
+ },
+ "P8523-Q058": {
+  "motivo": "lido no recorte: linha da fonte partida em “Acesso em:” / “dez. 2021)”: juntada; alternativas conferidas",
+  "statement_sub": [
+   [
+    "Acesso em:\\n\\ndez\\. 2021",
+    "Acesso em: dez. 2021"
+   ]
+  ]
+ },
+ "P8523-Q059": {
+  "motivo": "lido no recorte: URL da fonte quebrada em “hu / mberto-espindola” (é “humberto-espindola”): juntada; alternativas conferidas",
+  "statement_sub": [
+   [
+    "hu\\n\\nmberto-espindola",
+    "humberto-espindola"
+   ]
+  ]
+ }
+}
