@@ -115,3 +115,10 @@
 - **Atenção:** a classificação é automática (vizinho mais parecido), sem conferência uma a uma. As provas de janeiro/2024 foram refeitas à mão onde o extrator deslocou ids (conferido por checagem de número).
 - **Pergunta:** o Matheus quer que o extraordinário 2023 e o PSI 2022 sejam transcritos à mão (91 + 20 questões)?
 - **Recomendação:** merge do PR #88 (sem correção de gabarito do banco antigo). Sessão: session_01LaGmkV9R2CeXtrYbv2zVgt (fica ociosa para retomada).
+
+## UNEB (fábrica v2, parte 99, ids 1390000+) — PUBLICADA PARCIAL — PR #91 no Banco-de-questoes (sem merge)
+- **Entraram com `prova_completa` (2 provas, 95 questões):** UNEB 2022 regular - dia 1 (55: Português/Literatura, Inglês 16–25, Espanhol 16–25, Humanas) e dia 2 (40: Matemática e Natureza). Gabarito = oficial da Prova 1 (2 leituras iguais), 0 anuladas, 0 gabaritos do banco antigo alterados. Francês fora (não aceito).
+- **Ficaram fora:** 2023 dia 1 (P9508) e dia 2 (P9510); 2024 dia 1 (P9511, catalogada como "redação" mas traz Português/Inglês/Humanas) e dia 2 (P9512). **Motivos:** 2023 dia 1: texto-base do Português (artigo com linhas numeradas) não extraído, idioma ing/esp/fra sem marcação e 10 "referências" lidas como questões; 2023 dia 2: 3 questões duplicadas pelo extrator e matemática/ciências sem revisão visual (na prova de 2022 o pipeline deixou passar matriz, conjugados e expoentes quebrados, corrigidos à mão); 2024: sem gabarito oficial no Drive nem achado na internet. O gabarito de 2023 (preliminar, Código 1) já é lido por `gab_uneb.py` (65/65 e 40/40, 2 leituras iguais).
+- **Atenção:** classificação automática (vizinho mais parecido, com a área fixada por faixa), sem conferência uma a uma.
+- **Pergunta:** o Matheus quer que a sessão faça 2023 (revisão visual das 85 questões) e traga o gabarito de 2024 (Drive ou site da UNEB)?
+- **Recomendação:** merge do PR #91; depois 2023, se o Matheus quiser. **Sessão:** session_01LaGmkTjFRmeMzNr5n9vaZp (fica ociosa para retomada).
