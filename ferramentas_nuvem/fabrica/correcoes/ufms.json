@@ -3209,5 +3209,1058 @@
    3,
    4
   ]
+ },
+ "P8828-Q011": {
+  "motivo": "título do livro em itálico partido em duas partes e “índígenas” (acento a mais) na alternativa E; conferido na página 5",
+  "statement_sub": [
+   [
+    "\\*Triste\\* \\*fim",
+    "*Triste fim"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "índígenas",
+    "indígenas"
+   ]
+  }
+ },
+ "P8828-Q012": {
+  "motivo": "recorte da tirinha estava cortado (faltava o alto dos quadrinhos); recortada inteira da página 5",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tirinha a seguir é construída com base em uma indagação reflexiva do garotinho, a qual faz seu interlocutor chegar à suposição descrita no terceiro quadro. A respeito das funções da linguagem e produção de sentidos na comunicação cotidiana, é correto afirmar sobre a tirinha:\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2022/P8828/img/q12_tirinha.png"
+  ]
+ },
+ "P8828-Q013": {
+  "motivo": "texto do quadro virou imagem na prova e foi lido com letras trocadas (“estarestá”, “busca da” em subscrito); copiado da página 5 com o enunciado da página 6",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o texto abaixo para responder à questão **13**.\n\nDiante do carro quebrado na estrada, quatro engenheiros em busca da causa do problema.\n\nO engenheiro químico dá seu palpite:\n\n- Deve ser a composição do combustível!\n\nJá o engenheiro mecânico diz:\n\n- Nada disso. É um problema típico da caixa de marcha. Deve ter quebrado.\n\nO engenheiro eletrotécnico opinou:\n\n- Nada disso. É a bateria. Só está descarregada.\n\nFinalmente, toma a palavra o engenheiro de computação:\n\n- E se nós saíssemos e entrássemos novamente?\n\nNo texto humorístico acima, é possível notar que os personagens possuem conhecimentos diferentes sobre engenharia. A respeito das condições de produção e suas variações, de acordo com o contexto comunicacional apresentado, o engenheiro de computação apresenta uma solução cujo objetivo é:"
+   ]
+  ]
+ },
+ "P8828-Q016": {
+  "motivo": "enunciado cortado e alternativas ausentes (o extrator colocou a questão num texto-base); copiado da página 6",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Marcos trabalha com vendas de móveis e recebe ao fim do mês o valor fixo de R$ 1.100,00 em conjunto com uma comissão de 8% sobre o valor das vendas realizadas no mês. Em outubro, Marcos vendeu, no total, R$ 17.500,00 de produtos. Qual será o valor recebido por Marcos no fim desse mês?"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 2.000,00.",
+   "B": "R$ 2.250,00.",
+   "C": "R$ 2.500,00.",
+   "D": "R$ 2.750,00.",
+   "E": "R$ 3.000,00."
+  }
+ },
+ "P8828-Q017": {
+  "motivo": "enunciado cortado e alternativas ausentes; copiado da página 6 (símbolos em KaTeX)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(A = 25\\ \\mathrm{cm}^2\\) a área do triângulo cujos vértices são os pontos \\((0, 0)\\), \\((5, 0)\\) e \\((0, y)\\). Ao saber que \\(y \\ge 0\\), é correto afirmar que o valor da ordenada é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = 5\\).",
+   "B": "\\(y = 10\\).",
+   "C": "\\(y = 15\\).",
+   "D": "\\(y = 20\\).",
+   "E": "\\(y = 25\\)."
+  }
+ },
+ "P8828-Q018": {
+  "motivo": "função em itálico/fonte misturada; refeita em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "\\*S\\*\\(\\*v\\*\\) = 0,15\\*v\\* \\+ 2\\.000",
+    "\\(S(v) = 0{,}15v + 2.000\\)"
+   ]
+  ]
+ },
+ "P8828-Q020": {
+  "motivo": "alternativas eram imagens de fórmulas (pedaços); transcritas em KaTeX conforme a página 8",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "alternativas": {
+   "A": "\\(\\begin{cases} S(v) = 1.200 + 0{,}1v \\\\ S(v) = 800 + 0{,}2v \\end{cases}\\) e solução \\((4.000,\\ 1.600)\\).",
+   "B": "\\(\\begin{cases} S(v) = 1.200 + 0{,}1v \\\\ S(v) = 800 + 0{,}2v \\end{cases}\\) e solução \\((1.600,\\ 4.000)\\).",
+   "C": "\\(\\begin{cases} S(v) = 1.200 + 0{,}2v \\\\ S(v) = 800 + 0{,}1v \\end{cases}\\) e solução \\((4.000,\\ 1.600)\\).",
+   "D": "\\(\\begin{cases} S(v) = 1.200 + 0{,}2v \\\\ S(v) = 800 + 0{,}1v \\end{cases}\\) e solução \\((1.600,\\ 4.000)\\).",
+   "E": "\\(\\begin{cases} S(v) = 1.200 + 0{,}1v \\\\ S(v) = 800 + 0{,}1v \\end{cases}\\) e solução \\((4.000,\\ 1.600)\\)."
+  }
+ },
+ "P8828-Q024": {
+  "motivo": "“a ≠ 0” perdeu o símbolo e as letras ficaram em fonte diferente; refeito em KaTeX conforme a página 9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma função do segundo grau do tipo \\(f(x) = ax^2 + bx + c\\), com \\(a\\), \\(b\\) e \\(c\\) números reais e \\(a \\neq 0\\), tem como raízes os números -4 e 8. Sendo o valor de \\(c = 64\\), é correto afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "D": "o coeficiente \\(a\\) da função é igual a 2.",
+   "E": "o coeficiente \\(b\\) da função é igual a 8."
+  }
+ },
+ "P8828-Q026": {
+  "motivo": "termo geral com índice solto; refeito em KaTeX conforme a página 9",
+  "alternativas": {
+   "B": "essa PA tem termo geral \\(a_n = 208 + 35n\\)."
+  }
+ },
+ "P8828-Q027": {
+  "motivo": "raízes quadradas das alternativas viraram imagens/sumiram; transcritas em KaTeX conforme a página 9 (a imagem inicial era só pedaço de fórmula)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Figuras equivalentes são figuras que possuem unidades de áreas com mesmo valor. Então, o perímetro de um quadrado equivalente a um trapézio de bases 16 cm, 2 cm e altura 7 cm é de:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(3\\sqrt{7}\\) cm.",
+   "B": "\\(7\\sqrt{3}\\) cm.",
+   "C": "\\(9\\sqrt{7}\\) cm.",
+   "D": "\\(12\\sqrt{7}\\) cm.",
+   "E": "\\(10\\sqrt{3}\\) cm."
+  }
+ },
+ "P8828-Q028": {
+  "motivo": "enunciado cortado, fração e raízes viraram imagens e as alternativas ficaram no meio do texto; copiado da página 9 em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A razão das áreas de dois triângulos equiláteros é \\(\\dfrac{1}{\\sqrt{3}}\\). O triângulo menor tem lado igual a 12 cm. Então, a área do triângulo maior vale:"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas": {
+   "A": "\\(100\\sqrt{3}\\ \\mathrm{cm}^2\\).",
+   "B": "\\(100\\ \\mathrm{cm}^2\\).",
+   "C": "\\(108\\ \\mathrm{cm}^2\\).",
+   "D": "\\(108\\sqrt{3}\\ \\mathrm{cm}^2\\).",
+   "E": "\\(108\\sqrt{5}\\ \\mathrm{cm}^2\\)."
+  }
+ },
+ "P8828-Q029": {
+  "motivo": "função em itálico/fonte misturada; refeita em KaTeX conforme a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a função real \\(f(x) = ax + b\\), com \\(a < 0\\) e \\(a \\cdot b > 0\\). A alternativa que representa corretamente o gráfico de \\(f(x)\\) é:"
+   ]
+  ]
+ },
+ "P8828-Q040": {
+  "motivo": "itens da lista estavam partidos em linhas soltas; unidos conforme a página 13",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Revisando os conceitos estudados sobre fenômenos ondulatórios, Antony escreveu três perguntas que considerou fundamentais para serem respondidas:\n\n- analisando dois sons no ar, com a mesma altura, diferem em intensidade. O que o mais intenso tem em relação ao outro?\n\n- a característica da onda sonora que nos permite distinguir o som proveniente de uma corda de um violino do de uma corda de piano é?\n\n- em relação à intensidade sonora, é correto afirmar que ela está relacionada com?\n\nAssinale qual a alternativa contém as respostas corretas para as perguntas de Antony, respectivamente."
+   ]
+  ]
+ },
+ "P8828-Q042": {
+  "motivo": "enunciado partido em linhas soltas; unido conforme a página 14",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabe-se que os hidrocarbonetos do tipo (C<sub>n</sub>H<sub>2n-2</sub>), denominados de alcinos, apresentam reações de combustão completa numa única condição, isto é, quando os produtos da queima são exclusivamente gás carbônico (CO<sub>2</sub>) e água (H<sub>2</sub>O). Portanto, qualquer outra combustão que produza resultado diferente será incompleta.\n\nAdmitindo que uma das reações de combustão completa de um mol de um alcino é expressa pela equação *não-balanceada*\n\nC<sub>n</sub>H<sub>2n-2</sub> + x O<sub>2</sub> → y CO<sub>2</sub> + z H<sub>2</sub>O\n\nentão, após seu balanceamento, é correto afirmar que:"
+   ]
+  ]
+ },
+ "P8828-Q044": {
+  "motivo": "recorte da figura estava cortado embaixo (faltava parte da segunda linha); recortada inteira da página 14",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2022/P8828/img/q44_modelos.png"
+  ]
+ },
+ "P8828-Q047": {
+  "motivo": "extrator juntou as questões 46 e 47 numa tabela e cortou enunciado e alternativas; copiado da página 15",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre os rios intermitentes, é correto afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "A": "são rios que não secam, por receberem uma alimentação contínua e suficiente para manter seu nível acima da superfície terrestre.",
+   "B": "são rios que, durante o período das chuvas, apresentam água em seu curso e durante o período de estiagem secam totalmente.",
+   "C": "os rios intermitentes são caudalosos que existem somente quando fortes chuvas acontecem, as chamadas torrentes.",
+   "D": "esses rios também são nominados como rios efêmeros; dificilmente secam, por possuírem grande volume de água.",
+   "E": "também são denominados como temporários, que se formam em virtude de grande quantidade de chuvas."
+  }
+ },
+ "P8828-Q048": {
+  "motivo": "frase entre aspas partida em linhas soltas e texto-base lixo ligado (questão 46 misturada); copiado da página 16",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a seguinte frase:\n\n“São necessários no mínimo 3 satélites para se determinar as seguintes variáveis: X, Y, Z e Tempo (Δt)”.\n\nConsiderando a cartografia e as tecnologias, assinale a alternativa que corresponde ao sistema de coleta de coordenadas para a produção cartográfica e a navegação em superfície terrestre."
+   ]
+  ]
+ },
+ "P8828-Q053": {
+  "motivo": "título do romance partido pela hifenização da linha na alternativa E; unido conforme a página 17",
+  "alt_sub": {
+   "E": [
+    "\\*Ino-\\* \\*cência\\*",
+    "*Inocência*"
+   ]
+  }
+ },
+ "P8818-Q010": {
+  "motivo": "versos do poema estavam juntos/partidos de modo errado; refeitos conforme a página 5",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema a seguir.\n\nVIAS DO INFINITO SER\n\n“sem a ordem do dia  \ndo sobrenatural  \nnão haveria  \na natural ordem  \ndas coisas da noite...\n\nda noite para o dia  \nsilentes instantes  \ntornam-se eternos...\n\ndo dia para a noite  \npalavras saltam muralhas  \ne viram estrelas...\n\ninstantes e estrelas  \nconhecem os refúgios do tempo  \nmas desentendem  \na quietude das pedras  \ne a saga dos pássaros  \ntranslúcidos  \ndo sétimo céu...\n\npor via das dúvidas  \nhá vias de certezas  \nque nos desafiam a percorrer  \nin/conscientemente  \ne em perfeita claridade  \na via láctea e o infinito  \ndo nosso ser...”\n\nCom base na leitura e na interpretação do poema “Vias do infinito ser”, de Rubenio Marcelo, assinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8818-Q015": {
+  "motivo": "alternativas C, D e E estavam misturadas (texto da coluna ao lado) e a imagem era só um pedaço de linha; refeitas pelas páginas 6 e 7",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "C": "Com a chegada do trem, muitos imigrantes libaneses que há anos derretiam no calor de Corumbá acabaram se mudando felizes para Campo Grande, onde encontraram clima bem mais amena, que segundo dizem é muito parecido com a da terra natal.",
+   "D": "Campo Grande foi a primeira cidade do Brasil a dispor de sobarias, restaurantes típicos japoneses que serve sobá.",
+   "E": "É de Campo Grande o primeiro curso de pós-graduação em trânsito da América Latina, ministrada pelo Detran."
+  }
+ },
+ "P8818-Q016": {
+  "motivo": "símbolos com “(cid:...)” e fração solta; refeitos em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O queijo da figura a seguir tem a forma de um cilindro circular reto, com \\(10\\ \\mathrm{cm}\\) de raio e \\(15\\ \\mathrm{cm}\\) de altura. O pedaço recortado que aparece na figura corresponde a \\(\\frac{1}{12}\\) do total da peça.\n\n{{img:1}}\n\nO volume do pedaço retirado da peça é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2.250\\pi\\ \\mathrm{cm}^3\\).",
+   "B": "\\(1.500\\pi\\ \\mathrm{cm}^3\\).",
+   "C": "\\(1.375\\pi\\ \\mathrm{cm}^3\\).",
+   "D": "\\(187{,}5\\pi\\ \\mathrm{cm}^3\\).",
+   "E": "\\(125\\pi\\ \\mathrm{cm}^3\\)."
+  }
+ },
+ "P8818-Q017": {
+  "motivo": "letras dos polinômios saíram como “(cid:...)”; refeito em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A manipulação dos polinômios é muito importante no desenvolvimento da Álgebra. Considere os polinômios \\(m\\), \\(n\\) e \\(t\\) de grau 3, 5 e 7, respectivamente. O grau do polinômio:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(n \\cdot t - m\\) é 9.",
+   "B": "\\(m + n + t\\) é 8.",
+   "C": "\\(m \\cdot n + t\\) é 15.",
+   "D": "\\(t - (m + n)\\) é 1.",
+   "E": "\\(t^2 - m \\cdot n\\) é 14."
+  }
+ },
+ "P8818-Q018": {
+  "motivo": "letra y saiu como “(cid:...)”; refeito em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nos seus estudos sobre polinômios, Joana se depara com a seguinte expressão \\((2y - x)^7\\), na qual quer saber o valor da soma dos coeficientes das variáveis. Após algum tempo, Joana chegou à resposta correta de:"
+   ]
+  ]
+ },
+ "P8818-Q020": {
+  "motivo": "frações das alternativas estavam embaralhadas; refeitas em KaTeX conforme a página 8",
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\).",
+   "B": "\\(\\frac{4}{5}\\).",
+   "C": "\\(\\frac{9}{25}\\).",
+   "D": "\\(\\frac{1}{25}\\).",
+   "E": "\\(\\frac{16}{25}\\)."
+  }
+ },
+ "P8818-Q021": {
+  "motivo": "frações das alternativas A, B, C e D estavam trocadas por símbolos; refeitas em KaTeX conforme a página 8",
+  "alternativas": {
+   "A": "um número não divisível por 2 é \\(\\frac{5}{9}\\).",
+   "B": "ímpar é menor que ser par em \\(\\frac{1}{9}\\).",
+   "C": "ímpar é igual a \\(\\frac{4}{9}\\).",
+   "D": "par é igual a \\(\\frac{5}{9}\\)."
+  }
+ },
+ "P8818-Q022": {
+  "motivo": "enunciado com símbolos soltos e alternativas ausentes (eram uma imagem); transcritos em KaTeX conforme a página 9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número complexo \\(z\\) é tal que \\(z - 2\\overline{z} = -1 - 6i\\), sendo \\(i\\) a unidade imaginária (\\(i^2 = -1\\)) e \\(\\overline{z}\\) o número complexo conjugado de \\(z\\). Sendo \\(\\theta\\) o argumento de \\(z\\), então:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(\\mathrm{tg}\\,\\theta = 1/2\\).",
+   "B": "\\(\\cos\\theta = \\sqrt{5}/5\\).",
+   "C": "\\(\\mathrm{sen}\\,\\theta = 2\\sqrt{5}/5\\).",
+   "D": "\\(\\mathrm{tg}\\,\\theta = 2\\).",
+   "E": "\\(\\cos\\theta = -2\\sqrt{5}/5\\)."
+  }
+ },
+ "P8818-Q024": {
+  "motivo": "símbolo do produto saiu como “(cid:215)”; refeito conforme a página 9",
+  "alternativas": {
+   "B": "\\(a \\cdot b = 6\\)."
+  }
+ },
+ "P8818-Q027": {
+  "motivo": "enunciado partido e alternativas (frações com raízes) embaralhadas; refeitos em KaTeX conforme a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um poliedro regular de 6 arestas de comprimento iguais a \\(4\\sqrt{6}\\) cm e 4 vértices circunscreve uma esfera. Sendo \\(V_P\\) e \\(V_E\\), respectivamente, os volumes do poliedro e da esfera, então a razão \\(V_P/V_E\\) resulta em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2\\sqrt{3}}{\\pi}\\).",
+   "B": "\\(\\dfrac{4\\sqrt{3}}{\\pi}\\).",
+   "C": "\\(\\dfrac{6\\sqrt{3}}{\\pi}\\).",
+   "D": "\\(\\dfrac{6\\sqrt{2}}{\\pi}\\).",
+   "E": "\\(\\dfrac{8\\sqrt{2}}{\\pi}\\)."
+  }
+ },
+ "P8818-Q029": {
+  "motivo": "somatório e números binomiais saíram com caracteres soltos; refeitos em KaTeX conforme a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número binomial resultante do somatório \\(\\displaystyle\\sum_{i=0}^{k}\\binom{n+i}{i}\\) é representado corretamente por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dbinom{n}{k+1}\\).",
+   "B": "\\(\\dbinom{n+k+1}{k+1}\\).",
+   "C": "\\(\\dbinom{n+k}{k+1}\\).",
+   "D": "\\(\\dbinom{n+k}{k}\\).",
+   "E": "\\(\\dbinom{n+k+1}{n+1}\\)."
+  }
+ },
+ "P8818-Q036": {
+  "motivo": "símbolos (unidade N e cargas) saíram trocados; refeito em KaTeX conforme a página 12",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um experimento, foram colocados três corpos puntiformes, conforme mostra a figura a seguir:\n\n{{img:1}}\n\nSe a força elétrica que A faz em B tem módulo de \\(50\\ N\\) e a força elétrica que C faz em B tem módulo de \\(100\\ N\\) e que \\(|Q_A| = |Q_B|\\), a força elétrica resultante no corpo A é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(46\\ N\\).",
+   "B": "\\(50\\ N\\).",
+   "C": "\\(54\\ N\\).",
+   "D": "\\(96\\ N\\).",
+   "E": "\\(104\\ N\\)."
+  }
+ },
+ "P8818-Q037": {
+  "motivo": "endereço da fonte estava partido e o recorte do informativo estava cortado em cima; refeitos conforme a página 13",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2021/P8818/img/q37_alerta.png"
+  ],
+  "fontes": [
+   "Disponível em: <https://www.google.org/publicalerts/alert?aid=f00f8dfeca7bffe5&hl=pt-BR&gl=BR&source=web>. Acesso em: 07 dez. 2020."
+  ]
+ },
+ "P8818-Q038": {
+  "motivo": "símbolos (R, Ω, U, V) saíram trocados; refeito em KaTeX conforme a página 13",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o circuito representado pela imagem a seguir.\n\n{{img:1}}\n\nConsiderando que o valor de \\(R = 10\\ \\Omega\\) e que a d.d.p. entre os pontos A e B é \\(U_{AB} = 110\\ V\\), o valor da corrente elétrica que passa pelo resistor \\(3R\\) é"
+   ]
+  ]
+ },
+ "P8818-Q039": {
+  "motivo": "endereço da fonte estava partido; unido conforme a página 14",
+  "fontes": [
+   "Disponível em: <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWTr4iwbNop8cNDSuiENNo2bHhx_ICS1EGNA&usqp=CAU>. Acesso em: 07 dez. 2020 (adaptado)."
+  ]
+ },
+ "P8818-Q040": {
+  "motivo": "unidades (V, W, A) saíram trocadas por outros símbolos; refeito em KaTeX conforme a página 14",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma árvore de Natal, foi colocado um pisca-pisca com o total de 100 lâmpadas, ligado a uma tensão de \\(110\\ V\\) e com uma potência total dissipada de \\(220\\ W\\). Em um dado momento, uma das lâmpadas queima, deixando todas as outras desligadas. Assim, o circuito de lâmpadas está ligando em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "série, e cada lâmpada é percorrida por uma corrente elétrica de \\(0{,}02\\ A\\).",
+   "E": "paralelo, e cada lâmpada é percorrida por uma corrente elétrica de \\(0{,}02\\ A\\)."
+  }
+ },
+ "P8818-Q043": {
+  "motivo": "palavras da primeira linha partidas; unidas conforme a página 15",
+  "statement_sub": [
+   [
+    "Ácidos  \\n\\s*monocarboxílicos\\s*voláteis",
+    "Ácidos monocarboxílicos voláteis"
+   ]
+  ]
+ },
+ "P8818-Q045": {
+  "motivo": "linha partida no meio da frase; unida conforme a página 16",
+  "statement_sub": [
+   [
+    "barata  \\ne por",
+    "barata e por"
+   ]
+  ]
+ },
+ "P8818-Q049": {
+  "motivo": "“Centro-Oeste” partido pela quebra de linha; unido conforme a página 17",
+  "alt_sub": {
+   "C": [
+    "Centro- Oeste",
+    "Centro-Oeste"
+   ]
+  }
+ },
+ "P8818-Q052": {
+  "motivo": "“pós-Revolução” partido pela quebra de linha; unido conforme a página 18",
+  "alt_sub": {
+   "A": [
+    "pós- Revolução",
+    "pós-Revolução"
+   ]
+  }
+ },
+ "P8818-Q059": {
+  "motivo": "fonte em duas partes e endereço partido; unidos conforme a página 21",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}",
+    "{{fonte:1}}"
+   ]
+  ],
+  "fontes": [
+   "MENEZES, Marilde Loiola. Ética na política brasileira. Disponível em: <http://www.anpocs.org/portal/index.php?option=com_docman&task=doc_view&gid=4862&Itemid=357>. Acesso em: 11 dez. 2020."
+  ]
+ },
+ "P8818-Q060": {
+  "motivo": "recorte do cartaz estava cortado em cima e o endereço da fonte partido; refeitos conforme a página 21",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2021/P8818/img/q60_cartaz.png"
+  ],
+  "fontes": [
+   "Disponível em: <http://mundophonographo.blogspot.com/2012/04/o-banqueiro-judeu-e-p-controle-das.html>. Acesso em: 07 dez. 2020."
+  ]
+ },
+ "P8818-Q012": {
+  "motivo": "hífens conferidos no recorte: palavras compostas (greco-romanos, greco-latino) e ênclise (Caracteriza-se, Destaca-se); nada a trocar"
+ },
+ "P8818-Q019": {
+  "motivo": "conferido no recorte da página 8: enunciado e potências 2^9 a 2^13 conferem; figura do triângulo de Pascal mantida como imagem"
+ },
+ "P8828-Q009": {
+  "motivo": "hífens conferidos no recorte: greco-latinos e tornam-se (palavra composta e ênclise); nada a trocar"
+ },
+ "P8814-Q007": {
+  "motivo": "endereço da fonte partido em duas linhas; unido conforme a página 5",
+  "statement_sub": [
+   [
+    "GcfY\\s+U/s1600",
+    "GcfYU/s1600"
+   ]
+  ]
+ },
+ "P8814-Q010": {
+  "motivo": "trecho do enunciado picotado em linhas soltas (“duas dessas”); refeito pela página 6",
+  "statement_sub": [
+   [
+    "envolvendo\\s+duas\\s+dessas\\s+diferentes",
+    "envolvendo duas dessas diferentes"
+   ]
+  ]
+ },
+ "P8814-Q012": {
+  "motivo": "quebra de linha no meio da frase (“A manhã trazia / certo movimento”); página 6",
+  "statement_sub": [
+   [
+    "trazia\\s+certo movimento",
+    "trazia certo movimento"
+   ]
+  ]
+ },
+ "P8814-Q016": {
+  "motivo": "raízes e símbolos das alternativas em fórmula; refeitas pela página 8",
+  "alternativas": {
+   "A": "\\(R\\sqrt{6}\\).",
+   "B": "\\(6R\\sqrt{5}/5\\).",
+   "C": "3R/2.",
+   "D": "4R/3.",
+   "E": "\\(6R\\sqrt{7}/7\\)."
+  }
+ },
+ "P8814-Q018": {
+  "motivo": "fórmula do número complexo estava com símbolos trocados ((cid:215)); refeita pela página 9",
+  "enunciado_proprio": "Sejam \\(\\theta\\) e \\(\\rho\\), respectivamente, o argumento e o módulo do número complexo \\(z = -3\\cdot\\dfrac{\\sqrt{3}+i}{1+\\sqrt{3}\\cdot i}\\). Nessas condições, a expressão \\(E = \\sqrt{\\rho}\\cdot \\operatorname{tg}\\theta\\) vale:"
+ },
+ "P8814-Q019": {
+  "motivo": "símbolo do eixo Oy virou texto solto (“uuur”); refeito pela página 9",
+  "enunciado_proprio": "Na figura a seguir, CD é um arco da circunferência de equação x<sup>2</sup> + (y – 4)<sup>2</sup> = 4, e ABCE é um retângulo de dimensões 2 u.c.×4 u.c. A região em cinza é posta em rotação em torno do eixo \\(\\overrightarrow{Oy}\\) do plano cartesiano.\n\n{{img:1}}\n\nO sólido gerado será produzido por um marceneiro e, sendo V e A, respectivamente, o volume de madeira a ser utilizada e a área da superfície exposta da peça, em unidades de volume e de área, a razão V/A, em unidades de comprimento, será igual a:"
+ },
+ "P8814-Q021": {
+  "motivo": "função e alternativas com fórmulas quebradas; refeitas pela página 10",
+  "enunciado_proprio": "A função \\(f: A \\to \\mathbb{R}\\), definida por \\(f(x) = \\log_{(x-\\pi/2)}(\\mathrm{sen}\\,x)\\), para \\(x \\in [\\,0;\\, 2\\pi\\,[\\), tem seu domínio mais amplo dado por:",
+  "alternativas": {
+   "A": "\\(A = \\left]\\dfrac{\\pi}{2};\\ \\dfrac{\\pi+2}{2}\\right[\\).",
+   "B": "\\(A = \\left]0;\\ \\pi\\right[\\).",
+   "C": "\\(A = \\left]\\dfrac{\\pi}{2};\\ \\pi\\right[\\).",
+   "D": "\\(A = \\left]0;\\ \\dfrac{\\pi}{2}\\right[\\).",
+   "E": "\\(A = \\left]\\dfrac{\\pi}{2};\\ \\pi\\right[ - \\left\\{\\dfrac{\\pi+2}{2}\\right\\}\\)."
+  }
+ },
+ "P8814-Q024": {
+  "motivo": "símbolo x e fração soltos no meio do texto; refeito pela página 11",
+  "enunciado_proprio": "Em um hospital, certo dia foram atendidos 24 pacientes pelo clínico geral e \\(x\\) pacientes pelo residente de Odontologia. A razão entre o total de pacientes atendidos no hospital pelo total atendido apenas pelo residente de Odontologia é \\(\\dfrac{8}{5}\\). A diferença do número de pacientes atendidos pelo residente de Odontologia e o clínico geral foi de:"
+ },
+ "P8814-Q025": {
+  "motivo": "ângulo e segmentos com símbolos trocados ((cid:...)); refeito pela página 11",
+  "enunciado_proprio": "Na figura a seguir, há um retângulo \\(ABCD\\), e os triângulos \\(\\triangle ABG\\) e \\(\\triangle DFC\\) são semelhantes. O ângulo \\(C\\hat{B}G = 37^\\circ\\).\n\n{{img:1}}\n\nAo prolongar os segmentos de reta \\(\\overline{BG}\\) e \\(\\overline{CF}\\), o ângulo formado pelo cruzamento dos segmentos é:"
+ },
+ "P8814-Q026": {
+  "motivo": "fórmulas do enunciado e das alternativas refeitas pela página 11",
+  "enunciado_proprio": "Considere um sólido composto por 6 faces, sendo duas a duas paralelas e iguais. Ele tem seu volume igual \\(x^3 + 9x^2 + 23x + 15\\). O valor da soma das arestas desse sólido é igual a:",
+  "alternativas": {
+   "A": "\\((x+2)\\).",
+   "B": "\\(2(x+2)\\).",
+   "C": "\\(3(x+2)\\).",
+   "D": "\\(6(x+2)\\).",
+   "E": "\\(12(x+2)\\)."
+  }
+ },
+ "P8814-Q028": {
+  "motivo": "símbolo π com (cid:29) e endereço da fonte partido; refeitos pela página 12",
+  "enunciado_proprio": "A figura a seguir é a representação do velódromo municipal de Porto Alegre. Nela se encontram as principais características da pista, que é formada por dois segmentos de reta e duas semicircunferências.\n\n{{img:1}}\n\nDisponível em: <http://www.ebanataw.com.br/trafegando/ciclovia.php>. Acesso em: 22 nov. 2020 (adaptado).\n\nConsiderando que a inclinação da pista não altera a sua extensão, em uma prova nesse velódromo, que consiste em 5 voltas completas, a extensão da prova é: (para efeito de cálculo \\(\\pi = 3\\))"
+ },
+ "P8814-Q029": {
+  "motivo": "símbolos do enunciado ilegíveis (“!\"”, (cid:29)) e espaços soltos; refeitos pela página 12",
+  "enunciado_proprio": "Utilizando-se de três planos perpendiculares entre si, foi construído um espaço em \\(\\mathbb{R}^3\\). Em seguida, foi colocado o máximo de esferas, tangenciando os três planos simultaneamente. Se todas as esferas têm raio igual a \\(1\\ cm\\) e o valor de \\(\\pi = 3\\), o volume total das esferas é:"
+ },
+ "P8814-Q030": {
+  "motivo": "título da próxima seção (“CIÊNCIAS DA NATUREZA...”) colado na alternativa E; página 13",
+  "alternativas": {
+   "E": "menor que 12."
+  }
+ },
+ "P8814-Q033": {
+  "motivo": "ordem do texto e da figura conforme a página 14 (enunciado, depois figura)",
+  "enunciado_proprio": "Em relação à célula eucariótica representada a seguir, assinale a alternativa correta.\n\n{{img:1}}"
+ },
+ "P8814-Q035": {
+  "motivo": "ordem do texto e da figura conforme a página 14 (enunciado, depois figura)",
+  "enunciado_proprio": "Sobre o esquema a seguir e seus conhecimentos a respeito da circulação dos vertebrados, é correto afirmar:\n\n{{img:1}}"
+ },
+ "P8814-Q036": {
+  "motivo": "asteriscos e potências do enunciado conferidos na página 14 (os * fazem parte do texto da prova)",
+  "enunciado_proprio": "Durante uma viagem espacial, em um de seus sonhos sobre ficção científica, o cientista Credes encontra duas luas de seu extinto planeta natal, o *Creed'Beer 13*. As luas são batizadas de *Nanica'Cris 1* e *Princesa Submúltipla*, cujos diâmetros (em km) calculados por Credes são, aproximadamente:\n\nDiâmetro de Nanica'Cris 1 = 2,5 x  10³ e Diâmetro de Princesa Submúltipla = 3,2 \\*10³, sendo seus respectivos raios médios da órbita em relação ao centro do planeta Creed'Beer 13 (km): Raio de Nanica'Cris 1 = 1,8 \\*10^5 e  Princesa Submúltipla =5,4 \\*10^5.\n\nCredes, que hoje é terráqueo, determinou em seus cálculos que o período da órbita da lua Nanica'Cris 1 é de aproximadamente 2 dias terrestres. Determine aproximadamente qual o período orbital da lua Princesa Submúltipla em dias terrestres."
+ },
+ "P8814-Q037": {
+  "motivo": "unidade das alternativas (joule) estava com símbolo “#”; página 14",
+  "alternativas": {
+   "A": "W = 344,24 J.",
+   "B": "W = 198,75 J.",
+   "C": "W = 64,95 J.",
+   "D": "W = 56,97 J.",
+   "E": "W = 27,53 J."
+  }
+ },
+ "P8814-Q038": {
+  "motivo": "endereço da fonte partido em linhas; unido conforme a página 15",
+  "enunciado_proprio": "A pandemia do novo Coronavírus está alterando as relações de consumo em vários aspectos. Uma delas é a utilização dos termômetros digitais infravermelhos. Eles são sensores capazes de aferir a temperatura de corpos ou superfícies através da radiação emitida. A medição da temperatura é feita de modo que o sensor não precisa tocar a superfície, ou seja, não tem a necessidade de contato direto. O resultado da temperatura sai na hora.\n\nDisponível em: <https://portal.to.gov.br/noticia/2020/5/29/agencia-de-metrologia-explica-como-funciona-o-termometro-infravermelho-e-orienta-como-usar-o-equipamento-de-medicao-de-temperatura/#:~:text=Term%C3%B4metros%20digitais%20infravermelhos%20s%C3%A3o%20sensores,da%20temperatura%20sai%20na%20hora>. Acesso em: 08 dez. 2020.\n\nA respeito dessa radiação emitida pelo termômetro, ela apresenta:"
+ },
+ "P8814-Q039": {
+  "motivo": "unidades e alternativas ilegíveis (símbolos trocados) e alternativas misturadas no enunciado; refeitas pela página 15",
+  "enunciado_proprio": "“O monumento símbolo da Universidade Federal de Mato Grosso do Sul foi projetado pelo arquiteto Caetano Francarolli. Formando um conjunto de 24 colunas em concreto branco, suas linhas horizontais sobre a água representam vida e dinamismo, a prodigiosa força da terra, irrigada e vitalizada pelos grandes rios, apontando para todos os quadrantes da nossa geografia. As colunas verticais, voltadas para o céu, simbolizam as aspirações da nossa juventude.”\n\nDisponível em: <https://www.ufms.br/universidade/identidade-visual/>. Acesso em: 08 dez. 2020.\n\nPara as festividades de Natal, foi colocada sobre cada uma das colunas de \\(25\\ m\\) de altura uma iluminação de massa igual a \\(1{,}2\\ kg\\), sendo a aceleração da gravidade local igual a \\(10\\ m/s^2\\). Considerando essas informações, a energia potencial gravitacional armazenada pelas iluminações em relação à base no monumento foi:",
+  "alternativas": {
+   "A": "maior que \\(7.200\\ J\\).",
+   "B": "igual a \\(7.200\\ J\\).",
+   "C": "maior que \\(300\\ J\\) e menor que \\(7.200\\ J\\).",
+   "D": "igual a \\(300\\ J\\).",
+   "E": "menor que \\(300\\ J\\)."
+  }
+ },
+ "P8814-Q040": {
+  "motivo": "símbolos do enunciado e frações das alternativas ilegíveis; refeitos pela página 16",
+  "enunciado_proprio": "Um tubo de raios catódicos ou cinescópio é um tipo de válvula termiônica, contendo um ou mais canhões de elétrons e um ecrã fluorescente utilizado para ver imagens.\n\n{{img:1}}\n\nDisponível em: <https://www.if.ufrgs.br/~betz/iq_XX_A/quantCarg/figsQC/tubo.png>. Acesso em: 08 dez. 2020.\n\nNo tubo de raios catódicos, os elétrons são acelerados até atingir uma velocidade \\(v\\). Então eles são lançados entre duas placas de comprimento \\(L\\) e campo elétrico \\(E\\), sofrendo uma deflexão \\(\\Delta y_L\\). Após atravessar as placas, os elétrons percorrem as distâncias \\(D\\) e \\(\\Delta y_D\\) até atingir o ecrã.\n\nDesconsiderando a aceleração da gravidade local e considerando que a massa do elétron seja \\(m\\) e sua carga elétrica \\(e\\), a deflexão total \\(\\Delta y_L + \\Delta y_D\\) é igual a:",
+  "alternativas": {
+   "A": "\\(\\dfrac{eEL^2}{2mv^2}\\).",
+   "B": "\\(\\dfrac{eELD}{mv^2}\\).",
+   "C": "\\(\\dfrac{eEL(2D-L)}{2mv^2}\\).",
+   "D": "\\(\\dfrac{eEL(L-2D)}{2mv^2}\\).",
+   "E": "\\(\\dfrac{eEL(L+2D)}{2mv^2}\\)."
+  }
+ },
+ "P8814-Q041": {
+  "motivo": "fonte partida em duas linhas; unida conforme a página 16",
+  "statement_sub": [
+   [
+    "Goiânia:\\s+Editora W",
+    "Goiânia: Editora W"
+   ]
+  ]
+ },
+ "P8814-Q042": {
+  "motivo": "fórmula da alternativa A estava solta no enunciado e a alternativa vazia; refeita pela página 17",
+  "statement_sub": [
+   [
+    "Goiânia:\\s+Editora W",
+    "Goiânia: Editora W"
+   ],
+   [
+    "\\s*H<sub>3</sub>C-\\[CH<sub>2</sub>\\]<sub>4-</sub>CH<sub>3</sub>",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "H<sub>3</sub>C-[CH<sub>2</sub>]<sub>4</sub>-CH<sub>3</sub>"
+  }
+ },
+ "P8814-Q044": {
+  "motivo": "endereço da fonte partido em linhas; unido conforme a página 17",
+  "statement_sub": [
+   [
+    "noticias/ ciencia",
+    "noticias/ciencia"
+   ],
+   [
+    "a313f090e2572410\\s+VgnCLD",
+    "a313f090e2572410VgnCLD"
+   ],
+   [
+    "Acesso em: 24\\s+nov\\. 2020",
+    "Acesso em: 24 nov. 2020"
+   ]
+  ]
+ },
+ "P8814-Q045": {
+  "motivo": "fonte partida em duas linhas; unida conforme a página 17",
+  "statement_sub": [
+   [
+    "Editora\\s+Zahar",
+    "Editora Zahar"
+   ]
+  ]
+ },
+ "P8814-Q051": {
+  "motivo": "fim do trecho e início do comentário estavam no mesmo parágrafo; separados como na página 18-19",
+  "statement_sub": [
+   [
+    "públicos\\.” O fragmento",
+    "públicos.”\n\nO fragmento"
+   ]
+  ]
+ },
+ "P8814-Q052": {
+  "motivo": "hífen de “Grã-Colômbia” partido pela quebra de linha; página 19",
+  "alt_sub": {
+   "E": [
+    "Grã- Colômbia",
+    "Grã-Colômbia"
+   ]
+  }
+ },
+ "P8814-Q053": {
+  "motivo": "fonte partida em duas linhas; unida conforme a página 19",
+  "statement_sub": [
+   [
+    "São Paulo:\\s+Edusp",
+    "São Paulo: Edusp"
+   ]
+  ]
+ },
+ "P8814-Q054": {
+  "motivo": "data da fonte partida em duas linhas; unida conforme a página 20",
+  "statement_sub": [
+   [
+    "03 dez\\.\\s+2020\\.",
+    "03 dez. 2020."
+   ]
+  ]
+ },
+ "P8814-Q056": {
+  "motivo": "hífen de “Ouro Preto-Petrópolis” partido pela quebra de linha; página 21",
+  "alt_sub": {
+   "C": [
+    "Preto- Petrópolis",
+    "Preto-Petrópolis"
+   ]
+  }
+ },
+ "P8814-Q057": {
+  "motivo": "fonte do Texto I partida em duas linhas; unida conforme a página 21",
+  "statement_sub": [
+   [
+    "Livros Técnicos e\\s+Científicos",
+    "Livros Técnicos e Científicos"
+   ]
+  ]
+ },
+ "P8814-Q059": {
+  "motivo": "endereço da fonte e “Afro-Brasileira” partidos pela quebra de linha; página 22",
+  "statement_sub": [
+   [
+    "ato2007- 2010",
+    "ato2007-2010"
+   ],
+   [
+    "02 dez\\.\\s+2020\\.",
+    "02 dez. 2020."
+   ],
+   [
+    "Afro- Brasileira",
+    "Afro-Brasileira"
+   ]
+  ]
+ },
+ "P8814-Q060": {
+  "motivo": "endereço da fonte partido em linhas; unido conforme a página 22",
+  "statement_sub": [
+   [
+    "files/2011/12/O\\s+s-embates",
+    "files/2011/12/Os-embates"
+   ],
+   [
+    "considerações- José",
+    "considerações-José"
+   ]
+  ]
+ },
+ "P8817-Q006": {
+  "motivo": "versos do poema juntos e com quebras erradas; refeitos pela página 4",
+  "enunciado_proprio": "Leia o poema a seguir.\n\nSimultaneidade\n\n- Eu amo o mundo! Eu detesto o mundo!  \nEu creio em Deus! Deus é um absurdo!  \nEu vou me matar! Eu quero viver!  \n- Você é louco?  \n- Não, sou poeta.\n\n{{fonte:1}}\n\nVerbo de ligação é aquele que age como elemento de ligação entre sujeito e seu atributo. No poema lido, aparecem alguns verbos de ligação. Assinale a alternativa que apresenta dois deles."
+ },
+ "P8817-Q008": {
+  "motivo": "versos do soneto misturados (linhas juntas), fonte com negrito partido e começo do texto da questão 09 colado na alternativa E; refeitos pela página 4",
+  "enunciado_proprio": "Leia o soneto a seguir.\n\nCárcere das almas\n\nAh! Toda a alma num cárcere anda presa,  \nSoluçando nas trevas, entre as grades  \nDo calabouço olhando imensidades,  \nMares, estrelas, tardes, natureza.\n\nTudo se veste de uma igual grandeza  \nQuando a alma entre grilhões as liberdades  \nSonha e, sonhando, as imortalidades  \nRasga no etéreo Espaço da Pureza.\n\nÓ almas presas, mudas e fechadas  \nNas prisões colossais e abandonadas,  \nDa Dor no calabouço, atroz, funéreo!\n\nNesses silêncios solitários, graves,  \nQue chaveiro do Céu possui as chaves  \nPara abrir-vos as portas do Mistério?\n\n{{fonte:1}}\n\nNo soneto de Cruz e Sousa, há a presença de palavras e expressões que remetem a uma atmosfera noturna, opressiva e macabra, comum à tradição simbolista. São exemplos dessas palavras, EXCETO:",
+  "fontes": [
+   "SOUSA, Cruz e. **Poesias completas: broqueis, faróis, últimos sonetos**. São Paulo: Publifolha, 1997. p. 94"
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o poema de Ferreira Gullar.*$",
+    ""
+   ]
+  }
+ },
+ "P8817-Q011": {
+  "motivo": "a charge das questões 12 e 13 e a sua fonte estavam coladas na questão 11 (agora ligadas às questões 12 e 13 pelo texto-base); alternativa E com texto estranho; página 5",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "João Guimarães Rosa. **Sagarana**. 31 ed. Rio de Janeiro: Nova Fronteira, 1990."
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s) Leia a charge a seguir.*$",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8817-Q013": {
+  "motivo": "início do poema das questões 14 e 15 colado na alternativa E; página 5",
+  "alt_sub": {
+   "E": [
+    "(?s) O poema a seguir refere-se.*$",
+    ""
+   ]
+  }
+ },
+ "P8817-Q016": {
+  "motivo": "alternativas em imagens, uma com símbolos trocados e frase do enunciado cortada; refeitas pela página 6",
+  "enunciado_proprio": "Uma peça de cerâmica foi construída com desenhos geométricos, conforme mostra a figura a seguir:\n\n{{img:1}}\n\nNa peça, os triângulos \\(AOB, BOC, COD, DOE, EOF\\) e \\(FOA\\) são equiláteros de alturas iguais a \\(40\\sqrt{3}\\,cm\\). Se em um ambiente foram assentadas 40 peças, desconsiderando o espaço para o rejunte, a área da sala é igual a:",
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{32\\sqrt{3}}{25}\\,m^2\\).",
+   "B": "\\(\\dfrac{48}{25}\\,m^2\\)",
+   "C": "\\(\\dfrac{192\\sqrt{3}}{5}\\,m^2\\).",
+   "D": "\\(\\dfrac{384}{5}\\,m^2\\).",
+   "E": "\\(\\dfrac{256\\sqrt{3}}{5}\\,m^2\\)."
+  }
+ },
+ "P8817-Q018": {
+  "motivo": "raiz e potência do enunciado viraram imagens/símbolos soltos; refeitas pela página 7",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "enunciado_proprio": "Em uma colônia de bactérias, a taxa de crescimento da população é a razão de uma P.G. igual \\(\\sqrt[3]{3}\\). Se no início da contagem a quantidade de bactérias era igual a 1 e a taxa de crescimento se aplica ao final de cada semana, após quantas semanas a população de bactérias atingirá a quantidade de \\(3^{32}\\)?"
+ },
+ "P8817-Q019": {
+  "motivo": "alternativas com raízes e frações ilegíveis e só 3 alternativas extraídas; refeitas pela página 7",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "\\(\\sqrt{25}\\).",
+   "B": "\\(\\dfrac{1.000}{\\sqrt{100}}\\).",
+   "C": "\\(3^2\\cdot\\dfrac{5}{3}\\).",
+   "D": "\\(10\\cdot\\sqrt[3]{8}\\).",
+   "E": "\\(3^0\\cdot 5^2\\)."
+  }
+ },
+ "P8817-Q020": {
+  "motivo": "sistema de equações em imagem e texto misturado no enunciado; alternativas em imagens; refeitos pela página 7",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "enunciado_proprio": "Em seus estudos para a prova do PASSE, Maria está com dificuldades para resolver o sistema a seguir:\n\n\\(\\begin{cases}4w+kz=-4\\\\-2x+2y=2\\\\2z+2w=-2\\\\4x+(2+k)y+2z=4\\end{cases}\\)\n\nNele, é solicitado que se determine o valor de \\(k\\) para que o sistema admita uma única solução. Então, Maria pede ajuda para seu pai, que ao resolver corretamente o exercício encontra:",
+  "alternativas": {
+   "A": "\\(k\\neq-6\\) e \\(k\\neq4\\).",
+   "B": "\\(k\\neq-4\\) e \\(k\\neq6\\).",
+   "C": "\\(k\\neq-4\\) e \\(k\\neq0\\).",
+   "D": "\\(k\\neq0\\) e \\(k\\neq4\\).",
+   "E": "\\(k\\neq-6\\) e \\(k\\neq0\\)."
+  }
+ },
+ "P8817-Q021": {
+  "motivo": "alternativas com símbolos trocados ((cid:...)) e deslocadas; refeitas pela página 8",
+  "alternativas": {
+   "A": "\\(\\dfrac{56}{3}\\).",
+   "B": "56.",
+   "C": "60.",
+   "D": "180.",
+   "E": "3.360."
+  }
+ },
+ "P8817-Q024": {
+  "motivo": "raiz quadrada do enunciado virou imagem e frase final cortada; refeita pela página 8",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "O Senhor Antônio comprou um terreno para construir sua casa. Esse terreno já estava com um pedacinho de muro construído, com uma altura de 3 metros. Para ter certeza de que poderia aproveitar esse muro, ele resolveu olhar na parte superior e ver se havia alguma infiltração. Ao colocar sua escada de 5 metros no topo do muro, o Senhor Antônio subiu e sentiu que ele inclinava consideravelmente. Assustado, desceu e viu que o muro estava inclinando. Nessa situação, considere que o topo da escada toca o topo do muro e que o ângulo de inclinação do muro com o solo é de 120° (ângulo oposto à escada). Então, a distância do “pé” da escada ao “pé” do muro é de: (considere \\(\\sqrt{73}=8{,}5\\))"
+ },
+ "P8817-Q025": {
+  "motivo": "equações do enunciado viraram imagem e a frase ficou cortada; refeita pela página 9",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "Em equações trigonométricas, devemos considerar o intervalo para que se obtenha a solução. Se buscarmos uma solução para a equação \\(\\mathrm{sen}\\,x=-0{,}5\\) no intervalo de 0° a 360°, obteremos duas soluções (210° e 330°), pois \\(\\mathrm{sen}\\,210°=-0{,}5\\) e \\(\\mathrm{sen}\\,330°=-0{,}5\\). Quantas soluções tem a equação \\(4\\,\\mathrm{sen}^2x=1\\) no intervalo de 0° a 360°?"
+ },
+ "P8817-Q027": {
+  "motivo": "fração do enunciado ilegível; refeita pela página 9",
+  "enunciado_proprio": "A diferença de idade entre um pai e seu filho é de 18 anos. Daqui a um ano a razão entre suas idades é igual a \\(\\dfrac{7}{4}\\). Qual a idade do filho?"
+ },
+ "P8817-Q028": {
+  "motivo": "fórmulas e matriz do enunciado viraram imagem e a frase ficou cortada; refeitas pela página 9",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "O teorema de Laplace é utilizado para o cálculo do determinante de uma matriz quadrada de qualquer ordem. Tal teorema consiste em escolher uma fila (linha ou coluna) da matriz e efetuar a soma dos produtos dos elementos dessa fila pelo seu respectivo cofator, sendo o cofator de cada elemento dado por \\(A_{ij}=(-1)^{i+j}\\cdot D_{ij}\\), onde \\(D_{ij}\\) é o determinante da matriz resultante da eliminação da linha \\(i\\) e coluna \\(j\\).\n\nCom base no teorema de Laplace, o determinante da matriz \\(A=\\begin{pmatrix}5&4&5&5\\\\0&3&4&0\\\\0&0&-4&4\\\\0&0&0&6\\end{pmatrix}\\) é:"
+ },
+ "P8817-Q035": {
+  "motivo": "endereço da fonte partido em duas partes; unido conforme a página 10-11",
+  "statement_sub": [
+   [
+    "Fonte : http://www\\.blog\\.saude\\.gov\\.br/index\\.php/34424-\\s+(?=\\{\\{fonte:1\\}\\})",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Fonte : http://www.blog.saude.gov.br/index.php/34424-conheca-as-principais-verminoses-que-atingem-o-ser-humano. Acesso em: 7 dez.2020."
+  ]
+ },
+ "P8817-Q036": {
+  "motivo": "endereço da fonte com espaços soltos; unido conforme a página 11",
+  "fontes": [
+   "Disponível em: <https://cdn.shopify.com/s/files/1/0154/4693/3558/products/termometro-infravermelho-digital-precision-694631.jpg?v=1596645230>. Acesso em: 07 dez. 2020."
+  ]
+ },
+ "P8817-Q039": {
+  "motivo": "palavras do início do enunciado picotadas em linhas; refeito pela página 12",
+  "statement_sub": [
+   [
+    "No\\s+estudo\\s+da\\s+termodinâmica",
+    "No estudo da termodinâmica"
+   ]
+  ]
+ },
+ "P8817-Q040": {
+  "motivo": "pedaço da alternativa da questão 43 colado na alternativa E; página 12",
+  "alt_sub": {
+   "E": [
+    " D\\) 7 g\\.",
+    ""
+   ]
+  }
+ },
+ "P8817-Q041": {
+  "motivo": "pedaço das alternativas da questão 43 colado no início do enunciado; página 13",
+  "statement_sub": [
+   [
+    "mas\\s+E\\) 15 g\\. entre",
+    "mas entre"
+   ]
+  ]
+ },
+ "P8817-Q042": {
+  "motivo": "hífen de “Físico-Química” partido pela quebra de linha; página 13",
+  "statement_sub": [
+   [
+    "Físico- Química",
+    "Físico-Química"
+   ]
+  ]
+ },
+ "P8817-Q043": {
+  "motivo": "alternativas D e E ficaram na outra coluna/página e não foram extraídas; página 13",
+  "alternativas": {
+   "B": "1,5 g",
+   "C": "3 g.",
+   "D": "7 g.",
+   "E": "15 g."
+  }
+ },
+ "P8817-Q044": {
+  "motivo": "alternativas em fórmula (ilegíveis/imagens) e endereço da fonte; refeitos pela página 14",
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "fontes": [
+   "Disponível em: <https://www.google.com/doodles/celebrating-spl-srensen>. Acesso em: 24 nov. 2020 (adaptado)."
+  ],
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "\\(pH=[H^+]\\)",
+   "B": "\\(pH=\\log\\dfrac{1}{[H^+]}\\)",
+   "C": "\\(pH=\\log[H^+]\\)",
+   "D": "\\(pH=-\\ln[H^+]\\)",
+   "E": "\\(pH+pOH=7\\)"
+  }
+ },
+ "P8817-Q046": {
+  "motivo": "enunciado com quebras de linha soltas no meio das frases; unido conforme a página 14-15",
+  "statement_sub": [
+   [
+    "séculos\\s+XVIII\\s+e\\s+XIX\\.\\n\\nA ",
+    "séculos XVIII e XIX. A "
+   ],
+   [
+    "como\\s+combustível",
+    "como combustível"
+   ]
+  ]
+ },
+ "P8817-Q047": {
+  "motivo": "título partido e endereço da fonte partido; unidos conforme a página 15",
+  "statement_sub": [
+   [
+    "com a\\s+cultura do pequi",
+    "com a cultura do pequi"
+   ]
+  ],
+  "fontes": [
+   "Disponível em: <http://g1.globo.com/economia/agronegocios/noticia/2015/02/familias-do-sul-do-ceara-garantem-renda-com-cultura-do-pequi.html>. Acesso em: 07 dez. 2020 (adaptado)."
+  ]
+ },
+ "P8817-Q050": {
+  "motivo": "título do gráfico estava cortado (“...da população”); completo conforme a página 16",
+  "statement_sub": [
+   [
+    "população\\n\\n(?=\\{\\{img:1\\}\\})",
+    "população brasileira: 2017 e 2050.\n\n"
+   ]
+  ]
+ },
+ "P8817-Q056": {
+  "motivo": "itálico do título partido ao meio e fonte com quebra solta; página 18",
+  "statement_sub": [
+   [
+    "\\*Memórias para a história da\\* \\*Capitania de São Vicente\\*",
+    "*Memórias para a história da Capitania de São Vicente*"
+   ]
+  ],
+  "fontes": [
+   "HERMANN, Jacqueline. In: VAINFAS, Ronaldo. (Org.) **Dicionário do Brasil Colonial (1500-1808)**. Rio de Janeiro: Objetiva, 2000."
+  ]
+ },
+ "P8814-Q032": {
+  "motivo": "conferido no recorte da página 13: a linha \"Disponível em\" é a fonte da tirinha, no lugar certo; nada a trocar"
+ },
+ "P8817-Q010": {
+  "motivo": "conferido no recorte da página 5: as alternativas B e E são impressas iguais no PDF; cópia fiel mantida; gabarito oficial A"
+ },
+ "P8817-Q053": {
+  "motivo": "conferido no recorte da página 17: as alternativas B e D são impressas iguais (Revolução Gloriosa); o gabarito oficial é anulada; cópia fiel mantida"
  }
 }

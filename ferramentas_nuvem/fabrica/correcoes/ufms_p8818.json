@@ -1,0 +1,267 @@
+{
+ "P8818-Q010": {
+  "motivo": "versos do poema estavam juntos/partidos de modo errado; refeitos conforme a página 5",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o poema a seguir.\n\nVIAS DO INFINITO SER\n\n“sem a ordem do dia  \ndo sobrenatural  \nnão haveria  \na natural ordem  \ndas coisas da noite...\n\nda noite para o dia  \nsilentes instantes  \ntornam-se eternos...\n\ndo dia para a noite  \npalavras saltam muralhas  \ne viram estrelas...\n\ninstantes e estrelas  \nconhecem os refúgios do tempo  \nmas desentendem  \na quietude das pedras  \ne a saga dos pássaros  \ntranslúcidos  \ndo sétimo céu...\n\npor via das dúvidas  \nhá vias de certezas  \nque nos desafiam a percorrer  \nin/conscientemente  \ne em perfeita claridade  \na via láctea e o infinito  \ndo nosso ser...”\n\nCom base na leitura e na interpretação do poema “Vias do infinito ser”, de Rubenio Marcelo, assinale a alternativa correta."
+   ]
+  ]
+ },
+ "P8818-Q015": {
+  "motivo": "alternativas C, D e E estavam misturadas (texto da coluna ao lado) e a imagem era só um pedaço de linha; refeitas pelas páginas 6 e 7",
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "C": "Com a chegada do trem, muitos imigrantes libaneses que há anos derretiam no calor de Corumbá acabaram se mudando felizes para Campo Grande, onde encontraram clima bem mais amena, que segundo dizem é muito parecido com a da terra natal.",
+   "D": "Campo Grande foi a primeira cidade do Brasil a dispor de sobarias, restaurantes típicos japoneses que serve sobá.",
+   "E": "É de Campo Grande o primeiro curso de pós-graduação em trânsito da América Latina, ministrada pelo Detran."
+  }
+ },
+ "P8818-Q016": {
+  "motivo": "símbolos com “(cid:...)” e fração solta; refeitos em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O queijo da figura a seguir tem a forma de um cilindro circular reto, com \\(10\\ \\mathrm{cm}\\) de raio e \\(15\\ \\mathrm{cm}\\) de altura. O pedaço recortado que aparece na figura corresponde a \\(\\frac{1}{12}\\) do total da peça.\n\n{{img:1}}\n\nO volume do pedaço retirado da peça é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(2.250\\pi\\ \\mathrm{cm}^3\\).",
+   "B": "\\(1.500\\pi\\ \\mathrm{cm}^3\\).",
+   "C": "\\(1.375\\pi\\ \\mathrm{cm}^3\\).",
+   "D": "\\(187{,}5\\pi\\ \\mathrm{cm}^3\\).",
+   "E": "\\(125\\pi\\ \\mathrm{cm}^3\\)."
+  }
+ },
+ "P8818-Q017": {
+  "motivo": "letras dos polinômios saíram como “(cid:...)”; refeito em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A manipulação dos polinômios é muito importante no desenvolvimento da Álgebra. Considere os polinômios \\(m\\), \\(n\\) e \\(t\\) de grau 3, 5 e 7, respectivamente. O grau do polinômio:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(n \\cdot t - m\\) é 9.",
+   "B": "\\(m + n + t\\) é 8.",
+   "C": "\\(m \\cdot n + t\\) é 15.",
+   "D": "\\(t - (m + n)\\) é 1.",
+   "E": "\\(t^2 - m \\cdot n\\) é 14."
+  }
+ },
+ "P8818-Q018": {
+  "motivo": "letra y saiu como “(cid:...)”; refeito em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nos seus estudos sobre polinômios, Joana se depara com a seguinte expressão \\((2y - x)^7\\), na qual quer saber o valor da soma dos coeficientes das variáveis. Após algum tempo, Joana chegou à resposta correta de:"
+   ]
+  ]
+ },
+ "P8818-Q020": {
+  "motivo": "frações das alternativas estavam embaralhadas; refeitas em KaTeX conforme a página 8",
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\).",
+   "B": "\\(\\frac{4}{5}\\).",
+   "C": "\\(\\frac{9}{25}\\).",
+   "D": "\\(\\frac{1}{25}\\).",
+   "E": "\\(\\frac{16}{25}\\)."
+  }
+ },
+ "P8818-Q021": {
+  "motivo": "frações das alternativas A, B, C e D estavam trocadas por símbolos; refeitas em KaTeX conforme a página 8",
+  "alternativas": {
+   "A": "um número não divisível por 2 é \\(\\frac{5}{9}\\).",
+   "B": "ímpar é menor que ser par em \\(\\frac{1}{9}\\).",
+   "C": "ímpar é igual a \\(\\frac{4}{9}\\).",
+   "D": "par é igual a \\(\\frac{5}{9}\\)."
+  }
+ },
+ "P8818-Q022": {
+  "motivo": "enunciado com símbolos soltos e alternativas ausentes (eram uma imagem); transcritos em KaTeX conforme a página 9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número complexo \\(z\\) é tal que \\(z - 2\\overline{z} = -1 - 6i\\), sendo \\(i\\) a unidade imaginária (\\(i^2 = -1\\)) e \\(\\overline{z}\\) o número complexo conjugado de \\(z\\). Sendo \\(\\theta\\) o argumento de \\(z\\), então:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(\\mathrm{tg}\\,\\theta = 1/2\\).",
+   "B": "\\(\\cos\\theta = \\sqrt{5}/5\\).",
+   "C": "\\(\\mathrm{sen}\\,\\theta = 2\\sqrt{5}/5\\).",
+   "D": "\\(\\mathrm{tg}\\,\\theta = 2\\).",
+   "E": "\\(\\cos\\theta = -2\\sqrt{5}/5\\)."
+  }
+ },
+ "P8818-Q024": {
+  "motivo": "símbolo do produto saiu como “(cid:215)”; refeito conforme a página 9",
+  "alternativas": {
+   "B": "\\(a \\cdot b = 6\\)."
+  }
+ },
+ "P8818-Q027": {
+  "motivo": "enunciado partido e alternativas (frações com raízes) embaralhadas; refeitos em KaTeX conforme a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um poliedro regular de 6 arestas de comprimento iguais a \\(4\\sqrt{6}\\) cm e 4 vértices circunscreve uma esfera. Sendo \\(V_P\\) e \\(V_E\\), respectivamente, os volumes do poliedro e da esfera, então a razão \\(V_P/V_E\\) resulta em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{2\\sqrt{3}}{\\pi}\\).",
+   "B": "\\(\\dfrac{4\\sqrt{3}}{\\pi}\\).",
+   "C": "\\(\\dfrac{6\\sqrt{3}}{\\pi}\\).",
+   "D": "\\(\\dfrac{6\\sqrt{2}}{\\pi}\\).",
+   "E": "\\(\\dfrac{8\\sqrt{2}}{\\pi}\\)."
+  }
+ },
+ "P8818-Q029": {
+  "motivo": "somatório e números binomiais saíram com caracteres soltos; refeitos em KaTeX conforme a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número binomial resultante do somatório \\(\\displaystyle\\sum_{i=0}^{k}\\binom{n+i}{i}\\) é representado corretamente por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dbinom{n}{k+1}\\).",
+   "B": "\\(\\dbinom{n+k+1}{k+1}\\).",
+   "C": "\\(\\dbinom{n+k}{k+1}\\).",
+   "D": "\\(\\dbinom{n+k}{k}\\).",
+   "E": "\\(\\dbinom{n+k+1}{n+1}\\)."
+  }
+ },
+ "P8818-Q036": {
+  "motivo": "símbolos (unidade N e cargas) saíram trocados; refeito em KaTeX conforme a página 12",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um experimento, foram colocados três corpos puntiformes, conforme mostra a figura a seguir:\n\n{{img:1}}\n\nSe a força elétrica que A faz em B tem módulo de \\(50\\ N\\) e a força elétrica que C faz em B tem módulo de \\(100\\ N\\) e que \\(|Q_A| = |Q_B|\\), a força elétrica resultante no corpo A é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(46\\ N\\).",
+   "B": "\\(50\\ N\\).",
+   "C": "\\(54\\ N\\).",
+   "D": "\\(96\\ N\\).",
+   "E": "\\(104\\ N\\)."
+  }
+ },
+ "P8818-Q037": {
+  "motivo": "endereço da fonte estava partido e o recorte do informativo estava cortado em cima; refeitos conforme a página 13",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2021/P8818/img/q37_alerta.png"
+  ],
+  "fontes": [
+   "Disponível em: <https://www.google.org/publicalerts/alert?aid=f00f8dfeca7bffe5&hl=pt-BR&gl=BR&source=web>. Acesso em: 07 dez. 2020."
+  ]
+ },
+ "P8818-Q038": {
+  "motivo": "símbolos (R, Ω, U, V) saíram trocados; refeito em KaTeX conforme a página 13",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o circuito representado pela imagem a seguir.\n\n{{img:1}}\n\nConsiderando que o valor de \\(R = 10\\ \\Omega\\) e que a d.d.p. entre os pontos A e B é \\(U_{AB} = 110\\ V\\), o valor da corrente elétrica que passa pelo resistor \\(3R\\) é"
+   ]
+  ]
+ },
+ "P8818-Q039": {
+  "motivo": "endereço da fonte estava partido; unido conforme a página 14",
+  "fontes": [
+   "Disponível em: <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWTr4iwbNop8cNDSuiENNo2bHhx_ICS1EGNA&usqp=CAU>. Acesso em: 07 dez. 2020 (adaptado)."
+  ]
+ },
+ "P8818-Q040": {
+  "motivo": "unidades (V, W, A) saíram trocadas por outros símbolos; refeito em KaTeX conforme a página 14",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma árvore de Natal, foi colocado um pisca-pisca com o total de 100 lâmpadas, ligado a uma tensão de \\(110\\ V\\) e com uma potência total dissipada de \\(220\\ W\\). Em um dado momento, uma das lâmpadas queima, deixando todas as outras desligadas. Assim, o circuito de lâmpadas está ligando em:"
+   ]
+  ],
+  "alternativas": {
+   "A": "série, e cada lâmpada é percorrida por uma corrente elétrica de \\(0{,}02\\ A\\).",
+   "E": "paralelo, e cada lâmpada é percorrida por uma corrente elétrica de \\(0{,}02\\ A\\)."
+  }
+ },
+ "P8818-Q043": {
+  "motivo": "palavras da primeira linha partidas; unidas conforme a página 15",
+  "statement_sub": [
+   [
+    "Ácidos  \\n\\s*monocarboxílicos\\s*voláteis",
+    "Ácidos monocarboxílicos voláteis"
+   ]
+  ]
+ },
+ "P8818-Q045": {
+  "motivo": "linha partida no meio da frase; unida conforme a página 16",
+  "statement_sub": [
+   [
+    "barata  \\ne por",
+    "barata e por"
+   ]
+  ]
+ },
+ "P8818-Q049": {
+  "motivo": "“Centro-Oeste” partido pela quebra de linha; unido conforme a página 17",
+  "alt_sub": {
+   "C": [
+    "Centro- Oeste",
+    "Centro-Oeste"
+   ]
+  }
+ },
+ "P8818-Q052": {
+  "motivo": "“pós-Revolução” partido pela quebra de linha; unido conforme a página 18",
+  "alt_sub": {
+   "A": [
+    "pós- Revolução",
+    "pós-Revolução"
+   ]
+  }
+ },
+ "P8818-Q059": {
+  "motivo": "fonte em duas partes e endereço partido; unidos conforme a página 21",
+  "statement_sub": [
+   [
+    "\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}",
+    "{{fonte:1}}"
+   ]
+  ],
+  "fontes": [
+   "MENEZES, Marilde Loiola. Ética na política brasileira. Disponível em: <http://www.anpocs.org/portal/index.php?option=com_docman&task=doc_view&gid=4862&Itemid=357>. Acesso em: 11 dez. 2020."
+  ]
+ },
+ "P8818-Q060": {
+  "motivo": "recorte do cartaz estava cortado em cima e o endereço da fonte partido; refeitos conforme a página 21",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2021/P8818/img/q60_cartaz.png"
+  ],
+  "fontes": [
+   "Disponível em: <http://mundophonographo.blogspot.com/2012/04/o-banqueiro-judeu-e-p-controle-das.html>. Acesso em: 07 dez. 2020."
+  ]
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "P8817-Q006": {
+  "motivo": "versos do poema juntos e com quebras erradas; refeitos pela página 4",
+  "enunciado_proprio": "Leia o poema a seguir.\n\nSimultaneidade\n\n- Eu amo o mundo! Eu detesto o mundo!  \nEu creio em Deus! Deus é um absurdo!  \nEu vou me matar! Eu quero viver!  \n- Você é louco?  \n- Não, sou poeta.\n\n{{fonte:1}}\n\nVerbo de ligação é aquele que age como elemento de ligação entre sujeito e seu atributo. No poema lido, aparecem alguns verbos de ligação. Assinale a alternativa que apresenta dois deles."
+ },
+ "P8817-Q008": {
+  "motivo": "versos do soneto misturados (linhas juntas), fonte com negrito partido e começo do texto da questão 09 colado na alternativa E; refeitos pela página 4",
+  "enunciado_proprio": "Leia o soneto a seguir.\n\nCárcere das almas\n\nAh! Toda a alma num cárcere anda presa,  \nSoluçando nas trevas, entre as grades  \nDo calabouço olhando imensidades,  \nMares, estrelas, tardes, natureza.\n\nTudo se veste de uma igual grandeza  \nQuando a alma entre grilhões as liberdades  \nSonha e, sonhando, as imortalidades  \nRasga no etéreo Espaço da Pureza.\n\nÓ almas presas, mudas e fechadas  \nNas prisões colossais e abandonadas,  \nDa Dor no calabouço, atroz, funéreo!\n\nNesses silêncios solitários, graves,  \nQue chaveiro do Céu possui as chaves  \nPara abrir-vos as portas do Mistério?\n\n{{fonte:1}}\n\nNo soneto de Cruz e Sousa, há a presença de palavras e expressões que remetem a uma atmosfera noturna, opressiva e macabra, comum à tradição simbolista. São exemplos dessas palavras, EXCETO:",
+  "fontes": [
+   "SOUSA, Cruz e. **Poesias completas: broqueis, faróis, últimos sonetos**. São Paulo: Publifolha, 1997. p. 94"
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s) Leia o poema de Ferreira Gullar.*$",
+    ""
+   ]
+  }
+ },
+ "P8817-Q011": {
+  "motivo": "a charge das questões 12 e 13 e a sua fonte estavam coladas na questão 11 (agora ligadas às questões 12 e 13 pelo texto-base); alternativa E com texto estranho; página 5",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "João Guimarães Rosa. **Sagarana**. 31 ed. Rio de Janeiro: Nova Fronteira, 1990."
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s) Leia a charge a seguir.*$",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8817-Q013": {
+  "motivo": "início do poema das questões 14 e 15 colado na alternativa E; página 5",
+  "alt_sub": {
+   "E": [
+    "(?s) O poema a seguir refere-se.*$",
+    ""
+   ]
+  }
+ },
+ "P8817-Q016": {
+  "motivo": "alternativas em imagens, uma com símbolos trocados e frase do enunciado cortada; refeitas pela página 6",
+  "enunciado_proprio": "Uma peça de cerâmica foi construída com desenhos geométricos, conforme mostra a figura a seguir:\n\n{{img:1}}\n\nNa peça, os triângulos \\(AOB, BOC, COD, DOE, EOF\\) e \\(FOA\\) são equiláteros de alturas iguais a \\(40\\sqrt{3}\\,cm\\). Se em um ambiente foram assentadas 40 peças, desconsiderando o espaço para o rejunte, a área da sala é igual a:",
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{32\\sqrt{3}}{25}\\,m^2\\).",
+   "B": "\\(\\dfrac{48}{25}\\,m^2\\)",
+   "C": "\\(\\dfrac{192\\sqrt{3}}{5}\\,m^2\\).",
+   "D": "\\(\\dfrac{384}{5}\\,m^2\\).",
+   "E": "\\(\\dfrac{256\\sqrt{3}}{5}\\,m^2\\)."
+  }
+ },
+ "P8817-Q018": {
+  "motivo": "raiz e potência do enunciado viraram imagens/símbolos soltos; refeitas pela página 7",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "enunciado_proprio": "Em uma colônia de bactérias, a taxa de crescimento da população é a razão de uma P.G. igual \\(\\sqrt[3]{3}\\). Se no início da contagem a quantidade de bactérias era igual a 1 e a taxa de crescimento se aplica ao final de cada semana, após quantas semanas a população de bactérias atingirá a quantidade de \\(3^{32}\\)?"
+ },
+ "P8817-Q019": {
+  "motivo": "alternativas com raízes e frações ilegíveis e só 3 alternativas extraídas; refeitas pela página 7",
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "\\(\\sqrt{25}\\).",
+   "B": "\\(\\dfrac{1.000}{\\sqrt{100}}\\).",
+   "C": "\\(3^2\\cdot\\dfrac{5}{3}\\).",
+   "D": "\\(10\\cdot\\sqrt[3]{8}\\).",
+   "E": "\\(3^0\\cdot 5^2\\)."
+  }
+ },
+ "P8817-Q020": {
+  "motivo": "sistema de equações em imagem e texto misturado no enunciado; alternativas em imagens; refeitos pela página 7",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "enunciado_proprio": "Em seus estudos para a prova do PASSE, Maria está com dificuldades para resolver o sistema a seguir:\n\n\\(\\begin{cases}4w+kz=-4\\\\-2x+2y=2\\\\2z+2w=-2\\\\4x+(2+k)y+2z=4\\end{cases}\\)\n\nNele, é solicitado que se determine o valor de \\(k\\) para que o sistema admita uma única solução. Então, Maria pede ajuda para seu pai, que ao resolver corretamente o exercício encontra:",
+  "alternativas": {
+   "A": "\\(k\\neq-6\\) e \\(k\\neq4\\).",
+   "B": "\\(k\\neq-4\\) e \\(k\\neq6\\).",
+   "C": "\\(k\\neq-4\\) e \\(k\\neq0\\).",
+   "D": "\\(k\\neq0\\) e \\(k\\neq4\\).",
+   "E": "\\(k\\neq-6\\) e \\(k\\neq0\\)."
+  }
+ },
+ "P8817-Q021": {
+  "motivo": "alternativas com símbolos trocados ((cid:...)) e deslocadas; refeitas pela página 8",
+  "alternativas": {
+   "A": "\\(\\dfrac{56}{3}\\).",
+   "B": "56.",
+   "C": "60.",
+   "D": "180.",
+   "E": "3.360."
+  }
+ },
+ "P8817-Q024": {
+  "motivo": "raiz quadrada do enunciado virou imagem e frase final cortada; refeita pela página 8",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "O Senhor Antônio comprou um terreno para construir sua casa. Esse terreno já estava com um pedacinho de muro construído, com uma altura de 3 metros. Para ter certeza de que poderia aproveitar esse muro, ele resolveu olhar na parte superior e ver se havia alguma infiltração. Ao colocar sua escada de 5 metros no topo do muro, o Senhor Antônio subiu e sentiu que ele inclinava consideravelmente. Assustado, desceu e viu que o muro estava inclinando. Nessa situação, considere que o topo da escada toca o topo do muro e que o ângulo de inclinação do muro com o solo é de 120° (ângulo oposto à escada). Então, a distância do “pé” da escada ao “pé” do muro é de: (considere \\(\\sqrt{73}=8{,}5\\))"
+ },
+ "P8817-Q025": {
+  "motivo": "equações do enunciado viraram imagem e a frase ficou cortada; refeita pela página 9",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "Em equações trigonométricas, devemos considerar o intervalo para que se obtenha a solução. Se buscarmos uma solução para a equação \\(\\mathrm{sen}\\,x=-0{,}5\\) no intervalo de 0° a 360°, obteremos duas soluções (210° e 330°), pois \\(\\mathrm{sen}\\,210°=-0{,}5\\) e \\(\\mathrm{sen}\\,330°=-0{,}5\\). Quantas soluções tem a equação \\(4\\,\\mathrm{sen}^2x=1\\) no intervalo de 0° a 360°?"
+ },
+ "P8817-Q027": {
+  "motivo": "fração do enunciado ilegível; refeita pela página 9",
+  "enunciado_proprio": "A diferença de idade entre um pai e seu filho é de 18 anos. Daqui a um ano a razão entre suas idades é igual a \\(\\dfrac{7}{4}\\). Qual a idade do filho?"
+ },
+ "P8817-Q028": {
+  "motivo": "fórmulas e matriz do enunciado viraram imagem e a frase ficou cortada; refeitas pela página 9",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "O teorema de Laplace é utilizado para o cálculo do determinante de uma matriz quadrada de qualquer ordem. Tal teorema consiste em escolher uma fila (linha ou coluna) da matriz e efetuar a soma dos produtos dos elementos dessa fila pelo seu respectivo cofator, sendo o cofator de cada elemento dado por \\(A_{ij}=(-1)^{i+j}\\cdot D_{ij}\\), onde \\(D_{ij}\\) é o determinante da matriz resultante da eliminação da linha \\(i\\) e coluna \\(j\\).\n\nCom base no teorema de Laplace, o determinante da matriz \\(A=\\begin{pmatrix}5&4&5&5\\\\0&3&4&0\\\\0&0&-4&4\\\\0&0&0&6\\end{pmatrix}\\) é:"
+ },
+ "P8817-Q035": {
+  "motivo": "endereço da fonte partido em duas partes; unido conforme a página 10-11",
+  "statement_sub": [
+   [
+    "Fonte : http://www\\.blog\\.saude\\.gov\\.br/index\\.php/34424-\\s+(?=\\{\\{fonte:1\\}\\})",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Fonte : http://www.blog.saude.gov.br/index.php/34424-conheca-as-principais-verminoses-que-atingem-o-ser-humano. Acesso em: 7 dez.2020."
+  ]
+ },
+ "P8817-Q036": {
+  "motivo": "endereço da fonte com espaços soltos; unido conforme a página 11",
+  "fontes": [
+   "Disponível em: <https://cdn.shopify.com/s/files/1/0154/4693/3558/products/termometro-infravermelho-digital-precision-694631.jpg?v=1596645230>. Acesso em: 07 dez. 2020."
+  ]
+ },
+ "P8817-Q039": {
+  "motivo": "palavras do início do enunciado picotadas em linhas; refeito pela página 12",
+  "statement_sub": [
+   [
+    "No\\s+estudo\\s+da\\s+termodinâmica",
+    "No estudo da termodinâmica"
+   ]
+  ]
+ },
+ "P8817-Q040": {
+  "motivo": "pedaço da alternativa da questão 43 colado na alternativa E; página 12",
+  "alt_sub": {
+   "E": [
+    " D\\) 7 g\\.",
+    ""
+   ]
+  }
+ },
+ "P8817-Q041": {
+  "motivo": "pedaço das alternativas da questão 43 colado no início do enunciado; página 13",
+  "statement_sub": [
+   [
+    "mas\\s+E\\) 15 g\\. entre",
+    "mas entre"
+   ]
+  ]
+ },
+ "P8817-Q042": {
+  "motivo": "hífen de “Físico-Química” partido pela quebra de linha; página 13",
+  "statement_sub": [
+   [
+    "Físico- Química",
+    "Físico-Química"
+   ]
+  ]
+ },
+ "P8817-Q043": {
+  "motivo": "alternativas D e E ficaram na outra coluna/página e não foram extraídas; página 13",
+  "alternativas": {
+   "B": "1,5 g",
+   "C": "3 g.",
+   "D": "7 g.",
+   "E": "15 g."
+  }
+ },
+ "P8817-Q044": {
+  "motivo": "alternativas em fórmula (ilegíveis/imagens) e endereço da fonte; refeitos pela página 14",
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "fontes": [
+   "Disponível em: <https://www.google.com/doodles/celebrating-spl-srensen>. Acesso em: 24 nov. 2020 (adaptado)."
+  ],
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "\\(pH=[H^+]\\)",
+   "B": "\\(pH=\\log\\dfrac{1}{[H^+]}\\)",
+   "C": "\\(pH=\\log[H^+]\\)",
+   "D": "\\(pH=-\\ln[H^+]\\)",
+   "E": "\\(pH+pOH=7\\)"
+  }
+ },
+ "P8817-Q046": {
+  "motivo": "enunciado com quebras de linha soltas no meio das frases; unido conforme a página 14-15",
+  "statement_sub": [
+   [
+    "séculos\\s+XVIII\\s+e\\s+XIX\\.\\n\\nA ",
+    "séculos XVIII e XIX. A "
+   ],
+   [
+    "como\\s+combustível",
+    "como combustível"
+   ]
+  ]
+ },
+ "P8817-Q047": {
+  "motivo": "título partido e endereço da fonte partido; unidos conforme a página 15",
+  "statement_sub": [
+   [
+    "com a\\s+cultura do pequi",
+    "com a cultura do pequi"
+   ]
+  ],
+  "fontes": [
+   "Disponível em: <http://g1.globo.com/economia/agronegocios/noticia/2015/02/familias-do-sul-do-ceara-garantem-renda-com-cultura-do-pequi.html>. Acesso em: 07 dez. 2020 (adaptado)."
+  ]
+ },
+ "P8817-Q050": {
+  "motivo": "título do gráfico estava cortado (“...da população”); completo conforme a página 16",
+  "statement_sub": [
+   [
+    "população\\n\\n(?=\\{\\{img:1\\}\\})",
+    "população brasileira: 2017 e 2050.\n\n"
+   ]
+  ]
+ },
+ "P8817-Q056": {
+  "motivo": "itálico do título partido ao meio e fonte com quebra solta; página 18",
+  "statement_sub": [
+   [
+    "\\*Memórias para a história da\\* \\*Capitania de São Vicente\\*",
+    "*Memórias para a história da Capitania de São Vicente*"
+   ]
+  ],
+  "fontes": [
+   "HERMANN, Jacqueline. In: VAINFAS, Ronaldo. (Org.) **Dicionário do Brasil Colonial (1500-1808)**. Rio de Janeiro: Objetiva, 2000."
+  ]
+ }
+}

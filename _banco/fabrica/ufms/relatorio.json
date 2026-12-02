@@ -2,934 +2,853 @@
  "lote": "ufms",
  "provas": {
   "P8814": {
-   "estado": "vermelha",
-   "motivo": "gabarito: 5 divergência(s) entre o PDF oficial e a extração",
+   "estado": "verde",
+   "motivo": "",
    "extracao": "já extraída (cache)",
    "gabarito": {
     "leitor": "gab_ufms",
     "chaves": 65,
-    "conferidas": 60,
-    "divergencias": [
-     [
-      "P8814-Q001",
-      null,
-      null
-     ],
-     [
-      "P8814-Q002",
-      null,
-      null
-     ],
-     [
-      "P8814-Q003",
-      null,
-      null
-     ],
-     [
-      "P8814-Q004",
-      null,
-      null
-     ],
-     [
-      "P8814-Q005",
-      null,
-      null
-     ]
-    ]
+    "conferidas": 65,
+    "divergencias": []
    },
    "nao_extraidas": [],
    "sem_letra": [],
    "sem_letra_oficial": {},
-   "prontas": [],
-   "novas": 0,
-   "casadas": 0,
+   "prontas": [
+    "P8814-Q001-ESP",
+    "P8814-Q001-ING",
+    "P8814-Q002-ESP",
+    "P8814-Q002-ING",
+    "P8814-Q003-ESP",
+    "P8814-Q003-ING",
+    "P8814-Q004-ESP",
+    "P8814-Q004-ING",
+    "P8814-Q005-ESP",
+    "P8814-Q005-ING",
+    "P8814-Q006",
+    "P8814-Q007",
+    "P8814-Q018",
+    "P8814-Q021",
+    "P8814-Q024",
+    "P8814-Q025",
+    "P8814-Q026",
+    "P8814-Q028",
+    "P8814-Q029",
+    "P8814-Q030",
+    "P8814-Q032",
+    "P8814-Q038",
+    "P8814-Q039",
+    "P8814-Q040",
+    "P8814-Q042",
+    "P8814-Q044",
+    "P8814-Q057",
+    "P8814-Q060",
+    "P8814-Q008",
+    "P8814-Q009",
+    "P8814-Q010",
+    "P8814-Q011",
+    "P8814-Q012",
+    "P8814-Q013",
+    "P8814-Q014",
+    "P8814-Q015",
+    "P8814-Q016",
+    "P8814-Q017",
+    "P8814-Q019",
+    "P8814-Q020",
+    "P8814-Q022",
+    "P8814-Q023",
+    "P8814-Q027",
+    "P8814-Q031",
+    "P8814-Q033",
+    "P8814-Q034",
+    "P8814-Q035",
+    "P8814-Q036",
+    "P8814-Q037",
+    "P8814-Q041",
+    "P8814-Q043",
+    "P8814-Q045",
+    "P8814-Q046",
+    "P8814-Q047",
+    "P8814-Q048",
+    "P8814-Q049",
+    "P8814-Q050",
+    "P8814-Q051",
+    "P8814-Q052",
+    "P8814-Q053",
+    "P8814-Q054",
+    "P8814-Q055",
+    "P8814-Q056",
+    "P8814-Q058",
+    "P8814-Q059"
+   ],
+   "novas": 28,
+   "casadas": 37,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P8814-Q001": [
-     "prova vermelha"
-    ],
-    "P8814-Q002": [
-     "prova vermelha"
-    ],
-    "P8814-Q003": [
-     "prova vermelha"
-    ],
-    "P8814-Q004": [
-     "prova vermelha"
-    ],
-    "P8814-Q005": [
-     "prova vermelha"
-    ],
-    "P8814-Q006": [
-     "prova vermelha"
-    ],
-    "P8814-Q007": [
-     "prova vermelha"
-    ],
-    "P8814-Q008": [
-     "prova vermelha"
-    ],
-    "P8814-Q009": [
-     "prova vermelha"
-    ],
-    "P8814-Q010": [
-     "prova vermelha"
-    ],
-    "P8814-Q011": [
-     "prova vermelha"
-    ],
-    "P8814-Q012": [
-     "prova vermelha"
-    ],
-    "P8814-Q013": [
-     "prova vermelha"
-    ],
-    "P8814-Q014": [
-     "prova vermelha"
-    ],
-    "P8814-Q015": [
-     "prova vermelha"
-    ],
-    "P8814-Q016": [
-     "prova vermelha"
-    ],
-    "P8814-Q017": [
-     "prova vermelha"
-    ],
-    "P8814-Q018": [
-     "prova vermelha"
-    ],
-    "P8814-Q019": [
-     "prova vermelha"
-    ],
-    "P8814-Q020": [
-     "prova vermelha"
-    ],
-    "P8814-Q021": [
-     "prova vermelha"
-    ],
-    "P8814-Q022": [
-     "prova vermelha"
-    ],
-    "P8814-Q023": [
-     "prova vermelha"
-    ],
-    "P8814-Q024": [
-     "prova vermelha"
-    ],
-    "P8814-Q025": [
-     "prova vermelha"
-    ],
-    "P8814-Q026": [
-     "prova vermelha"
-    ],
-    "P8814-Q027": [
-     "prova vermelha"
-    ],
-    "P8814-Q028": [
-     "prova vermelha"
-    ],
-    "P8814-Q029": [
-     "prova vermelha"
-    ],
-    "P8814-Q030": [
-     "prova vermelha"
-    ],
-    "P8814-Q031": [
-     "prova vermelha"
-    ],
-    "P8814-Q032": [
-     "prova vermelha"
-    ],
-    "P8814-Q033": [
-     "prova vermelha"
-    ],
-    "P8814-Q034": [
-     "prova vermelha"
-    ],
-    "P8814-Q035": [
-     "prova vermelha"
-    ],
-    "P8814-Q036": [
-     "prova vermelha"
-    ],
-    "P8814-Q037": [
-     "prova vermelha"
-    ],
-    "P8814-Q038": [
-     "prova vermelha"
-    ],
-    "P8814-Q039": [
-     "prova vermelha"
-    ],
-    "P8814-Q040": [
-     "prova vermelha"
-    ],
-    "P8814-Q041": [
-     "prova vermelha"
-    ],
-    "P8814-Q042": [
-     "prova vermelha"
-    ],
-    "P8814-Q043": [
-     "prova vermelha"
-    ],
-    "P8814-Q044": [
-     "prova vermelha"
-    ],
-    "P8814-Q045": [
-     "prova vermelha"
-    ],
-    "P8814-Q046": [
-     "prova vermelha"
-    ],
-    "P8814-Q047": [
-     "prova vermelha"
-    ],
-    "P8814-Q048": [
-     "prova vermelha"
-    ],
-    "P8814-Q049": [
-     "prova vermelha"
-    ],
-    "P8814-Q050": [
-     "prova vermelha"
-    ],
-    "P8814-Q051": [
-     "prova vermelha"
-    ],
-    "P8814-Q052": [
-     "prova vermelha"
-    ],
-    "P8814-Q053": [
-     "prova vermelha"
-    ],
-    "P8814-Q054": [
-     "prova vermelha"
-    ],
-    "P8814-Q055": [
-     "prova vermelha"
-    ],
-    "P8814-Q056": [
-     "prova vermelha"
-    ],
-    "P8814-Q057": [
-     "prova vermelha"
-    ],
-    "P8814-Q058": [
-     "prova vermelha"
-    ],
-    "P8814-Q059": [
-     "prova vermelha"
-    ],
-    "P8814-Q060": [
-     "prova vermelha"
-    ]
-   }
+   "pendentes": {}
   },
   "P8817": {
-   "estado": "vermelha",
-   "motivo": "gabarito: 5 divergência(s) entre o PDF oficial e a extração",
+   "estado": "verde",
+   "motivo": "",
    "extracao": "já extraída (cache)",
    "gabarito": {
     "leitor": "gab_ufms",
     "chaves": 65,
-    "conferidas": 60,
-    "divergencias": [
-     [
-      "P8817-Q001",
-      null,
-      "C"
-     ],
-     [
-      "P8817-Q002",
-      null,
-      "C"
-     ],
-     [
-      "P8817-Q003",
-      null,
-      "B"
-     ],
-     [
-      "P8817-Q004",
-      null,
-      "C"
-     ],
-     [
-      "P8817-Q005",
-      null,
-      "A"
-     ]
-    ]
+    "conferidas": 65,
+    "divergencias": []
    },
    "nao_extraidas": [],
    "sem_letra": [],
    "sem_letra_oficial": {},
-   "prontas": [],
-   "novas": 0,
-   "casadas": 0,
-   "do_banco_antigo": 0,
-   "gab_corrigido": [],
-   "pendentes": {
-    "P8817-Q001": [
-     "prova vermelha"
-    ],
-    "P8817-Q002": [
-     "prova vermelha"
-    ],
-    "P8817-Q003": [
-     "prova vermelha"
-    ],
-    "P8817-Q004": [
-     "prova vermelha"
-    ],
-    "P8817-Q005": [
-     "prova vermelha"
-    ],
-    "P8817-Q006": [
-     "prova vermelha"
-    ],
-    "P8817-Q007": [
-     "prova vermelha"
-    ],
-    "P8817-Q008": [
-     "prova vermelha"
-    ],
-    "P8817-Q009": [
-     "prova vermelha"
-    ],
-    "P8817-Q010": [
-     "prova vermelha"
-    ],
-    "P8817-Q011": [
-     "prova vermelha"
-    ],
-    "P8817-Q012": [
-     "prova vermelha"
-    ],
-    "P8817-Q013": [
-     "prova vermelha"
-    ],
-    "P8817-Q014": [
-     "prova vermelha"
-    ],
-    "P8817-Q015": [
-     "prova vermelha"
-    ],
-    "P8817-Q016": [
-     "prova vermelha"
-    ],
-    "P8817-Q017": [
-     "prova vermelha"
-    ],
-    "P8817-Q018": [
-     "prova vermelha"
-    ],
-    "P8817-Q019": [
-     "prova vermelha"
-    ],
-    "P8817-Q020": [
-     "prova vermelha"
-    ],
-    "P8817-Q021": [
-     "prova vermelha"
-    ],
-    "P8817-Q022": [
-     "prova vermelha"
-    ],
-    "P8817-Q023": [
-     "prova vermelha"
-    ],
-    "P8817-Q024": [
-     "prova vermelha"
-    ],
-    "P8817-Q025": [
-     "prova vermelha"
-    ],
-    "P8817-Q026": [
-     "prova vermelha"
-    ],
-    "P8817-Q027": [
-     "prova vermelha"
-    ],
-    "P8817-Q028": [
-     "prova vermelha"
-    ],
-    "P8817-Q029": [
-     "prova vermelha"
-    ],
-    "P8817-Q030": [
-     "prova vermelha"
-    ],
-    "P8817-Q031": [
-     "prova vermelha"
-    ],
-    "P8817-Q032": [
-     "prova vermelha"
-    ],
-    "P8817-Q033": [
-     "prova vermelha"
-    ],
-    "P8817-Q034": [
-     "prova vermelha"
-    ],
-    "P8817-Q035": [
-     "prova vermelha"
-    ],
-    "P8817-Q036": [
-     "prova vermelha"
-    ],
-    "P8817-Q037": [
-     "prova vermelha"
-    ],
-    "P8817-Q038": [
-     "prova vermelha"
-    ],
-    "P8817-Q039": [
-     "prova vermelha"
-    ],
-    "P8817-Q040": [
-     "prova vermelha"
-    ],
-    "P8817-Q041": [
-     "prova vermelha"
-    ],
-    "P8817-Q042": [
-     "prova vermelha"
-    ],
-    "P8817-Q043": [
-     "prova vermelha"
-    ],
-    "P8817-Q044": [
-     "prova vermelha"
-    ],
-    "P8817-Q045": [
-     "prova vermelha"
-    ],
-    "P8817-Q046": [
-     "prova vermelha"
-    ],
-    "P8817-Q047": [
-     "prova vermelha"
-    ],
-    "P8817-Q048": [
-     "prova vermelha"
-    ],
-    "P8817-Q049": [
-     "prova vermelha"
-    ],
-    "P8817-Q050": [
-     "prova vermelha"
-    ],
-    "P8817-Q051": [
-     "prova vermelha"
-    ],
-    "P8817-Q052": [
-     "prova vermelha"
-    ],
-    "P8817-Q053": [
-     "prova vermelha"
-    ],
-    "P8817-Q054": [
-     "prova vermelha"
-    ],
-    "P8817-Q055": [
-     "prova vermelha"
-    ],
-    "P8817-Q056": [
-     "prova vermelha"
-    ],
-    "P8817-Q057": [
-     "prova vermelha"
-    ],
-    "P8817-Q058": [
-     "prova vermelha"
-    ],
-    "P8817-Q059": [
-     "prova vermelha"
-    ],
-    "P8817-Q060": [
-     "prova vermelha"
-    ]
-   }
-  },
-  "P8818": {
-   "estado": "vermelha",
-   "motivo": "gabarito: 5 divergência(s) entre o PDF oficial e a extração",
-   "extracao": "já extraída (cache)",
-   "gabarito": {
-    "leitor": "gab_ufms",
-    "chaves": 65,
-    "conferidas": 60,
-    "divergencias": [
-     [
-      "P8818-Q001",
-      null,
-      "C"
-     ],
-     [
-      "P8818-Q002",
-      null,
-      "C"
-     ],
-     [
-      "P8818-Q003",
-      null,
-      "B"
-     ],
-     [
-      "P8818-Q004",
-      null,
-      "C"
-     ],
-     [
-      "P8818-Q005",
-      null,
-      "A"
-     ]
-    ]
-   },
-   "nao_extraidas": [],
-   "sem_letra": [],
-   "sem_letra_oficial": {},
-   "prontas": [],
-   "novas": 0,
-   "casadas": 0,
-   "do_banco_antigo": 0,
-   "gab_corrigido": [],
-   "pendentes": {
-    "P8818-Q001": [
-     "prova vermelha"
-    ],
-    "P8818-Q002": [
-     "prova vermelha"
-    ],
-    "P8818-Q003": [
-     "prova vermelha"
-    ],
-    "P8818-Q004": [
-     "prova vermelha"
-    ],
-    "P8818-Q005": [
-     "prova vermelha"
-    ],
-    "P8818-Q006": [
-     "prova vermelha"
-    ],
-    "P8818-Q007": [
-     "prova vermelha"
-    ],
-    "P8818-Q008": [
-     "prova vermelha"
-    ],
-    "P8818-Q009": [
-     "prova vermelha"
-    ],
-    "P8818-Q010": [
-     "prova vermelha"
-    ],
-    "P8818-Q011": [
-     "prova vermelha"
-    ],
-    "P8818-Q012": [
-     "prova vermelha"
-    ],
-    "P8818-Q013": [
-     "prova vermelha"
-    ],
-    "P8818-Q014": [
-     "prova vermelha"
-    ],
-    "P8818-Q015": [
-     "prova vermelha"
-    ],
-    "P8818-Q016": [
-     "prova vermelha"
-    ],
-    "P8818-Q017": [
-     "prova vermelha"
-    ],
-    "P8818-Q018": [
-     "prova vermelha"
-    ],
-    "P8818-Q019": [
-     "prova vermelha"
-    ],
-    "P8818-Q020": [
-     "prova vermelha"
-    ],
-    "P8818-Q021": [
-     "prova vermelha"
-    ],
-    "P8818-Q022": [
-     "prova vermelha"
-    ],
-    "P8818-Q023": [
-     "prova vermelha"
-    ],
-    "P8818-Q024": [
-     "prova vermelha"
-    ],
-    "P8818-Q025": [
-     "prova vermelha"
-    ],
-    "P8818-Q026": [
-     "prova vermelha"
-    ],
-    "P8818-Q027": [
-     "prova vermelha"
-    ],
-    "P8818-Q028": [
-     "prova vermelha"
-    ],
-    "P8818-Q029": [
-     "prova vermelha"
-    ],
-    "P8818-Q030": [
-     "prova vermelha"
-    ],
-    "P8818-Q031": [
-     "prova vermelha"
-    ],
-    "P8818-Q032": [
-     "prova vermelha"
-    ],
-    "P8818-Q033": [
-     "prova vermelha"
-    ],
-    "P8818-Q034": [
-     "prova vermelha"
-    ],
-    "P8818-Q035": [
-     "prova vermelha"
-    ],
-    "P8818-Q036": [
-     "prova vermelha"
-    ],
-    "P8818-Q037": [
-     "prova vermelha"
-    ],
-    "P8818-Q038": [
-     "prova vermelha"
-    ],
-    "P8818-Q039": [
-     "prova vermelha"
-    ],
-    "P8818-Q040": [
-     "prova vermelha"
-    ],
-    "P8818-Q041": [
-     "prova vermelha"
-    ],
-    "P8818-Q042": [
-     "prova vermelha"
-    ],
-    "P8818-Q043": [
-     "prova vermelha"
-    ],
-    "P8818-Q044": [
-     "prova vermelha"
-    ],
-    "P8818-Q045": [
-     "prova vermelha"
-    ],
-    "P8818-Q046": [
-     "prova vermelha"
-    ],
-    "P8818-Q047": [
-     "prova vermelha"
-    ],
-    "P8818-Q048": [
-     "prova vermelha"
-    ],
-    "P8818-Q049": [
-     "prova vermelha"
-    ],
-    "P8818-Q050": [
-     "prova vermelha"
-    ],
-    "P8818-Q051": [
-     "prova vermelha"
-    ],
-    "P8818-Q052": [
-     "prova vermelha"
-    ],
-    "P8818-Q053": [
-     "prova vermelha"
-    ],
-    "P8818-Q054": [
-     "prova vermelha"
-    ],
-    "P8818-Q055": [
-     "prova vermelha"
-    ],
-    "P8818-Q056": [
-     "prova vermelha"
-    ],
-    "P8818-Q057": [
-     "prova vermelha"
-    ],
-    "P8818-Q058": [
-     "prova vermelha"
-    ],
-    "P8818-Q059": [
-     "prova vermelha"
-    ],
-    "P8818-Q060": [
-     "prova vermelha"
-    ]
-   }
-  },
-  "P8828": {
-   "estado": "vermelha",
-   "motivo": "gabarito: 5 divergência(s) entre o PDF oficial e a extração",
-   "extracao": "já extraída (cache)",
-   "gabarito": {
-    "leitor": "gab_ufms",
-    "chaves": 65,
-    "conferidas": 59,
-    "divergencias": [
-     [
-      "P8828-Q001",
-      null,
-      "A"
-     ],
-     [
-      "P8828-Q002",
-      null,
-      "B"
-     ],
-     [
-      "P8828-Q003",
-      null,
-      "C"
-     ],
-     [
-      "P8828-Q004",
-      null,
-      "E"
-     ],
-     [
-      "P8828-Q005",
-      null,
-      "C"
-     ]
-    ]
-   },
-   "nao_extraidas": [
-    46
+   "prontas": [
+    "P8817-Q001-ESP",
+    "P8817-Q001-ING",
+    "P8817-Q002-ESP",
+    "P8817-Q002-ING",
+    "P8817-Q003-ESP",
+    "P8817-Q003-ING",
+    "P8817-Q004-ESP",
+    "P8817-Q004-ING",
+    "P8817-Q005-ESP",
+    "P8817-Q005-ING",
+    "P8817-Q006",
+    "P8817-Q007",
+    "P8817-Q008",
+    "P8817-Q009",
+    "P8817-Q010",
+    "P8817-Q011",
+    "P8817-Q012",
+    "P8817-Q013",
+    "P8817-Q014",
+    "P8817-Q015",
+    "P8817-Q016",
+    "P8817-Q017",
+    "P8817-Q018",
+    "P8817-Q019",
+    "P8817-Q020",
+    "P8817-Q021",
+    "P8817-Q022",
+    "P8817-Q023",
+    "P8817-Q024",
+    "P8817-Q025",
+    "P8817-Q026",
+    "P8817-Q027",
+    "P8817-Q028",
+    "P8817-Q029",
+    "P8817-Q030",
+    "P8817-Q031",
+    "P8817-Q032",
+    "P8817-Q033",
+    "P8817-Q034",
+    "P8817-Q035",
+    "P8817-Q036",
+    "P8817-Q037",
+    "P8817-Q038",
+    "P8817-Q039",
+    "P8817-Q040",
+    "P8817-Q041",
+    "P8817-Q042",
+    "P8817-Q043",
+    "P8817-Q044",
+    "P8817-Q045",
+    "P8817-Q046",
+    "P8817-Q047",
+    "P8817-Q048",
+    "P8817-Q049",
+    "P8817-Q050",
+    "P8817-Q051",
+    "P8817-Q052",
+    "P8817-Q053",
+    "P8817-Q054",
+    "P8817-Q055",
+    "P8817-Q056",
+    "P8817-Q057",
+    "P8817-Q058",
+    "P8817-Q059",
+    "P8817-Q060"
    ],
-   "sem_letra": [],
-   "sem_letra_oficial": {},
-   "prontas": [],
-   "novas": 0,
+   "novas": 65,
    "casadas": 0,
    "do_banco_antigo": 0,
    "gab_corrigido": [],
-   "pendentes": {
-    "P8828-Q001": [
-     "prova vermelha"
-    ],
-    "P8828-Q002": [
-     "prova vermelha"
-    ],
-    "P8828-Q003": [
-     "prova vermelha"
-    ],
-    "P8828-Q004": [
-     "prova vermelha"
-    ],
-    "P8828-Q005": [
-     "prova vermelha"
-    ],
-    "P8828-Q006": [
-     "prova vermelha"
-    ],
-    "P8828-Q007": [
-     "prova vermelha"
-    ],
-    "P8828-Q008": [
-     "prova vermelha"
-    ],
-    "P8828-Q009": [
-     "prova vermelha"
-    ],
-    "P8828-Q010": [
-     "prova vermelha"
-    ],
-    "P8828-Q011": [
-     "prova vermelha"
-    ],
-    "P8828-Q012": [
-     "prova vermelha"
-    ],
-    "P8828-Q013": [
-     "prova vermelha"
-    ],
-    "P8828-Q014": [
-     "prova vermelha"
-    ],
-    "P8828-Q015": [
-     "prova vermelha"
-    ],
-    "P8828-Q016": [
-     "prova vermelha"
-    ],
-    "P8828-Q017": [
-     "prova vermelha"
-    ],
-    "P8828-Q018": [
-     "prova vermelha"
-    ],
-    "P8828-Q019": [
-     "prova vermelha"
-    ],
-    "P8828-Q020": [
-     "prova vermelha"
-    ],
-    "P8828-Q021": [
-     "prova vermelha"
-    ],
-    "P8828-Q022": [
-     "prova vermelha"
-    ],
-    "P8828-Q023": [
-     "prova vermelha"
-    ],
-    "P8828-Q024": [
-     "prova vermelha"
-    ],
-    "P8828-Q025": [
-     "prova vermelha"
-    ],
-    "P8828-Q026": [
-     "prova vermelha"
-    ],
-    "P8828-Q027": [
-     "prova vermelha"
-    ],
-    "P8828-Q028": [
-     "prova vermelha"
-    ],
-    "P8828-Q029": [
-     "prova vermelha"
-    ],
-    "P8828-Q030": [
-     "prova vermelha"
-    ],
-    "P8828-Q031": [
-     "prova vermelha"
-    ],
-    "P8828-Q032": [
-     "prova vermelha"
-    ],
-    "P8828-Q033": [
-     "prova vermelha"
-    ],
-    "P8828-Q034": [
-     "prova vermelha"
-    ],
-    "P8828-Q035": [
-     "prova vermelha"
-    ],
-    "P8828-Q036": [
-     "prova vermelha"
-    ],
-    "P8828-Q037": [
-     "prova vermelha"
-    ],
-    "P8828-Q038": [
-     "prova vermelha"
-    ],
-    "P8828-Q039": [
-     "prova vermelha"
-    ],
-    "P8828-Q040": [
-     "prova vermelha"
-    ],
-    "P8828-Q041": [
-     "prova vermelha"
-    ],
-    "P8828-Q042": [
-     "prova vermelha"
-    ],
-    "P8828-Q043": [
-     "prova vermelha"
-    ],
-    "P8828-Q044": [
-     "prova vermelha"
-    ],
-    "P8828-Q045": [
-     "prova vermelha"
-    ],
-    "P8828-Q047": [
-     "prova vermelha"
-    ],
-    "P8828-Q048": [
-     "prova vermelha"
-    ],
-    "P8828-Q049": [
-     "prova vermelha"
-    ],
-    "P8828-Q050": [
-     "prova vermelha"
-    ],
-    "P8828-Q051": [
-     "prova vermelha"
-    ],
-    "P8828-Q052": [
-     "prova vermelha"
-    ],
-    "P8828-Q053": [
-     "prova vermelha"
-    ],
-    "P8828-Q054": [
-     "prova vermelha"
-    ],
-    "P8828-Q055": [
-     "prova vermelha"
-    ],
-    "P8828-Q056": [
-     "prova vermelha"
-    ],
-    "P8828-Q057": [
-     "prova vermelha"
-    ],
-    "P8828-Q058": [
-     "prova vermelha"
-    ],
-    "P8828-Q059": [
-     "prova vermelha"
-    ],
-    "P8828-Q060": [
-     "prova vermelha"
-    ]
-   }
+   "pendentes": {}
   }
  },
- "classificacao": {},
+ "classificacao": {
+  "P8814-Q001-ESP": {
+   "subassunto": "A102-01",
+   "confianca": 0.87,
+   "sim1": 0.61,
+   "vizinho": 118442,
+   "baixa": false
+  },
+  "P8814-Q001-ING": {
+   "subassunto": "A100-01",
+   "confianca": 0.41,
+   "sim1": 0.77,
+   "vizinho": 118442,
+   "baixa": false
+  },
+  "P8814-Q002-ESP": {
+   "subassunto": "A087-03",
+   "confianca": 0.39,
+   "sim1": 0.13,
+   "vizinho": 850246,
+   "baixa": true
+  },
+  "P8814-Q002-ING": {
+   "subassunto": "A100-01",
+   "confianca": 0.4,
+   "sim1": 0.78,
+   "vizinho": 118442,
+   "baixa": false
+  },
+  "P8814-Q003-ESP": {
+   "subassunto": "A102-01",
+   "confianca": 0.68,
+   "sim1": 0.14,
+   "vizinho": 118257,
+   "baixa": true
+  },
+  "P8814-Q003-ING": {
+   "subassunto": "A100-01",
+   "confianca": 1.0,
+   "sim1": 0.24,
+   "vizinho": 1170111,
+   "baixa": true
+  },
+  "P8814-Q004-ESP": {
+   "subassunto": "A102-01",
+   "confianca": 0.48,
+   "sim1": 0.44,
+   "vizinho": 118444,
+   "baixa": false
+  },
+  "P8814-Q004-ING": {
+   "subassunto": "A102-01",
+   "confianca": 0.37,
+   "sim1": 0.79,
+   "vizinho": 118444,
+   "baixa": false
+  },
+  "P8814-Q005-ESP": {
+   "subassunto": "A102-01",
+   "confianca": 0.8,
+   "sim1": 0.11,
+   "vizinho": 111586,
+   "baixa": true
+  },
+  "P8814-Q005-ING": {
+   "subassunto": "A102-01",
+   "confianca": 0.36,
+   "sim1": 0.72,
+   "vizinho": 118444,
+   "baixa": false
+  },
+  "P8814-Q006": {
+   "subassunto": "A089-01",
+   "confianca": 0.88,
+   "sim1": 0.51,
+   "vizinho": 118445,
+   "baixa": false
+  },
+  "P8814-Q007": {
+   "subassunto": "A092-02",
+   "confianca": 0.42,
+   "sim1": 0.12,
+   "vizinho": 2655,
+   "baixa": true
+  },
+  "P8814-Q018": {
+   "subassunto": "A008-01",
+   "confianca": 0.29,
+   "sim1": 0.36,
+   "vizinho": 890164,
+   "baixa": true
+  },
+  "P8814-Q021": {
+   "subassunto": "A004-03",
+   "confianca": 0.32,
+   "sim1": 0.27,
+   "vizinho": 890161,
+   "baixa": true
+  },
+  "P8814-Q024": {
+   "subassunto": "A002-03",
+   "confianca": 0.46,
+   "sim1": 0.23,
+   "vizinho": 450481,
+   "baixa": true
+  },
+  "P8814-Q025": {
+   "subassunto": "A006-09",
+   "confianca": 0.38,
+   "sim1": 0.26,
+   "vizinho": 790091,
+   "baixa": false
+  },
+  "P8814-Q026": {
+   "subassunto": "A007-02",
+   "confianca": 0.5,
+   "sim1": 0.17,
+   "vizinho": 103170,
+   "baixa": true
+  },
+  "P8814-Q028": {
+   "subassunto": "A006-08",
+   "confianca": 0.5,
+   "sim1": 0.13,
+   "vizinho": 102855,
+   "baixa": true
+  },
+  "P8814-Q029": {
+   "subassunto": "A006-09",
+   "confianca": 0.35,
+   "sim1": 0.21,
+   "vizinho": 9995,
+   "baixa": true
+  },
+  "P8814-Q030": {
+   "subassunto": "A007-02",
+   "confianca": 0.62,
+   "sim1": 0.16,
+   "vizinho": 371532,
+   "baixa": true
+  },
+  "P8814-Q032": {
+   "subassunto": "A003-07",
+   "confianca": 0.42,
+   "sim1": 0.17,
+   "vizinho": 410419,
+   "baixa": true
+  },
+  "P8814-Q038": {
+   "subassunto": "A012-03",
+   "confianca": 0.22,
+   "sim1": 0.09,
+   "vizinho": 180457,
+   "baixa": true
+  },
+  "P8814-Q039": {
+   "subassunto": "A004-04",
+   "confianca": 0.18,
+   "sim1": 0.09,
+   "vizinho": 118303,
+   "baixa": true
+  },
+  "P8814-Q040": {
+   "subassunto": "A007-03",
+   "confianca": 0.2,
+   "sim1": 0.08,
+   "vizinho": 100798,
+   "baixa": true
+  },
+  "P8814-Q042": {
+   "subassunto": "A007-03",
+   "confianca": 0.24,
+   "sim1": 0.09,
+   "vizinho": 570349,
+   "baixa": true
+  },
+  "P8814-Q044": {
+   "subassunto": "A012-03",
+   "confianca": 0.31,
+   "sim1": 0.07,
+   "vizinho": 590275,
+   "baixa": true
+  },
+  "P8814-Q057": {
+   "subassunto": "A078-01",
+   "confianca": 0.93,
+   "sim1": 0.34,
+   "vizinho": 108682,
+   "baixa": false
+  },
+  "P8814-Q060": {
+   "subassunto": "A056-03",
+   "confianca": 0.51,
+   "sim1": 0.1,
+   "vizinho": 270275,
+   "baixa": true
+  },
+  "P8817-Q001-ESP": {
+   "subassunto": "A085-01",
+   "confianca": 0.33,
+   "sim1": 0.16,
+   "vizinho": 104532,
+   "baixa": true
+  },
+  "P8817-Q001-ING": {
+   "subassunto": "A100-01",
+   "confianca": 0.92,
+   "sim1": 0.22,
+   "vizinho": 9835,
+   "baixa": true
+  },
+  "P8817-Q002-ESP": {
+   "subassunto": "A101-05",
+   "confianca": 0.34,
+   "sim1": 0.22,
+   "vizinho": 230022,
+   "baixa": true
+  },
+  "P8817-Q002-ING": {
+   "subassunto": "A100-01",
+   "confianca": 0.9,
+   "sim1": 0.15,
+   "vizinho": 430886,
+   "baixa": true
+  },
+  "P8817-Q003-ESP": {
+   "subassunto": "A103-01",
+   "confianca": 0.33,
+   "sim1": 0.49,
+   "vizinho": 1170368,
+   "baixa": true
+  },
+  "P8817-Q003-ING": {
+   "subassunto": "A100-01",
+   "confianca": 1.0,
+   "sim1": 0.13,
+   "vizinho": 430886,
+   "baixa": true
+  },
+  "P8817-Q004-ESP": {
+   "subassunto": "A102-01",
+   "confianca": 0.5,
+   "sim1": 0.11,
+   "vizinho": 118141,
+   "baixa": true
+  },
+  "P8817-Q004-ING": {
+   "subassunto": "A100-02",
+   "confianca": 0.39,
+   "sim1": 0.11,
+   "vizinho": 310284,
+   "baixa": true
+  },
+  "P8817-Q005-ESP": {
+   "subassunto": "A085-01",
+   "confianca": 0.46,
+   "sim1": 0.13,
+   "vizinho": 120424,
+   "baixa": true
+  },
+  "P8817-Q005-ING": {
+   "subassunto": "A102-01",
+   "confianca": 0.23,
+   "sim1": 0.1,
+   "vizinho": 118442,
+   "baixa": true
+  },
+  "P8817-Q006": {
+   "subassunto": "A096-03",
+   "confianca": 0.18,
+   "sim1": 0.14,
+   "vizinho": 510641,
+   "baixa": true
+  },
+  "P8817-Q007": {
+   "subassunto": "A095-02",
+   "confianca": 0.41,
+   "sim1": 0.14,
+   "vizinho": 119295,
+   "baixa": true
+  },
+  "P8817-Q008": {
+   "subassunto": "A095-04",
+   "confianca": 0.76,
+   "sim1": 0.59,
+   "vizinho": 94,
+   "baixa": false
+  },
+  "P8817-Q009": {
+   "subassunto": "A096-04",
+   "confianca": 0.34,
+   "sim1": 0.64,
+   "vizinho": 450186,
+   "baixa": true
+  },
+  "P8817-Q010": {
+   "subassunto": "A096-04",
+   "confianca": 0.37,
+   "sim1": 0.56,
+   "vizinho": 450185,
+   "baixa": false
+  },
+  "P8817-Q011": {
+   "subassunto": "A086-02",
+   "confianca": 0.91,
+   "sim1": 0.08,
+   "vizinho": 106888,
+   "baixa": true
+  },
+  "P8817-Q012": {
+   "subassunto": "A088-01",
+   "confianca": 0.25,
+   "sim1": 0.14,
+   "vizinho": 1130362,
+   "baixa": true
+  },
+  "P8817-Q013": {
+   "subassunto": "A087-01",
+   "confianca": 0.22,
+   "sim1": 0.25,
+   "vizinho": 104075,
+   "baixa": true
+  },
+  "P8817-Q014": {
+   "subassunto": "A087-01",
+   "confianca": 0.27,
+   "sim1": 0.63,
+   "vizinho": 103483,
+   "baixa": true
+  },
+  "P8817-Q015": {
+   "subassunto": "A010-01",
+   "confianca": 0.31,
+   "sim1": 0.09,
+   "vizinho": 8078,
+   "baixa": true
+  },
+  "P8817-Q016": {
+   "subassunto": "A006-09",
+   "confianca": 0.32,
+   "sim1": 0.14,
+   "vizinho": 101860,
+   "baixa": true
+  },
+  "P8817-Q017": {
+   "subassunto": "A004-02",
+   "confianca": 0.39,
+   "sim1": 0.14,
+   "vizinho": 104025,
+   "baixa": true
+  },
+  "P8817-Q018": {
+   "subassunto": "A004-05",
+   "confianca": 0.57,
+   "sim1": 0.26,
+   "vizinho": 116880,
+   "baixa": false
+  },
+  "P8817-Q019": {
+   "subassunto": "A003-05",
+   "confianca": 0.37,
+   "sim1": 0.19,
+   "vizinho": 108358,
+   "baixa": true
+  },
+  "P8817-Q020": {
+   "subassunto": "A003-05",
+   "confianca": 0.5,
+   "sim1": 0.22,
+   "vizinho": 331278,
+   "baixa": true
+  },
+  "P8817-Q021": {
+   "subassunto": "A010-02",
+   "confianca": 0.79,
+   "sim1": 0.15,
+   "vizinho": 1130237,
+   "baixa": true
+  },
+  "P8817-Q022": {
+   "subassunto": "A010-03",
+   "confianca": 0.42,
+   "sim1": 0.2,
+   "vizinho": 8901,
+   "baixa": true
+  },
+  "P8817-Q023": {
+   "subassunto": "A006-01",
+   "confianca": 0.47,
+   "sim1": 0.56,
+   "vizinho": 119631,
+   "baixa": false
+  },
+  "P8817-Q024": {
+   "subassunto": "A008-01",
+   "confianca": 0.41,
+   "sim1": 0.14,
+   "vizinho": 100284,
+   "baixa": true
+  },
+  "P8817-Q025": {
+   "subassunto": "A008-03",
+   "confianca": 0.47,
+   "sim1": 0.23,
+   "vizinho": 270127,
+   "baixa": true
+  },
+  "P8817-Q026": {
+   "subassunto": "A003-06",
+   "confianca": 1.0,
+   "sim1": 0.24,
+   "vizinho": 1070217,
+   "baixa": true
+  },
+  "P8817-Q027": {
+   "subassunto": "A012-01",
+   "confianca": 0.49,
+   "sim1": 0.27,
+   "vizinho": 116188,
+   "baixa": false
+  },
+  "P8817-Q028": {
+   "subassunto": "A003-06",
+   "confianca": 0.72,
+   "sim1": 0.37,
+   "vizinho": 270148,
+   "baixa": false
+  },
+  "P8817-Q029": {
+   "subassunto": "A010-01",
+   "confianca": 0.52,
+   "sim1": 0.12,
+   "vizinho": 100980,
+   "baixa": true
+  },
+  "P8817-Q030": {
+   "subassunto": "A003-05",
+   "confianca": 0.22,
+   "sim1": 0.11,
+   "vizinho": 550213,
+   "baixa": true
+  },
+  "P8817-Q031": {
+   "subassunto": "A047-01",
+   "confianca": 0.42,
+   "sim1": 0.18,
+   "vizinho": 910049,
+   "baixa": true
+  },
+  "P8817-Q032": {
+   "subassunto": "A043-02",
+   "confianca": 0.51,
+   "sim1": 0.18,
+   "vizinho": 1130628,
+   "baixa": true
+  },
+  "P8817-Q033": {
+   "subassunto": "A042-01",
+   "confianca": 0.84,
+   "sim1": 0.18,
+   "vizinho": 119563,
+   "baixa": true
+  },
+  "P8817-Q034": {
+   "subassunto": "A041-01",
+   "confianca": 0.63,
+   "sim1": 0.19,
+   "vizinho": 1130309,
+   "baixa": true
+  },
+  "P8817-Q035": {
+   "subassunto": "A041-06",
+   "confianca": 1.0,
+   "sim1": 0.22,
+   "vizinho": 115475,
+   "baixa": true
+  },
+  "P8817-Q036": {
+   "subassunto": "A018-01",
+   "confianca": 0.91,
+   "sim1": 0.16,
+   "vizinho": 101326,
+   "baixa": true
+  },
+  "P8817-Q037": {
+   "subassunto": "A024-02",
+   "confianca": 0.4,
+   "sim1": 0.11,
+   "vizinho": 3919,
+   "baixa": true
+  },
+  "P8817-Q038": {
+   "subassunto": "A020-03",
+   "confianca": 0.86,
+   "sim1": 0.34,
+   "vizinho": 490730,
+   "baixa": false
+  },
+  "P8817-Q039": {
+   "subassunto": "A018-06",
+   "confianca": 1.0,
+   "sim1": 0.26,
+   "vizinho": 510660,
+   "baixa": false
+  },
+  "P8817-Q040": {
+   "subassunto": "A018-03",
+   "confianca": 0.9,
+   "sim1": 0.39,
+   "vizinho": 990042,
+   "baixa": false
+  },
+  "P8817-Q041": {
+   "subassunto": "A032-05",
+   "confianca": 0.29,
+   "sim1": 0.08,
+   "vizinho": 7226,
+   "baixa": true
+  },
+  "P8817-Q042": {
+   "subassunto": "A025-02",
+   "confianca": 0.4,
+   "sim1": 0.13,
+   "vizinho": 1070296,
+   "baixa": true
+  },
+  "P8817-Q043": {
+   "subassunto": "A031-01",
+   "confianca": 0.37,
+   "sim1": 0.31,
+   "vizinho": 117772,
+   "baixa": false
+  },
+  "P8817-Q044": {
+   "subassunto": "A032-04",
+   "confianca": 0.53,
+   "sim1": 0.09,
+   "vizinho": 105541,
+   "baixa": true
+  },
+  "P8817-Q045": {
+   "subassunto": "A032-02",
+   "confianca": 0.39,
+   "sim1": 0.24,
+   "vizinho": 210262,
+   "baixa": true
+  },
+  "P8817-Q046": {
+   "subassunto": "A052-04",
+   "confianca": 0.5,
+   "sim1": 0.27,
+   "vizinho": 115834,
+   "baixa": false
+  },
+  "P8817-Q047": {
+   "subassunto": "A063-02",
+   "confianca": 0.69,
+   "sim1": 0.12,
+   "vizinho": 1130305,
+   "baixa": true
+  },
+  "P8817-Q048": {
+   "subassunto": "A064-01",
+   "confianca": 0.91,
+   "sim1": 0.16,
+   "vizinho": 270356,
+   "baixa": true
+  },
+  "P8817-Q049": {
+   "subassunto": "A066-02",
+   "confianca": 1.0,
+   "sim1": 0.23,
+   "vizinho": 210647,
+   "baixa": true
+  },
+  "P8817-Q050": {
+   "subassunto": "A063-01",
+   "confianca": 1.0,
+   "sim1": 0.39,
+   "vizinho": 119765,
+   "baixa": false
+  },
+  "P8817-Q051": {
+   "subassunto": "A056-02",
+   "confianca": 0.91,
+   "sim1": 0.15,
+   "vizinho": 990806,
+   "baixa": true
+  },
+  "P8817-Q052": {
+   "subassunto": "A051-03",
+   "confianca": 0.39,
+   "sim1": 0.06,
+   "vizinho": 450318,
+   "baixa": true
+  },
+  "P8817-Q053": {
+   "subassunto": "A052-01",
+   "confianca": 0.62,
+   "sim1": 0.15,
+   "vizinho": 1170292,
+   "baixa": true
+  },
+  "P8817-Q054": {
+   "subassunto": "A055-02",
+   "confianca": 0.45,
+   "sim1": 0.15,
+   "vizinho": 118403,
+   "baixa": true
+  },
+  "P8817-Q055": {
+   "subassunto": "A052-02",
+   "confianca": 0.69,
+   "sim1": 0.14,
+   "vizinho": 390262,
+   "baixa": true
+  },
+  "P8817-Q056": {
+   "subassunto": "A056-04",
+   "confianca": 0.39,
+   "sim1": 0.09,
+   "vizinho": 1130573,
+   "baixa": true
+  },
+  "P8817-Q057": {
+   "subassunto": "A057-02",
+   "confianca": 0.93,
+   "sim1": 0.24,
+   "vizinho": 510667,
+   "baixa": true
+  },
+  "P8817-Q058": {
+   "subassunto": "A072-03",
+   "confianca": 0.54,
+   "sim1": 0.11,
+   "vizinho": 118665,
+   "baixa": true
+  },
+  "P8817-Q059": {
+   "subassunto": "A056-02",
+   "confianca": 0.61,
+   "sim1": 0.24,
+   "vizinho": 1170281,
+   "baixa": true
+  },
+  "P8817-Q060": {
+   "subassunto": "A071-02",
+   "confianca": 0.54,
+   "sim1": 0.17,
+   "vizinho": 118940,
+   "baixa": true
+  }
+ },
  "classif_corrigidas": 0,
+ "publica": "reextraídas: []\nver à mão: []\n{'atualizadas': 37, 'título de área retirado': 0, 'novas (id já usado numa rodada anterior)': 90, 'novas': 93} ids novos [1170426] … [1170515]\n",
+ "grava_classif": "classificadas 3 de 519 | sem: [] | área diferente da prova: []",
+ "verifica": "OK P8814 publicadas 65/65 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []\nOK P8817 publicadas 65/65 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []",
+ "verifica_ok": true,
  "tempo_s": {
-  "baixa": 1.1,
+  "baixa": 0.0,
   "extrai": 0.0,
-  "gabarito": 4.1,
-  "casa": 0.0,
+  "gabarito": 1.2,
+  "casa": 4.0,
   "separa": 0.0,
-  "classifica": 26.8,
-  "publica": 0.0,
-  "verifica": 0.0
+  "classifica": 32.3,
+  "publica": 7.3,
+  "verifica": 5.0
  },
  "totais": {
-  "prontas": 0,
-  "pendentes": 239,
-  "novas": 0,
-  "casadas": 0,
+  "prontas": 130,
+  "pendentes": 0,
+  "novas": 93,
+  "casadas": 37,
   "do_banco_antigo": 0,
   "gab_corrigido": 0
  },
- "pendentes_por_tipo": {
-  "prova vermelha": 239
- }
+ "pendentes_por_tipo": {}
 }

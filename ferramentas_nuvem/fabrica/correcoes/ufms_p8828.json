@@ -1,0 +1,233 @@
+{
+ "P8828-Q011": {
+  "motivo": "título do livro em itálico partido em duas partes e “índígenas” (acento a mais) na alternativa E; conferido na página 5",
+  "statement_sub": [
+   [
+    "\\*Triste\\* \\*fim",
+    "*Triste fim"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "índígenas",
+    "indígenas"
+   ]
+  }
+ },
+ "P8828-Q012": {
+  "motivo": "recorte da tirinha estava cortado (faltava o alto dos quadrinhos); recortada inteira da página 5",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tirinha a seguir é construída com base em uma indagação reflexiva do garotinho, a qual faz seu interlocutor chegar à suposição descrita no terceiro quadro. A respeito das funções da linguagem e produção de sentidos na comunicação cotidiana, é correto afirmar sobre a tirinha:\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2022/P8828/img/q12_tirinha.png"
+  ]
+ },
+ "P8828-Q013": {
+  "motivo": "texto do quadro virou imagem na prova e foi lido com letras trocadas (“estarestá”, “busca da” em subscrito); copiado da página 5 com o enunciado da página 6",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o texto abaixo para responder à questão **13**.\n\nDiante do carro quebrado na estrada, quatro engenheiros em busca da causa do problema.\n\nO engenheiro químico dá seu palpite:\n\n- Deve ser a composição do combustível!\n\nJá o engenheiro mecânico diz:\n\n- Nada disso. É um problema típico da caixa de marcha. Deve ter quebrado.\n\nO engenheiro eletrotécnico opinou:\n\n- Nada disso. É a bateria. Só está descarregada.\n\nFinalmente, toma a palavra o engenheiro de computação:\n\n- E se nós saíssemos e entrássemos novamente?\n\nNo texto humorístico acima, é possível notar que os personagens possuem conhecimentos diferentes sobre engenharia. A respeito das condições de produção e suas variações, de acordo com o contexto comunicacional apresentado, o engenheiro de computação apresenta uma solução cujo objetivo é:"
+   ]
+  ]
+ },
+ "P8828-Q016": {
+  "motivo": "enunciado cortado e alternativas ausentes (o extrator colocou a questão num texto-base); copiado da página 6",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Marcos trabalha com vendas de móveis e recebe ao fim do mês o valor fixo de R$ 1.100,00 em conjunto com uma comissão de 8% sobre o valor das vendas realizadas no mês. Em outubro, Marcos vendeu, no total, R$ 17.500,00 de produtos. Qual será o valor recebido por Marcos no fim desse mês?"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 2.000,00.",
+   "B": "R$ 2.250,00.",
+   "C": "R$ 2.500,00.",
+   "D": "R$ 2.750,00.",
+   "E": "R$ 3.000,00."
+  }
+ },
+ "P8828-Q017": {
+  "motivo": "enunciado cortado e alternativas ausentes; copiado da página 6 (símbolos em KaTeX)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(A = 25\\ \\mathrm{cm}^2\\) a área do triângulo cujos vértices são os pontos \\((0, 0)\\), \\((5, 0)\\) e \\((0, y)\\). Ao saber que \\(y \\ge 0\\), é correto afirmar que o valor da ordenada é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = 5\\).",
+   "B": "\\(y = 10\\).",
+   "C": "\\(y = 15\\).",
+   "D": "\\(y = 20\\).",
+   "E": "\\(y = 25\\)."
+  }
+ },
+ "P8828-Q018": {
+  "motivo": "função em itálico/fonte misturada; refeita em KaTeX conforme a página 7",
+  "statement_sub": [
+   [
+    "\\*S\\*\\(\\*v\\*\\) = 0,15\\*v\\* \\+ 2\\.000",
+    "\\(S(v) = 0{,}15v + 2.000\\)"
+   ]
+  ]
+ },
+ "P8828-Q020": {
+  "motivo": "alternativas eram imagens de fórmulas (pedaços); transcritas em KaTeX conforme a página 8",
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "alternativas": {
+   "A": "\\(\\begin{cases} S(v) = 1.200 + 0{,}1v \\\\ S(v) = 800 + 0{,}2v \\end{cases}\\) e solução \\((4.000,\\ 1.600)\\).",
+   "B": "\\(\\begin{cases} S(v) = 1.200 + 0{,}1v \\\\ S(v) = 800 + 0{,}2v \\end{cases}\\) e solução \\((1.600,\\ 4.000)\\).",
+   "C": "\\(\\begin{cases} S(v) = 1.200 + 0{,}2v \\\\ S(v) = 800 + 0{,}1v \\end{cases}\\) e solução \\((4.000,\\ 1.600)\\).",
+   "D": "\\(\\begin{cases} S(v) = 1.200 + 0{,}2v \\\\ S(v) = 800 + 0{,}1v \\end{cases}\\) e solução \\((1.600,\\ 4.000)\\).",
+   "E": "\\(\\begin{cases} S(v) = 1.200 + 0{,}1v \\\\ S(v) = 800 + 0{,}1v \\end{cases}\\) e solução \\((4.000,\\ 1.600)\\)."
+  }
+ },
+ "P8828-Q024": {
+  "motivo": "“a ≠ 0” perdeu o símbolo e as letras ficaram em fonte diferente; refeito em KaTeX conforme a página 9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma função do segundo grau do tipo \\(f(x) = ax^2 + bx + c\\), com \\(a\\), \\(b\\) e \\(c\\) números reais e \\(a \\neq 0\\), tem como raízes os números -4 e 8. Sendo o valor de \\(c = 64\\), é correto afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "D": "o coeficiente \\(a\\) da função é igual a 2.",
+   "E": "o coeficiente \\(b\\) da função é igual a 8."
+  }
+ },
+ "P8828-Q026": {
+  "motivo": "termo geral com índice solto; refeito em KaTeX conforme a página 9",
+  "alternativas": {
+   "B": "essa PA tem termo geral \\(a_n = 208 + 35n\\)."
+  }
+ },
+ "P8828-Q027": {
+  "motivo": "raízes quadradas das alternativas viraram imagens/sumiram; transcritas em KaTeX conforme a página 9 (a imagem inicial era só pedaço de fórmula)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Figuras equivalentes são figuras que possuem unidades de áreas com mesmo valor. Então, o perímetro de um quadrado equivalente a um trapézio de bases 16 cm, 2 cm e altura 7 cm é de:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "A": "\\(3\\sqrt{7}\\) cm.",
+   "B": "\\(7\\sqrt{3}\\) cm.",
+   "C": "\\(9\\sqrt{7}\\) cm.",
+   "D": "\\(12\\sqrt{7}\\) cm.",
+   "E": "\\(10\\sqrt{3}\\) cm."
+  }
+ },
+ "P8828-Q028": {
+  "motivo": "enunciado cortado, fração e raízes viraram imagens e as alternativas ficaram no meio do texto; copiado da página 9 em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A razão das áreas de dois triângulos equiláteros é \\(\\dfrac{1}{\\sqrt{3}}\\). O triângulo menor tem lado igual a 12 cm. Então, a área do triângulo maior vale:"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alternativas": {
+   "A": "\\(100\\sqrt{3}\\ \\mathrm{cm}^2\\).",
+   "B": "\\(100\\ \\mathrm{cm}^2\\).",
+   "C": "\\(108\\ \\mathrm{cm}^2\\).",
+   "D": "\\(108\\sqrt{3}\\ \\mathrm{cm}^2\\).",
+   "E": "\\(108\\sqrt{5}\\ \\mathrm{cm}^2\\)."
+  }
+ },
+ "P8828-Q029": {
+  "motivo": "função em itálico/fonte misturada; refeita em KaTeX conforme a página 10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a função real \\(f(x) = ax + b\\), com \\(a < 0\\) e \\(a \\cdot b > 0\\). A alternativa que representa corretamente o gráfico de \\(f(x)\\) é:"
+   ]
+  ]
+ },
+ "P8828-Q040": {
+  "motivo": "itens da lista estavam partidos em linhas soltas; unidos conforme a página 13",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Revisando os conceitos estudados sobre fenômenos ondulatórios, Antony escreveu três perguntas que considerou fundamentais para serem respondidas:\n\n- analisando dois sons no ar, com a mesma altura, diferem em intensidade. O que o mais intenso tem em relação ao outro?\n\n- a característica da onda sonora que nos permite distinguir o som proveniente de uma corda de um violino do de uma corda de piano é?\n\n- em relação à intensidade sonora, é correto afirmar que ela está relacionada com?\n\nAssinale qual a alternativa contém as respostas corretas para as perguntas de Antony, respectivamente."
+   ]
+  ]
+ },
+ "P8828-Q042": {
+  "motivo": "enunciado partido em linhas soltas; unido conforme a página 14",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabe-se que os hidrocarbonetos do tipo (C<sub>n</sub>H<sub>2n-2</sub>), denominados de alcinos, apresentam reações de combustão completa numa única condição, isto é, quando os produtos da queima são exclusivamente gás carbônico (CO<sub>2</sub>) e água (H<sub>2</sub>O). Portanto, qualquer outra combustão que produza resultado diferente será incompleta.\n\nAdmitindo que uma das reações de combustão completa de um mol de um alcino é expressa pela equação *não-balanceada*\n\nC<sub>n</sub>H<sub>2n-2</sub> + x O<sub>2</sub> → y CO<sub>2</sub> + z H<sub>2</sub>O\n\nentão, após seu balanceamento, é correto afirmar que:"
+   ]
+  ]
+ },
+ "P8828-Q044": {
+  "motivo": "recorte da figura estava cortado embaixo (faltava parte da segunda linha); recortada inteira da página 14",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/questoes/UFMS/2022/P8828/img/q44_modelos.png"
+  ]
+ },
+ "P8828-Q047": {
+  "motivo": "extrator juntou as questões 46 e 47 numa tabela e cortou enunciado e alternativas; copiado da página 15",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre os rios intermitentes, é correto afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "A": "são rios que não secam, por receberem uma alimentação contínua e suficiente para manter seu nível acima da superfície terrestre.",
+   "B": "são rios que, durante o período das chuvas, apresentam água em seu curso e durante o período de estiagem secam totalmente.",
+   "C": "os rios intermitentes são caudalosos que existem somente quando fortes chuvas acontecem, as chamadas torrentes.",
+   "D": "esses rios também são nominados como rios efêmeros; dificilmente secam, por possuírem grande volume de água.",
+   "E": "também são denominados como temporários, que se formam em virtude de grande quantidade de chuvas."
+  }
+ },
+ "P8828-Q048": {
+  "motivo": "frase entre aspas partida em linhas soltas e texto-base lixo ligado (questão 46 misturada); copiado da página 16",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a seguinte frase:\n\n“São necessários no mínimo 3 satélites para se determinar as seguintes variáveis: X, Y, Z e Tempo (Δt)”.\n\nConsiderando a cartografia e as tecnologias, assinale a alternativa que corresponde ao sistema de coleta de coordenadas para a produção cartográfica e a navegação em superfície terrestre."
+   ]
+  ]
+ },
+ "P8828-Q053": {
+  "motivo": "título do romance partido pela hifenização da linha na alternativa E; unido conforme a página 17",
+  "alt_sub": {
+   "E": [
+    "\\*Ino-\\* \\*cência\\*",
+    "*Inocência*"
+   ]
+  }
+ }
+}

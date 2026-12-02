@@ -7,7 +7,7 @@ Q={}
 for f in glob.glob(B+'/final/partes/*.json'):
     for q in json.load(open(f)):
         o=q.get('origem_texto') or ''
-        if re.match(r'P88(16|23|26|30|32)-Q',o): Q[o]=q
+        if re.match(r'P88(14|16|17|18|23|26|28|30|32)-Q',o): Q[o]=q
 PIDS=sorted({o.split('-Q')[0] for o in Q})
 RX=re.compile(r'((?:Leia|Examine|Observe|Considere|Analise|Releia|Para responder)[^.]{0,330}?quest(?:ões|ão)\s+(?:de\s+)?(\d{1,2})\s*(?:a|e)\s*(\d{1,2}))',re.S)
 for p in PIDS:
