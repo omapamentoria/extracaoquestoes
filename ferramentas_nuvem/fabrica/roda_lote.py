@@ -483,7 +483,7 @@ def separa():
             # questao que o extrator leu sem letra (ex.: alternativas numa linha so) e que foi corrigida a mao olhando o recorte:
             # o gabarito passa a ser o do PDF oficial (leitura independente), nunca outro
             o_=r["origem_texto"]
-            if o_ in st.get("sem_letra_oficial",{}) and o_ in CORR and o_ not in CORR.get("_fora",{}) and r.get("gabarito") is None and st["sem_letra_oficial"][o_] in list("ABCDE")+["anulada"]:
+            if o_ in st.get("sem_letra_oficial",{}) and o_ in CORR and o_ not in CORR.get("_fora",{}) and r.get("gabarito") in (None,st["sem_letra_oficial"][o_]) and st["sem_letra_oficial"][o_] in list("ABCDE")+["anulada"]:
                 r["gabarito"]=st["sem_letra_oficial"][o_]; st["sem_letra"]=[x for x in st["sem_letra"] if x!=o_]
             m=problemas(r)
             if r["origem_texto"] in st.get("sem_letra",[]): m.append(("gabarito","o extrator não leu a letra desta questão (o oficial tem)"))

@@ -90,11 +90,15 @@
   ]
  },
  "P6839-Q001": {
-  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio da palavra, hífen removido (cópia fiel da grafia do PDF)",
+  "motivo": "hífen de fim de linha conferido contra o texto bruto do PDF: palavra partida no meio da palavra, hífen removido (cópia fiel da grafia do PDF); seta de reação (símbolo sem tradução) lida como →",
   "texto_sub": [
    [
     "arrui-nando",
     "arruinando"
+   ],
+   [
+    "",
+    "→"
    ]
   ]
  },
@@ -311,11 +315,17 @@
   ]
  },
  "P6838-Q049": {
-  "motivo": "sistema com chave desenhada lido no recorte; linha de underscores removida",
+  "motivo": "sistema com chave desenhada lido no recorte; linha de underscores removida; sobras de chave/colchete desenhado no começo do enunciado removidas",
   "enunciado_proprio": "As equações \\(\\begin{cases}y - 3x = -1\\\\ y + 2x = 9\\end{cases}\\) representam as funções oferta e demanda, respectivamente, de um determinado produto, onde **x** é o preço unitário. Quando a oferta e a demanda forem iguais, o valor do preço **x** será de",
   "alternativas": {
    "E": "10"
-  }
+  },
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\n\\n(?=As equações)",
+    ""
+   ]
+  ]
  },
  "P6839-Q005": {
   "motivo": "seta da equação química era símbolo desenhado (→), lida no recorte",
@@ -393,8 +403,14 @@
   }
  },
  "P6860-Q046": {
-  "motivo": "matriz era colchetes desenhados; lida no recorte",
-  "enunciado_proprio": "A matriz \\(A = \\begin{bmatrix}\\operatorname{sen} x & -\\operatorname{sen} y\\\\ \\cos x & \\cos y\\end{bmatrix}\\) tem determinante igual a"
+  "motivo": "matriz era colchetes desenhados; lida no recorte; sobras de chave/colchete desenhado no começo do enunciado removidas",
+  "enunciado_proprio": "A matriz \\(A = \\begin{bmatrix}\\operatorname{sen} x & -\\operatorname{sen} y\\\\ \\cos x & \\cos y\\end{bmatrix}\\) tem determinante igual a",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\n\\n(?=A matriz)",
+    ""
+   ]
+  ]
  },
  "P6860-Q049": {
   "motivo": "reticências (⋯) da soma eram símbolo desenhado; lidas no recorte; linhas de underscores removidas",
@@ -429,8 +445,14 @@
   ]
  },
  "P6871-Q050": {
-  "motivo": "matrizes eram colchetes desenhados; B é matriz coluna com 4, 5, 6 (o 4 vem da camada de texto do PDF, conferido por 1·4+2·5+3·6=32 estar entre as alternativas); número solto removido",
-  "enunciado_proprio": "Dadas as matrizes \\(A = \\begin{bmatrix}1 & 2 & 3\\end{bmatrix}\\) e \\(B = \\begin{bmatrix}4\\\\ 5\\\\ 6\\end{bmatrix}\\), o determinante \\(\\det(A \\cdot B)\\) é igual a"
+  "motivo": "matrizes eram colchetes desenhados; B é matriz coluna com 4, 5, 6 (o 4 vem da camada de texto do PDF, conferido por 1·4+2·5+3·6=32 estar entre as alternativas); número solto removido; sobras de chave/colchete desenhado no começo do enunciado removidas",
+  "enunciado_proprio": "Dadas as matrizes \\(A = \\begin{bmatrix}1 & 2 & 3\\end{bmatrix}\\) e \\(B = \\begin{bmatrix}4\\\\ 5\\\\ 6\\end{bmatrix}\\), o determinante \\(\\det(A \\cdot B)\\) é igual a",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=Dadas as matrizes)",
+    ""
+   ]
+  ]
  },
  "P6876-Q023": {
   "motivo": "alternativas A, C e D tinham letras ilegíveis (fonte do PDF); lidas no recorte; hífen de quebra desfeito; underscores removidos",
@@ -470,7 +492,7 @@
   }
  },
  "P6882-Q042": {
-  "motivo": "sistema e matrizes eram chaves/colchetes desenhados; lidos no recorte; underscores removidos",
+  "motivo": "sistema e matrizes eram chaves/colchetes desenhados; lidos no recorte; underscores removidos; sobras de chave/colchete desenhado no começo do enunciado removidas",
   "enunciado_proprio": "O sistema \\(\\begin{cases}2x - y = 3\\\\ -x + 2y = 4\\end{cases}\\) pode ser apresentado como",
   "alternativas_lista": [
    [
@@ -492,6 +514,12 @@
    [
     "E",
     "\\(\\begin{bmatrix}-2 & 1\\\\ -1 & 2\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}3\\\\ 4\\end{bmatrix}\\)"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\n\\n(?=O sistema)",
+    ""
    ]
   ]
  },
