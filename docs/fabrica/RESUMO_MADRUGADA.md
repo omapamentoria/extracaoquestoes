@@ -40,3 +40,4 @@
 - 02/12 03:32Z: UNIFEV #94 mesclada (2 provas, 80 q; ordem 2025 renumerada 1–40). Sessões ativas: UNITINS, URCA, UEMS, UERR, UEMA, UFPEL, UFMS (7).
 - 02/12 03:34Z: UEMS #95 mesclada PARCIAL (2021–2023, 195 q; 2024 sem prova no Drive). Aberta UNICERRADO (106).
 - 02/12 03:37Z: UEMA #96 mesclada (6 provas, 322 q). Aberta UNISUL (107).
+- 02/12 03:40Z: URCA #97 mesclada PARCIAL (10 provas, 600 q + soltas; fora 2021.1 d1, 2022.1 d1, 2021.2). Aberta UNIFAL (108).
