@@ -163,3 +163,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UNIFAL (02/12):** 2 provas completas no PR do ramo `claude/fabrica-unifal` (150 questões, gabarito preliminar tratado como oficial). Sem pendências; comentários a produzir pelo Gemini.
 
 **PUC-GO (02/12/2026):** 4 provas objetivas completas (2022, 2023 inverno, 2023 verão, 2024), 240 questões, PR #104 (Banco), 0 pendentes, 0 gabaritos antigos corrigidos. Nada a decidir além de aprovar o PR. Redação (Prova II) fora.
+- **Anhembi Morumbi (02/12):** 11 provas (520 q) no PR #106. Fora: 2021 (gabarito de outra versão do caderno), 2018 Prova II e 2010–2012 (sem gabarito oficial). Comentários a produzir pelo Gemini.

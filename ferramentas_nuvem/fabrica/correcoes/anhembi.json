@@ -1,1 +1,1189 @@
-{}
+{
+ "P6004-Q030": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q033": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q034": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q035": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q046": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q049": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q023": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q032": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6009-Q001": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6009-Q034": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6009-Q049": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q024": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q027": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q048": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q049": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q051": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6017-Q025": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6025-Q019": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6025-Q025": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6029-Q013": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6029-Q022": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6029-Q029": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6032-Q020": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P7036-Q021": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q002": {
+  "motivo": "conferido: sem alteração; texto-base das questões 1 a 3 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Hélio Schwartsman para responder às questões de números **01** a **03**.\n\n**Origens do pensamento**\n\nO título ambicioso, A Natural History of Human Thinking (Uma história natural do pensamento humano), se justifica. Seu autor, Michael Tomasello, é um dos mais importantes antropólogos evolucionistas e vem já há vários anos avançando suas hipóteses e as guarnecendo com dados empíricos colhidos em duas décadas de pesquisas com humanos e macacos.\n\nNesse contexto, o livro não traz revelações acachapantes<sup>*</sup>. Tomasello reapresenta sua tese de que o principal fator a distinguir o pensamento humano do de outras espécies de primata é a “intencionalidade conjunta”, mas o faz de maneira bastante sistemática, descrevendo as mais recentes pesquisas na área e mostrando suas bases científicas e filosóficas. O resultado é um texto denso e persuasivo, ainda que por vezes difícil.\n\nTentando resolver uma questão que desde Darwin intriga pesquisadores, Tomasello sustenta que o que diferencia a cognição humana da de chimpanzés é a intencionalidade conjunta, ou seja, a disposição que nós apresentamos – e eles não – para cooperar com os semelhantes.\n\nNão é que os grandes macacos sejam seres antissociais, incapazes de colaborar uns com os outros. Eles caçam juntos e até guerreiam, mas o fazem com uma mentalidade bastante individualista. Já humanos revelam desde a mais tenra idade uma inteligência social bem mais cooperativa, que os leva a compartilhar estados mentais e pensamentos com seus parceiros a fim de coordenar ações. Foi essa propensão, diz Tomasello, que deu origem à linguagem, com a qual desenvolvemos a capacidade de refletir sobre nossas próprias ideias, criar normas e tudo o que se seguiu.\n\n(Folha de S.Paulo, 10.08.2014. Adaptado.)\n\n<sup>*</sup> acachapante: irrefutável, indiscutível.\n\n"
+   ]
+  ]
+ },
+ "P6007-Q038": {
+  "motivo": "conferido: sem alteração (alternativas são estruturas químicas desenhadas, mantidas como imagem)"
+ },
+ "P6004-Q027": {
+  "motivo": "lacunas do texto são linhas em branco no recorte; crédito da foto confere",
+  "statement_sub": [
+   [
+    "(?s)Os estômatos, localizados.*?Assinale",
+    "Os estômatos, localizados ________, permitem a entrada de ________ para que ocorra a síntese de ________.\n\nAssinale"
+   ]
+  ]
+ },
+ "P6007-Q028": {
+  "motivo": "lacunas do texto são linhas em branco no recorte",
+  "statement_sub": [
+   [
+    "(?s)A reprodução da sanguessuga.*?Assinale",
+    "A reprodução da sanguessuga é bastante semelhante à da ________, sendo ambas ________. Os filhotes eclodem diretamente ________.\n\nAssinale"
+   ]
+  ]
+ },
+ "P6004-Q032": {
+  "motivo": "I, II e III são os rótulos das gerações dentro do heredograma, não fazem parte do texto",
+  "statement_sub": [
+   [
+    "\\n\\nI\\n\\nII\\n\\nIII\\n\\n",
+    "\n\n"
+   ]
+  ]
+ },
+ "P6004-Q060": {
+  "motivo": "redação e marcadores de fonte não pertencem à questão; alternativa E limpa",
+  "statement_sub": [
+   [
+    "(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*REDAÇÃO\\*\\*.*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6007-Q060": {
+  "motivo": "tabela periódica/redação não pertencem à questão; alternativa E limpa",
+  "statement_sub": [
+   [
+    "(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*Class.*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6009-Q060": {
+  "motivo": "conferido: apos_alternativas (tabela periódica e redação) removido; imagem 1 era a tabela periódica",
+  "statement_sub": [
+   [
+    "(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6007-Q053": {
+  "motivo": "rótulos 'Figura 1' e 'Figura 2' com marcação quebrada, conferidos no recorte",
+  "statement_sub": [
+   [
+    "F\\*\\*igura 1\\*\\*",
+    "Figura 1"
+   ],
+   [
+    "F\\*\\*igura 2\\*\\*",
+    "Figura 2"
+   ]
+  ]
+ },
+ "P6025-Q017": {
+  "motivo": "'A área do quadrilátero PQRS é' é da questão 18 (coluna ao lado), removido; tabela conferida célula a célula",
+  "statement_sub": [
+   [
+    "\\n\\nA área do quadrilátero PQRS é\\n\\n",
+    "\n\n"
+   ]
+  ]
+ },
+ "P6007-Q050": {
+  "motivo": "razão α_A/α_B era imagem solta; posta no texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O comprimento inicial de uma barra A é o dobro de uma barra B e, para que ambas sofram a mesma dilatação, a variação de temperatura da barra B deve ser 3 vezes a da barra A.\n\nA partir dessas informações, é correto concluir que a razão entre os coeficientes de dilatação linear do material da barra A e do material da barra B, \\(\\frac{\\alpha_A}{\\alpha_B}\\), é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6007-Q056": {
+  "motivo": "alternativas eram imagens de frações: 1/2, 1/4, 5/12, 3/4, 5/8",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{5}{12}\\)",
+   "D": "\\(\\frac{3}{4}\\)",
+   "E": "\\(\\frac{5}{8}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6007-Q058": {
+  "motivo": "imagem 1 era 5√5 solto; posta no texto; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um ponto P do primeiro quadrante pertence à reta r: y = 2x – 7 e dista \\(5\\sqrt{5}\\) do ponto A(4, 1). A distância de P ao ponto de coordenadas (0, 0) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{202}\\)",
+   "B": "\\(\\sqrt{101}\\)",
+   "C": "\\(\\sqrt{303}\\)",
+   "D": "\\(\\sqrt{404}\\)",
+   "E": "\\(\\sqrt{505}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6007-Q059": {
+  "motivo": "raio 2√3 cm era imagem; figura da circunferência conferida; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Cinco pontos A, B, C, D e E estão sobre uma circunferência de raio \\(2\\sqrt{3}\\) cm, formando um triângulo equilátero AED e um retângulo ABCD, conforme figura.\n\n{{img:2}}\n\nA área do retângulo ABCD, em cm<sup>2</sup>, mede"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(10\\sqrt{2}\\)",
+   "B": "\\(6\\sqrt{2}\\)",
+   "C": "\\(12\\sqrt{3}\\)",
+   "D": "\\(8\\sqrt{3}\\)",
+   "E": "\\(9\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6009-Q048": {
+  "motivo": "alternativas desenhadas lidas no recorte",
+  "alternativas": {
+   "A": "F<sub>h</sub> = P × sen 2θ",
+   "B": "F<sub>h</sub> = P × tg θ",
+   "C": "F<sub>h</sub> = \\(\\frac{P}{2}\\) × tg \\(\\frac{\\theta}{2}\\)",
+   "D": "F<sub>h</sub> = P × tg \\(\\frac{\\theta}{2}\\)",
+   "E": "F<sub>h</sub> = \\(\\frac{P}{2}\\) × sen \\(\\frac{\\theta}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6011-Q052": {
+  "motivo": "índice de refração √2 era imagem solta no começo; posto no texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dentro de um recipiente contendo água, existe uma fonte luminosa emitindo um raio de luz monocromático, como mostra a figura.\n\n{{img:1}}\n\nO ar tem índice de refração 1, enquanto a água tem índice de refração \\(\\sqrt{2}\\). O maior ângulo de incidência entre o raio de luz e a interface formada entre a água e o ar, de modo a ocorrer refração luminosa, é"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6011-Q059": {
+  "motivo": "alternativas desenhadas lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\frac{3}{2}A_2\\)",
+   "B": "\\(A_2 + \\frac{1}{2}A_1\\)",
+   "C": "\\(A_1 + \\frac{1}{2}A_2\\)",
+   "D": "\\(\\frac{2}{3}(A_1 + A_2)\\)",
+   "E": "\\(2A_1\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6020-Q014": {
+  "motivo": "alternativas eram frações em imagem; a E (1/2) estava faltando: 1/5, 1/10, 3/10, 2/5, 1/2",
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\)",
+   "B": "\\(\\frac{1}{10}\\)",
+   "C": "\\(\\frac{3}{10}\\)",
+   "D": "\\(\\frac{2}{5}\\)",
+   "E": "\\(\\frac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6020-Q016": {
+  "motivo": "alternativas B, C, E eram imagens e a E estava fora do lugar: -1, -1/4, -3/2, -3, -1/2",
+  "alternativas": {
+   "A": "–1",
+   "B": "\\(-\\frac{1}{4}\\)",
+   "C": "\\(-\\frac{3}{2}\\)",
+   "D": "–3",
+   "E": "\\(-\\frac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6020-Q017": {
+  "motivo": "alternativa D lida no recorte: y = (x+3)/2; imagem 2 era resto da página",
+  "alternativas": {
+   "D": "y = \\(\\frac{x+3}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6025-Q020": {
+  "motivo": "imagem 1 era só um destaque solto; faltava 'A instrução Para i variando de p até q repete o código que' (destaque no PDF); programa em caixa verde segue como imagem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "\\n\\nsegue entre chaves",
+    "\n\nA instrução Para i variando de p até q repete o código que segue entre chaves"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6029-Q011": {
+  "motivo": "alternativas lidas no recorte: 1/3, 2/3, 1/2, 3/4, 1/4; figura do estacionamento mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O estacionamento de uma loja possui quatro vagas e, inicialmente, todas estavam desocupadas. A probabilidade de que, após a chegada aleatória de três automóveis, a única vaga ainda disponível seja exatamente a indicada na figura\n\n{{img:1}}\n\né:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(\\frac{3}{4}\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6029-Q018": {
+  "motivo": "alternativas lidas no recorte: 800, 8000, 8000π, 8000/π², 8000/π",
+  "alternativas": {
+   "A": "800",
+   "B": "8000",
+   "C": "\\(8000\\pi\\)",
+   "D": "\\(\\frac{8000}{\\pi^2}\\)",
+   "E": "\\(\\frac{8000}{\\pi}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7036-Q014": {
+  "motivo": "fração 1/9 era imagem solta no começo; posta no texto (confere com recorte)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa comprou 4 produtos, cujos preços, em ordem crescente, formavam uma progressão aritmética de razão igual a \\(\\frac{1}{9}\\) do menor preço. Sabendo que o maior preço foi R$ 48,00, o valor total pago nessa compra foi"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7036-Q016": {
+  "motivo": "figura (imagem 1) já traz a frase 'Sabendo que o ângulo ACD mede 120º...'; mantida; alternativas lidas: 3√2, 3√3, 2√3, 2√2, √3 cm",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABD inscrito em uma circunferência de centro C e diâmetro AB = 12 cm, conforme mostra a figura.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(3\\sqrt{2}\\ \\text{cm}\\)",
+   "B": "\\(3\\sqrt{3}\\ \\text{cm}\\)",
+   "C": "\\(2\\sqrt{3}\\ \\text{cm}\\)",
+   "D": "\\(2\\sqrt{2}\\ \\text{cm}\\)",
+   "E": "\\(\\sqrt{3}\\ \\text{cm}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7036-Q018": {
+  "motivo": "fração 5/6 era imagem solta; posta no texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma sala de aula há 6 alunos com agasalho e os demais alunos estão sem agasalho. Sorteando-se aleatoriamente um aluno dessa sala, a probabilidade de que ele esteja sem agasalho é \\(\\frac{5}{6}\\). O número de alunos dessa sala que estão sem agasalho é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7036-Q038": {
+  "motivo": "ampliação 1/20 era imagem solta no começo; posta no texto; figuras 1 e 2 mantidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um estudante projeta construir uma câmera fotográfica rudimentar, apresentada na figura 1, que consiste em um filme fotográfico posicionado no fundo de uma lata cuja boca será coberta por um material opaco com um pequeno orifício em seu centro. Para a construção da câmera, o estudante deseja utilizar uma das latas vazias dispostas na dispensa de sua casa, conforme a figura 2.\n\nFigura 1\n\n{{img:1}}\n\nFigura 2\n\n{{img:2}}\n\nPara que a imagem de um objeto, fotografado a 5 metros da câmera, possua uma ampliação de \\(\\frac{1}{20}\\), é necessário que o estudante utilize a lata de"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P6007-Q021": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: prenun-ciou→prenunciou",
+  "texto_sub": [
+   [
+    "prenun-ciou",
+    "prenunciou"
+   ]
+  ]
+ },
+ "P6007-Q036": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: zigóspo-ros→zigósporos",
+  "texto_sub": [
+   [
+    "zigóspo-ros",
+    "zigósporos"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6009-Q002": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: condescen-dentes→condescendentes, re-provem→reprovem",
+  "texto_sub": [
+   [
+    "condescen-dentes",
+    "condescendentes"
+   ],
+   [
+    "re-provem",
+    "reprovem"
+   ]
+  ]
+ },
+ "P6009-Q003": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: prescrito-res→prescritores, descom-promisso→descompromisso",
+  "texto_sub": [
+   [
+    "prescrito-res",
+    "prescritores"
+   ],
+   [
+    "descom-promisso",
+    "descompromisso"
+   ]
+  ]
+ },
+ "P6009-Q030": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: estomáti-cos→estomáticos",
+  "texto_sub": [
+   [
+    "estomáti-cos",
+    "estomáticos"
+   ]
+  ]
+ },
+ "P6009-Q037": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: fosfo-reno→fosforeno",
+  "texto_sub": [
+   [
+    "fosfo-reno",
+    "fosforeno"
+   ]
+  ]
+ },
+ "P6009-Q038": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: fos-foreno→fosforeno, fosfo-reno→fosforeno",
+  "texto_sub": [
+   [
+    "fos-foreno",
+    "fosforeno"
+   ],
+   [
+    "fosfo-reno",
+    "fosforeno"
+   ]
+  ]
+ },
+ "P6009-Q042": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: de-sinfetados→desinfetados",
+  "texto_sub": [
+   [
+    "de-sinfetados",
+    "desinfetados"
+   ]
+  ]
+ },
+ "P6017-Q030": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: majo-ritárias→majoritárias",
+  "texto_sub": [
+   [
+    "majo-ritárias",
+    "majoritárias"
+   ]
+  ]
+ },
+ "P6017-Q040": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: dissi-pava→dissipava, dissipa-vam→dissipavam",
+  "texto_sub": [
+   [
+    "dissi-pava",
+    "dissipava"
+   ],
+   [
+    "dissipa-vam",
+    "dissipavam"
+   ]
+  ]
+ },
+ "P6020-Q001": {
+  "motivo": "conferido: enunciado da tirinha sem alteração; o texto depois das alternativas é a crônica que abre outras questões, não desta",
+  "apos_alternativas": ""
+ },
+ "P6020-Q029": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: Chavan-tes→Chavantes",
+  "texto_sub": [
+   [
+    "Chavan-tes",
+    "Chavantes"
+   ]
+  ]
+ },
+ "P6020-Q036": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: enga-tados→engatados",
+  "texto_sub": [
+   [
+    "enga-tados",
+    "engatados"
+   ]
+  ]
+ },
+ "P6029-Q001": {
+  "motivo": "conferido: enunciado da tirinha sem alteração; o texto depois das alternativas é a crônica de outras questões, não desta",
+  "apos_alternativas": ""
+ },
+ "P6029-Q021": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: integras-sem→integrassem",
+  "texto_sub": [
+   [
+    "integras-sem",
+    "integrassem"
+   ]
+  ]
+ },
+ "P6032-Q018": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: des-considerem→desconsiderem, inter-romperem→interromperem",
+  "texto_sub": [
+   [
+    "des-considerem",
+    "desconsiderem"
+   ],
+   [
+    "inter-romperem",
+    "interromperem"
+   ]
+  ]
+ },
+ "P7036-Q040": {
+  "motivo": "hífen de fim de linha (quebra, não é da palavra) conferido no recorte: esbar-rões→esbarrões",
+  "texto_sub": [
+   [
+    "esbar-rões",
+    "esbarrões"
+   ]
+  ]
+ },
+ "P6004-Q002": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte); mesma tira (extraída do PDF) e cabeçalho do texto-base",
+  "apos_alternativas": "",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/anhembi_img/P6004_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tira para responder às questões de números **01** e **02**.\n\n{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P6004-Q005": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte); texto-base das questões 3 a 5 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\A",
+    "Para responder às questões de números **03** a **05**, leia o texto publicado em 1995, na Revista de Saúde Pública.\n\nA história mostra-nos que há séculos o homem tem procurado alternativas para eliminar seus males físicos, de forma empírica ou intuitiva. A partir da década de 1970 começou-se a questionar a definição de saúde vigente e, consequentemente, aumentou também a conscientização da importância da natureza no equilíbrio do homem, já utilizada há muito pelos orientais, estimulando a busca de alternativas mantenedoras de saúde e prevenção das doenças.\n\nNo Brasil, muito se recebeu de influência dos africanos e principalmente do indígena da terra. Muitas plantas, além de serem usadas como medicinais, fazem parte dos ritos afro-brasileiros e, para grande parte da população, têm poderes mágicos.\n\nEm um país como o nosso, com imensa extensão geográfica, em espaços de grandes diversidades e peculiaridades e, em diferentes circunstâncias e com diversas concepções, opiniões e valores sobre a medicina popular, usa-se um conjunto de técnicas, conhecimentos e práticas, que são incorporadas e respeitadas no cotidiano, cristalizadas nos hábitos, nas tradições e nos costumes. Sem que se preste atenção, elas se repetem diariamente no meio em que vivemos.\n\nCurandeiros, médiuns, raizeiros, parteiras e a população em geral utilizam ervas medicinais em um verdadeiro sincretismo de concepções. Dessa forma, é possível admitir a existência, no Brasil, de uma medicina popular de conotações mágico-religiosas, presa a um universo sacralizado controlador das forças sobrenaturais, de certa forma responsáveis pelo aparecimento e cura das doenças do corpo e do espírito. Assim, também as rezas, entre os ritos religiosos e mágicos, se sobressaem na defesa dos problemas de saúde.\n\nAtualmente, as forças religiosas voltam a interessar os estudiosos do Brasil, já não como resíduos de uma mentalidade atrasada e bárbara, mas como estímulos poderosos à vida em comum, saídas grupais do desespero e da opressão. NÃO SE PREOCUPE COM ESSA DOENÇA! EU MESMO A TIVE HÁ MUITO TEMPO E FIQUEI COMPLETAMENTE CURADO! EU SEI DOUTOR! MAS O SEU MÉDICO ERA OUTRO NÉ? O QUE ELE QUIZ DIZER COM ISSO? (www.tirinhasdoze.com) QUESTÃO 01 O efeito de humor produzido pela tira decorre do fato de (A) o médico não acreditar que possa curar o paciente. (B) o paciente não acreditar no relato do médico.\n\n(www.scielo.br. Adaptado.)\n\n"
+   ]
+  ]
+ },
+ "P6004-Q008": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte)",
+  "apos_alternativas": ""
+ },
+ "P6004-Q010": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte)",
+  "apos_alternativas": ""
+ },
+ "P6004-Q036": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte)",
+  "apos_alternativas": ""
+ },
+ "P6007-Q003": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte); texto-base das questões 1 a 3 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Hélio Schwartsman para responder às questões de números **01** a **03**.\n\n**Origens do pensamento**\n\nO título ambicioso, A Natural History of Human Thinking (Uma história natural do pensamento humano), se justifica. Seu autor, Michael Tomasello, é um dos mais importantes antropólogos evolucionistas e vem já há vários anos avançando suas hipóteses e as guarnecendo com dados empíricos colhidos em duas décadas de pesquisas com humanos e macacos.\n\nNesse contexto, o livro não traz revelações acachapantes<sup>*</sup>. Tomasello reapresenta sua tese de que o principal fator a distinguir o pensamento humano do de outras espécies de primata é a “intencionalidade conjunta”, mas o faz de maneira bastante sistemática, descrevendo as mais recentes pesquisas na área e mostrando suas bases científicas e filosóficas. O resultado é um texto denso e persuasivo, ainda que por vezes difícil.\n\nTentando resolver uma questão que desde Darwin intriga pesquisadores, Tomasello sustenta que o que diferencia a cognição humana da de chimpanzés é a intencionalidade conjunta, ou seja, a disposição que nós apresentamos – e eles não – para cooperar com os semelhantes.\n\nNão é que os grandes macacos sejam seres antissociais, incapazes de colaborar uns com os outros. Eles caçam juntos e até guerreiam, mas o fazem com uma mentalidade bastante individualista. Já humanos revelam desde a mais tenra idade uma inteligência social bem mais cooperativa, que os leva a compartilhar estados mentais e pensamentos com seus parceiros a fim de coordenar ações. Foi essa propensão, diz Tomasello, que deu origem à linguagem, com a qual desenvolvemos a capacidade de refletir sobre nossas próprias ideias, criar normas e tudo o que se seguiu.\n\n(Folha de S.Paulo, 10.08.2014. Adaptado.)\n\n<sup>*</sup> acachapante: irrefutável, indiscutível.\n\n"
+   ]
+  ]
+ },
+ "P6007-Q006": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte)",
+  "apos_alternativas": ""
+ },
+ "P6007-Q007": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte)",
+  "apos_alternativas": ""
+ },
+ "P6007-Q011": {
+  "motivo": "conferido: enunciado e alternativas sem alteração; o que vem depois da alternativa E é cabeçalho/texto-base de outras questões, não desta (conferido no recorte)",
+  "apos_alternativas": ""
+ },
+ "P6004-Q039": {
+  "motivo": "conferido: enunciado e alternativas conferem; a equação da glicose e 'Utilize as informações...' são o texto das questões 40-41, não desta",
+  "apos_alternativas": ""
+ },
+ "P6009-Q008": {
+  "motivo": "recorte: o enunciado começa em 'Considere o emprego de “para”'; o trecho do conto antes dele é texto-base de outras questões; o poema de Fernando Pessoa depois das alternativas é das questões 09-10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o emprego de “para” nas seguintes passagens do texto.\n\n• Tive então que lutar dobradamente **para** compensar-me do que me faltava. (3<sup>o</sup> parágrafo)\n\n• Foi no jogo de *volley*, quando pulava **para** cortar a bola e recebia aplausos, que comecei a sentir os primeiros efeitos de viver nas alturas. (6<sup>o</sup> parágrafo)\n\nEm ambas as passagens, o termo “para” estabelece relação de"
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P6011-Q060": {
+  "motivo": "recorte: 'redação' e os textos 1-3 são a folha de redação, não fazem parte da questão; 'mes­ mo' é quebra de linha (mesmo)",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:\\d+\\}\\})+",
+    ""
+   ]
+  ],
+  "texto_sub": [
+   [
+    "mes­\\s+mo",
+    "mesmo"
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P6025-Q006": {
+  "motivo": "recorte: o enunciado é só '“— Confere — disse o escorpião.” (11º parágrafo)' + pergunta; o conto antes é texto-base de outras questões e o soneto 'Via Láctea' depois é das questões 07-10",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“— Confere — disse o escorpião.” (11<sup>o</sup> parágrafo)\n\nAo se transpor esse trecho para o discurso indireto, a forma verbal resultante será:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P6004-Q038": {
+  "motivo": "lido no recorte: B é KCℓO3 (clorato de potássio)",
+  "alt_sub": {
+   "B": [
+    "KCO",
+    "KCℓO"
+   ]
+  }
+ },
+ "P6004-Q042": {
+  "motivo": "lido no recorte: NaCℓ",
+  "statement_sub": [
+   [
+    "NaC 0,15",
+    "NaCℓ 0,15"
+   ]
+  ]
+ },
+ "P6004-Q055": {
+  "motivo": "lido no recorte: alternativas 3(3+√2), 3(5+√2), 3(4+√2), 3(2+√2), 3(6+√2)",
+  "alternativas": {
+   "A": "\\( 3(3+\\sqrt{2}) \\)",
+   "B": "\\( 3(5+\\sqrt{2}) \\)",
+   "C": "\\( 3(4+\\sqrt{2}) \\)",
+   "D": "\\( 3(2+\\sqrt{2}) \\)",
+   "E": "\\( 3(6+\\sqrt{2}) \\)"
+  }
+ },
+ "P6004-Q056": {
+  "motivo": "lido no recorte: frações (2−√3)/2, (3−√3)/2, (2−√3)/3, (4−√3)/3, (3−√3)/3",
+  "alternativas": {
+   "A": "\\( \\dfrac{2 - \\sqrt{3}}{2} \\)",
+   "B": "\\( \\dfrac{3 - \\sqrt{3}}{2} \\)",
+   "C": "\\( \\dfrac{2 - \\sqrt{3}}{3} \\)",
+   "D": "\\( \\dfrac{4 - \\sqrt{3}}{3} \\)",
+   "E": "\\( \\dfrac{3 - \\sqrt{3}}{3} \\)"
+  }
+ },
+ "P6007-Q040": {
+  "motivo": "lido no recorte: estado líquido (ℓ) em CH2O2(ℓ), que o PDF não traduziu",
+  "statement_sub": [
+   [
+    "O<sub>2</sub> \\(\\);",
+    "O<sub>2</sub> (ℓ);"
+   ],
+   [
+    "</sub>\\(\\)",
+    "</sub>(ℓ)"
+   ]
+  ]
+ },
+ "P6009-Q027": {
+  "motivo": "lido no recorte: as lacunas são traços (____) depois de organela, estrutura, estrutura e organela",
+  "statement_sub": [
+   [
+    "organela\\s+presente na estrutura \\.",
+    "organela ______ presente na estrutura ______."
+   ],
+   [
+    "conduzida à estrutura ,",
+    "conduzida à estrutura ______,"
+   ],
+   [
+    "fornecido pela organela \\.",
+    "fornecido pela organela ______."
+   ]
+  ]
+ },
+ "P6009-Q043": {
+  "motivo": "lido no recorte: equação 2HCℓ(aq) → 2NaCℓ(aq) + H2O(ℓ) + S(s) + SO2(g) (a seta não saiu do PDF)",
+  "statement_sub": [
+   [
+    "2HCl\\(\\*aq\\*\\) 2NaCl\\(\\*aq\\*\\) \\+ H<sub>2</sub>O \\(l\\)\\+ S",
+    "2HCℓ(*aq*) → 2NaCℓ(*aq*) + H<sub>2</sub>O (ℓ) + S"
+   ]
+  ]
+ },
+ "P6017-Q014": {
+  "motivo": "lido no recorte: g(x) = (1/2)^(x−k); a imagem 1 era só pedaço da fórmula",
+  "statement_sub": [
+   [
+    "(?s)de acordo com\\s+\\(cid:26\\).*?de infectados,",
+    "de acordo com a função \\( g(x) = \\left(\\dfrac{1}{2}\\right)^{(x-k)} \\), sendo k > 0, f(x) e g(x) o número de infectados,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6017-Q016": {
+  "motivo": "lido no recorte: g(x) = 2 sen(x/k), com 0 < k ≤ 2; a imagem 1 era só pedaço da fórmula",
+  "statement_sub": [
+   [
+    "(?s)\\s+\\(cid:26\\).*?\\(cid:30\\)\\s+é igual a",
+    " \\( g(x) = 2\\,\\operatorname{sen}\\left(\\dfrac{x}{k}\\right) \\), com 0 < k ≤ 2. Se f(π) = 2, o valor de g(3π) é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6017-Q018": {
+  "motivo": "lido no recorte: alternativas 3√3, 3√2, 2√3, 2√2, 4√2",
+  "alternativas": {
+   "A": "\\( 3\\sqrt{3} \\)",
+   "B": "\\( 3\\sqrt{2} \\)",
+   "C": "\\( 2\\sqrt{3} \\)",
+   "D": "\\( 2\\sqrt{2} \\)",
+   "E": "\\( 4\\sqrt{2} \\)"
+  }
+ },
+ "P6032-Q016": {
+  "motivo": "lido no recorte: h(t) = 10 + 8·sen(π/12)·, exatamente como impresso",
+  "statement_sub": [
+   [
+    "(?s)dada pela função.*?(?=\\{\\{img:1\\}\\})",
+    "dada pela função\n\n\\( h(t) = 10 + 8 \\cdot \\operatorname{sen}\\left(\\dfrac{\\pi}{12}\\right) \\cdot \\)\n\n"
+   ]
+  ]
+ },
+ "P6022-Q022": {
+  "motivo": "o texto depois das alternativas era só o separador '*** * ***' entre blocos da prova, sem conteúdo",
+  "apos_alternativas": ""
+ },
+ "P6022-Q027": {
+  "motivo": "o texto depois das alternativas era só o separador '*** * ***' entre blocos da prova, sem conteúdo",
+  "apos_alternativas": ""
+ },
+ "P6022-Q021": {
+  "motivo": "lido no recorte (p.15): 'x ∈ ℝ' estava como imagem pequena solta no início; devolvida ao lugar no texto em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabendo-se que cosx = (p − 1) e senx = (p – 2), para x \\( \\in \\mathbb{R} \\), a soma dos possíveis valores de\n\np é:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6022-Q030": {
+  "motivo": "lido no recorte (p.21-22): 'd' e a fórmula I = P/(4πd²), π ≅ 3 estavam como imagens/lixo; transcritos em KaTeX; foto da explosão mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nEm 21 de dezembro de 2022, uma explosão aconteceu no interior de um restaurante em Teresina, deixando algumas pessoas feridas, mas, devido ao horário, não houve vítimas fatais, já que foi anterior às 7h da manhã, daquela quarta-feira.\n\n“Cenas de horror e de tragédia”, disse uma internauta. “Isso foi um trovão ou foi uma explosão aqui em Teresina? Barulho enorme aqui no bairro de Fátima. Acordei num susto enorme”, comentou outro.\n\n{{fonte:1}}\n\nConsiderando o som como uma onda tridimensional esférica, isotrópica, não amortecida, percebeu-se que, a uma distância \\( d \\) = 10km do local, a intensidade sonora de 10<sup>-4</sup>W/m<sup>2</sup> foi detectada pelos instrumentos de medida.\n\nConsidere que a intensidade \\( I \\) de uma onda esférica é dada por \\( I = \\dfrac{P}{4\\pi d^{2}} \\), onde \\( \\pi \\cong 3 \\).\n\nDiante dos fatos relatados, a alternativa que melhor representa a potência sonora gerada pela explosão, no local do acidente, corresponde a"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6022-Q040": {
+  "motivo": "o texto depois das alternativas (separador + instruções e proposta de Redação) é a seção de Redação da prova, que não pertence a nenhuma questão objetiva nem é texto-base de outra (não aparece em nenhum enunciado); precedente P6004-Q060/P6011-Q060",
+  "apos_alternativas": ""
+ },
+ "P6022-Q009": {
+  "motivo": "o texto depois da alternativa E é o trecho de A Hora da Estrela que já está inteiro no enunciado da Q10",
+  "apos_alternativas": ""
+ },
+ "P6022-Q012": {
+  "motivo": "conferido no recorte: hifens (estirava-se, recolhia-se, sem-vergonha, julgou-a, deixou-a, comunicar-se, deu-lhe) são da palavra"
+ },
+ "P6022-Q017": {
+  "motivo": "o texto depois da alternativa E é só o separador *** * ***",
+  "apos_alternativas": ""
+ },
+ "P6009-Q059": {
+  "motivo": "lido na página 19 do PDF: A 6; B 2√3; C 4√3; D 4; E 8 (o recorte do mutirão cortava C–E; B era imagem do √)",
+  "alternativas": {
+   "A": "6",
+   "B": "2\\(\\sqrt{3}\\)",
+   "C": "4\\(\\sqrt{3}\\)",
+   "D": "4",
+   "E": "8"
+  },
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P6004-Q003": {
+  "motivo": "texto-base das questões 3 a 5 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "Para responder às questões de números **03** a **05**, leia o texto publicado em 1995, na Revista de Saúde Pública.\n\nA história mostra-nos que há séculos o homem tem procurado alternativas para eliminar seus males físicos, de forma empírica ou intuitiva. A partir da década de 1970 começou-se a questionar a definição de saúde vigente e, consequentemente, aumentou também a conscientização da importância da natureza no equilíbrio do homem, já utilizada há muito pelos orientais, estimulando a busca de alternativas mantenedoras de saúde e prevenção das doenças.\n\nNo Brasil, muito se recebeu de influência dos africanos e principalmente do indígena da terra. Muitas plantas, além de serem usadas como medicinais, fazem parte dos ritos afro-brasileiros e, para grande parte da população, têm poderes mágicos.\n\nEm um país como o nosso, com imensa extensão geográfica, em espaços de grandes diversidades e peculiaridades e, em diferentes circunstâncias e com diversas concepções, opiniões e valores sobre a medicina popular, usa-se um conjunto de técnicas, conhecimentos e práticas, que são incorporadas e respeitadas no cotidiano, cristalizadas nos hábitos, nas tradições e nos costumes. Sem que se preste atenção, elas se repetem diariamente no meio em que vivemos.\n\nCurandeiros, médiuns, raizeiros, parteiras e a população em geral utilizam ervas medicinais em um verdadeiro sincretismo de concepções. Dessa forma, é possível admitir a existência, no Brasil, de uma medicina popular de conotações mágico-religiosas, presa a um universo sacralizado controlador das forças sobrenaturais, de certa forma responsáveis pelo aparecimento e cura das doenças do corpo e do espírito. Assim, também as rezas, entre os ritos religiosos e mágicos, se sobressaem na defesa dos problemas de saúde.\n\nAtualmente, as forças religiosas voltam a interessar os estudiosos do Brasil, já não como resíduos de uma mentalidade atrasada e bárbara, mas como estímulos poderosos à vida em comum, saídas grupais do desespero e da opressão. NÃO SE PREOCUPE COM ESSA DOENÇA! EU MESMO A TIVE HÁ MUITO TEMPO E FIQUEI COMPLETAMENTE CURADO! EU SEI DOUTOR! MAS O SEU MÉDICO ERA OUTRO NÉ? O QUE ELE QUIZ DIZER COM ISSO? (www.tirinhasdoze.com) QUESTÃO 01 O efeito de humor produzido pela tira decorre do fato de (A) o médico não acreditar que possa curar o paciente. (B) o paciente não acreditar no relato do médico.\n\n(www.scielo.br. Adaptado.)\n\n"
+   ]
+  ]
+ },
+ "P6004-Q004": {
+  "motivo": "texto-base das questões 3 a 5 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "Para responder às questões de números **03** a **05**, leia o texto publicado em 1995, na Revista de Saúde Pública.\n\nA história mostra-nos que há séculos o homem tem procurado alternativas para eliminar seus males físicos, de forma empírica ou intuitiva. A partir da década de 1970 começou-se a questionar a definição de saúde vigente e, consequentemente, aumentou também a conscientização da importância da natureza no equilíbrio do homem, já utilizada há muito pelos orientais, estimulando a busca de alternativas mantenedoras de saúde e prevenção das doenças.\n\nNo Brasil, muito se recebeu de influência dos africanos e principalmente do indígena da terra. Muitas plantas, além de serem usadas como medicinais, fazem parte dos ritos afro-brasileiros e, para grande parte da população, têm poderes mágicos.\n\nEm um país como o nosso, com imensa extensão geográfica, em espaços de grandes diversidades e peculiaridades e, em diferentes circunstâncias e com diversas concepções, opiniões e valores sobre a medicina popular, usa-se um conjunto de técnicas, conhecimentos e práticas, que são incorporadas e respeitadas no cotidiano, cristalizadas nos hábitos, nas tradições e nos costumes. Sem que se preste atenção, elas se repetem diariamente no meio em que vivemos.\n\nCurandeiros, médiuns, raizeiros, parteiras e a população em geral utilizam ervas medicinais em um verdadeiro sincretismo de concepções. Dessa forma, é possível admitir a existência, no Brasil, de uma medicina popular de conotações mágico-religiosas, presa a um universo sacralizado controlador das forças sobrenaturais, de certa forma responsáveis pelo aparecimento e cura das doenças do corpo e do espírito. Assim, também as rezas, entre os ritos religiosos e mágicos, se sobressaem na defesa dos problemas de saúde.\n\nAtualmente, as forças religiosas voltam a interessar os estudiosos do Brasil, já não como resíduos de uma mentalidade atrasada e bárbara, mas como estímulos poderosos à vida em comum, saídas grupais do desespero e da opressão. NÃO SE PREOCUPE COM ESSA DOENÇA! EU MESMO A TIVE HÁ MUITO TEMPO E FIQUEI COMPLETAMENTE CURADO! EU SEI DOUTOR! MAS O SEU MÉDICO ERA OUTRO NÉ? O QUE ELE QUIZ DIZER COM ISSO? (www.tirinhasdoze.com) QUESTÃO 01 O efeito de humor produzido pela tira decorre do fato de (A) o médico não acreditar que possa curar o paciente. (B) o paciente não acreditar no relato do médico.\n\n(www.scielo.br. Adaptado.)\n\n"
+   ]
+  ]
+ },
+ "P6004-Q001": {
+  "motivo": "tira que o extrator não pegou (alto da página 3), extraída do PDF; cabeçalho do texto-base posto",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/anhembi_img/P6004_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tira para responder às questões de números **01** e **02**.\n\n{{imgx:1}}\n\n(www.tirinhasdoze.com)\n\n"
+   ]
+  ]
+ },
+ "P6007-Q001": {
+  "motivo": "texto-base das questões 1 a 3 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o texto de Hélio Schwartsman para responder às questões de números **01** a **03**.\n\n**Origens do pensamento**\n\nO título ambicioso, A Natural History of Human Thinking (Uma história natural do pensamento humano), se justifica. Seu autor, Michael Tomasello, é um dos mais importantes antropólogos evolucionistas e vem já há vários anos avançando suas hipóteses e as guarnecendo com dados empíricos colhidos em duas décadas de pesquisas com humanos e macacos.\n\nNesse contexto, o livro não traz revelações acachapantes<sup>*</sup>. Tomasello reapresenta sua tese de que o principal fator a distinguir o pensamento humano do de outras espécies de primata é a “intencionalidade conjunta”, mas o faz de maneira bastante sistemática, descrevendo as mais recentes pesquisas na área e mostrando suas bases científicas e filosóficas. O resultado é um texto denso e persuasivo, ainda que por vezes difícil.\n\nTentando resolver uma questão que desde Darwin intriga pesquisadores, Tomasello sustenta que o que diferencia a cognição humana da de chimpanzés é a intencionalidade conjunta, ou seja, a disposição que nós apresentamos – e eles não – para cooperar com os semelhantes.\n\nNão é que os grandes macacos sejam seres antissociais, incapazes de colaborar uns com os outros. Eles caçam juntos e até guerreiam, mas o fazem com uma mentalidade bastante individualista. Já humanos revelam desde a mais tenra idade uma inteligência social bem mais cooperativa, que os leva a compartilhar estados mentais e pensamentos com seus parceiros a fim de coordenar ações. Foi essa propensão, diz Tomasello, que deu origem à linguagem, com a qual desenvolvemos a capacidade de refletir sobre nossas próprias ideias, criar normas e tudo o que se seguiu.\n\n(Folha de S.Paulo, 10.08.2014. Adaptado.)\n\n<sup>*</sup> acachapante: irrefutável, indiscutível.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q001": {
+  "motivo": "texto-base das questões 1 a 6 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Questões de 1 a 6**\n\nTEXTO:\n\nDe acordo com os pesquisadores da psicologia, a maneira com que lidamos com a autocompaixão está relacionada aos mecanismos de proteção que criamos para enfrentar os desafios e decepções na vida. Estudos de desenvolvimento infantil e personalidade afirmam que a ativação e o estabelecimento do que os cientistas conhecem como sistema afiliativo, durante os primeiros anos de vida da criança, são muito importantes. Esse sistema afiliativo ou de cuidado, como também pode ser chamado, é associado a sentimentos de segurança, proximidade e contentamento e está ligado à nossa produção natural de opiáceos e de hormônios como a oxitocina (às vezes referida como “hormônios do aconchego”). Idealmente, através dos cuidados que recebe, o bebê passa a reconhecer os pais como fonte de conforto, tranquilidade e segurança. A partir dessas primeiras experiências, o bebê cria memórias emocionais de segurança e tranquilidade e não as esquecem mais. Nesse cenário feliz, o bebê seria abençoado com o que os psicólogos chamam de um estilo de apego seguro. Segundo o trabalho de John Bowlby e Mary Ainsworth, estudiosos da teoria do apego, existem quatro estilos principais: seguro, preocupado-ansioso, desapego-evitativo e assustado-evitativo. No entanto, esses conceitos se aplicam não apenas aos primeiros anos, mas também à forma como afetam nossa personalidade, sobretudo, nossa maneira de estabelecer relacionamentos ao longo da vida.\n\nÀ medida que vamos crescendo, segundo os pesquisadores, nossa capacidade de nos acalmar vai se desenvolvendo a partir de nossas primeiras experiências – um processo de lembrança emocional, por assim dizer. Lá no fundo, se temos um estilo de apego seguro, acreditamos nessa possibilidade porque já a conhecemos. Idealmente, essas memórias permanecem como um cobertor de segurança para situação de estresses. Assim, nosso estilo de apego afeta nossos hábitos de regulação emocional, o que tem uma influência importante sobre nosso limiar de autocompaixão na idade adulta.\n\nSe nossas primeiras experiências não foram tão ideais assim, precisamos construir aquela sensação de calor e segurança a partir do zero durante a idade adulta. Isso não é fácil, mas é bem possível, por já termos a matéria-prima – nossa experiência do sofrimento e nossa capacidade humana natural de sentir compaixão. Não podemos mudar nossos pais nem nossas experiências da infância, mas, quando adultos, podemos aprender diferentes maneiras de regular nossas emoções e práticas para desenvolver a autocompaixão.\n\nJINPA, Thupten. Um coração sem medo. Rio de Janeiro-RJ: GMT Editores Ltda. 2016, p. 130-131. Adaptado.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q002": {
+  "motivo": "texto-base das questões 1 a 6 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Questões de 1 a 6**\n\nTEXTO:\n\nDe acordo com os pesquisadores da psicologia, a maneira com que lidamos com a autocompaixão está relacionada aos mecanismos de proteção que criamos para enfrentar os desafios e decepções na vida. Estudos de desenvolvimento infantil e personalidade afirmam que a ativação e o estabelecimento do que os cientistas conhecem como sistema afiliativo, durante os primeiros anos de vida da criança, são muito importantes. Esse sistema afiliativo ou de cuidado, como também pode ser chamado, é associado a sentimentos de segurança, proximidade e contentamento e está ligado à nossa produção natural de opiáceos e de hormônios como a oxitocina (às vezes referida como “hormônios do aconchego”). Idealmente, através dos cuidados que recebe, o bebê passa a reconhecer os pais como fonte de conforto, tranquilidade e segurança. A partir dessas primeiras experiências, o bebê cria memórias emocionais de segurança e tranquilidade e não as esquecem mais. Nesse cenário feliz, o bebê seria abençoado com o que os psicólogos chamam de um estilo de apego seguro. Segundo o trabalho de John Bowlby e Mary Ainsworth, estudiosos da teoria do apego, existem quatro estilos principais: seguro, preocupado-ansioso, desapego-evitativo e assustado-evitativo. No entanto, esses conceitos se aplicam não apenas aos primeiros anos, mas também à forma como afetam nossa personalidade, sobretudo, nossa maneira de estabelecer relacionamentos ao longo da vida.\n\nÀ medida que vamos crescendo, segundo os pesquisadores, nossa capacidade de nos acalmar vai se desenvolvendo a partir de nossas primeiras experiências – um processo de lembrança emocional, por assim dizer. Lá no fundo, se temos um estilo de apego seguro, acreditamos nessa possibilidade porque já a conhecemos. Idealmente, essas memórias permanecem como um cobertor de segurança para situação de estresses. Assim, nosso estilo de apego afeta nossos hábitos de regulação emocional, o que tem uma influência importante sobre nosso limiar de autocompaixão na idade adulta.\n\nSe nossas primeiras experiências não foram tão ideais assim, precisamos construir aquela sensação de calor e segurança a partir do zero durante a idade adulta. Isso não é fácil, mas é bem possível, por já termos a matéria-prima – nossa experiência do sofrimento e nossa capacidade humana natural de sentir compaixão. Não podemos mudar nossos pais nem nossas experiências da infância, mas, quando adultos, podemos aprender diferentes maneiras de regular nossas emoções e práticas para desenvolver a autocompaixão.\n\nJINPA, Thupten. Um coração sem medo. Rio de Janeiro-RJ: GMT Editores Ltda. 2016, p. 130-131. Adaptado.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q003": {
+  "motivo": "texto-base das questões 1 a 6 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Questões de 1 a 6**\n\nTEXTO:\n\nDe acordo com os pesquisadores da psicologia, a maneira com que lidamos com a autocompaixão está relacionada aos mecanismos de proteção que criamos para enfrentar os desafios e decepções na vida. Estudos de desenvolvimento infantil e personalidade afirmam que a ativação e o estabelecimento do que os cientistas conhecem como sistema afiliativo, durante os primeiros anos de vida da criança, são muito importantes. Esse sistema afiliativo ou de cuidado, como também pode ser chamado, é associado a sentimentos de segurança, proximidade e contentamento e está ligado à nossa produção natural de opiáceos e de hormônios como a oxitocina (às vezes referida como “hormônios do aconchego”). Idealmente, através dos cuidados que recebe, o bebê passa a reconhecer os pais como fonte de conforto, tranquilidade e segurança. A partir dessas primeiras experiências, o bebê cria memórias emocionais de segurança e tranquilidade e não as esquecem mais. Nesse cenário feliz, o bebê seria abençoado com o que os psicólogos chamam de um estilo de apego seguro. Segundo o trabalho de John Bowlby e Mary Ainsworth, estudiosos da teoria do apego, existem quatro estilos principais: seguro, preocupado-ansioso, desapego-evitativo e assustado-evitativo. No entanto, esses conceitos se aplicam não apenas aos primeiros anos, mas também à forma como afetam nossa personalidade, sobretudo, nossa maneira de estabelecer relacionamentos ao longo da vida.\n\nÀ medida que vamos crescendo, segundo os pesquisadores, nossa capacidade de nos acalmar vai se desenvolvendo a partir de nossas primeiras experiências – um processo de lembrança emocional, por assim dizer. Lá no fundo, se temos um estilo de apego seguro, acreditamos nessa possibilidade porque já a conhecemos. Idealmente, essas memórias permanecem como um cobertor de segurança para situação de estresses. Assim, nosso estilo de apego afeta nossos hábitos de regulação emocional, o que tem uma influência importante sobre nosso limiar de autocompaixão na idade adulta.\n\nSe nossas primeiras experiências não foram tão ideais assim, precisamos construir aquela sensação de calor e segurança a partir do zero durante a idade adulta. Isso não é fácil, mas é bem possível, por já termos a matéria-prima – nossa experiência do sofrimento e nossa capacidade humana natural de sentir compaixão. Não podemos mudar nossos pais nem nossas experiências da infância, mas, quando adultos, podemos aprender diferentes maneiras de regular nossas emoções e práticas para desenvolver a autocompaixão.\n\nJINPA, Thupten. Um coração sem medo. Rio de Janeiro-RJ: GMT Editores Ltda. 2016, p. 130-131. Adaptado.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q004": {
+  "motivo": "texto-base das questões 1 a 6 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Questões de 1 a 6**\n\nTEXTO:\n\nDe acordo com os pesquisadores da psicologia, a maneira com que lidamos com a autocompaixão está relacionada aos mecanismos de proteção que criamos para enfrentar os desafios e decepções na vida. Estudos de desenvolvimento infantil e personalidade afirmam que a ativação e o estabelecimento do que os cientistas conhecem como sistema afiliativo, durante os primeiros anos de vida da criança, são muito importantes. Esse sistema afiliativo ou de cuidado, como também pode ser chamado, é associado a sentimentos de segurança, proximidade e contentamento e está ligado à nossa produção natural de opiáceos e de hormônios como a oxitocina (às vezes referida como “hormônios do aconchego”). Idealmente, através dos cuidados que recebe, o bebê passa a reconhecer os pais como fonte de conforto, tranquilidade e segurança. A partir dessas primeiras experiências, o bebê cria memórias emocionais de segurança e tranquilidade e não as esquecem mais. Nesse cenário feliz, o bebê seria abençoado com o que os psicólogos chamam de um estilo de apego seguro. Segundo o trabalho de John Bowlby e Mary Ainsworth, estudiosos da teoria do apego, existem quatro estilos principais: seguro, preocupado-ansioso, desapego-evitativo e assustado-evitativo. No entanto, esses conceitos se aplicam não apenas aos primeiros anos, mas também à forma como afetam nossa personalidade, sobretudo, nossa maneira de estabelecer relacionamentos ao longo da vida.\n\nÀ medida que vamos crescendo, segundo os pesquisadores, nossa capacidade de nos acalmar vai se desenvolvendo a partir de nossas primeiras experiências – um processo de lembrança emocional, por assim dizer. Lá no fundo, se temos um estilo de apego seguro, acreditamos nessa possibilidade porque já a conhecemos. Idealmente, essas memórias permanecem como um cobertor de segurança para situação de estresses. Assim, nosso estilo de apego afeta nossos hábitos de regulação emocional, o que tem uma influência importante sobre nosso limiar de autocompaixão na idade adulta.\n\nSe nossas primeiras experiências não foram tão ideais assim, precisamos construir aquela sensação de calor e segurança a partir do zero durante a idade adulta. Isso não é fácil, mas é bem possível, por já termos a matéria-prima – nossa experiência do sofrimento e nossa capacidade humana natural de sentir compaixão. Não podemos mudar nossos pais nem nossas experiências da infância, mas, quando adultos, podemos aprender diferentes maneiras de regular nossas emoções e práticas para desenvolver a autocompaixão.\n\nJINPA, Thupten. Um coração sem medo. Rio de Janeiro-RJ: GMT Editores Ltda. 2016, p. 130-131. Adaptado.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q005": {
+  "motivo": "texto-base das questões 1 a 6 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Questões de 1 a 6**\n\nTEXTO:\n\nDe acordo com os pesquisadores da psicologia, a maneira com que lidamos com a autocompaixão está relacionada aos mecanismos de proteção que criamos para enfrentar os desafios e decepções na vida. Estudos de desenvolvimento infantil e personalidade afirmam que a ativação e o estabelecimento do que os cientistas conhecem como sistema afiliativo, durante os primeiros anos de vida da criança, são muito importantes. Esse sistema afiliativo ou de cuidado, como também pode ser chamado, é associado a sentimentos de segurança, proximidade e contentamento e está ligado à nossa produção natural de opiáceos e de hormônios como a oxitocina (às vezes referida como “hormônios do aconchego”). Idealmente, através dos cuidados que recebe, o bebê passa a reconhecer os pais como fonte de conforto, tranquilidade e segurança. A partir dessas primeiras experiências, o bebê cria memórias emocionais de segurança e tranquilidade e não as esquecem mais. Nesse cenário feliz, o bebê seria abençoado com o que os psicólogos chamam de um estilo de apego seguro. Segundo o trabalho de John Bowlby e Mary Ainsworth, estudiosos da teoria do apego, existem quatro estilos principais: seguro, preocupado-ansioso, desapego-evitativo e assustado-evitativo. No entanto, esses conceitos se aplicam não apenas aos primeiros anos, mas também à forma como afetam nossa personalidade, sobretudo, nossa maneira de estabelecer relacionamentos ao longo da vida.\n\nÀ medida que vamos crescendo, segundo os pesquisadores, nossa capacidade de nos acalmar vai se desenvolvendo a partir de nossas primeiras experiências – um processo de lembrança emocional, por assim dizer. Lá no fundo, se temos um estilo de apego seguro, acreditamos nessa possibilidade porque já a conhecemos. Idealmente, essas memórias permanecem como um cobertor de segurança para situação de estresses. Assim, nosso estilo de apego afeta nossos hábitos de regulação emocional, o que tem uma influência importante sobre nosso limiar de autocompaixão na idade adulta.\n\nSe nossas primeiras experiências não foram tão ideais assim, precisamos construir aquela sensação de calor e segurança a partir do zero durante a idade adulta. Isso não é fácil, mas é bem possível, por já termos a matéria-prima – nossa experiência do sofrimento e nossa capacidade humana natural de sentir compaixão. Não podemos mudar nossos pais nem nossas experiências da infância, mas, quando adultos, podemos aprender diferentes maneiras de regular nossas emoções e práticas para desenvolver a autocompaixão.\n\nJINPA, Thupten. Um coração sem medo. Rio de Janeiro-RJ: GMT Editores Ltda. 2016, p. 130-131. Adaptado.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q006": {
+  "motivo": "texto-base das questões 1 a 6 (ficava no alto da página e o extrator não pegou), copiado do PDF",
+  "statement_sub": [
+   [
+    "\\A",
+    "**Questões de 1 a 6**\n\nTEXTO:\n\nDe acordo com os pesquisadores da psicologia, a maneira com que lidamos com a autocompaixão está relacionada aos mecanismos de proteção que criamos para enfrentar os desafios e decepções na vida. Estudos de desenvolvimento infantil e personalidade afirmam que a ativação e o estabelecimento do que os cientistas conhecem como sistema afiliativo, durante os primeiros anos de vida da criança, são muito importantes. Esse sistema afiliativo ou de cuidado, como também pode ser chamado, é associado a sentimentos de segurança, proximidade e contentamento e está ligado à nossa produção natural de opiáceos e de hormônios como a oxitocina (às vezes referida como “hormônios do aconchego”). Idealmente, através dos cuidados que recebe, o bebê passa a reconhecer os pais como fonte de conforto, tranquilidade e segurança. A partir dessas primeiras experiências, o bebê cria memórias emocionais de segurança e tranquilidade e não as esquecem mais. Nesse cenário feliz, o bebê seria abençoado com o que os psicólogos chamam de um estilo de apego seguro. Segundo o trabalho de John Bowlby e Mary Ainsworth, estudiosos da teoria do apego, existem quatro estilos principais: seguro, preocupado-ansioso, desapego-evitativo e assustado-evitativo. No entanto, esses conceitos se aplicam não apenas aos primeiros anos, mas também à forma como afetam nossa personalidade, sobretudo, nossa maneira de estabelecer relacionamentos ao longo da vida.\n\nÀ medida que vamos crescendo, segundo os pesquisadores, nossa capacidade de nos acalmar vai se desenvolvendo a partir de nossas primeiras experiências – um processo de lembrança emocional, por assim dizer. Lá no fundo, se temos um estilo de apego seguro, acreditamos nessa possibilidade porque já a conhecemos. Idealmente, essas memórias permanecem como um cobertor de segurança para situação de estresses. Assim, nosso estilo de apego afeta nossos hábitos de regulação emocional, o que tem uma influência importante sobre nosso limiar de autocompaixão na idade adulta.\n\nSe nossas primeiras experiências não foram tão ideais assim, precisamos construir aquela sensação de calor e segurança a partir do zero durante a idade adulta. Isso não é fácil, mas é bem possível, por já termos a matéria-prima – nossa experiência do sofrimento e nossa capacidade humana natural de sentir compaixão. Não podemos mudar nossos pais nem nossas experiências da infância, mas, quando adultos, podemos aprender diferentes maneiras de regular nossas emoções e práticas para desenvolver a autocompaixão.\n\nJINPA, Thupten. Um coração sem medo. Rio de Janeiro-RJ: GMT Editores Ltda. 2016, p. 130-131. Adaptado.\n\n"
+   ]
+  ]
+ },
+ "P6022-Q035": {
+  "motivo": "2p com o expoente 6 solto na linha de cima no PDF",
+  "statement_sub": [
+   [
+    "configuração\\n\\n6  \\neletrônica 1s², 2s², 2p , 3s², 3p¹\\.",
+    "configuração eletrônica 1s², 2s², 2p⁶, 3s², 3p¹."
+   ]
+  ]
+ },
+ "P6009-Q006": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*06\\*\\*\\ a\\ \\*\\*08\\*\\*\\.",
+    "Leia o trecho do conto “O homem alto”, de Aníbal Machado, para responder às questões de **06** a **08**."
+   ]
+  ]
+ },
+ "P6009-Q007": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*06\\*\\*\\ a\\ \\*\\*08\\*\\*\\.",
+    "Leia o trecho do conto “O homem alto”, de Aníbal Machado, para responder às questões de **06** a **08**."
+   ]
+  ]
+ },
+ "P7036-Q003": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*07\\*\\*\\.",
+    "Leia o conto “A beleza total”, de Carlos Drummond de Andrade, para responder às questões de **03** a **07**."
+   ]
+  ]
+ },
+ "P7036-Q004": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*07\\*\\*\\.",
+    "Leia o conto “A beleza total”, de Carlos Drummond de Andrade, para responder às questões de **03** a **07**."
+   ]
+  ]
+ },
+ "P7036-Q005": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*07\\*\\*\\.",
+    "Leia o conto “A beleza total”, de Carlos Drummond de Andrade, para responder às questões de **03** a **07**."
+   ]
+  ]
+ },
+ "P7036-Q006": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*07\\*\\*\\.",
+    "Leia o conto “A beleza total”, de Carlos Drummond de Andrade, para responder às questões de **03** a **07**."
+   ]
+  ]
+ },
+ "P7036-Q007": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*07\\*\\*\\.",
+    "Leia o conto “A beleza total”, de Carlos Drummond de Andrade, para responder às questões de **03** a **07**."
+   ]
+  ]
+ },
+ "P6032-Q003": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*06\\*\\*\\.",
+    "Leia o poema “Mar”, de Sophia de Mello Breyner Andresen, para responder às questões de **03** a **06**."
+   ]
+  ]
+ },
+ "P6032-Q004": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*06\\*\\*\\.",
+    "Leia o poema “Mar”, de Sophia de Mello Breyner Andresen, para responder às questões de **03** a **06**."
+   ]
+  ]
+ },
+ "P6032-Q005": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*06\\*\\*\\.",
+    "Leia o poema “Mar”, de Sophia de Mello Breyner Andresen, para responder às questões de **03** a **06**."
+   ]
+  ]
+ },
+ "P6032-Q006": {
+  "motivo": "cabeçalho do texto-base cortado no começo; completado conforme o PDF",
+  "statement_sub": [
+   [
+    "\\Apara\\ responder\\ às\\ questões\\ de\\ \\*\\*03\\*\\*\\ a\\ \\*\\*06\\*\\*\\.",
+    "Leia o poema “Mar”, de Sophia de Mello Breyner Andresen, para responder às questões de **03** a **06**."
+   ]
+  ]
+ },
+ "P7036-Q001": {
+  "motivo": "tirinha de André Dahmer (alto da página 2), extraída do PDF; cabeçalho posto",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/anhembi_img/P7036_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine a tirinha de André Dahmer, publicada em sua conta no Instagram em 23.11.2023, para responder às questões **01** e **02**.\n\n{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P7036-Q002": {
+  "motivo": "mesma tirinha e cabeçalho",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/anhembi_img/P7036_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine a tirinha de André Dahmer, publicada em sua conta no Instagram em 23.11.2023, para responder às questões **01** e **02**.\n\n{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P6032-Q001": {
+  "motivo": "tirinha recortada da página 3 (o extrator não pegou); cabeçalho posto",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/anhembi_img/P6032_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine a tirinha de André Dahmer, publicada no perfil @andredahmer do Instagram em 10.04.2026, para responder às questões **01** e **02**.\n\n{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P6032-Q002": {
+  "motivo": "mesma tirinha e cabeçalho",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/anhembi_img/P6032_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "\\A",
+    "Examine a tirinha de André Dahmer, publicada no perfil @andredahmer do Instagram em 10.04.2026, para responder às questões **01** e **02**.\n\n{{imgx:1}}\n\n"
+   ]
+  ]
+ },
+ "P6011-Q003": {
+  "motivo": "lacunas perdidas pelo extrator (quatro, conforme o PDF)",
+  "statement_sub": [
+   [
+    "(?s)\\AOs debates\\n\\ndo uso do conceito biológico de raça em pesquisas genéticas\\n\\nocorrendo mais de um século, e hoje ainda se\\n\\nas ideias",
+    "Os debates ______ do uso do conceito biológico de raça em pesquisas genéticas ______ ocorrendo ______ mais de um século, e hoje ainda se ______ as ideias"
+   ]
+  ]
+ },
+ "P6011-Q046": {
+  "motivo": "lacunas perdidas pelo extrator (três, conforme o PDF)",
+  "statement_sub": [
+   [
+    "(?s)\\AA combustão do GLP \\(gás liquefeito de petróleo\\) apresenta chama de cor  \\nquando há\\n\\nde oxigênio, possibilitando assim a queima\\n\\ndesse combustível\\.",
+    "A combustão do GLP (gás liquefeito de petróleo) apresenta chama de cor ______ quando há ______ de oxigênio, possibilitando assim a queima ______ desse combustível."
+   ]
+  ]
+ },
+ "P6011-Q058": {
+  "motivo": "enunciado desordenado e frações perdidas; refeito conforme o PDF (p. 17)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Num plano cartesiano, dados dois pontos R(x<sub>R</sub>, y<sub>R</sub>) e S(x<sub>S</sub>, y<sub>S</sub>), o ponto médio do segmento RS é o ponto P\\(\\left(\\frac{x_R+x_S}{2},\\frac{y_R+y_S}{2}\\right)\\). Seja P(a, b) o ponto médio do segmento RS, com R\\(\\left(-\\frac{5}{2},\\frac{5}{3}\\right)\\) e S\\(\\left(1,\\frac{7}{3}\\right)\\). A reta de equação reduzida y = mx + n, em que m = a<sup>b</sup> e n = ab, tem inclinação entre"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ }
+}

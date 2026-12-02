@@ -197,3 +197,9 @@
 - Ficaram fora: 154 questões pendentes (símbolo 55, figura 41, tabela 29, outros 29), então nenhuma prova tem `prova_completa*` ainda.
 - Motivo: fórmulas/figuras/tabelas desenhadas que precisam de conferência na página.
 - Recomendação: aprovar o PR #105 (publica as questões prontas) e mandar um mutirão para as 154 pendentes (recortes em `_banco/pendentes/pucmg/`); depois rodar de novo (sem --reextrai) para fechar as provas completas.
+
+## Anhembi Morumbi (02/12/2026) — PUBLICADA PARCIAL — PR #106 no Banco-de-questoes (ramo claude/fabrica-anhembi, sem merge) — sessão session_01LaGmkVegASa2TRWSk1LV6n
+- **Entraram:** 11 provas completas, 520 questões (parte 113, ids 1670000–1670519): Conhecimentos Gerais 2014–2017 (60 q) e Prova II 2022–2027 + Consultec 2023.1 (40 q); `ANHEMBI MORUMBI 2024 1º semestre - dia 1`. Gabarito oficial conferido por duas leituras e resolvendo questões; 2 anuladas (Consultec Q8, Q32); 0 do banco antigo corrigidos.
+- **Ficaram fora:** (a) **2021** (Prova II, P6014): o gabarito "Versão 1" do Drive não bate com o caderno (Q11, Q13, Q14, Q15 e Q18 dão outra letra ao resolver); falta o gabarito da versão certa. (b) **2018 Prova II** (P6013) e **2010, 2011, 2012** (P6001–P6003): sem gabarito oficial no Drive e não achei na internet (duas fontes). (c) Prova I/discursivas/redação (por decisão).
+- **Recomendação:** merge do PR (mudança grande: aprovação do Matheus). Se o Matheus tiver o gabarito da versão do caderno 2021 ou os gabaritos de 2018/2010–2012, retomar esta sessão.
+- **Atenção:** classificação automática (257 com confiança baixa, sem conferência uma a uma); P6022 Q32 ("durante 12 , é de") sai assim no PDF oficial (falta a unidade).

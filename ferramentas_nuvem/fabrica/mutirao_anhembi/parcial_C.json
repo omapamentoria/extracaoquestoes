@@ -1,0 +1,49 @@
+{
+ "P6022-Q017": {
+  "motivo": "o texto depois das alternativas era só o separador '*** * ***' entre blocos da prova, sem conteúdo",
+  "apos_alternativas": ""
+ },
+ "P6022-Q022": {
+  "motivo": "o texto depois das alternativas era só o separador '*** * ***' entre blocos da prova, sem conteúdo",
+  "apos_alternativas": ""
+ },
+ "P6022-Q027": {
+  "motivo": "o texto depois das alternativas era só o separador '*** * ***' entre blocos da prova, sem conteúdo",
+  "apos_alternativas": ""
+ },
+ "P6022-Q021": {
+  "motivo": "lido no recorte (p.15): 'x ∈ ℝ' estava como imagem pequena solta no início; devolvida ao lugar no texto em KaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabendo-se que cosx = (p − 1) e senx = (p – 2), para x \\( \\in \\mathbb{R} \\), a soma dos possíveis valores de\n\np é:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6022-Q030": {
+  "motivo": "lido no recorte (p.21-22): 'd' e a fórmula I = P/(4πd²), π ≅ 3 estavam como imagens/lixo; transcritos em KaTeX; foto da explosão mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nEm 21 de dezembro de 2022, uma explosão aconteceu no interior de um restaurante em Teresina, deixando algumas pessoas feridas, mas, devido ao horário, não houve vítimas fatais, já que foi anterior às 7h da manhã, daquela quarta-feira.\n\n“Cenas de horror e de tragédia”, disse uma internauta. “Isso foi um trovão ou foi uma explosão aqui em Teresina? Barulho enorme aqui no bairro de Fátima. Acordei num susto enorme”, comentou outro.\n\n{{fonte:1}}\n\nConsiderando o som como uma onda tridimensional esférica, isotrópica, não amortecida, percebeu-se que, a uma distância \\( d \\) = 10km do local, a intensidade sonora de 10<sup>-4</sup>W/m<sup>2</sup> foi detectada pelos instrumentos de medida.\n\nConsidere que a intensidade \\( I \\) de uma onda esférica é dada por \\( I = \\dfrac{P}{4\\pi d^{2}} \\), onde \\( \\pi \\cong 3 \\).\n\nDiante dos fatos relatados, a alternativa que melhor representa a potência sonora gerada pela explosão, no local do acidente, corresponde a"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6022-Q040": {
+  "motivo": "o texto depois das alternativas (separador + instruções e proposta de Redação) é a seção de Redação da prova, que não pertence a nenhuma questão objetiva nem é texto-base de outra (não aparece em nenhum enunciado); precedente P6004-Q060/P6011-Q060",
+  "apos_alternativas": ""
+ },
+ "_fora": {
+  "P6022-Q006": "o 'texto depois das alternativas' é o Texto 1 (poema de Casemiro de Abreu) e Texto 2 (poema) das Questões 7 e 8; não aparecem no enunciado da Q7 nem da Q8 (fontes vazias, sem texto-base ligado): apagar perderia o texto-base",
+  "P6022-Q009": "o texto depois das alternativas é o fragmento de A Hora da Estrela (Clarice Lispector, 'Nascera totalmente raquítica...') usado pela Q10 ('fragmento transcrito') e pela Q12; não está no enunciado delas (Q11 só cita um trecho): texto-base se perderia",
+  "P6022-Q012": "o texto depois das alternativas é o texto em inglês 'Adventure Travel Trends 2022' das Questões 13 a 17; não aparece no enunciado de nenhuma delas: texto-base se perderia",
+  "P6022-Q032": "o texto depois das alternativas é o enunciado-base das Questões 33 e 34 (lei de Hess, A + B -> C + D, 150,5g de A); não aparece no enunciado da Q33 nem da Q34: texto-base se perderia. Obs.: no próprio recorte 'durante 12 , é de' está sem a unidade (falta na prova impressa), não inventado; gabarito anulada intocado"
+ }
+}
