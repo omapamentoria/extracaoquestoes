@@ -229,5 +229,473 @@
     "needle"
    ]
   ]
+ },
+ "P6758-Q026": {
+  "motivo": "alternativas são 'Entre X e Y' com frações desenhadas, lidas no recorte (A 99g/2 e 99 g; B 99g/16 e 99g/8; C 99g/8 e 99g/4; D 99g/4 e 99g/2; E 99g/16 e 99g/32); fração solta da alternativa A saiu do enunciado",
+  "statement_sub": [
+   [
+    "\\s*\\\\\\(\\\\frac\\{99𝑔\\}\\{2\\}\\\\\\)\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "Entre \\(\\dfrac{99\\,g}{2}\\) e 99 g",
+   "B": "Entre \\(\\dfrac{99\\,g}{16}\\) e \\(\\dfrac{99\\,g}{8}\\)",
+   "C": "Entre \\(\\dfrac{99\\,g}{8}\\) e \\(\\dfrac{99\\,g}{4}\\)",
+   "D": "Entre \\(\\dfrac{99\\,g}{4}\\) e \\(\\dfrac{99\\,g}{2}\\)",
+   "E": "Entre \\(\\dfrac{99\\,g}{16}\\) e \\(\\dfrac{99\\,g}{32}\\)"
+  }
+ },
+ "P6763-Q037": {
+  "motivo": "matriz M=(a11 a12; a21 a22)=(a b; 1 1) e elementos a11, a12 lidos no recorte; alternativas 1/2, 1/5, 7/10, 7/12, 5/12",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os elementos \\(a_{11}\\) e \\(a_{12}\\) da matriz quadrada \\(M=\\begin{pmatrix}a_{11}&a_{12}\\\\a_{21}&a_{22}\\end{pmatrix}=\\begin{pmatrix}a&b\\\\1&1\\end{pmatrix}\\) foram obtidos de forma aleatória lançando-se duas vezes um dado comum honesto (dado com seis faces equiprováveis, numeradas de 1 a 6). Com o primeiro lançamento, ficou determinado o elemento \\(a_{11}\\), o segundo lançamento resultou no valor do elemento \\(a_{12}\\) e, na sequência, verificou-se que a matriz M admite inversa. Qual a probabilidade de o determinante dessa matriz ser positivo?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{2}\\)",
+   "B": "\\(\\dfrac{1}{5}\\)",
+   "C": "\\(\\dfrac{7}{10}\\)",
+   "D": "\\(\\dfrac{7}{12}\\)",
+   "E": "\\(\\dfrac{5}{12}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6765-Q040": {
+  "motivo": "vetor F (seta) perdido no texto: 'força vertical F⃗', 'além de F⃗', 'a força F⃗ deixa de atuar'; figura Fig.1-3 inteira, mantida",
+  "statement_sub": [
+   [
+    "vertical F, o bloco",
+    "vertical \\(\\vec{F}\\), o bloco"
+   ],
+   [
+    "além de , as",
+    "além de \\(\\vec{F}\\), as"
+   ],
+   [
+    "a força deixa de atuar",
+    "a força \\(\\vec{F}\\) deixa de atuar"
+   ]
+  ]
+ },
+ "P6754-Q014": {
+  "motivo": "alternativa A 'o código genético é degenerado.' estava colada no fim do enunciado; movida para A",
+  "statement_sub": [
+   [
+    "\\s*o código genético é degenerado\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "o código genético é degenerado."
+  }
+ },
+ "P6755-Q021": {
+  "motivo": "alternativas lidas no recorte: A πH³/9, B πH³/3, C H³/9, D H³/3, E πH³/27 (C estava vazia, imagem 3 colada em B)",
+  "alternativas": {
+   "A": "\\(V=\\dfrac{\\pi\\cdot H^{3}}{9}\\).",
+   "B": "\\(V=\\dfrac{\\pi\\cdot H^{3}}{3}\\).",
+   "C": "\\(V=\\dfrac{H^{3}}{9}\\).",
+   "D": "\\(V=\\dfrac{H^{3}}{3}\\).",
+   "E": "\\(V=\\dfrac{\\pi\\cdot H^{3}}{27}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6755-Q018": {
+  "motivo": "f: R→R perdido no enunciado; alternativas A sen(π/2−2x), B cos(2x+π/2), C sen(2x), D −cos(2x), E f(2x)=cos(2x) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\ASe a função.*?−2 ,",
+    "Se a função \\(f:\\mathbb{R}\\to\\mathbb{R}\\) é definida por \\(f(x)=3\\cos^{2}(x)+\\operatorname{sen}^{2}(x)-2\\), "
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(f(x)=\\operatorname{sen}\\left(\\dfrac{\\pi}{2}-2x\\right)\\).",
+   "B": "\\(f(x)=\\cos\\left(2x+\\dfrac{\\pi}{2}\\right)\\).",
+   "C": "\\(f(x)=\\operatorname{sen}(2x)\\).",
+   "D": "\\(f(x)=-\\cos(2x)\\).",
+   "E": "\\(f(2x)=\\cos(2x)\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6759-Q027": {
+  "motivo": "tabela conferida célula por célula com o recorte: confere"
+ },
+ "P6763-Q041": {
+  "motivo": "tabela de notas (264, 297, 330, 352, 396, 440, 495, 528) conferida com o recorte: confere"
+ },
+ "P6754-Q024": {
+  "motivo": "tirinha, Figura 1 e esquemas (Sarin, bromoacetato) inteiros; texto das figuras é só rótulo; confere"
+ },
+ "P6754-Q034": {
+  "motivo": "conjunto A={0;...;8} e '(x;y)∈B se, e somente se, x∈A e y∈A' lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\ADado o conjunto.*?\\{\\{img:1\\}\\}",
+    "Dado o conjunto \\(A=\\{0;\\,1;\\,2;\\,3;\\,4;\\,5;\\,6;\\,7;\\,8\\}\\), considere o conjunto <u>**B**</u>, cujos elementos são pares ordenados distintos, e admita que, necessariamente,\n\n\\((x;\\,y)\\in B\\) se, e somente se, \\(x\\in A\\) e \\(y\\in A\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6754-Q060": {
+  "motivo": "texto e itens I-V conferem com o recorte; a figura descartada é só o cabeçalho REDAÇÃO da prova, não faz parte"
+ },
+ "P6759-Q008": {
+  "motivo": "itens I, II, III lidos no recorte (I estava só na imagem, II cortado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre a peça *Anjo Negro*, de Nelson Rodrigues, considere as seguintes afirmações.\n\nI. É uma peça que se assemelha do modelo da tragédia grega.\n\nII. Nesta peça, Nelson Rodrigues procurou fugir aos estereótipos na figuração de personagens negros, até então representados à margem dos elementos de prestígio da sociedade.\n\nIII. Não obstante sua estrutura mítica, é uma peça que reproduz e questiona a realidade social brasileira.\n\nÉ <u>**CORRETO**</u> somente o que se afirma em"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6759-Q024": {
+  "motivo": "item II estava só na imagem 2, III cortado, IV truncado; reescritos lendo o recorte; figura da escada (imagem 1) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**FÍSICA**\n\nUma escada linear e homogênea de comprimento \\(L\\) está apoiada em equilíbrio entre o chão horizontal no ponto A e em uma parede vertical no ponto B, formando um ângulo \\(\\alpha\\) com a horizontal, conforme mostra a figura a seguir.\n\n{{img:1}}\n\nO coeficiente de atrito entre a escada e o solo é \\(\\mu\\), mas a parede vertical é perfeitamente lisa. Considerando a situação apresentada, analise os itens as afirmações a seguir.\n\nI. Mantendo a inclinação \\(\\alpha\\) da escada com o chão horizontal, quanto maior o comprimento \\(L\\) da escada, maior deve ser o valor do coeficiente de atrito \\(\\mu\\) para que a própria escada se mantenha em repouso nos pontos de apoio A e B.\n\nII. Para um valor maior de coeficiente de atrito \\(\\mu\\), maior poderá ser a distância entre a parede vertical e o ponto de apoio com o chão em A.\n\nIII. Caso houvesse aspereza entre a parede e a escada no ponto B, a força atuante na escada neste ponto devido ao atrito na escada teria direção vertical e sentido para baixo.\n\nIV. A situação de equilíbrio encontrada na escada apoiada na parede garante o equilíbrio de translação, em que a soma das forças é nula, e o equilíbrio de rotação, em que a soma dos torques aplicados na escada por cada uma das forças é nulo em relação a qualquer ponto da escada.\n\nSão <u>**VERDADEIRAS**</u> apenas"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6761-Q034": {
+  "motivo": "mapa de placas tectônicas inteiro; 'Placas tectônicas' é o título da figura, já no enunciado; confere"
+ },
+ "P6761-Q037": {
+  "motivo": "itens I-V reescritos lendo o recorte (II e III estavam cortados, imagens eram continuação do texto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na obra “Entre o passado e o futuro”, da autora Hanna Arendt, no capítulo “Verdade e política”, a pensadora afirma: “A persuasão e a violência podem destruir a verdade, não substituí-la” (p. 320). Sobre isso é <u>**CORRETO**</u> afirmar:\n\nI. A verdade resiste por conta da imparcialidade dos que a dizem: o filósofo, o cientista, o artista, o historiador, o juiz, o descobridor de fatos, a testemunha e o relator.\n\nII. A verdade resiste à persuasão e à violência na imparcialidade da opinião competente e representativa dos detentores do poder.\n\nIII. O poder judiciário e as universidades aumentam em grande escala a resistência da verdade, pela sua mera existência e pela organização de estudiosos independentes e desinteressados.\n\nIV. A verdade é aquilo que não se pode modificar; metaforicamente, ela é o solo sobre o qual nos colocamos de pé e o céu que se estende acima de nós.\n\nV. As universidades não têm uma utilidade social ou técnica, sua importância é política, pois as ciências históricas e as humanidades interpretam as verdades dos fatos e os documentos humanos visando a manutenção do poder."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6762-Q015": {
+  "motivo": "figura do quadrilátero ABCD inteira (mantida); alternativas lidas no recorte: A (√3+1)/2, B √3+1, C (2√3+4)/4, D (√2+1)/2, E 1/2, todas em cm²; sobra do enunciado removida",
+  "statement_sub": [
+   [
+    "\\s*√3\\+1 2\\s*𝑐𝑚 \\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{3}+1}{2}\\ \\mathrm{cm}^{2}\\).",
+   "B": "\\(\\sqrt{3}+1\\ \\mathrm{cm}^{2}\\)",
+   "C": "\\(\\dfrac{2\\sqrt{3}+4}{4}\\ \\mathrm{cm}^{2}\\)",
+   "D": "\\(\\dfrac{\\sqrt{2}+1}{2}\\ \\mathrm{cm}^{2}\\)",
+   "E": "\\(\\dfrac{1}{2}\\ \\mathrm{cm}^{2}\\)"
+  }
+ },
+ "P6763-Q026": {
+  "motivo": "esquema da reação (ácido salicílico + anidrido acético → AAS + ácido acético) inteiro, com rótulos; confere"
+ },
+ "P6763-Q060": {
+  "motivo": "texto e alternativas conferem; a figura descartada após a alternativa E é só o cabeçalho da seção seguinte, não faz parte da questão"
+ },
+ "P6765-Q026": {
+  "motivo": "imagem 1 traz as etapas 1 e 2 completas (rótulo 'Etapa 1' no enunciado, 'Etapa 2' dentro da imagem); confere"
+ },
+ "P6765-Q050": {
+  "motivo": "foto da enchente inteira, sem texto faltando; URL de fonte já no enunciado; confere"
+ },
+ "P6765-Q060": {
+  "motivo": "texto e itens I-V conferem; a figura descartada após a alternativa E não faz parte da questão"
+ },
+ "_fora": {},
+ "P6754-Q029": {
+  "motivo": "recorte: matriz 3x3 (sen(3x) 2 1 / 0 1 0 / -sen(x) 3 1) e 'k·π' eram imagens; alternativas A cos(2x)=-1, B sen(x)=0, C sen(x)=1, D cos(x)≠0, E sen(2x)≠0 conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se \\(\\begin{pmatrix}\\operatorname{sen}(3x)&2&1\\\\0&1&0\\\\-\\operatorname{sen}(x)&3&1\\end{pmatrix}\\) é uma matriz singular e, para todo número inteiro <u>**k**</u>, <u>**x**</u> é um número real diferente de \\(k\\cdot\\pi\\), então é <u>**CORRETO**</u> afirmar que, necessariamente,"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\cos(2x)=-1\\).",
+   "B": "\\(\\operatorname{sen}(x)=0\\).",
+   "C": "\\(\\operatorname{sen}(x)=1\\).",
+   "D": "\\(\\cos(x)\\neq 0\\).",
+   "E": "\\(\\operatorname{sen}(2x)\\neq 0\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6754-Q041": {
+  "motivo": "recorte: alternativas desenhadas A V=2·ω·R, B V=ω·R, C V=ω²·R, D V=ω/R, E V=2·ω²/R; figura da cicloide (img 1) mantida",
+  "alternativas": {
+   "A": "\\(V=2\\cdot\\omega\\cdot R\\)",
+   "B": "\\(V=\\omega\\cdot R\\)",
+   "C": "\\(V=\\omega^{2}\\cdot R\\)",
+   "D": "\\(V=\\omega/R\\)",
+   "E": "\\(V=2\\cdot\\omega^{2}/R\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6755-Q022": {
+  "motivo": "recorte: alternativa A 'x<z.' (vazia no extrator) e B 'z=4x.' (img 1); a img 2 no fim e o inicio da questao 23 (reta y=-x/2+3), que nao pertence a esta questao: sai junto com o apos_alternativas",
+  "alternativas": {
+   "A": "\\(x<z\\).",
+   "B": "\\(z=4x\\).",
+   "C": "\\(y=2\\)."
+  },
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6758-Q033": {
+  "motivo": "recorte: A = matriz [[sen²x, cos x],[-cos x, -1]] (img 1); 'da matriz inversa de A' faltava no extrator; alternativa A termina em 1/2 (img 2)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se \\(A=\\begin{pmatrix}\\operatorname{sen}^{2}x&\\cos x\\\\-\\cos x&-1\\end{pmatrix}\\) é uma matriz cujo determinante não é nulo, então é <u>**CORRETO**</u> afirmar que o determinante da matriz inversa de \\(A\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "pode ser igual a \\(\\dfrac{1}{2}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6759-Q030": {
+  "motivo": "recorte: os numerais romanos I., II., III. e IV. estavam perdidos/desenhados como imagem (img 2 = 'II. / que permaneceria sendo utilizado até o fim do Império Bizantino. / III.'; img 3 = 'IV.'); enunciado reescrito conforme o recorte; ilustracao (img 1) e fonte mantidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A respeito do império Bizantino e suas características, observe a imagem da capital, Constantinopla. Em seguida, analise as afirmativas e assinale a alternativa <u>**CORRETA**</u>.\n\n{{img:1}}\n\n{{fonte:1}}\n\nI. A cidade de Constantinopla poderia ser considerada cosmopolita, uma vez que sua principal prática econômica era o comércio, que promovia intensas trocas culturais.\n\nII. Constantinopla havia sido uma colônia romana por muito tempo e, portanto, nunca alterou sua língua oficial, o latim, que permaneceria sendo utilizado até o fim do Império Bizantino.\n\nIII. Por ser um centro comercial, Constantinopla não contava com um grande exército e grandes muralhas, como outras cidades do Império Bizantino.\n\nIV. Anteriormente, a cidade de Constantinopla era chamada de Bizâncio, porém, nos dias atuais, corresponde à cidade de Istambul, na Turquia."
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6761-Q021": {
+  "motivo": "recorte: alternativas desenhadas A 2H=3Q, B H=0,75Q, C 3H=4Q, D H=Q, E H=Q√3/2; figura do hexagono (img 1) mantida",
+  "alternativas": {
+   "A": "\\(2H=3Q\\)",
+   "B": "\\(H=0{,}75Q\\)",
+   "C": "\\(3H=4Q\\)",
+   "D": "\\(H=Q\\)",
+   "E": "\\(H=\\dfrac{Q\\sqrt{3}}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6761-Q022": {
+  "motivo": "recorte: alternativa A = 13 e C = -11 estavam como imagem; B 11, D -13, E 15 conferem",
+  "alternativas": {
+   "A": "13",
+   "C": "−11"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6761-Q026": {
+  "motivo": "recorte: as imagens 2 e 3 sao os numerais romanos 'II.' e 'III.'; o 'I.' tambem estava perdido; numerais recolocados no comeco de cada afirmativa; figura das duas situacoes (img 1) mantida",
+  "statement_sub": [
+   [
+    "\\n\\nQuando comparada(?=[^\\n]*volume total é menor)",
+    "\n\nI. Quando comparada"
+   ],
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\nQuando comparada",
+    "\n\nII. Quando comparada"
+   ],
+   [
+    "\\n\\n\\{\\{img:3\\}\\}\\n\\nNa situação em que",
+    "\n\nIII. Na situação em que"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ]
+ },
+ "P6763-Q034": {
+  "motivo": "recorte: '36√3 dm²' (area total) tinha sumido do enunciado; alternativas desenhadas A 9π dm³, B 12π dm³, D 54π dm³, E 108π dm³ (C 36π dm³ ja era texto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um poliedro regular tem exatamente 12 arestas, mais faces do que vértices e \\(36\\sqrt{3}\\ \\mathrm{dm}^{2}\\) de área total. Determine, em decímetros cúbicos, o volume da esfera que circunscreve esse poliedro."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(9\\pi\\ \\mathrm{dm}^{3}\\)",
+   "B": "\\(12\\pi\\ \\mathrm{dm}^{3}\\)",
+   "C": "\\(36\\pi\\ \\mathrm{dm}^{3}\\)",
+   "D": "\\(54\\pi\\ \\mathrm{dm}^{3}\\)",
+   "E": "\\(108\\pi\\ \\mathrm{dm}^{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6763-Q035": {
+  "motivo": "recorte: img 1 = fracao 10/3 e img 2 = 'log₂10, determine em quanto' (texto com subscrito) estavam fora do lugar; enunciado reescrito conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Numa pesquisa, constatou-se que a quantidade \\(Q(t)\\) de bactérias ainda vivas após \\(t\\) minutos do início do experimento era dada pela função \\(Q(t)=Q(0)\\cdot 0{,}1^{\\frac{t}{2}}\\). Usando \\(\\dfrac{10}{3}\\) como aproximação para o valor de \\(\\log_{2}10\\), determine em quanto tempo, aproximadamente, após o início desse experimento, a quantidade de bactérias ficou reduzida à metade da quantidade que havia inicialmente na amostra."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6764-Q018": {
+  "motivo": "recorte: alternativas desenhadas A 1/2, B 1/3 (vazia no extrator), C 1/4, D 1/6, E 3; figura do retangulo (img 1) mantida",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{2}\\)",
+   "B": "\\(\\dfrac{1}{3}\\)",
+   "C": "\\(\\dfrac{1}{4}\\)",
+   "D": "\\(\\dfrac{1}{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P6764-Q019": {
+  "motivo": "recorte: img 2 e a fracao x/2 de 'Determine o valor de x/2'; figura dos quadrados (img 1) mantida",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}\\n\\nDetermine o valor de sabendo",
+    "Determine o valor de \\(\\dfrac{x}{2}\\) sabendo"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6764-Q023": {
+  "motivo": "recorte: 'base tem 75 cm²' e 'base dessa pirâmide.' estavam como imagem/perdidos; alternativa C = 5√3 cm (img 2); enunciado reescrito conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A medida da altura de uma pirâmide regular, de base quadrada, é igual à medida da altura de um prisma regular cuja base tem \\(75\\ \\mathrm{cm}^{2}\\) e esses dois sólidos são equivalentes (eles têm volumes iguais). Determine a medida da aresta da base dessa pirâmide."
+   ]
+  ],
+  "alternativas": {
+   "C": "\\(5\\sqrt{3}\\) cm"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6764-Q025": {
+  "motivo": "recorte: as imagens 1 e 2 sao os numerais romanos 'II.' e 'III.'; o 'I.' tambem estava perdido; recolocados no comeco de cada afirmativa",
+  "statement_sub": [
+   [
+    "\\n\\nDe acordo com a",
+    "\n\nI. De acordo com a"
+   ],
+   [
+    "\\n\\n\\{\\{img:1\\}\\}\\n\\nConforme",
+    "\n\nII. Conforme"
+   ],
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\nA força peso",
+    "\n\nIII. A força peso"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6765-Q039": {
+  "motivo": "recorte: as 5 imagens eram pedacos de texto com os vetores v, E e B (setas) fora do lugar; enunciado reescrito conforme o recorte (hifenizacoes de fim de linha juntadas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Partículas subatômicas com carga elétrica, como prótons, elétrons e pósitrons, podem ficar sujeitas a forças elétricas e/ou magnéticas quando se movimentam em regiões onde existem campos elétricos e/ou magnéticos. Considerando apenas a atuação dessas forças, analise as afirmativas a seguir.\n\nI. Um elétron lançado com velocidade \\(\\vec{v}\\) numa região onde há somente um campo elétrico uniforme \\(\\vec{E}\\), cujo sentido é o mesmo de \\(\\vec{v}\\), fica sujeito a uma aceleração de módulo constante e cujo sentido é oposto ao de \\(\\vec{v}\\).\n\nII. Um próton lançado com velocidade \\(\\vec{v}\\) numa região onde há somente um campo de indução magnética uniforme \\(\\vec{B}\\), cujo sentido é o mesmo de \\(\\vec{v}\\), não sofre alteração em sua velocidade, já que a força magnética nesta situação é nula.\n\nIII. Um elétron lançado com velocidade \\(\\vec{v}\\) numa região onde há somente um campo de indução magnética uniforme \\(\\vec{B}\\), cujo sentido é perpendicular ao de \\(\\vec{v}\\), descreve um movimento circular uniforme cujo raio é inversamente proporcional ao módulo de \\(\\vec{B}\\).\n\nÉ(São) <u>**CORRETA**</u>(<u>**S**</u>) a(s) afirmativa(s)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6764-Q021": {
+  "motivo": "lido na página inteira (p.12 do PDF, imagem a 90 dpi): 'As retas de equações x−y=3 e 2x+y=m intersectam-se no vértice da parábola de equação y = x²−2x+n. Determine o valor de m−n.'; alternativas A m=1, B m=0, C m=−1, D m=2, E m=−2 (cópia fiel: o enunciado pede m−n e as alternativas dão m, como impresso na prova); as 3 imagens eram as alternativas A–C",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As retas de equações \\(x - y = 3\\) e \\(2x + y = m\\) intersectam-se no vértice da parábola de equação \\(y = x^{2} - 2x + n\\). Determine o valor de \\(m - n\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(m = 1\\)",
+   "B": "\\(m = 0\\)",
+   "C": "\\(m = -1\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
  }
 }
