@@ -1,0 +1,61 @@
+{
+ "P7378-Q014": {
+  "motivo": "função g(x)=(1/2)^(x−k) lida no recorte (pág. 6); k=2, f(4)/g(4)=2/(1/4)=8 (A); imagem solta depois da E removida",
+  "statement_sub": [
+   [
+    "(?s)de acordo com\\n\\n\\(cid:26\\).*?de infectados",
+    "de acordo com a função \\(g(x) = \\left(\\frac{1}{2}\\right)^{x-k}\\), sendo k > 0, f(x) e g(x) o número de infectados"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7378-Q016": {
+  "motivo": "funções lidas no recorte (pág. 6); k=2, g(3π)=2·sen(3π/2)=−2 (D); imagem solta depois da E removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções trigonométricas \\(f(x) = 3 - \\cos(kx)\\) e \\(g(x) = 2\\,\\mathrm{sen}\\left(\\frac{x}{k}\\right)\\), com \\(0 < k \\le 2\\). Se \\(f(\\pi) = 2\\), o valor de \\(g(3\\pi)\\) é igual a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7378-Q018": {
+  "motivo": "alternativas com raiz lidas no recorte (pág. 7): 4√2, 2√2, 3√3, 2√3, 3√2; E(0,6), G(4,2): EG=4√2 (A)",
+  "alternativas": {
+   "A": "\\(4\\sqrt{2}\\)",
+   "B": "\\(2\\sqrt{2}\\)",
+   "C": "\\(3\\sqrt{3}\\)",
+   "D": "\\(2\\sqrt{3}\\)",
+   "E": "\\(3\\sqrt{2}\\)"
+  }
+ },
+ "P7378-Q025": {
+  "motivo": "figura do Código Florestal conferida (pág. 9); fonte no enunciado"
+ },
+ "P7378-Q030": {
+  "motivo": "'majoritárias' é quebra de linha (pág. 11)",
+  "texto_sub": [
+   [
+    "majo-ritárias",
+    "majoritárias"
+   ]
+  ]
+ },
+ "P7378-Q040": {
+  "motivo": "'dissipava/dissipavam' são quebras de linha (pág. 13); circuito conferido",
+  "texto_sub": [
+   [
+    "dissi-pava",
+    "dissipava"
+   ],
+   [
+    "dissipa-vam",
+    "dissipavam"
+   ]
+  ]
+ }
+}
