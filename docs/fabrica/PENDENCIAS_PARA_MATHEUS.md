@@ -252,3 +252,9 @@ Partes 120–128, ids 1810000–1827999. Todas as provas abaixo estão completas
 - **REGIONAL / SÃO JUDAS — nada a publicar (sem PR):** a Prova II 2025 (P7036, 40 q, gabarito "Versão 1") é a mesma já publicada como `ANHEMBI MORUMBI 2025 1º semestre - dia 1` (parte 113); o script a reconheceu como "já no banco" (0 gabaritos diferentes). P7035 é Prova I discursiva.
 - **UNIVAG (PR #123):** 2 provas (2025 e 2026, 60 q cada). Completa. 2026 Q45 mantém a fração 3/5 como está impressa.
 - **Aviso geral:** o extrator perdeu textos-base, frações, matrizes e fórmulas em várias provas (reconstruídos lendo os recortes). Uma busca automática por fórmulas perdidas não achou mais nada, mas a conferência humana de amostra é recomendada. **Recomendação:** merge de todos (mudança grande: aprovação do Matheus).
+
+### PUC-RS — PUBLICADA PARCIAL (2011–2015 feitas; 2016–2024 em andamento)
+- **Entraram:** 982 questões de 2011–2015 (verão/inverno); 9 provas completas (2011 inv. d2; 2012 ver. d1/d2, inv. d1/d2; 2013 ver. d1, inv. d2; 2014 inv. d2; 2015 inv. d1).
+- **Ficaram fora (18 questões, 11 provas sem `prova_completa`):** figura/gráfico que o PDF não traz ou recorte cortado/ilegível (lista em `correcoes/pucrs.json`, chave `_fora`). Recomendação: o Matheus mandar as provas originais legíveis dessas páginas.
+- **Sem gabarito no Drive (ainda a tratar):** 2016 V2, 2017, 2019.
+- **PR:** Banco-de-questoes #124 (sem merge, 0 gabaritos antigos corrigidos). **Sessão:** session_01LaGmkSmZJwkf6vDQi7tAST.
