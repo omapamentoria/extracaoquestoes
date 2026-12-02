@@ -32,3 +32,4 @@
 - 02/12 02:43Z: UFSM #88 mesclada PARCIAL (5 provas, 229 q; fora Extraordinário 2023 e PSI 2022 por alternativas desenhadas). Aberta UESB (98).
 - 02/12 02:53Z: UEG #89 mesclada (7 provas completas, 401 q, 0 gabaritos corrigidos). Aberta UNEB (99).
 - 02/12 03:05Z: UNEB #91 mesclada PARCIAL (2022 dia 1 e 2; 95 q; 2023/2024 fora). Aberta URCA (100).
+- 02/12 03:08Z: UEMG #90 mesclada PARCIAL (15 provas, 858 q; fora 2009, 2010 1º, 2018, 2019, 2022–2025). Aberta UEMS (102).
