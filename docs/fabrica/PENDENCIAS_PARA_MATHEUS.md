@@ -192,11 +192,11 @@
 - **Para o Matheus saber:** gabaritos de 2021 a 2023/2 são preliminares (tratados como oficiais; notas em final/notas_gabarito_unitins.json); 2019/1 tarde só tem o caderno em inglês; 2019/1 foi dividida em duas provas (manhã/tarde, nomes da capa) porque a numeração se repete. 0 gabaritos corrigidos do banco antigo.
 - ID desta sessão: session_01LaGmkUZhyxDCWo9jWZzUZs
 
-## PUC-MG — PUBLICADA PARCIAL — PR omapamentoria/Banco-de-questoes#105 — sessão session_01LaGmkTDEA6zq7iyq2LoBDc
-- Entraram: 839 questões de 18 provas (2013 V1 BH áreas 1–4, INT cad. 1, medicina; 2014 medicina; 2015 V2 BH áreas 1–4, INT cad. 1–4, medicina; 2021-2 e 2023-2 medicina). Gabarito = oficial (duas leituras iguais), todas classificadas, 0 gabaritos do banco antigo corrigidos.
-- Ficaram fora: 154 questões pendentes (símbolo 55, figura 41, tabela 29, outros 29), então nenhuma prova tem `prova_completa*` ainda.
-- Motivo: fórmulas/figuras/tabelas desenhadas que precisam de conferência na página.
-- Recomendação: aprovar o PR #105 (publica as questões prontas) e mandar um mutirão para as 154 pendentes (recortes em `_banco/pendentes/pucmg/`); depois rodar de novo (sem --reextrai) para fechar as provas completas.
+## PUC-MG — PUBLICADA PARCIAL — PRs #105 (mesclado) e #111 — sessão session_01LaGmkTDEA6zq7iyq2LoBDc
+- Entraram: 986 questões de 18 provas; 9 completas (2013 V1 BH áreas 1–4; 2015 V2 INT cadernos 1–4; 2021 2º semestre medicina).
+- Ficaram fora (14 questões, então 9 provas sem `prova_completa`): 2013 INT cad. 1 (Q6, Q7: charges não extraídas; Q15 imagem), 2013 medicina (Q11 tirinhas), 2014 medicina (Q52 estrutura do aspartame), 2015 V2 BH áreas 1–4 (Q1: gráfico ausente no extrator; área 4 também Q45), 2015 medicina (Q26 gráfico, Q44 estruturas), 2023 medicina (Q15, Q27).
+- Motivo: figura/gráfico que não foi extraído ou alternativa desenhada; nada inventado. Gabarito oficial em todas, 0 gabaritos do banco antigo corrigidos.
+- Recomendação: aprovar o #111 e, depois, uma rodada manual só para essas 14 (recortar a figura da página e ligar).
 
 ## Anhembi Morumbi (02/12/2026) — PUBLICADA PARCIAL — PR #106 no Banco-de-questoes (ramo claude/fabrica-anhembi, sem merge) — sessão session_01LaGmkVegASa2TRWSk1LV6n
 - **Entraram:** 11 provas completas, 520 questões (parte 113, ids 1670000–1670519): Conhecimentos Gerais 2014–2017 (60 q) e Prova II 2022–2027 + Consultec 2023.1 (40 q); `ANHEMBI MORUMBI 2024 1º semestre - dia 1`. Gabarito oficial conferido por duas leituras e resolvendo questões; 2 anuladas (Consultec Q8, Q32); 0 do banco antigo corrigidos.
