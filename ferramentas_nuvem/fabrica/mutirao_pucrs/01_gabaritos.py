@@ -13,9 +13,19 @@ def baixa(c):
     return f
 cache={}
 BLOCO={(1,'FIS'):(1,10),(1,'BIO'):(11,20),(1,'POR'):(21,30),(2,'QUI'):(1,10),(2,'GEO'):(11,20),(2,'HIS'):(21,30),(2,'LIT'):(31,40),(2,'MAT'):(41,50),(2,'ESP'):(51,60),(2,'ING'):(51,60)}
-import gab_pucrs_2124 as G2
+import gab_pucrs_2124 as G2,gab_pucrs_dia as GD
+AJ=[a for a in AJ if a.get("papel")=="prova"]
 for a in AJ:
     g=a["gabarito_ids"]
+    if a["gabarito_ids"].startswith("PRS-G"):   # gabarito externo de um dia (2016 inverno, 2017 verao)
+        f=R+"/"+[x for x in json.load(open(R+"/_banco/catalogo_drive2/2117_pucrs_ajustes.json")) if x["id"]==a["gabarito_ids"]][0]["caminho"]
+        A=GD.le_A(f); B=GD.le_B(f)
+        if A!=B: print("DIVERGE externo",a["gabarito_ids"]); continue
+        dia=int(a["dia"]); idi="espanhol" if "_ESP" in a["arquivo"] else "inglês" if "_ING" in a["arquivo"] else None
+        mat=re.search(r"_(\d)D_([A-Z]+)\.pdf",a["arquivo"]).group(2); lo,hi=BLOCO[(dia,mat)]
+        gab={str(n):v for (i,n),v in A.items() if i==idi and lo<=n<=hi}
+        if len(gab)!=10: print("FALTA gabarito externo",a["id"],len(gab))
+        json.dump({"gab":gab,"idioma":idi,"fonte":"impressão da página oficial vestibular.pucrs.br (cópia do Educabras)","leituras":"pdftotext-layout == pdfplumber"},open(f"{D}/gabaritos/{a['id']}.json","w"),ensure_ascii=False,indent=1); continue
     if a["ano"]=="2018":
         V=json.load(open(D+"/gabarito_2018_visual.json"))["tabelas"][a["id"]]
         json.dump({"gab":V,"fonte":"gabarito 2018 em imagem","leituras":"duas leituras visuais da imagem, iguais"},open(f"{D}/gabaritos/{a['id']}.json","w"),ensure_ascii=False,indent=1); continue

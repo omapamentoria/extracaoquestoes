@@ -28,6 +28,11 @@ def oficial(pid,nums):
         for k_,v_ in g_.items():
             n_=int(k_.split("-")[0]); out_[(n_,{"ESP":"espanhol","ING":"inglês"}.get(k_.split("-")[1] if "-" in k_ else "",None))]=v_
         return out_
+    if c.get("vestibular")=="PUC-RS" and (c.get("gabarito_ids") or "").startswith("PRS-G"):   # PUC-RS 2016 inverno / 2017 verao: gabarito externo de um dia (gab_pucrs_dia.py, leitura B pdfplumber)
+        sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_pucrs"); import gab_pucrs_dia as _gd
+        g_=_gd.le_B(R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"]); idi_="espanhol" if "_ESP" in c["arquivo"] else "inglês" if "_ING" in c["arquivo"] else None
+        _gj=json.load(open(R+f"/ferramentas_nuvem/fabrica/mutirao_pucrs/gabaritos/{pid}.json"))["gab"]
+        return {(int(n),None):v for (i_,n),v in g_.items() if i_==idi_ and str(n) in _gj}
     if c.get("vestibular")=="PUC-RS" and (c.get("ano") or "0")<"2018":   # PUC-RS 2011-2015: releitura do PDF oficial (pdfplumber, gab_pucrs_1116.py), filtrada por dia/idioma/bloco
         sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_pucrs"); import gab_pucrs_1116 as _gp
         g_=_gp.le_B(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"]); idi_="espanhol" if "_ESP" in c["arquivo"] else "inglês" if "_ING" in c["arquivo"] else None

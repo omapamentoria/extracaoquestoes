@@ -10,10 +10,28 @@ for d in base:
     m=re.search(r"PUC-RS_(\d{4})(?:_V(\d))?_(\d)D_",d["arquivo"])
     if not m or not 2011<=int(m.group(1))<=2016: continue
     ano,v,dia=m.group(1),m.group(2),m.group(3)
-    if ano=="2016" and v=="2": continue   # 2016 V2: sem gabarito proprio no Drive (o unico gabarito e o do caderno V1): fora
+    if ano=="2016" and v=="2": continue   # 2016 V2 (inverno) entra mais abaixo, com o gabarito externo
     x=dict(d); x["edicao"]="regular" if ano=="2016" else {"1":"verão","2":"inverno"}[v]; x["dia"]=dia
     if not x["gabarito_ids"]: x["gabarito_ids"]=GAB1D[ano]
     out.append(x)
+# 2016 V2 = INVERNO 2016 e 2017 (sem V) = VERAO 2017: o Drive nao tem o gabarito; usa-se a impressao da pagina oficial vestibular.pucrs.br
+# (PDF copiado no Educabras; rodape traz a URL e a data de 13/06/2016 e 05/12/2016) em gabaritos_externos/
+EXT={("2016","inverno"):("PRS-G2016I","inverno2016"),("2017","verão"):("PRS-G2017V","verao2017")}
+gext=[]
+for (ano,ed),(gid,fn) in EXT.items():
+    for dia in ("1","2"):
+        gext.append({"id":f"{gid}{dia}","status":"apoio (usado com a prova)","grupo":"PUC-RS","vestibular":"PUC-RS","topo":"Privadas","ano":ano,"dia":dia,"papel":"gabarito","origem":"EXTERNO",
+                     "arquivo":f"{fn}_dia{dia}.pdf","caminho":f"ferramentas_nuvem/fabrica/mutirao_pucrs/gabaritos_externos/{fn}_dia{dia}.pdf","paginas":1})
+for d in base:
+    m=re.search(r"PUC-RS_(\d{4})(?:_V(\d))?_(\d)D_",d["arquivo"]) if d["papel"]=="prova" else None
+    if not m: continue
+    ano,v,dia=m.groups()
+    if (ano,v)==("2016","2"): ed="inverno"
+    elif (ano,v)==("2017",None): ed="verão"
+    else: continue
+    gid=EXT[(ano,ed)][0]+dia
+    x=dict(d); x["edicao"]=ed; x["dia"]=dia; x["gabarito_ids"]=gid; out.append(x)
+out+=gext
 # 2021-2024: prova unica (Medicina) de 80 questoes (Espanhol 1-10 / Ingles 1-10 / 11-70); gabarito do vestibular de VERAO
 for d in base:
     if d["papel"]=="prova" and d["id"] in ("P6958","P6960","P6962","P6965"):
