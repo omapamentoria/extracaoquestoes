@@ -1,0 +1,135 @@
+{
+ "P7323-Q001": {
+  "motivo": "texto-base do Ronaldo Lemos (pág. 3) ligado às questões 1-3 como texto-base próprio (transcricoes/P7323.json); linhas soltas eram desse texto"
+ },
+ "P7323-Q002": {
+  "motivo": "texto-base do Ronaldo Lemos (pág. 3) ligado às questões 1-3 como texto-base próprio (transcricoes/P7323.json); linhas soltas eram desse texto"
+ },
+ "P7323-Q003": {
+  "motivo": "texto-base (pág. 3) e quadrinho das Q4-5 (pág. 4) saíram desta questão e viraram textos-base próprios",
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1
+  ],
+  "texto_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Disponível em: <https://www1.folha.uol.com.br/colunas/ronaldolemos/2025/10/conteudo-feito-por-ia-venceu-a-internet-nao-e-mais-humana.shtml> Acesso 28 out 2025. Adaptado."
+  ]
+ },
+ "P7323-Q015": {
+  "motivo": "mapa-múndi conferido (pág. 9); fonte no texto"
+ },
+ "P7323-Q019": {
+  "motivo": "'INGLÊS' é cabeçalho de seção e o cartoon da pág. 12 é da Q20: saem da Q19",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*INGLÊS\\*\\*\\s*$",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P7323-Q020": {
+  "motivo": "cartoon do The New Yorker (pág. 12) recortado como texto-base próprio; texto das Q21-22 saiu daqui",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "\\{\\{fonte:2\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Source: The New Yorker Cartoon Highlights: 2016-2025. Available at: https://www.newyorker.com/gallery/cartoon-highlights-2016-2025."
+  ]
+ },
+ "P7323-Q022": {
+  "motivo": "texto das Q23-24 (pág. 13) saiu daqui e virou texto-base próprio",
+  "apos_alternativas": ""
+ },
+ "P7323-Q035": {
+  "motivo": "tabelas conferidas no recorte (pág. 17); P1=15/40, P2=18/40 → x=20% (C)"
+ },
+ "P7323-Q038": {
+  "motivo": "alternativas lidas no recorte (pág. 17): 7√3/2, 7√3/3, 14√3/2, 7/√3, 3√3/7; tg B=70√3/30=7√3/3 (B)",
+  "statement_sub": [
+   [
+    "\\n\\n\\\\\\(\\\\frac\\{7√3\\}\\{2\\}\\\\\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{7\\sqrt{3}}{2}\\)",
+   "B": "\\(\\frac{7\\sqrt{3}}{3}\\)",
+   "C": "\\(\\frac{14\\sqrt{3}}{2}\\)",
+   "D": "\\(\\frac{7}{\\sqrt{3}}\\)",
+   "E": "\\(\\frac{3\\sqrt{3}}{7}\\)"
+  }
+ },
+ "P7323-Q041": {
+  "motivo": "tabela conferida no recorte (pág. 18): 180, 162, 145,8"
+ },
+ "P7323-Q049": {
+  "motivo": "alternativas lidas no recorte (pág. 21); figura mantida; v_B=√(R{g+QE/m}) (D)",
+  "statement_sub": [
+   [
+    "Sabendo que  \\nelétrico \\*E\\* é conservativo, é \\*\\*CORRETO\\*\\* afirmar que a velocidade no ponto B é de: .*\\Z",
+    "Sabendo que o campo elétrico \\(E\\) é conservativo, é **CORRETO** afirmar que a velocidade no ponto B é de:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(v_B = \\sqrt{R\\left\\{g - \\frac{QE}{m}\\right\\}}\\)",
+   "B": "\\(v_B = \\sqrt{gR + \\frac{QE}{m}}\\)",
+   "C": "\\(v_B = \\sqrt{R\\left\\{mg - \\frac{QE}{m}\\right\\}}\\)",
+   "D": "\\(v_B = \\sqrt{R\\left\\{g + \\frac{QE}{m}\\right\\}}\\)",
+   "E": "\\(v_B = \\sqrt{R\\{g + mQE\\}}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ]
+ },
+ "P7323-Q050": {
+  "motivo": "onda na corda conferida (pág. 22); a tabela periódica da pág. 23 não é da questão"
+ },
+ "P7323-Q052": {
+  "motivo": "alternativas B e E idênticas ('+2 e 0') no próprio caderno (pág. 24); o gabarito oficial anula a questão"
+ },
+ "P7323-Q059": {
+  "motivo": "quadro das colunas conferido no recorte (pág. 25)"
+ },
+ "P7323-Q060": {
+  "motivo": "equação lida no recorte (pág. 25): CO+H2O⇌CO2+H2; K=(2/3)²/(1/3)²=4 (D); texto da REDAÇÃO (págs. 26-28) apagado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A produção de hidrogênio a partir da água e monóxido de carbono ocorre por meio da reação de deslocamento água-gás, que transforma esses dois reagentes em hidrogênio (\\(H_2\\)) e dióxido de carbono (\\(CO_2\\)). Essa reação acontece em altas temperaturas e é frequentemente usada como uma etapa em processos de produção de gás de síntese, como a reforma a vapor do gás natural. Nesse sentido, analise a reação de equilíbrio abaixo:\n\n\\(CO(g) + H_2O(g) \\rightleftharpoons CO_2(g) + H_2(g)\\)\n\nQuando se estabelece o equilíbrio, verifica-se que 2/3 de cada um dos reagentes foram transformados em \\(CO_2(g)\\) e \\(H_2(g)\\). A constante de equilíbrio para essa reação é:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*REDAÇÃO\\*\\*.*$",
+    ""
+   ]
+  }
+ },
+ "P7323-Q032": {
+  "motivo": "endereço da fonte partido em duas linhas (cerebro-humano.htm): juntado",
+  "texto_sub": [
+   [
+    "cerebro-\\n\\nhumano",
+    "cerebro-humano"
+   ]
+  ]
+ }
+}
