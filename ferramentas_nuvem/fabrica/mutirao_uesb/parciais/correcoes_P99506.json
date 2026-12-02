@@ -1,0 +1,181 @@
+{
+ "P99506-Q001": {
+  "motivo": "conferido no recorte: enunciado e alternativas A-E conferidos no recorte (texto-base nao conferido, so a pergunta)"
+ },
+ "P99506-Q005": {
+  "motivo": "conferido no recorte: pergunta sobre aspas e alternativas A-E conferidas no recorte"
+ },
+ "P99506-Q006": {
+  "motivo": "conferido no recorte: pergunta sobre pronomes demonstrativos e alternativas A-E conferidas no recorte (aspas, 3a com sup)"
+ },
+ "P99506-Q007": {
+  "motivo": "conferido no recorte: pergunta e alternativas conferidas no recorte; sublinhado so em \"Poderia\" confere"
+ },
+ "P99506-Q016-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q017-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q018-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q019-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q021-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q022-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q023-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q025-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q020-ING": {
+  "motivo": "conferido no recorte: pergunta, lista de vocabulario com parenteses vazios e alternativas A-E identicas; texto-base nao alterado"
+ },
+ "P99506-Q024-ING": {
+  "motivo": "conferido no recorte: trecho citado em italico com \"they\" sublinhado e alternativas A-E identicos; texto-base nao alterado"
+ },
+ "P99506-Q026": {
+  "motivo": "conferido no recorte: enunciado (-9, -4, +1; soma -9; produto 72) e alternativas A-E identicos"
+ },
+ "P99506-Q027": {
+  "motivo": "formulas em letras matematicas Unicode convertidas para LaTeX; \"𝑓é\" sem espaco corrigido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere \\(f\\) uma função real de variável real definida por \\(f(x) = (x - 2)(5 - x)\\). A respeito dessa função, assinale a alternativa INCORRETA."
+   ]
+  ],
+  "alternativas": {
+   "A": "A função \\(f\\) tem dois zeros reais, ambos positivos.",
+   "B": "O gráfico de \\(f\\) tem concavidade voltada para baixo.",
+   "C": "O gráfico de \\(f\\) é uma parábola cuja abscissa do vértice é um número racional.",
+   "D": "O valor da função \\(f\\) para x = -2 é y = -20.",
+   "E": "O conjunto-imagem de \\(f\\) é \\(Im\\,f = \\{y \\in \\mathbb{R} \\,/\\, y \\leq \\frac{9}{4}\\}\\)"
+  }
+ },
+ "P99506-Q028": {
+  "motivo": "sequencias, fracao 9/2 e equacao reescritas em LaTeX conforme o recorte (letras Unicode e quebras de linha embaralhadas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A sequência \\((3, a, b, 21)\\) é uma P.A e a sequência \\((\\frac{9}{2}, a, 18, c - 6a + 65)\\) é uma P.G, com \\(a, b, c\\) números reais. Sobre \\(a, b, c\\), é correto afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(a + b - c > 0\\).",
+   "B": "\\(c\\) é o dobro de \\(a\\).",
+   "C": "apenas \\(a\\) e \\(c\\) são quadrados perfeitos.",
+   "D": "\\(c\\) é múltiplo de \\(b\\).",
+   "E": "\\(\\frac{(b-a)}{2}\\) é raiz da equação \\(x^{2} - 8x + 16 = 0\\)."
+  }
+ },
+ "P99506-Q029": {
+  "motivo": "forma trigonometrica, b/a e alternativas em LaTeX; alternativa B estava \\widehat{√3} (errado), o recorte mostra \\sqrt{3}",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número \\(z = a + bi\\) na forma trigonométrica é dado por \\(z = 8\\left(\\cos\\frac{7\\pi}{6} + i\\,\\mathrm{sen}\\,\\frac{7\\pi}{6}\\right)\\).\n\nNessas condições, o valor de \\(\\frac{b}{a}\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\sqrt{3}\\).",
+   "B": "\\(\\sqrt{3}\\).",
+   "D": "\\(-\\frac{\\sqrt{3}}{3}\\).",
+   "E": "\\(\\frac{\\sqrt{3}}{3}\\)."
+  }
+ },
+ "P99506-Q030": {
+  "motivo": "alternativas A, B, C e E com formulas embaralhadas (fracao tg x/(1+tg^2 x), x diferente de pi/2 + k pi, 10 graus separado) reescritas em LaTeX conforme o recorte",
+  "alternativas": {
+   "A": "\\(\\mathrm{tg}\\,850^{\\circ} > \\mathrm{tg}\\,30^{\\circ}\\).",
+   "B": "A identidade \\(\\frac{\\mathrm{tg}\\,x}{1+\\mathrm{tg}^{2}x} = \\frac{\\mathrm{sen}\\,x}{\\mathrm{sec}\\,x}\\) é válida para \\(x \\neq \\frac{\\pi}{2} + k\\pi,\\ k \\in \\mathbb{Z}\\).",
+   "C": "O menor valor de \\(m\\) para que exista o número real \\(x\\) que satisfaça a igualdade \\(\\cos x = m^{2} + m - 1\\) é -1.",
+   "E": "A expressão \\(\\mathrm{sen}\\,60^{\\circ} - \\mathrm{sen}\\,40^{\\circ}\\) pode ser representada por \\(2\\,\\mathrm{sen}\\,50^{\\circ}\\,\\cos 10^{\\circ}\\)."
+  }
+ },
+ "P99506-Q031": {
+  "motivo": "matriz A estava desmontada no enunciado; reescrita em LaTeX (linhas 1, -2 / x, 3); sinais das fracoes A e D ajustados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(A = \\begin{pmatrix} 1 & -2 \\\\ x & 3 \\end{pmatrix}\\), sabendo que \\(\\det A = 12\\), a soma dos elementos da diagonal principal menos a soma dos elementos da diagonal secundária da matriz inversa de A é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\frac{7}{36}\\).",
+   "D": "\\(-\\frac{13}{24}\\)."
+  }
+ },
+ "P99506-Q032": {
+  "motivo": "alternativas em letras matematicas Unicode com <sup> convertidas para LaTeX; enunciado conferido",
+  "alternativas": {
+   "A": "\\(x^{2} - 4x + y^{2} - 6y = 5\\).",
+   "B": "\\(x^{2} - 4x + y^{2} + 6y = 5\\).",
+   "C": "\\(x^{2} - 4x + y^{2} - 4y = 5\\).",
+   "D": "\\(x^{2} - 4x + y^{2} + 4y = 5\\).",
+   "E": "\\(x^{2} - 4x + y^{2} - 2y = 5\\)."
+  }
+ },
+ "P99506-Q033": {
+  "motivo": "equacoes x^2 - x - 2 = 0 convertidas para LaTeX; texto e itens conferidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as retas r, s e t, tais que:\n\n• r é paralela a s;  \n• t é perpendicular às retas r e s;  \n• r intersecta o eixo das ordenadas no ponto (0, 2);  \n• s intersecta o eixo das abscissas no ponto (8, 0);  \n• o coeficiente angular da reta r é a raiz negativa da equação \\(x^{2} - x - 2 = 0\\);  \n• o coeficiente linear da reta t é a raiz positiva da equação \\(x^{2} - x - 2 = 0\\).\n\nNessas condições, a área do triângulo, em unidades de área (u.a), que tem por vértices os pontos A, B e C, sendo A e B a intersecção das retas r e s com o eixo das ordenadas e o ponto C a intersecção das retas s e t, é igual a"
+   ]
+  ]
+ },
+ "P99506-Q034": {
+  "motivo": "conferido no recorte: enunciado (palindromo, algarismos 1 a 5) e alternativas A-E identicos"
+ },
+ "P99506-Q035": {
+  "motivo": "area 30π cm², fracao 3/2 e alternativas (π cm³) em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cilindro reto tem \\(30\\pi\\ \\mathrm{cm}^{2}\\) de área total. Sabendo-se que o raio da base mede \\(\\frac{3}{2}\\) da medida da altura do cilindro, em centímetros, o volume desse cilindro mede"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(6\\pi\\ \\mathrm{cm}^{3}\\).",
+   "B": "\\(9\\pi\\ \\mathrm{cm}^{3}\\).",
+   "C": "\\(12\\pi\\ \\mathrm{cm}^{3}\\).",
+   "D": "\\(18\\pi\\ \\mathrm{cm}^{3}\\).",
+   "E": "\\(24\\pi\\ \\mathrm{cm}^{3}\\)."
+  }
+ },
+ "P99506-Q036": {
+  "motivo": "equacao do item I e polinomios do item IV convertidos para LaTeX; demais itens e alternativas conferidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerando S = {-1, 0, 1}, analise as afirmações a seguir e assinale a alternativa que aponta a(s) correta(s).\n\nI. S é um subconjunto do conjunto-solução da equação \\(x^{4} - 5x^{2} + 4 = 0\\).\n\nII. O número de arranjos de 3 elementos tomados 2 a 2 acrescido de 2 é igual ao número de subconjuntos de S.\n\nIII. Se um octaedro tem as faces numeradas por -4, -1, 2, 8, -3, -2, 9 e -1, então a média aritmética e a moda desses números pertencem a S, mas a mediana não.\n\nIV. O resto da divisão de \\(p(x) = x^{4} - 81\\) por \\(q(x) = x + 3\\) é um número real r tal que r pertence à S."
+   ]
+  ]
+ },
+ "P99506-Q037": {
+  "motivo": "conferido no recorte: enunciado e alternativas A-E identicos"
+ },
+ "P99506-Q038": {
+  "motivo": "conferido no recorte: valores monetarios, taxas e alternativas A-E identicos"
+ },
+ "P99506-Q039": {
+  "motivo": "conferido no recorte: proposicoes e alternativas A-E identicas (aspas, 180º)"
+ },
+ "P99506-Q040": {
+  "motivo": "expressoes 3n = 106, n ∈ ℕ, x² ≠ 0 em LaTeX; assertivas I-III conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise as assertivas a seguir e assinale a alternativa que aponta a(s) correta(s).\n\nI. Se p: “Existe \\(n \\in \\mathbb{N}\\), tal que \\(3n = 106\\)”, então a negação de p é: “Para todo \\(n \\in \\mathbb{N}\\), \\(3n \\neq 106\\)”.\n\nII. Se p: “Para todo \\(x \\in \\mathbb{R}\\), \\(x^{2} \\neq 0\\)”, então a negação de p é: “Existe \\(x \\in \\mathbb{R}\\), tal que \\(x^{2} = 0\\)”.\n\nIII. Se p → q é: “Se todo número primo é ímpar, então nenhum número par é primo”, então a negação de p → q é: “Se algum número par é primo, então nem todo número primo é ímpar”."
+   ]
+  ]
+ }
+}

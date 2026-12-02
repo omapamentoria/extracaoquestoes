@@ -1,0 +1,138 @@
+{
+ "P99507-Q002": {
+  "motivo": "conferido no recorte: enunciado, charge ({{img:1}}) e alternativas A-E identicos"
+ },
+ "P99507-Q008": {
+  "motivo": "conferido no recorte: Texto 1 (figura), Texto 2, pergunta e alternativas A-E identicos"
+ },
+ "P99507-Q009": {
+  "motivo": "faltava \"seu título\" no fim da primeira frase (\"a imagem a seguir e seu título:\")",
+  "statement_sub": [
+   [
+    "imagem a seguir e(?=\\n)",
+    "imagem a seguir e seu título:"
+   ]
+  ]
+ },
+ "P99507-Q010": {
+  "motivo": "conferido no recorte: enunciado, figura e alternativas A-E identicos"
+ },
+ "P99507-Q012": {
+  "motivo": "titulo do mapa estava partido em paragrafos no meio da frase; unido",
+  "statement_sub": [
+   [
+    "violência\\n\\nbaseada",
+    "violência baseada"
+   ]
+  ]
+ },
+ "P99507-Q021": {
+  "motivo": "formulas d = k . t^2 e alternativas em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "d = k \\. t<sup>2</sup>",
+    "\\(d = k \\cdot t^{2}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(d = (k \\cdot t)^{2} / 2\\)",
+   "B": "\\(d = [k (t + t^{2})] / 2\\)",
+   "C": "\\(d = k \\cdot t^{3}\\)",
+   "D": "\\(d = k^{2} \\cdot t^{4}\\)",
+   "E": "\\(d = k \\cdot \\exp (t^{2})\\)"
+  }
+ },
+ "P99507-Q022": {
+  "motivo": "imagem estava antes da pergunta; no recorte a pergunta vem primeiro e a foto depois",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A fotografia a seguir ilustra qual processo?\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P99507-Q023": {
+  "motivo": "alternativas com formulas (T^3/a^4, exp, ln) em LaTeX conforme o recorte",
+  "alternativas": {
+   "A": "Galileu; \\(T^{3} / a^{4}\\) = constante.",
+   "B": "Newton; \\(\\exp (T^{2} / a^{3})\\) = constante.",
+   "C": "Copérnico; \\(\\ln (T^{2}) / a^{3}\\) = constante.",
+   "D": "Kepler; \\(T^{2} / a^{3}\\) = constante.",
+   "E": "Huygens; \\(\\ln (T^{2}) / \\exp(a^{3})\\) = constante."
+  }
+ },
+ "P99507-Q024": {
+  "motivo": "imagem estava antes da pergunta; no recorte o texto vem primeiro e a fotografia depois",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A ponte do estreito de Tacoma (fotografia a seguir), no Estado de Washington (EUA), desabou após um fenômeno que pode ser identificado como\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P99507-Q027": {
+  "motivo": "imagem movida para depois do texto (como no recorte); alternativas F = -K x^n em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A ilustração a seguir corresponde a uma das páginas do livro de Robert Hooke, *Lectiones Cutlerianae*. Nela Hooke demonstra a força elástica (F) em uma mola submetida a uma deformação (x) pela presença de uma massa. Essa lei pode ser escrita como  \n(Obs.: K = constante)\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(F = -K^{2} \\cdot \\exp (x^{3})\\)",
+   "B": "\\(F = -K^{2} \\cdot \\ln (x^{2})\\)",
+   "C": "\\(F = -K \\cdot x^{3}\\)",
+   "D": "\\(F = -K / x^{2}\\)",
+   "E": "\\(F = -K \\cdot x\\)"
+  }
+ },
+ "P99507-Q028": {
+  "motivo": "\"727 <sup>o</sup>C\" e \"527 <sup>o</sup>C\" trocados por \"ºC\" como no recorte; resto conferido",
+  "statement_sub": [
+   [
+    "727 <sup>o</sup>C",
+    "727 ºC"
+   ],
+   [
+    "527 <sup>o</sup>C",
+    "527 ºC"
+   ]
+  ]
+ },
+ "P99507-Q029": {
+  "motivo": "imagem do circuito estava antes da pergunta; no recorte o texto vem primeiro",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No circuito mostrado a seguir, as resistências são dadas em ohms, com uma bateria ideal de 3 volts. Qual dos resistores dissipa a maior potência?\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P99507-Q030": {
+  "motivo": "conferido no recorte: reacoes e indices <sub> conferidos no recorte, alternativas A-E identicas"
+ },
+ "P99507-Q031": {
+  "motivo": "conferido no recorte: enunciado, equacoes termoquimicas (ΔH) e alternativas A-E identicos"
+ },
+ "P99507-Q032": {
+  "motivo": "conferido no recorte: formulas quimicas e alternativas A-E identicas"
+ },
+ "P99507-Q033": {
+  "motivo": "conferido no recorte: enunciado e alternativas A-E identicos (4,5x10-2 mol, HNO3)"
+ },
+ "P99507-Q037": {
+  "motivo": "conferido no recorte: ions Fe2+/Fe3+ e distribuicoes eletronicas A-E identicas"
+ },
+ "P99507-Q038": {
+  "motivo": "conferido no recorte: enunciado, figura e alternativas A-E identicos (numeros 1,2,3 da figura)"
+ },
+ "P99507-Q036": {
+  "motivo": "frase final partida em dois paragrafos no meio (\"a que\" / \"cada um\"); unida. Figuras I-V mantidas como imagem",
+  "statement_sub": [
+   [
+    "a que\\n\\ncada",
+    "a que cada"
+   ]
+  ]
+ }
+}

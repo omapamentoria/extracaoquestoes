@@ -1,0 +1,641 @@
+{
+ "P99506-Q013": {
+  "motivo": "conferido: os hifens são de próclise/mesóclise legítima (sacudi-lo etc.), nenhuma palavra partida"
+ },
+ "P99506-Q015": {
+  "motivo": "conferido: hifens legítimos (ver-se, estar-se); texto igual ao PDF"
+ },
+ "P99506-Q017-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99507-Q012": {
+  "motivo": "titulo do mapa estava partido em paragrafos no meio da frase; unido",
+  "statement_sub": [
+   [
+    "violência\\n\\nbaseada",
+    "violência baseada"
+   ]
+  ]
+ },
+ "P99507-Q036": {
+  "motivo": "frase final partida em dois paragrafos no meio (\"a que\" / \"cada um\"); unida. Figuras I-V mantidas como imagem",
+  "statement_sub": [
+   [
+    "a que\\n\\ncada",
+    "a que cada"
+   ]
+  ]
+ },
+ "P99504-Q038": {
+  "motivo": "conferido: hífen legítimo (alfa-cetamina etc.)"
+ },
+ "P99504-Q045": {
+  "motivo": "conferido no recorte: as alternativas A e C são idênticas no PDF original ('de intersecção e as DNA proteases'); gabarito oficial B"
+ },
+ "P99507-Q002": {
+  "motivo": "conferido no recorte: enunciado, charge ({{img:1}}) e alternativas A-E identicos"
+ },
+ "P99507-Q008": {
+  "motivo": "conferido no recorte: Texto 1 (figura), Texto 2, pergunta e alternativas A-E identicos"
+ },
+ "P99507-Q009": {
+  "motivo": "faltava \"seu título\" no fim da primeira frase (\"a imagem a seguir e seu título:\")",
+  "statement_sub": [
+   [
+    "imagem a seguir e(?=\\n)",
+    "imagem a seguir e seu título:"
+   ]
+  ]
+ },
+ "P99507-Q010": {
+  "motivo": "conferido no recorte: enunciado, figura e alternativas A-E identicos"
+ },
+ "P99507-Q021": {
+  "motivo": "formulas d = k . t^2 e alternativas em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "d = k \\. t<sup>2</sup>",
+    "\\(d = k \\cdot t^{2}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(d = (k \\cdot t)^{2} / 2\\)",
+   "B": "\\(d = [k (t + t^{2})] / 2\\)",
+   "C": "\\(d = k \\cdot t^{3}\\)",
+   "D": "\\(d = k^{2} \\cdot t^{4}\\)",
+   "E": "\\(d = k \\cdot \\exp (t^{2})\\)"
+  }
+ },
+ "P99507-Q022": {
+  "motivo": "imagem estava antes da pergunta; no recorte a pergunta vem primeiro e a foto depois",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A fotografia a seguir ilustra qual processo?\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P99507-Q023": {
+  "motivo": "alternativas com formulas (T^3/a^4, exp, ln) em LaTeX conforme o recorte",
+  "alternativas": {
+   "A": "Galileu; \\(T^{3} / a^{4}\\) = constante.",
+   "B": "Newton; \\(\\exp (T^{2} / a^{3})\\) = constante.",
+   "C": "Copérnico; \\(\\ln (T^{2}) / a^{3}\\) = constante.",
+   "D": "Kepler; \\(T^{2} / a^{3}\\) = constante.",
+   "E": "Huygens; \\(\\ln (T^{2}) / \\exp(a^{3})\\) = constante."
+  }
+ },
+ "P99507-Q024": {
+  "motivo": "imagem estava antes da pergunta; no recorte o texto vem primeiro e a fotografia depois",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A ponte do estreito de Tacoma (fotografia a seguir), no Estado de Washington (EUA), desabou após um fenômeno que pode ser identificado como\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P99507-Q027": {
+  "motivo": "imagem movida para depois do texto (como no recorte); alternativas F = -K x^n em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A ilustração a seguir corresponde a uma das páginas do livro de Robert Hooke, *Lectiones Cutlerianae*. Nela Hooke demonstra a força elástica (F) em uma mola submetida a uma deformação (x) pela presença de uma massa. Essa lei pode ser escrita como  \n(Obs.: K = constante)\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(F = -K^{2} \\cdot \\exp (x^{3})\\)",
+   "B": "\\(F = -K^{2} \\cdot \\ln (x^{2})\\)",
+   "C": "\\(F = -K \\cdot x^{3}\\)",
+   "D": "\\(F = -K / x^{2}\\)",
+   "E": "\\(F = -K \\cdot x\\)"
+  }
+ },
+ "P99507-Q028": {
+  "motivo": "\"727 <sup>o</sup>C\" e \"527 <sup>o</sup>C\" trocados por \"ºC\" como no recorte; resto conferido",
+  "statement_sub": [
+   [
+    "727 <sup>o</sup>C",
+    "727 ºC"
+   ],
+   [
+    "527 <sup>o</sup>C",
+    "527 ºC"
+   ]
+  ]
+ },
+ "P99507-Q029": {
+  "motivo": "imagem do circuito estava antes da pergunta; no recorte o texto vem primeiro",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No circuito mostrado a seguir, as resistências são dadas em ohms, com uma bateria ideal de 3 volts. Qual dos resistores dissipa a maior potência?\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P99507-Q030": {
+  "motivo": "conferido no recorte: reacoes e indices <sub> conferidos no recorte, alternativas A-E identicas"
+ },
+ "P99507-Q031": {
+  "motivo": "conferido no recorte: enunciado, equacoes termoquimicas (ΔH) e alternativas A-E identicos"
+ },
+ "P99507-Q032": {
+  "motivo": "conferido no recorte: formulas quimicas e alternativas A-E identicas"
+ },
+ "P99507-Q033": {
+  "motivo": "conferido no recorte: enunciado e alternativas A-E identicos (4,5x10-2 mol, HNO3)"
+ },
+ "P99507-Q037": {
+  "motivo": "conferido no recorte: ions Fe2+/Fe3+ e distribuicoes eletronicas A-E identicas"
+ },
+ "P99507-Q038": {
+  "motivo": "conferido no recorte: enunciado, figura e alternativas A-E identicos (numeros 1,2,3 da figura)"
+ },
+ "P99504-Q010": {
+  "motivo": "recorte conferido: mapa presente ({{img:1}}), enunciado e alternativas A-E idênticos"
+ },
+ "P99504-Q015": {
+  "motivo": "recorte conferido: enunciado (55%, 38%, 3,2 milhões, 1,7 milhão) e alternativas A-E idênticos"
+ },
+ "P99504-Q016": {
+  "motivo": "recorte conferido: enunciado (14,6%, 14,8 milhões) e alternativas A-E idênticos"
+ },
+ "P99504-Q017": {
+  "motivo": "recorte conferido: enunciado (26 mil, 52%; 'No últimos anos' como na prova) e alternativas A-E idênticos"
+ },
+ "P99504-Q018": {
+  "motivo": "recorte conferido: enunciado e alternativas A-E idênticos (100% em C)"
+ },
+ "P99504-Q022": {
+  "motivo": "recorte conferido: densidade 1,0g/cm³, variação de 20cm³, medida 30 e alternativas A-E (cm3 em A e B como na prova) idênticos"
+ },
+ "P99504-Q023": {
+  "motivo": "recorte conferido: enunciado (H, D, I, 50%) e alternativas D/2D idênticos"
+ },
+ "P99504-Q024": {
+  "motivo": "recorte conferido: 2,0µC, 3,0cm, 9,0.10⁹ N.m²/C² e alternativas com expoentes idênticos"
+ },
+ "P99504-Q025": {
+  "motivo": "recorte conferido: 300MHz, 3,0.10⁸ m/s, 1,5.10⁸ m/s e alternativas idênticos"
+ },
+ "P99504-Q028": {
+  "motivo": "recorte conferido: cargas Q e 5Q, raios R e 3R, Q = 2µC, 1,6.10⁻¹⁹C e alternativas com expoentes idênticos"
+ },
+ "P99504-Q030": {
+  "motivo": "recorte conferido: fórmulas NaClO4, KMnO4, K2Cr2O7, HBrO3, H2SO4 com subscritos corretos"
+ },
+ "P99504-Q031": {
+  "motivo": "recorte conferido: SiCl4, CS2, XeF4, PCl3, O3 com subscritos corretos"
+ },
+ "P99504-Q032": {
+  "motivo": "recorte conferido: CH3COONa, 1 mol, 0,100 kg e alternativas idênticos"
+ },
+ "P99504-Q033": {
+  "motivo": "recorte conferido: equações A-E (AgO, Ag2O, O, O2, coeficientes) idênticas"
+ },
+ "P99504-Q034": {
+  "motivo": "recorte conferido: Ba(OH)2 0,30, KOH 0,40, HBr 4,0×10⁻⁴, Kw = 1,0×10⁻¹⁴ e alternativas idênticos"
+ },
+ "P99504-Q035": {
+  "motivo": "recorte conferido: equações A-E com ΔHf (A e D como na prova) e ½ O2 em C idênticas"
+ },
+ "P99504-Q041": {
+  "motivo": "recorte conferido: figura presente ({{img:1}}), enunciado e alternativas A-E idênticos"
+ },
+ "P99504-Q036": {
+  "motivo": "recorte conferido: semirreações estavam em letras Unicode em negrito; normalizadas (Cd2+, Sn2+, E°); alternativas idênticas",
+  "statement_sub": [
+   [
+    "𝐂𝐝<sup>𝟐\\+</sup>\\(𝐚𝐪\\)\\ \\+\\ 𝟐𝐞<sup>−</sup>\\ →\\ 𝐂𝐝\\(𝐬\\)\\ 𝑬°\\ =\\ −𝟎,\\ 𝟒𝟎𝟑\\ 𝐕",
+    "Cd<sup>2+</sup>(aq) + 2e<sup>−</sup> → Cd(s) *E*° = −0,403 V"
+   ],
+   [
+    "𝐒𝐧<sup>𝟐\\+</sup>\\(𝐚𝐪\\)\\ \\+\\ 𝟐𝐞<sup>−</sup>\\ →\\ 𝐒𝐧\\(𝐬\\)\\ 𝑬°\\ =\\ −𝟎,\\ 𝟏𝟑𝟔\\ 𝐕",
+    "Sn<sup>2+</sup>(aq) + 2e<sup>−</sup> → Sn(s) *E*° = −0,136 V"
+   ]
+  ]
+ },
+ "P99504-Q037": {
+  "motivo": "recorte conferido: configuração geral ns²np⁵ estava com marcação de negrito/itálico quebrada; primeiro parágrafo refeito; assertivas e alternativas idênticas",
+  "statement_sub": [
+   [
+    "\\*\\*Considere\\ a\\ configuração\\ eletrônica\\ de\\ valência\\ geral\\*\\*\\ \\*\\*\\*n\\*\\*\\*\\*\\*s<sup>2</sup>\\*\\*\\*\\*\\*n\\*\\*\\*\\*\\*p<sup>5</sup>,\\ analise\\ as\\ seguintes\\ assertivas\\ e\\ assinale\\ a\\ alternativa\\ que\\ aponta\\ as\\ corretas\\.\\*\\*",
+    "**Considere a configuração eletrônica de valência geral** *n*s<sup>2</sup>*n*p<sup>5</sup>**, analise as seguintes assertivas e assinale a alternativa que aponta as corretas.**"
+   ]
+  ]
+ },
+ "P99506-Q001": {
+  "motivo": "conferido no recorte: enunciado e alternativas A-E conferidos no recorte (texto-base nao conferido, so a pergunta)"
+ },
+ "P99506-Q005": {
+  "motivo": "conferido no recorte: pergunta sobre aspas e alternativas A-E conferidas no recorte"
+ },
+ "P99506-Q006": {
+  "motivo": "conferido no recorte: pergunta sobre pronomes demonstrativos e alternativas A-E conferidas no recorte (aspas, 3a com sup)"
+ },
+ "P99506-Q007": {
+  "motivo": "conferido no recorte: pergunta e alternativas conferidas no recorte; sublinhado so em \"Poderia\" confere"
+ },
+ "P99506-Q016-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q018-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q019-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q021-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q022-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q023-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q025-ING": {
+  "motivo": "conferido no recorte: pergunta e alternativas A-E identicas ao texto; texto-base nao alterado"
+ },
+ "P99506-Q020-ING": {
+  "motivo": "conferido no recorte: pergunta, lista de vocabulario com parenteses vazios e alternativas A-E identicas; texto-base nao alterado"
+ },
+ "P99506-Q024-ING": {
+  "motivo": "conferido no recorte: trecho citado em italico com \"they\" sublinhado e alternativas A-E identicos; texto-base nao alterado"
+ },
+ "P99506-Q026": {
+  "motivo": "conferido no recorte: enunciado (-9, -4, +1; soma -9; produto 72) e alternativas A-E identicos"
+ },
+ "P99506-Q027": {
+  "motivo": "formulas em letras matematicas Unicode convertidas para LaTeX; \"𝑓é\" sem espaco corrigido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere \\(f\\) uma função real de variável real definida por \\(f(x) = (x - 2)(5 - x)\\). A respeito dessa função, assinale a alternativa INCORRETA."
+   ]
+  ],
+  "alternativas": {
+   "A": "A função \\(f\\) tem dois zeros reais, ambos positivos.",
+   "B": "O gráfico de \\(f\\) tem concavidade voltada para baixo.",
+   "C": "O gráfico de \\(f\\) é uma parábola cuja abscissa do vértice é um número racional.",
+   "D": "O valor da função \\(f\\) para x = -2 é y = -20.",
+   "E": "O conjunto-imagem de \\(f\\) é \\(Im\\,f = \\{y \\in \\mathbb{R} \\,/\\, y \\leq \\frac{9}{4}\\}\\)"
+  }
+ },
+ "P99506-Q028": {
+  "motivo": "sequencias, fracao 9/2 e equacao reescritas em LaTeX conforme o recorte (letras Unicode e quebras de linha embaralhadas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A sequência \\((3, a, b, 21)\\) é uma P.A e a sequência \\((\\frac{9}{2}, a, 18, c - 6a + 65)\\) é uma P.G, com \\(a, b, c\\) números reais. Sobre \\(a, b, c\\), é correto afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(a + b - c > 0\\).",
+   "B": "\\(c\\) é o dobro de \\(a\\).",
+   "C": "apenas \\(a\\) e \\(c\\) são quadrados perfeitos.",
+   "D": "\\(c\\) é múltiplo de \\(b\\).",
+   "E": "\\(\\frac{(b-a)}{2}\\) é raiz da equação \\(x^{2} - 8x + 16 = 0\\)."
+  }
+ },
+ "P99506-Q029": {
+  "motivo": "forma trigonometrica, b/a e alternativas em LaTeX; alternativa B estava \\widehat{√3} (errado), o recorte mostra \\sqrt{3}",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número \\(z = a + bi\\) na forma trigonométrica é dado por \\(z = 8\\left(\\cos\\frac{7\\pi}{6} + i\\,\\mathrm{sen}\\,\\frac{7\\pi}{6}\\right)\\).\n\nNessas condições, o valor de \\(\\frac{b}{a}\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\sqrt{3}\\).",
+   "B": "\\(\\sqrt{3}\\).",
+   "D": "\\(-\\frac{\\sqrt{3}}{3}\\).",
+   "E": "\\(\\frac{\\sqrt{3}}{3}\\)."
+  }
+ },
+ "P99506-Q030": {
+  "motivo": "alternativas A, B, C e E com formulas embaralhadas (fracao tg x/(1+tg^2 x), x diferente de pi/2 + k pi, 10 graus separado) reescritas em LaTeX conforme o recorte",
+  "alternativas": {
+   "A": "\\(\\mathrm{tg}\\,850^{\\circ} > \\mathrm{tg}\\,30^{\\circ}\\).",
+   "B": "A identidade \\(\\frac{\\mathrm{tg}\\,x}{1+\\mathrm{tg}^{2}x} = \\frac{\\mathrm{sen}\\,x}{\\mathrm{sec}\\,x}\\) é válida para \\(x \\neq \\frac{\\pi}{2} + k\\pi,\\ k \\in \\mathbb{Z}\\).",
+   "C": "O menor valor de \\(m\\) para que exista o número real \\(x\\) que satisfaça a igualdade \\(\\cos x = m^{2} + m - 1\\) é -1.",
+   "E": "A expressão \\(\\mathrm{sen}\\,60^{\\circ} - \\mathrm{sen}\\,40^{\\circ}\\) pode ser representada por \\(2\\,\\mathrm{sen}\\,50^{\\circ}\\,\\cos 10^{\\circ}\\)."
+  }
+ },
+ "P99506-Q031": {
+  "motivo": "matriz A estava desmontada no enunciado; reescrita em LaTeX (linhas 1, -2 / x, 3); sinais das fracoes A e D ajustados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(A = \\begin{pmatrix} 1 & -2 \\\\ x & 3 \\end{pmatrix}\\), sabendo que \\(\\det A = 12\\), a soma dos elementos da diagonal principal menos a soma dos elementos da diagonal secundária da matriz inversa de A é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(-\\frac{7}{36}\\).",
+   "D": "\\(-\\frac{13}{24}\\)."
+  }
+ },
+ "P99506-Q032": {
+  "motivo": "alternativas em letras matematicas Unicode com <sup> convertidas para LaTeX; enunciado conferido",
+  "alternativas": {
+   "A": "\\(x^{2} - 4x + y^{2} - 6y = 5\\).",
+   "B": "\\(x^{2} - 4x + y^{2} + 6y = 5\\).",
+   "C": "\\(x^{2} - 4x + y^{2} - 4y = 5\\).",
+   "D": "\\(x^{2} - 4x + y^{2} + 4y = 5\\).",
+   "E": "\\(x^{2} - 4x + y^{2} - 2y = 5\\)."
+  }
+ },
+ "P99506-Q033": {
+  "motivo": "equacoes x^2 - x - 2 = 0 convertidas para LaTeX; texto e itens conferidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as retas r, s e t, tais que:\n\n• r é paralela a s;  \n• t é perpendicular às retas r e s;  \n• r intersecta o eixo das ordenadas no ponto (0, 2);  \n• s intersecta o eixo das abscissas no ponto (8, 0);  \n• o coeficiente angular da reta r é a raiz negativa da equação \\(x^{2} - x - 2 = 0\\);  \n• o coeficiente linear da reta t é a raiz positiva da equação \\(x^{2} - x - 2 = 0\\).\n\nNessas condições, a área do triângulo, em unidades de área (u.a), que tem por vértices os pontos A, B e C, sendo A e B a intersecção das retas r e s com o eixo das ordenadas e o ponto C a intersecção das retas s e t, é igual a"
+   ]
+  ]
+ },
+ "P99506-Q034": {
+  "motivo": "conferido no recorte: enunciado (palindromo, algarismos 1 a 5) e alternativas A-E identicos"
+ },
+ "P99506-Q035": {
+  "motivo": "area 30π cm², fracao 3/2 e alternativas (π cm³) em LaTeX conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um cilindro reto tem \\(30\\pi\\ \\mathrm{cm}^{2}\\) de área total. Sabendo-se que o raio da base mede \\(\\frac{3}{2}\\) da medida da altura do cilindro, em centímetros, o volume desse cilindro mede"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(6\\pi\\ \\mathrm{cm}^{3}\\).",
+   "B": "\\(9\\pi\\ \\mathrm{cm}^{3}\\).",
+   "C": "\\(12\\pi\\ \\mathrm{cm}^{3}\\).",
+   "D": "\\(18\\pi\\ \\mathrm{cm}^{3}\\).",
+   "E": "\\(24\\pi\\ \\mathrm{cm}^{3}\\)."
+  }
+ },
+ "P99506-Q036": {
+  "motivo": "equacao do item I e polinomios do item IV convertidos para LaTeX; demais itens e alternativas conferidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerando S = {-1, 0, 1}, analise as afirmações a seguir e assinale a alternativa que aponta a(s) correta(s).\n\nI. S é um subconjunto do conjunto-solução da equação \\(x^{4} - 5x^{2} + 4 = 0\\).\n\nII. O número de arranjos de 3 elementos tomados 2 a 2 acrescido de 2 é igual ao número de subconjuntos de S.\n\nIII. Se um octaedro tem as faces numeradas por -4, -1, 2, 8, -3, -2, 9 e -1, então a média aritmética e a moda desses números pertencem a S, mas a mediana não.\n\nIV. O resto da divisão de \\(p(x) = x^{4} - 81\\) por \\(q(x) = x + 3\\) é um número real r tal que r pertence à S."
+   ]
+  ]
+ },
+ "P99506-Q037": {
+  "motivo": "conferido no recorte: enunciado e alternativas A-E identicos"
+ },
+ "P99506-Q038": {
+  "motivo": "conferido no recorte: valores monetarios, taxas e alternativas A-E identicos"
+ },
+ "P99506-Q039": {
+  "motivo": "conferido no recorte: proposicoes e alternativas A-E identicas (aspas, 180º)"
+ },
+ "P99506-Q040": {
+  "motivo": "expressoes 3n = 106, n ∈ ℕ, x² ≠ 0 em LaTeX; assertivas I-III conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise as assertivas a seguir e assinale a alternativa que aponta a(s) correta(s).\n\nI. Se p: “Existe \\(n \\in \\mathbb{N}\\), tal que \\(3n = 106\\)”, então a negação de p é: “Para todo \\(n \\in \\mathbb{N}\\), \\(3n \\neq 106\\)”.\n\nII. Se p: “Para todo \\(x \\in \\mathbb{R}\\), \\(x^{2} \\neq 0\\)”, então a negação de p é: “Existe \\(x \\in \\mathbb{R}\\), tal que \\(x^{2} = 0\\)”.\n\nIII. Se p → q é: “Se todo número primo é ímpar, então nenhum número par é primo”, então a negação de p → q é: “Se algum número par é primo, então nem todo número primo é ímpar”."
+   ]
+  ]
+ },
+ "P99503-Q006": {
+  "motivo": "recorte conferido: fração falsa em A ('Casa Mouse') e texto embaralhado em C ('Geppetto se afundou no alcoolismo e no luto'); sublinhados refeitos conforme a prova",
+  "alt_sub": {
+   "A": [
+    [
+     "pela\\ \\\\\\(\\\\frac\\{Casa\\}\\{para\\}\\\\\\)\\ <u>Mouse,</u>",
+     "pela <u>Casa Mouse,</u>"
+    ]
+   ]
+  },
+  "alternativas": {
+   "C": "No trecho “Outrora <u>um artista e um homem respeitado,</u> <u>Geppetto</u> se afundou no alcoolismo e no luto […]”, o aposto em destaque tem função de caracterizar o referente a ser anunciado, no caso, “Geppetto”."
+  }
+ },
+ "P99503-Q014": {
+  "motivo": "recorte conferido: figura presente ({{img:1}}), alternativas A-E idênticas; itens V/F estavam partidos em dois parágrafos, agora juntos",
+  "statement_sub": [
+   [
+    "1922\\*\\*\\\n\\\n\\*\\*reuniu",
+    "1922 reuniu"
+   ],
+   [
+    "Modernismo\\*\\*\\\n\\\n\\*\\*promoveram",
+    "Modernismo promoveram"
+   ],
+   [
+    "modernidade\\*\\*\\\n\\\n\\*\\*recorrente",
+    "modernidade recorrente"
+   ],
+   [
+    "temor\\ por\\*\\*\\\n\\\n\\*\\*um\\ futuro",
+    "temor por um futuro"
+   ],
+   [
+    "mais\\*\\*\\\n\\\n\\*\\*conservadora",
+    "mais conservadora"
+   ],
+   [
+    "princípio\\*\\*\\\n\\\n\\*\\*do\\ Dadaísmo",
+    "princípio do Dadaísmo"
+   ],
+   [
+    "conceito\\ do\\*\\*\\\n\\\n\\*\\*que\\ é\\ arte",
+    "conceito do que é arte"
+   ]
+  ]
+ },
+ "P99503-Q015": {
+  "motivo": "recorte conferido: alternativas A-E idênticas; faltavam os rótulos TEXTO A e TEXTO B antes das figuras; itens V/F partidos em dois parágrafos, agora juntos (texto 'Os texto A, B e C' é como está na prova)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "**TEXTO A**\n\n{{img:1}}"
+   ],
+   [
+    "\\{\\{img:2\\}\\}",
+    "**TEXTO B**\n\n{{img:2}}"
+   ],
+   [
+    "características\\*\\*\\\n\\\n\\*\\*estética",
+    "características estética"
+   ],
+   [
+    "autores\\*\\*\\\n\\\n\\*\\*realistas",
+    "autores realistas"
+   ],
+   [
+    "aspecto\\ de\\*\\*\\\n\\\n\\*\\*tensão",
+    "aspecto de tensão"
+   ],
+   [
+    "prosa\\*\\*\\\n\\\n\\*\\*realista/naturalista",
+    "prosa realista/naturalista"
+   ],
+   [
+    "apresentam\\*\\*\\\n\\\n\\*\\*uma\\ perspectiva",
+    "apresentam uma perspectiva"
+   ],
+   [
+    "viés\\*\\*\\\n\\\n\\*\\*determinista",
+    "viés determinista"
+   ]
+  ]
+ },
+ "P99503-Q016-ING": {
+  "motivo": "recorte conferido: tira presente, enunciado e alternativas A-E idênticos"
+ },
+ "P99503-Q017-ING": {
+  "motivo": "recorte conferido: charge presente, alternativas A-E idênticas"
+ },
+ "P99503-Q021-ING": {
+  "motivo": "recorte conferido: enunciado e alternativas A-E idênticos (texto-base não alterado)"
+ },
+ "P99503-Q022-ING": {
+  "motivo": "recorte conferido: enunciado e alternativas A-E idênticos (texto-base não alterado)"
+ },
+ "P99503-Q025-ING": {
+  "motivo": "recorte conferido: cartum presente, enunciado e alternativas A-E idênticos"
+ },
+ "P99503-Q018-ING": {
+  "motivo": "recorte conferido: alternativas idênticas; sublinhado do trecho 'We talk about mammograms and colonoscopies all the time' estava incompleto (faltava 'time') no texto e na pergunta",
+  "statement_sub": [
+   [
+    "<u>We\\ talk\\ about\\ mammograms\\ and</u>\\ <u>colonoscopies\\ all\\ the</u>\\ time,",
+    "<u>We talk about mammograms and colonoscopies all the time</u>,"
+   ],
+   [
+    "\\*\\*The\\ verb\\ tense\\ underlined\\ in\\ the\\ passage\\ \"We\\ talk\\ about\\ mammograms\\ and\\*\\*\\ <u>\\*\\*colonoscopies\\ all\\ the\\ time\"\\*\\*</u>\\ \\*\\*is\\*\\*",
+    "**The verb tense underlined in the passage \"**<u>**We talk about mammograms and colonoscopies all the time**</u>**\" is**"
+   ]
+  ]
+ },
+ "P99503-Q019-ING": {
+  "motivo": "recorte conferido: alternativas idênticas; faltava o sublinhado em 'un-' na pergunta",
+  "statement_sub": [
+   [
+    "prefix\\ un\\-\\ has",
+    "prefix <u>un</u>- has"
+   ]
+  ]
+ },
+ "P99503-Q026": {
+  "motivo": "recorte conferido: fração 3/4 estava solta em parágrafo próprio e com letras Unicode; enunciado refeito com a fração na linha",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Uma progressão aritmética (P.A) de cinco termos tem seu último termo igual a 15 e o primeiro termo é igual ao primeiro termo de uma progressão geométrica (P.G) infinita de razão** \\(\\frac{3}{4}\\) **e cuja soma vale 12. Nessas condições, considerando MA e ME, respectivamente, a média aritmética e a mediana dos termos da P.A, é correto afirmar que**"
+   ]
+  ]
+ },
+ "P99503-Q027": {
+  "motivo": "recorte conferido: pontos (0, 10), (10, 60), (-2, 24), parábola y = ax² + bx + c e alternativas A-E (frações 5/2, 15/4, 21/4) idênticos"
+ },
+ "P99503-Q028": {
+  "motivo": "recorte conferido: fórmula y = (5/6)x, 0 ≤ x ≤ 50 estava solta e em Unicode; enunciado refeito em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Dentre os pontos de coordenadas inteiras pertencentes ao segmento de reta** \\(y = \\frac{5}{6}x,\\; 0 \\leq x \\leq 50,\\) **quantos têm a ordenada que é um número divisível por 6?**"
+   ]
+  ]
+ },
+ "P99503-Q029": {
+  "motivo": "recorte conferido: segmentos AB e AC (com barra) em Unicode quebrado, raiz e expoente sem formatação, faltava ponto final em D; enunciado e alternativas B-E refeitos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Considere o triângulo ABC, retângulo em A. Sabendo-se que a medida do cateto** \\(\\overline{AB}\\) **mede 12 cm e que o ângulo formado pelo cateto** \\(\\overline{AB}\\) **e pela hipotenusa mede 60º, é correto afirmar que**"
+   ]
+  ],
+  "alternativas": {
+   "B": "o cateto \\(\\overline{AC}\\) mede 12 cm.",
+   "C": "o perímetro do triângulo ABC mede \\(12(1 + \\sqrt{3})\\) cm.",
+   "D": "a área do triângulo ABC mede \\(144\\sqrt{3}\\)cm<sup>2</sup>.",
+   "E": "a razão entre as medidas de \\(\\overline{AB}\\) e \\(\\overline{AC}\\), nesta ordem, é menor do que \\(\\frac{2}{3}\\)."
+  }
+ },
+ "P99503-Q030": {
+  "motivo": "recorte conferido: enunciado (5 cm, a cm, b cm, razão 3 : 4, volume 540 cm³) e alternativas A-E (cm²) idênticos"
+ },
+ "P99503-Q031": {
+  "motivo": "recorte conferido: matriz A=(a_ij)_2x2, casos de a_ij, A^-1, A² = aA^-1 + bI e a² − 2b + 1 estavam em Unicode; enunciado refeito em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Seja** \\(A = (a_{ij})_{2x2}\\)**, tal que** \\(a_{ij} = 1\\)**, se** \\(i = j\\)**,** \\(a_{ij} = 2\\)**, se** \\(i < j\\) **e** \\(a_{ij} = 0\\)**, se** \\(i > j\\) **e seja** \\(A^{-1}\\) **a sua inversa. Sabendo que** \\(a\\) **e** \\(b\\) **são números reais não nulos, tais que** \\(A^{2} = aA^{-1} + bI\\)**, em que** \\(I\\) **é a matriz identidade de ordem 2, podemos afirmar que** \\(a^{2} - 2b + 1\\) **é igual a**"
+   ]
+  ]
+ },
+ "P99503-Q032": {
+  "motivo": "recorte conferido: enunciado e alternativas A-E idênticos"
+ },
+ "P99503-Q033": {
+  "motivo": "recorte conferido: A tinha '1ou' colado e Unicode; B estava quebrada ('= ↔10 6'); C com Unicode; refeitas em LaTeX conforme a prova",
+  "alternativas": {
+   "A": "A negação de “\\(mdc(2,3) = 1\\) ou \\(mdc(2,3) \\neq 6\\)” é “\\(mdc(2,3) \\neq 1\\) ou \\(mdc(2,3) = 6\\)”.",
+   "B": "A negação de “\\(\\frac{3}{5} = \\frac{6}{10}\\) e \\(3.10 \\neq 6.5\\)” é “\\(\\frac{3}{5} \\neq \\frac{6}{10}\\) e \\(3.10 = 6.5\\)”.",
+   "C": "A negação de “\\((\\forall x)(x > 2 \\Rightarrow 3^{x} > 3^{2})\\)” é “\\((\\exists x)(x < 2 \\Rightarrow 3^{x} < 3^{2})\\)”."
+  }
+ },
+ "P99503-Q034": {
+  "motivo": "recorte conferido: figura do paralelepípedo presente ({{img:1}}); retas com símbolo de reta (setas) estavam com caracteres combinados quebrados; alternativas A-E refeitas em LaTeX",
+  "alternativas": {
+   "A": "A reta \\(\\overleftrightarrow{EH}\\) é perpendicular ao plano BCFG.",
+   "B": "As retas \\(\\overleftrightarrow{BF}\\) e \\(\\overleftrightarrow{CG}\\), contidas no plano BCGF, são perpendiculares ao plano ABCD.",
+   "C": "Existem dois planos que contêm a reta \\(\\overleftrightarrow{CG}\\) e que são perpendiculares ao plano ADHE.",
+   "D": "Existem dois planos que contêm a reta \\(\\overleftrightarrow{BC}\\) e que são perpendiculares ao plano ADHE.",
+   "E": "Existem dois planos perpendiculares ao plano ABCD e que contêm a reta \\(\\overleftrightarrow{GH}\\)."
+  }
+ },
+ "P99503-Q035": {
+  "motivo": "recorte conferido: enunciado e alternativas 18/20, 175/198, 162/195, 153/190, 148/186 idênticos"
+ },
+ "P99503-Q036": {
+  "motivo": "recorte conferido: conjuntos C, D, B − A e alternativas em Unicode (e 'B o conjunto' colado); refeitos em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Sejam** \\(C = A \\cup B\\) **o conjunto das dez primeiras letras de nosso alfabeto e** \\(D = A \\cap B\\) **o conjunto das vogais pertencentes ao conjunto** \\(C\\)**. Sabendo-se que** \\(B - A = \\{b, c, d, f\\}\\)**, assinale a alternativa correta.**"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(A\\) tem 7 elementos.",
+   "B": "\\(B\\) tem 6 elementos.",
+   "C": "\\(A - B\\) tem mais elementos do que \\(B - A\\).",
+   "D": "\\(A - B\\) e \\(B - A\\) têm o mesmo número de elementos.",
+   "E": "\\(A - B = \\{g, h, j\\}\\)."
+  }
+ },
+ "P99503-Q037": {
+  "motivo": "recorte conferido: afirmações I-IV em Unicode ('cos' sem espaço etc.); refeitas em LaTeX, mantendo 'co 330º' como está na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Analise as afirmações a seguir e assinale a alternativa que aponta as corretas.**\n\n**I.** \\(sen\\,30^{o} = -sen\\,930^{o}\\).\n\n**II.** \\(cos\\,30^{o} = co\\,330^{o}\\).\n\n**III.** \\(tg\\,30^{o} = tg\\,240^{o}\\).\n\n**IV.** \\(A + B > 0\\), **sendo**\n\n\\(A = (cos\\,a + cos\\,b)(cos\\,a - cos\\,b)\\) **e**\n\\(B = (sen\\,a + sen\\,b)(sen\\,a - sen\\,b)\\)."
+   ]
+  ]
+ },
+ "P99503-Q038": {
+  "motivo": "recorte conferido: número complexo z, conjugado (barra), equação 3z̄ + (z − 1)i = 1 e alternativas com raízes estavam em Unicode/fração falsa; refeitos em LaTeX",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**O módulo do número complexo** \\(z = a + bi\\)**, tal que** \\(3\\overline{z} + (z - 1)i = 1\\)**, sendo** \\(i\\) **a unidade imaginária e** \\(\\overline{z}\\) **o conjugado de** \\(z\\)**, é igual a:**"
+   ]
+  ],
+  "alternativas": {
+   "B": "\\(\\frac{\\sqrt{2}}{4}\\).",
+   "C": "\\(\\frac{\\sqrt{2}}{2}\\).",
+   "D": "\\(\\frac{\\sqrt{3}}{2}\\).",
+   "E": "\\(\\frac{\\sqrt{3}}{4}\\)."
+  }
+ },
+ "P99503-Q039": {
+  "motivo": "recorte conferido: enunciado (3 selos, 9 selos) e alternativas 84, 96, 124, 186, 219 idênticos"
+ },
+ "P99503-Q040": {
+  "motivo": "recorte conferido: retas r e s, circunferência (x − 3)² + (y + 2)² = 4 e alternativas (frações −2/5, 9/5 etc.) idênticas"
+ }
+}

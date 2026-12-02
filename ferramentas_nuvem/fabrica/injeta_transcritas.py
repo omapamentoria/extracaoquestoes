@@ -21,6 +21,7 @@ def run(pid):
                 novo=mp[str(q.get("idioma"))]; q["idioma"]=novo; q["_idioma_ok"]=True
                 q["id"]=re.sub(r"-(ING|ESP)$","",q["id"])+{"inglês":"-ING","espanhol":"-ESP"}[novo]
                 import gab_upe as _gu
+                if c.get('vestibular')=='UESB': import gab_uesb as _gu
                 _g=_gu.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"]); _o=_g.get((q["numero"],novo))
                 if _o is not None: q["gabarito"]=None if _o=="anulada" else _o; q["anulada"]=(_o=="anulada")
     import gab_upe
@@ -34,6 +35,8 @@ def run(pid):
         import gab_unemat; g=gab_unemat.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,pid)
     elif c.get("vestibular")=="UNIOESTE":
         import gab_unioeste; g=gab_unioeste.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],2 if "grupo 2" in (c.get("prova_completa_nome") or "") else None)
+    elif c.get("vestibular")=="UESB":
+        import gab_uesb; g=gab_uesb.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     elif c.get("vestibular")=="UEMA":
         import gab_uema; g=gab_uema.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
