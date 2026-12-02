@@ -28,6 +28,8 @@ def run(pid):
         import gab_puc_sp; g=gab_puc_sp.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,restart=(pid=="P7026"))
     elif c.get("vestibular")=="UFMS":
         import gab_ufms; g=gab_ufms.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
+    elif c.get("vestibular")=="UFSM":
+        import gab_ufsm; g=gab_ufsm.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],{"P8820":0,"P8821":1}.get(pid,0))
     elif c.get("vestibular")=="UNEMAT":
         import gab_unemat; g=gab_unemat.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,pid)
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])

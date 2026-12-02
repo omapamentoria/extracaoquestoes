@@ -205,6 +205,16 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+        if CAT[pid].get("vestibular")=="UFSM":   # UFSM: tabelas Questão/Alternativa (gab_ufsm.py); 38-40 repetem em espanhol e inglês (idioma marcado por mutirao_ufsm/01_idiomas+02_junta_idiomas); 2023: 1 página por prova; leitura A grava, leitura B confere
+            import gab_ufsm
+            gsm=gab_ufsm.le(R+"/"+CAT[g]["caminho"],{"P8820":0,"P8821":1}.get(pid,0))
+            if gsm!=gab_ufsm.le_b(R+"/"+CAT[g]["caminho"],{"P8820":0,"P8821":1}.get(pid,0)): P[pid].update(estado="vermelha",motivo="gab_ufsm: duas leituras diferentes"); continue
+            for x in qs:
+                o=gsm.get((x["numero"],x.get("idioma"))) or gsm.get((x["numero"],None))
+                if o is not None:
+                    x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
+                    x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
         if pid in gab_famema.TIPO:   # Famema 2022 (FGV): tabela por curso e tipo; leitura A grava, leitura B (por posicao) confere
             gf=gab_famema.le(R+"/"+CAT[g]["caminho"],bloco=gab_famema.TIPO[pid])
             for x in qs:
@@ -213,7 +223,7 @@ def gabarito():
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w!="sem gabarito"]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
-        for nome,le in ((("gab_ufms",lambda p,c:gab_ufms.le_b(p)),) if CAT[pid].get("vestibular")=="UFMS" else ())+((("gab_puc_sp",lambda p,c:gab_puc_sp.le(p,c,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((("gab_famema",lambda p,c:gab_famema.le_b(p,gab_famema.TIPO[pid])),) if pid in gab_famema.TIPO else ())+((("gab_puc",lambda p,c:gab_puc.le(p,c,pid)),) if pid in gab_puc._spec() else ())+((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+((("gab_fuvest",lambda p,c:gab_fuvest.le(p,gab_fuvest.VERSAO[pid])),) if pid in gab_fuvest.VERSAO else ())+((("gab_fcm",gab_fcm.le),) if LOTE=="fcm_mg" else ())+((("gab_uece2",gab_uece.le2),) if CAT[pid].get("vestibular")=="UECE" else ())+((("gab_faminas_b",gab_faminas.le_b),) if CAT[pid].get("vestibular")=="FAMINAS" else ())+((("gab_unemat_b",lambda p,c:gab_unemat.le_b(p,c,pid)),) if CAT[pid].get("vestibular")=="UNEMAT" else ())+((("gab_ufu",lambda p,c:UFU_MAP),) if UFU_MAP is not None else ())+((("gab_ufjf",gab_ufjf.le),("gab_ufjf_b",gab_ufjf.le_b)) if CAT[pid].get("vestibular")=="UFJF" else ())+((("gab_ufrgs_b",lambda p,c:__import__("gab_ufrgs").le_b(p,c,CAT[pid]["arquivo"])),("gab_ufrgs_a",lambda p,c:__import__("gab_ufrgs").le(p,c,CAT[pid]["arquivo"]))) if CAT[pid].get("vestibular")=="UFRGS" else ())+((("gab_uerj",gab_uerj.le),) if CAT[pid].get("vestibular")=="UERJ" else ())+((("gab_ufam_b",__import__("gab_ufam").le_b),) if CAT[pid].get("vestibular")=="UFAM" else ())+((("gab_ufla_a",__import__("gab_ufla").le),("gab_ufla_b",__import__("gab_ufla").le_b)) if CAT[pid].get("vestibular")=="UFLA" else ())+((("gab_ufgd_b",__import__("gab_ufgd").le_b),) if CAT[pid].get("vestibular")=="UFGD" else ())+((("gab_ufg_b",lambda p,c:__import__("gab_ufg").le_b(p,c)),) if CAT[pid].get("vestibular")=="UFG" else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
+        for nome,le in ((("gab_ufsm_b",lambda p,c:gab_ufsm.le_b(p,{"P8820":0,"P8821":1}.get(pid,0))),) if CAT[pid].get("vestibular")=="UFSM" else ())+((("gab_ufms",lambda p,c:gab_ufms.le_b(p)),) if CAT[pid].get("vestibular")=="UFMS" else ())+((("gab_puc_sp",lambda p,c:gab_puc_sp.le(p,c,restart=(pid=="P7026"))),) if CAT[pid].get("vestibular")=="PUC-SP" else ())+((("gab_famema",lambda p,c:gab_famema.le_b(p,gab_famema.TIPO[pid])),) if pid in gab_famema.TIPO else ())+((("gab_puc",lambda p,c:gab_puc.le(p,c,pid)),) if pid in gab_puc._spec() else ())+((("gab_unicamp",lambda p,c:gab_unicamp.le_pid(pid,p)),) if pid in gab_unicamp.VERSAO else ())+((("gab_fuvest",lambda p,c:gab_fuvest.le(p,gab_fuvest.VERSAO[pid])),) if pid in gab_fuvest.VERSAO else ())+((("gab_fcm",gab_fcm.le),) if LOTE=="fcm_mg" else ())+((("gab_uece2",gab_uece.le2),) if CAT[pid].get("vestibular")=="UECE" else ())+((("gab_faminas_b",gab_faminas.le_b),) if CAT[pid].get("vestibular")=="FAMINAS" else ())+((("gab_unemat_b",lambda p,c:gab_unemat.le_b(p,c,pid)),) if CAT[pid].get("vestibular")=="UNEMAT" else ())+((("gab_ufu",lambda p,c:UFU_MAP),) if UFU_MAP is not None else ())+((("gab_ufjf",gab_ufjf.le),("gab_ufjf_b",gab_ufjf.le_b)) if CAT[pid].get("vestibular")=="UFJF" else ())+((("gab_ufrgs_b",lambda p,c:__import__("gab_ufrgs").le_b(p,c,CAT[pid]["arquivo"])),("gab_ufrgs_a",lambda p,c:__import__("gab_ufrgs").le(p,c,CAT[pid]["arquivo"]))) if CAT[pid].get("vestibular")=="UFRGS" else ())+((("gab_uerj",gab_uerj.le),) if CAT[pid].get("vestibular")=="UERJ" else ())+((("gab_ufam_b",__import__("gab_ufam").le_b),) if CAT[pid].get("vestibular")=="UFAM" else ())+((("gab_ufla_a",__import__("gab_ufla").le),("gab_ufla_b",__import__("gab_ufla").le_b)) if CAT[pid].get("vestibular")=="UFLA" else ())+((("gab_ufgd_b",__import__("gab_ufgd").le_b),) if CAT[pid].get("vestibular")=="UFGD" else ())+((("gab_ufg_b",lambda p,c:__import__("gab_ufg").le_b(p,c)),) if CAT[pid].get("vestibular")=="UFG" else ())+(("gab_upe",gab_upe.le),("gab_enem",gab_enem.le),("gab_generico",gab_generico.le)):
             try: gg=le(R+"/"+CAT[g]["caminho"],cor)
             except (SystemExit,Exception) as e: continue
             dif=[]
@@ -401,6 +411,13 @@ def classifica():
                    [(1,7,{"biologia"}),(8,14,{"fisica"}),(15,21,{"quimica"}),(22,30,{"matematica"}),(31,35,{"geografia"}),(36,40,{"historia"}),(41,45,{"filosofia","sociologia"}),(46,50,{"ingles"} if r.get("idioma")=="inglês" else {"espanhol"}),(51,60,{"portugues","literatura"})]
                 _m=next((m_ for a_,b_,m_ in _f if a_<=_n<=b_),None)
                 if _m: sims=(X@v.T).toarray().ravel()*[m in _m for m in mats]   # ignora area_prova do extrator (cabecalho errado)
+            if CAT[r["origem_texto"].split("-")[0]].get("vestibular")=="UFSM":   # UFSM: materia pela faixa de numeros do gabarito (ensino medio/tecnicos); 2024-1: so 38-40 (idioma), o resto sem restricao de area
+                _p=r["origem_texto"].split("-")[0]; _n=r["numero"]; P_LP={"portugues","literatura"}
+                _f={"P9297":[(1,12,P_LP),(13,24,{"matematica"}),(25,38,{"fisica","quimica","biologia"}),(39,50,{"historia","geografia","filosofia","sociologia"})],
+                    "P9299":[(1,10,P_LP),(11,20,{"matematica"}),(21,26,{"biologia"}),(27,32,{"fisica"}),(33,38,{"quimica"}),(39,42,{"historia"}),(43,46,{"geografia"}),(47,48,{"filosofia"}),(49,50,{"sociologia"})]}.get(_p)
+                if _f: _m=next((m_ for a_,b_,m_ in _f if a_<=_n<=b_),None)
+                else: _m={"inglês":{"ingles"},"espanhol":{"espanhol"}}.get(r.get("idioma")) if _n>=38 else None
+                sims=(X@v.T).toarray().ravel()*([m in _m for m in mats] if _m else 1)
             top=sims.argsort()[::-1][:10]; voto=collections.Counter()
             for i in top: voto[base[i]["subassunto_codigo"]]+=sims[i]
             sub,peso=voto.most_common(1)[0]; conf=round(peso/max(1e-9,sum(voto.values())),2)

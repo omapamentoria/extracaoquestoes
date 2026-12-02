@@ -1,0 +1,703 @@
+{
+ "P9297-Q003": {
+  "motivo": "Alternativas A-E lidas no recorte (colunas misturadas na extracao); itens do enunciado com linhas partidas juntados. Texto-base do 'Texto 1' nao pertence ao recorte: ver recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\( \\) A palavra .*\\Z",
+    "( ) A palavra “semente”, que intitula o texto, é uma metáfora relacionada à “empatia”, por ser a partir desta que a “sustentabilidade” poderá nascer e crescer.\n\n( ) É necessário que se trabalhe inicialmente com a teoria sobre “sustentabilidade” para que, depois disso, ela possa virar “prática”.\n\n( ) Não há um caminho certeiro para se alcançar a “sustentabilidade”, mas há, pelo menos, duas alternativas possíveis: pensar no hoje e em nós mesmos ou focar no amanhã e na comunidade em que se vive."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – V – V."
+   ],
+   [
+    "B",
+    "F – V – V."
+   ],
+   [
+    "C",
+    "V – F – F."
+   ],
+   [
+    "D",
+    "F – F – V."
+   ],
+   [
+    "E",
+    "V – V – F."
+   ]
+  ]
+ },
+ "P9297-Q013": {
+  "motivo": "Expressao X e Y lida no recorte e transcrita em KaTeX; lixo de rodape removido; alternativas A-E reconstruidas.",
+  "statement_sub": [
+   [
+    "(?s)4\\s+→ \\*\\*Matemática\\*\\* ←.*\\Z",
+    "→ **Matemática** ←\n\nSejam \\(X = -(-4)^{3} + \\left[\\frac{-8 + (-4)^{2}}{1{,}3333\\ldots}\\right]\\) e \\(Y = \\left[\\left(\\frac{5}{2} - 2\\right)^{-5} + 3\\right]^{-1}\\), então o valor de \\(X \\cdot Y\\) é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "− \\(\\frac{58}{35}\\)."
+   ],
+   [
+    "B",
+    "1."
+   ],
+   [
+    "C",
+    "2."
+   ],
+   [
+    "D",
+    "\\(\\frac{88}{35}\\)."
+   ],
+   [
+    "E",
+    "2450."
+   ]
+  ]
+ },
+ "P9297-Q015": {
+  "motivo": "Graficos de f e g completos em img 2; o 3o item (f(2)·g(x)=0) estava como imagem (img 3) e foi transcrito; rotulos soltos removidos; itens na ordem do recorte.",
+  "statement_sub": [
+   [
+    "(?s)5\\n\\nA seguir.*\\Z",
+    "A seguir, apresentam-se os gráficos da função afim *f*(*x*) e da função quadrática *g*(*x*).\n\n{{img:2}}\n\nAnalise V (verdadeiro) ou F (falso) em cada afirmativa abaixo.\n\n( ) O produto *f*(−1)·*g*(−4) é menor que 0.\n\n( ) Para todo *x*≥0, tem-se *f*(*x*)·*g*(*x*)≥0.\n\n( ) Para todo *x*∈ℝ, tem-se *f*(2)·*g*(*x*)=0.\n\n( ) Se −2<*x*<3, então *g*(*x*)<0.\n\nA sequência correta é"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P9297-Q016": {
+  "motivo": "Figura (foto + desenho) completa; os rotulos '6 cm' ficaram fora da imagem mas o enunciado traz as medidas. Alternativas B e E estavam com pi fora de ordem.",
+  "alternativas": {
+   "B": "27π.",
+   "E": "216π."
+  }
+ },
+ "P9297-Q017": {
+  "motivo": "Graficos conferem com o recorte; removido numero de pagina solto no inicio.",
+  "statement_sub": [
+   [
+    "\\A6\\n\\n",
+    ""
+   ]
+  ]
+ },
+ "P9297-Q020": {
+  "motivo": "Tabela confere; alternativas reconstruidas lendo o recorte (duas colunas misturadas).",
+  "alternativas_lista": [
+   [
+    "A",
+    "1,21%."
+   ],
+   [
+    "B",
+    "2%."
+   ],
+   [
+    "C",
+    "6,05%."
+   ],
+   [
+    "D",
+    "12,1%."
+   ],
+   [
+    "E",
+    "17%."
+   ]
+  ]
+ },
+ "P9297-Q028": {
+  "motivo": "Alternativas reconstruidas lendo o recorte (duas colunas misturadas).",
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I e II."
+   ],
+   [
+    "B",
+    "apenas I e III."
+   ],
+   [
+    "C",
+    "apenas I e IV."
+   ],
+   [
+    "D",
+    "apenas II e IV."
+   ],
+   [
+    "E",
+    "apenas II, III e IV."
+   ]
+  ]
+ },
+ "P9297-Q036": {
+  "motivo": "Imagem (molecula) completa e texto conferem; removido numero solto '15'.",
+  "statement_sub": [
+   [
+    "\\n\\n15\\n\\n",
+    "\n\n"
+   ]
+  ]
+ },
+ "P9299-Q001": {
+  "motivo": "Alternativas A-E (3,4,5,6,7) lidas na pagina 2; texto-base reescrito com palavras partidas juntadas e numeros de linha mantidos.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir, para responder às questões 01, 02, 03 e 04.\n\nTEXTO 1\n\n**Encontro de gerações: Chorão canta hit do Supercombo em versão gerada por IA.**\n\n*Por Rafael Teixeira*\n\n01 Enquanto ainda tentamos entender os limites do uso da Inteligência Artificial na música, novos “covers” improváveis continuam surgindo. Um dos mais recentes mostra Chorão, saudoso 05 vocalista do Charlie Brown JR, cantando uma música do Supercombo. As duas bandas, formadas com 15 anos de distância, encontraram-se em uma versão de “Piloto Automático”, hit do álbum Amianto (2014), com a voz de Chorão emulada 10 com a ajuda de ferramentas de IA. A música foi compartilhada por um fã-clube no TikTok e está sendo bastante usada em trends na rede social. Nos comentários, muita gente está elogiando a cover e dizendo que a canção ficou ainda mais 15 emocionante na voz de Chorão. Vale destacar que esse tipo de criação não é uma unanimidade. Enquanto um fã de Legião Urbana pode ser processado por colocar Renato Russo para cantar um sucesso sertanejo via IA, ninguém menos que 20 Paul McCarteney disse que usou a tecnologia para trabalhar em uma música inédita dos Beatles.\n\n{{fonte:1}}\n\nAo colocarmos a palavra **música** (ℓ. 10) no plural, no trecho “A música foi compartilhada por um fã-clube no TikTok e está sendo bastante usada em trends na rede social.”, quantas outras palavras, obrigatoriamente, sofrerão variação?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "3"
+   ],
+   [
+    "B",
+    "4"
+   ],
+   [
+    "C",
+    "5"
+   ],
+   [
+    "D",
+    "6"
+   ],
+   [
+    "E",
+    "7"
+   ]
+  ]
+ },
+ "P9299-Q003": {
+  "motivo": "Extrator pegou so um fragmento; questao 03 (pagina 2) transcrita do recorte/pagina. Texto-base (Texto 1) compartilhado, ver Q001.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre a palavra **distância** (ℓ. 07), assinale V (verdadeiro) ou F (falso) em cada alternativa a seguir.\n\n( ) É uma palavra proparoxítona e, por isso, recebe acento agudo.\n\n( ) Se retirarmos o acento, a palavra em destaque muda de classe gramatical.\n\n( ) Por ter mais de duas sílabas, classifica-se como polissílaba.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – V."
+   ],
+   [
+    "B",
+    "F – V – F."
+   ],
+   [
+    "C",
+    "V – V – F."
+   ],
+   [
+    "D",
+    "V – F – F."
+   ],
+   [
+    "E",
+    "V – F – V."
+   ]
+  ]
+ },
+ "P9299-Q004": {
+  "motivo": "Extrator pegou so fragmento; questao 04 (pagina 3) transcrita. Texto-base: Texto 1 (ver Q001).",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em qual das alternativas a seguir, a frase “Vale destacar que esse tipo de criação não é uma unanimidade” (ℓs. 15-16) perde seu sentido original após a troca do verbo **destacar**?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Vale salientar que esse tipo de criação não é uma unanimidade."
+   ],
+   [
+    "B",
+    "Vale realçar que esse tipo de criação não é uma unanimidade."
+   ],
+   [
+    "C",
+    "Vale avultar que esse tipo de criação não é uma unanimidade."
+   ],
+   [
+    "D",
+    "Vale enlaçar que esse tipo de criação não é uma unanimidade."
+   ],
+   [
+    "E",
+    "Vale evidenciar que esse tipo de criação não é uma unanimidade."
+   ]
+  ]
+ },
+ "P9299-Q005": {
+  "motivo": "Enunciado misturava Q05 e Q06; reescrito so com a Q05 (cartaz como texto-base mantido); alternativas lidas no recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir, para responder às questões 05 e 06.\n\nTEXTO 2\n\n{{img:1}}\n\n{{fonte:1}}\n\nFonologia é o ramo da Linguística que estuda o sistema sonoro de um idioma. Assim, em relação aos aspectos sonoros das palavras **impacto**, **inteligência** e **trabalho**, considere as afirmações a seguir.\n\nI → Nas três palavras, há mais letras que fonemas.\n\nII → Em **impacto**, há a ocorrência de encontros vocálico e consonantal.\n\nIII → Em **inteligência**, há a ocorrência de dois dígrafos.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas II."
+   ],
+   [
+    "C",
+    "apenas III."
+   ],
+   [
+    "D",
+    "apenas I e II."
+   ],
+   [
+    "E",
+    "apenas I e III."
+   ]
+  ]
+ },
+ "P9299-Q006": {
+  "motivo": "Enunciado misturava Q05 e Q06; reescrito so com a Q06; alternativas lidas no recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir, para responder às questões 05 e 06.\n\nTEXTO 2\n\n{{img:1}}\n\n{{fonte:1}}\n\nEm relação ao título da palestra anunciada no cartaz, podemos afirmar que"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "se trata de uma frase, pois, no contexto, tem sentido completo."
+   ],
+   [
+    "B",
+    "é uma oração, pois há um sujeito simples."
+   ],
+   [
+    "C",
+    "o período é simples, pois é formado por só uma oração."
+   ],
+   [
+    "D",
+    "não é uma frase, pois não há verbo no enunciado."
+   ],
+   [
+    "E",
+    "o período é composto, pois é formado por duas orações."
+   ]
+  ]
+ },
+ "P9299-Q011": {
+  "motivo": "Enunciado cortado e sem alternativas; completado lendo a pagina 5.",
+  "statement_sub": [
+   [
+    "(?s)Considere um fabricante.*\\Z",
+    "Considere um fabricante de remédios que utiliza diferentes padrões de cápsulas para cada quantidade de medicamento inserido. O formato de cada uma delas é um cilindro circular reto, com 12 milímetros de comprimento e possui, nas duas extremidades, semiesferas com raio de 3 milímetros, acopladas perfeitamente ao cilindro. Qual o volume total dessa cápsula?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "18π mm³"
+   ],
+   [
+    "B",
+    "36π mm³"
+   ],
+   [
+    "C",
+    "72π mm³"
+   ],
+   [
+    "D",
+    "144π mm³"
+   ],
+   [
+    "E",
+    "216π mm³"
+   ]
+  ]
+ },
+ "P9299-Q013": {
+  "motivo": "Enunciado trazia a Q12 misturada; reescrito com a Q13 (matrizes em img 1 mantidas como imagem por causa das letras cursivas). Alternativas conferem.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n*I é a* matriz quadrada identidade de grau 2, *S* é a matriz inversa da transposta de *C*, ou seja, *S*=(*C<sup>t</sup>*)<sup>−1</sup> e a constante M=10, então \\(\\sqrt{det(C^{t}ISM)}\\) é:"
+   ]
+  ]
+ },
+ "P9299-Q016": {
+  "motivo": "Simbolos do dominio (img 2: R*+ e R) transcritos.",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:2\\}\\}\\n\\nSe \\*f\\* : → é",
+    "Se *f* : \\(\\mathbb{R}_{+}^{*}\\) → \\(\\mathbb{R}\\) é"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9299-Q021": {
+  "motivo": "Alternativas lidas no recorte; itens com linhas partidas juntados; numero solto removido.",
+  "statement_sub": [
+   [
+    "\\A7\\n\\n",
+    ""
+   ],
+   [
+    "(?s)\\( \\) Troncos.*\\Z",
+    "( ) Troncos, como encontrados no abacateiro, são caules geralmente ramificados na parte superior, lenhosos e resistentes.\n\n( ) Colmos, como encontrados na cana-de-açúcar, possuem nós e entrenós nítidos e sem ramificações.\n\n( ) Tubérculos, como encontrados no gengibre, são caules subterrâneos que armazenam substâncias nutritivas.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – F – V."
+   ],
+   [
+    "B",
+    "F – V – V."
+   ],
+   [
+    "C",
+    "V – V – F."
+   ],
+   [
+    "D",
+    "V – F – F."
+   ],
+   [
+    "E",
+    "F – V – F."
+   ]
+  ]
+ },
+ "P9299-Q034": {
+  "motivo": "Alternativas lidas no recorte; itens com palavras partidas juntados.",
+  "statement_sub": [
+   [
+    "(?s)\\( \\) O soro fisiológico.*\\Z",
+    "( ) O soro fisiológico é um exemplo de mistura, já que apresenta duas substâncias na composição.\n\n( ) A fórmula do cloreto de sódio é NaCl.\n\n( ) Uma embalagem com meio litro de soro fisiológico contém 4,5 gramas de cloreto de sódio.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – F – V."
+   ],
+   [
+    "B",
+    "F – V – F."
+   ],
+   [
+    "C",
+    "V – V – F."
+   ],
+   [
+    "D",
+    "V – F – F."
+   ],
+   [
+    "E",
+    "V – V – V."
+   ]
+  ]
+ },
+ "P9299-Q035": {
+  "motivo": "Imagem dos becheres com pH completa; alternativas lidas no recorte.",
+  "alternativas_lista": [
+   [
+    "A",
+    "I."
+   ],
+   [
+    "B",
+    "II."
+   ],
+   [
+    "C",
+    "III."
+   ],
+   [
+    "D",
+    "IV."
+   ],
+   [
+    "E",
+    "V."
+   ]
+  ]
+ },
+ "P9299-Q036": {
+  "motivo": "Quadro dos fatores (1-4) e itens reescritos lendo o recorte, palavras partidas juntadas (oxigenação, picadas); alternativa E lida no recorte.",
+  "statement_sub": [
+   [
+    "(?s)\\(1\\) Catalisador.*\\Z",
+    "(1) Catalisador\n\n(2) Concentração de reagentes\n\n(3) Superfície de contato\n\n(4) Temperatura\n\n( ) Uso de gravetos finos para acender, com maior facilidade, uma fogueira.\n\n( ) Aumento da disponibilidade de oxigênio para a oxigenação do corpo de um bebê, nascido prematuro, em encubadoras.\n\n( ) Formação de ferrugem em navios naufragados em águas brasileiras em menor tempo que navios naufragados nos polos Norte ou Sul.\n\n( ) Adição de bactérias que contêm enzimas na produção de iogurtes.\n\n( ) Cozimento de batatas picadas ocorre mais rapidamente que cozimento de batatas inteiras.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "4 – 2 – 3 – 1 – 4."
+   ],
+   [
+    "B",
+    "3 – 2 – 4 – 1 – 3."
+   ],
+   [
+    "C",
+    "2 – 4 – 1 – 3 – 4."
+   ],
+   [
+    "D",
+    "3 – 1 – 2 – 4 – 3."
+   ],
+   [
+    "E",
+    "1 – 3 – 4 – 2 – 1."
+   ]
+  ]
+ },
+ "P9299-Q038": {
+  "motivo": "Figura da torre de fracionamento completa; removidos 'resto' da alternativa da Q37 no inicio e numero solto '13'. Alternativas conferem (inclusive 'intemoleculares' como no original).",
+  "statement_sub": [
+   [
+    "\\A1 – 3 – 4 – 2 – 1\\.\\n\\n",
+    ""
+   ],
+   [
+    "\\n\\n13\\n\\n",
+    "\n\n"
+   ]
+  ]
+ },
+ "P9299-Q046": {
+  "motivo": "Tres mapas completos em img 1 (rotulos (1)(2)(3) ficam no texto, na ordem); removido numero solto '17'; 'municipios' corrigido para 'municípios'.",
+  "statement_sub": [
+   [
+    "\\A17\\n\\n",
+    ""
+   ],
+   [
+    "municipios",
+    "municípios"
+   ]
+  ]
+ },
+ "_fora": {},
+ "P9297-Q009": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "vir-gulados",
+    "virgulados"
+   ]
+  ]
+ },
+ "P9297-Q030": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "loco-motoras",
+    "locomotoras"
+   ]
+  ]
+ },
+ "P9297-Q040": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "tije-la",
+    "tijela"
+   ]
+  ]
+ },
+ "P9299-Q041": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "obli-terar",
+    "obliterar"
+   ]
+  ]
+ },
+ "P9299-Q043": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "Tran-formou-se",
+    "Transformou-se"
+   ],
+   [
+    "intensifi-\\s+car-se",
+    "intensificar-se"
+   ]
+  ]
+ },
+ "P9299-Q045": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "desequili-bram",
+    "desequilibram"
+   ]
+  ]
+ },
+ "P9303-Q027": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "lar-deada",
+    "lardeada"
+   ],
+   [
+    "lar-dos",
+    "lardos"
+   ]
+  ]
+ },
+ "P9305-Q006": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "húmi-cas",
+    "húmicas"
+   ]
+  ]
+ },
+ "P9305-Q008": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "fi-toterápicas",
+    "fitoterápicas"
+   ]
+  ]
+ },
+ "P9305-Q027": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "per-manecera",
+    "permanecera"
+   ],
+   [
+    "alen-cariana",
+    "alencariana"
+   ]
+  ]
+ },
+ "P9305-Q028": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "interpola-das",
+    "interpoladas"
+   ]
+  ]
+ },
+ "P9305-Q036": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "cerimonialmen-te",
+    "cerimonialmente"
+   ]
+  ]
+ },
+ "P9305-Q040-ESP": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "sinoní-mica",
+    "sinonímica"
+   ]
+  ]
+ },
+ "P9307-Q029": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "in-vocou",
+    "invocou"
+   ]
+  ]
+ },
+ "P9307-Q035": {
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "texto_sub": [
+   [
+    "simplifica-doras",
+    "simplificadoras"
+   ]
+  ]
+ },
+ "P9297-Q032": {
+  "motivo": "figura do DNA recortada inteira da página (com rótulos 1–4); lixo 'Anotações'/número de página do começo retirado; conferido no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Este ano completou 70 anos da descoberta da estrutura do DNA. Em 25 de abril de 1953, o artigo “Molecular Structure of Nucleic Acids: A Structure for Desoxyribose Nucleic Acid” (Estrutura Molecular dos Ácidos Nucleicos: A Estrutura para o Ácido Desoxirribonuleico), publicado na revista *Nature*, assinado por Watson e Crick, detalhou a estrutura tridimensional do DNA, uma macromolécula que carrega todas as características de um ser.\n\nEssa descoberta, uma das mais importantes do século XX, abriu caminho para a Biologia Molecular.\n\n{{fonte:1}}\n\n{{imgx:1}}\n\n{{fonte:2}}\n\nA partir da figura, assinale a alternativa que apresenta, corretamente, o nome das estruturas numeradas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9297_Q032_fig.png"
+  ]
+ },
+ "P9297-Q033": {
+  "motivo": "gráfico T×t recortado inteiro da página (eixos, 30, 50, 100, T(ºC), t(s)); lixo 'Anotações'/número de página retirado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico a seguir representa a variação de temperatura em função do tempo que ocorre em 1 litro de água quando aquecido por uma fonte cuja potência é constante e igual a 800 W.\n\n{{imgx:1}}\n\nDetermine a energia necessária para que a água eleve sua temperatura de 30 ºC para 80 °C."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9297_Q033_fig.png"
+  ]
+ },
+ "P9299-Q037": {
+  "motivo": "estruturas A, B e C recortadas uma a uma da página (o extrator juntou B e C numa só imagem e pôs A no enunciado); D e E mantidas; conferido no recorte",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9299_Q037_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9299_Q037_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9299_Q037_C.png"
+  ]
+ }
+}
