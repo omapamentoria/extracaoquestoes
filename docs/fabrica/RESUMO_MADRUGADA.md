@@ -67,3 +67,4 @@
 - 02/12 06:05Z: UNITAU #118 NÃO mesclado (gabarito de fonte única, hospedado por terceiro); registrado nas pendências.
 - 02/12 06:10Z: UNIUBE #119 mesclada PARCIAL (5 provas, 200 q; fora 2019, 2024.1/2024.2 sem gabarito oficial).
 - 06:04Z Merge #120 Faculdade Bela Vista (2 provas/100 q, parte 126). Verificado: ids únicos, subassunto ok, ordem ok.
+- 06:10Z Merge #121 FAI (1 prova/60 q, parte 127). Fora: 2 provas FAI 2025 sem gabarito. Aviso: #114 (já mesclado) e #118 receberam commit extra de fórmulas — conferir se o extra do #114 entrou.
