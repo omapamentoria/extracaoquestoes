@@ -169,3 +169,8 @@
 - **Entraram (3 provas completas, 185 questões):** `UERR 2021 regular - dia 1` (72; sem a versão em espanhol das Q10–18), `UERR 2023 inverno EAD - dia 1` (32), `UERR 2024 regular - dia 1` (72 + 9 do outro idioma). Gabaritos oficiais de 2023 EAD e 2024 são **preliminares** (tratados como oficiais; notas em `final/notas_gabarito_uerr.json`). 0 gabaritos do banco antigo alterados.
 - **Ficaram fora:** (1) **UERR 2022** (P8677, aplicada em 09/01/2022, 24 páginas) e (2) **UERR 2023 regular** (P8681, aplicada em 23/10/2022, 30 páginas): os dois PDFs são escaneados (sem texto) e pesados; os gabaritos oficiais existem (P8676, P8680). (3) Espanhol das Q10–18 de 2021: o gabarito oficial só traz uma coluna (inglês), não há como conferir.
 - **Recomendação:** publicar assim. Se o Matheus quiser as duas escaneadas, é leitura visual de ~100 páginas (custo alto); depois conferir os gabaritos (a grade traz 81 valores: Q1–9, inglês 10–18, espanhol 10–18, Q19–72).
+
+## UNIVAS — COMPLETA (sessão session_01LaGmkUXwZf5TVQ8cHZghVc) — PR #99 no Banco-de-questoes (sem merge)
+- **Entraram (3 provas, 165 questões, parte 105, ids 1510000+):** UNIVAS 2025, 2026 e 2027 regular - dia 1 (55 objetivas cada; redação fora). Nada ficou fora.
+- **Gabaritos:** oficiais, 2 leituras iguais, 0 anuladas, 0 do banco antigo corrigidos. 2025 é a Versão 2 (conferido pelo conteúdo); o de 2027 vem "confidencial até a publicação" (tratado como oficial, `final/notas_gabarito_univas.json`).
+- **Atenção:** classificação automática, sem conferência uma a uma. **Recomendação:** merge do PR #99 (mudança grande: 165 questões novas).

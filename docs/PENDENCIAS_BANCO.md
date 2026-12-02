@@ -152,3 +152,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - URCA: fora 2021.1 dia 1 Q41 e 2022.1 dia 1 Q23 (enunciado/prova com problema), 2021.2 (escaneada), espanhol do dia 2 (não está no Drive). Gabaritos preliminares tratados como oficiais.
 ## UERR — 02/12/2026
 - **UERR (parte 103, PR #98):** publicada parcial. 3 provas completas (2021, 2023 EAD, 2024; 185 questões). Fora: 2022 e 2023 regular (escaneadas) e o espanhol das Q10–18 de 2021 (sem gabarito). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+
+- **UNIVAS:** completa (PR #99, aguardando merge). Sem pendências.

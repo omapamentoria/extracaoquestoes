@@ -1,0 +1,239 @@
+{
+ "P7329-Q003": {
+  "motivo": "lido no recorte: 'despersonalizando' (hífen só de quebra de linha, a palavra é inteira)",
+  "texto_sub": [
+   [
+    "desperso-nalizando",
+    "despersonalizando"
+   ]
+  ]
+ },
+ "P7329-Q016": {
+  "motivo": "lido no recorte (pág. 7): 'dinamizam' (quebra de linha); 'utilizá-la', 'adaptá-la' e 'técnico-científicas' têm hífen de verdade",
+  "texto_sub": [
+   [
+    "dina-mizam",
+    "dinamizam"
+   ]
+  ]
+ },
+ "P7329-Q025": {
+  "motivo": "lido no recorte: 'autofecundam' (quebra de linha); 'relaciona-se' tem hífen de verdade",
+  "texto_sub": [
+   [
+    "autofecun-dam",
+    "autofecundam"
+   ]
+  ]
+ },
+ "P7329-Q028": {
+  "motivo": "lido no recorte: 'neurocisticercose' (3 quebras de linha)",
+  "texto_sub": [
+   [
+    "neurocisti-cercose",
+    "neurocisticercose"
+   ],
+   [
+    "neu-rocisticercose",
+    "neurocisticercose"
+   ],
+   [
+    "neuro-cisticercose",
+    "neurocisticercose"
+   ]
+  ]
+ },
+ "P7331-Q042": {
+  "motivo": "lido no recorte: 'engates' (quebra de linha); 'move-se' tem hífen de verdade",
+  "texto_sub": [
+   [
+    "en-gates",
+    "engates"
+   ]
+  ]
+ },
+ "P7329-Q018": {
+  "motivo": "conferido no recorte: 'Situação atual (2022)' e o título do gráfico são legendas do gráfico e do mapa, texto copiado fielmente; a fonte está na legenda"
+ },
+ "P7329-Q032": {
+  "motivo": "conferido no recorte: '(https://pt.khanacademy.org)' é a fonte da figura"
+ },
+ "P7329-Q034": {
+  "motivo": "conferido no recorte: '(www.products.pcc.eu)' é a fonte da figura"
+ },
+ "P7329-Q047": {
+  "motivo": "conferido no recorte: '(www.ubuy.com.br.)' é a fonte da figura"
+ },
+ "P7329-Q049": {
+  "motivo": "conferido no recorte: figura e alternativas (A: vetor nulo com 'O'; B ↑; C ←; D →; E ↓) são imagens, mantidas como imagem"
+ },
+ "P7331-Q005": {
+  "motivo": "conferido no recorte: '(https://pixabay.com.br)' é a fonte da pintura"
+ },
+ "P7331-Q020": {
+  "motivo": "conferido no recorte: 'Mapa 1' é o rótulo do primeiro mapa; o 'Mapa 2' está dentro da imagem única; fonte conferida"
+ },
+ "P7331-Q037": {
+  "motivo": "conferido no recorte: '(https://prazernagastronomia.wordpress.com)' é a fonte da figura"
+ },
+ "P7333-Q013": {
+  "motivo": "conferido no recorte: '(https://wellcomecollection.org)' é a fonte da gravura"
+ },
+ "P7333-Q050": {
+  "motivo": "conferido no recorte: figura e alternativas A–E são desenhos de ímãs, mantidos como imagem (as alternativas são as imagens 4–8)"
+ },
+ "P7329-Q035": {
+  "motivo": "o quadro é de fórmulas estruturais desenhadas; o extrator montou tabela vazia. Troquei pela imagem recortada da página 15 (conferida)",
+  "statement_sub": [
+   [
+    "(\\|[^\\n]*\\|\\n)+",
+    "{{imgx:1}}\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/univas_img/P7329-Q035.png"
+  ]
+ },
+ "P7329-Q048": {
+  "motivo": "lido no recorte: cabeçalho 'λ (× 10⁻⁹ m)'; marcação de negrito estragada pelo extrator",
+  "statement_sub": [
+   [
+    "10\\*\\*<sup>–</sup>\\*\\*<sup>9</sup>",
+    "10<sup>–9</sup>"
+   ]
+  ]
+ },
+ "P7329-Q053": {
+  "motivo": "alternativas são frações desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\( \\dfrac{5-2\\sqrt{3}}{2} \\)",
+   "B": "\\( \\dfrac{5-\\sqrt{3}}{2} \\)",
+   "C": "\\( \\dfrac{5-\\sqrt{3}}{8} \\)",
+   "D": "\\( \\dfrac{5-2\\sqrt{3}}{4} \\)",
+   "E": "\\( \\dfrac{5-\\sqrt{3}}{4} \\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7329-Q054": {
+  "motivo": "alternativas com raízes desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\( \\sqrt{23} \\) cm",
+   "B": "\\( \\sqrt{27} \\) cm",
+   "C": "\\( \\sqrt{25} \\) cm",
+   "D": "\\( \\sqrt{21} \\) cm",
+   "E": "\\( \\sqrt{29} \\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7331-Q046": {
+  "motivo": "alternativas com frações desenhadas; lidas no recorte",
+  "alternativas": {
+   "A": "\\( \\dfrac{2\\beta}{3} \\) e \\( \\dfrac{2\\beta}{2} \\)",
+   "B": "\\( \\dfrac{\\beta}{3} \\) e \\( \\dfrac{\\beta}{2} \\)",
+   "C": "\\( \\dfrac{\\beta}{2} \\) e \\( \\dfrac{\\beta}{3} \\)",
+   "D": "\\( \\dfrac{\\beta}{3} \\) e \\( \\dfrac{2\\beta}{3} \\)",
+   "E": "\\( \\dfrac{\\beta}{2} \\) e \\( \\dfrac{3\\beta}{2} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7331-Q032": {
+  "motivo": "equação lida no recorte: (ℓ) e HCO₃⁻",
+  "statement_sub": [
+   [
+    "CO<sub>2</sub>\\(g\\) \\+ H<sub>2</sub>O \\(l\\)",
+    "CO<sub>2</sub>(g) + H<sub>2</sub>O (ℓ)"
+   ],
+   [
+    "HCO<sup>–</sup><sub>3</sub>",
+    "HCO<sub>3</sub><sup>–</sup>"
+   ]
+  ]
+ },
+ "P7329-Q055": {
+  "motivo": "a questão acaba na alternativa E; 'REDAÇÃO' e os textos da proposta de redação (fora do escopo) saíram, junto das fontes da redação",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P7331-Q055": {
+  "motivo": "lido no recorte: tg β = 3/4; a questão acaba na alternativa E; texto de redação e suas fontes saíram",
+  "statement_sub": [
+   [
+    "tg β = , a área de R não ocupada pelo cubo\\n\\n(\\{\\{fonte:\\d+\\}\\}\\n\\n)+sólido",
+    "tg β = \\\\( \\\\dfrac{3}{4} \\\\), a área de R não ocupada pelo cubo sólido"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P7333-Q055": {
+  "motivo": "a questão acaba na alternativa E; texto de redação e suas fontes saíram",
+  "statement_sub": [
+   [
+    "\\n\\n(\\{\\{fonte:\\d+\\}\\}\\n\\n)+Esse reservatório",
+    "\\n\\nEsse reservatório"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": []
+ },
+ "P7333-Q032": {
+  "motivo": "lido no recorte: 'NaCℓ' (ℓ sem tradução no PDF)",
+  "texto_sub": [
+   [
+    "NaC[-]",
+    "NaCℓ"
+   ]
+  ]
+ },
+ "P7333-Q038": {
+  "motivo": "lido no recorte: 'FeCℓ₃' (ℓ sem tradução no PDF)",
+  "texto_sub": [
+   [
+    "FeC[-]",
+    "FeCℓ"
+   ]
+  ]
+ }
+}
