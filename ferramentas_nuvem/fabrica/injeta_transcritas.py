@@ -39,6 +39,8 @@ def run(pid):
         import gab_uesb; g=gab_uesb.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     elif c.get("vestibular")=="UEMS":
         import gab_uems; g=gab_uems.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
+    elif c.get("vestibular")=="PUC-RJ":   # gabarito lido das marcas do PDF com gabarito (mutirao_pucrj/gabaritos)
+        g={(int(k),None):v for k,v in json.load(open(f"{R}/ferramentas_nuvem/fabrica/mutirao_pucrj/gabaritos/{pid}.json"))["gab"].items()}
     elif c.get("vestibular")=="UEMA":
         import gab_uema; g=gab_uema.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])

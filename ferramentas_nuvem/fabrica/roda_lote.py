@@ -89,6 +89,21 @@ def gabarito():
         if P[pid]["estado"]!="verde": continue
         import injeta_transcritas; injeta_transcritas.run(pid)   # questoes que o extrator nao achou, transcritas a mao (_banco/transcricoes/<PID>.json "_novas")
         qs=json.load(open(pasta(pid)+"/questoes.json")); g=gab_id(pid); cor=CAT[pid].get("caderno") or None
+        if CAT[pid].get("vestibular")=="PUC-RJ":   # PUC-RJ: o gabarito vem marcado no PDF "com gabarito" do próprio vestibular (mutirao_pucrj/gabaritos/<PID>.json: 00_normaliza.py p/ 2021-22, 01_gabaritos_2023_2024.py)
+            _gj=f"{FA}/mutirao_pucrj/gabaritos/{pid}.json"
+            if not os.path.exists(_gj): P[pid].update(estado="vermelha",motivo="PUC-RJ: sem gabarito lido das marcas do PDF"); continue
+            gg=json.load(open(_gj))["gab"]; _num={x["numero"] for x in qs}
+            for x in qs:
+                o=gg.get(str(x["numero"]))
+                if o is not None:
+                    x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
+                    x["alertas"]=[w for w in x.get("alertas",[]) if w not in ("sem gabarito","sem gabarito (resposta esperada)")]
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+            P[pid]["gabarito"]={"leitor":"gab_pucrj (marca do PDF com gabarito do vestibular)","chaves":len(gg),"conferidas":len(qs),"divergencias":[]}
+            P[pid]["nao_extraidas"]=sorted(int(k) for k in gg if int(k) not in _num)
+            _sl=[x for x in qs if x.get("formato")!="objetiva" and gg.get(str(x["numero"]))]
+            P[pid]["sem_letra"]=[x["id"] for x in _sl]; P[pid]["sem_letra_oficial"]={x["id"]:gg[str(x["numero"])] for x in _sl}
+            continue
         if not g and pid in ("P9578","P9600"): g="P9572"   # UNICAMP 2018/2027: gabarito vem do site da Comvest (gab_unicamp.EXTRA/IMAGEM)
         if not g: P[pid].update(estado="vermelha",motivo="sem gabarito ligado no catálogo"); continue
         melhor=None
