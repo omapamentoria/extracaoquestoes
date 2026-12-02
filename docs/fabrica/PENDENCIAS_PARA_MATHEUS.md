@@ -101,3 +101,10 @@
 - **Nomes:** manhã e tarde são do mesmo dia na UFT; o nome é "UFT 2022 2022.2 manhã - dia 1" / "... tarde - dia 1" (turno vem escrito no gabarito, nada deduzido).
 - **Pergunta:** o nome por turno está bom, ou o Matheus prefere "dia 1/dia 2"? Sessão: session_01LaGmkRXBMTMeevJUB7emMh.
 - **Recomendação:** merge do PR (sem correção de gabarito do banco antigo).
+
+## UNIOESTE (fábrica v2, parte 93, ids 1270000+) — PUBLICADA PARCIAL — PR #87 no Banco-de-questoes (sem merge)
+- **Entraram (7 provas completas, 301 questões):** 2010 (2ª etapa, grupo 2), 2014 dia 1, 2015 dia 1, 2016 dia 1, 2016 dia 2 (só inglês), 2017 1ª etapa (manhã, só inglês), 2018 2ª etapa (tarde). **Publicadas sem `prova_completa` (120):** 2009, 2011, 2012, 2013 (grupo 2; 22–23 de 24) e 2017 2ª etapa (55/56).
+- **Ficaram fora:** 7 questões com alternativas desenhadas (2009 Q16/Q19, 2011 Q15/Q17, 2012 Q16, 2013 Q21, 2017 tarde Q15); 2008 (72 questões, sem o gabarito da 1ª etapa no Drive); 2018 1ª etapa (manhã: o arquivo "E1" do Drive é a prova da tarde repetida); versão em espanhol de 2016 dia 2 e 2017 manhã (não está no Drive).
+- **Nomes:** 2009–2013 "…2ª etapa, grupo 2", 2017/2018 "1ª etapa (manhã)/2ª etapa (tarde)" (como escrito nas provas; nada de "dia N" deduzido). 2018 usa gabarito PROVISÓRIO (único do Drive), tratado como oficial (`final/notas_gabarito_unioeste.json`).
+- **Gabaritos corrigidos do banco antigo:** 0. **Sessão:** session_01LaGmkRVDX5DsoZSDqyU2d8.
+- **Recomendação:** merge do PR #87; depois, se o Matheus quiser, trazer a 1ª etapa de 2008/2018 e o espanhol.
