@@ -90,3 +90,4 @@
 - 13:32Z Merge #130 UNIFAE: 1 prova (2025 regular dia 1), 40 q, gabarito oficial. Prova I discursiva fora.
 - 13:49Z Merge #131 USCS: 10 provas completas/400 q (parte 130). Fora: 2023.2 (gabarito do Drive não bate com o caderno) e 2023.1 (só discursiva). Fila A concluída; nenhuma sessão trabalhando.
 - 14:19Z Acordada: nada a mesclar; fila A/B/C esgotada e nenhuma sessão trabalhando. Desliguei a rotina horária (trig_01Skbd3csx9JgvyS7uQDnKRP) para não gastar créditos; religar quando houver mais trabalho.
+- 14:34Z Simulado lento: migração 20261202160000_catalogo_provas aplicada no Supabase (Matheus autorizou). provas_completas(): 6110 ms -> 2 ms; catálogo com 811 provas (800 completas). Falta Matheus publicar no Lovable (cache + botão 'Tente de novo' + atualização do catálogo no botão Atualizar). Desfazer: supabase/desfazer/20261202160000_catalogo_provas_desfazer.sql no repo do Lovable.
