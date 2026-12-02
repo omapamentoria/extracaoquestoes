@@ -83,3 +83,4 @@
 - 10:28Z Merge #128 UFPEL: 4 provas PAVE completas/157 q (parte 87). Atenção: P8850-Q22 pode ter gabarito oficial errado (mantido oficial). Ferramentas da sessão no ramo claude/fabrica-v2-ufpel a juntar na retomada.
 - 10:33Z Merge #84 UFMS: 9 provas completas/585 registros (483 novos), 4 provas a mais com gabaritos definitivos achados em ingresso.ufms.br; 14 anuladas; 0 gabaritos antigos corrigidos. Fora: digitais 2024/2026.
 - 10:45Z Merge #129 PUC-PR: 9 provas completas/432 q (parte 110). Gabarito = destaque da própria prova (2 leituras). Fora: 2021 (2), 2022 verão (2) alternativas embaralhadas; 2014–2020 (17) sem gabarito oficial. Nenhuma sessão ativa agora.
+- 11:19Z Acordada: sem PR de banca aberto, sem sessão trabalhando. Aguardando resposta do Matheus (UNEB 2023 revisão visual; busca de gabarito FAMINAS 2017/FMJ 2015/Humanitas 2019/UNIMES 2020).
