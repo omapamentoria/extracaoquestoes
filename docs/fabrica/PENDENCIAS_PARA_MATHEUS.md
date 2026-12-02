@@ -208,3 +208,7 @@
 - **Entraram (10 provas objetivas, Prova II, 400 questões, todas completas):** 2021 2º sem., 2022 1º e 2º sem., 2024 1º e 2º sem., 2025 1º e 2º sem., 2026 1º e 2º sem., 2027 1º sem. (`USCS 2022 1º semestre - dia 1`...). Gabarito oficial Versão 1, 0 corrigidos do banco antigo.
 - **Ficaram fora:** (a) **2023 2º sem. (P7345):** o gabarito do Drive é da *Versão 3* e não bate com o caderno (resolvi questões de inglês/matemática e deu diferente; o caderno não diz a versão) — não achei o gabarito certo na internet. (b) **2023 1º sem.:** o Drive só tem a Prova I discursiva. (c) Prova I, redação e discursivas: fora por decisão do Matheus.
 - **Recomendação:** pedir ao Matheus o PDF do gabarito oficial USCS 2023-2 da versão do caderno "Prova 2 (1).pdf" (ou o caderno Versão 3) e a Prova II de 2023-1. Ferramentas: `ferramentas_nuvem/fabrica/mutirao_uscs/`, `correcoes/uscs.json`.
+
+## USCS (02/12) — PUBLICADA PARCIAL — PR #131 (mesclado) — sessão session_01LaGmkSMwk8b6btKAerVmcL
+- Entraram: 10 provas (2021 2º sem., 2022 1º/2º, 2024 1º/2º, 2025 1º/2º, 2026 1º/2º, 2027 1º), 400 questões. Gabarito oficial da prova.
+- Fora: USCS 2023.2 (gabarito do Drive é da Versão 3 e não bate com o caderno "Prova 2 (1).pdf") e 2023.1 (Drive só tem a discursiva). Pendência: gabarito certo da USCS 2023.2.

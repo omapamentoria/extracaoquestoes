@@ -88,3 +88,4 @@
 - 12:52Z Matheus mandou pôr na pendência: UNEB 2023/24, provas sem gabarito (FAMINAS 2017, FMJ 2015, Humanitas 2019, UNIMES 2020, PUC-RS 2017V2/2019), PUC-PR 2014–2022. Descobri que USCS e UNIFAE (fila A) nunca foram abertas; listas D e E também.
 - 13:19Z Acordada: abri USCS (sessão session_01LaGmkSMwk8b6btKAerVmcL, parte 130/1950000) e UNIFAE (session_01LaGmkSbAjNfDphSrU43wZV, parte 131/1970000), que eram da fila A e nunca tinham sido abertas. Próximo livre: PARTE=132, ID_BASE=1990000.
 - 13:32Z Merge #130 UNIFAE: 1 prova (2025 regular dia 1), 40 q, gabarito oficial. Prova I discursiva fora.
+- 13:49Z Merge #131 USCS: 10 provas completas/400 q (parte 130). Fora: 2023.2 (gabarito do Drive não bate com o caderno) e 2023.1 (só discursiva). Fila A concluída; nenhuma sessão trabalhando.
