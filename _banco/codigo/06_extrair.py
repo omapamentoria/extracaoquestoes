@@ -2177,6 +2177,8 @@ for i_it, it in enumerate(itens):
             l["uso"] = "rascunho"; continue          # area de rascunho do caderno: nao e conteudo
         if P.get("vestibular") == "UFT" and re.fullmatch(r"(?i)\W*PROVA\s+DE\s+L[ÍI]NGUA\s+(inglesa|espanhola)\W*", t): l["uso"] = "titulo de idioma"; ult_linha, ult_it = l, it; continue
         mu = re.fullmatch(r"(?i)\W*L[ÍI]NGUA\s+(espanhola|francesa|inglesa)\W*", t) if (P.get("vestibular") == "UECE") and iniciou else None
+        if mu is None and P.get("vestibular") == "PUC-PR" and iniciou:      # PUC-PR (DC): "LÍNGUA ESTRANGEIRA / – INGLÊS –" e depois "– ESPANHOL –" (Q38-40 repetem)
+            mu = re.fullmatch(r"(?i)\W*[–-]\s*(ingl[êe]s|espanhol)\s*[–-]\W*", t)
         if mu:      # UECE: a mesma faixa de questoes (ex.: 78-85) vem em 3 linguas, uma depois da outra
             lg = {"e": "espanhol", "f": "francês", "i": "inglês"}[mu.group(1)[0].lower()]
             if lg not in ordem_idioma:
