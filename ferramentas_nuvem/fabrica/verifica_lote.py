@@ -16,6 +16,11 @@ def oficial(pid,nums):
     if c.get("vestibular")=="PUC-RJ":   # PUC-RJ: marcas lidas do PDF com gabarito (mutirao_pucrj/gabaritos/<PID>.json)
         import json as _j; gg=_j.load(open(R+f"/ferramentas_nuvem/fabrica/mutirao_pucrj/gabaritos/{pid}.json"))["gab"]
         return {(int(k),None):v for k,v in gg.items()}
+    if c.get("vestibular")=="PUC-RS" and (c.get("ano") or "0")<"2016":   # PUC-RS 2011-2015: releitura do PDF oficial (pdfplumber, gab_pucrs_1116.py), filtrada por dia/idioma/bloco
+        sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_pucrs"); import gab_pucrs_1116 as _gp
+        g_=_gp.le_B(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"]); idi_="espanhol" if "_ESP" in c["arquivo"] else "inglês" if "_ING" in c["arquivo"] else None
+        _gj=json.load(open(R+f"/ferramentas_nuvem/fabrica/mutirao_pucrs/gabaritos/{pid}.json"))["gab"]
+        return {(int(n),None):v for (d_,i_,n),v in g_.items() if d_==int(c["dia"]) and i_==idi_ and str(n) in _gj}
     if c.get("vestibular")=="UNEB" and pid in ("P9504","P9508","P9510"):   # UNEB: tabela do caderno (Prova 1 / Codigo 1) com ing/esp/fra repetidos (gab_uneb.py); frances nao entra no banco
         import gab_uneb
         return {k:v for k,v in gab_uneb.le_pid(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"],pid).items() if k[1]!="francês"}
