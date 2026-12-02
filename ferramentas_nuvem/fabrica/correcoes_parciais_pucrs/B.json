@@ -1,0 +1,778 @@
+{
+ "_fora": {
+  "P6798-Q003": "alternativas são diagramas vetoriais: só há 4 imagens para 5 alternativas (falta a figura da E) e o texto das alternativas está só com rótulos",
+  "P6809-Q003": "a figura dos blocos A e B está cortada no recorte (só aparecem pedaços do desenho, imagens 1 e 2, sem a parte inferior com o líquido); não dá para confirmar a figura",
+  "P6848-Q031": "o recorte traz só o final (pergunta e alternativas A–E); o enunciado desta questão (instrução, poema e afirmativas) não está no recorte, e o poema 'Encarnação' que o extrator colou na D pertence à questão seguinte",
+  "P6848-Q039": "a alternativa E está cortada no recorte (só aparecem A–D; a D estava com o texto da questão 40 colado) e não dá para ler com certeza",
+  "P6864-Q009": "a figura está incompleta: a imagem 1 traz só a seta da velocidade v; o retângulo com o campo B entrando na página (símbolo X) é desenho que não veio no recorte",
+  "P6867-Q016": "a figura da estratificação das camadas rochosas (4 camadas numeradas, itens Pré-sal/Pós-sal/Sal) é desenho vetorial que não veio como imagem (a questão não tem imagem no banco) e o recorte traz só a pergunta",
+  "P6886-Q001": "o enunciado desta questão (gráfico v x t e afirmativas I a IV) não foi extraído: o texto que veio é o da questão 2 e a imagem 1 é a Montagem 1 dela; o gráfico é desenho vetorial sem imagem no banco",
+  "P6886-Q002": "faltam as figuras das montagens 1 e 2 (a imagem Montagem 1 está presa à questão 1 e a Montagem 2 não foi extraída) e a instrução/texto inicial",
+  "P6886-Q005": "a imagem 1 traz só a reta tracejada do gráfico, sem os eixos; os eixos e rótulos (L(mm), 800, 801, 10, 110, T(ºC)) são desenho vetorial fora da imagem",
+  "P6887-Q022": "o recorte traz só a pergunta e a questão não tem o texto-base nem as alternativas extraídos; não dá para transcrever com certeza",
+  "P6887-Q024": "o recorte traz só a pergunta; instrução com linhas do trecho, texto-base e alternativas não aparecem no recorte"
+ },
+ "P6797-Q014": {
+  "motivo": "Enunciado reescrito: o extrator misturou a questão 14 com o texto da 15 (do outro quadro); mantida a instrução, texto-base, figura, afirmativas e pergunta da 14; alternativas A–E lidas da página.",
+  "enunciado_proprio": "INSTRUÇÃO: Responda à questão 14 com base nas informações, figura e afirmativas abaixo.\n\nO Brasil é o segundo maior produtor de culturas biotecnológicas do mundo, atrás somente dos Estados Unidos da América (ISAAA, 2009). Culturas biotecnológicas com ação inseticida, como o Milho Bt, produzem uma toxina chamada de Bt, que age matando especificamente insetos praga do milho. Dessa forma, é esperado que as plantas de Milho Bt promovam uma elevada mortalidade nas populações naturais de insetos praga, levando a uma diminuição dessas populações em curto prazo. Contudo, sabe-se que em longo prazo irão surgir insetos praga resistentes a esta toxina Bt. A melhor estratégia para reduzir o aparecimento destas pragas resistentes é o uso de refúgios em lavoura com Milho Bt. O refúgio pode ser definido como uma área cultivada com milho tradicional, na qual a praga alvo tenha condições de sobrevivência e de reprodução.\n\nA figura abaixo ilustra a estratégia dos refúgios.\n\n{{img:1}}\n\nSobre essa situação, afirma-se:\n\nI. A toxina Bt age como pressão de seleção para o surgimento de insetos praga sensíveis ao Bt.\n\nII. A relação que existe entre insetos tolerantes e insetos sensíveis ao Bt é a comensal.\n\nIII. O refúgio possibilita a produção de insetos praga e favorece o acasalamento ao acaso com indivíduos provenientes de áreas com plantas Bt.\n\nIV. A estratégia de utilizar refúgios reduz a probabilidade de que os insetos praga desenvolvam resistência à proteína inseticida Bt.\n\nInterpretando as informações, conclui-se que estão corretas apenas as afirmativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "I e II."
+   ],
+   [
+    "B",
+    "I e IV."
+   ],
+   [
+    "C",
+    "II e III."
+   ],
+   [
+    "D",
+    "III e IV."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ]
+ },
+ "P6798-Q008": {
+  "motivo": "Removido o '2' solto no início, o traço de underscores colado na E e o texto 'dere as informações...' que é da questão 9 (conferido na página).",
+  "statement_sub": [
+   [
+    "\\A2\\n\\n",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6798-Q009": {
+  "motivo": "Enunciado transcrito da imagem (instrução, texto-base, afirmativas I a III e pergunta) e alternativas A–E lidas da página.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 9, considere as informações e afirmativas a seguir:\n\nPlanetas, planetoides e satélites naturais que apresentam campo magnético possuem um núcleo condutor elétrico no qual, originalmente, foram induzidas correntes elétricas pelo campo magnético da estrela-mãe, as quais foram intensificadas pela autoindução, empregando a energia do movimento de rotação desses astros. O campo magnético do nosso planeta é de extrema importância para os seres vivos, pois, aprisionando uma grande parte das partículas com carga elétrica que o atingem, vindas do espaço, reduz drasticamente a radiação de fundo, que é danosa a eles.\n\nConsiderando essas informações, são feitas as seguintes afirmativas:\n\nI. As partículas aprisionadas pelo campo magnético terrestre são constituídas por núcleos de hélio, elétrons, prótons e nêutrons livres.\n\nII. As partículas aprisionadas pelo campo magnético terrestre, quando interagem com as partículas da atmosfera, podem dar origem às auroras austrais e boreais.\n\nIII. Um planeta que não apresenta campo magnético não tem correntes elétricas induzidas no seu núcleo.\n\nA(s) afirmativa(s) correta(s) é/são:",
+  "alternativas_lista": [
+   [
+    "A",
+    "I, apenas."
+   ],
+   [
+    "B",
+    "III, apenas."
+   ],
+   [
+    "C",
+    "I e II, apenas."
+   ],
+   [
+    "D",
+    "II e III, apenas."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ]
+ },
+ "P6798-Q010": {
+  "motivo": "Enunciado reordenado (texto, gráfico {{img:1}}, pergunta) e alternativas A–E lidas da página.",
+  "enunciado_proprio": "Define-se como meia-vida de um elemento radioativo o tempo necessário para que a metade dos átomos radioativos inicialmente presentes em uma amostra pura desse elemento se desintegre. Assim sendo, decorrido o tempo correspondente a uma meia-vida, o número de átomos radioativos, N, presentes na amostra será a metade do número inicial de átomos radioativos, N<sub>0</sub>.\n\nO gráfico a seguir mostra a fração de átomos radioativos, N/N<sub>0</sub>, presentes em três amostras radioativas puras, X, Y e Z, em função do tempo.\n\n{{img:1}}\n\nA alternativa que apresenta as amostras em ordem <u>crescente</u> de suas meias-vidas é:",
+  "alternativas_lista": [
+   [
+    "A",
+    "X – Y – Z"
+   ],
+   [
+    "B",
+    "X – Z – Y"
+   ],
+   [
+    "C",
+    "Y – X – Z"
+   ],
+   [
+    "D",
+    "Y – Z – X"
+   ],
+   [
+    "E",
+    "Z – X – Y"
+   ]
+  ]
+ },
+ "P6801-Q018": {
+  "motivo": "Removido o '5' solto no início, a linha de underscores e a imagem 2 (que é a tabela das alternativas); tabela transcrita como alternativas A–E (localização, paisagem, cultura). Mantido o mapa {{img:1}}.",
+  "statement_sub": [
+   [
+    "\\A5 INSTRUÇÃO",
+    "INSTRUÇÃO"
+   ],
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\n_+\\s*\\Z",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Localização no mapa: 1; paisagem: Cerrado; cultura agrícola: Trigo"
+   ],
+   [
+    "B",
+    "Localização no mapa: 2; paisagem: Caatinga; cultura agrícola: Cana-de-açúcar"
+   ],
+   [
+    "C",
+    "Localização no mapa: 2; paisagem: Cerrado; cultura agrícola: Soja"
+   ],
+   [
+    "D",
+    "Localização no mapa: 3; paisagem: Caatinga; cultura agrícola: Cana-de-açúcar"
+   ],
+   [
+    "E",
+    "Localização no mapa: 3; paisagem: Campos; cultura agrícola: Milho"
+   ]
+  ]
+ },
+ "P6804-Q038": {
+  "motivo": "Enunciado reescrito da página (instrução, trecho de 'O espelho' e os quatro itens V/F); removido o texto da questão 39 que o extrator colou e a imagem 1 (é a página inteira, não figura); alternativas A–E lidas da página.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 38, leia o seguinte trecho do conto “O espelho”, do livro *Primeiras Estórias*, de Guimarães Rosa, e as afirmativas, preenchendo os parênteses com V (verdadeiro) ou F (falso).\n\nSim, são para se ter medo, os espelhos.\n\nTemi-os, desde menino, por instintiva suspeita. Também os animais negam-se a encará-los, salvo as críveis exceções. Sou do interior, o senhor também; na nossa terra, diz-se que nunca se deve olhar em espelho às horas mortas da noite, estando-se sozinho. Porque, neles, às vezes, em lugar de nossa imagem, assombra-nos alguma outra e medonha visão. Sou, porém, positivo, um racional, piso o chão a pés e patas. Satisfazer-se com fantásticas não-explicações? – jamais. Que amedrontadora visão seria então aquela? Quem o Monstro?\n\nSendo talvez meu medo a revivescência de impressões atávicas? O espelho inspirava receio supersticioso aos primitivos, aqueles povos com a ideia de que o reflexo de uma pessoa fosse a alma.\n\n( ) O narrador demonstra conhecer crenças antigas a respeito do perigo de se mirar em um espelho.\n\n( ) Segundo essas histórias populares, nem sempre os espelhos projetam a imagem de quem se mira, podendo refletir seres assombrosos.\n\n( ) Por ser racional e realista, o narrador sente-se tranquilo em olhar-se no espelho, ciente de que não irá flagrar alguma visão medonha.\n\n( ) De acordo com as crenças, há certas horas perigosas para refletir-se no espelho, sobretudo quando se está só.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – F – F"
+   ],
+   [
+    "B",
+    "V – F – F – V"
+   ],
+   [
+    "C",
+    "V – V – F – V"
+   ],
+   [
+    "D",
+    "V – F – V – F"
+   ],
+   [
+    "E",
+    "F – F – V – V"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6804-Q040": {
+  "motivo": "Enunciado reescrito da página (instrução, poema 'Magias' completo e afirmativas I a III); alternativas A–E lidas da página.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 40, ler o poema “Magias”, de Mario Quintana, e as afirmativas.\n\nOs antigos retratos de parede  \nNão conseguem ficar por longo tempo abstratos.\n\nÀs vezes os seus olhos te fitam, obstinados.  \nPorque eles nunca se desumanizam de todo.\n\nJamais te voltes para trás de repente:  \nPoderias pegá-los em flagrante.\n\nNão, não olhes nunca!  \nO melhor é cantares cantigas loucas e sem fim...  \nSem fim e sem sentido...  \nDessas que a gente inventava para enganar a solidão  \n[dos caminhos sem lua.\n\nNeste poema, os retratos antigos\n\nI. buscam uma espécie de diálogo com o observador, porque nunca perdem a sua humanidade.\n\nII. mesmo pendurados na parede, parecem ter vida própria.\n\nIII. simbolizam um passado fantasmagórico que pode continuar aterrorizando, por isso devem ser olhados com cautela.\n\nA(s) afirmativa(s) correta(s) é/são:",
+  "alternativas_lista": [
+   [
+    "A",
+    "I, apenas."
+   ],
+   [
+    "B",
+    "II, apenas."
+   ],
+   [
+    "C",
+    "III, apenas."
+   ],
+   [
+    "D",
+    "I e III, apenas."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ]
+ },
+ "P6805-Q042": {
+  "motivo": "Alternativas lidas da página: o extrator perdeu os símbolos ≤ (as 4 primeiras saíram idênticas); removido o traço de underscores da E.",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(4 \\leq n < 7\\)"
+   ],
+   [
+    "B",
+    "\\(4 \\leq n \\leq 7\\)"
+   ],
+   [
+    "C",
+    "\\(4 < n \\leq 7\\)"
+   ],
+   [
+    "D",
+    "\\(4 < n < 7\\)"
+   ],
+   [
+    "E",
+    "\\(n \\leq 7\\)"
+   ]
+  ]
+ },
+ "P6809-Q008": {
+  "motivo": "Removidos a linha de underscores no início, o '2' solto (numeração de página) e o traço de underscores colado na E; circuito {{img:1}} conferido na página.",
+  "statement_sub": [
+   [
+    "\\A_{5,}\\s*\\n\\n",
+    ""
+   ],
+   [
+    "\n\n2\n\nLigando",
+    "\n\nLigando"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6819-Q015": {
+  "motivo": "Quadro de características (imagem T3) transcrito como tabela; a imagem 2 era a tabela das alternativas, agora transcrita como alternativas A–E; removidos os underscores e as duas imagens.",
+  "enunciado_proprio": "INSTRUÇÃO: Responder à questão 15 com base nas informações apresentadas no quadro a seguir, sobre características dos vegetais.\n\n**Características atuais de grupos vegetais**\n\n| | Vasos condutores | Sementes |\n|---|---|---|\n| Ausência | I | III |\n| Presença | II | IV |\n\nConsiderando os dados do quadro e os vegetais apresentados a seguir, conclui-se que as características estão corretamente indicadas em",
+  "alternativas_lista": [
+   [
+    "A",
+    "Musgos, hepáticas: I e III; samambaias, avencas: I e IV; coníferas, cicas: I e III"
+   ],
+   [
+    "B",
+    "Musgos, hepáticas: I e III; samambaias, avencas: II e III; coníferas, cicas: II e IV"
+   ],
+   [
+    "C",
+    "Musgos, hepáticas: I e III; samambaias, avencas: I e IV; coníferas, cicas: II e IV"
+   ],
+   [
+    "D",
+    "Musgos, hepáticas: II e IV; samambaias, avencas: II e III; coníferas, cicas: II e IV"
+   ],
+   [
+    "E",
+    "Musgos, hepáticas: II e IV; samambaias, avencas: I e IV; coníferas, cicas: I e III"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6820-Q005": {
+  "motivo": "Removidos o '1' solto no início e os rótulos de eixo (+, 0, –) soltos que pertencem à imagem dos histogramas {{img:1}}; alternativas conferidas.",
+  "statement_sub": [
+   [
+    "\\A1\\n\\n",
+    ""
+   ],
+   [
+    "\\n\\n\\+\\n\\n0\\n\\n\\+\\n\\n0\\n\\n–\\n\\n\\+\\n\\n0\\n\\n\\+\\n\\n0(?=\\n\\n\\{\\{img:1\\}\\})",
+    ""
+   ]
+  ]
+ },
+ "P6827-Q044": {
+  "motivo": "Removidos underscores iniciais e o '100√3' solto depois da figura; alternativas A–E lidas da página (frações com raiz).",
+  "statement_sub": [
+   [
+    "\\A_{5,}\\s*\\n\\n",
+    ""
+   ],
+   [
+    "\\n\\n100\\\\\\(\\\\sqrt\\{3\\}\\\\\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{100\\sqrt{3}}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{100\\sqrt{3}}{2}\\)"
+   ],
+   [
+    "C",
+    "\\(100\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{50\\sqrt{3}}{3}\\)"
+   ],
+   [
+    "E",
+    "200"
+   ]
+  ]
+ },
+ "P6827-Q049": {
+  "motivo": "Removido o rótulo '3 m' solto (já está na figura) e o underscores da E; alternativas com potências lidas da página.",
+  "statement_sub": [
+   [
+    "\n\n3 m\n\n\\{\\{img:1\\}\\}",
+    "\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(10^{4}\\)"
+   ],
+   [
+    "B",
+    "\\(10^{5}\\)"
+   ],
+   [
+    "C",
+    "\\(5 \\cdot 10^{3}\\)"
+   ],
+   [
+    "D",
+    "\\(5 \\cdot 10^{4}\\)"
+   ],
+   [
+    "E",
+    "\\(25 \\cdot 10^{4}\\)"
+   ]
+  ]
+ },
+ "P6827-Q050": {
+  "motivo": "Removido o rótulo '1 cm' solto depois da figura (já está na figura); alternativas com frações e raízes lidas da página.",
+  "statement_sub": [
+   [
+    "\\n\\n1 cm\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{\\sqrt{3}}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{\\sqrt{5}}{5}\\)"
+   ],
+   [
+    "E",
+    "1"
+   ]
+  ]
+ },
+ "P6838-Q048": {
+  "motivo": "Tabela do Imposto de Renda 2012 (imagem 1) transcrita como tabela de texto e imagem removida; removidos o '15' solto e o underscores da E.",
+  "enunciado_proprio": "A Receita Federal apresenta a tabela a seguir para o cálculo do Imposto de Renda a ser pago pelos contribuintes em 2012, na qual a base de cálculo é a renda líquida.\n\n**IMPOSTO DE RENDA - 2012**\n\n| Base de cálculo (em reais) | Alíquota | Parcela a deduzir (em reais) |\n|---|---|---|\n| Até 1637,11 | – | Isento |\n| 1637,12 a 2453,50 | 7,5% | 122,78 |\n| 2453,51 a 3271,38 | 15% | 306,80 |\n| 3271,39 a 4087,65 | 22,5% | 552,15 |\n| Acima de 4087,65 | 27,5% | 756,53 |\n\nUm contribuinte com renda líquida **x** no intervalo [3271,39; 4087,65] deve calcular o imposto a pagar **y** pela fórmula",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6843-Q023": {
+  "motivo": "Enunciado transcrito da página (instrução, afirmativas I a IV e pergunta) e alternativas A–E lidas da página.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 23, analise as afirmativas sobre os textos 1 e 2.\n\nI. Para uma adequada compreensão do texto 1, é necessário levar em conta dados contextuais, como veículo de divulgação, local e data.\n\nII. O texto 2 visa principalmente informar o leitor e fazê-lo refletir sobre fatos da atualidade.\n\nIII. O texto 1 mobiliza o humor do leitor na medida em que aborda um tema sério ilustrando-o com uma metáfora.\n\nIV. Tanto o texto 1 quanto o texto 2 podem ter sido publicados, originalmente, em jornais.\n\nEstão corretas as afirmativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "I e II, apenas."
+   ],
+   [
+    "B",
+    "I e III, apenas."
+   ],
+   [
+    "C",
+    "I, II e IV, apenas."
+   ],
+   [
+    "D",
+    "II, III e IV, apenas."
+   ],
+   [
+    "E",
+    "I, II, III e IV."
+   ]
+  ]
+ },
+ "P6843-Q024": {
+  "motivo": "A imagem 1 era a página inteira (não é figura): removida; enunciado e alternativas (duas colunas: gênero do texto 1 e do texto 2) transcritos da página.",
+  "enunciado_proprio": "Por suas características formais, por sua função e uso, os textos 1 e 2 pertencem, respectivamente, aos gêneros _________ e _________.",
+  "alternativas_lista": [
+   [
+    "A",
+    "piada – editorial"
+   ],
+   [
+    "B",
+    "cartum – artigo de opinião"
+   ],
+   [
+    "C",
+    "charge – artigo científico"
+   ],
+   [
+    "D",
+    "quadrinhos – carta do leitor"
+   ],
+   [
+    "E",
+    "caricatura – comentário político"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6843-Q026": {
+  "motivo": "Enunciado e alternativas A–E transcritos da página (o extrator só pegou a alternativa E dentro do enunciado).",
+  "enunciado_proprio": "No contexto em que foram empregados, os adjetivos “tênues” (linha 01) e “parcos” (linha 15) significam, respectivamente,",
+  "alternativas_lista": [
+   [
+    "A",
+    "“limitados” e “infelizes”."
+   ],
+   [
+    "B",
+    "“finos” e “doentios”."
+   ],
+   [
+    "C",
+    "“sutis” e “míseros”."
+   ],
+   [
+    "D",
+    "“escassos” e “exíguos”."
+   ],
+   [
+    "E",
+    "“insignificantes” e “comedidos”."
+   ]
+  ]
+ },
+ "P6848-Q036": {
+  "motivo": "Alternativas A–E lidas da página: a D estava com o texto da questão 37 (Poemeto erótico) colado e a E faltava; corrigida a quebra 'Mo- raes' no enunciado (poema e afirmativas I a III conferidos com o texto extraído).",
+  "statement_sub": [
+   [
+    "Mo- raes",
+    "Moraes"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I, apenas."
+   ],
+   [
+    "B",
+    "III, apenas."
+   ],
+   [
+    "C",
+    "I e II, apenas."
+   ],
+   [
+    "D",
+    "II e III, apenas."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ]
+ },
+ "P6848-Q040": {
+  "motivo": "O enunciado desta questão (trecho da crônica 'Pouco amor não é amor' e afirmativas I a III) estava colado na alternativa D da questão 39; reconstruído conferindo na página, com as alternativas A–E.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 40, leia o trecho da crônica “Pouco amor não é amor”, de Nelson Rodrigues.\n\nNem Balbino, nem Arlete confessariam o seguinte: – o amor de ambos nascera no cemitério. A menina acompanhava o enterro da avó. E o rapaz, que não conhecia a morta, nem a neta, estaria interessado em outro defunto. Parou um momento para espiar a sepultura aberta e o caixão que chegava. E viu Arlete, à beira do túmulo, assoando-se no lencinho amarrotado. Ela adorava a avó e estava fora de si. (...) Balbino postou-se logo atrás da pequena e, sem querer, adotou uma tristeza de falso parente, de falso conhecido. Pouco depois, estava ao lado da moça. Tudo o interessou em Arlete, inclusive a coriza. E foi aí que começou o flerte. Na saída do cemitério, Balbino juntou-se ao grupo de familiares, de amigos. Pararam todos, na porta, para as despedidas. (...) Ao apertar a mão da menina, deixou-lhe um papelzinho. Ela, ainda chorosa, teve um movimento de espanto, quase de susto.(...) Parecia-lhe uma falta de respeito a atitude de Balbino. Pensava: – “Num enterro, ora veja!”. Podia ter jogado fora ou rasgado o papelzinho. Mas guardou, sei lá por quê. Decidiu, porém: – Não telefono. Até o fim do dia, ora chorava pela avó, ora pensava em Balbino. Deitou-se cedo, mas só conseguiu pegar no sono alta madrugada. De manhã, bem cedinho, estava de pé. Escovou os dentes, lavou o rosto, imaginando: – “O telefone não deve ser do trabalho, deve ser de casa”. Durante uns dez minutos ficou matutando. Valeria a pena ou não? (...)\n\nI. A crônica revela que o amor pode surgir em lugar inusitado, mesmo que os amantes relutem em admiti-lo.\n\nII. Tematizando os costumes e os vícios da sociedade carioca, as obras de Nelson Rodrigues, em sua grande maioria, criticam os padrões de moralidade vigentes.\n\nIII. Fortemente influenciado pelo Romantismo, Nelson Rodrigues busca reconstruir os padrões de linguagem característicos desse período literário.\n\nA(s) afirmativa(s) correta(s) é/são",
+  "alternativas_lista": [
+   [
+    "A",
+    "I, apenas."
+   ],
+   [
+    "B",
+    "III, apenas."
+   ],
+   [
+    "C",
+    "I e II, apenas."
+   ],
+   [
+    "D",
+    "II e III, apenas."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ]
+ },
+ "P6849-Q042": {
+  "motivo": "Alternativas A–E lidas da página (o extrator só pegou C, D e E soltas no enunciado); mantida a figura da planificação {{img:1}}.",
+  "statement_sub": [
+   [
+    "\\n\\nC\\) 20π\\n\\nD\\) 28π\\n\\nE\\) 40π\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(10\\pi\\)"
+   ],
+   [
+    "B",
+    "\\(16\\pi\\)"
+   ],
+   [
+    "C",
+    "\\(20\\pi\\)"
+   ],
+   [
+    "D",
+    "\\(28\\pi\\)"
+   ],
+   [
+    "E",
+    "\\(40\\pi\\)"
+   ]
+  ]
+ },
+ "P6853-Q009": {
+  "motivo": "Conferido na página: texto, figura {{img:1}} e alternativas A–E estão corretos; 'condutor 1' e 'condutor 2' são os rótulos dos fios da figura e foram mantidos como legenda."
+ },
+ "P6860-Q048": {
+  "motivo": "Alternativas lidas da página (frações com raiz de 2 sobre 3, 32/3 e 64/3); removido o '8√2' solto depois da figura (era o numerador da alternativa A). Figura do cubo conferida.",
+  "statement_sub": [
+   [
+    "\\n\\n8\\\\\\(\\\\sqrt\\{2\\}\\\\\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{8\\sqrt{2}}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{16\\sqrt{2}}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{32\\sqrt{2}}{3}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{32}{3}\\)"
+   ],
+   [
+    "E",
+    "\\(\\frac{64}{3}\\)"
+   ]
+  ]
+ },
+ "P6864-Q001": {
+  "motivo": "Gráfico conferido (completo na imagem); removido o traço de underscores colado na alternativa E.",
+  "alt_sub": {
+   "E": [
+    "\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P6865-Q024": {
+  "motivo": "Alternativas A–E lidas da página (relações entre as expressões); removido o '7' solto no início (conferido na página inteira, que aparece no recorte da Q25).",
+  "statement_sub": [
+   [
+    "\\A7\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1 e 8 – equivalência."
+   ],
+   [
+    "B",
+    "2 e 4 – causa – consequência."
+   ],
+   [
+    "C",
+    "2 e 6 – todo – parte."
+   ],
+   [
+    "D",
+    "3 e 4 – geral – particular."
+   ],
+   [
+    "E",
+    "5 e 7 – proporção."
+   ]
+  ]
+ },
+ "P6865-Q025": {
+  "motivo": "Enunciado reescrito: o extrator misturou o item da questão 30 e o Texto 2 inteiro; mantida só a questão 25 (pergunta, afirmativas I a V) e alternativas A–E lidas da página; imagem 1 removida (é a página inteira).",
+  "enunciado_proprio": "Em relação à pontuação do texto, afirma-se:\n\nI. O uso de dois pontos em lugar da vírgula, na linha 08, reforçaria a coesão entre as ideias.\n\nII. O uso de vírgulas ao invés de “e”, nas linhas 03 e 14, denota que a enumeração de tópicos pode conter outros elementos.\n\nIII. Seria correto eliminar a vírgula que segue “escola”, na linha 21, pois ela é opcional.\n\nIV. Seria correto e conveniente colocar uma vírgula após “a escola”, na linha 32, para assinalar uma informação intercalada.\n\nV. As vírgulas das linhas 27 e 40 poderiam ser substituídas por ponto seguido de letra maiúscula, o que daria mais ênfase às ideias apresentadas.\n\nEstão corretas apenas as afirmativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "I e III."
+   ],
+   [
+    "B",
+    "II e IV."
+   ],
+   [
+    "C",
+    "III e V."
+   ],
+   [
+    "D",
+    "I, II e V."
+   ],
+   [
+    "E",
+    "III, IV e V."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6867-Q017": {
+  "motivo": "Enunciado e alternativas A–E transcritos da página; o extrator misturou texto da questão 18 e uma imagem (página/figura da Q16), removida.",
+  "enunciado_proprio": "Chama-se “pauta de exportações” a relação de produtos que um país exporta. Sobre esse processo, é correto afirmar que\n\nI. é importante que essa pauta tenha produtos de menor valor agregado possível.\n\nII. os países desenvolvidos agregam alta tecnologia às mercadorias exportadas.\n\nIII. os países industrializados centrais fabricam e exportam produtos da indústria de ponta.\n\nIV. México, Brasil e Argentina são países latino-americanos que fabricam e exportam matérias-primas minerais e vegetais.\n\nEstão corretas apenas as afirmativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "I e II."
+   ],
+   [
+    "B",
+    "II e III."
+   ],
+   [
+    "C",
+    "III e IV."
+   ],
+   [
+    "D",
+    "I, II e III."
+   ],
+   [
+    "E",
+    "II, III e IV."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6867-Q018": {
+  "motivo": "Enunciado reescrito: o extrator colou aqui o texto da questão 19; mantida a questão 18 (instrução, afirmativas I a IV e pergunta), com alternativas A–E lidas da página.",
+  "enunciado_proprio": "INSTRUÇÃO: Responda à questão 18 com base nas afirmativas sobre a exploração das reservas minerais no continente africano.\n\nI. O crescimento dos países africanos é impulsionado principalmente pelas exportações de recursos naturais como cobre, níquel, diamantes, ouro, petróleo e gás. O resultado dessas exportações é utilizado para melhorar a distribuição de renda e a qualidade de vida da população.\n\nII. As riquezas da África atraem a atenção das potências político-econômicas dependentes de recursos energéticos, principalmente a União Europeia, os Estados Unidos e a República Popular da China.\n\nIII. A exploração excessiva dos recursos naturais para exportação pode ser um caminho sem retorno, na medida em que o continente africano acabará despojado de recursos fundamentais ao seu futuro desenvolvimento econômico, como o petróleo e o gás natural.\n\nIV. Países como Grã-Bretanha, França, Portugal, Espanha e Bélgica, entre outros, exploraram os recursos minerais de suas colônias africanas. A independência dos países africanos, a partir dos anos 50 do século XX, alterou as condições de exploração e impulsionou o seu desenvolvimento econômico.\n\nEstão corretas apenas as afirmativas",
+  "alternativas_lista": [
+   [
+    "A",
+    "I e II."
+   ],
+   [
+    "B",
+    "I e III."
+   ],
+   [
+    "C",
+    "II e III."
+   ],
+   [
+    "D",
+    "III e IV."
+   ],
+   [
+    "E",
+    "I, II e IV."
+   ]
+  ]
+ },
+ "P6886-Q003": {
+  "motivo": "Alternativas A–E lidas da página (200, 100, 21, 20 e 19 atm); enunciado completado com o final 'aproximadamente, de'.",
+  "enunciado_proprio": "No oceano a pressão hidrostática aumenta aproximadamente uma atmosfera a cada 10 m de profundidade. Um submarino encontra-se a 200 m de profundidade, e a pressão do ar no seu interior é de uma atmosfera. Nesse contexto, pode-se concluir que a diferença da pressão entre o interior e o exterior do submarino é, aproximadamente, de",
+  "alternativas_lista": [
+   [
+    "A",
+    "200 atm"
+   ],
+   [
+    "B",
+    "100 atm"
+   ],
+   [
+    "C",
+    "21 atm"
+   ],
+   [
+    "D",
+    "20 atm"
+   ],
+   [
+    "E",
+    "19 atm"
+   ]
+  ]
+ },
+ "P6886-Q004": {
+  "motivo": "Alternativas A–E lidas da página (potências de 10) e final do enunciado completado ('aproximadamente, de').",
+  "enunciado_proprio": "Uma caixa com um litro de leite tem aproximadamente 1,0 kg de massa. Considerando g = 10 m/s<sup>2</sup>, se ela for levantada verticalmente, com velocidade constante, 10 cm em 1,0 s, a potência desenvolvida será, aproximadamente, de",
+  "alternativas_lista": [
+   [
+    "A",
+    "1,0.10<sup>2</sup> W"
+   ],
+   [
+    "B",
+    "1,0.10 W"
+   ],
+   [
+    "C",
+    "1,0.10<sup>0</sup> W"
+   ],
+   [
+    "D",
+    "1,0.10<sup>-1</sup> W"
+   ],
+   [
+    "E",
+    "1,0.10<sup>-2</sup> W"
+   ]
+  ]
+ }
+}

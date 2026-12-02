@@ -1,0 +1,684 @@
+{
+ "_fora": {
+  "P6805-Q044": "alternativa E cortada no fim da página: terceira equação do sistema E não aparece no recorte",
+  "P6853-Q007": "alternativas A-E são gráficos P×V (4 imagens extraídas para 5 opções); não dá para ligar cada imagem à sua letra com certeza",
+  "P6876-Q022": "itens I, II e III do enunciado ilegíveis (fonte do PDF) e fora do recorte da página; só aparece a pergunta e as alternativas",
+  "P6876-Q028": "item II e a pergunta final do enunciado ilegíveis (fonte do PDF) e fora do recorte da página",
+  "P6876-Q029": "item II do enunciado ilegível (fonte do PDF) e fora do recorte da página"
+ },
+ "P6798-Q001": {
+  "motivo": "raízes quadradas das alternativas eram símbolos desenhados, lidas no recorte; fim do enunciado cortado ('sintam-se imponderáveis?') completado; linha de underscores removida",
+  "statement_sub": [
+   [
+    "sintam-\\Z",
+    "sintam-se imponderáveis?"
+   ]
+  ],
+  "alternativas": {
+   "A": "v = \\(\\sqrt{2gR}\\)",
+   "B": "v = \\(\\sqrt{gR}\\)",
+   "E": "v = \\(\\sqrt{g/R}\\)"
+  }
+ },
+ "P6805-Q049": {
+  "motivo": "raiz quadrada era símbolo desenhado: a = 2\\(\\sqrt{3}\\); linha de underscores removida",
+  "statement_sub": [
+   [
+    "a = 2 \\\\\\(\\\\overline\\{3,\\}\\\\\\) calcule",
+    "a = \\(2\\sqrt{3}\\), calcule"
+   ]
+  ],
+  "alternativas": {
+   "E": "600"
+  }
+ },
+ "P6805-Q050": {
+  "motivo": "raízes e frações das alternativas eram símbolos desenhados, lidos no recorte",
+  "alternativas": {
+   "A": "\\(4\\sqrt{5}\\)",
+   "B": "\\(2\\sqrt{5}\\)",
+   "C": "\\(\\sqrt{5}\\)",
+   "D": "\\(\\frac{\\sqrt{5}}{2}\\)",
+   "E": "\\(\\frac{\\sqrt{26}}{2}\\)"
+  }
+ },
+ "P6816-Q043": {
+  "motivo": "função e produto de logaritmos eram símbolos desenhados; lidos no recorte (f(x)=3 log_2(x−2); y = log_{1/2}8 · log_4 (1/4)^2)",
+  "enunciado_proprio": "Na sala de leitura da Área de Ciência e Tecnologia, encontram-se disponíveis para leitura x revistas nacionais e y revistas estrangeiras de Matemática. O número x é o zero da função \\(f(x) = 3\\log_{2}(x-2)\\) e o número y é o valor do produto \\(\\log_{\\frac{1}{2}} 8 \\cdot \\log_{4}\\left(\\frac{1}{4}\\right)^{2}\\).\n\nAssim, o número de revistas de Matemática disponíveis na sala de leitura é"
+ },
+ "P6816-Q049": {
+  "motivo": "raízes das alternativas C, D, E eram símbolos desenhados; linha de underscores inicial removida",
+  "statement_sub": [
+   [
+    "\\A_+\\s*",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "C": "\\(\\sqrt{2}\\)",
+   "D": "\\(\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{5}\\)"
+  }
+ },
+ "P6816-Q050": {
+  "motivo": "cabeçalho da página (PUCRS, Concurso Vestibular, www) removido; enunciado reorganizado; sistemas lineares eram chaves desenhadas, lidos no recorte",
+  "enunciado_proprio": "Procurando resolver um desafio proposto em certa disciplina do curso de Nutrição, uma estudante foi à Biblioteca e encontrou em um livro o seguinte problema:\n\nUma dieta requer, para a refeição principal, 7 unidades de gordura, 9 unidades de proteínas e 16 unidades de carboidratos. Certa pessoa dispõe de 3 alimentos com os quais pode montar sua dieta.\n\nAlimento A: cada medida contém 2 unidades de gordura, 2 unidades de proteína e 4 unidades de carboidrato.\n\nAlimento B: cada medida contém 3 unidades de gordura, 1 unidade de proteína e 2 unidades de carboidrato.\n\nAlimento C: cada medida contém 1 unidade de gordura, 3 unidades de proteína e 5 unidades de carboidrato.\n\nO número de medidas que a pessoa consome dos alimentos A, B e C em sua refeição principal é representado por x, y, z, respectivamente. O sistema linear cuja solução diz quantas medidas de cada alimento deve ser consumido é _________.\n\nA estudante levou o problema para resolver com seu grupo, que chegou à seguinte resposta correta:",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{cases}2x+3y+z=1\\\\ 2x+y+3z=1\\\\ 4x+2y+5z=2\\end{cases}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{cases}2x+3y+z=0\\\\ 2x+y+3z=0\\\\ 4x+2y+5z=0\\end{cases}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{cases}2x+3y+z=7\\\\ 2x+y+3z=9\\\\ 4x+2y+5z=16\\end{cases}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{cases}2x+2y+4z=7\\\\ 3x+y+2z=9\\\\ x+3y+5z=16\\end{cases}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{cases}2x+3y+z+7=0\\\\ 2x+y+3z+9=0\\\\ 4x+2y+5z+16=0\\end{cases}\\)"
+   ]
+  ]
+ },
+ "P6827-Q042": {
+  "motivo": "fórmula dos decibéis lida no recorte; linha de underscores removida",
+  "enunciado_proprio": "Na Faculdade de Engenharia Elétrica, Arquimedes perguntou sobre a existência de um instrumento para medir a intensidade de sons. A intensidade de um som é medida na unidade conhecida por **decibel**, usando-se o instrumento denominado Decibelímetro.\n\nSe um som tem intensidade **I** (em watts por metro quadrado), seu valor correspondente, em decibéis, é obtido pela fórmula matemática \\(I_{dB} = 10\\log\\left(\\frac{I}{I_{0}}\\right)\\), onde \\(I_{0} = 10^{-12}\\) W/m\\(^{2}\\) representa a intensidade sonora de referência de um som muito fraco percebido pelo ouvido humano.\n\nSe um som é de intensidade I = 10 W/m\\(^{2}\\), então o valor correspondente, em decibéis, desse som é"
+ },
+ "P6827-Q043": {
+  "motivo": "matrizes eram colchetes desenhados; lidas no recorte",
+  "enunciado_proprio": "Numa aula de Álgebra Matricial dos cursos de Engenharia, o professor pediu que os alunos resolvessem a seguinte questão:\n\nSe \\(A = \\begin{bmatrix}1 & 2\\\\ 3 & 4\\end{bmatrix}\\), então \\(A^{2}\\) é igual a",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{bmatrix}1 & 3\\\\ 2 & 4\\end{bmatrix}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{bmatrix}1 & 4\\\\ 9 & 16\\end{bmatrix}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{bmatrix}7 & 10\\\\ 15 & 22\\end{bmatrix}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{bmatrix}5 & 11\\\\ 11 & 25\\end{bmatrix}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{bmatrix}5 & 5\\\\ 25 & 25\\end{bmatrix}\\)"
+   ]
+  ]
+ },
+ "P6827-Q048": {
+  "motivo": "função definida por partes era chave desenhada, lida no recorte; rótulos soltos E(t) e t removidos das alternativas (já estão dentro das imagens dos gráficos)",
+  "enunciado_proprio": "Num circuito elétrico em série contendo um resistor **R** e um indutor **L**, a força eletromotriz **E(t)** é definida por \\(E(t) = \\begin{cases}110, & 0 \\le t \\le 30\\\\ 0, & t > 30\\end{cases}\\)\n\nO gráfico que representa corretamente essa função é",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:1}}"
+   ],
+   [
+    "B",
+    "{{img:2}}"
+   ],
+   [
+    "C",
+    "{{img:3}}"
+   ],
+   [
+    "D",
+    "{{img:4}}"
+   ],
+   [
+    "E",
+    "{{img:5}}"
+   ]
+  ]
+ },
+ "P6831-Q001": {
+  "motivo": "vetores F1/F2 e módulos eram símbolos desenhados; lidos no recorte; rótulos soltos da figura (pino, marcas 0cm a 100cm) removidos do enunciado (a figura da régua não está como imagem extraída: texto do enunciado dá o necessário)",
+  "enunciado_proprio": "Uma régua apoiada numa superfície horizontal pode girar sobre a mesma vinculada a um pino localizado na marca de 80cm. Uma força horizontal \\(\\vec{F}_{1}\\) está sendo aplicada perpendicularmente à régua na marca de 0cm, como é mostrado na figura a seguir.\n\nSupondo-se que quaisquer forças dissipativas possam ser desprezadas, a força horizontal \\(\\vec{F}_{2}\\) que deve ser aplicada na marca de 100cm para evitar que a régua gire em torno do pino deve ter",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\left|\\vec{F}_{2}\\right| = \\frac{1}{4}\\left|\\vec{F}_{1}\\right|\\), na mesma direção e sentido de \\(\\vec{F}_{1}\\)."
+   ],
+   [
+    "B",
+    "\\(\\left|\\vec{F}_{2}\\right| = \\frac{1}{4}\\left|\\vec{F}_{1}\\right|\\), na mesma direção, mas em sentido contrário a \\(\\vec{F}_{1}\\)."
+   ],
+   [
+    "C",
+    "\\(\\left|\\vec{F}_{2}\\right| = 4\\left|\\vec{F}_{1}\\right|\\), na mesma direção e sentido de \\(\\vec{F}_{1}\\)."
+   ],
+   [
+    "D",
+    "\\(\\left|\\vec{F}_{2}\\right| = 4\\left|\\vec{F}_{1}\\right|\\), na mesma direção, mas em sentido contrário a \\(\\vec{F}_{1}\\)."
+   ],
+   [
+    "E",
+    "\\(\\left|\\vec{F}_{2}\\right| = \\left|\\vec{F}_{1}\\right|\\), na mesma direção e sentido de \\(\\vec{F}_{1}\\)."
+   ]
+  ]
+ },
+ "P6838-Q049": {
+  "motivo": "sistema com chave desenhada lido no recorte; linha de underscores removida",
+  "enunciado_proprio": "As equações \\(\\begin{cases}y - 3x = -1\\\\ y + 2x = 9\\end{cases}\\) representam as funções oferta e demanda, respectivamente, de um determinado produto, onde **x** é o preço unitário. Quando a oferta e a demanda forem iguais, o valor do preço **x** será de",
+  "alternativas": {
+   "E": "10"
+  }
+ },
+ "P6839-Q005": {
+  "motivo": "seta da equação química era símbolo desenhado (→), lida no recorte",
+  "statement_sub": [
+   [
+    "Cl<sub>2</sub>\\(g\\)[\\s-]+NaCl",
+    "Cl<sub>2</sub>(g) \\(\\rightarrow\\) NaCl"
+   ]
+  ]
+ },
+ "P6839-Q010": {
+  "motivo": "setas das equações químicas eram símbolos desenhados (→), lidas no recorte",
+  "statement_sub": [
+   [
+    "4e<sup>-</sup>[\\s-]+4OH",
+    "4e<sup>-</sup> \\(\\rightarrow\\) 4OH"
+   ],
+   [
+    "\\(aq\\)[\\s-]+Al<sub>2</sub>O<sub>3</sub>\\(s\\) \\+ 3H",
+    "(aq) \\(\\rightarrow\\) Al<sub>2</sub>O<sub>3</sub>(s) + 3H"
+   ]
+  ],
+  "alt_sub": {
+   "C": [
+    "4e<sup>-</sup>[\\s-]+4OH",
+    "4e<sup>-</sup> \\(\\rightarrow\\) 4OH"
+   ],
+   "E": [
+    "\\(s\\)[\\s-]+4 Al",
+    "(s) \\(\\rightarrow\\) 4 Al"
+   ]
+  }
+ },
+ "P6849-Q047": {
+  "motivo": "matrizes eram colchetes desenhados; lidas no recorte; linha solta '1 2 3' (primeira linha da alternativa A) removida do enunciado",
+  "statement_sub": [
+   [
+    "\\n\\n[-]*1 2 3[-]*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{bmatrix}1 & 2 & 3\\\\ 5 & 6 & 7\\end{bmatrix}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{bmatrix}1 & 2 & 3\\\\ 4 & 5 & 6\\end{bmatrix}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{bmatrix}3 & 2 & 1\\\\ 7 & 6 & 5\\end{bmatrix}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{bmatrix}3 & 2\\\\ 7 & 6\\\\ 11 & 10\\end{bmatrix}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{bmatrix}3 & 7\\\\ 2 & 6\\\\ 1 & 5\\end{bmatrix}\\)"
+   ]
+  ]
+ },
+ "P6853-Q008": {
+  "motivo": "símbolos soltos e número da questão removidos do início do enunciado; linha de underscores removida da alternativa E; circuito está na imagem",
+  "statement_sub": [
+   [
+    "\\A[\\s-0-9]*O esquema",
+    "O esquema"
+   ]
+  ],
+  "alternativas": {
+   "E": "20,0Ω 2,0A 40,0V"
+  }
+ },
+ "P6860-Q046": {
+  "motivo": "matriz era colchetes desenhados; lida no recorte",
+  "enunciado_proprio": "A matriz \\(A = \\begin{bmatrix}\\operatorname{sen} x & -\\operatorname{sen} y\\\\ \\cos x & \\cos y\\end{bmatrix}\\) tem determinante igual a"
+ },
+ "P6860-Q049": {
+  "motivo": "reticências (⋯) da soma eram símbolo desenhado; lidas no recorte; linhas de underscores removidas",
+  "enunciado_proprio": "A função \\(f: \\mathbb{R} \\to \\mathbb{R}\\) é definida por \\(f(x) = 4x - 1\\). Então, \\(S = f(1) + f(2) + f(3) + \\cdots + f(10)\\) é igual a",
+  "alternativas": {
+   "E": "420"
+  }
+ },
+ "P6871-Q043": {
+  "motivo": "frações e expoentes das alternativas eram símbolos desenhados; lidos no recorte",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(x^{2} + y^{2} = \\frac{35}{\\pi}\\)"
+   ],
+   [
+    "B",
+    "\\(x^{2} + y^{2} = \\left(\\frac{35}{\\pi}\\right)^{2}\\)"
+   ],
+   [
+    "C",
+    "\\(x^{2} + y^{2} = \\frac{70}{\\pi}\\)"
+   ],
+   [
+    "D",
+    "\\(x^{2} + y^{2} = \\left(\\frac{70}{\\pi}\\right)^{2}\\)"
+   ],
+   [
+    "E",
+    "\\(x^{2} + y^{2} = 70^{2}\\)"
+   ]
+  ]
+ },
+ "P6871-Q050": {
+  "motivo": "matrizes eram colchetes desenhados; B é matriz coluna com 4, 5, 6 (o 4 vem da camada de texto do PDF, conferido por 1·4+2·5+3·6=32 estar entre as alternativas); número solto removido",
+  "enunciado_proprio": "Dadas as matrizes \\(A = \\begin{bmatrix}1 & 2 & 3\\end{bmatrix}\\) e \\(B = \\begin{bmatrix}4\\\\ 5\\\\ 6\\end{bmatrix}\\), o determinante \\(\\det(A \\cdot B)\\) é igual a"
+ },
+ "P6876-Q023": {
+  "motivo": "alternativas A, C e D tinham letras ilegíveis (fonte do PDF); lidas no recorte; hífen de quebra desfeito; underscores removidos",
+  "alternativas": {
+   "A": "restringe a ascensão pessoal e profissional.",
+   "C": "transforma-nos em “invertebrados intelectuais”.",
+   "D": "aplica-se a indivíduos que não conseguem identificar letras e números.",
+   "E": "impossibilita a ascensão das empresas ao topo da pirâmide corporativa."
+  }
+ },
+ "P6876-Q025": {
+  "motivo": "enunciado e alternativas tinham letras ilegíveis (fonte do PDF); lidos no recorte",
+  "enunciado_proprio": "Quanto ao sentido das palavras do texto, é correto afirmar que",
+  "alternativas": {
+   "A": "“analfabeto” (linha 01) e “análises” (linha 48) têm o mesmo prefixo.",
+   "B": "“herméticos” (linha 29) e “impenetráveis” (linha 57) estão relacionadas por sinonímia.",
+   "C": "A palavra “tal” tem o mesmo sentido nas linhas 36 e 41.",
+   "D": "“facultativa” (linha 43) está empregada em sentido conotativo.",
+   "E": "“céleres” (linha 60) poderia ser substituída por seu sinônimo “exaltados”."
+  }
+ },
+ "P6876-Q027": {
+  "motivo": "alternativas tinham letras ilegíveis (fonte do PDF); lidas no recorte; underscores removidos",
+  "alternativas": {
+   "A": "“não (...) apenas ...mas” (linhas 16 e 17) – adição",
+   "B": "“Pois” (linha 41) – causa",
+   "C": "“ora...ora” (linhas 51 e 52) – alternância",
+   "D": "“Se” (linha 57) – condição",
+   "E": "“então” (linha 59) – conclusão"
+  }
+ },
+ "P6876-Q030": {
+  "motivo": "enunciado extraído trazia os textos-base inteiros (com letras ilegíveis); a pergunta é só 'Assinale a alternativa correta sobre os textos 1 e 2.'; alternativa C tinha letras ilegíveis, lida no recorte",
+  "enunciado_proprio": "Assinale a alternativa correta sobre os textos 1 e 2.",
+  "alternativas": {
+   "C": "No texto 1, pode-se depreender que o autor é um escritor renomado, o que se confirma pela utilização da palavra “escriba” (linha 10)."
+  }
+ },
+ "P6882-Q042": {
+  "motivo": "sistema e matrizes eram chaves/colchetes desenhados; lidos no recorte; underscores removidos",
+  "enunciado_proprio": "O sistema \\(\\begin{cases}2x - y = 3\\\\ -x + 2y = 4\\end{cases}\\) pode ser apresentado como",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{bmatrix}2 & -1\\\\ -1 & 2\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}3\\\\ 4\\end{bmatrix}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{bmatrix}-1 & 2\\\\ 2 & -1\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}3\\\\ 4\\end{bmatrix}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{bmatrix}-1 & 2\\\\ -1 & 2\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}3\\\\ 4\\end{bmatrix}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{bmatrix}-2 & 1\\\\ 1 & -2\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}3\\\\ 4\\end{bmatrix}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{bmatrix}-2 & 1\\\\ -1 & 2\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}3\\\\ 4\\end{bmatrix}\\)"
+   ]
+  ]
+ },
+ "P6882-Q046": {
+  "motivo": "equação e intervalos eram símbolos desenhados (raiz, colchetes, frações); lidos no recorte",
+  "enunciado_proprio": "Se \\(0 \\le x < 2\\pi\\), então o conjunto solução da equação \\(\\operatorname{sen}(x) = \\sqrt{1 - \\cos^{2} x}\\) é",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(S = \\left[0; \\frac{\\pi}{2}\\right)\\)"
+   ],
+   [
+    "B",
+    "\\(S = \\left[\\frac{\\pi}{2}; \\pi\\right]\\)"
+   ],
+   [
+    "C",
+    "\\(S = \\left[\\pi; \\frac{3\\pi}{2}\\right]\\)"
+   ],
+   [
+    "D",
+    "\\(S = [0; 2\\pi)\\)"
+   ],
+   [
+    "E",
+    "\\(S = [0; \\pi]\\)"
+   ]
+  ]
+ },
+ "P6883-Q001": {
+  "motivo": "palavra 'aplicações' quebrada por caractere estranho; fórmula do íon sulfito conferida no recorte; underscores removidos",
+  "enunciado_proprio": "O ácido sulfúrico e o hidróxido de sódio têm várias aplicações industriais. Na reação entre hidróxido de sódio e ácido sulfúrico em sistema aquoso diluído, as espécies químicas que se combinam dão origem a:",
+  "alternativas": {
+   "C": "SO<sub>3</sub><sup>−2</sup> (aq)",
+   "E": "OH<sup>−</sup> (aq)"
+  }
+ },
+ "P6883-Q004": {
+  "motivo": "hifens de quebra de linha (caractere estranho) desfeitos: medicamentos, centesimais, clorídrico",
+  "texto_sub": [
+   [
+    "(?<=\\w)[�-­]\\s+(?=\\w)",
+    ""
+   ]
+  ]
+ },
+ "P6883-Q006": {
+  "motivo": "hifens de palavras compostas (tornando-a, decompõem-se, concentrar-se) eram caractere estranho; 'Arápida' separado",
+  "texto_sub": [
+   [
+    "(?<=\\w)[�-­](?=\\w)",
+    "-"
+   ],
+   [
+    "Arápida",
+    "A rápida"
+   ]
+  ]
+ },
+ "P6883-Q007": {
+  "motivo": "setas das equações químicas eram símbolos desenhados (→), lidas no recorte; hifens de quebra de linha desfeitos; underscores removidos",
+  "texto_sub": [
+   [
+    "semi[�-­]\\s+reação",
+    "semi-reação"
+   ],
+   [
+    "(?<=\\w)[�-­]\\s+(?=\\w)",
+    ""
+   ],
+   [
+    "\\s*[�-­]+\\s*",
+    " \\(\\rightarrow\\) "
+   ],
+   [
+    "(?<=\\S)\\s*_{5,}\\s*\\Z",
+    ""
+   ]
+  ]
+ },
+ "P6883-Q008": {
+  "motivo": "hifens de quebra de linha desfeitos (desenvolvimento) e de 'cis-trans'; número de página solto antes da figura removido; underscores removidos",
+  "texto_sub": [
+   [
+    "(?<=\\w)[�-­]\\s+(?=\\w)",
+    ""
+   ],
+   [
+    "(?<=\\w)[�-­](?=\\w)",
+    "-"
+   ],
+   [
+    "\\s*\\*{0,2}_{5,}\\*{0,2}\\s*\\Z",
+    ""
+   ]
+  ],
+  "statement_sub": [
+   [
+    "\\n\\n2\\n\\n(?=\\{\\{img:1\\}\\})",
+    "\n\n"
+   ]
+  ]
+ },
+ "P6893-Q042": {
+  "motivo": "alternativas não estavam no texto extraído; lidas no recorte; resto de matriz ('1 1') removido do fim do enunciado",
+  "statement_sub": [
+   [
+    "\\s*[�-­]*1 1[�-­]*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(y = x\\)"
+   ],
+   [
+    "B",
+    "\\(y = x + 4\\)"
+   ],
+   [
+    "C",
+    "\\(y = x + 8\\)"
+   ],
+   [
+    "D",
+    "\\(y = 2x\\)"
+   ],
+   [
+    "E",
+    "\\(y = 4x\\)"
+   ]
+  ]
+ },
+ "P6893-Q043": {
+  "motivo": "matrizes eram colchetes desenhados; lidas no recorte; restos soltos removidos do enunciado",
+  "enunciado_proprio": "Dada a matriz \\(A = \\begin{bmatrix}1 & 1\\\\ 1 & 1\\end{bmatrix}\\) e a função f, definida no conjunto das matrizes 2 x 2 por \\(f(X) = X^{2} - 2X\\), então f(A) é",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{bmatrix}-1 & -1\\\\ -1 & -1\\end{bmatrix}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{bmatrix}0 & 0\\\\ 0 & 0\\end{bmatrix}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{bmatrix}1 & 1\\\\ 1 & 1\\end{bmatrix}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{bmatrix}2 & 2\\\\ 2 & 2\\end{bmatrix}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{bmatrix}3 & 3\\\\ 3 & 3\\end{bmatrix}\\)"
+   ]
+  ]
+ },
+ "P6893-Q045": {
+  "motivo": "raiz n-ésima e conjunto dos complexos eram símbolos desenhados; lidos no recorte; underscores removidos",
+  "enunciado_proprio": "Uma das soluções apresentadas por um software para \\(\\sqrt[n]{1}\\) em \\(\\mathbb{C}\\) é **i**. O menor valor possível para **n** é",
+  "alternativas": {
+   "E": "6"
+  }
+ },
+ "P6900-Q012": {
+  "motivo": "hifens de quebra de linha desfeitos (processos, parênteses) e linha partida no meio da frase juntada",
+  "texto_sub": [
+   [
+    "(?<=\\w)[�-­]\\s+(?=\\w)",
+    ""
+   ],
+   [
+    "ao seu\\n\\nentorno",
+    "ao seu entorno"
+   ],
+   [
+    "em área\\n\\nelevada",
+    "em área elevada"
+   ]
+  ]
+ },
+ "P6900-Q016": {
+  "motivo": "hifens de quebra de linha desfeitos; underscores removidos",
+  "texto_sub": [
+   [
+    "(?<=\\w)[�-­]\\s+(?=\\w)",
+    ""
+   ],
+   [
+    "\\s*\\*{0,2}_{5,}\\*{0,2}\\s*\\Z",
+    ""
+   ]
+  ]
+ },
+ "P6900-Q017": {
+  "motivo": "hifens de quebra de linha desfeitos (INCORRETO, pequeno, desapropriação, etc.); underscores removidos",
+  "texto_sub": [
+   [
+    "INCOR-\\s+RETO",
+    "INCORRETO"
+   ],
+   [
+    "(?<=\\w)[�-­]\\s+(?=\\w)",
+    ""
+   ],
+   [
+    "\\s*\\*{0,2}_{5,}\\*{0,2}\\s*\\Z",
+    ""
+   ]
+  ]
+ },
+ "P6903-Q039": {
+  "motivo": "última linha do enunciado tinha letras ilegíveis (Sobre Moacyr Scliar), lidas no recorte; underscores removidos",
+  "statement_sub": [
+   [
+    "\\n\\n[^\\n]*autor do excerto, é correto afirmar:\\Z",
+    "\n\nSobre Moacyr Scliar, autor do excerto, é correto afirmar:"
+   ]
+  ],
+  "texto_sub": [
+   [
+    "\\s*\\*{0,2}_{5,}\\*{0,2}\\s*\\Z",
+    ""
+   ]
+  ]
+ },
+ "P6903-Q040": {
+  "motivo": "letras ilegíveis no texto (objeção, embarquei, líquido, braços) e na alternativa C (insólita, ambígua, Rubião), lidas no recorte",
+  "statement_sub": [
+   [
+    "o[�-­]jeção",
+    "objeção"
+   ],
+   [
+    "em[�-­]arquei",
+    "embarquei"
+   ],
+   [
+    "l[�-­]quido",
+    "líquido"
+   ],
+   [
+    "[�-­]raços",
+    "braços"
+   ]
+  ],
+  "alt_sub": {
+   "C": [
+    [
+     "ins[�-­]+lita",
+     "insólita"
+    ],
+    [
+     "am[�-­]+gua",
+     "ambígua"
+    ],
+    [
+     "Ru[�-­]+ião",
+     "Rubião"
+    ]
+   ]
+  }
+ },
+ "P6904-Q041": {
+  "motivo": "símbolos dos conjuntos numéricos (ℕ, ℤ, ℚ, 𝕀) eram desenhados; o conjunto dos irracionais (𝕀) faltava no texto; lidos no recorte; underscores removidos",
+  "enunciado_proprio": "Em nossos trabalhos com matemática, mantemos um contato permanente com o conjunto \\(\\mathbb{R}\\) dos números reais, que possui, como subconjuntos, o conjunto \\(\\mathbb{N}\\) dos números naturais, o conjunto \\(\\mathbb{Z}\\) dos números inteiros, o \\(\\mathbb{Q}\\) dos números racionais e o \\(\\mathbb{I}\\) dos números irracionais. O conjunto dos números reais também pode ser identificado por",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\mathbb{N} \\cup \\mathbb{Z}\\)"
+   ],
+   [
+    "B",
+    "\\(\\mathbb{N} \\cup \\mathbb{Q}\\)"
+   ],
+   [
+    "C",
+    "\\(\\mathbb{Z} \\cup \\mathbb{Q}\\)"
+   ],
+   [
+    "D",
+    "\\(\\mathbb{Z} \\cup \\mathbb{I}\\)"
+   ],
+   [
+    "E",
+    "\\(\\mathbb{Q} \\cup \\mathbb{I}\\)"
+   ]
+  ]
+ },
+ "P6904-Q045": {
+  "motivo": "sistemas eram chaves desenhadas; lidos no recorte (as alternativas extraídas estavam trocadas); fração solta no fim do enunciado removida; 'consi- dere' unido",
+  "statement_sub": [
+   [
+    "consi-\\s+dere",
+    "considere"
+   ],
+   [
+    "\\s*[�-­]*\\s*\\\\\\(\\\\frac\\{x\\}\\{y\\}\\\\\\) = \\\\\\(\\\\frac\\{9\\}\\{16\\}\\\\\\)\\s*\\Z",
+    ""
+   ],
+   [
+    "sistema:[\\s-]*\\Z",
+    "sistema:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\begin{cases}\\frac{x}{y} = \\frac{9}{16}\\\\ x^{2} + y^{2} = 32\\end{cases}\\)"
+   ],
+   [
+    "B",
+    "\\(\\begin{cases}\\frac{x}{y} = \\frac{16}{9}\\\\ x^{2} + y^{2} = 32\\end{cases}\\)"
+   ],
+   [
+    "C",
+    "\\(\\begin{cases}\\frac{x}{y} = \\frac{16}{9}\\\\ x^{2} + y^{2} = 1024\\end{cases}\\)"
+   ],
+   [
+    "D",
+    "\\(\\begin{cases}\\frac{x}{y} = \\frac{9}{16}\\\\ x^{2} + y^{2} = 6400\\end{cases}\\)"
+   ],
+   [
+    "E",
+    "\\(\\begin{cases}\\frac{x}{y} = \\frac{16}{9}\\\\ x^{2} + y^{2} = 6400\\end{cases}\\)"
+   ]
+  ]
+ }
+}
