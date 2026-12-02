@@ -1887,7 +1887,7 @@ ULT_LETRA = "D" if _letras.get("D", 0) >= 5 and _letras.get("E", 0) < 0.3 * _let
 N_ALT = "ABCDE".index(ULT_LETRA) + 1
 TEM_TEXTO_PARA = any(RE_TEXTO_PARA.match(txt_puro(l)) for *_, l in _ord_l)
 if PERFIL == "auto":
-    PERFIL = "enem" if ESTILO_Q in ("questao", "questao_nb") and not TEM_TEXTO_PARA else "ssa"
+    PERFIL = "enem" if ESTILO_Q in ("questao", "questao_nb") and not TEM_TEXTO_PARA and not (P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2020") else "ssa"   # PUC-RS 2020+: tem textos-base ("INSTRUCAO: Responder as questoes de 21 a 25") -> fluxo ssa
 print(f"formato: cabeçalho={ESTILO_Q} (sequência de {_cad[ESTILO_Q][0] if ESTILO_Q else 0}, começa na {PRIMEIRA_Q}, pág. {PAG_Q1}), "
       f"alternativas={N_ALT}{' com A.' if ALT_PONTO else ''}, fluxo={PERFIL}, 'texto para as questões'={TEM_TEXTO_PARA}")
 # codigo interno de questao (simulados): no cabecalho ("QUESTAO 95  R387") e na linha logo abaixo ("196SE02BIO2019II")
@@ -2127,6 +2127,7 @@ def novo_bloco():
 
 ordem_idioma = []; passagem = 0
 PUCRS20 = P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2020"
+if PUCRS20: faixa_idioma = (1, 10); ordem_idioma[:] = ["espanhol", "inglês"]      # o 2o bloco 1-10 (Ingles) e reconhecido como "recomeco" da numeracao
 def _pucrs_idi(n):    # PUC-RS 2020+: Espanhol (1-10) e depois Ingles (1-10): o 2o bloco comeca depois que ja existe a questao 10
     return None if n > 10 else ("inglês" if any(q_["numero"] >= 10 for q_ in questoes) else "espanhol")
 if P.get("vestibular") == "UECE":       # 3 linguas em sequencia (espanhol, frances, ingles) na faixa de "Lingua Estrangeira (08 questoes: 78-85)" da capa
@@ -2155,11 +2156,16 @@ RE_INICIO_ROTULO = re.compile(r"(?i)^\W*(observe|leia|considere|analise|examine|
 def rotulo_de(i_):
     """faixa de questoes se a linha i_ comeca um rotulo de texto-base, senao None"""
     t_ = txt_puro(itens[i_]["obj"]).strip()
+    if PUCRS20:    # PUC-RS 2020+: "INSTRUCAO: Responder as questoes de 21 a 25 com base no texto 1." / "Para responder a questao 10, ..."
+        if os.environ.get("DBGR") and re.search(r"(?i)respond", t_): print("DBGR", repr(t_[:90]), ESTILO_Q)
+        _mp = re.match(r"(?i)^\W*(?:instru[çc][ãa]o\W*)?(?:para\s+)?respond\w*\s+(?:[àa]s?\s+)?quest\w*\s+(?:de\s+)?(\d{1,3})(?:\s*(?:a|e|ao|[-–])\s*(\d{1,3}))?", t_)
+        if _mp: return list(range(int(_mp.group(1)), int(_mp.group(2) or _mp.group(1)) + 1))
     mm_ = RE_TEXTO_PARA.match(t_)
     if mm_: return [int(x) for x in re.findall(r"\d{1,3}", mm_.group(3))]
     if RE_INICIO_ROTULO.match(t_): return rotulo_faixa(com_seguinte(i_))
     return None
 for i_it, it in enumerate(itens):
+    if os.environ.get("DBGR") and it["tipo"]=="linha" and re.search(r"INSTRU", txt_puro(it["obj"])): print("DBGR0", it["pg"], repr(txt_puro(it["obj"])[:70]), it["pg"] in PAGS_FORA)
     if it["pg"] in PAGS_FORA:       # redacao/instrucoes antes da 1a questao
         if it["tipo"] == "linha": it["obj"]["uso"] = "redação/instruções"
         continue
@@ -2281,7 +2287,7 @@ for i_it, it in enumerate(itens):
                         base_atual["congelado"] = True     # novo texto comeca aqui
                         base_atual = {"id": f"{PID}-T{len(textos_base) + 1}", "apos": len(questoes) - 1, **novo_bloco()}; textos_base.append(base_atual)
                     faixa = (min(nums), max(nums))
-                    base_atual["faixa"] = faixa; base_atual["idioma"] = idioma if (idioma and faixa_idioma and faixa_idioma[0] <= faixa[0] <= faixa_idioma[1]) else None
+                    base_atual["faixa"] = faixa; base_atual["idioma"] = (_pucrs_idi(faixa[0]) if (PUCRS20 and faixa[1] <= 10) else None) if PUCRS20 else (idioma if (idioma and faixa_idioma and faixa_idioma[0] <= faixa[0] <= faixa_idioma[1]) else None)
                 base_atual["partes"].append(("linha", l, it, False))
                 base_atual["caixas"][it["pg"]].append([l["x0"], l["top"], l["x1"], l["bottom"]])
                 ult_linha, ult_it = l, it
