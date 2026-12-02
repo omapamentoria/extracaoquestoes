@@ -1,0 +1,366 @@
+{
+ "P6943-Q002": {
+  "motivo": "URL da fonte do mapa estava quebrada em linhas; unida. Mapa conferido.",
+  "statement_sub": [
+   [
+    "https://image\\.slidesharecdn\\.com/oimprioromano-\\n\\n120726225338-phpapp01/95/o-imprio-romano-12-728\\.\\n\\njpg\\?cb=1343343354",
+    "https://image.slidesharecdn.com/oimprioromano-120726225338-phpapp01/95/o-imprio-romano-12-728.jpg?cb=1343343354"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6943-Q020": {
+  "motivo": "Tabela e charge conferidas com a prova; removido o número de página '8' depois das alternativas.",
+  "apos_alternativas": ""
+ },
+ "P6944-Q040": {
+  "motivo": "Corrigido o trecho 'NÃO ... nos' (fórmula falsa), espaços do texto 9, números de página/linha soltos; removido o texto da redação depois das alternativas.",
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{NÃO\\}\\{nos\\}\\\\\\) seria coerente com o ponto de vista dos autores segmentos",
+    "NÃO seria coerente com o ponto de vista dos autores nos segmentos"
+   ],
+   [
+    "Umnúcleocomunitáriomínimo,ondesócirculassem",
+    "Um núcleo comunitário mínimo, onde só circulassem"
+   ],
+   [
+    "\\n\\n14 16 Quando",
+    "\\n\\n16 Quando"
+   ],
+   [
+    "triunfantes 34 e sob",
+    "triunfantes\\n34 e sob"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6947-Q015": {
+  "motivo": "Tabela conferida com a prova; removida linha de sublinhados da alternativa D.",
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6948-Q022": {
+  "motivo": "Equação sem a seta de reação (a imagem pequena era a seta); inserido →.",
+  "statement_sub": [
+   [
+    "CO<sub>2</sub> \\+ H<sub>2</sub>O H<sup>\\+</sup>",
+    "CO<sub>2</sub> + H<sub>2</sub>O → H<sup>+</sup>"
+   ],
+   [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6948-Q025": {
+  "motivo": "Equação sem a seta de reação (a imagem pequena era a seta); inserido →.",
+  "statement_sub": [
+   [
+    "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> CH<sub>3</sub>",
+    "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → CH<sub>3</sub>"
+   ],
+   [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6948-Q031": {
+  "motivo": "Tabela de entalpias de ligação (estava como imagem cortada + rótulos soltos) transcrita; removido o número de página '8'.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nC–H  \\n410\\n\\nO–H  \\n460\\n\\nC=O  \\n800\\n\\nO=O  \\n500",
+    "| **Ligação** | **Entalpia de ligação (kJ/mol)** |\n|---|---|\n| C–H | 410 |\n| O–H | 460 |\n| C=O | 800 |\n| O=O | 500 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P6948-Q036": {
+  "motivo": "Matriz binária (espécies x características) transcrita em tabela, conforme a prova.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nc2\\n\\n0 1 1 1 0\\n\\nc3\\n\\n0 0 1 1 0\\n\\nc4\\n\\n0 0 0 1 0\\n\\nc5\\n\\n1 0 0 0 1",
+    "| Características | E<sub>1</sub> | E<sub>2</sub> | E<sub>3</sub> | E<sub>4</sub> | E<sub>5</sub> |\n|---|---|---|---|---|---|\n| c1 | 1 | 1 | 1 | 1 | 1 |\n| c2 | 0 | 1 | 1 | 1 | 0 |\n| c3 | 0 | 0 | 1 | 1 | 0 |\n| c4 | 0 | 0 | 0 | 1 | 0 |\n| c5 | 1 | 0 | 0 | 0 | 1 |"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6948-Q037": {
+  "motivo": "Gráfico e texto conferidos; removida linha de sublinhados da alternativa D.",
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6956-Q006-ESP": {
+  "motivo": "Removido o texto solto do infográfico (já está na imagem); alternativas transcritas da tabela da prova.",
+  "statement_sub": [
+   [
+    "(?s)\\*\\*TEXTO 2\\*\\*\\n\\n.*?\\{\\{img:1\\}\\}",
+    "**TEXTO 2**\n\n{{img:1}}"
+   ],
+   [
+    "(?s)\\n\\n\\{\\{img:2\\}\\}\\n\\n_+\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "EL CASCARRABIAS: guste; EL OCUPADO I: gustan; EL OCUPADO II: gusta - gusta"
+   ],
+   [
+    "B",
+    "EL CASCARRABIAS: gusta; EL OCUPADO I: gusta; EL OCUPADO II: gustan - gustan"
+   ],
+   [
+    "C",
+    "EL CASCARRABIAS: gustan; EL OCUPADO I: gustas; EL OCUPADO II: gusta - gustan"
+   ],
+   [
+    "D",
+    "EL CASCARRABIAS: gusten; EL OCUPADO I: guste; EL OCUPADO II: gustan - gusta"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6956-Q014": {
+  "motivo": "Alternativas (fórmulas) transcritas; enunciado limpo.",
+  "statement_sub": [
+   [
+    "tempo\\n\\n\\(t\\)",
+    "tempo (t)"
+   ],
+   [
+    "(?s), é\\n\\n\\{\\{img:1\\}\\}.*\\Z",
+    ", é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(Q = at + C\\), com \\(a > 0\\)"
+   ],
+   [
+    "B",
+    "\\(Q = at + C\\), com \\(a\\) em \\(\\mathbb{R}\\)"
+   ],
+   [
+    "C",
+    "\\(Q = C\\,a^{t}\\), com \\(a > 1\\)"
+   ],
+   [
+    "D",
+    "\\(Q = C\\,a^{t}\\), com \\(a\\) em \\(\\mathbb{R}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6956-Q020": {
+  "motivo": "Fórmula da sequência e alternativas B, C, D transcritas.",
+  "statement_sub": [
+   [
+    "\\*a<sub>n</sub>\\* = \\\\\\(\\\\frac\\{a_\\{n\\}_\\{−\\}_\\{1\\}\\}\\{4\\}\\\\\\) ,",
+    "\\(a_n = \\frac{a_{n-1}}{4}\\),"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "impossível de ser realizada."
+   ],
+   [
+    "B",
+    "\\(\\frac{(a_1 + a_n)\\,n}{2}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{4a_1\\left(1-\\left(\\frac{1}{4}\\right)^{n}\\right)}{3}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{4a_1}{3}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6956-Q030": {
+  "motivo": "Removidos da alternativa D o número de página e o título 'REDAÇÃO' e todo o texto de redação depois das alternativas; tirado número de página solto no texto 3.",
+  "alt_sub": {
+   "D": [
+    "\\s*10 \\*\\*R E D A Ç Ã O\\*\\*",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "statement_sub": [
+   [
+    "\\n\\n9 19 fessor",
+    "\n\n19 fessor"
+   ]
+  ]
+ },
+ "P6956-Q031": {
+  "motivo": "Removido do início do enunciado o resto da redação/temas e a instrução geral que vieram junto; mantidos gráfico e pergunta.",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?(?=O gráfico abaixo)",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6956-Q040": {
+  "motivo": "Equação reconstruída (I + II → BPA + H2O, catalisador H+ sobre a seta); cabeçalho da tabela das alternativas com Composto I e II; removidos número de página e sublinhados.",
+  "statement_sub": [
+   [
+    "\\n\\n15\\n\\n\\{\\{img:1\\}\\}\\n\\nH<sup>\\+</sup>\\n\\n\\{\\{img:2\\}\\}",
+    "\n\n{{img:1}}\n\n\\(\\xrightarrow{\\mathrm{H^{+}}}\\)\n\n{{img:2}}"
+   ],
+   [
+    "\\n\\n_{5,}\\Z",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "A": [
+    "\\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\|",
+    "| **Composto I – Função** | **Composto I – Nome** | **Composto II – Função** | **Composto II – Nome** |"
+   ],
+   "B": [
+    "\\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\|",
+    "| **Composto I – Função** | **Composto I – Nome** | **Composto II – Função** | **Composto II – Nome** |"
+   ],
+   "C": [
+    "\\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\|",
+    "| **Composto I – Função** | **Composto I – Nome** | **Composto II – Função** | **Composto II – Nome** |"
+   ],
+   "D": [
+    "\\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\| \\*\\*Função\\*\\* \\| \\*\\*Nome\\*\\* \\|",
+    "| **Composto I – Função** | **Composto I – Nome** | **Composto II – Função** | **Composto II – Nome** |"
+   ]
+  }
+ },
+ "P6956-Q041": {
+  "motivo": "Tabela (imagem) e texto conferidos; removido número de página '16' depois das alternativas.",
+  "apos_alternativas": ""
+ },
+ "P6956-Q044": {
+  "motivo": "Figura conferida; removidos 'O' soltos e número de página; removidos sublinhados da alternativa D.",
+  "statement_sub": [
+   [
+    "\\n\\nO\\n\\nO\\n\\n\\{\\{img:1\\}\\}\\n\\n17\\n\\n",
+    "\n\n{{img:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  }
+ },
+ "P6956-Q045": {
+  "motivo": "Alternativas em tabela (colunas I a IV) transcritas com a numeração; removidos rótulos soltos e sublinhados.",
+  "statement_sub": [
+   [
+    "\\n\\nI  \\nII  \\nIII\\n\\nIV\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I – fibroblastos; II – mastócitos; III – condrócitos; IV – osteoclastos"
+   ],
+   [
+    "B",
+    "I – fibroblastos; II – linfócitos; III – condroblastos; IV – osteoblastos"
+   ],
+   [
+    "C",
+    "I – linfócitos; II – mastócitos; III – condroblastos; IV – osteoblastos"
+   ],
+   [
+    "D",
+    "I – mastócitos; II – linfócitos; III – fibroblastos; IV – osteoclastos"
+   ]
+  ]
+ },
+ "P6956-Q046": {
+  "motivo": "Gráfico conferido; removido número de página '18' e sublinhados.",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n18\\n\\n",
+    "{{img:1}}\n\n"
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "\\s*_{5,}\\Z",
+    ""
+   ]
+  },
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\frac{1}{3}\\)"
+   ],
+   [
+    "B",
+    "\\(\\frac{2}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\frac{3}{4}\\)"
+   ],
+   [
+    "D",
+    "\\(\\frac{3}{8}\\)"
+   ]
+  ]
+ },
+ "_fora": {
+  "P6947-Q013": "diagrama das cidades (setas X-Y, Y-Z, Z-W) não foi extraído como imagem; sem ele a questão fica incompleta",
+  "P6956-Q032": "figura do espelho cortada: imagem extraída sem os rótulos F, C e O (nem a vela)",
+  "P6956-Q033": "figura cortada na borda esquerda: o rótulo '5 m' fica fora da imagem"
+ }
+}

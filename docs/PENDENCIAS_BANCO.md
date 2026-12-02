@@ -175,3 +175,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UNIUBE (02/12):** PR #119 (5 provas, 200 questões). Faltam 2024.1 e 2024.2 (sem gabarito oficial); 2019 só discursiva.
 
 - **Pequenas (02/12):** PRs #112 Casper, #114 Barro Branco, #115 ESPCEX, #116 UNIVESP, #117 UNP (sem Prova I), #118 UNITAU (gabarito de fonte única), #120 Bela Vista, #121 FAI (sem 2025), #123 UNIVAG; Regional/São Judas já está no banco (Anhembi 2025). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+
+## PUC-RS (sessão fábrica, 02/12/2026)
+- Publicado: 2011–2016 (V1), 2018, 2020–2024 verão (PRs #124–#126). Faltam: 2016 V2, 2017, 2019 (sem gabarito oficial); 27 questões com figura/recorte ilegível (`_fora` em `correcoes/pucrs*.json`). Detalhes em `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
