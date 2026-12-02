@@ -2159,6 +2159,7 @@ def rotulo_de(i_):
     if PUCRS20:    # PUC-RS 2020+: "INSTRUCAO: Responder as questoes de 21 a 25 com base no texto 1." / "Para responder a questao 10, ..."
         if os.environ.get("DBGR") and re.search(r"(?i)respond", t_): print("DBGR", repr(t_[:90]), ESTILO_Q)
         _mp = re.match(r"(?i)^\W*(?:instru[çc][ãa]o\W*)?(?:para\s+)?respond\w*\s+(?:[àa]s?\s+)?quest\w*\s+(?:de\s+)?(\d{1,3})(?:\s*(?:a|e|ao|[-–])\s*(\d{1,3}))?", t_)
+        if not _mp: _mp = re.match(r"(?i)^\W*(?:instru[çc][ãa]o\W*)?(?:as\s+|a\s+)?quest\w*\s+(\d{1,3})(?:\s*(?:a|e|ao|[-–])\s*(\d{1,3}))?\s+refere", t_)   # "As questoes 51 e 52 referem-se ao poema..."
         if _mp: return list(range(int(_mp.group(1)), int(_mp.group(2) or _mp.group(1)) + 1))
     mm_ = RE_TEXTO_PARA.match(t_)
     if mm_: return [int(x) for x in re.findall(r"\d{1,3}", mm_.group(3))]
