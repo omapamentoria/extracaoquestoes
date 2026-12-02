@@ -1,0 +1,80 @@
+{
+ "P7036-Q014": {
+  "motivo": "fração 1/9 lida no recorte (pág. 7); a1=36, soma=168 (E, confere com o oficial)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa comprou 4 produtos, cujos preços, em ordem crescente, formavam uma progressão aritmética de razão igual a \\(\\frac{1}{9}\\) do menor preço. Sabendo que o maior preço foi R$ 48,00, o valor total pago nessa compra foi"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7036-Q016": {
+  "motivo": "alternativas e última frase lidas no recorte (pág. 8); BDC equilátero de lado 6 → altura 3√3 (B); figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABD inscrito em uma circunferência de centro C e diâmetro AB = 12 cm, conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que o ângulo \\(A\\hat{C}D\\) mede 120°, a medida da altura do triângulo BDC relativa ao lado \\(\\overline{BC}\\) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(3\\sqrt{2}\\) cm",
+   "B": "\\(3\\sqrt{3}\\) cm",
+   "C": "\\(2\\sqrt{3}\\) cm",
+   "D": "\\(2\\sqrt{2}\\) cm",
+   "E": "\\(\\sqrt{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7036-Q018": {
+  "motivo": "fração 5/6 lida no recorte (pág. 9); 36 alunos, 30 sem agasalho (D)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma sala de aula há 6 alunos com agasalho e os demais alunos estão sem agasalho. Sorteando-se aleatoriamente um aluno dessa sala, a probabilidade de que ele esteja sem agasalho é \\(\\frac{5}{6}\\). O número de alunos dessa sala que estão sem agasalho é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7036-Q021": {
+  "motivo": "tabela de produção agrícola mantida como imagem; fonte conferida (pág. 10)"
+ },
+ "P7036-Q038": {
+  "motivo": "fração 1/20 lida no recorte (pág. 15); figuras 1 e 2 conferidas; lata de chocolate (25 cm) → 25/500 = 1/20 (E)",
+  "texto_sub": [
+   [
+    "\\A\\{\\{img:3\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "ampliação de , é",
+    "ampliação de \\(\\frac{1}{20}\\), é"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "P7036-Q040": {
+  "motivo": "'esbarrões' é quebra de linha (pág. 17); figuras e alternativas desenhadas conferidas",
+  "texto_sub": [
+   [
+    "esbar-rões",
+    "esbarrões"
+   ]
+  ]
+ }
+}

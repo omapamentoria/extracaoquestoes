@@ -1,0 +1,241 @@
+{
+ "P7325-Q001": {
+  "motivo": "artigo de Januária Alves depois da E (pág. 3) virou texto-base das Q2-3; anúncio conferido (fonte no texto)",
+  "apos_alternativas": "",
+  "fontes": [],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*Leia o trecho do artigo.*$",
+    ""
+   ]
+  },
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ]
+ },
+ "P7325-Q003": {
+  "motivo": "poema de Adélia Prado depois da E (págs. 3-4) virou texto-base das Q4-5",
+  "apos_alternativas": "",
+  "texto_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(www.nexojornal.com.br, 06.06.2024. Adaptado.)"
+  ]
+ },
+ "P7325-Q010": {
+  "motivo": "tirinha conferida (fonte no texto)"
+ },
+ "P7325-Q016": {
+  "motivo": "tirinha conferida (fonte no texto)"
+ },
+ "P7325-Q023": {
+  "motivo": "gráficos (exportações e participação do Vale) conferidos no recorte (pág. 8); tabela vazia do extrator apagada",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\|  \\|.*?\\|  \\|\\n\\n(?=\\{\\{img:2\\}\\})",
+    "\n\n"
+   ]
+  ]
+ },
+ "P7325-Q035": {
+  "motivo": "'carencial' é quebra de linha",
+  "texto_sub": [
+   [
+    "caren-cial",
+    "carencial"
+   ]
+  ]
+ },
+ "P7325-Q045": {
+  "motivo": "estrutura do éster conferida; hidrólise dá ácido pentanoico C5H10O2 (B)"
+ },
+ "P7325-Q048": {
+  "motivo": "figura conferida no recorte; texto da fonte/legenda solto no enunciado"
+ },
+ "P7325-Q050": {
+  "motivo": "figura conferida no recorte; texto da fonte/legenda solto no enunciado"
+ },
+ "P7325-Q051": {
+  "motivo": "figura conferida no recorte; texto da fonte/legenda solto no enunciado"
+ },
+ "P7325-Q056": {
+  "motivo": "enunciado lido no recorte (pág. 20): ângulos, tg α = 2/3; AC deve crescer 6 cm (C)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, ABC é um triângulo retângulo em que \\(C\\hat{A}B\\) é reto e \\(A\\hat{C}B\\) tem medida α.\n\n{{img:1}}\n\nSabe-se que \\(\\operatorname{tg}\\,\\alpha = \\frac{2}{3}\\). Ao aumentar em 4 cm a medida do lado \\(\\overline{AB}\\), o valor que deve ser adicionado à medida do lado \\(\\overline{AC}\\) para que o triângulo resultante seja semelhante ao triângulo ABC é"
+   ]
+  ]
+ },
+ "P7325-Q057": {
+  "motivo": "alternativas lidas no recorte (pág. 20): 1/3 s, 1 s, 1/2 s, 2 s, 1/4 s; distância 10,5 m / 31,5 m/s = 1/3 s (A)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\) s",
+   "B": "1 s",
+   "C": "\\(\\frac{1}{2}\\) s",
+   "D": "2 s",
+   "E": "\\(\\frac{1}{4}\\) s"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7325-Q060": {
+  "motivo": "alternativas lidas no recorte (pág. 22): 1/72, 1/36, 1/216, 1/6, 1/108; (1,3,5) e (2,4,6) → 2/216 = 1/108 (E); texto, fontes e título da REDAÇÃO apagados",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "\\(\\frac{1}{72}\\)",
+   "B": "\\(\\frac{1}{36}\\)",
+   "C": "\\(\\frac{1}{216}\\)",
+   "D": "\\(\\frac{1}{6}\\)",
+   "E": "\\(\\frac{1}{108}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7327-Q020": {
+  "motivo": "'restituídas' é quebra de linha",
+  "texto_sub": [
+   [
+    "resti-tuídas",
+    "restituídas"
+   ]
+  ]
+ },
+ "P7327-Q031": {
+  "motivo": "'Pomerânia' é quebra de linha",
+  "texto_sub": [
+   [
+    "Pomerâ-nia",
+    "Pomerânia"
+   ]
+  ]
+ },
+ "P7327-Q042": {
+  "motivo": "fórmulas do quadro lidas: Cr2O3 e CoAl2O4 (texto extraído tinha índices soltos)",
+  "texto_sub": [
+   [
+    "Cr O 2 3",
+    "Cr<sub>2</sub>O<sub>3</sub>"
+   ],
+   [
+    "CoAl O 2 4",
+    "CoAl<sub>2</sub>O<sub>4</sub>"
+   ]
+  ]
+ },
+ "P7327-Q043": {
+  "motivo": "tabela/figura do experimento conferida (imagem inteira)"
+ },
+ "P7327-Q045": {
+  "motivo": "fração 3/5 (como impressa), tabela e lacunas conferidas (pág. 16); 180−114−55 = +11 kJ, endotérmico (E)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "1 mol de N<sub>2</sub> e mol de O<sub>2</sub>",
+    "1 mol de N<sub>2</sub> e \\(\\frac{3}{5}\\) mol de O<sub>2</sub>"
+   ],
+   [
+    "corresponde a\\n\\n\\. Trata-se de um processo  \\n\\.",
+    "corresponde a ______. Trata-se de um processo ______."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P7327-Q050": {
+  "motivo": "alternativas lidas no recorte (pág. 19): −1/3, −2, −1/2, −1/4, −3; 1/p'=1/130−1/390 → p'=195, A=−1/2 (C)",
+  "alternativas": {
+   "A": "\\(-\\frac{1}{3}\\)",
+   "B": "\\(-2\\)",
+   "C": "\\(-\\frac{1}{2}\\)",
+   "D": "\\(-\\frac{1}{4}\\)",
+   "E": "\\(-3\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7327-Q053": {
+  "motivo": "alternativas (setas) lidas no recorte (pág. 20): ↑, →, ←, ↓, vetor nulo; campo de + para − aponta para baixo (D)",
+  "alternativas": {
+   "A": "↑ (para cima)",
+   "B": "→ (para a direita)",
+   "C": "← (para a esquerda)",
+   "D": "↓ (para baixo)",
+   "E": "\\(\\vec{0}\\) (campo nulo)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P7327-Q057": {
+  "motivo": "alternativas lidas no recorte (pág. 21): 5/12, 1/4, 1/2, 7/12, 2/3; primos 3/6 × 1/2 = 1/4 (B)",
+  "alternativas": {
+   "A": "\\(\\frac{5}{12}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(\\frac{7}{12}\\)",
+   "E": "\\(\\frac{2}{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7327-Q060": {
+  "motivo": "enunciado completo (perímetro do triângulo OV1V2, vértices (0,5), (12,0)) → 5+12+13 = 30 (B); fontes e texto da REDAÇÃO apagados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um plano cartesiano de origem no ponto O(0, 0), os gráficos das funções quadráticas \\(f(x) = x^2 + 5\\) e \\(g(x) = -x^2 + 24x - 144\\) são parábolas de vértices \\(V_1\\) e \\(V_2\\), respectivamente. O perímetro do triângulo \\(OV_1V_2\\) é igual a"
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*\\s*$",
+    ""
+   ]
+  }
+ }
+}

@@ -238,3 +238,17 @@
 - **Ficaram fora:** (a) **2019** (P7494): só discursiva. (b) **2024.1 (P7499) e 2024.2 (P7500)**: sem gabarito oficial no Drive; não achei no site da Uniube (a página pede login do candidato) nem duas fontes confiáveis.
 - **Atenção:** classificação automática (149 de 200 com confiança baixa), sem conferência uma a uma. O extrator misturava as discursivas com as objetivas; usei só as páginas 7–17 de cada PDF (catálogo `2118_uniube_ajustes.json`). 2021.1 Q12: o gabarito oficial (A) só sai tratando os grupos como distinguíveis. Não sei se os gabaritos são preliminares ou definitivos.
 - **Pergunta ao Matheus:** consegue o gabarito oficial de 2024.1 (21/10/2023) e 2024.2 (25/05/2024) da Uniube? **Recomendação:** merge do PR #119 (200 questões novas: mudança grande, precisa da sua aprovação).
+
+## INSTITUIÇÕES PEQUENAS (02/12/2026) — sessão session_01LaGmkRAMU7WhdJXViskVN9 — 1 PR por instituição, sem merge
+Partes 120–128, ids 1810000–1827999. Todas as provas abaixo estão completas (ordem 1..N, gabarito oficial, classificação válida na taxonomia, sem id repetido); classificação automática, sem conferência uma a uma. 0 gabaritos do banco antigo corrigidos em todas.
+- **CASPER (PR #112):** 1 prova, 50 q (`CASPER 2026 regular - dia 1`). Completa.
+- **BARRO BRANCO (PR #114):** 1 prova, 80 q + Q39–44 em inglês e espanhol (86 registros; gabarito oficial único). Completa. Folha de redação fora.
+- **ESPCEX (PR #115):** 2 provas (dia 1: 44; dia 2: 56). Completa.
+- **UNIVESP (PR #116):** 2 provas (2025 e 2026, 56 q cada). Completa.
+- **UNP (PR #117) — PUBLICADA PARCIAL:** entrou a Prova II (Medicina 2022, 40 q; gabarito oficial "Versão 4", conferido resolvendo 3 questões). Ficou fora a Prova I (P7376, 15 q, sem gabarito, discursiva). Recomendação: merge.
+- **UNITAU (PR #118):** ver item acima (gabarito só de uma fonte: cópia do oficial na Estratégia; Q52 anulada).
+- **FACULDADE BELA VISTA (PR #120):** 2 provas, uma por curso (`... ciências econômicas - dia 1` e `... direito - dia 1`), 50 q cada. Completa.
+- **FAI (PR #121) — PUBLICADA PARCIAL:** entrou 2026 (60 q). Ficaram fora 2 arquivos de 2025 (P6140, P6141: sem gabarito ligado, um de 1 página).
+- **REGIONAL / SÃO JUDAS — nada a publicar (sem PR):** a Prova II 2025 (P7036, 40 q, gabarito "Versão 1") é a mesma já publicada como `ANHEMBI MORUMBI 2025 1º semestre - dia 1` (parte 113); o script a reconheceu como "já no banco" (0 gabaritos diferentes). P7035 é Prova I discursiva.
+- **UNIVAG (PR #123):** 2 provas (2025 e 2026, 60 q cada). Completa. 2026 Q45 mantém a fração 3/5 como está impressa.
+- **Aviso geral:** o extrator perdeu textos-base, frações, matrizes e fórmulas em várias provas (reconstruídos lendo os recortes). Uma busca automática por fórmulas perdidas não achou mais nada, mas a conferência humana de amostra é recomendada. **Recomendação:** merge de todos (mudança grande: aprovação do Matheus).

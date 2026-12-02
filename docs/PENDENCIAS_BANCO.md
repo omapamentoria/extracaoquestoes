@@ -173,3 +173,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **UNIFADRA (02/12):** 3 provas objetivas completas (2025, 2026, 2027; 120 q, parte 119, ids 1790000–1790119) no PR #113 do Banco. Sem pendências, 0 anuladas, 0 gabaritos do banco antigo alterados. Prova II/Redação fora. Classificação automática.
 
 - **UNIUBE (02/12):** PR #119 (5 provas, 200 questões). Faltam 2024.1 e 2024.2 (sem gabarito oficial); 2019 só discursiva.
+
+- **Pequenas (02/12):** PRs #112 Casper, #114 Barro Branco, #115 ESPCEX, #116 UNIVESP, #117 UNP (sem Prova I), #118 UNITAU (gabarito de fonte única), #120 Bela Vista, #121 FAI (sem 2025), #123 UNIVAG; Regional/São Judas já está no banco (Anhembi 2025). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
