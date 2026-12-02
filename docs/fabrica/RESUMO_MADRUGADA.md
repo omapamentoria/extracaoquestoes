@@ -50,3 +50,4 @@
 - 02/12 04:24Z: UNITINS #102 mesclada PARCIAL (8 provas, 410 q; 2023/1 fora: questões 36–50 sem número).
 - 02/12 04:27Z: UNIFAL #103 mesclada (2 provas, 150 q). Gabarito 2025 vem de foto: lido 2x e conferido resolvendo 7 questões; anotado.
 - 02/12 04:45Z: PUC-MG #105 mesclada PARCIAL (839 questões soltas sem prova_completa; 154 pendentes ficaram fora; sessão segue no mutirão para fechar as provas). Aberta (via sessão anterior) nada novo.
+- 02/12 04:48Z: PUC-GO #104 mesclada (4 provas Medicina, 240 q; nome 'PUC GOIÁS').
