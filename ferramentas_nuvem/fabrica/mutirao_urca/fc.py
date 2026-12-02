@@ -1,6 +1,6 @@
-# Ajudantes do mutirão da URCA: grava correções em correcoes/urca.json (sempre com "motivo")
+# Ajudantes do mutirão da URCA: grava correções em correcoes/urca_base.json (sempre com "motivo")
 import json,os
-R='/home/user/extracaoquestoes'; CF=R+'/ferramentas_nuvem/fabrica/correcoes/urca.json'
+R='/home/user/extracaoquestoes'; CF=R+'/ferramentas_nuvem/fabrica/correcoes/urca_base.json'
 def _l(): return json.load(open(CF)) if os.path.exists(CF) else {}
 def add(origem,**kw):
     c=_l(); c.setdefault(origem,{}).update(kw); json.dump(c,open(CF,'w'),ensure_ascii=False,indent=1)

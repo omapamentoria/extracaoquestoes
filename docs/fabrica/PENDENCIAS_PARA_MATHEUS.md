@@ -156,3 +156,10 @@
 - **Gabaritos:** só existe o PRELIMINAR da UEMA no Drive; tratado como oficial (`final/notas_gabarito_uema.json`). Uma anulada (2021 dia 1, Espanhol, Q10). Nenhum gabarito do banco antigo corrigido.
 - **Nomes:** "dia 1/dia 2" de 2021 segue a data de aplicação (04/07 e 05/07); as outras provas têm nome pela modalidade (PAES, 60+, EAD).
 - **Recomendação:** merge do PR (mudança grande: 322 questões novas; precisa da aprovação do Matheus). Sessão: session_01LaGmkUbGzWdfWFJDHQZgHg.
+## URCA (fábrica v2, parte 100, ids 1410000+) — PUBLICADA PARCIAL — PR #97 no Banco-de-questoes (sem merge)
+- **Entraram (10 provas completas, 718 questões):** 2020.2 dias 1 e 2; 2021.1 dia 2; 2022.1 dia 2; 2022.2 dias 1 e 2; 2023.1 dias 1 e 2; 2023.2 dias 1 e 2 (`URCA 2023 1º semestre - dia 1`; dia 1 = Física/Mat/Química/Biologia, dia 2 = História/Geografia/Português/Inglês), todas classificadas.
+- **Ficaram fora:** 2021.1 dia 1 (59/60: Q41 sem a pergunta no PDF) e 2022.1 dia 1 (59/60: Q23, expressão impressa que não bate com nenhuma alternativa) — publicadas 59 questões soltas, sem nome de prova; 2021.2 dias 1 e 2 (PDFs escaneados sem texto, P9714/P9716).
+- **Gabaritos:** 2020.2 oficial; os demais são PRELIMINARES (único no Drive), tratados como oficiais (`final/notas_gabarito_urca.json`). 8 anuladas. **0 gabaritos do banco antigo corrigidos.**
+- **Língua estrangeira:** os PDFs do dia 2 só trazem a prova de INGLÊS (Q46–60); a de espanhol não está no Drive. Questões marcadas `idioma: inglês`.
+- **Pergunta:** o Matheus tem as provas de espanhol, 2021.2 em PDF com texto e o gabarito definitivo?
+- **Recomendação:** merge do PR #97. Sessão: session_01LaGmkVb19EHgSgWPmQAu8h.

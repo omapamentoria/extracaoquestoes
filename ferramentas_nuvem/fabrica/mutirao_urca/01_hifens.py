@@ -4,6 +4,7 @@ import json,glob,re,subprocess,sys
 sys.path.insert(0,'/home/user/extracaoquestoes/ferramentas_nuvem/mutirao_urca') if False else None
 sys.path.insert(0,'/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_urca')
 from fc import addsub,R
+import hif
 sys.path[:0]=[R+'/ferramentas_nuvem/enem']
 from catalogo import CAT
 TX={}
@@ -20,7 +21,8 @@ for f in sorted(glob.glob(R+'/_banco/pendentes/urca/*.json')):
     for tok in sorted(set(re.findall(r'[A-Za-zÀ-ÿ]+-[a-zà-ÿ]+',t))):
         T=txt(d['prova']); a=tok.lower(); j=a.replace('-','')
         if a in T: continue
-        if j in T: pares.append((tok,tok.replace('-','')))
+        if j in T:
+            if hif.junta(tok): pares.append((tok,tok.replace('-','')))
         else: print('?',d['origem'],tok)
     if pares: addsub(d['origem'],'hífen de quebra de linha desfeito (conferido no texto do PDF): '+', '.join(a+' → '+b for a,b in pares),*pares)
     else: addsub(d['origem'],'hífens conferidos no texto do PDF: todos são da palavra, nenhum de quebra')

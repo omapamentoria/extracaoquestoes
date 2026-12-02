@@ -1,0 +1,163 @@
+{
+ "P9722-Q005": {
+  "motivo": "símbolos (cid:48) = linha (′) de ε′ e r′, conferido no recorte",
+  "texto_sub": [
+   [
+    "<sup>\\(cid:48\\)</sup>",
+    "′"
+   ]
+  ]
+ },
+ "P9722-Q006": {
+  "motivo": "raiz quadrada das alternativas (cid:112) transcrita do recorte; símbolo solto no fim do enunciado removido",
+  "statement_sub": [
+   [
+    "\\\n\\\n\\(cid:112\\)",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{(k/m)x^{2} - 2gh}\\)",
+   "B": "\\(\\sqrt{(k/m)x^{2} - gh}\\)",
+   "C": "\\(\\sqrt{(k/m)x^{2} - 3gh}\\)",
+   "D": "\\(\\sqrt{(k/m)x^{2} - 7gh}\\)",
+   "E": "\\(\\sqrt{(k/m)x^{2} - 4gh}\\)"
+  }
+ },
+ "P9722-Q018": {
+  "motivo": "conferido no recorte: texto sem erro. Casamento com 1410315 (P9726-Q029, URCA 2022.1) é OUTRA questão: mesmo modelo, números diferentes (−2≤−x≤−1 e 3≤y≤5 contra −3≤−x≤−2 e 1≤y≤5); questão distinta de outra edição, não casar"
+ },
+ "_nao_casa": {
+  "P9722-Q018": [
+   1410315
+  ]
+ },
+ "P9722-Q022": {
+  "motivo": "sistema linear (chave desenhada) transcrito do recorte; alternativa B conferida (S = {(0, 1/6, 1/6)})",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2022.2) Considere o sistema linear\n\n\\(\\begin{cases} 3x + 2y + 4z = 1 \\\\ 2x - y + z = 0 \\\\ x + 2y + 3z = 1 \\end{cases}\\)\n\nO conjunto S formado pelas soluções (x, y, z) do sistema acima é dado por"
+   ]
+  ],
+  "alternativas": {
+   "A": "S = {(1, 1, −1), (−\\(\\frac{1}{5}\\), 0, \\(\\frac{2}{5}\\))}",
+   "B": "S = {(0, \\(\\frac{1}{6}\\), \\(\\frac{1}{6}\\))}",
+   "C": "S = {(−\\(\\frac{1}{5}\\), 0, \\(\\frac{2}{5}\\))}",
+   "D": "S = {(−\\(\\frac{1}{5}\\), 0, \\(\\frac{2}{5}\\)), (\\(\\frac{1}{4}\\), \\(\\frac{1}{2}\\), 0)}",
+   "E": "S = ∅"
+  }
+ },
+ "P9722-Q024": {
+  "motivo": "alternativas B, C, D e E transcritas do recorte (frações e raiz que estavam embaralhadas)",
+  "alternativas": {
+   "A": "−5 e \\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{5}{2}\\) e −\\(\\frac{3}{2}\\)",
+   "C": "\\(\\frac{1}{2}\\) e −7",
+   "D": "\\(\\sqrt{2}\\) e −5",
+   "E": "−5 e \\(\\frac{\\sqrt{2}}{2}\\)"
+  }
+ },
+ "P9722-Q026": {
+  "motivo": "alternativas com raiz/fração transcritas do recorte (E estava vazia); '√' solto do enunciado removido; figura do triângulo mantida",
+  "statement_sub": [
+   [
+    "\\\n\\\n√",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{2}\\)",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(\\frac{\\sqrt{2}}{2}\\)",
+   "D": "\\(\\frac{\\sqrt{3}}{2}\\)",
+   "E": "\\(\\frac{1}{2}\\)"
+  }
+ },
+ "P9722-Q027": {
+  "motivo": "fração 1/4 (alternativa A) estava solta no fim do enunciado e a alternativa E vazia: alternativas A–E refeitas do recorte (1/4, 1/5, 1/6, 1/7, 1/8)",
+  "statement_sub": [
+   [
+    "\\\n\\\n\\\\\\(\\\\frac\\{1\\}\\{4\\}\\\\\\)",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{4}\\)",
+   "B": "\\(\\frac{1}{5}\\)",
+   "C": "\\(\\frac{1}{6}\\)",
+   "D": "\\(\\frac{1}{7}\\)",
+   "E": "\\(\\frac{1}{8}\\)"
+  }
+ },
+ "P9722-Q028": {
+  "motivo": "raízes das alternativas transcritas do recorte",
+  "alternativas": {
+   "A": "π",
+   "B": "3\\(\\sqrt{2}\\)",
+   "C": "9π",
+   "D": "3π",
+   "E": "\\(\\sqrt{3}\\)π"
+  }
+ },
+ "P9722-Q029": {
+  "motivo": "raiz do enunciado e das alternativas transcritas do recorte; '√' solto removido",
+  "statement_sub": [
+   [
+    "√\\\n\\\n",
+    ""
+   ],
+   [
+    "2\\ \\\\\\(\\\\overline\\{2\\}\\\\\\)x",
+    "2\\(\\sqrt{2}\\)x"
+   ]
+  ],
+  "alternativas": {
+   "A": "Im f = [2, +∞)",
+   "B": "Im f = [2\\(\\sqrt{2}\\), +∞)",
+   "C": "Im f = (\\(\\sqrt{2}\\), +∞)",
+   "D": "Im f = [\\(\\sqrt{2}\\), +∞)",
+   "E": "Im f = [0, +∞)"
+  }
+ },
+ "P9722-Q030": {
+  "motivo": "raízes das alternativas transcritas do recorte; '√' solto removido; figura do cilindro mantida",
+  "statement_sub": [
+   [
+    "\\\n\\\n√",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "96\\(\\sqrt{2}\\)πcm<sup>3</sup>",
+   "B": "96\\(\\sqrt{3}\\)πcm<sup>3</sup>",
+   "C": "98\\(\\sqrt{2}\\)πcm<sup>3</sup>",
+   "D": "98\\(\\sqrt{3}\\)πcm<sup>3</sup>",
+   "E": "100πcm<sup>3</sup>"
+  }
+ },
+ "P9722-Q050": {
+  "motivo": "conferido no recorte: as alternativas A e C são mesmo idênticas na prova (2 - 4 - 5 - 1 - 3); gabarito B. Último item ('bainha protetora') separado do anterior",
+  "statement_sub": [
+   [
+    "embrião\\.\\ \\(\\ \\)\\ bainha",
+    "embrião.\n\n( ) bainha"
+   ]
+  ]
+ },
+ "P9722-Q025": {
+  "motivo": "conferência geral: razão 1/7 e a soma estavam fora de lugar (fração solta); refeito conforme o recorte da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2022.2) Considere a função afim \\(f(x) = 2x - 3\\) e a progressão aritmética \\((a_{1}, a_{2}, a_{3}, \\ldots, a_{50})\\) de razão \\(r = \\frac{1}{7}\\) e primeiro termo \\(a_{1} = 3\\). A soma\n\n\\(f(a_{1}) + f(a_{2}) + f(a_{3}) + \\cdots + f(a_{50})\\)\n\né igual a"
+   ]
+  ]
+ },
+ "P9722-Q036": {
+  "motivo": "conferência geral: sinal de menos da alternativa B ('-126') trocado pelo sinal de menos tipográfico (−126), como na prova",
+  "alternativas": {
+   "B": "−126"
+  }
+ }
+}

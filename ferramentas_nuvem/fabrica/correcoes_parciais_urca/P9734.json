@@ -1,0 +1,125 @@
+{
+ "P9734-Q013": {
+  "motivo": "fração P = d/3 e raiz da alternativa E transcritas do recorte (estavam fora de lugar)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) Um irradiador eletromagnético é formado por um metal com uma cavidade interior e um orifício por onde ocorre entrada/saída de radiação. A chamada pressão de radiação no interior da cavidade é dada por \\(P = \\frac{d}{3}\\) onde \\(d\\) é a densidade de energia eletromagnética dentro da cavidade (energia por volume). Com base nesta informação podemos dizer que a energia eletromagnética na cavidade em função da pressão de radiação e do volume da cavidade é dada por:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(PV\\).",
+   "B": "\\(\\ln(aPV)\\).",
+   "C": "\\(3PV\\).",
+   "D": "\\(PV^{2}\\).",
+   "E": "\\(P\\sqrt{V}\\)."
+  }
+ },
+ "P9734-Q019": {
+  "motivo": "matrizes (colchetes desenhados) transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) Seja \\(f : \\mathbb{R} \\to \\mathbb{R}\\) uma função definida por \\(f(x) = \\det(A - x \\cdot Id)\\), onde\n\n\\(A = \\begin{bmatrix} 4 & 5 \\\\ 2 & 1 \\end{bmatrix}, \\quad Id = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}\\)\n\ne \\(\\det(A - x \\cdot Id)\\) é o determinante da matriz \\(A - x \\cdot Id\\). O valor de \\(f(-1) + f(6)\\) é:"
+   ]
+  ]
+ },
+ "P9734-Q023": {
+  "motivo": "alternativas refeitas do recorte (1, 1/2, 1/4, 1/8, 1/16; a E estava vazia e a A trazia o '1' junto com a fração B); enunciado com os pontos e as reticências em fórmula",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) Sejam \\(x_{1}, x_{2}, \\ldots, x_{n} \\ldots\\) pontos do intervalo \\([0, 1]\\) satisfazendo as seguintes condições:\n\n\\(x_{1}\\) é ponto médio de \\([0, 1]\\);  \n\\(x_{2}\\) é ponto médio de \\([0, x_{1}]\\);  \n\\(x_{3}\\) é ponto médio de \\([0, x_{2}]\\);  \n\\(x_{4}\\) é ponto médio de \\([0, x_{3}]\\);  \n\\(\\vdots\\)  \n\\(x_{n+1}\\) é ponto médio de \\([0, x_{n}]\\);  \n\\(\\vdots\\)\n\nDenotando \\(l_{i}\\) como sendo o comprimento do intervalo \\([0, x_{i}]\\), calcule\n\n\\(l_{1} + l_{2} + l_{3} + \\cdots + l_{n} + \\cdots\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "1",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{8}\\)",
+   "E": "\\(\\frac{1}{16}\\)"
+  }
+ },
+ "P9734-Q026": {
+  "motivo": "sistema de equações (chave desenhada) transcrito do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) Sejam a e b números reais não nulos. Considere\n\n\\(\\begin{cases} x - b = 0 \\\\ y - a = 0 \\end{cases}\\).\n\nNo plano cartesiano, essas equações representam:"
+   ]
+  ]
+ },
+ "P9734-Q027": {
+  "motivo": "expressão trigonométrica (fração) e raízes das alternativas transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) O valor\n\n\\(X = \\frac{\\cos(60^{\\circ}) - 4 \\cdot \\tan(-45^{\\circ}) + \\frac{1}{2} \\cdot \\tan(60^{\\circ})}{\\sin(60^{\\circ}) + 4 \\cdot \\tan(45^{\\circ}) + \\sin(30^{\\circ})}\\)\n\né:"
+   ]
+  ],
+  "alternativas": {
+   "A": "−1",
+   "B": "1",
+   "C": "\\(\\sqrt{2} - \\sqrt{3}\\)",
+   "D": "\\(\\sqrt{2} + \\sqrt{3}\\)",
+   "E": "\\(\\sqrt{3} - \\sqrt{2}\\)"
+  }
+ },
+ "P9734-Q051": {
+  "motivo": "questão embaralhada (duas colunas misturadas, itens da Q52 dentro do enunciado e alternativa E poluída): refeita lendo a página 10 do PDF. Gabarito E (F - V - V - F - F) como no oficial",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) No Brasil existem dois grupos de formigas - cortadeiras, assim chamadas por terem o hábito de cortar pequenos pedaços de folhas e outras partes das plantas e levá-los para o interior do formigueiro. São eles as saúvas (gênero Atta) e as quem-quens (gênero Acromyrmex). Quem vê essas formigas, tão ativas, carregando sem parar todos os pedaços de matéria vegetal que podem encontrar, é levado a supor que elas o fazem para mais tarde consumir, no \"sossego\" de seu formigueiro, toda aquela comida. Mais não é bem assim. Considerando o exposto, analise as afirmações a seguir e assinale a alternativa correta:\n\n( ) A maior parte da biomassa de material vegetal é usada por essas formigas para cultivar um fungo da espécie Leucoagaricus gongylophorus com o qual as formigas mantêm uma delicada relação de amensalista.\n\n( ) Enquanto cabe a tarefa de sair e trazer para o formigueiro os pedaços de planta que servirão de substrato para o crescimento do fungo, este \"cede\" parte de suas hifas para a alimentação das formigas.\n\n( ) As hifas são os únicos alimentos disponível para a rainha e as larvas, pois elas, de certa forma, vivem \"aprisionadas\" no interior do formigueiro.\n\n( ) A dependência entre as formigas e o fungo é tão grande que as formigas não são mais capazes de produzir todas as enzimas digestivas que necessitam, partes delas são, obrigatoriamente, fornecidas pelo fungo, assim como determinados tipos de nutrientes por ele sintetizado.\n\n( ) As formigas providenciam o ambiente adequado para o crescimento do fungo, removendo contaminantes, secretando substâncias antibióticas além de adubar os canteiros com suas fezes, e transplantam o fungo para novos \"jardins\", com matéria vegetal fresca, sempre ao final da primavera."
+   ]
+  ],
+  "alternativas": {
+   "A": "V - V - F - F - V",
+   "B": "V - F - V - F - V",
+   "C": "F - V - F - V - F",
+   "D": "F - F - V - F - V",
+   "E": "F - V - V - F - F"
+  }
+ },
+ "P9734-Q052": {
+  "motivo": "itens (04) a (32) e alternativas A–E estavam misturados na Q51 (extração embaralhada): refeita lendo a página 10 do PDF. Gabarito A (09 = 01 + 08)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) Sobre os ciclóstomos, dê como resposta a soma dos números associados às alternativas corretas.\n\n(01) Possuem corpo alongado, serpentiforme, sem escamas e nadadeiras pares.\n\n(02) Logo atrás dos olhos estão localizadas as lâminas branquiais, por onde sai a água que passa através dos poros ou fendas branquiais.\n\n(04) A notocorda persiste no adulto como estrutura de sustentação, estendendo-se da cauda à cabeça.\n\n(08) Junto a notocorda, existem pequenas peças cartilaginosas, as vertebras primitivas, dispostas como arcos incompletos ao redor da medula espinhal.\n\n(16) As lampreias, Sépias e feiticeiras são exemplos típicos de ciclóstomos.\n\n(32) As lampreias apresentam sexo separados, fecundação externa e a respiração ocorre pelas fendas branquiais que se localizam no interior de bolsas que se ligam à porção anterior do tubo digestório por meio de canais."
+   ]
+  ],
+  "alternativas": {
+   "A": "09",
+   "B": "13",
+   "C": "17",
+   "D": "28",
+   "E": "43"
+  }
+ },
+ "P9734-Q053": {
+  "motivo": "conferido no recorte: figura 1 (esquema do Rhodnius) completa; a imagem 2 (53x76 px) era só um pedaço da caixa da tabela de alternativas (borda): removida. Alternativas A–E conferidas (V Mimetismo, V Camuflagem, IV Metamorfose, V Metamorfose, IV Camuflagem)",
+  "alternativas": {
+   "E": "IV Camuflagem"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9734-Q024": {
+  "motivo": "conferência geral: a fração 5050/101² do enunciado era parte da alternativa A (extração desordenada); enunciado e alternativas refeitos conforme o recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "(URCA/2023.1) Numa urna contendo 101 bolas, numeradas de 0 a 100, é feito um sorteio, com reposição, de duas bolas. Denote\n\n– \\(P_{1}\\) como sendo a probabilidade de que o número da segunda bola seja estritamente maior que o da primeira;\n\n– \\(P_{2}\\) como sendo a probabilidade de que o número da segunda bola seja estritamente menor que o da primeira;\n\n– \\(P_{3}\\) como sendo a probabilidade de que o número da primeira e segunda bola sejam iguais.\n\nNessas condições os valores de \\(P_{1}\\), \\(P_{2}\\) e \\(P_{3}\\) são:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(P_{1} = P_{2} = \\frac{5050}{101^{2}}, \\quad P_{3} = \\frac{1}{101}\\)",
+   "B": "\\(P_{1} = \\frac{5050}{101^{2}}, \\quad P_{2} = \\frac{5149}{101^{2}}, \\quad P_{3} = \\frac{2}{101}\\)",
+   "C": "\\(P_{1} = P_{2} = \\frac{5151}{101^{2}}, \\quad P_{3} = \\frac{2}{101}\\)",
+   "D": "\\(P_{1} = P_{3} = \\frac{5050}{101^{2}}, \\quad P_{2} = \\frac{1}{101}\\)",
+   "E": "\\(P_{2} = P_{3} = \\frac{5050}{101^{2}}, \\quad P_{1} = \\frac{50}{101}\\)"
+  }
+ }
+}

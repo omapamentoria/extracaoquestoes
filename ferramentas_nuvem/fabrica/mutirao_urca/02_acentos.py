@@ -4,7 +4,7 @@ import json,glob,re,subprocess,sys,collections
 sys.path.insert(0,'/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_urca'); sys.path[:0]=['/home/user/extracaoquestoes/ferramentas_nuvem/enem']
 from fc import add,addsub,_l,R
 from catalogo import CAT
-import acentos
+import acentos,hif
 def texto(x): return (x['enunciado'] or '')+' || '+' | '.join(a.get('texto','') if isinstance(a,dict) else str(a) for a in (x['alternativas'] if isinstance(x['alternativas'],list) else x['alternativas'].values()))+' || '+(x.get('apos_alternativas') or '')
 for pid in ['P9732','P9736']:
     D,_=acentos.dicionario(R+'/'+CAT[pid]['caminho'])
@@ -22,7 +22,8 @@ for pid in ['P9732','P9736']:
             for tok in sorted(set(re.findall(r'[A-Za-zÀ-ÿ]+-[a-zà-ÿ]+',t2))):
                 a=acentos.skel(tok); j=a.replace('-','')
                 if a in Tsk: continue
-                if j in Tsk: pares.append((tok,tok.replace('-','')))
+                if j in Tsk:
+                    if hif.junta(tok): pares.append((tok,tok.replace('-','')))
                 else: print('?',o,tok)
             if pares: addsub(o,'hífen de quebra de linha desfeito (conferido no texto do PDF): '+', '.join(a+' → '+b for a,b in pares),*pares)
             else: addsub(o,'hífens conferidos no texto do PDF: todos são da palavra, nenhum de quebra')
