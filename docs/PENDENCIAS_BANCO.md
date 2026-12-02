@@ -167,3 +167,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 - Insper (02/12): 4 provas objetivas completas no PR #107 (parte 114); sem pendências. Classificação automática.
 - **UNAERP (02/12):** 4 provas objetivas completas (240 q, parte 116) no PR #109 do Banco. Fora: Medicina 2021-1 Ribeirão e Medicina 2023-1 Guarujá (sem caderno no Drive). Comentários a produzir pelo Gemini.
+- **Claretiano (02/12):** 4 provas objetivas de Medicina (2022–2025, `CLARETIANO ANO regular - dia 1`), 160 q (ids 1710000+, parte 115) no PR #110 do Banco. Todas completas, 0 pendentes, 0 gabaritos antigos corrigidos. Prova discursiva/redação fora por regra. Comentários a produzir pelo Gemini.
