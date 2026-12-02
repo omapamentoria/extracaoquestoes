@@ -1,6 +1,6 @@
 # Fábrica v2 — lote pucgo
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 02/12/2026 04:37 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 02/12/2026 04:39 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -24,12 +24,12 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/pucgo/`. 
 
 - baixa: 0.0 s
 - extrai: 0.0 s
-- gabarito: 1.8 s
-- casa: 6.3 s
+- gabarito: 1.9 s
+- casa: 6.9 s
 - separa: 0.1 s
-- classifica: 62.2 s
-- publica: 5.4 s
-- verifica: 4.9 s
+- classifica: 59.0 s
+- publica: 5.7 s
+- verifica: 4.8 s
 
 ## Verificação
 
