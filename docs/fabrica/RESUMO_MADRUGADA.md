@@ -66,3 +66,4 @@
 - 02/12 06:00Z: UNP #117 mesclada (Prova II Medicina 2022, 40 q).
 - 02/12 06:05Z: UNITAU #118 NÃO mesclado (gabarito de fonte única, hospedado por terceiro); registrado nas pendências.
 - 02/12 06:10Z: UNIUBE #119 mesclada PARCIAL (5 provas, 200 q; fora 2019, 2024.1/2024.2 sem gabarito oficial).
+- 06:04Z Merge #120 Faculdade Bela Vista (2 provas/100 q, parte 126). Verificado: ids únicos, subassunto ok, ordem ok.
