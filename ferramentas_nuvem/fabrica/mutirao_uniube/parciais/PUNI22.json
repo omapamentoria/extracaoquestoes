@@ -1,0 +1,225 @@
+{
+ "PUNI22-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere, no plano cartesiano, as retas r, s e t de equações x – y + 4 = 0, 3x + 4y – 9 = 0 e 3x – 2y = 0, respectivamente. A reta paralela a t que passa pelo ponto de interseção entre r e s forma, com os eixos coordenados, um triângulo de área"
+   ]
+  ],
+  "motivo": "alternativas eram frações desenhadas (imagens); transcritas em LaTeX lendo a página (gabarito A conferido resolvendo: área 27/4)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{27}{4}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{29}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{31}{2}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{25}{6}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{24}{5}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "PUNI22-Q015": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O valor máximo atingido pela função \\(f(x)=\\dfrac{-x^{3}+7x-6}{x-1}\\) é"
+   ]
+  ],
+  "motivo": "função e alternativas eram fórmulas desenhadas; transcritas em LaTeX (conferido: f(x) = –(x–2)(x+3), máximo 25/4 = D)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{15}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{20}{3}\\)"
+   ],
+   [
+    "C",
+    "\\(\\dfrac{24}{5}\\)"
+   ],
+   [
+    "D",
+    "\\(\\dfrac{25}{4}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{13}{6}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "PUNI22-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A progressão geométrica (a<sub>1</sub>, a<sub>2</sub>, ...) tem primeiro termo a<sub>1</sub> = 2 e razão \\(\\dfrac{9}{10}\\). Usando a aproximação log<sub>10</sub> 3 = 0,477, o menor valor de n tal que a<sub>n</sub> é menor do que \\(\\dfrac{1}{5}\\) é"
+   ]
+  ],
+  "motivo": "a razão 9/10 e o 1/5 eram frações desenhadas fora do lugar; transcritas no texto (conferido: n = 23 = C)",
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "PUNI22-Q017": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O número de soluções inteiras da inequação\n\n\\(\\left|\\operatorname{sen}\\left(\\dfrac{\\pi x}{2}\\right)\\right|<\\dfrac{1}{2}\\)\n\nsatisfazendo –13 ≤ x ≤ 13 é"
+   ]
+  ],
+  "motivo": "inequação era fórmula desenhada (imagem no começo do enunciado); transcrita em LaTeX no lugar certo",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "PUNI22-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No paralelogramo ABCD, o lado \\(\\overline{AD}\\) mede 8 cm e o ângulo \\(A\\hat{D}C\\) mede 60°. A reta \\(\\ell\\) é paralela ao lado \\(\\overline{DC}\\) e intersecta os segmentos \\(\\overline{AC}\\) e \\(\\overline{BC}\\) nos pontos P e Q, respectivamente, conforme a figura.\n\n{{imgx:1}}\n\nA distância h entre a reta \\(\\ell\\) e o lado \\(\\overline{DC}\\) para que a área do triângulo CQP seja um sexto da área do triângulo ADC é"
+   ]
+  ],
+  "motivo": "o recorte da figura engoliu o enunciado e as alternativas eram raízes desenhadas; enunciado e alternativas transcritos, figura recortada de novo só com o desenho (conferido: h = 2√2 = E)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\sqrt{2}\\) cm"
+   ],
+   [
+    "B",
+    "\\(4\\sqrt{2}\\) cm"
+   ],
+   [
+    "C",
+    "\\(3\\sqrt{2}\\) cm"
+   ],
+   [
+    "D",
+    "\\(5\\sqrt{2}\\) cm"
+   ],
+   [
+    "E",
+    "\\(2\\sqrt{2}\\) cm"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "_banco/questoes/Uniube/2021/PUNI22/img/q18_fig.png"
+  ]
+ },
+ "PUNI22-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para fabricar um chapéu no formato de cone circular reto para uma festa infantil, Marina deve recortar de uma cartolina um setor circular. Para que a altura do chapéu seja 3 vezes a medida do raio de sua base, o ângulo do setor circular deve medir, em graus,"
+   ]
+  ],
+  "motivo": "alternativas eram frações e raízes desenhadas; transcritas em LaTeX (conferido: 360/√10 = E)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\dfrac{45\\sqrt{15}}{2}\\)"
+   ],
+   [
+    "B",
+    "\\(\\dfrac{180}{\\sqrt{2}}\\)"
+   ],
+   [
+    "C",
+    "\\(90\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(60\\sqrt{6}\\)"
+   ],
+   [
+    "E",
+    "\\(\\dfrac{360}{\\sqrt{10}}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "PUNI22-Q024": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "| Desenvolvimento |\n|---|\n| – Sinônimo de crescimento econômico e produção de mercadorias; felicidade e bem-estar associados ao consumo de massa. |\n| – Série sucessiva de etapas a serem cumpridas, passando de sociedades tradicionais para modernas e industriais. |\n| – Desenvolvimento capitalista, enquanto única opção existente. |\n\n{{fonte:1}}\n\nNo contexto dos desafios para a compreensão e a aplicação do desenvolvimento sustentável, as condições apresentadas explicitam o desenvolvimento sob o pensamento"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "quadro com título e três itens estava partido em duas imagens (faixa e chave) e texto; refeito como tabela"
+ },
+ "PUNI22-Q037": {
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "pela fórmula\\n\\n, com I sendo a intensidade da fonte sonora e\\n\\nI<sub>0</sub> a",
+    "pela fórmula \\(\\beta=10\\cdot\\log\\left(\\dfrac{I}{I_0}\\right)\\), com I sendo a intensidade da fonte sonora e I<sub>0</sub> a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "fórmula do nível sonoro era imagem solta no começo; transcrita no lugar certo"
+ },
+ "PUNI22-Q030": {
+  "motivo": "rótulo '(www.moma.org)' é a fonte da fotomontagem; conferido com a página"
+ },
+ "PUNI22-Q035": {
+  "motivo": "rótulo '(www.gocomics.com)' é a fonte da tirinha; conferido com a página"
+ },
+ "PUNI22-Q040": {
+  "motivo": "rótulo '(www.domtotal.com)' é a fonte da figura; conferido com a página"
+ },
+ "PUNI22-Q039": {
+  "motivo": "figuras dos circuitos (alternativas) são imagens corretas; conferido com a página"
+ }
+}
