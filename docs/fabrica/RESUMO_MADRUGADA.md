@@ -34,3 +34,4 @@
 - 02/12 03:05Z: UNEB #91 mesclada PARCIAL (2022 dia 1 e 2; 95 q; 2023/2024 fora). Aberta URCA (100).
 - 02/12 03:08Z: UEMG #90 mesclada PARCIAL (15 provas, 858 q; fora 2009, 2010 1º, 2018, 2019, 2022–2025). Aberta UEMS (102).
 - 02/12 03:16Z: UESB #93 mesclada (4 provas, 190 q; 2020 e 2024 em andamento no PR 2 da própria sessão). 8 sessões ativas: UNIMONTES, UEMA, URCA, UNITINS, UEMS, UESB, UFPEL, UFMS.
+- 02/12 03:18Z: UESB parcial (2020/2024 fora; registrado). Aberta UERR (103).
