@@ -266,3 +266,10 @@ Partes 120–128, ids 1810000–1827999. Todas as provas abaixo estão completas
 - UEMG (8 provas à mão): deixar na pendência. UFSM extraordinário 2023/PSI 2022: não precisa. UNEB 2023: aguardando resposta sobre a revisão visual.
 - REGRA NOVA: gabarito PRELIMINAR vale como oficial (anotar em notas_gabarito_<banca>.json). Se não houver nem o preliminar, a prova fica como pendência.
 - Ainda sem gabarito algum (pendência): FAMINAS 2017 caderno branco, FMJ 2015, Humanitas 2019, UNIMES 2020 (podem ser retomadas procurando o preliminar). PUC-RS 2016 V2/2017/2019 e UFMS 2021/PASSE: sessões mandadas procurar o preliminar.
+
+## UFPEL (PAVE) — PUBLICADA PARCIAL
+- **Sessão:** session_01LaGmkVxpoYgKxEN9FzwTpB · **PR:** Banco-de-questoes #128 (sem merge) · parte 87, ids 1150000+. Ferramentas no ramo `claude/fabrica-v2-ufpel` (extracaoquestoes; tem conflito com `roda_lote.py`/`verifica_lote.py`/`06_extrair.py` do fabrica-v2: juntar à mão quando retomar).
+- **Entraram (4 provas completas, 157 questões, espanhol + inglês):** PAVE 2019 dez etapa 1; PAVE 2021 dez etapa 1; PAVE 2022 abril etapa 3; PAVE 2023 dez etapa 3 (gabarito preliminar tratado como oficial, em `final/notas_gabarito_ufpel.json`).
+- **Ficaram fora e por quê:** francês (idioma não aceito, versões -FRA); PAVE 2019 etapas 2 e 3, 2021 dez etapa 2, 2022 dez etapa 3 (faltam 1–2 questões por figura ausente/recorte cortado: P8835-Q21, P8836-Q6/Q12, P8838-Q10, P8846-Q17); 2022 abril etapas 1 e 2 (falta uma das línguas); 2022 dez etapas 1 e 2 (falta o espanhol da Q30); 2021 julho etapa 3 (Q32 sem gabarito oficial); 2023 etapas 1 e 2 (escaneadas).
+- **Atenção:** P8850-Q22 (2022 abril etapa 3): o recorte sugere que o gabarito oficial (E) pode estar errado; mantido o oficial.
+- **Recomendação:** aprovar o PR #128; depois retomar esta sessão para completar as provas acima.
