@@ -58,3 +58,4 @@
 - 02/12 05:12Z: PUC-MG #111 mesclada (+147 questões novas; 9 provas completas com prova_completa; 14 questões fora impedem as outras 9).
 - 02/12 05:20Z: PUC-RJ #108 mesclada PARCIAL (16 provas do 2º dia, 625 q; fora 1º dia, Matemática 2022, LE 2023). Nomes trazem 'grupo(s)' após 'dia 2' (informação da própria prova).
 - 02/12 05:25Z: acordada. UFMS (#84) e UFPEL seguem paradas esperando autorização do próprio Matheus (recusam mensagem de outra sessão): registrar. Abertas PUC-RS (117), UNIUBE (118), UNIFADRA (119) e 'pequenas' (120+).
+- 02/12 05:35Z: Casper #112 mesclada (1 prova, 50 q). Sessão 'pequenas': usar um ramo novo por instituição (ex.: claude/fabrica-barrobranco) porque o ramo claude/fabrica-pequenas já foi mesclado.
