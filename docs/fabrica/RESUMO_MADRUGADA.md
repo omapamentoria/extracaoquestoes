@@ -72,3 +72,4 @@
 - 06:18Z Acordada: PRs abertos só #118 (UNITAU, espera Matheus), #84 (UFMS, bloqueado). Trabalhando: pequenas (UNIVAG, parte 128). PUC-RS estava ociosa com 115 pendentes sem PR: mandei continuar. Mescladas desde a última: #120, #121, #122.
 - 06:19Z Merge #123 UNIVAG (2 provas/120 q, parte 128). Lista 'pequenas' concluída; Regional/São Judas sem nada a publicar.
 - 06:36Z Merge #124 PUC-RS lote 1 (2011–2015): 982 q, 9 provas completas + 512 soltas. Corrigi eu mesmo: marquei idioma inglês/espanhol nas 100 questões de língua do dia 2 (ordens 51–60 repetidas). Parcial registrado em PENDENCIAS pela sessão.
+- 07:01Z Merge #125 PUC-RS lote 2: 414 q, 3 provas completas (2016 regular d1/d2, 2023 verão) + soltas de 2021/2022/2024. Faltam 2016 V2/2017/2019 (sem gabarito), 2018, 2020; sessão segue.
