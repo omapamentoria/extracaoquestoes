@@ -54,3 +54,4 @@
 - 02/12 04:46Z: Anhembi Morumbi #106 mesclada PARCIAL (11 provas, 520 q; fora 2021 gabarito não bate, 2018 Prova II, 2010–2012). Abertas Insper (114), Claretiano (115), UNAERP (116).
 - 02/12 05:02Z: Insper #107 mesclada (4 provas, 240 q).
 - 02/12 05:05Z: UNAERP #109 mesclada PARCIAL (4 provas, 240 q; fora Medicina 2021-1 e 2023-1, só gabarito no Drive).
+- 02/12 05:07Z: Claretiano #110 mesclada (4 provas Medicina 2022–2025, 160 q).
