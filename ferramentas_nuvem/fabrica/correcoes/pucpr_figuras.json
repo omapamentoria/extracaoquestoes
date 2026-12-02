@@ -1,0 +1,206 @@
+{
+ "P6758-Q026": {
+  "motivo": "alternativas são 'Entre X e Y' com frações desenhadas, lidas no recorte (A 99g/2 e 99 g; B 99g/16 e 99g/8; C 99g/8 e 99g/4; D 99g/4 e 99g/2; E 99g/16 e 99g/32); fração solta da alternativa A saiu do enunciado",
+  "statement_sub": [
+   [
+    "\\s*\\\\\\(\\\\frac\\{99𝑔\\}\\{2\\}\\\\\\)\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "Entre \\(\\dfrac{99\\,g}{2}\\) e 99 g",
+   "B": "Entre \\(\\dfrac{99\\,g}{16}\\) e \\(\\dfrac{99\\,g}{8}\\)",
+   "C": "Entre \\(\\dfrac{99\\,g}{8}\\) e \\(\\dfrac{99\\,g}{4}\\)",
+   "D": "Entre \\(\\dfrac{99\\,g}{4}\\) e \\(\\dfrac{99\\,g}{2}\\)",
+   "E": "Entre \\(\\dfrac{99\\,g}{16}\\) e \\(\\dfrac{99\\,g}{32}\\)"
+  }
+ },
+ "P6763-Q037": {
+  "motivo": "matriz M=(a11 a12; a21 a22)=(a b; 1 1) e elementos a11, a12 lidos no recorte; alternativas 1/2, 1/5, 7/10, 7/12, 5/12",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os elementos \\(a_{11}\\) e \\(a_{12}\\) da matriz quadrada \\(M=\\begin{pmatrix}a_{11}&a_{12}\\\\a_{21}&a_{22}\\end{pmatrix}=\\begin{pmatrix}a&b\\\\1&1\\end{pmatrix}\\) foram obtidos de forma aleatória lançando-se duas vezes um dado comum honesto (dado com seis faces equiprováveis, numeradas de 1 a 6). Com o primeiro lançamento, ficou determinado o elemento \\(a_{11}\\), o segundo lançamento resultou no valor do elemento \\(a_{12}\\) e, na sequência, verificou-se que a matriz M admite inversa. Qual a probabilidade de o determinante dessa matriz ser positivo?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{2}\\)",
+   "B": "\\(\\dfrac{1}{5}\\)",
+   "C": "\\(\\dfrac{7}{10}\\)",
+   "D": "\\(\\dfrac{7}{12}\\)",
+   "E": "\\(\\dfrac{5}{12}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6765-Q040": {
+  "motivo": "vetor F (seta) perdido no texto: 'força vertical F⃗', 'além de F⃗', 'a força F⃗ deixa de atuar'; figura Fig.1-3 inteira, mantida",
+  "statement_sub": [
+   [
+    "vertical F, o bloco",
+    "vertical \\(\\vec{F}\\), o bloco"
+   ],
+   [
+    "além de , as",
+    "além de \\(\\vec{F}\\), as"
+   ],
+   [
+    "a força deixa de atuar",
+    "a força \\(\\vec{F}\\) deixa de atuar"
+   ]
+  ]
+ },
+ "P6754-Q014": {
+  "motivo": "alternativa A 'o código genético é degenerado.' estava colada no fim do enunciado; movida para A",
+  "statement_sub": [
+   [
+    "\\s*o código genético é degenerado\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "o código genético é degenerado."
+  }
+ },
+ "P6755-Q021": {
+  "motivo": "alternativas lidas no recorte: A πH³/9, B πH³/3, C H³/9, D H³/3, E πH³/27 (C estava vazia, imagem 3 colada em B)",
+  "alternativas": {
+   "A": "\\(V=\\dfrac{\\pi\\cdot H^{3}}{9}\\).",
+   "B": "\\(V=\\dfrac{\\pi\\cdot H^{3}}{3}\\).",
+   "C": "\\(V=\\dfrac{H^{3}}{9}\\).",
+   "D": "\\(V=\\dfrac{H^{3}}{3}\\).",
+   "E": "\\(V=\\dfrac{\\pi\\cdot H^{3}}{27}\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6755-Q018": {
+  "motivo": "f: R→R perdido no enunciado; alternativas A sen(π/2−2x), B cos(2x+π/2), C sen(2x), D −cos(2x), E f(2x)=cos(2x) lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\ASe a função.*?−2 ,",
+    "Se a função \\(f:\\mathbb{R}\\to\\mathbb{R}\\) é definida por \\(f(x)=3\\cos^{2}(x)+\\operatorname{sen}^{2}(x)-2\\), "
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(f(x)=\\operatorname{sen}\\left(\\dfrac{\\pi}{2}-2x\\right)\\).",
+   "B": "\\(f(x)=\\cos\\left(2x+\\dfrac{\\pi}{2}\\right)\\).",
+   "C": "\\(f(x)=\\operatorname{sen}(2x)\\).",
+   "D": "\\(f(x)=-\\cos(2x)\\).",
+   "E": "\\(f(2x)=\\cos(2x)\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6759-Q027": {
+  "motivo": "tabela conferida célula por célula com o recorte: confere"
+ },
+ "P6763-Q041": {
+  "motivo": "tabela de notas (264, 297, 330, 352, 396, 440, 495, 528) conferida com o recorte: confere"
+ },
+ "P6754-Q024": {
+  "motivo": "tirinha, Figura 1 e esquemas (Sarin, bromoacetato) inteiros; texto das figuras é só rótulo; confere"
+ },
+ "P6754-Q034": {
+  "motivo": "conjunto A={0;...;8} e '(x;y)∈B se, e somente se, x∈A e y∈A' lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\ADado o conjunto.*?\\{\\{img:1\\}\\}",
+    "Dado o conjunto \\(A=\\{0;\\,1;\\,2;\\,3;\\,4;\\,5;\\,6;\\,7;\\,8\\}\\), considere o conjunto <u>**B**</u>, cujos elementos são pares ordenados distintos, e admita que, necessariamente,\n\n\\((x;\\,y)\\in B\\) se, e somente se, \\(x\\in A\\) e \\(y\\in A\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6754-Q060": {
+  "motivo": "texto e itens I-V conferem com o recorte; a figura descartada é só o cabeçalho REDAÇÃO da prova, não faz parte"
+ },
+ "P6759-Q008": {
+  "motivo": "itens I, II, III lidos no recorte (I estava só na imagem, II cortado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre a peça *Anjo Negro*, de Nelson Rodrigues, considere as seguintes afirmações.\n\nI. É uma peça que se assemelha do modelo da tragédia grega.\n\nII. Nesta peça, Nelson Rodrigues procurou fugir aos estereótipos na figuração de personagens negros, até então representados à margem dos elementos de prestígio da sociedade.\n\nIII. Não obstante sua estrutura mítica, é uma peça que reproduz e questiona a realidade social brasileira.\n\nÉ <u>**CORRETO**</u> somente o que se afirma em"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6759-Q024": {
+  "motivo": "item II estava só na imagem 2, III cortado, IV truncado; reescritos lendo o recorte; figura da escada (imagem 1) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**FÍSICA**\n\nUma escada linear e homogênea de comprimento \\(L\\) está apoiada em equilíbrio entre o chão horizontal no ponto A e em uma parede vertical no ponto B, formando um ângulo \\(\\alpha\\) com a horizontal, conforme mostra a figura a seguir.\n\n{{img:1}}\n\nO coeficiente de atrito entre a escada e o solo é \\(\\mu\\), mas a parede vertical é perfeitamente lisa. Considerando a situação apresentada, analise os itens as afirmações a seguir.\n\nI. Mantendo a inclinação \\(\\alpha\\) da escada com o chão horizontal, quanto maior o comprimento \\(L\\) da escada, maior deve ser o valor do coeficiente de atrito \\(\\mu\\) para que a própria escada se mantenha em repouso nos pontos de apoio A e B.\n\nII. Para um valor maior de coeficiente de atrito \\(\\mu\\), maior poderá ser a distância entre a parede vertical e o ponto de apoio com o chão em A.\n\nIII. Caso houvesse aspereza entre a parede e a escada no ponto B, a força atuante na escada neste ponto devido ao atrito na escada teria direção vertical e sentido para baixo.\n\nIV. A situação de equilíbrio encontrada na escada apoiada na parede garante o equilíbrio de translação, em que a soma das forças é nula, e o equilíbrio de rotação, em que a soma dos torques aplicados na escada por cada uma das forças é nulo em relação a qualquer ponto da escada.\n\nSão <u>**VERDADEIRAS**</u> apenas"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6761-Q034": {
+  "motivo": "mapa de placas tectônicas inteiro; 'Placas tectônicas' é o título da figura, já no enunciado; confere"
+ },
+ "P6761-Q037": {
+  "motivo": "itens I-V reescritos lendo o recorte (II e III estavam cortados, imagens eram continuação do texto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na obra “Entre o passado e o futuro”, da autora Hanna Arendt, no capítulo “Verdade e política”, a pensadora afirma: “A persuasão e a violência podem destruir a verdade, não substituí-la” (p. 320). Sobre isso é <u>**CORRETO**</u> afirmar:\n\nI. A verdade resiste por conta da imparcialidade dos que a dizem: o filósofo, o cientista, o artista, o historiador, o juiz, o descobridor de fatos, a testemunha e o relator.\n\nII. A verdade resiste à persuasão e à violência na imparcialidade da opinião competente e representativa dos detentores do poder.\n\nIII. O poder judiciário e as universidades aumentam em grande escala a resistência da verdade, pela sua mera existência e pela organização de estudiosos independentes e desinteressados.\n\nIV. A verdade é aquilo que não se pode modificar; metaforicamente, ela é o solo sobre o qual nos colocamos de pé e o céu que se estende acima de nós.\n\nV. As universidades não têm uma utilidade social ou técnica, sua importância é política, pois as ciências históricas e as humanidades interpretam as verdades dos fatos e os documentos humanos visando a manutenção do poder."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6762-Q015": {
+  "motivo": "figura do quadrilátero ABCD inteira (mantida); alternativas lidas no recorte: A (√3+1)/2, B √3+1, C (2√3+4)/4, D (√2+1)/2, E 1/2, todas em cm²; sobra do enunciado removida",
+  "statement_sub": [
+   [
+    "\\s*√3\\+1 2\\s*𝑐𝑚 \\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{\\sqrt{3}+1}{2}\\ \\mathrm{cm}^{2}\\).",
+   "B": "\\(\\sqrt{3}+1\\ \\mathrm{cm}^{2}\\)",
+   "C": "\\(\\dfrac{2\\sqrt{3}+4}{4}\\ \\mathrm{cm}^{2}\\)",
+   "D": "\\(\\dfrac{\\sqrt{2}+1}{2}\\ \\mathrm{cm}^{2}\\)",
+   "E": "\\(\\dfrac{1}{2}\\ \\mathrm{cm}^{2}\\)"
+  }
+ },
+ "P6763-Q026": {
+  "motivo": "esquema da reação (ácido salicílico + anidrido acético → AAS + ácido acético) inteiro, com rótulos; confere"
+ },
+ "P6763-Q060": {
+  "motivo": "texto e alternativas conferem; a figura descartada após a alternativa E é só o cabeçalho da seção seguinte, não faz parte da questão"
+ },
+ "P6765-Q026": {
+  "motivo": "imagem 1 traz as etapas 1 e 2 completas (rótulo 'Etapa 1' no enunciado, 'Etapa 2' dentro da imagem); confere"
+ },
+ "P6765-Q050": {
+  "motivo": "foto da enchente inteira, sem texto faltando; URL de fonte já no enunciado; confere"
+ },
+ "P6765-Q060": {
+  "motivo": "texto e itens I-V conferem; a figura descartada após a alternativa E não faz parte da questão"
+ },
+ "_fora": {}
+}
