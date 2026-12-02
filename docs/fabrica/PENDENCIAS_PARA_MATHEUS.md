@@ -203,3 +203,8 @@
 - **Ficaram fora:** (a) **2021** (Prova II, P6014): o gabarito "Versão 1" do Drive não bate com o caderno (Q11, Q13, Q14, Q15 e Q18 dão outra letra ao resolver); falta o gabarito da versão certa. (b) **2018 Prova II** (P6013) e **2010, 2011, 2012** (P6001–P6003): sem gabarito oficial no Drive e não achei na internet (duas fontes). (c) Prova I/discursivas/redação (por decisão).
 - **Recomendação:** merge do PR (mudança grande: aprovação do Matheus). Se o Matheus tiver o gabarito da versão do caderno 2021 ou os gabaritos de 2018/2010–2012, retomar esta sessão.
 - **Atenção:** classificação automática (257 com confiança baixa, sem conferência uma a uma); P6022 Q32 ("durante 12 , é de") sai assim no PDF oficial (falta a unidade).
+
+## Insper (02/12/2026) — COMPLETA — PR #107 no Banco-de-questoes (ramo claude/fabrica-insper, sem merge) — sessão session_01LaGmkVjLmkQGzTK2mxfUnW
+- **Entraram (4 provas, 240 questões, parte 114, ids 1690000–1690239):** `INSPER 2026 1º semestre - dia 1`, `INSPER 2026 1º semestre reaplicação - dia 1`, `INSPER 2026 2º semestre - dia 1`, `INSPER 2027 1º semestre - dia 1` (60 objetivas cada; redação fora). Nomes tirados da capa de cada caderno. Nada ficou fora.
+- **Gabaritos:** oficiais, duas leituras iguais, 0 anuladas, 0 do banco antigo corrigidos. **Atenção:** classificação automática, sem conferência uma a uma. O extrator tinha perdido textos-base, lacunas e fórmulas sem avisar; corrigidos à mão (`ferramentas_nuvem/fabrica/mutirao_insper/`, `confere_texto.py` compara com o PDF).
+- **Recomendação:** merge do PR #107 (mudança grande: 240 novas).

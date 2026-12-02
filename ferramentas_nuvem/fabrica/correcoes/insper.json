@@ -1,0 +1,586 @@
+{
+ "_junta_linhas_global": true,
+ "_remove_banner_imgs": true,
+ "P6505-Q003": {
+  "motivo": "texto-base (e a frase 'Leia ... para responder às questões') conferido na página e posto no texto-base certo (01_textos_base.py)"
+ },
+ "P6505-Q008": {
+  "motivo": "texto-base (e a frase 'Leia ... para responder às questões') conferido na página e posto no texto-base certo (01_textos_base.py)"
+ },
+ "P6505-Q010": {
+  "motivo": "texto-base (e a frase 'Leia ... para responder às questões') conferido na página e posto no texto-base certo (01_textos_base.py)"
+ },
+ "P6508-Q010": {
+  "motivo": "texto-base (e a frase 'Leia ... para responder às questões') conferido na página e posto no texto-base certo (01_textos_base.py)"
+ },
+ "P6505-Q019": {
+  "motivo": "lido no recorte (p.7): probabilidades 3/4 e 3/5; alternativas 9/20, 11/20, 9/50, 21/50, 27/50 (frações desenhadas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Letícia e Natália são as principais batedoras de pênaltis de certo time. As probabilidades de Letícia e Natália converterem em gol um pênalti cobrado são, respectivamente, \\( \\dfrac{3}{4} \\) e \\( \\dfrac{3}{5} \\).\n\nEssas duas jogadoras cobrarão, cada uma, dois pênaltis.\n\nA probabilidade de Letícia converter mais gols do que Natália é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( \\dfrac{9}{20} \\)",
+   "B": "\\( \\dfrac{11}{20} \\)",
+   "C": "\\( \\dfrac{9}{50} \\)",
+   "D": "\\( \\dfrac{21}{50} \\)",
+   "E": "\\( \\dfrac{27}{50} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6505-Q022": {
+  "motivo": "lido no recorte (p.7): alternativas 4, 4√2, 4√3, 16/3, 8√2/3 cm (desenhadas); figura mantida",
+  "alternativas": {
+   "A": "4 cm",
+   "B": "\\( 4\\sqrt{2} \\) cm",
+   "C": "\\( 4\\sqrt{3} \\) cm",
+   "D": "\\( \\dfrac{16}{3} \\) cm",
+   "E": "\\( \\dfrac{8\\sqrt{2}}{3} \\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6505-Q028": {
+  "motivo": "lido no recorte (p.9): alternativas 64·(15–8√3), 48·(15–4√3), 48·(10–2√3), 32·(15–4√3), 32·(10–2√3) cm³; figura mantida",
+  "alternativas": {
+   "A": "\\( 64 \\cdot (15 - 8\\sqrt{3}) \\) cm<sup>3</sup>",
+   "B": "\\( 48 \\cdot (15 - 4\\sqrt{3}) \\) cm<sup>3</sup>",
+   "C": "\\( 48 \\cdot (10 - 2\\sqrt{3}) \\) cm<sup>3</sup>",
+   "D": "\\( 32 \\cdot (15 - 4\\sqrt{3}) \\) cm<sup>3</sup>",
+   "E": "\\( 32 \\cdot (10 - 2\\sqrt{3}) \\) cm<sup>3</sup>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6505-Q030": {
+  "motivo": "lido no recorte (p.9): alternativas 4, 5, 16/3, 24/5, 35/9 cm; figura mantida",
+  "texto_sub": [
+   [
+    "∠ B",
+    "∠B"
+   ],
+   [
+    "∠ E",
+    "∠E"
+   ]
+  ],
+  "alternativas": {
+   "A": "4 cm",
+   "B": "5 cm",
+   "C": "\\( \\dfrac{16}{3} \\) cm",
+   "D": "\\( \\dfrac{24}{5} \\) cm",
+   "E": "\\( \\dfrac{35}{9} \\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6505-Q054": {
+  "motivo": "lido no recorte (p.16): nitrogênio-13 e equação de decaimento transcritos; alternativas C-13/O-13 com 85, 680, 1 360 MBq",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Radiofármacos contendo o isótopo nitrogênio-13 ( \\( {}^{13}_{7}\\mathrm{N} \\) ) são utilizados em exames de imagem do músculo cardíaco. O \\( {}^{13}_{7}\\mathrm{N} \\) decai por emissão de pósitron (partícula beta positiva) e apresenta tempo de meia-vida de 10 minutos. A atividade radioativa do radiofármaco, medida na unidade megabecquerel (MBq), decai linearmente com o decaimento radioativo desse elemento. A equação simplificada de decaimento do \\( {}^{13}_{7}\\mathrm{N} \\) está representada a seguir.\n\n\\( {}^{13}_{7}\\mathrm{N} \\longrightarrow {}^{0}_{+1}\\beta + \\mathrm{X} \\)\n\nConsidere uma situação em que a atividade radioativa necessária, no momento da aplicação a um paciente em exame, seja de 340 MBq, e que esse radiofármaco tenha sido produzido 20 minutos antes de seu uso. O elemento X formado na equação de decaimento e a atividade radioativa no momento da produção do fármaco são, respectivamente:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( {}^{13}_{6}\\mathrm{C} \\) e 85 MBq",
+   "B": "\\( {}^{13}_{6}\\mathrm{C} \\) e 680 MBq",
+   "C": "\\( {}^{13}_{6}\\mathrm{C} \\) e 1 360 MBq",
+   "D": "\\( {}^{13}_{8}\\mathrm{O} \\) e 680 MBq",
+   "E": "\\( {}^{13}_{8}\\mathrm{O} \\) e 1 360 MBq"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "P6505-Q031": {
+  "motivo": "conferido: 'desestimu-laram' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "desestimu-laram",
+    "desestimularam"
+   ]
+  ]
+ },
+ "P6505-Q036": {
+  "motivo": "conferido: 'beduí-nas' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "beduí-nas",
+    "beduínas"
+   ]
+  ]
+ },
+ "P6505-Q038": {
+  "motivo": "conferido: 'fisionômi-cos' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "fisionômi-cos",
+    "fisionômicos"
+   ]
+  ]
+ },
+ "P6505-Q039": {
+  "motivo": "conferido: 'Centro- -Oeste' é o hífen de Centro-Oeste repetido na quebra de linha",
+  "texto_sub": [
+   [
+    "Centro- -Oeste",
+    "Centro-Oeste"
+   ]
+  ]
+ },
+ "P6505-Q048": {
+  "motivo": "lido no recorte: lacunas (linhas em branco) restituídas como ____________",
+  "statement_sub": [
+   [
+    "pertencem\\ ao\\ filo\\ dos\\\n\\\n\\.\\ Esses\\ animais\\ realizam\\ \\.",
+    "pertencem ao filo dos ____________. Esses animais realizam ____________."
+   ]
+  ]
+ },
+ "P6505-Q051": {
+  "motivo": "lido no recorte: lacunas (linhas em branco) restituídas como ____________; 'polie-tilenotereftalato' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "polie-tilenotereftalato",
+    "polietilenotereftalato"
+   ]
+  ],
+  "statement_sub": [
+   [
+    "produzir\\ um\\ sistema\\ de\\\n\\\nadequada,\\ permitindo\\ separar\\ os\\ materiais\\ por\\ \\.",
+    "produzir um sistema de ____________ adequada, permitindo separar os materiais por ____________."
+   ]
+  ]
+ },
+ "P6505-Q057": {
+  "motivo": "conferido na página 17: '(https://f1saopaulo.com.br)' é a fonte impressa da figura (mantida)"
+ },
+ "P6505-Q059": {
+  "motivo": "conferido: 'vi-brarmos' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "vi-brarmos",
+    "vibrarmos"
+   ]
+  ]
+ },
+ "P6508-Q018": {
+  "motivo": "lido no recorte (p.7): razão 3/7 (fração desenhada, estava solta no início)",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "igual a às\\Z",
+    "igual a \\( \\dfrac{3}{7} \\) às"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6508-Q019": {
+  "motivo": "lido no recorte (p.7): sequência, a1 = 2·10⁻³, soma finita (q·ai − a1)/(q − 1); alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\( (a_1, a_2, a_3, \\ldots, a_i, \\ldots, a_n, \\ldots) \\) uma progressão geométrica (PG) infinita de razão q. Seja \\( a_1 = 2 \\cdot 10^{-3} \\) o primeiro termo de uma PG infinita em que q = 1,2. Seja \\( a_i \\) o menor termo dessa PG, tal que a soma finita \\( a_1 + a_2 + a_3 + \\cdots + a_i = \\dfrac{q \\cdot a_i - a_1}{q - 1} \\) é maior do que 5.\n\nNessas condições, \\( a_i \\) é tal que:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6508-Q020": {
+  "motivo": "lido no recorte (p.7): R(t) = 1/2 + 1/2 · sen(π·t/2 − π/2)",
+  "statement_sub": [
+   [
+    "pela\\ função\\\n\\\n\\{\\{img:1\\}\\}\\\n\\\n\\.\\ Um\\ dia\\ de\\ trabalho\\ se\\ iniciou\\\n\\\nàs\\ 9h\\.",
+    "pela função \\( R(t) = \\dfrac{1}{2} + \\dfrac{1}{2} \\cdot \\operatorname{sen}\\left(\\dfrac{\\pi \\cdot t}{2} - \\dfrac{\\pi}{2}\\right) \\). Um dia de trabalho se iniciou às 9h."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6508-Q022": {
+  "motivo": "lido no recorte (p.8): alternativas 55/7, 58/3, 61/7, 64/7, 68/7; figura mantida",
+  "alternativas": {
+   "A": "\\( \\dfrac{55}{7} \\)",
+   "B": "\\( \\dfrac{58}{3} \\)",
+   "C": "\\( \\dfrac{61}{7} \\)",
+   "D": "\\( \\dfrac{64}{7} \\)",
+   "E": "\\( \\dfrac{68}{7} \\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6508-Q025": {
+  "motivo": "lido no recorte (p.9): f(x) = (15 − 2x − x²)/2 e g(x) = (x² − 2x − 3)/2; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções reais \\( f(x) = \\dfrac{15 - 2x - x^2}{2} \\) e \\( g(x) = \\dfrac{x^2 - 2x - 3}{2} \\). No plano cartesiano, um quadrilátero tem vértices nas intersecções das parábolas que representam f e g e nos vértices dessas parábolas.\n\n{{img:2}}\n\nA área desse quadrilátero é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6508-Q027": {
+  "motivo": "lido no recorte (p.9): alternativas 1/6, 5/12, 1/14, 3/16, 1/84",
+  "alternativas": {
+   "A": "\\( \\dfrac{1}{6} \\)",
+   "B": "\\( \\dfrac{5}{12} \\)",
+   "C": "\\( \\dfrac{1}{14} \\)",
+   "D": "\\( \\dfrac{3}{16} \\)",
+   "E": "\\( \\dfrac{1}{84} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6508-Q029": {
+  "motivo": "lido no recorte (p.10): alternativas √2/2, 2/3, √3/2, 1/2, 3/4; figura mantida",
+  "alternativas": {
+   "A": "\\( \\dfrac{\\sqrt{2}}{2} \\)",
+   "B": "\\( \\dfrac{2}{3} \\)",
+   "C": "\\( \\dfrac{\\sqrt{3}}{2} \\)",
+   "D": "\\( \\dfrac{1}{2} \\)",
+   "E": "\\( \\dfrac{3}{4} \\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6508-Q030": {
+  "motivo": "lido no recorte (p.10): trechos de código inline transcritos; bloco de código mantido como imagem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um programa escrito em linguagem natural, o operador &= é usado para concatenar o valor de uma variável ao fim de outra. O comando `parte3 &= palavra` concatena o valor armazenado na variável *palavra* ao fim do valor armazenado na variável *parte3*. Por exemplo, se *parte3* = \"PA–\" e *palavra* = \"TO\", após a execução de `parte3 &= palavra` a variável *parte3* passará a conter \"PA–TO\".\n\nO comando `letra = mid(palavra, pos)` atribui à variável *letra* o caractere que está na posição *pos* do valor armazenado em *palavra*. Por exemplo, se *palavra* = \"PA–TO\" e *pos* = 4, após a execução do comando `letra = mid(palavra, pos)` a variável *letra* passará a conter \"T\", pois “T” é o caractere que está na posição 4 de \"PA–TO\". Observe, nesse exemplo, que \"PA–TO\" contém 5 caracteres. O comando `aux = mid(parte1, pos)` funciona de maneira idêntica, atribuindo à variável *aux* o caractere que está na posição *pos* do valor armazenado em *parte1*.\n\nAvalie o seguinte código escrito em linguagem natural.\n\n{{img:4}}\n\nApós a execução desse código, as variáveis *parte1* e *parte2* conterão, respectivamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6508-Q033": {
+  "motivo": "conferido: 'cristiani-zando' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "cristiani-zando",
+    "cristianizando"
+   ]
+  ]
+ },
+ "P6508-Q039": {
+  "motivo": "conferido: '(https://sgbeduca.sgb.gov.br)' é a fonte impressa da figura (mantida)"
+ },
+ "P6508-Q044": {
+  "motivo": "conferido: 'supervisio-nados' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "supervisio-nados",
+    "supervisionados"
+   ]
+  ]
+ },
+ "P6508-Q045": {
+  "motivo": "conferido: '(www.acaricatura.com.br)' é a fonte impressa da charge (mantida)"
+ },
+ "P6508-Q050": {
+  "motivo": "lido no recorte (p.15): alternativas 1/2, 1/4, 1/6, 1/8, 3/4",
+  "alternativas": {
+   "A": "\\( \\dfrac{1}{2} \\)",
+   "B": "\\( \\dfrac{1}{4} \\)",
+   "C": "\\( \\dfrac{1}{6} \\)",
+   "D": "\\( \\dfrac{1}{8} \\)",
+   "E": "\\( \\dfrac{3}{4} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6508-Q053": {
+  "motivo": "lido no recorte: lacunas (linhas em branco) restituídas como ____________",
+  "statement_sub": [
+   [
+    "em\\ meio\\ ácido,\\\n\\\na\\ energia\\ de\\ ativação\\ da\\ quebra\\ da\\ sacarose,\\ o\\ que\\ torna\\ a\\ reação\\ mais\\\n\\\n,\\\n\\\nda\\ energia\\ liberada\\ na\\ reação\\.",
+    "em meio ácido, ____________ a energia de ativação da quebra da sacarose, o que torna a reação mais ____________, ____________ da energia liberada na reação."
+   ]
+  ]
+ },
+ "P6508-Q054": {
+  "motivo": "conferido: 'ácido- -base' é o hífen de ácido-base repetido na quebra de linha",
+  "texto_sub": [
+   [
+    "ácido- -base",
+    "ácido-base"
+   ]
+  ]
+ },
+ "P6508-Q057": {
+  "motivo": "conferido: '(https://ge.globo.com)' é a fonte impressa da figura (mantida)"
+ },
+ "P6508-Q058": {
+  "motivo": "conferido: '*fora de escala*' é a legenda impressa da figura (mantida)"
+ },
+ "P6508-Q060": {
+  "motivo": "lido no recorte (p.18): alternativas i₁/8, i₁/4, i₁/2, i₁, 2i₁; circuitos mantidos como imagem",
+  "alternativas": {
+   "A": "\\( \\dfrac{i_1}{8} \\)",
+   "B": "\\( \\dfrac{i_1}{4} \\)",
+   "C": "\\( \\dfrac{i_1}{2} \\)",
+   "D": "i<sub>1</sub>",
+   "E": "2i<sub>1</sub>"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6511-Q018": {
+  "motivo": "lido no recorte (p.6): alternativas 1/8, 1/4, 1/3, 3/7, 3/4",
+  "alternativas": {
+   "A": "\\( \\dfrac{1}{8} \\)",
+   "B": "\\( \\dfrac{1}{4} \\)",
+   "C": "\\( \\dfrac{1}{3} \\)",
+   "D": "\\( \\dfrac{3}{7} \\)",
+   "E": "\\( \\dfrac{3}{4} \\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6511-Q021": {
+  "motivo": "conferido: '*fora de escala*' é a legenda impressa da figura (mantida)"
+ },
+ "P6511-Q028": {
+  "motivo": "conferido: '*fora de escala*' é a legenda impressa da figura (mantida)"
+ },
+ "P6511-Q056": {
+  "motivo": "conferido: '*fora de escala*' é a legenda impressa da figura (mantida)"
+ },
+ "P6511-Q023": {
+  "motivo": "lido no recorte (p.7): retas y = (x+6)/6 e y = (30−5x)/6; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano cartesiano, as retas de equação \\( y = \\dfrac{x+6}{6} \\) e \\( y = \\dfrac{30-5x}{6} \\) se intersectam determinando, juntamente com os eixos coordenados, um quadrilátero Q.\n\n{{img:2}}\n\nA área desse quadrilátero é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6511-Q026": {
+  "motivo": "lido no recorte (p.8): lado de medida 3√5 cm; figura mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No plano, o triângulo T, que tem 12 cm<sup>2</sup> de área, e o trapézio Q têm o lado de medida \\( 3\\sqrt{5} \\) cm em comum e têm um de seus lados sobre a reta r, conforme mostra a figura.\n\n{{img:2}}\n\nSabendo que tg α = 1,2, a área do trapézio Q é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6511-Q038": {
+  "motivo": "conferido: '(www.geologyin.com)' é a fonte impressa da figura (mantida)"
+ },
+ "P6511-Q040": {
+  "motivo": "conferido: '(www.ecodebate.com.br)' é a fonte impressa da figura (mantida)"
+ },
+ "P6511-Q045": {
+  "motivo": "conferido: '(www.acaricatura.com.br)' é a fonte impressa da figura (mantida)"
+ },
+ "P6511-Q046": {
+  "motivo": "conferido: 'semifosso-riais' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "semifosso-riais",
+    "semifossoriais"
+   ]
+  ]
+ },
+ "P6511-Q049": {
+  "motivo": "lido no recorte: lacunas (linhas em branco) restituídas como ____________",
+  "statement_sub": [
+   [
+    "determinada por um alelo\\n\\n\\. Isso é reconhecido devido ao fato de que\\s*\\n\\.",
+    "determinada por um alelo ____________. Isso é reconhecido devido ao fato de que ____________."
+   ]
+  ]
+ },
+ "P6511-Q055": {
+  "motivo": "conferido no recorte (p.17): alternativas são fórmulas estruturais desenhadas, mantidas como imagem (A–E completas)"
+ },
+ "P6514-Q005": {
+  "motivo": "conferido: 'afer-rolhado' é hífen de fim de linha",
+  "texto_sub": [
+   [
+    "afer-rolhado",
+    "aferrolhado"
+   ]
+  ]
+ },
+ "P6514-Q007": {
+  "motivo": "conferido: 'explica- -se' é o hífen de explica-se repetido na quebra de linha",
+  "texto_sub": [
+   [
+    "explica- -se",
+    "explica-se"
+   ]
+  ]
+ },
+ "P6514-Q022": {
+  "motivo": "lido no recorte (p.7): retas r e s com setas nos dois lados (↔); alternativas y = (x+k)/9",
+  "texto_sub": [
+   [
+    "overrightarrow",
+    "overleftrightarrow"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( y = \\dfrac{x+1}{9} \\)",
+   "B": "\\( y = \\dfrac{x+9}{9} \\)",
+   "C": "\\( y = \\dfrac{x+3}{9} \\)",
+   "D": "\\( y = \\dfrac{x+6}{9} \\)",
+   "E": "\\( y = \\dfrac{x+7}{9} \\)"
+  }
+ },
+ "P6514-Q024": {
+  "motivo": "lido no recorte (p.7): AB ⊥ EF com setas nos dois lados (retas); tg β = 8/9",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre a reta que contém a diagonal AC de um retângulo ABCD está o ponto F, e sobre a reta que contém o lado AB desse retângulo está o ponto E, de maneira que \\( \\overleftrightarrow{AB} \\perp \\overleftrightarrow{EF} \\), conforme mostra a figura.\n\n{{img:1}}\n\nSabendo que tg β = \\( \\dfrac{8}{9} \\), a área do triângulo BCF é"
+   ]
+  ]
+ },
+ "P6514-Q028": {
+  "motivo": "lido no recorte (p.8): trechos de código inline transcritos (v += i, v -= i); bloco de código mantido como imagem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma linguagem de programação natural, a função NumTriang(n) recebe um inteiro positivo n e retorna a soma de todos os inteiros positivos menores ou iguais a n. Por exemplo, NumTriang(4) = 4 + 3 + 2 + 1 = 10. Nessa linguagem, para aumentar o valor já armazenado em uma variável v de um valor i, usa-se o código `v += i`, em que v e i são quaisquer variáveis que já contenham algum valor. Por exemplo, se v = 2 e i = 5, após a execução do código `v += i`, o valor armazenado na variável v passará a ser 7, pois é o resultado da soma 2 + 5. De maneira análoga, para diminuir o valor já armazenado em uma variável v de um valor i, usa-se o código `v -= i`. Considere o seguinte código escrito nessa linguagem:\n\n{{img:4}}\n\nO valor da subtração z – x impresso por esse programa foi"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6514-Q030": {
+  "motivo": "lido no recorte (p.9): f: ℝ → ℝ",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A forma canônica de uma função quadrática f pode ser expressa por: f(x) = a⋅(x – h)<sup>2</sup> + k, em que a é o coeficiente do termo de segundo grau e V = (h, k) é o vértice da parábola que representa f.\n\nSeja \\( f: \\mathbb{R} \\to \\mathbb{R} \\) uma função quadrática. O vértice da parábola que representa a função f coincide com a intersecção das retas r: y = x + 2 e s: y = –2x + 5. Sabendo que f(6) = –7, o valor de f(0) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6514-Q034": {
+  "motivo": "conferido: 'apresen-* *tar' é hífen de fim de linha dentro da citação em itálico",
+  "texto_sub": [
+   [
+    "apresen-\\* \\*tar",
+    "apresentar"
+   ],
+   [
+    "\\* \\*",
+    " "
+   ]
+  ]
+ },
+ "P6514-Q035": {
+  "motivo": "conferido: '(www.acaricatura.com.br)' é a fonte impressa da charge (mantida)"
+ },
+ "P6514-Q046": {
+  "motivo": "tirinha que o extrator não pegou (alto da página 14) recortada do PDF; enunciado e fonte lidos no recorte",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/insper_img/P6514_Q046_tirinha.png"
+  ],
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a tirinha “Frank & Ernest”, do cartunista Bob Thaves.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nO bipedalismo é uma característica adaptativa importante para muitos animais. Todos os integrantes são bípedes no grupo"
+   ]
+  ]
+ },
+ "P6514-Q060": {
+  "motivo": "conferido no recorte (p.17): a proposta de REDAÇÃO que vem depois da questão não faz parte dela (fica fora); tabela e fonte mantidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A tabela mostra a estimativa do consumo mensal de energia elétrica por alguns equipamentos.\n\n{{img:1}}\n\n{{fonte:1}}\n\nA potência da geladeira é menor que a potência do microcomputador, mas o consumo de energia da geladeira é maior, o que não acontece com os demais equipamentos. Isso ocorre porque"
+   ]
+  ],
+  "fontes": [
+   "(www.cooperalianca.com.br. Adaptado.)"
+  ]
+ }
+}
