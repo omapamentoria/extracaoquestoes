@@ -163,3 +163,9 @@
 - **Língua estrangeira:** os PDFs do dia 2 só trazem a prova de INGLÊS (Q46–60); a de espanhol não está no Drive. Questões marcadas `idioma: inglês`.
 - **Pergunta:** o Matheus tem as provas de espanhol, 2021.2 em PDF com texto e o gabarito definitivo?
 - **Recomendação:** merge do PR #97. Sessão: session_01LaGmkVb19EHgSgWPmQAu8h.
+
+## UERR — PUBLICADA PARCIAL (02/12/2026)
+- **Banca:** UERR (Universidade Estadual de Roraima), parte 103, ids 1470000–1470184. **PR:** https://github.com/omapamentoria/Banco-de-questoes/pull/98 (sem merge). **Sessão da banca:** session_01LaGmkVxtnC8Qn3fC83ywoa.
+- **Entraram (3 provas completas, 185 questões):** `UERR 2021 regular - dia 1` (72; sem a versão em espanhol das Q10–18), `UERR 2023 inverno EAD - dia 1` (32), `UERR 2024 regular - dia 1` (72 + 9 do outro idioma). Gabaritos oficiais de 2023 EAD e 2024 são **preliminares** (tratados como oficiais; notas em `final/notas_gabarito_uerr.json`). 0 gabaritos do banco antigo alterados.
+- **Ficaram fora:** (1) **UERR 2022** (P8677, aplicada em 09/01/2022, 24 páginas) e (2) **UERR 2023 regular** (P8681, aplicada em 23/10/2022, 30 páginas): os dois PDFs são escaneados (sem texto) e pesados; os gabaritos oficiais existem (P8676, P8680). (3) Espanhol das Q10–18 de 2021: o gabarito oficial só traz uma coluna (inglês), não há como conferir.
+- **Recomendação:** publicar assim. Se o Matheus quiser as duas escaneadas, é leitura visual de ~100 páginas (custo alto); depois conferir os gabaritos (a grade traz 81 valores: Q1–9, inglês 10–18, espanhol 10–18, Q19–72).

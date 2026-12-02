@@ -150,3 +150,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 2 provas objetivas completas (2024 2º semestre, Prova II, 40 q; 2025 2º semestre, Tipo 1, objetivas 9–48 = 40 q), 80 novas (ids 1490000–1490079, parte 104). 0 pendentes. Obs.: o gabarito de 2024 é o da "Versão 3" (único no Drive; mesmo código UFEV2301 do caderno, sem versão impressa); em `final/notas_gabarito_unifev.json`. Dissertativas, redação e Prova discursiva ficam fora.
 - **UEMA (02/12/2026):** 6 provas, 322 questões, PR #96 no Banco (sem merge), 0 pendentes; gabaritos preliminares tratados como oficiais; classificação automática (confiança baixa na maioria).
 - URCA: fora 2021.1 dia 1 Q41 e 2022.1 dia 1 Q23 (enunciado/prova com problema), 2021.2 (escaneada), espanhol do dia 2 (não está no Drive). Gabaritos preliminares tratados como oficiais.
+## UERR — 02/12/2026
+- **UERR (parte 103, PR #98):** publicada parcial. 3 provas completas (2021, 2023 EAD, 2024; 185 questões). Fora: 2022 e 2023 regular (escaneadas) e o espanhol das Q10–18 de 2021 (sem gabarito). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
