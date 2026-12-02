@@ -78,3 +78,4 @@
 - 08:31Z Merge #126 PUC-RS lote 3: 157 q novas; 2018 verão dia 1 completa (40, gabarito oficial em imagem lido 2x); 2018 d2 e 2020 sem prova_completa (figuras fora). Ficam fora 2016 V2, 2017, 2019 (sem gabarito oficial/2 fontes). Pendência registrada pela sessão. PUC-RS concluída.
 - 09:19Z Acordada: nenhuma sessão trabalhando; fila esgotada. PRs abertos só #118 (UNITAU) e #84 (UFMS), esperam Matheus. Nada a mesclar.
 - 10:07Z Merge #118 UNITAU (60 q, aprovado pelo Matheus). Retomadas por ordem do Matheus: UFMS, UFPEL, PUC-PR; PUC-RS procura preliminares.
+- 10:19Z Acordada: PR aberto só #84 UFMS (sessão ainda ajustando). Sessões retomadas por ordem do Matheus (UFMS, UFPEL, PUC-PR, PUC-RS) trabalhando; nada a mesclar.
