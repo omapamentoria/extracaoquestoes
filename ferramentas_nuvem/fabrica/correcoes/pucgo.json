@@ -1,0 +1,296 @@
+{
+ "P6516-Q010": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): dependura-dos→dependurados, co-existirem→coexistirem (quebras de linha); tornando-se etc. são da palavra",
+  "texto_sub": [
+   [
+    "dependura\\-dos",
+    "dependurados"
+   ],
+   [
+    "co\\-existirem",
+    "coexistirem"
+   ]
+  ]
+ },
+ "P6516-Q016": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): enre-dou→enredou (quebra de linha)",
+  "texto_sub": [
+   [
+    "enre\\-dou",
+    "enredou"
+   ]
+  ]
+ },
+ "P6516-Q033": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): habitá-culo→habitáculo (quebra de linha)",
+  "texto_sub": [
+   [
+    "habitá\\-culo",
+    "habitáculo"
+   ]
+  ]
+ },
+ "P6516-Q038": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): autra-liana→autraliana: o PDF imprime 'autra-' + 'liana' (grafia da própria prova, copiada como está)",
+  "texto_sub": [
+   [
+    "autra\\-liana",
+    "autraliana"
+   ]
+  ]
+ },
+ "P6516-Q059": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): non-magical é hífen da palavra (inglês)"
+ },
+ "P6516-Q060": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): retro-cedeu, redu- zir, ressignifica- ção são quebras de linha; o resto é hífen da palavra. Q60 pegava os textos da redação (fontes 2–4, imagens da p.27 e o início do Texto 2 na alternativa D): tirados, só vale o texto 1 (Bosi) da p.23",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:[2-9]\\}\\})+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\n\\n.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": [
+   "(BOSI, A. **História concisa da literatura brasileira**. São Paulo: Cultrix, 1975, p. 340. Adaptado.)"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "texto_sub": [
+   [
+    "retro\\-cedeu",
+    "retrocedeu"
+   ],
+   [
+    "redu\\-\\ zir",
+    "reduzir"
+   ],
+   [
+    "ressignifica\\-\\ ção",
+    "ressignificação"
+   ]
+  ]
+ },
+ "P6518-Q004": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): todos os hífens são da palavra (emprestar-lhe, estético-literário, procuravam-se, dé-classés como impresso no PDF)"
+ },
+ "P6518-Q060": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): extra-corporal→extracorporal (quebra de linha). Q60 pegava o texto da redação (fontes 2–4, imagens 2–3 da p.28 e o início do Texto 3 na alternativa D): tirados; fica só a charge da p.24",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:[2-9]\\}\\})+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\n\\n.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": [
+   "(**REFLEXÕES**. Grupo de Editores**.** Disponível em https://blogdo-aftm.com.br/charges-reflexões-2/29 jan.2023. Acesso em: 12 mar. 2023.)"
+  ],
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "texto_sub": [
+   [
+    "extra\\-corporal",
+    "extracorporal"
+   ]
+  ]
+ },
+ "P6520-Q002": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): fe-nólicas→fenólicas",
+  "texto_sub": [
+   [
+    "fe\\-nólicas",
+    "fenólicas"
+   ]
+  ]
+ },
+ "P6520-Q004": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): entre-meados→entremeados",
+  "texto_sub": [
+   [
+    "entre\\-meados",
+    "entremeados"
+   ]
+  ]
+ },
+ "P6520-Q023": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): exa-cerba→exacerba; pré-requisitos é da palavra",
+  "texto_sub": [
+   [
+    "exa\\-cerba",
+    "exacerba"
+   ]
+  ]
+ },
+ "P6520-Q030": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): endereço da fonte quebrado em 'learngerman.' + 'dw.com': juntado como no PDF",
+  "texto_sub": [
+   [
+    "learngerman\\.\\ dw\\.com",
+    "learngerman.dw.com"
+   ]
+  ]
+ },
+ "P6520-Q033": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): Ro-thenberg→Rothenberg",
+  "texto_sub": [
+   [
+    "Ro\\-thenberg",
+    "Rothenberg"
+   ]
+  ]
+ },
+ "P6520-Q054": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): in-sinuam→insinuam, agra-decimentos→agradecimentos",
+  "texto_sub": [
+   [
+    "in\\-sinuam",
+    "insinuam"
+   ],
+   [
+    "agra\\-decimentos",
+    "agradecimentos"
+   ]
+  ]
+ },
+ "P6520-Q058": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): Anti-clone→Anticlone: o PDF imprime 'Anticlone' na outra alternativa (grafia da prova); Centro-Oeste é da palavra",
+  "texto_sub": [
+   [
+    "Anti\\-clone",
+    "Anticlone"
+   ]
+  ]
+ },
+ "P6520-Q059": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): Quirinó-polis→Quirinópolis; arco-íris é da palavra",
+  "texto_sub": [
+   [
+    "Quirinó\\-polis",
+    "Quirinópolis"
+   ]
+  ]
+ },
+ "P6520-Q060": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): recal-ques→recalques, co- munidades→comunidades. Q60 pegava textos da redação (fontes 2–4, imagens das p.28–29): tirados; fica só o texto 1 da p.25",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:[2-9]\\}\\})+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\n\\n.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": [
+   "(CANDIDO, Antonio. Literatura e cultura de 1900 a 1945. In: ______. **Literatura e sociedade**. Rio de Janeiro: Ouro Sobre Azul, 2006. p. 126. Adaptado.)"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "texto_sub": [
+   [
+    "recal\\-ques",
+    "recalques"
+   ],
+   [
+    "co\\-\\ munidades",
+    "comunidades"
+   ]
+  ]
+ },
+ "P6522-Q024": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): alternativa D com palavras coladas pelo PDF justificado e 'oceâ-nico' quebrado; lido no PDF: 'Ocorrência de cadeias montanhosas no fundo oceânico, conhecidas como dorsais meso-oceânicas.'",
+  "texto_sub": [
+   [
+    "Ocorrênciadecadeiasmontanhosasnofundooceâ-nico",
+    "Ocorrência de cadeias montanhosas no fundo oceânico"
+   ]
+  ]
+ },
+ "P6522-Q027": {
+  "motivo": "hífens conferidos no PDF (quebra de linha x hífen da palavra): metafisica-mente→metafisicamente",
+  "texto_sub": [
+   [
+    "metafisica\\-mente",
+    "metafisicamente"
+   ]
+  ]
+ },
+ "P6522-Q060": {
+  "motivo": "Q60 pegava textos da redação (fontes 2–5, imagens das p.25–26): tirados; fica só o texto 1 da p.22",
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:[2-9]\\}\\})+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\n\\n.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "fontes": [
+   "(HAMU, Fabrícia. **Culto ao coração partido**. Disponível em: https://Jornal O Popular, 1 de agosto de 2023. Acesso em: 11 ago. 2023. Adaptado.)"
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6516-Q014": {
+  "motivo": "lido no recorte (p.23? p.6 do PDF): o extrator quebrou o parágrafo com 'Daí' e 'uns conhecidos' sublinhados; texto restaurado: Daí (sublinhado) soltou o cara que saiu meio escaldado pela rua e logo na primeira esquina encontrou uns conhecidos (sublinhado); 'perguntaram os conhecidos' (sublinhado)",
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{Daí\\}\\{rua\\}\\\\\\) soltou o cara que saiu meio escaldado pela e logo na primeira esquina encontrou uns conhecidos\\.",
+    "<u>Daí</u> soltou o cara que saiu meio escaldado pela rua e logo na primeira esquina encontrou <u>uns conhecidos</u>."
+   ],
+   [
+    "perguntaram os conhecidos\\.",
+    "perguntaram <u>os conhecidos</u>."
+   ]
+  ]
+ },
+ "P6522-Q040": {
+  "motivo": "lido no recorte da p.17 do PDF: as 4 alternativas eram imagens só de fórmula (img1 = A e B, img2 = C, img3 = D); transcritas: A 3∛16/4, B ∛(27/4), C 3∛(27/4), D ∛16/4; imagens removidas",
+  "alternativas": {
+   "A": "\\( \\dfrac{3\\sqrt[3]{16}}{4} \\) metros.",
+   "B": "\\( \\sqrt[3]{27/4} \\) metros.",
+   "C": "\\( 3\\sqrt[3]{27/4} \\) metros.",
+   "D": "\\( \\dfrac{\\sqrt[3]{16}}{4} \\) metros."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ }
+}

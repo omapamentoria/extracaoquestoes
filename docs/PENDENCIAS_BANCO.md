@@ -161,3 +161,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 ## UNITINS (02/12/2026) — PR #102 aguardando o Matheus
 8 provas objetivas completas (410 questões, parte 101). Fora: 2023/1 (questões 36–50 sem número no PDF). Sem comentário (falta o lote do Gemini).
 - **UNIFAL (02/12):** 2 provas completas no PR do ramo `claude/fabrica-unifal` (150 questões, gabarito preliminar tratado como oficial). Sem pendências; comentários a produzir pelo Gemini.
+
+**PUC-GO (02/12/2026):** 4 provas objetivas completas (2022, 2023 inverno, 2023 verão, 2024), 240 questões, PR #104 (Banco), 0 pendentes, 0 gabaritos antigos corrigidos. Nada a decidir além de aprovar o PR. Redação (Prova II) fora.

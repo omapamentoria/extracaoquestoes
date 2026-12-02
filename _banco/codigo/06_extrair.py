@@ -104,6 +104,8 @@ def letra_alt(l):
     t = txt_puro(l)
     m = re.match(r"^\(?([a-eA-E])\)(\s|$)", t)
     if m: return m.group(1).upper()
+    m = re.match(r"^([A-E])\s*\(\s*\)", t)   # PUC-GO: "A (  ) texto"
+    if m: return m.group(1)
     if ALT_PONTO:
         m = re.match(r"^([A-E])\.(\s|$)", t)
         if m: return m.group(1)
@@ -244,6 +246,7 @@ def palavras(page):
     # texto girado (ex.: rotulo vertical de eixo de grafico "Altura em relacao ao solo") nao e texto corrido:
     # fica fora das palavras e, como tinta, vai junto com a figura
     chars = [c for c in chars if c.get("upright", True)]
+    chars = [c for c in chars if not (c["text"] in "RASCUNHO" and abs(c["matrix"][1]) > 1 and abs(c["matrix"][2]) > 1 and abs(abs(c["matrix"][1]) - abs(c["matrix"][2])) < 0.3 * abs(c["matrix"][0]))]   # carimbo inclinado "RASCUNHO" (PUC-GO)
     # microtexto de seguranca ("ENEM2024ENEM2024..." a 1-2 pt entre as colunas e no pe da pagina): ilegivel, nao e prova
     chars = [c for c in chars if c.get("size", 10) >= 2.5]
     ws = WordExtractor(extra_attrs=["fontname", "size"], keep_blank_chars=False, x_tolerance=1.2, y_tolerance=2).extract_words(chars)
@@ -2391,6 +2394,11 @@ def monta(bloco, prefixo, eh_questao):
                 destino().append(tb); alertas.append("tabela transcrita automaticamente — conferir"); prev = None; continue
             k = len(imagens) + 1
             arq = salva_fig(obj, it["pg"], f"{prefixo}_img{k}")
+            _im_ = cv2.imread(os.path.join(OUT, arq), 0) if arq else None
+            if _im_ is not None and _im_.size and int(_im_.min()) >= 215:   # figura quase em branco (carimbo cinza claro "RASCUNHO"): nao e figura
+                try: os.remove(os.path.join(OUT, arq))
+                except OSError: pass
+                continue
             imagens.append({"id": k, "arquivo": arq, "pagina": it["pg"], "bbox": [round(v, 1) for v in obj]})
             if alt_atual is not None and pos_alt is None:
                 figs_alt.append((k, it["pg"], obj, alt_atual))     # figura de alternativa: lugar decidido pela posicao (no fim)
