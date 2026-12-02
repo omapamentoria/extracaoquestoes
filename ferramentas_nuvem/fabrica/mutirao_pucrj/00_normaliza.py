@@ -74,6 +74,17 @@ def processa(pid):
                 if (y0<62 and re.search(r"CONCURSO VESTIBULAR|GRUPO|CIÊNCIAS|MATEMÁTICA|GABARITO",t)) or (y0>800 and re.fullmatch(r"\d{1,2}",t)) or (y0<62 and t=="GABARITO"):
                     pg.add_redact_annot(fitz.Rect(*l["bbox"]),fill=False)
         pg.apply_redactions(images=0,graphics=0)
+    def _branco(m):
+        v=[float(x) for x in m.group(1).split()]
+        if len(v)==4 and v[2]>=0.8 and v[1]<=0.25 and v[0]<=0.35 and v[3]<=0.1: return "0 0 0 0 k"
+        return m.group(0)
+    def _branco_rgb(m):
+        v=[float(x) for x in m.group(1).split()]
+        return "1 1 1 rg" if v[0]>0.9 and v[1]>0.9 and v[2]<0.45 else m.group(0)
+    for pg in d:   # destaque amarelo (cor CMYK/RGB amarela) vira branco no próprio traçado da página
+        for xr in pg.get_contents():
+            st=d.xref_stream(xr).decode("latin1"); n2=re.sub(r"((?:[\d.]+ ){4})k\b",_branco,st); n2=re.sub(r"((?:[\d.]+ ){3})rg\b",_branco_rgb,n2)
+            if n2!=st: d.update_stream(xr,n2.encode("latin1"))
     for pg in d:   # destaque amarelo atrás da alternativa certa (retângulo): o extrator o leria como figura; sai (o gabarito já foi lido)
         ys=[dr["rect"] for dr in pg.get_drawings() if dr.get("fill") and dr["fill"][0]>0.9 and dr["fill"][1]>0.9 and dr["fill"][2]<0.45]
         for r_ in ys: pg.add_redact_annot(r_,fill=False)
