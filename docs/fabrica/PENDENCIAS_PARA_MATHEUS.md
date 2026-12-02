@@ -199,3 +199,8 @@
 - UNIFAE (3 PDFs, fila A): idem.
 - Lista E (vermelhas, deixadas por último): gabarito de somatória (UEM 207, UFSC 121, UEPG 43), certo/errado (UnB 30), UFPR sem gabarito (144), escaneadas sem gabarito; discursivas nunca entram.
 - Lista D (ENEM): PPL 2019, 2021 e 2022; espanhol do ENEM 2020 digital (Q1–5 dia 1); 2010 regular (gabarito oficial).
+
+## UNIFAE Medicina — PUBLICADA PARCIAL? Não: completa na única prova objetiva do Drive (02/12/2026)
+- **Entrou:** Prova II 2025.1 (P7429), 40/40 questões, `UNIFAE 2025 regular - dia 1`, gabarito oficial "Versão 1" (P7430), 0 corrigidos do banco antigo, ids 1970000–1970039, parte 131.
+- **Ficou fora:** Prova I (P7428, 8 questões discursivas) e redação — não entram por regra. **Motivo:** o Drive só tem esta edição (2025.1).
+- **PR:** Banco-de-questoes #130 (mudança grande: 40 questões novas; sem merge). Classificação automática, sem conferência uma a uma. Sem comentário (lote do Gemini). Sessão: session_01LaGmkSbAjNfDphSrU43wZV. **Recomendação:** merge do #130; se o Matheus achar outras edições da UNIFAE, abrir nova rodada.

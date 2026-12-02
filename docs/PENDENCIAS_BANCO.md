@@ -181,3 +181,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## PUC-PR (sessão fábrica, 02/12/2026)
 - Publicado (PR #129): 9 provas, 432 questões (2022–2025, medicina, demais cursos, Toledo). Fora: 2021 e 2022 verão (alternativas embaralhadas, sem letra), 2014–2020 (gabarito sem fonte oficial). Ferramentas: `prepara_pucpr.py`, `gab_pucpr.py`.
+
+## UNIFAE (sessão fábrica, 02/12/2026)
+- Publicado (PR #130): Prova II 2025.1, 40 questões, completa. Fora: Prova I discursiva. Só existe esta edição no Drive.
