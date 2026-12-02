@@ -192,14 +192,8 @@
 - **Para o Matheus saber:** gabaritos de 2021 a 2023/2 são preliminares (tratados como oficiais; notas em final/notas_gabarito_unitins.json); 2019/1 tarde só tem o caderno em inglês; 2019/1 foi dividida em duas provas (manhã/tarde, nomes da capa) porque a numeração se repete. 0 gabaritos corrigidos do banco antigo.
 - ID desta sessão: session_01LaGmkUZhyxDCWo9jWZzUZs
 
-## PUC-MG — EM ANDAMENTO (nada publicado ainda) — sessão session_01LaGmkTDEA6zq7iyq2LoBDc
-- Catálogo: 18 provas objetivas (2013 V1 BH áreas 1–4, INT cad. 1, medicina; 2014 medicina; 2015 V2 BH áreas 1–4, INT cad. 1–4, medicina; 2021-2 e 2023-2 medicina). Banco ainda não tem PUC-MG (ids 1590000+, parte 109 livres).
-- Pronto: extração das 18 provas com todas as questões (BH/MED com inglês+espanhol nas 46–50/66–70); leitor de gabarito `gab_pucmg.py` com duas leituras idênticas para as 18 (2021 é imagem, lida duas vezes à vista; MED 2013 usa a 2ª tabela, conferida pelo conteúdo nas Q1, Q2, Q44); nomes `PUC-MG 2013 V1 BH área 1 - dia 1` etc. em `_banco/catalogo_drive2/2109_pucmg_ajustes.json`.
-- Falta: texto-base (artigos e poemas em 2 colunas caem na questão errada, e o texto antes da Q1 some), idioma inglês/espanhol, tirar "Q U E S T Ã O n" do enunciado, correções, classificação, publicação.
-- Recomendação: continuar em nova rodada; nenhuma prova publicada por enquanto.
-## UNIFAL-MG (fábrica v2, parte 108, ids 1570000+) — COMPLETA — PR no Banco-de-questoes (ramo claude/fabrica-unifal, sem merge)
-- **Entraram:** 2 provas objetivas completas, 150 questões (70 + 5 do outro idioma por prova): `UNIFAL 2025 regular - dia 1` (PSV 2025, aplicada 19/10/2025) e `UNIFAL 2026 regular - dia 1` (PSV 2026, ingresso 2027, aplicada 11/10/2026). O Drive chama as pastas de 2026/2027 (ano de ingresso); usei o ano do edital.
-- **Ficaram fora:** nada (o Drive só tem essas 2 provas).
-- **Gabaritos:** só o PRELIMINAR existe; tratado como oficial (`final/notas_gabarito_unifal.json`). O de 2025 é uma FOTO: lido a olho duas vezes e conferido resolvendo 7 questões de Matemática/Química. 0 anuladas, 0 gabaritos do banco antigo corrigidos.
-- **Atenção:** classificação conferida à mão (45 trocas em `correcoes/unifal_classif.txt`). Ferramentas: `gab_unifal.py`, `mutirao_unifal/` (rodar `01_prepara.py` antes de `roda_lote.py --lote unifal`).
-- **Recomendação:** merge do PR (150 questões novas, mudança grande: precisa da aprovação do Matheus). Sessão: session_01LaGmkSpebUYr436mXy7GYN.
+## PUC-MG — PUBLICADA PARCIAL — PR omapamentoria/Banco-de-questoes#105 — sessão session_01LaGmkTDEA6zq7iyq2LoBDc
+- Entraram: 839 questões de 18 provas (2013 V1 BH áreas 1–4, INT cad. 1, medicina; 2014 medicina; 2015 V2 BH áreas 1–4, INT cad. 1–4, medicina; 2021-2 e 2023-2 medicina). Gabarito = oficial (duas leituras iguais), todas classificadas, 0 gabaritos do banco antigo corrigidos.
+- Ficaram fora: 154 questões pendentes (símbolo 55, figura 41, tabela 29, outros 29), então nenhuma prova tem `prova_completa*` ainda.
+- Motivo: fórmulas/figuras/tabelas desenhadas que precisam de conferência na página.
+- Recomendação: aprovar o PR #105 (publica as questões prontas) e mandar um mutirão para as 154 pendentes (recortes em `_banco/pendentes/pucmg/`); depois rodar de novo (sem --reextrai) para fechar as provas completas.

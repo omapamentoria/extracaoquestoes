@@ -70,6 +70,8 @@ def processa(pid):
         hw=re.sub(r"\s","",h["hw"] or "") if h["hw"] else ""
         q["idioma"]="espanhol" if re.match(r"(?i)^(CUEST|PREG)",hw) else ("inglês" if re.match(r"(?i)^QUESTION",hw) else q.get("idioma"))
         q["_i"]=i
+        suf={"inglês":"-ING","espanhol":"-ESP"}.get(q.get("idioma"),"")
+        q["cod"]=f"Q{q['numero']:03d}{suf}"; q["id"]=f"{pid}-{q['cod']}"
         S=q["enunciado"]
         # cabecalho solto no comeco
         S=re.sub(r"\A(\s*\{\{img:\d+\}\}\s*)?\**\s*(?:Q ?U ?E ?S ?T ?[ÃA] ?O|Q ?U ?E ?S ?T ?I ?O ?N|C ?U ?E ?S ?T ?I ?[ÓO] ?N|P ?R ?E ?G ?U ?N ?T ?A)\s+[\d ]+\**\s*",lambda m:(m.group(1) or ""),S)
