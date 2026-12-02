@@ -90,6 +90,12 @@
     "| Metal | \\(\\phi\\) (eV) |\n|---|---|\n| Sódio | 2,28 |\n| Alumínio | 4,08 |\n| Prata | 4,73 |"
    ]
   ],
+  "texto_sub": [
+   [
+    "função trabalho \\(f\\)",
+    "função trabalho (\\(\\phi\\))"
+   ]
+  ],
   "remove_imagens": [
    1
   ],
@@ -133,7 +139,7 @@
   "motivo": "Alternativas transcritas da imagem (potência ao quadrado e frações com fatoriais); resíduos de símbolos de parênteses removidos.",
   "statement_sub": [
    [
-    "\\s*<sup>2</sup>\\s*\\Z",
+    "[\\s\\ue000-\\uf8ff]*<sup>2</sup>\\s*\\Z",
     ""
    ]
   ],
