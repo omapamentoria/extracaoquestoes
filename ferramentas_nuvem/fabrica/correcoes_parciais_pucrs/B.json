@@ -10,7 +10,9 @@
   "P6886-Q002": "faltam as figuras das montagens 1 e 2 (a imagem Montagem 1 está presa à questão 1 e a Montagem 2 não foi extraída) e a instrução/texto inicial",
   "P6886-Q005": "a imagem 1 traz só a reta tracejada do gráfico, sem os eixos; os eixos e rótulos (L(mm), 800, 801, 10, 110, T(ºC)) são desenho vetorial fora da imagem",
   "P6887-Q022": "o recorte traz só a pergunta e a questão não tem o texto-base nem as alternativas extraídos; não dá para transcrever com certeza",
-  "P6887-Q024": "o recorte traz só a pergunta; instrução com linhas do trecho, texto-base e alternativas não aparecem no recorte"
+  "P6887-Q024": "o recorte traz só a pergunta; instrução com linhas do trecho, texto-base e alternativas não aparecem no recorte",
+  "P6894-Q004": "o enunciado extraído está cortado (itens I e II da questão 4 incompletos, 'oxidação dos íons...', 'átomos de C,...') e o recorte mostra só as alternativas e o texto da questão 5; não dá para completar os itens com certeza",
+  "P6900-Q011": "o recorte traz só a pergunta e as alternativas; os itens 1 a 4 (e a imagem 1, só o símbolo de equilíbrio ⇌) não aparecem completos no recorte, então o enunciado não pode ser conferido"
  },
  "P6797-Q014": {
   "motivo": "Enunciado reescrito: o extrator misturou a questão 14 com o texto da 15 (do outro quadro); mantida a instrução, texto-base, figura, afirmativas e pergunta da 14; alternativas A–E lidas da página.",
@@ -773,6 +775,217 @@
     "E",
     "1,0.10<sup>-2</sup> W"
    ]
+  ]
+ },
+ "P6892-Q032": {
+  "motivo": "Alternativas A–E lidas da página (V/F); removido o texto da questão 33 (O cortiço) colado no fim do enunciado, o '10' solto e as quebras de palavra/linha dos itens e do diálogo; instrução reconstruída.",
+  "statement_sub": [
+   [
+    "\\A\\*\\*INSTRUÇÃO[^\\n]*\\n\\n",
+    "**INSTRUÇÃO: Para responder à questão 32, leia o excerto do texto dramático** ***Os negros (esboço de uma peça?)***, **de Lima Barreto, e preencha os parênteses com V (verdadeiro) ou F (falso).**\n\n"
+   ],
+   [
+    "mui-\n\nto largo",
+    "muito largo"
+   ],
+   [
+    " 3º Negro – Não sei\\.\\.\\. Não sei\\.\\.\\. Era pequeno",
+    "\n\n3º Negro – Não sei... Não sei... Era pequeno"
+   ],
+   [
+    "(?s)Com base no texto selecionado e na obra de Lima Barreto, afirma-se:.*\\Z",
+    "Com base no texto selecionado e na obra de Lima Barreto, afirma-se:\n\n( ) A fala dos escravos evidencia que, além da perda da liberdade, os negros tiveram suas raízes subtraídas pela escravidão.\n\n( ) O emprego reiterado de recursos expressivos, como a antítese e a sinestesia, aproxima a linguagem do texto dramático à estética simbolista.\n\n( ) Uma das principais obras de Lima Barreto, *Triste fim de Policarpo Quaresma*, caracteriza-se por uma forte crítica às forças opressoras escravocratas durante o período colonial.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – V – F"
+   ],
+   [
+    "B",
+    "V – F – F"
+   ],
+   [
+    "C",
+    "V – F – V"
+   ],
+   [
+    "D",
+    "F – V – V"
+   ],
+   [
+    "E",
+    "F – F – V"
+   ]
+  ]
+ },
+ "P6892-Q034": {
+  "motivo": "Alternativas A–E lidas da página (V/F). Enunciado completado com o que está na página: instrução ('leia o ... ou F (falso)'), 'fugidos não vinham já, como dantes, meter-se nas mãos', complementos dos itens 2 e 3 ('uma série de pessoas que já não encontravam um ofício no cotidiano', 'jovem escrava Lucrécia') e final 'de cima para baixo, é'; removida a imagem 1 (página inteira).",
+  "statement_sub": [
+   [
+    "\\A\\*\\*excerto do conto[^\\n]*\\n\\n",
+    "**INSTRUÇÃO: Para responder à questão 34, leia o excerto do conto “Pai contra a mãe”, de Machado de Assis, e preencha os parênteses com V (verdadeiro) ou F (falso).**\n\n"
+   ],
+   [
+    "Os escravos\\n\\n\\{\\{img:1\\}\\}\\n\\nde Cândido Neves\\.",
+    "Os escravos fugidos não vinham já, como dantes, meter-se nas mãos de Cândido Neves."
+   ],
+   [
+    "(?s)Com base no texto literário e na obra de Machado de\\n\\n.*\\Z",
+    "Com base no texto literário e na obra de Machado de Assis, afirmar-se:\n\n( ) No excerto do conto, o narrador-personagem evidencia um tipo de intromissão que coloca sob suspeita a sua descrição dos fatos.\n\n( ) Apesar da crueldade da atividade, a profissão de caçador de escravos acabou se transformando numa possibilidade de sustento financeiro para uma série de pessoas que já não encontravam um ofício no cotidiano.\n\n( ) O conto “O Caso da Vara” também tematiza a questão da escravidão ao retratar o castigo da jovem escrava Lucrécia.\n\n( ) O tema do racismo não se mostra preponderante nas principais obras machadianas.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – V – F – F"
+   ],
+   [
+    "B",
+    "V – F – V – F"
+   ],
+   [
+    "C",
+    "V – F – F – V"
+   ],
+   [
+    "D",
+    "F – V – F – V"
+   ],
+   [
+    "E",
+    "F – V – V – V"
+   ]
+  ]
+ },
+ "P6892-Q038": {
+  "motivo": "Enunciado reescrito conferindo na página (o extrator misturou o poema 'A mão da limpeza' da questão 39); alternativas A–E lidas da página; imagem 1 (página inteira) removida.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 38, leia o excerto do romance *Jubiabá*, de Jorge Amado.\n\nFoi quando o alemão voou para cima dele querendo acertar no outro olho de Balduíno. O negro livrou o corpo com um gesto rápido e como a mola de uma máquina que se houvesse partido distendeu o braço bem por baixo do queixo de Ergin, o alemão. O campeão da Europa central descreveu uma curva com o corpo e caiu com todo o peso.\n\nA multidão rouca aplaudia em coro:  \n– BAL-DO... BAL-DO... BAL-DO...  \nO juiz contava:  \n– Seis... sete... oito...\n\nAntônio Balduíno olhava satisfeito o branco estendido aos seus pés.\n\nCom base no diálogo e na obra de Jorge Amado, considere as afirmativas.\n\nI. A luta entre Antônio Balduíno e Ergin pode ser interpretada como uma metáfora dos conflitos entre o branco europeu e o negro brasileiro.\n\nII. Ao longo dos seus diferentes romances, Jorge Amado constrói um projeto estético baseado principalmente na representação do intimismo e do lirismo.\n\nIII. Nos romances *Tereza Batista, cansada de guerra* e *Memorial de Maria Moura*, o escritor baiano explora basicamente o universo erótico feminino em diferentes perspectivas sociais.\n\nIV. O romance *Capitães de areia* apresenta um detalhado quadro da marginalidade infantil urbana, ao retratar crianças de rua, como Pedro Bala, Sem Pernas e Pirulito.\n\nEstá/Estão correta(s) a(s) afirmativa(s)",
+  "alternativas_lista": [
+   [
+    "A",
+    "I, apenas."
+   ],
+   [
+    "B",
+    "I e IV, apenas."
+   ],
+   [
+    "C",
+    "II e III, apenas."
+   ],
+   [
+    "D",
+    "I, II e IV, apenas."
+   ],
+   [
+    "E",
+    "I, II, III, IV."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6892-Q039": {
+  "motivo": "O extrator trouxe o enunciado da questão 40 (com tabelas); reconstruída a questão 39 (letra 'A mão da limpeza', de Chico Buarque, e itens V/F) lendo a página da Q38, com alternativas A–E; imagem 1 (tabelas da Q40) removida.",
+  "enunciado_proprio": "INSTRUÇÃO: Para responder à questão 39, leia a letra *A mão da limpeza*, de Chico Buarque de Hollanda.\n\nO branco inventou que o negro  \nQuando não suja na entrada  \nVai sujar na saída, ê  \nImagina só  \nVai sujar na saída, ê  \nImagina só  \nQue mentira danada, ê\n\nNa verdade a mão escrava  \nPassava a vida limpando  \nO que o branco sujava, ê  \nImagina só  \nO que o branco sujava, ê  \nImagina só  \nO que o negro penava, ê\n\nMesmo depois de abolida a escravidão  \nNegra é a mão  \nDe quem faz a limpeza  \nLavando a roupa encardida, esfregando o chão  \nNegra é a mão  \nÉ a mão da pureza\n\nNegra é a vida consumida ao pé do fogão  \nNegra é a mão  \nNos preparando a mesa  \nLimpando as manchas do mundo com água e sabão  \nNegra é a mão  \nDe imaculada nobreza\n\nNa verdade a mão escrava  \nPassava a vida limpando  \nO que o branco sujava, ê  \nImagina só  \nO que o branco sujava, ê  \nImagina só  \nEta branco sujão\n\nCom base na letra e na obra de Chico Buarque de Hollanda, preencha os parênteses com V (verdadeiro) ou F (falso).\n\n( ) A letra de Chico Buarque de Hollanda denuncia o trabalho pesado a que os negros são submetidos.\n\n( ) Ao mencionar um estereótipo racial, a letra propõe uma inversão dos papéis sociais, pois quem suja é o branco e quem limpa, desde a escravidão, é o negro.\n\n( ) A letra propõe um final racial conciliatório, no qual o branco ajudará o negro a limpar as roupas encardidas, o chão e as manchas do mundo.\n\n( ) A peça *Gota d´Água*, de Chico Buarque e Paulo Pontes, também tematiza a questão do oprimido, ao adaptar a tragédia *Medeia*, de Eurípedes, para um morro carioca.\n\nA sequência correta de preenchimento dos parênteses, de cima para baixo, é",
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – V – V"
+   ],
+   [
+    "B",
+    "F – F – V – V"
+   ],
+   [
+    "C",
+    "V – F – F – F"
+   ],
+   [
+    "D",
+    "V – V – F – F"
+   ],
+   [
+    "E",
+    "V – V – F – V"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6897-Q003": {
+  "motivo": "Conferido: figura da montanha-russa ({{img:1}}) correta; removidos o '1' solto, a quebra 'mon- tanha-russa', o traço de underscores na alternativa E e a imagem 2 (instrução da questão 4 colada).",
+  "statement_sub": [
+   [
+    "\\A1\\n\\n",
+    ""
+   ],
+   [
+    "mon- tanha-russa",
+    "montanha-russa"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*_{5,}\\s*\\{\\{img:2\\}\\}\\s*\\Z",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6900-Q015": {
+  "motivo": "Alternativas A–E lidas da página; removidos o '4' solto, os underscores e a imagem 1 (é o quadro da questão 16); corrigidos os caracteres quebrados ('ex� portavam', 'matérias�primas', 'tecno� logia').",
+  "statement_sub": [
+   [
+    "\\A4 \\*\\*INSTRUÇÃO",
+    "**INSTRUÇÃO"
+   ],
+   [
+    "ex� portavam",
+    "exportavam"
+   ],
+   [
+    "matérias�primas",
+    "matérias-primas"
+   ],
+   [
+    "tecno� logia",
+    "tecnologia"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I e II."
+   ],
+   [
+    "B",
+    "II, III."
+   ],
+   [
+    "C",
+    "III, IV."
+   ],
+   [
+    "D",
+    "I, II, III."
+   ],
+   [
+    "E",
+    "II, III e IV."
+   ]
+  ],
+  "remove_imagens": [
+   1
   ]
  }
 }
