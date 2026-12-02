@@ -73,16 +73,24 @@
   ]
  },
  "P9659-Q047-ING": {
-  "motivo": "hífen de quebra de linha conferido: experi-mentan → experimentan",
+  "motivo": "hífens de quebra de linha: título 'Un-/tied Kingdom' → 'Untied Kingdom' (o título do jornal é From United Kingdom to Untied Kingdom); 'English-men' → 'Englishmen'",
+  "remove_imagens": [
+   1,
+   2
+  ],
   "statement_sub": [
    [
-    "experi\\-mentan",
-    "experimentan"
+    "Un\\-\\*\\*\\\n\\\n\\*\\*tied\\ Kingdom",
+    "Untied Kingdom"
+   ],
+   [
+    "English\\-men",
+    "Englishmen"
    ]
   ]
  },
  "P9659-Q050-ESP": {
-  "motivo": "hífen de quebra de linha conferido: organí-zate → organízate",
+  "motivo": "hífen de quebra de linha: organí-zate → organízate (imperativo de organizar)",
   "alt_sub": {
    "E": [
     "organí\\-zate",
@@ -202,7 +210,11 @@
   ]
  },
  "P9665-Q048-ESP": {
-  "motivo": "hífen de quebra de linha conferido: luga-reños → lugareños",
+  "motivo": "hífen de quebra de linha: lugareños",
+  "remove_imagens": [
+   1,
+   2
+  ],
   "statement_sub": [
    [
     "luga\\-reños",
@@ -809,24 +821,249 @@
   "motivo": "o rótulo 'Espanhol' depois das alternativas é título da próxima seção; tirado",
   "apos_alternativas": ""
  },
- "_fora": {
-  "P9659-Q046-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9659-Q047-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9659-Q048-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9661-Q046-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9661-Q047-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9661-Q048-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9661-Q049-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9661-Q050-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9663-Q046-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9663-Q047-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9665-Q046-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9665-Q047-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9667-Q046-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9667-Q047-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9667-Q048-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9667-Q049-ING": "idioma: o texto-base e/ou as alternativas desta questão de Inglês estão misturados com os de Espanhol (ou o texto-base inglês não está ligado); precisa ser refeito lendo as páginas do idioma; fora até lá",
-  "P9665-Q049-ESP": "idioma: alternativas em português de outra questão coladas na alternativa E (Q49) / alternativas fora do padrão e sem gabarito lido (Q50); precisa ser refeita lendo as páginas do idioma; fora até lá",
-  "P9665-Q050-ESP": "idioma: alternativas em português de outra questão coladas na alternativa E (Q49) / alternativas fora do padrão e sem gabarito lido (Q50); precisa ser refeita lendo as páginas do idioma; fora até lá"
+ "P9665-Q046-ING": {
+  "motivo": "hífens de quebra de linha: Lockdown, intensive, enforcing",
+  "remove_imagens": [
+   1
+  ],
+  "statement_sub": [
+   [
+    "Lo\\-\\ ckdown",
+    "Lockdown"
+   ],
+   [
+    "in\\-tensive",
+    "intensive"
+   ],
+   [
+    "enfor\\-cing",
+    "enforcing"
+   ]
+  ]
+ },
+ "P9661-Q047-ING": {
+  "motivo": "hífens (momentary, gemstone); a faixa 'QUESTÃO' e o cartum com a fonte dele (Analise o cartum e responda a questão 48) eram da Q48 e saíram; frase final conferida na página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto parar responder as questões 46 e 47.\n\n{{img:1}}\n\nImage by Klaus Kremmerz\n\nWhen the present moment is stressful or uncomfortable, when the future seems especially fuzzy or uncertain, nostalgia offers a balm. It’s why many of us turned to “Friends” reunions, “Sopranos” re-binges and childhood video games earlier in the pandemic.\n\nAs Gen Xers and many millennials approach or move through middle age, the entertainment industry has become determined to soothe their passage with a ceaseless and sentimental remembrance of things past: “Sex and the City,” “Gossip Girl”, “Jackass,” “The Matrix” and “The Fresh Prince of Bel-Air” have all taken another turn around the piazza in the past year. “Frasier,” “Night Court” and “Beavis and Butt-Head” are rumored to be returning. Even “Law & Order” is back.\n\nThe Super Bowl halftime show, featuring Dr. Dre, Snoop Dogg, Eminem, Mary J. Blige and 50 Cent, certainly set its sights on the midlife-adjacent. This fall, Avril Lavigne, Bright Eyes and My Chemical Romance will perform at the  \nearly-aughts emo-and-rock festival When We Were Young, a gathering that seems engineered to induce nostalgia. Its name serves to both rebrand sad music for loners as a group activity and to douse any thirty-somethings’ lingering delusions that their best days are ahead of them.\n\nNostalgia is easily packaged and sold because it promises to create a community out of a cohort. We experience this every day on social media: Strangers become momentary pals when you swap stories of the music you loved or the clothes you wore when you were both in sixth grade. The internet is an endlessly renewing nostalgia mine from which anyone can, at any time, extract a cultural gemstone — a music video from the early days of MTV, a jingle for a product long out of circulation — and post it for all to appreciate.\n\n[...]\n\n{{fonte:1}}\n\n‘*Its*’ no trecho “Its name serves to both rebrand sad music for loners as a group activity and to douse any thirty-somethings’ lingering delusions” [...] (terceiro parágrafo), refere-se:"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "apos_alternativas": "",
+  "fontes": [
+   "Source: Adapted from https://www.nytimes.com/2022/02/26/briefing/nos-talgia-oscars-mardi-gras.html"
+  ]
+ },
+ "P9661-Q048-ING": {
+  "motivo": "refeita: o cartum (e a fonte dele) estava na questão 47 e o poema na 48; alternativas A–E lidas na página (duas colunas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise o cartum e responda a questão 48\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nEm inglês, o *possessive pronouns* e o *possessive adjectives* podem causar confusão. Porém, para uma comunicação adequada, é essencial utilizá-los corretamente. Com isso em mente, indique a alternativa em que o *possessive pronouns* está sendo usado corretamente:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Your name is Suzy."
+   ],
+   [
+    "B",
+    "Our house is very big."
+   ],
+   [
+    "C",
+    "She isn’t my sister."
+   ],
+   [
+    "D",
+    "This house is ours."
+   ],
+   [
+    "E",
+    "Hers bag is in the car."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UNITINS/2022/P9661/img/Q047ING_img1.png"
+  ],
+  "apos_alternativas": "",
+  "fontes": [
+   "Source:https://www.cartoonstock.com/search?type=images&cartoonist=martybucella%2CMarty+Bucella&page=1&keyword=possessive+pronouns. Access on 05 apr. 2022."
+  ]
+ },
+ "P9663-Q050-ING": {
+  "motivo": "alternativas A–E (no topo da página seguinte) lidas na página 26; cartum já está na questão",
+  "alternativas_lista": [
+   [
+    "A",
+    "A ordem das crianças de jogarem um título diferente de jogo eletrônico."
+   ],
+   [
+    "B",
+    "A incompreensão da ordem do interlocutor."
+   ],
+   [
+    "C",
+    "A falta de resposta da criança diante da ordem recebida."
+   ],
+   [
+    "D",
+    "A indisposição das crianças em reduzir o tempo diante de jogos eletrônicos."
+   ],
+   [
+    "E",
+    "A forma como as crianças jogam."
+   ]
+  ]
+ },
+ "P9665-Q049-ESP": {
+  "motivo": "refeita lendo a página 27: o enunciado tinha pedaço de outra coluna (Q50) e a alternativa E trazia as alternativas da Q50; hífens: corretamente, trasladarán, coordinativa",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As conjunções são classificadas em vários grupos, de acordo com a função que desempenham na relação dos componentes de uma frase. Analise as frases a seguir e marque a alternativa em que a classificação da conjunção destacada foi empregada corretamente."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“El inminente contacto entre el magma y el cuerpo de agua salada generará fenómenos de gran toxicidad, que se trasladarán por medio del aire y podrían llegar a hacer daño a los lugareños”. (conjunción subordinativa condicional)"
+   ],
+   [
+    "B",
+    "“Finalmente, cuando la lava del volcán se enfríe” (conjunción coordinativa final)."
+   ],
+   [
+    "C",
+    "“... ya que el humo podría desplazarse a sectores que se encuentran alejados de la colada de lava durante la madrugada” (conjunción coordinativa disyuntiva)."
+   ],
+   [
+    "D",
+    "“El contacto del magma con el agua salada provocará la aparición de nubes de vapor ácido y gases que resultan nocivos” (conjunción subordinativa completiva)."
+   ],
+   [
+    "E",
+    "“Esta “lluvia ácida” puede causar irritación de la piel y los ojos, así como problemas respiratorios. (conjunción coordinativa copulativa)."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9665-Q050-ESP": {
+  "motivo": "refeita lendo a página 27 (texto da publicidade como impresso, inclusive 'dia' sem acento, 'hacermos', 'Recurda', 'tu mamas'; autopalpación = quebra de linha); alternativas A–E que o extrator não achou",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Publicidade para campanha contra câncer de mama produzida pela “Corporacion Nacional del Cancer” (CONAC, 2021).\n\n#AHORA TOCA CUIDARTE\n\nEn promedio tocamos el celular 5 horas al dia.\n\nSi tan solo dedicáramos 5 minutos para hacermos una autopalpación, podríamos salvar nuestras vidas.\n\nRecurda palpar tu mamas periódicamente y si tienes más de 40 años, realizate una mamografia anual.\n\nNa frase “En promedio tocamos el celular 5 horas al día. Si tan solo dedicáramos 5 minutos para hacermos una autopalpación, podríamos salvar nuestras vidas”, a expressão “dedicáramos” se refere:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "À sua dedicação em realizar o autoexame."
+   ],
+   [
+    "B",
+    "À dedicação das pessoas em realizarem o autoexame."
+   ],
+   [
+    "C",
+    "À dedicação das pessoas em acessar o celular 5 horas ao dia."
+   ],
+   [
+    "D",
+    "À dedicação de todos nós em realizar o autoexame."
+   ],
+   [
+    "E",
+    "À vossa dedicação em realizar o autoexame."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9667-Q046-ING": {
+  "motivo": "refeita lendo as páginas 23–24: o cartum (Glasbergen, bebê) não estava na questão e foi recortado da página; alternativas B–E estavam coladas na A",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nO texto mostra que"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "o coração do bebê funciona melhor se andar logo."
+   ],
+   [
+    "B",
+    "o bebê consegue andar em poucas semanas."
+   ],
+   [
+    "C",
+    "é necessário saber a numeração correta do sapatinho do bebê."
+   ],
+   [
+    "D",
+    "a preocupação dos que cuidam de bebê é fazê-lo andar logo."
+   ],
+   [
+    "E",
+    "os adultos querem que os bebês andem rápido e em longas distâncias."
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UNITINS/2023/P9667/img/X_Q046ING_1.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9667-Q047-ING": {
+  "motivo": "refeita lendo a página 24: a imagem 2 era o fim do enunciado e as alternativas A–E impressas como imagem; transcritas; o cartum (imagem 1) conferido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\n{{fonte:1}}\n\nCada vez mais as mulheres têm pautas importantes e lutam para que sejam aprovadas por meio de leis, principalmente. Conforme o segundo quadro, o homem mostra uma analogia feita por muitas mulheres, que é a frase"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "“mulher, direitos iguais”."
+   ],
+   [
+    "B",
+    "“meu corpo, minhas regras”."
+   ],
+   [
+    "C",
+    "“aborto, questão de políticas públicas”."
+   ],
+   [
+    "D",
+    "“aborto, talvez. Vasectomia, não”."
+   ],
+   [
+    "E",
+    "“mulheres não dominam o seu próprio corpo”."
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P9661-Q049-ING": {
+  "motivo": "faixa 'QUESTÃO' (imagem) tirada",
+  "remove_imagens": [
+   1
+  ]
  }
 }

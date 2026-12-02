@@ -510,6 +510,15 @@ def classifica():
             if CAT[r["origem_texto"].split("-")[0]].get("vestibular")=="UNIMONTES":   # UNIMONTES: a materia vem da secao da prova ("PROVA DE ...", gravada pelo mutirao_unimontes/01_prepara.py)
                 _mm=json.load(open(f"{FA}/correcoes/unimontes_materia.json")).get(r["origem_texto"])
                 if _mm: sims=(X@v.T).toarray().ravel()*[m==_mm for m in mats]
+            if CAT[r["origem_texto"].split("-")[0]].get("vestibular")=="UNITINS":   # UNITINS: a materia vem da faixa de numeros (ordem das provas na capa do caderno)
+                _p=r["origem_texto"].split("-")[0]; _n=r["numero"]; _PL={"portugues","literatura"}; _H={"historia","sociologia","filosofia"}; _G={"geografia","sociologia"}
+                _idi={"ingles"} if r.get("idioma")=="inglês" else {"espanhol"}
+                _f=[(1,10,{"fisica"}),(11,20,{"biologia"}),(21,30,{"matematica"}),(31,40,_H),(41,50,_G),(51,60,{"quimica"})] if _p=="P9652" else \
+                   [(1,15,_PL),(16,20,_idi)] if _p=="P9654" else \
+                   [(1,5,{"fisica"}),(6,10,{"matematica"}),(11,15,{"quimica"}),(16,20,{"biologia"}),(21,25,_H),(26,30,_G),(31,45,_PL),(46,50,_idi)] if _p=="P9667" else \
+                   [(1,5,{"fisica"}),(6,10,{"biologia"}),(11,15,{"matematica"}),(16,20,_H),(21,25,_G),(26,30,{"quimica"}),(31,45,_PL),(46,50,_idi)]
+                _m=next((m_ for a_,b_,m_ in _f if a_<=_n<=b_),None)
+                if _m: sims=(X@v.T).toarray().ravel()*[m in _m for m in mats]
             top=sims.argsort()[::-1][:10]; voto=collections.Counter()
             for i in top: voto[base[i]["subassunto_codigo"]]+=sims[i]
             sub,peso=voto.most_common(1)[0]; conf=round(peso/max(1e-9,sum(voto.values())),2)

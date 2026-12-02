@@ -6,6 +6,7 @@ import sys,os,re,json,subprocess
 R="/home/user/extracaoquestoes"; sys.path[:0]=[R+"/ferramentas_nuvem/enem"]
 from catalogo import CAT
 ING={"P9659":[27,28,29],"P9661":[27,28,29],"P9663":[24,25],"P9665":[23,24,25],"P9667":[23,24,25],"P9657":[16]}
+LAST={"P9659":32,"P9661":32,"P9663":27,"P9665":27,"P9667":28}   # ultima pagina de questao (depois vem a Redacao, que nao entra)
 CROP={"P9667":(26,"Espanhol"),"P9657":(17,"ESPANHOLA")}   # pagina compartilhada: a fatia fica so com a parte de baixo, a partir do rotulo do idioma
 if __name__=="__main__":
     novos=[]
@@ -13,7 +14,7 @@ if __name__=="__main__":
         c=CAT[pid]; pdf=R+"/"+c["caminho"]
         if os.path.exists(f"{R}/_norm/{pid}.pdf"): pdf=f"{R}/_norm/{pid}.pdf"   # sem a capa (2019/2020: a lista de instrucoes numerada virava questao)
         n=int(re.search(r"Pages:\s+(\d+)",subprocess.run(["pdfinfo",pdf],capture_output=True,text=True).stdout).group(1))
-        keep=[i for i in range(1,n+1) if i not in pgs]; sid=pid+"S"; out=f"{R}/_fabrica_tmp/unitins/{sid}.pdf"
+        keep=[i for i in range(1,min(n,LAST.get(pid,n))+1) if i not in pgs]; sid=pid+"S"; out=f"{R}/_fabrica_tmp/unitins/{sid}.pdf"
         import pypdf; r=pypdf.PdfReader(pdf); w=pypdf.PdfWriter(); [w.add_page(r.pages[i-1]) for i in keep]; 
         if pid in CROP:
             import pdfplumber

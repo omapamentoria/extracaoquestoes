@@ -158,3 +158,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 **UNICERRADO (02/12/2026):** 5 provas objetivas completas, PR #100 (Banco), 0 pendentes. Nada a decidir pelo Matheus além de aprovar o PR.
 
 - **UNISUL (02/12/2026, PR #101):** falta a prova de 2023 (gabarito do Drive é de outra versão do caderno) e as de 2024/2025 (não estão no Drive). Detalhes em `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
+## UNITINS (02/12/2026) — PR #102 aguardando o Matheus
+8 provas objetivas completas (410 questões, parte 101). Fora: 2023/1 (questões 36–50 sem número no PDF). Sem comentário (falta o lote do Gemini).
