@@ -174,3 +174,9 @@
 - **Entraram (3 provas, 165 questões, parte 105, ids 1510000+):** UNIVAS 2025, 2026 e 2027 regular - dia 1 (55 objetivas cada; redação fora). Nada ficou fora.
 - **Gabaritos:** oficiais, 2 leituras iguais, 0 anuladas, 0 do banco antigo corrigidos. 2025 é a Versão 2 (conferido pelo conteúdo); o de 2027 vem "confidencial até a publicação" (tratado como oficial, `final/notas_gabarito_univas.json`).
 - **Atenção:** classificação automática, sem conferência uma a uma. **Recomendação:** merge do PR #99 (mudança grande: 165 questões novas).
+## UNISUL (fábrica v2, parte 107, ids 1550000+) — PUBLICADA PARCIAL — PR #101 no Banco-de-questoes (sem merge)
+- **Entraram (3 provas completas, 120 questões):** `UNISUL 2022 regular - dia 1`, `UNISUL 2026 regular - dia 1`, `UNISUL 2027 regular - dia 1` (Prova II objetiva de Medicina, 40 questões cada).
+- **Ficou fora:** UNISUL 2023. **Motivo:** o gabarito do Drive (P7481) é da "Versão 2" e não bate com o caderno do Drive (P7483): Q3–Q8 não conferem pelo conteúdo; não achei o gabarito da outra versão na internet. 2024 e 2025 não estão no Drive. Prova I (discursiva) e redação não entram.
+- **Gabaritos:** só o oficial (leitura dupla 100% igual), conferido pelo conteúdo em 2022, 2026 e 2027. Nenhuma anulada. **0 gabaritos do banco antigo corrigidos.** Notas em `final/notas_gabarito_unisul.json`.
+- **Atenção:** classificação automática (vizinho mais parecido), sem conferência uma a uma. 2027 Q16: a fórmula vem impressa sem o "t" (copiada como impressa).
+- **Pergunta:** o Matheus consegue o gabarito da Versão do caderno de 2023 (ou o caderno da Versão 2) e as provas de 2024 e 2025? **Recomendação:** merge do PR #101 (120 questões novas, sem gabarito corrigido; precisa da aprovação do Matheus). Sessão: session_01LaGmkTMpbB1fpmYXyLMngG (fica ociosa para retomada).
