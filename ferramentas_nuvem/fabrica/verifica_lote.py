@@ -13,6 +13,9 @@ for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/
     _j=json.load(open(cf)); FORA|=set(_j.get("_fora",{})); DECISAO.update(_j.get("_gabarito_decisao",{}))
 def oficial(pid,nums):
     c=CAT[pid]
+    if c.get("vestibular")=="UNEB" and pid in ("P9504","P9508","P9510"):   # UNEB: tabela do caderno (Prova 1 / Codigo 1) com ing/esp/fra repetidos (gab_uneb.py); frances nao entra no banco
+        import gab_uneb
+        return {k:v for k,v in gab_uneb.le_pid(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"],pid).items() if k[1]!="francês"}
     if c.get("vestibular")=="UFU":   # UFU: tabela por tipo; inglês/espanhol repetem os numeros (gab_ufu.py): o bloco vem da ordem dos rótulos no gabarito
         import gab_ufu
         gp=(c["gabarito_ids"] or "").split()[0]; gpdf=R+"/"+CAT[gp]["caminho"]; g=gab_ufu.le_g(gp,gpdf,gab_ufu.TIPO.get(pid,1),c.get("dia")); ls=gab_ufu.langs_unicas(gpdf); out={}
