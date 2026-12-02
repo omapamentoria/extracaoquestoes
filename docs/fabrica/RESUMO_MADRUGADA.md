@@ -36,3 +36,4 @@
 - 02/12 03:16Z: UESB #93 mesclada (4 provas, 190 q; 2020 e 2024 em andamento no PR 2 da própria sessão). 8 sessões ativas: UNIMONTES, UEMA, URCA, UNITINS, UEMS, UESB, UFPEL, UFMS.
 - 02/12 03:18Z: UESB parcial (2020/2024 fora; registrado). Aberta UERR (103).
 - 02/12 03:25Z: UNIMONTES #92 mesclada PARCIAL (11 provas, 539 q). UEMA retomada (parou sem concluir). Sessão UNIMONTES segue trabalhando nas demais.
+- 02/12 03:27Z: UNIMONTES concluída (parcial, ids 1290000+; 2025/2026 outros cadernos fora). Aberta UNIFEV (104).
