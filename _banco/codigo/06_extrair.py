@@ -46,7 +46,7 @@ QUESTAO_EMPILHADA_FINA = bool(os.environ.get("QUESTAO_EMPILHADA_FINA")) or P["ve
 OUT = os.path.join(B, "questoes", P["vestibular"] or "outros", P["ano"] or "sem_ano", PID)
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True); os.makedirs(os.path.join(OUT, "revisao"), exist_ok=True)
 DPI_FIG = 300; DPI_DET = 100
-RE_Q_ENEM = re.compile(r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s+0*(\d{1,3})\b" if not OCR else r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # PUC-SP 2018: "• Questão 5 •"   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
+RE_Q_ENEM = re.compile(r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o"+("|question|pregunta" if P["vestibular"]=="UFT" else "")+r")\s+0*(\d{1,3})\b" if not OCR else r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # PUC-SP 2018: "• Questão 5 •"   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
 RE_Q_NUM = re.compile(r"^0*(\d{1,3})\s*(?:[.)–-]+\s+\S|[.)]+(?=[A-Za-zÀ-ÿ“\"(])|[.]\s*$"+(r"|\s*$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "43.Observe" (UPE: sem espaco depois do ponto)
 RE_IDIOMA = re.compile(r"(?i)(op[çc][ãa]o|opci[óo]n)\W*(de\W*)?(l[íi]ngua\W*)?(estrangeira\W*)?(ingl[êe]s|espanhol|español)")
 RE_AREA = re.compile(r"(?i)^(CI[ÊE]NCIAS|MATEM[ÁA]TICA|LINGUAGENS|QUEST[ÕO]ES DE)\b")
@@ -856,7 +856,7 @@ for pg in paginas:
         for l in agrupa_linhas(sub, CORPO):
             l["col"] = (r[0], r[1]); l["reg"] = ri; l["pg"] = pg["n"]; pg["linhas"].append(l)
             if os.environ.get("DEBUGLIN") and pg["n"] == int(os.environ["DEBUGLIN"]): print("DBGL", ri, round(l["top"]), l["size"], [w["text"] for w in l["ws"]][:8])
-RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o)(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú]"+(r"|\d{1,3}$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
+RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o"+("|question|pregunta" if P["vestibular"]=="UFT" else "")+r")(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú]"+(r"|\d{1,3}$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
 def chave_rep(l):
     return (frozenset(re.sub(r"\d+", "", w["text"]) for w in l["ws"]) - {""}, round(l["top"] / 10))
 rep = collections.Counter()
@@ -2124,6 +2124,10 @@ if P.get("vestibular") == "UECE":       # 3 linguas em sequencia (espanhol, fran
     _cv0 = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
     _m0 = re.search(r"(?is)l[íi]ngua\s+estrangeira\s*\(\s*\d+\s*quest\S*\s*:\s*(\d+)\s*[-–]\s*(\d+)", _cv0)
     if _m0: faixa_idioma = (int(_m0.group(1)), int(_m0.group(2))); ordem_idioma[:] = ["espanhol", "francês", "inglês"]
+if P.get("vestibular") == "UFT":       # UFT manha: Ingles e Espanhol (questoes 17-24) em sequencia, na ordem em que aparecem os titulos "PROVA DE LINGUA ..."
+    _cv0 = subprocess.run(["pdftotext", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    _o0 = [("inglês" if m_.group(1).upper().startswith("ING") else "espanhol") for m_ in re.finditer(r"(?i)PROVA\s+DE\s+L[ÍI]NGUA\s+(INGLESA|ESPANHOLA)", _cv0)]
+    if len(set(_o0)) == 2: faixa_idioma = (17, 24); ordem_idioma[:] = list(dict.fromkeys(_o0))
 if P.get("vestibular") == "UFG":       # UFG 2026+: matutino com 3 linguas em sequencia (ingles, espanhol, frances), todas "Questoes de 01 a 06"
     _cv0 = subprocess.run(["pdftotext", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
     _m0 = re.search(r"(?i)OP[ÇC][ÃA]O\s+INGL[ÊE]S\s+Quest\S*\s+de\s+0?1\s+a\s+0?(\d+)", _cv0)
@@ -2155,6 +2159,7 @@ for i_it, it in enumerate(itens):
         negrito = all(w["bold"] for w in l["ws"])
         if re.fullmatch(r"(?i)\W*(espa[çc]o\s+(reservado\s+)?(para|de)\s+)?rascunho\W*", t):
             l["uso"] = "rascunho"; continue          # area de rascunho do caderno: nao e conteudo
+        if P.get("vestibular") == "UFT" and re.fullmatch(r"(?i)\W*PROVA\s+DE\s+L[ÍI]NGUA\s+(inglesa|espanhola)\W*", t): l["uso"] = "titulo de idioma"; ult_linha, ult_it = l, it; continue
         mu = re.fullmatch(r"(?i)\W*L[ÍI]NGUA\s+(espanhola|francesa|inglesa)\W*", t) if P.get("vestibular") == "UECE" and iniciou else None
         if mu:      # UECE: a mesma faixa de questoes (ex.: 78-85) vem em 3 linguas, uma depois da outra
             lg = {"e": "espanhol", "f": "francês", "i": "inglês"}[mu.group(1)[0].lower()]

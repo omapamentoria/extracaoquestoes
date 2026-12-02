@@ -68,6 +68,9 @@ for i,r in enumerate(reg):
 # "_nao_casa": {"<id da extracao>": [ids do banco]}: semelhanca alta por texto-base repetido, mas e OUTRA questao (nao casar)
 NC=CORR.get("_nao_casa",{})
 cand=[c_ for c_ in cand if c_[2] not in NC.get(reg[c_[1]]["origem_texto"],[])]
+# UFT (ids 1250000-1269999): provas do mesmo lote com questoes identicas (ex.: Lingua Portuguesa das 4 provas do Extravestibular 2026) sao registros SEPARADOS: nunca casar com questao propria de outra prova
+_OP={q["id"]:(q.get("origem_texto") or "").split("-")[0] for q in banco}
+cand=[c_ for c_ in cand if not (1250000<=c_[2]<1270000 and _OP.get(c_[2]) and _OP[c_[2]]!=pid)]
 cand.sort(reverse=True); usado_r,usado_b,par={}, set(),{}
 B={q["id"]:q for q in banco}
 # pares forcados a mao (correcoes/<ano>.json, "_pares": {"Pxxxx-Qnnn": id_banco}), quando o banco antigo tem alternativas trocadas

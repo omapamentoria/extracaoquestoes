@@ -130,3 +130,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## UFLA (PAS) — 01/12/2026
 - 7 provas objetivas completas (413 questões, parte 90, ids 1210000+), PR no Banco `claude/fabrica-ufla`. Sem pendências de gabarito/figura. Fora por decisão: redações. Classificação automática por matéria (subassunto pelo vizinho; 345 de confiança baixa, não conferidas uma a uma).
+
+## UFT (fábrica v2, parte 92, ids 1250000+) — PR no Banco-de-questoes (sem merge)
+- 11 provas objetivas completas (382 questões), gabaritos 2022/2023 preliminares tratados como oficiais. Sem pendências; só a pergunta do nome por turno (manhã/tarde). Ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.

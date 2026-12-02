@@ -93,3 +93,11 @@
 - **Gabaritos:** oficial da própria prova (2022 e 2024 definitivos; 2023 e PASSE preliminares, tratados como oficiais; `final/notas_gabarito_ufms.json`). 8 anuladas. **0 gabaritos do banco antigo corrigidos.**
 - **Pergunta:** o Matheus tem o gabarito oficial (ou o edital) da UFMS 2021, do PASSE 2019-21 e do PASSE 2022-24 1ª etapa? E quer as provas digitais 2024/2026?
 - **Recomendação:** merge do PR #84 (sem correção de gabarito do banco antigo). Sessão: session_01LaGmkRWRDKhaXuabKT5sxQ (fica ociosa para retomada).
+
+### UFT — PRONTA (todas as provas objetivas do Drive) — PR no Banco-de-questoes (ramo claude/fabrica-uft)
+- **Entraram:** 11 provas completas, 382 questões (parte 92, ids 1250000+): vestibular 2022.1 (manhã e tarde), 2022.2 (manhã e tarde), 2023.2 (manhã e tarde), EaD 2022.2 e Extravestibular 2026.1 (Exatas, Biológicas, Humanas, Letras e Línguas). Manhã = 32 questões + 8 de inglês + 8 de espanhol; tarde = 44.
+- **Ficou fora:** nada além de redações/discursivas. (A prova "2022.1 manhã" estava marcada como "redação" no catálogo; é a prova objetiva.)
+- **Gabaritos:** oficial da própria prova; 2022 e 2023 são PROVISÓRIOS (o definitivo não está no Drive), tratados como oficiais (`final/notas_gabarito_uft.json`); 2026 é definitivo (anulada: Q7 nas 4 provas). 0 gabaritos do banco antigo corrigidos.
+- **Nomes:** manhã e tarde são do mesmo dia na UFT; o nome é "UFT 2022 2022.2 manhã - dia 1" / "... tarde - dia 1" (turno vem escrito no gabarito, nada deduzido).
+- **Pergunta:** o nome por turno está bom, ou o Matheus prefere "dia 1/dia 2"? Sessão: session_01LaGmkRXBMTMeevJUB7emMh.
+- **Recomendação:** merge do PR (sem correção de gabarito do banco antigo).
