@@ -216,3 +216,8 @@
 ## Rodada "completar OFICIAIS do drive antigo" (02/12, ordem do Matheus; simulados SAS/Poliedro/Bernoulli/Somos/Hexag ficam para DEPOIS)
 - Sessões: ENEM session_01LaGmkVhw7a92QjBJLWTECn (parte 132); FUVEST session_01LaGmkVZsSEuuYBJPCNc9iS (133); públicas session_01LaGmkSeDYPCTNziWtkTEPH (134: UNEMAT, UFGD, UEL, UFMS, FAMERP, UERJ, UFU); outras session_01LaGmkT3Wm2XzKnnR55u5Uz (135: FATEC, USS, UNICAMP, ENCCEJA); AVISOS session_01LaGmkV5S9qAuebAXfLY5Fy (erros dos alunos 2026; PRs #15–#17 e docs/fabrica/AVISOS_POR_BANCA.md).
 - Pesquisa base: docs/fabrica/PESQUISA_DRIVE_ANTIGO.md. Fica na pendência: simulados (SAS, Poliedro, Bernoulli, Somos, Hexag, Farias Brito, Objetivo), 621 questões sem imagem no GitHub (docs/fabrica/IMAGENS_AUSENTES_NO_GITHUB.md).
+
+## PAUSA DAS EXTRAÇÕES (02/12, ordem do Matheus) — retomar só quando ele mandar
+- Motivo: usar os créditos restantes para modificar a plataforma. Retomar quando o limite semanal acabar/renovar.
+- Sessões interrompidas: ENEM session_01LaGmkVhw7a92QjBJLWTECn, FUVEST session_01LaGmkVZsSEuuYBJPCNc9iS, públicas session_01LaGmkSeDYPCTNziWtkTEPH, outras session_01LaGmkT3Wm2XzKnnR55u5Uz, AVISOS session_01LaGmkV5S9qAuebAXfLY5Fy. Prompts prontos em docs/fabrica/prompts/oficiais_*.txt. Rotina horária (trig_01Skbd3csx9JgvyS7uQDnKRP) desligada.
+- Para retomar: mandar "retomar" a cada sessão (send_message). Depois dos oficiais, vêm os simulados (SAS, Poliedro, Bernoulli, Somos, Hexag), conforme docs/fabrica/PESQUISA_DRIVE_ANTIGO.md.
