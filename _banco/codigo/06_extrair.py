@@ -46,7 +46,7 @@ QUESTAO_EMPILHADA_FINA = bool(os.environ.get("QUESTAO_EMPILHADA_FINA")) or P["ve
 OUT = os.path.join(B, "questoes", P["vestibular"] or "outros", P["ano"] or "sem_ano", PID)
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True); os.makedirs(os.path.join(OUT, "revisao"), exist_ok=True)
 DPI_FIG = 300; DPI_DET = 100
-RE_Q_ENEM = re.compile(r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o"+("|question|pregunta" if P["vestibular"]=="UFT" else "")+r")\s+0*(\d{1,3})\b" if not OCR else r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # PUC-SP 2018: "• Questão 5 •"   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
+RE_Q_ENEM = re.compile(r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o"+(("|question|pregunta" if P["vestibular"]=="UFT" else "|q ?u ?e ?s ?t ?i ?o ?n|c ?u ?e ?s ?t ?i ?[óo] ?n|p ?r ?e ?g ?u ?n ?t ?a" if P["vestibular"]=="PUC-MG" else ""))+r")\s+0*(\d{1,3})\b" if not OCR else r"^[•·▪]?\s*(?i:q ?u ?e ?s ?t ?[ãa] ?o)\s*0*(\d{1,3})\b")   # PUC-SP 2018: "• Questão 5 •"   # "QUESTÃO 91", "Questão 04" (ENEM 2019-2021), "QUESTãO 01" (versalete, ENEM 2025); sempre em negrito
 RE_Q_NUM = re.compile(r"^0*(\d{1,3})\s*(?:[.)–-]+\s+\S|[.)]+(?=[A-Za-zÀ-ÿ“\"(])|[.]\s*$"+(r"|\s*$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "43.Observe" (UPE: sem espaco depois do ponto)
 RE_IDIOMA = re.compile(r"(?i)(op[çc][ãa]o|opci[óo]n)\W*(de\W*)?(l[íi]ngua\W*)?(estrangeira\W*)?(ingl[êe]s|espanhol|español)")
 RE_AREA = re.compile(r"(?i)^(CI[ÊE]NCIAS|MATEM[ÁA]TICA|LINGUAGENS|QUEST[ÕO]ES DE)\b")
@@ -133,7 +133,7 @@ def cand_cabecalho(l):
     ws = l["ws"]; t = txt_puro(l).strip(); out = []
     if ws and ws[0]["text"] in ("•", "·", "▪") and len(ws) > 1: ws = ws[1:]   # "• Questão 5 •" (PUC-SP 2018)
     t = re.sub(r"\\\(\\widehat\{(\d+)\}\\\)", r"\1", t); widehat = "widehat" in txt_puro(l)   # PUC-SP 2017 inverno: "Questão (01 com acento circunflexo)"
-    m = RE_Q_ENEM.match(t)
+    m = RE_Q_ENEM.match(junta_dig(t) if P.get("vestibular") == "PUC-MG" else t)   # PUC-MG: "Q U E S T Ã O 1 0" (digitos separados pelo espacamento)
     if m and widehat: out.append(("questao", int(m.group(1))))
     elif m and ws[0]["bold"] and (len(ws) < 2 or ws[1]["bold"]): out.append(("questao", int(m.group(1))))
     elif m and QUESTAO_EMPILHADA_FINA and ws[0]["text"].upper().startswith("QUEST"): out.append(("questao", int(m.group(1))))   # UERJ: QUESTÃO em fonte fina + numero grande empilhado
@@ -856,7 +856,7 @@ for pg in paginas:
         for l in agrupa_linhas(sub, CORPO):
             l["col"] = (r[0], r[1]); l["reg"] = ri; l["pg"] = pg["n"]; pg["linhas"].append(l)
             if os.environ.get("DEBUGLIN") and pg["n"] == int(os.environ["DEBUGLIN"]): print("DBGL", ri, round(l["top"]), l["size"], [w["text"] for w in l["ws"]][:8])
-RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o"+("|question|pregunta" if P["vestibular"]=="UFT" else "")+r")(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú]"+(r"|\d{1,3}$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
+RE_CAB_Q = re.compile(r"^[•·▪]?\s*((?i:q ?u ?e ?s ?t ?[ãa] ?o"+(("|question|pregunta" if P["vestibular"]=="UFT" else "|q ?u ?e ?s ?t ?i ?o ?n|c ?u ?e ?s ?t ?i ?[óo] ?n|p ?r ?e ?g ?u ?n ?t ?a" if P["vestibular"]=="PUC-MG" else ""))+r")(\s*\d|\s*\\\(|\s*$)|\{\s*\d{1,3}\s*\}|\d{1,3}\.$|\d{1,3}\.\s+[A-ZÀ-Ú]"+(r"|\d{1,3}$" if os.environ.get("NUM_SOZINHO") else "")+")")   # "24." sozinho no alto da pagina (ENEM 2004)   # cabecalho de questao nunca e cabecalho/rodape da pagina
 def chave_rep(l):
     return (frozenset(re.sub(r"\d+", "", w["text"]) for w in l["ws"]) - {""}, round(l["top"] / 10))
 rep = collections.Counter()
@@ -1860,9 +1860,12 @@ def _cadeia(estilo):
     return comp[fim], ini[fim], caminho
 ESTILOS = ("questao", "ponto", "solto", "chave", "questao_nb", "grande", "lead")   # empate: vence o que vem antes
 _cad = {e: _cadeia(e) for e in ESTILOS}
+if os.environ.get("DEBUGP"):
+    for pn_, _, _, l in _ord_l:
+        if pn_ == int(os.environ["DEBUGP"]): print("LIN", pn_, round(l["top"]), txt_puro(l)[:70])
 if os.environ.get("DEBUGQ"):
     for pn_, _, _, l in _ord_l:
-        if re.match(r"(?i)^\W*(QUEST|0?\d{1,3}\b)", txt_puro(l)): print("CAB?", pn_, txt_puro(l)[:30], cand_cabecalho(l), [w["bold"] for w in l["ws"][:2]], round(l["size"], 1))
+        if re.match(r"(?i)^\W*(Q ?U ?E ?S ?T|0?\d{1,3}\b)", txt_puro(l)): print("CAB?", pn_, txt_puro(l)[:30], cand_cabecalho(l), [w["bold"] for w in l["ws"][:2]], round(l["size"], 1))
 ESTILO_Q = max(ESTILOS, key=lambda e: (_cad[e][0], -ESTILOS.index(e)))
 if _cad[ESTILO_Q][0] < 3: ESTILO_Q = None
 # numero solto em negrito so e cabecalho se faz parte da sequencia (numero "1", "2" sob fotos nao e questao)
