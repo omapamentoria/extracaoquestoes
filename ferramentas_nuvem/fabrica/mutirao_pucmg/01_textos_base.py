@@ -60,6 +60,29 @@ def corta(S,primeira):
     while i>0 and S[i-1] in "*_ <u>/\\(": i-=1
     pref=S[:i]; imgs=re.findall(r"\{\{img:\d+\}\}",pref)
     return S[i:].lstrip("\n"),imgs,True
+
+def _mk(q): return {int(m) for m in re.findall(r"\{\{img:(\d+)\}\}",q["enunciado"]+json.dumps(q["alternativas"])+(q.get("apos_alternativas") or ""))}
+def _renum(q,fica):
+    nova={im["id"]:j for j,im in enumerate(fica,1)}
+    ren=lambda t:re.sub(r"\{\{img:(\d+)\}\}",lambda m:"{{img:%d}}"%nova[int(m.group(1))] if int(m.group(1)) in nova else "",t or "")
+    for im in fica: im["id"]=nova[im["id"]]
+    q["imagens"]=fica; q["enunciado"]=ren(q["enunciado"]); q["apos_alternativas"]=ren(q.get("apos_alternativas"))
+    for a in q["alternativas"]: a["texto"]=ren(a["texto"])
+def leva_imagens(qs,k0,idx,linhas,d):
+    """imagens sem marcador da questao dona (k0-1) que ficam na regiao do bloco: vao para o bloco (copiadas em cada questao alvo). Devolve texto de marcadores por indice."""
+    if k0<1 or not idx: return {}
+    dono=qs[k0-1]; mk={int(m) for m in re.findall(r"\{\{img:(\d+)\}\}",dono["enunciado"]+json.dumps(dono["alternativas"]))}; p0,t0=linhas[0]["p"],linhas[0]["top"]; p1,t1=linhas[-1]["p"],linhas[-1]["top"]
+    mov=[im for im in dono["imagens"] if im["id"] not in mk and (im["pagina"]>p0 or (im["pagina"]==p0 and im["bbox"][1]>=t0-8)) and (im["pagina"]<p1 or (im["pagina"]==p1 and im["bbox"][1]<=t1+160)) and (im["bbox"][3]-im["bbox"][1])>=12]
+    if not mov: return {}
+    out={j:"" for j in idx}
+    for j in idx:
+        q=qs[j]
+        for im in mov:
+            novo=max([i["id"] for i in q["imagens"]],default=0)+1
+            nome=f"img/{q['cod']}_blk{im['id']}.png"; shutil.copy(d+im["arquivo"],d+nome)
+            q["imagens"].append({"id":novo,"arquivo":nome,"pagina":im["pagina"],"bbox":im["bbox"]}); out[j]+="\n\n{{img:%d}}"%novo
+    _renum(dono,[im for im in dono["imagens"] if im not in mov])
+    return out
 def processa(pid):
     c=CAT[pid]; d=f"{R}/_banco/questoes/{c['vestibular']}/{c['ano']}/{pid}/"
     if not os.path.exists(d+"questoes.orig.json"): shutil.copy(d+"questoes.json",d+"questoes.orig.json")
@@ -119,8 +142,9 @@ def processa(pid):
                             for a in qa["alternativas"]: a["texto"]=ren(a["texto"])   # folha de respostas destacavel do caderno
                     continue
                 txt=body
+                im_=leva_imagens(qs,k0,idx,b["linhas"],d)
                 for j in idx:
-                    if norm(txt)[:30] not in norm(qs[j]["enunciado"]): qs[j]["enunciado"]=txt+"\n\n"+qs[j]["enunciado"]
+                    if norm(txt)[:30] not in norm(qs[j]["enunciado"]) or im_.get(j): qs[j]["enunciado"]=txt+im_.get(j,"")+"\n\n"+qs[j]["enunciado"]
                 if k0>0: qs[k0-1]["apos_alternativas"]=""
                 continue
             nxt=[bb["antes"] for bb in B if bb["antes"]>k0 and (re.search(r"[A-Za-z]",''.join(x["t"] for x in bb["linhas"][:3])) and not (len(bb["linhas"])==1 and re.match(r"PROVA DE",bb["linhas"][0]["t"])))]
@@ -128,7 +152,8 @@ def processa(pid):
             idx=list(range(k0,fim))
         if not idx: rel["blocos"].append({"antes":k0,"ERRO":"sem alvo","lab":lab[:60]}); continue
         txt=((lab+"\n\n") if lab else "")+body
-        for j in idx: qs[j]["enunciado"]=txt+"\n\n"+qs[j]["enunciado"]
+        im_=leva_imagens(qs,k0,idx,b["linhas"],d)
+        for j in idx: qs[j]["enunciado"]=txt+im_.get(j,"")+"\n\n"+qs[j]["enunciado"]
         if k0>0: qs[k0-1]["apos_alternativas"]=""
         rel["blocos"].append({"antes":k0,"faixa":[qs[j]["numero"] for j in idx],"idioma":qs[idx[0]].get("idioma"),"lab":lab[:50],"chars":len(txt)})
     # vazamento: texto de um bloco ainda dentro de algum enunciado/apos
@@ -141,6 +166,9 @@ def processa(pid):
                 # ocorrencias alem das do proprio texto-base posto de proposito
                 if tot.count(alvo)>sum(1 for bb in rel["blocos"] if bb.get("faixa") and q["numero"] in bb["faixa"] and bb["antes"]==b["antes"]):
                     rel.setdefault("vazamento",[]).append((q["numero"],ln["t"][:30]))
+    for q in qs:   # imagem sem marcador e fina (filete/linha da pagina) nao e figura
+        mk=_mk(q); fica=[im for im in q["imagens"] if im["id"] in mk or (im["bbox"][3]-im["bbox"][1])>=12]
+        if len(fica)!=len(q["imagens"]): _renum(q,fica)
     for q in qs:
         usados=[int(k) for k in re.findall(r"\{\{fonte:(\d+)\}\}",q["enunciado"]+(q.get("apos_alternativas") or ""))]
         if len(set(usados))!=len(q.get("fontes",[])):
