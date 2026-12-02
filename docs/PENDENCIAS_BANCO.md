@@ -171,3 +171,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 - **PUC-RJ** (PR #108): fora o 1º dia (2022 Linguagens; 2023 Língua Estrangeira, inglês/espanhol, 10 questões por prova; ferramentas já leem o gabarito marcado). Discursivas/Redação não entram.
 - **UNIFADRA (02/12):** 3 provas objetivas completas (2025, 2026, 2027; 120 q, parte 119, ids 1790000–1790119) no PR #113 do Banco. Sem pendências, 0 anuladas, 0 gabaritos do banco antigo alterados. Prova II/Redação fora. Classificação automática.
+
+- **UNIUBE (02/12):** PR #119 (5 provas, 200 questões). Faltam 2024.1 e 2024.2 (sem gabarito oficial); 2019 só discursiva.
