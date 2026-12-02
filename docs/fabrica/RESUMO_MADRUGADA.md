@@ -48,3 +48,4 @@
 - 02/12 03:54Z: PUC-PR sem publicar (alternativas A–E sem texto no PDF; precisa parser próprio; registrado nas pendências). Aberta Anhembi Morumbi (113).
 - 02/12 04:22Z: acordada. Sessões caídas por limite (~03:59) retomadas: Anhembi, PUC-GO, PUC-RJ, PUC-MG, UNIFAL, UNITINS. Abertos: #102 UNITINS (aguarda renomear provas para padrão 'ANO Nº semestre'), #84 UFMS (aguarda nomes/conflito). Mescladas desde 02:00Z: UFLA, UFT, UNIOESTE, UFSM, UEG, UNEB, UEMG, UESB, UNIMONTES, UNIFEV, UEMS, UEMA, URCA, UERR, UNIVAS, UNICERRADO, UNISUL.
 - 02/12 04:24Z: UNITINS #102 mesclada PARCIAL (8 provas, 410 q; 2023/1 fora: questões 36–50 sem número).
+- 02/12 04:27Z: UNIFAL #103 mesclada (2 provas, 150 q). Gabarito 2025 vem de foto: lido 2x e conferido resolvendo 7 questões; anotado.
