@@ -131,5 +131,23 @@
     "cerebro-humano"
    ]
   ]
+ },
+ "P7323-Q039": {
+  "motivo": "aproximações √2 = 1,4 e √3 = 1,7 lidas no recorte (pág. 18); o texto trazia setas soltas",
+  "texto_sub": [
+   [
+    "√2↔ = 1,4 , e √3↔ =  \\n1,7",
+    "√2 = 1,4, e √3 = 1,7"
+   ]
+  ]
+ },
+ "P7323-Q040": {
+  "motivo": "matrizes C, D, M e C numérica lidas no recorte (pág. 18) e escritas em KaTeX; M·D=C → dA=3, dB=4 (B)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante um estudo clínico, uma equipe de farmacologistas desenvolveu um modelo matemático para converter doses administradas de dois medicamentos – A e B – nas respectivas concentrações observadas em dois órgãos: pulmão e fígado. A relação entre as doses administradas e as concentrações obtidas é dada pela equação matricial: \\(C = M \\cdot D\\), onde:\n\n\\(C = \\begin{bmatrix} c_1 \\\\ c_2 \\end{bmatrix}\\) representa as concentrações observadas nos órgãos (em mg/l), sendo \\(c_1\\) no pulmão e \\(c_2\\) no fígado.\n\n\\(D = \\begin{bmatrix} d_A \\\\ d_B \\end{bmatrix}\\) representa as doses administradas dos medicamentos A e B, em mg.\n\n\\(M = \\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix}\\) é a matriz de conversão entre dose e concentração, determinada experimentalmente.\n\nApós a administração foram observadas as seguintes concentrações: \\(C = \\begin{bmatrix} 10 \\\\ 25 \\end{bmatrix}\\).\n\nPode-se afirmar que as doses aplicadas dos medicamentos foram:"
+   ]
+  ]
  }
 }
