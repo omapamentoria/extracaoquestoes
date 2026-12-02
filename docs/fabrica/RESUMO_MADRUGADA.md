@@ -69,3 +69,4 @@
 - 06:04Z Merge #120 Faculdade Bela Vista (2 provas/100 q, parte 126). Verificado: ids únicos, subassunto ok, ordem ok.
 - 06:10Z Merge #121 FAI (1 prova/60 q, parte 127). Fora: 2 provas FAI 2025 sem gabarito. Aviso: #114 (já mesclado) e #118 receberam commit extra de fórmulas — conferir se o extra do #114 entrou.
 - 06:10Z Merge #122 correção Q55 Barro Branco (1 questão, fração perdida; commit que ficou fora do #114).
+- 06:18Z Acordada: PRs abertos só #118 (UNITAU, espera Matheus), #84 (UFMS, bloqueado). Trabalhando: pequenas (UNIVAG, parte 128). PUC-RS estava ociosa com 115 pendentes sem PR: mandei continuar. Mescladas desde a última: #120, #121, #122.
