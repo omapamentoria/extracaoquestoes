@@ -1,0 +1,163 @@
+{
+ "P7670-Q024": {
+  "motivo": "alternativas eram raízes desenhadas; lidas no recorte (pág. 10): períodos de órbita circular",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:2\\}\\}\\n\\n\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(T = \\pi \\cdot \\sqrt{\\dfrac{R^3}{G \\cdot M}}\\)",
+   "B": "\\(T = 2 \\cdot \\pi \\cdot \\sqrt{\\dfrac{R^3 + h^3}{G \\cdot M}}\\)",
+   "C": "\\(T = 2 \\cdot \\pi \\cdot \\sqrt{\\dfrac{(R + h)^3}{G \\cdot M}}\\)",
+   "D": "\\(T = \\pi \\cdot \\sqrt{\\dfrac{h^3}{G \\cdot M}}\\)",
+   "E": "\\(T = 2 \\cdot \\pi \\cdot \\sqrt{\\dfrac{(R - h)^3}{G \\cdot M}}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P7670-Q027": {
+  "motivo": "'inversoras' é quebra de linha (pág. 11); figura da mira conferida",
+  "texto_sub": [
+   [
+    "inverso-ras",
+    "inversoras"
+   ]
+  ]
+ },
+ "P7670-Q033": {
+  "motivo": "'semitransparentes' é quebra de linha (pág. 14); 'PbI' tinha iota grego no lugar do I",
+  "texto_sub": [
+   [
+    "semi-transparentes",
+    "semitransparentes"
+   ],
+   [
+    "PbΙ",
+    "PbI"
+   ]
+  ]
+ },
+ "P7670-Q035": {
+  "motivo": "símbolo ℓ (Aℓ, Cℓ) sem tradução no PDF: conferido no recorte (pág. 14)",
+  "texto_sub": [
+   [
+    "",
+    "ℓ"
+   ],
+   [
+    "(?s)10Aℓ  \\n5Aℓ",
+    "10Aℓ → 5Aℓ"
+   ]
+  ]
+ },
+ "P7670-Q038": {
+  "motivo": "figura do cartucho inteira, legenda dentro da imagem (pág. 15); fórmulas conferidas"
+ },
+ "P7670-Q043": {
+  "motivo": "quadro dos plásticos (estruturas) mantido como imagem (pág. 17)"
+ },
+ "P7671-Q001": {
+  "motivo": "função por partes lida no recorte (pág. 3); gráfico mantido; f(10)=21 (s=3,q=−1,r=3,m=2,a=3/4) confere com o oficial",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as constantes reais a, b, c, m, q, r e s e a função real definida pela sentença:\n\n\\(f(x)=\\begin{cases}2x^2+(s+1)x+q & \\text{se } x\\le 0\\\\ mx+q & \\text{se } 0<x<2\\\\ ax^2+bx+c & \\text{se } x\\ge 2\\end{cases}\\)\n\nConsidere também o gráfico de f:\n\n{{img:1}}\n\nO valor de f(10) é"
+   ]
+  ]
+ },
+ "P7671-Q003": {
+  "motivo": "função e conjuntos lidos no recorte (pág. 3); imagem mínima −1 (x=2) e máxima 5 (x=7) confere com C",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Seja \\(A = \\{x \\in \\mathbb{R} \\mid 0 \\le x \\le 7\\}\\). O conjunto imagem da função \\(f: A \\to \\mathbb{R}\\), tal que \\(y = f(x) = \\big|\\,|2x-6|-x\\,\\big| + x - 3\\), é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\{y \\in \\mathbb{R} \\mid 1 \\le y \\le 3\\}\\)",
+   "B": "\\(\\{y \\in \\mathbb{R} \\mid -2 \\le y \\le 3\\}\\)",
+   "C": "\\(\\{y \\in \\mathbb{R} \\mid -1 \\le y \\le 5\\}\\)",
+   "D": "\\(\\{y \\in \\mathbb{R} \\mid 3 \\le y \\le 5\\}\\)",
+   "E": "\\(\\{y \\in \\mathbb{R} \\mid 0 \\le y \\le 5\\}\\)"
+  }
+ },
+ "P7671-Q002": {
+  "motivo": "barra do conjunto complementar (B com traço) perdida no texto; lida no recorte (pág. 3)",
+  "texto_sub": [
+   [
+    "Seja B = U − B\\.",
+    "Seja \\(\\overline{B} = U - B\\)."
+   ],
+   [
+    "conjunto A ∩ B é igual",
+    "conjunto \\(A \\cap \\overline{B}\\) é igual"
+   ]
+  ]
+ },
+ "P7671-Q010": {
+  "motivo": "equação logarítmica lida no recorte (pág. 5); única raiz x=20 confere com E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a equação logarítmica:\n\n\\(\\log_3(4x+1)=\\log_3\\left(x^2-8x+3\\right)+\\log_{\\frac{1}{3}}\\left(\\frac{x}{5}-1\\right)\\)\n\nA única raiz real dessa equação é um número múltiplo de"
+   ]
+  ]
+ },
+ "P7671-Q015": {
+  "motivo": "matriz lida no recorte (pág. 6); inversa tem maior elemento 1 (D)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dada a matriz \\(M = \\begin{bmatrix}\\frac{1}{4} & 3\\\\ -2 & 8\\end{bmatrix}\\), o maior elemento da matriz inversa de M é"
+   ]
+  ]
+ },
+ "P7671-Q020": {
+  "motivo": "alternativa E lida no recorte (pág. 7): 8√91 cm²",
+  "alt_sub": {
+   "E": [
+    "(?s)^.*$",
+    "8\\(\\sqrt{91}\\) cm<sup>2</sup>"
+   ]
+  }
+ },
+ "P7671-Q024": {
+  "motivo": "imagem e fonte conferidas (conferido no recorte)"
+ },
+ "P7671-Q025": {
+  "motivo": "gráfico inteiro; '% População' é eixo dentro do gráfico: mantido na imagem (conferido no recorte)",
+  "statement_sub": [
+   [
+    "\\n\\n% \\*\\*População\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P7671-Q031": {
+  "motivo": "pirâmides etárias inteiras (conferido no recorte)"
+ },
+ "P7671-Q032": {
+  "motivo": "mapa do Paraná inteiro (conferido no recorte)"
+ },
+ "P7671-Q038": {
+  "motivo": "pintura inteira (conferido no recorte)"
+ },
+ "P7671-Q039": {
+  "motivo": "pintura inteira (conferido no recorte)"
+ },
+ "P7671-Q042": {
+  "motivo": "foto inteira; 'Expedicionária' era quebra de linha (conferido no recorte)",
+  "texto_sub": [
+   [
+    "Expedi-cionária",
+    "Expedicionária"
+   ]
+  ]
+ }
+}
