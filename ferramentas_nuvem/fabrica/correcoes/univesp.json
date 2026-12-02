@@ -1,0 +1,129 @@
+{
+ "P9883-Q001": {
+  "motivo": "fração 4/5 lida no recorte (pág. 3); 63·5/9=35 não prontos, confere com E",
+  "statement_sub": [
+   [
+    "era \\. O número",
+    "era \\(\\frac{4}{5}\\). O número"
+   ]
+  ]
+ },
+ "P9883-Q008": {
+  "motivo": "fração 3/5 lida no recorte (pág. 4); confere com D",
+  "statement_sub": [
+   [
+    "de \\. O número",
+    "de \\(\\frac{3}{5}\\). O número"
+   ]
+  ]
+ },
+ "P9883-Q028": {
+  "motivo": "miniatura medieval inteira; fonte conferida (pág. 9)"
+ },
+ "P9883-Q031": {
+  "motivo": "'revogá-las' é quebra de linha (pág. 10)",
+  "texto_sub": [
+   [
+    "revo-gá-las",
+    "revogá-las"
+   ]
+  ]
+ },
+ "P9883-Q039": {
+  "motivo": "equações químicas da chuva ácida mantidas como imagem (pág. 12)"
+ },
+ "P9883-Q040": {
+  "motivo": "quadro conferido: F(40,76), G(x,y), H(w,80) (pág. 12)"
+ },
+ "P9883-Q045": {
+  "motivo": "cadeia alimentar inteira; fonte conferida (pág. 14)"
+ },
+ "P9883-Q048": {
+  "motivo": "foto do ovo conferida; fontes no texto (pág. 14)"
+ },
+ "P9883-Q056": {
+  "motivo": "fontes e textos da REDAÇÃO (págs. 18-19) não são da questão: apagados",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[Rr][Ee][Dd][Aa][Çç][ÃãAa][Oo]\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P9885-Q056": {
+  "motivo": "fontes e textos da REDAÇÃO (págs. 18-19) não são da questão: apagados",
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\s*)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*[Rr][Ee][Dd][Aa][Çç][ÃãAa][Oo]\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P9885-Q004": {
+  "motivo": "alternativas eram frações em imagem; lidas no recorte (pág. 3): 1/6, 1/3, 1/2, 2/3, 5/6; dado com faces 2,3,5,5,7,8 → 1/3 (B)",
+  "alternativas": {
+   "A": "\\(\\frac{1}{6}\\)",
+   "B": "\\(\\frac{1}{3}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(\\frac{2}{3}\\)",
+   "E": "\\(\\frac{5}{6}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P9885-Q006": {
+  "motivo": "pontos e alternativas lidos no recorte (pág. 4): A(√3,1), B(3√3,1), C(2√3,2); maior lado AB=2√3 (B)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os pontos \\(A(\\sqrt{3}, 1)\\), \\(B(3\\sqrt{3}, 1)\\) e \\(C(2\\sqrt{3}, 2)\\) são vértices de um triângulo ABC no plano cartesiano. O maior lado desse triângulo ABC mede:"
+   ]
+  ],
+  "alternativas": {
+   "A": "2",
+   "B": "\\(2\\sqrt{3}\\)",
+   "C": "\\(\\sqrt{3}\\)",
+   "D": "1",
+   "E": "3"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P9885-Q015": {
+  "motivo": "o texto 'O homem cadente' depois da alternativa E é o texto-base das questões 16 a 20 (pág. 7): sai desta questão",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*Leia o trecho do texto.*$",
+    ""
+   ]
+  }
+ },
+ "P9885-Q049": {
+  "motivo": "figura do bacteriófago inteira; fonte conferida (pág. 15)"
+ }
+}

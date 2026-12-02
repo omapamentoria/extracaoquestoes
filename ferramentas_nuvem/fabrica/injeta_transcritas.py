@@ -11,7 +11,7 @@ def run(pid):
     tp=f"{R}/_banco/transcricoes/{pid}.json"
     if not os.path.exists(tp): return 0
     J=json.load(open(tp)); T=J.get("_novas") or {}; ID_=J.get("_idioma") or {}
-    if not T and not ID_: return 0
+    if not T and not ID_ and not J.get("_tb"): return 0
     c=CAT[pid]; pasta=f"{R}/_banco/questoes/{c['vestibular']}/{c['ano']}/{pid}"; qs=json.load(open(pasta+"/questoes.json"))
     # "_idioma": {"18-23": {"None": "inglês", "inglês": "espanhol"}}: o extrator marcou o idioma trocado/ausente nessas questoes (conferido a mao)
     for faixa,mp in ID_.items():
