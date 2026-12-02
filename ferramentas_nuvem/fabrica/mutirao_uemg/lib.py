@@ -23,3 +23,8 @@ def alts_do_enunciado(pid,num):
     for p in partes:
         m=re.match(r"([A-E])\) (.*)",p,re.S); alts.append([m.group(1),re.sub(r"\s*\n+\s*"," ",m.group(2)).strip()])
     return {"statement_sub":[["(?s)\\n\\nA\\) .*\\Z",""]],"alternativas_lista":alts}
+def sem_titulo(pid,num):
+    """alt_sub que tira o titulo '**PROVA DE X**' colado no fim da ultima alternativa (so se existir)"""
+    c=CAT[pid]; q=[x for x in json.load(open(f"{R}/_banco/questoes/UEMG/{c['ano']}/{pid}/questoes.json")) if x["numero"]==num][0]
+    a=q["alternativas"][-1]
+    return {"alt_sub":{a["letra"]:["\\s*\\*\\*PROVA DE [^*]+\\*\\*\\s*\\Z",""]}} if re.search(r"\*\*PROVA DE [^*]+\*\*\s*\Z",a["texto"]) else {}

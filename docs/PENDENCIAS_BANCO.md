@@ -139,3 +139,5 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - 7 provas objetivas completas (401 questões, parte 97, ids 1350000+), PR no Banco `claude/fabrica-ueg` (sem merge). Nomes: `UEG 2022 1º semestre - dia 1` … `UEG 2026 medicina - dia 1` (2026 = Medicina, 65 questões). Espanhol/inglês na mesma prova (campo idioma). Gabaritos 2022/1, 2022/2, 2023/1, 2025/1 e 2026/1 são preliminares (tratados como oficiais; ver `final/notas_gabarito_ueg.json`); 2023/2 e 2024/1 são definitivos. 0 gabaritos do banco antigo corrigidos. Classificação automática (343 de confiança baixa, todas com subassunto válido). Sem pendências.
 
 - **UNEB (parte 99, PR #91):** publicada parcial. Fora: 2023 dia 1 e dia 2 (texto-base/idioma e revisão visual) e 2024 dia 1 e dia 2 (sem gabarito oficial). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+## UEMG — 02/12/2026
+- 15 provas objetivas completas (858 questões, parte 95, ids 1310000+), PR #90 no Banco `claude/fabrica-uemg`. Fora: 2009, 2010 (1º), 2018, 2019, 2022–2025 (duas colunas, livreto ou gabarito escaneado). Ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.

@@ -125,6 +125,212 @@
   "apos_alternativas": "",
   "motivo": "a chamada das Q13–16 vira texto-base delas (bases/P8478.json); sai o título da prova de literatura colado na alternativa D"
  },
+ "P8480-Q001": {
+  "motivo": "o texto-base (Recado ao senhor 903, Rubem Braga) entra como texto-base das Q1–Q6 (bases/P8480.json)"
+ },
+ "P8480-Q013": {
+  "motivo": "o 't' solto é o rótulo do eixo do gráfico; figura e texto conferidos na página"
+ },
+ "P8480-Q024": {
+  "apos_alternativas": "",
+  "motivo": "o texto depois das alternativas era só número de página e título da próxima prova; a linha 'Fonte: www.uol.com.br/angeli' é o crédito da charge"
+ },
+ "P8480-Q048": {
+  "statement_sub": [
+   [
+    "(\\n\\n\\{\\{fonte:\\d+\\}\\})+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "apos_alternativas": "",
+  "motivo": "a prova de inglês (transcrita em separado) vinha colada depois da Q48: saem o texto depois das alternativas, as fontes e as figuras dela (nenhuma era da Q48)"
+ },
+ "P8482-Q022": {
+  "motivo": "texto e alternativas conferidos na página (o alerta vinha do número de página em caractere de controle)"
+ },
+ "P8482-Q028": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na lei \\(P(t) = 2\\,400\\cdot\\left(\\frac{3}{2}\\right)^{t-2}\\) está representada a população P(t) que uma pequena cidade terá, daqui a **t** anos, contados a partir de hoje.\n\nSabendo-se que, daqui a **x** anos, o número de habitantes da pequena cidade será de 3 600 habitantes, o valor numérico de **x** corresponde a"
+   ]
+  ],
+  "motivo": "a potência (3/2)^(t−2) estava desenhada no PDF; enunciado reescrito lendo a imagem da página"
+ },
+ "P8482-Q029": {
+  "alternativas": {
+   "A": "\\(6\\sqrt{3}\\) metros de cerca.",
+   "B": "\\(\\frac{2\\sqrt{3}}{6}\\) metros de cerca.",
+   "C": "\\(6\\sqrt{2}\\) metros de cerca.",
+   "D": "\\(\\frac{\\sqrt{2}}{3}\\) metros de cerca."
+  },
+  "motivo": "alternativas com raízes e frações lidas na imagem da página"
+ },
+ "P8482-Q030": {
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{2\\(cid:83\\)\\}\\{3\\}\\\\\\)",
+    "\\(\\frac{2\\pi}{3}\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(180\\pi\\) cm².",
+   "B": "\\(400\\pi\\) cm².",
+   "C": "\\(800\\pi\\) cm².",
+   "D": "\\(620\\pi\\) cm²."
+  },
+  "motivo": "π desenhado no PDF; enunciado e alternativas lidos na imagem da página"
+ },
+ "P8482-Q040": {
+  "alternativas_lista": [
+   [
+    "A",
+    "todas as estruturas representadas são originadas do ovário da flor."
+   ],
+   [
+    "B",
+    "só há duas estruturas que estão adaptadas à dispersão por animais."
+   ],
+   [
+    "C",
+    "há representante de gimnospermas entre as estruturas apresentadas."
+   ],
+   [
+    "D",
+    "todas as estruturas apresentadas são anemocóricas, dispersão pelo vento."
+   ]
+  ],
+  "motivo": "as alternativas B, C e D estavam coladas na A; separadas lendo a página"
+ },
+ "P8482-Q048": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8488-Q001": {
+  "motivo": "título da prova solto na página; a Q1 está completa"
+ },
+ "P8488-Q027": {
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n30 m\\n\\n6 m\\n\\n6 m",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8488_Q027_t.png"
+  ],
+  "motivo": "os rótulos da planta (salas, hall, 30 m, 6 m) são parte da figura; recorte refeito da página 26"
+ },
+ "P8488-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}.*?\\n\\nÁgua\\n\\n",
+    "{{imgx:1}}\\n\\n"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/uemg_img/P8488_Q036_t.png"
+  ],
+  "motivo": "as três estruturas (celulose, polietileno e água) com seus nomes são uma figura só; recorte refeito da página 32 (os 'H H H' e nomes soltos no texto saem)",
+  "alt_sub": {
+   "D": [
+    "\\s*\\*\\*PROVA DE [^*]+\\*\\*\\s*\\Z",
+    ""
+   ]
+  }
+ },
+ "P8488-Q040": {
+  "alternativas_lista": [
+   [
+    "A",
+    "as tartarugas e os crocodilianos possuem maior grau de parentesco evolutivo com as aves do que com as cobras e lagartos."
+   ],
+   [
+    "B",
+    "a endotermia demonstra maior grau de parentesco entre aves e mamíferos do que entre aves e outros répteis."
+   ],
+   [
+    "C",
+    "a árvore evolutiva evidencia que, em ramos diferentes, há maior grau de semelhança genética entre tartarugas e crocodilianos."
+   ],
+   [
+    "D",
+    "pela classificação tradicional, baseada em semelhanças anatômicas e fisiológicas, as tartarugas e os crocodilianos pertencem à mesma classe dos lagartos e cobras, enquanto que as aves pertencem a outra classe."
+   ]
+  ],
+  "motivo": "a alternativa D (sem o parêntese no PDF) estava colada na C; separadas lendo a página; o cladograma fica como imagem"
+ },
+ "P8488-Q044": {
+  "statement_sub": [
+   [
+    "(?s)\\n\\nA\\) O aquecimento das águas superficiais.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "O aquecimento das águas superficiais do Oceano Atlântico."
+   ],
+   [
+    "B",
+    "O aquecimento e resfriamento, simultâneos, das águas do Oceano Pacífico."
+   ],
+   [
+    "C",
+    "O resfriamento das águas superficiais do Oceano Indico."
+   ],
+   [
+    "D",
+    "O resfriamento das águas superficiais do Oceano Pacífico."
+   ]
+  ],
+  "motivo": "as alternativas A–D estavam coladas no enunciado; separadas e conferidas com a página"
+ },
+ "P8488-Q048": {
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "Adapted from http://www.thenewecologist.com (21/06/2010)"
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "apos_alternativas": "",
+  "alt_sub": {
+   "D": [
+    "\\s*\\*\\*PROVA DE LÍNGUA INGLESA\\*\\*\\s*\\Z",
+    ""
+   ]
+  },
+  "motivo": "a prova de inglês (transcrita em separado) vinha colada depois da Q48: saem a sobra na alternativa D, o texto depois das alternativas, a fonte e a figura dela"
+ },
  "P8490-Q001": {
   "motivo": "título da prova solto na página; a Q1 está completa"
  },
@@ -445,7 +651,7 @@
     "Observe a figura:"
    ],
    [
-    "hipotenusa\\n\\nmetros, Magali observa que todos os degraus da escada têm a mesma altura\\.\\n\\n√10\\s*\\n",
+    "hipotenusa(?:\\n\\n| )metros, Magali observa que todos os degraus da escada têm a mesma altura\\.\\n\\n√10\\s*\\n",
     "hipotenusa \\(\\sqrt{10}\\) metros, Magali observa que todos os degraus da escada têm a mesma altura.\\n\\n"
    ]
   ],
@@ -494,6 +700,60 @@
  "P8504-Q001": {
   "motivo": "o texto-base (crônica 'Diário alienígena', páginas 9–10) ficou fora da questão; entra como texto-base das Q1 e Q2 (monta_transcricoes.py, mutirao_uemg/bases/P8504.json)"
  },
+ "P8519-Q003": {
+  "motivo": "título da seção de Português solto na página; a Q3 está completa"
+ },
+ "P8519-Q010-ING": {
+  "motivo": "hífen conferido no PDF: 'elogiá-lo' leva hífen"
+ },
+ "P8519-Q027": {
+  "texto_sub": [
+   [
+    "hi-perativas",
+    "hiperativas"
+   ]
+  ],
+  "motivo": "hífens conferidos: 'tornam-se' e 'obstruindo-as' levam hífen; 'hi-perativas' era quebra de linha (hiperativas)"
+ },
+ "P8519-Q044": {
+  "texto_sub": [
+   [
+    "\\s*",
+    "- "
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{8}{9}\\).",
+   "B": "\\(\\frac{5}{6}\\).",
+   "C": "\\(\\frac{33}{40}\\).",
+   "D": "\\(\\frac{3}{4}\\)."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "os marcadores da lista saíam como símbolo; alternativas em fração lidas na imagem da página (a imagem solta era a fração da C)"
+ },
+ "P8519-Q048": {
+  "statement_sub": [
+   [
+    "\\A(\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "alt_sub": {
+   "D": [
+    "(?s)\\s*\\*\\*REDAÇÃO\\*\\*.*\\Z",
+    ""
+   ]
+  },
+  "apos_alternativas": "",
+  "motivo": "depois da Q48 vinha a Redação (fica fora, fonte e figura dela também); a Q48 em si está inteira"
+ },
  "P8496-Q025": {
   "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
  },
@@ -526,5 +786,202 @@
  },
  "P8494-Q026": {
   "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8480-Q017": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8480-Q027": {
+  "motivo": "o texto curto junto da figura é a linha de crédito/fonte da imagem (conferido), não rótulo da figura"
+ },
+ "P8482-Q033": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8488-Q026": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8519-Q004": {
+  "motivo": "o texto curto junto da figura é a linha de crédito/fonte da imagem (conferido), não rótulo da figura"
+ },
+ "P8519-Q017": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8519-Q022": {
+  "motivo": "tabela transcrita automaticamente: todas as células conferidas com o texto da página"
+ },
+ "P8480-Q004": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q006": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q007": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q012": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q022": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q023": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q032": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q034": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q038": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q041": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q042": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q045": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q046": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8480-Q047": {
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q008": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q012": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q019": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q020": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q021": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q023": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q024": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q026": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
+ },
+ "P8482-Q042": {
+  "texto_sub": [
+   [
+    "(?<=\\d)\u0018|\u0018(?=\\d)",
+    "9"
+   ],
+   [
+    "\u0018",
+    ""
+   ]
+  ],
+  "apos_alternativas": "",
+  "motivo": "o '9' de alguns números saiu como caractere de controle no PDF (corrigido para 9) e/ou o 'texto depois das alternativas' era só número de página e título da próxima prova"
  }
 }

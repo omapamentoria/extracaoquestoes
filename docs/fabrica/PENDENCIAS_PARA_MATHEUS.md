@@ -122,3 +122,11 @@
 - **Atenção:** classificação automática (vizinho mais parecido, com a área fixada por faixa), sem conferência uma a uma.
 - **Pergunta:** o Matheus quer que a sessão faça 2023 (revisão visual das 85 questões) e traga o gabarito de 2024 (Drive ou site da UNEB)?
 - **Recomendação:** merge do PR #91; depois 2023, se o Matheus quiser. **Sessão:** session_01LaGmkTjFRmeMzNr5n9vaZp (fica ociosa para retomada).
+
+## UEMG (fábrica v2, parte 95, ids 1310000+) — PUBLICADA PARCIAL — PR #90 no Banco-de-questoes (sem merge)
+- **Entraram (15 provas completas, 858 questões):** 2005, 2006 e 2007 (só o 1º dia/Caderno 1, 48 questões; o 2º dia não está no Drive), 2008 regular, 2008 2º semestre, 2010 2º semestre, 2011, 2012, 2013, 2014, 2015 regular, 2015 2º semestre, 2016, 2017 (54 + inglês/espanhol repetidos = 60) e 2026 (48 + 6 de língua repetidas). Nome: `UEMG ANO edição - dia 1`. Francês ficou fora (2008–2013).
+- **Ficaram fora (8 provas):** 2009 (PDF em livreto, 2 páginas lado a lado, língua estrangeira fora de ordem), 2010 1º vestibular (gabarito e prova escaneados), 2018 e 2019 (duas colunas; a língua estrangeira e os textos-base precisam de leitura manual; gabaritos são preliminares), 2022 (duas colunas, Q1–5 não extraídas), 2023 e 2024 (o extrator confundiu as instruções com questões 1–12; a prova inteira precisa ser reextraída) e 2025 (gabaritos escaneados).
+- **Gabaritos:** só o oficial da própria prova, lido por duas leituras independentes iguais (`gab_uemg.py`); 2017 preliminar (tratado como oficial, anotado em `final/notas_gabarito_uemg.json`). Anuladas marcadas. **Gabaritos corrigidos do banco antigo: 0** (o banco não tinha a UEMG).
+- **Atenção:** classificação automática (vizinho mais parecido), sem conferência uma a uma; negrito/itálico dos textos-base não foi preservado nos textos de língua estrangeira.
+- **Pergunta:** o Matheus quer que 2009, 2018, 2019 e 2022–2025 sejam transcritas à mão (≈ 8 provas × 54 questões)? Há o gabarito digital de 2010 (1º) e 2025?
+- **Recomendação:** merge do PR #90 (mudança grande: 858 questões novas, sem gabarito corrigido). Sessão: session_01LaGmkUYDCRUkNMxCDpm51b (fica ociosa para retomada).

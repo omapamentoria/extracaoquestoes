@@ -7,8 +7,10 @@ import re,sys,json,subprocess,os,collections
 R="/home/user/extracaoquestoes"; sys.path[:0]=[R+"/ferramentas_nuvem/fabrica",R+"/ferramentas_nuvem/enem"]
 from catalogo import CAT
 PRON=re.compile(r"^(lo|la|los|las|se|lhe|lhes|me|te|nos|vos|o|a|os|as|lo-|ia|iam|ei|ás|á|ão)\b",re.I)
+DUAS_COLUNAS={"P8484":None}   # PIDs cujas paginas tem duas colunas (ou duas paginas lado a lado): le metade esquerda e direita de cada pagina, nessa ordem
 def layout(pid):
-    return subprocess.run(["pdftotext","-layout",R+"/"+CAT[pid]["caminho"],"-"],capture_output=True,text=True).stdout.replace("\xad","").split("\n")
+    if pid in DUAS_COLUNAS: return layout2(pid)
+    return subprocess.run(["pdftotext","-layout",R+"/"+CAT[pid]["caminho"],"-"],capture_output=True,text=True).stdout.replace("\xad","").replace("\x18","9").split("\n")
 def junta_hifen(a,b,corpus):
     m=re.search(r"([A-Za-zÀ-ÿ]+)-$",a)
     if re.search(r"(http|www\.|<[^>]*$)",a.split(" ")[-1]) or re.search(r"(https?://|www\.)\S*-$",a): return a+b   # URL quebrada na linha: cola sem espaco, mantem o hifen
@@ -74,3 +76,13 @@ def monta(pid,specs):
 if __name__=="__main__":
     pid=sys.argv[1]; sp=json.load(open(f"{R}/ferramentas_nuvem/fabrica/mutirao_uemg/bases/{pid}.json"))
     for k,v in monta(pid,sp).items(): print("##",k,v["questoes"]); print(v["texto"][:400],"...",v["texto"][-200:]); print()
+
+def layout2(pid):
+    import re as _re
+    f=R+"/"+CAT[pid]["caminho"]; inf=subprocess.run(["pdfinfo",f],capture_output=True,text=True).stdout
+    n=int(_re.search(r"Pages:\s+(\d+)",inf).group(1)); w=float(_re.search(r"Page size:\s+([\d.]+)",inf).group(1)); out=[]
+    for pg in range(1,n+1):
+        for x in (0,w/2):
+            t=subprocess.run(["pdftotext","-f",str(pg),"-l",str(pg),"-layout","-x",str(int(x)),"-y","0","-W",str(int(w/2)+1),"-H","2000",f,"-"],capture_output=True,text=True).stdout
+            out+=t.replace("\xad","").replace("\x18","9").split("\n")
+    return out
