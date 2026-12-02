@@ -108,3 +108,10 @@
 - **Nomes:** só as provas com "Primeiro/Segundo Dia" escrito têm `prova_completa`; as demais ficam sem nome (rodar `mutirao_unioeste/tira_prova_completa.py` depois do roda_lote). Se o Matheus informar o dia real, é só nomear. 2018 usa gabarito PROVISÓRIO (único do Drive), tratado como oficial (`final/notas_gabarito_unioeste.json`).
 - **Gabaritos corrigidos do banco antigo:** 0. **Sessão:** session_01LaGmkRVDX5DsoZSDqyU2d8.
 - **Recomendação:** merge do PR #87; depois, se o Matheus quiser, trazer a 1ª etapa de 2008/2018 e o espanhol.
+### UFSM — PUBLICADA PARCIAL — PR #88 no Banco-de-questoes
+- **Entraram:** 5 provas objetivas completas, 229 questões (parte 91, ids 1230000–1230228): UFSM 2024 ensino médio (50), UFSM 2024 técnicos subsequentes (50), UFSM 2024 vestibular prova 1, 2 e 3 (43 cada, 38–40 em espanhol e inglês).
+- **Ficaram fora:** Vestibular Extraordinário 2023, prova 1 (manhã, 56 q) e prova 2 (tarde, 35 q) — P8820/P8821, catalogadas como "UFMS"; e PSI 2022 (P9295, 20 q). **Motivo:** letras das alternativas desenhadas e texto em imagem: quase todas as questões ficam pendentes (sem texto-base lido). A PSS 2024 prova 1 (P9301) é a mesma prova do vestibular prova 1 (só muda o cabeçalho): não entra em duplicata.
+- **Gabaritos:** oficial da própria prova (2 leituras iguais). Vestibular 2024 é preliminar (tratado como oficial; `final/notas_gabarito_ufsm.json`). No gabarito de 2023 a 1ª letra aparece riscada e a 2ª vale (ex.: D→C); só importa se essa prova entrar. **0 gabaritos do banco antigo corrigidos.**
+- **Atenção:** a classificação é automática (vizinho mais parecido), sem conferência uma a uma. As provas de janeiro/2024 foram refeitas à mão onde o extrator deslocou ids (conferido por checagem de número).
+- **Pergunta:** o Matheus quer que o extraordinário 2023 e o PSI 2022 sejam transcritos à mão (91 + 20 questões)?
+- **Recomendação:** merge do PR #88 (sem correção de gabarito do banco antigo). Sessão: session_01LaGmkV9R2CeXtrYbv2zVgt (fica ociosa para retomada).

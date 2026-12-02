@@ -31,7 +31,7 @@
   ]
  },
  "P9297-Q013": {
-  "motivo": "Expressao X e Y lida no recorte e transcrita em KaTeX; lixo de rodape removido; alternativas A-E reconstruidas.",
+  "motivo": "Expressao X e Y lida no recorte e transcrita em KaTeX; lixo de rodape removido; alternativas A-E reconstruidas.; lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "statement_sub": [
    [
     "(?s)4\\s+→ \\*\\*Matemática\\*\\* ←.*\\Z",
@@ -59,7 +59,8 @@
     "E",
     "2450."
    ]
-  ]
+  ],
+  "descarta_inicio": 3
  },
  "P9297-Q015": {
   "motivo": "Graficos de f e g completos em img 2; o 3o item (f(2)·g(x)=0) estava como imagem (img 3) e foi transcrito; rotulos soltos removidos; itens na ordem do recorte.",
@@ -115,7 +116,7 @@
   ]
  },
  "P9297-Q028": {
-  "motivo": "Alternativas reconstruidas lendo o recorte (duas colunas misturadas).",
+  "motivo": "Alternativas reconstruidas lendo o recorte (duas colunas misturadas).; lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "alternativas_lista": [
    [
     "A",
@@ -137,7 +138,8 @@
     "E",
     "apenas II, III e IV."
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9297-Q036": {
   "motivo": "Imagem (molecula) completa e texto conferem; removido numero solto '15'.",
@@ -304,7 +306,7 @@
   ]
  },
  "P9299-Q011": {
-  "motivo": "Enunciado cortado e sem alternativas; completado lendo a pagina 5.",
+  "motivo": "Enunciado cortado e sem alternativas; completado lendo a pagina 5.; lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "statement_sub": [
    [
     "(?s)Considere um fabricante.*\\Z",
@@ -332,7 +334,8 @@
     "E",
     "216π mm³"
    ]
-  ]
+  ],
+  "descarta_inicio": 3
  },
  "P9299-Q013": {
   "motivo": "Enunciado trazia a Q12 misturada; reescrito com a Q13 (matrizes em img 1 mantidas como imagem por causa das letras cursivas). Alternativas conferem.",
@@ -356,7 +359,7 @@
   ]
  },
  "P9299-Q021": {
-  "motivo": "Alternativas lidas no recorte; itens com linhas partidas juntados; numero solto removido.",
+  "motivo": "Alternativas lidas no recorte; itens com linhas partidas juntados; numero solto removido.; lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "statement_sub": [
    [
     "\\A7\\n\\n",
@@ -388,7 +391,8 @@
     "E",
     "F – V – F."
    ]
-  ]
+  ],
+  "descarta_inicio": 1
  },
  "P9299-Q034": {
   "motivo": "Alternativas lidas no recorte; itens com palavras partidas juntados.",
@@ -478,7 +482,7 @@
   ]
  },
  "P9299-Q038": {
-  "motivo": "Figura da torre de fracionamento completa; removidos 'resto' da alternativa da Q37 no inicio e numero solto '13'. Alternativas conferem (inclusive 'intemoleculares' como no original).",
+  "motivo": "Figura da torre de fracionamento completa; removidos 'resto' da alternativa da Q37 no inicio e numero solto '13'. Alternativas conferem (inclusive 'intemoleculares' como no original).; lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "statement_sub": [
    [
     "\\A1 – 3 – 4 – 2 – 1\\.\\n\\n",
@@ -488,7 +492,8 @@
     "\\n\\n13\\n\\n",
     "\n\n"
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9299-Q046": {
   "motivo": "Tres mapas completos em img 1 (rotulos (1)(2)(3) ficam no texto, na ordem); removido numero solto '17'; 'municipios' corrigido para 'municípios'.",
@@ -504,6 +509,970 @@
   ]
  },
  "_fora": {},
+ "P9303-Q005": {
+  "motivo": "alternativas A–E (5, 6, 7, 8, 9) estavam repartidas em questões fantasmas; função f(t) refeita em KaTeX; enunciado conferido no recorte",
+  "statement_sub": [
+   [
+    "\\*f\\*\\(\\*t\\*\\)=4\\ \\*\\*·\\*\\*\\ 5\\*<sup>t</sup>\\*<sup>\\+1</sup>\\ \\+\\ 2",
+    "\\(f(t)=4\\cdot 5^{t+1}+2\\)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "5"
+   ],
+   [
+    "B",
+    "6"
+   ],
+   [
+    "C",
+    "7"
+   ],
+   [
+    "D",
+    "8"
+   ],
+   [
+    "E",
+    "9"
+   ]
+  ]
+ },
+ "P9303-Q006": {
+  "motivo": "questão 06 (As Meninas) tinha sido colocada no id Q009 e este id ficou vazio (o gabarito E deste id é o da questão 06); texto lido do recorte da página 4, quadro de Velázquez recortado da imagem já extraída; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe a figura.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nA pintura *As Meninas* (1656) é um exemplar da arte barroca espanhola de Diego Velázquez, que apresenta um aposento no Real Alcázar de Madrid, durante o reinado do Rei Filipe IV, da Espanha, mostrando várias figuras da corte espanhola e o próprio pintor autorretratado no quadro. Em relação ao período barroco e à obra de Velázquez, considere as afirmativas a seguir.\n\nI → O barroco é considerado a “arte do conflito”. Marca dualidades como o céu e o inferno, o otimismo e o pessimismo, o divino e o humano. Nas artes isso é expresso com técnicas de pinturas baseadas na relação entre luz e sombra.\n\nII → A obra *As Meninas*, pintada sobre uma tela grande e pertencente ao acervo de Pintura do Museu Nacional do Prado, em Madrid, é considerada um dos principais exemplos de pintura barroca espanhola.\n\nIII → Na pintura *As Meninas*, pode-se ver vários personagens, entre eles a princesa Infanta Margarida como personagem principal. Próximas a ela, estão duas damas de honra, mais uma acompanhante anã e outro jovem, também com nanismo, que provoca um cachorro com o pé, além do próprio pintor junto a uma enorme tela. Ao fundo, há outra dama de companhia que conversa com um cavalheiro, mais um homem espreitando através de uma porta, e ainda o reflexo do rei e da rainha no espelho posicionado atrás da infanta.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas III."
+   ],
+   [
+    "C",
+    "apenas I e II."
+   ],
+   [
+    "D",
+    "apenas II e III."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ],
+  "fontes": [
+   "Fonte: VELÁZQUEZ, D. *As Meninas*. 1656.",
+   "Disponível em: <https://www.culturagenial.com/quadro-as-meninas-velazquez/>. Acesso em: 16 out. 2023."
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UFSM/2024/P9303/img/Q009_img2.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9303-Q007": {
+  "motivo": "questão 07 (lacunas, fenômenos físicos e químicos) tinha ido parar dentro do id Q010; reposta aqui lendo o recorte da página 5 (gabarito A deste id = há – sem – há – com, confere); alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Apesar de não ser tão óbvio, temperaturas mais elevadas e eventos climáticos extremos também afetam os animais mais próximos de nós. Gatos, cães, coelhos, alguns animais experimentam e demonstram sinais de aquecimento de maneiras diferentes dos seres humanos. [...] Cães e gatos suam apenas pelas patas e focinhos; já coelhos e aves nem mesmo suam. Os cães contam, ainda, com a respiração ofegante como a principal forma de resfriar seu corpo. Ela permite que a água evapore em seus pulmões, línguas e superfícies úmidas da boca.”\n\n{{fonte:1}}\n\nQuando a matéria sofre qualquer tipo de mudança, ocorre um fenômeno, que pode ser físico ou químico. A evaporação da água por meio do suor ou da respiração ofegante pode ser considerada um fenômeno físico.\n\nOs fenômenos físicos são aqueles em que _________ ocorrência de alteração da aparência, da forma, do tamanho e do estado físico da substância, _________ alteração na composição da matéria.\n\nOs fenômenos químicos são aqueles em que _________ ocorrência de alteração da natureza da matéria, ou seja, da sua composição, _________ origem de novas substâncias.\n\nAssinale a alternativa que preenche corretamente as lacunas."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "há – sem – há – com"
+   ],
+   [
+    "B",
+    "não há – com – há – com"
+   ],
+   [
+    "C",
+    "não há – com – não há – com"
+   ],
+   [
+    "D",
+    "há – sem – não há – sem"
+   ],
+   [
+    "E",
+    "há – com – não há – sem"
+   ]
+  ],
+  "fontes": [
+   "Fonte: DALY, N. *Como o calor extremo afeta animais de estimação – e como ajudá-los*. National Geographic, 13 ago. 2021.",
+   "Disponível em: <https://www.nationalgeographicbrasil.com/animais/2021/08/como-o-calor-extremo-afeta-animais-de-estimacao-e-como-ajuda-los>. Acesso em: 15 dez. 2023. (Adaptado)"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9303-Q008": {
+  "motivo": "questão 08 (V/F, igual consideração de interesses) tinha ido parar dentro do id Q010; reposta aqui lendo o recorte da página 5 (gabarito C deste id = F – V – F – V, confere); itens com linhas partidas unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“A capacidade de sofrer e de sentir prazer é um pré-requisito para um ser ter algum interesse, uma condição que precisa ser satisfeita antes que possamos falar de interesse de maneira compreensível. Seria um contrassenso afirmar que não é do interesse de uma pedra ser chutada na estrada por um menino de escola. Uma pedra não tem interesses porque não sofre. Nenhum modo de atingi-la fará diferença para o seu bem-estar. A capacidade de sofrer e de sentir prazer, entretanto, não apenas é necessária, mas também suficiente para que possamos assegurar que um ser possui interesses – no mínimo, o interesse de não sofrer.”\n\n{{fonte:1}}\n\nSupondo a validade do princípio ético da igual consideração de interesses para animais humanos e não humanos, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) Os animais de estimação não possuem interesses eticamente relevantes porque são propriedades de seus tutores.\n\n( ) A possibilidade de guarda compartilhada de animais de estimação, após a separação de seus tutores, é uma questão ética relevante porque impacta o bem-estar desses animais.\n\n( ) As leis que penalizam os maus-tratos a animais de estimação estão em desacordo com o princípio ético de igual consideração de interesses.\n\n( ) O bem-estar de um animal de estimação é, no mínimo, o seu interesse de não sofrer."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – F – V – F."
+   ],
+   [
+    "B",
+    "F – F – V – V."
+   ],
+   [
+    "C",
+    "F – V – F – V."
+   ],
+   [
+    "D",
+    "V – V – F – F."
+   ],
+   [
+    "E",
+    "F – V – V – F."
+   ]
+  ],
+  "fontes": [
+   "Fonte: SINGER, P. *Libertação animal*. São Paulo: Martins Fontes, 2013. p. 13."
+  ],
+  "apos_alternativas": ""
+ },
+ "P9303-Q009": {
+  "motivo": "este id guardava a questão 06 (As Meninas), que foi para o id Q006; aqui entra a questão 09 (humanização de pets), que estava dentro do id Q010, lida no recorte da página 6 (gabarito E = V – V – V, confere); imagens soltas (caixas \"Anotações\") e quadro de Velázquez retirados",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Construtoras apostam em residenciais com espaço *pet*. [...]\n\nMercado *pet*: crescimento do setor que é tendência de negócio em 2023. [...]\n\nO segmento *pet* tem superado a crise econômica mundial, apresentando um crescimento que surpreende a todos.”\n\n{{fonte:1}}\n\nEsses fragmentos revelam o fenômeno chamado humanização de *pets*. Com relação à sua repercussão, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) A indústria percebeu, na humanização de animais domésticos, uma ótima oportunidade de inovação e crescimento.\n\n( ) Uma das faces da humanização de *pets* a ser considerada é a preocupação com a saúde dos animais e dos donos.\n\n( ) Novos empreendimentos e bairros planejados com tendência a integrar a comunidade reforçam o quanto o mercado, por meio de espaços que podem ser usados por todos, inclusive por animais para socializarem e brincarem, ganhou espaço dentro da economia.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – V."
+   ],
+   [
+    "B",
+    "F – V – F."
+   ],
+   [
+    "C",
+    "F – F – F."
+   ],
+   [
+    "D",
+    "V – F – F."
+   ],
+   [
+    "E",
+    "V – V – V."
+   ]
+  ],
+  "fontes": [
+   "Fonte: PET SHOP CONTROL. Disponível em: <https://www.petshopcontrol.com.br>. Acesso em: 18 dez. 2023. (Adaptado)"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P9303-Q010": {
+  "motivo": "o enunciado trazia junto as questões 07, 08 e 09 (e caixas \"Anotações\"); ficou só a questão 10 (gráfico, lido no recorte da página 6); alternativa E tinha uma imagem solta (caixa Anotações) colada; as questões 07–09 foram repostas nos ids Q007, Q008 e Q009",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico a seguir representa o faturamento do mercado relacionado aos animais de estimação em bilhões de reais, entre os anos de 2013 e 2018. Considere t=0 correspondendo a 2013, t=1 correspondendo a 2014, e assim por diante.\n\n{{img:2}}\n\nEm 2021, a pandemia de covid-19 acarretou um crescimento expressivo nesse mercado, o qual obteve um faturamento de R$ 51,7 bilhões.\n\nSe a função determinada pelo gráfico for utilizada para calcular o valor do faturamento de 2021, qual é, em bilhões de reais, a diferença entre o faturamento obtido em 2021 e esse valor?"
+   ]
+  ],
+  "alternativas": {
+   "E": "41,90"
+  },
+  "remove_imagens": [
+   1,
+   3
+  ],
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P9303-Q016": {
+  "motivo": "alternativas A–E estavam vazias/misturadas com o texto-base das questões 17–20; lidas no recorte (a figura do painel pertence às questões 17–20 e fica fora desta questão); enunciado conferido",
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas III."
+   ],
+   [
+    "C",
+    "apenas II e IV."
+   ],
+   [
+    "D",
+    "apenas I, II e IV."
+   ],
+   [
+    "E",
+    "I, II, III e IV."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9303-Q029": {
+  "motivo": "alternativas (V/F) lidas no recorte; número solto \"15\" do começo retirado; itens com linhas partidas unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Algo que os ameríndios e os europeus tinham em comum era a admiração pelos pássaros por sua diversidade e beleza. Ainda que pudessem ser destinados a outros usos, no mais das vezes eram apreciados e comercializados como animais domésticos.\n\nSobre esse assunto, assinale V (verdadeiro) ou F (falso) em cada afirmativa.\n\n( ) Os indígenas não exploravam os animais, abatiam apenas como forma de subsistência necessária.\n\n( ) Europeus e indígenas comercializavam pássaros, vendendo-os vivos e/ou utilizando suas penas.\n\n( ) Apesar de terem carne dura, pássaros silvestres podiam ser consumidos.\n\n( ) Pássaros eram compreendidos como entidades da natureza pelos indígenas, por isso não eram explorados.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – V – F – V."
+   ],
+   [
+    "B",
+    "F – V – V – F."
+   ],
+   [
+    "C",
+    "F – F – F – V."
+   ],
+   [
+    "D",
+    "V – F – V – V."
+   ],
+   [
+    "E",
+    "V – V – F – F."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9303-Q036": {
+  "motivo": "gráfico \"Opiniões sobre animais de estimação\" estava cortado (faltavam 5 dos 7 rótulos, que viraram texto embaralhado); gráfico inteiro recortado da página 21 e rótulos embaralhados removidos; caixas \"Anotações\" e números soltos retirados; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia o texto a seguir.\n\nO Instituto *Pet* Brasil (IPB) divulgou o balanço do ano de 2022, com base no desempenho do mercado *pet* até 31 de dezembro. O documento aponta que o faturamento do setor cresceu 16,4% em 2022, chegando aos R$ 60,2 bilhões.\n\nA marca supera a projeção anterior, feita a partir de dados do terceiro trimestre, que era de 15,8% (R$ 59,9 bilhões). O faturamento consolidado de 2021 foi de R$ 51,7 bilhões, alta de 27% sobre 2020, que registrou faturamento de R$ 40,9 bilhões, segundo o IPB.\n\nA instituição anuncia trimestralmente as projeções do faturamento anual, sendo o faturamento consolidado divulgado no início do ano seguinte.\n\nO presidente do Conselho Consultivo do IPB, Nelo Marraccini, destaca que o crescimento acompanhou a tendência do setor para 2022: “Já havia uma expectativa pela aceleração ainda maior na segunda metade do ano, com a melhoria da inflação e do Produto Interno Bruto no país. Os números apresentados nesse fechamento confirmaram essa expectativa”.\n\n{{fonte:1}}\n\nObserve a figura.\n\n{{imgx:1}}\n\n{{fonte:2}}\n\nConsidere as afirmativas a seguir sobre o mercado *pet* no Brasil.\n\nI → Está em processo de saturação, considerando-se que o empreendedorismo é a percepção do ambiente e o aproveitamento de oportunidades.\n\nII → Reflete os investimentos que as administrações públicas, nas esferas federal, estadual e municipal, vêm realizando nesse setor.\n\nIII → Está em expansão em razão das transformações que vêm ocorrendo nas relações sociais.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas II."
+   ],
+   [
+    "C",
+    "apenas III."
+   ],
+   [
+    "D",
+    "apenas I e II."
+   ],
+   [
+    "E",
+    "apenas I e III."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_agB_img/P9303_Q036_grafico.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q002": {
+  "motivo": "alternativas lidas no recorte (A apenas I, B apenas II, C apenas III, D apenas I e III, E apenas II e III); enunciado conferido",
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas II."
+   ],
+   [
+    "C",
+    "apenas III."
+   ],
+   [
+    "D",
+    "apenas I e III."
+   ],
+   [
+    "E",
+    "apenas II e III."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q005": {
+  "motivo": "figura (zonas térmicas e vegetação) e alternativas conferidas no recorte; retirados a caixa \"Anotações\" (imagem 1) e o número solto \"3\" do começo",
+  "statement_sub": [
+   [
+    "\\A\\*\\*Anotações\\*\\*\\n\\n\\{\\{img:1\\}\\}\\n\\n3\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9305-Q011": {
+  "motivo": "alternativas lidas no recorte; retirados a caixa \"Anotações\" (imagem 1) e o número solto \"7\" do começo",
+  "statement_sub": [
+   [
+    "\\A\\*\\*Anotações\\*\\*\\n\\n\\{\\{img:1\\}\\}\\n\\n7\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas II."
+   ],
+   [
+    "C",
+    "apenas III."
+   ],
+   [
+    "D",
+    "apenas I e II."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q012": {
+  "motivo": "alternativas lidas no recorte (31,5; 31,8; 32,4; 34,8; 35,4); enunciado conferido",
+  "alternativas_lista": [
+   [
+    "A",
+    "31,5"
+   ],
+   [
+    "B",
+    "31,8"
+   ],
+   [
+    "C",
+    "32,4"
+   ],
+   [
+    "D",
+    "34,8"
+   ],
+   [
+    "E",
+    "35,4"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q016": {
+  "motivo": "alternativas lidas no recorte; número solto \"10\" do começo retirado; itens com linhas partidas unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O fluxo de energia e matéria nos ecossistemas é complexo e pode ser apresentado sob a forma de cadeias ou teias constituídas por diferentes níveis tróficos.\n\nCom relação aos níveis tróficos, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) A árvore é um representante do primeiro nível trófico; os vegetais são os produtores nos ecossistemas, pois são capazes de sintetizar compostos de carbono, utilizando luz, água e gás carbônico.\n\n( ) A anta e a ave de rapina são classificadas como consumidores, porém estão em níveis tróficos diferentes: a anta, por ser herbívora, é classificada como consumidor secundário; e a ave de rapina, por ser um animal predador, é classificada como consumidor primário.\n\n( ) Os macacos e os humanos são organismos onívoros e ocupam diferentes níveis tróficos, pois podem ser consumidores primários, secundários ou terciários, dependendo do que estiverem usando como alimento.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – V – F."
+   ],
+   [
+    "B",
+    "F – V – V"
+   ],
+   [
+    "C",
+    "F – F – V."
+   ],
+   [
+    "D",
+    "V – F – F."
+   ],
+   [
+    "E",
+    "V – F – V."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q018": {
+  "motivo": "alternativas lidas no recorte (o número de página \"11\" estava colado na alternativa C); itens com linhas partidas unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Os tipos de água mais conhecidos na região amazônica são: água preta, água clara e água branca. A água preta é pobre em sais minerais, nutrientes e eletrólitos devido à pouca movimentação e ao suave relevo das suas regiões de origem.”\n\n{{fonte:1}}\n\nAssinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) A água preta tem pressão de vapor menor que a água pura devido à presença de sais.\n\n( ) A ebulição da água preta ocorre em temperatura menor que 100 °C.\n\n( ) A análise crioscópica da água preta apresenta temperatura de fusão maior que a água pura.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – F."
+   ],
+   [
+    "B",
+    "F – F – V."
+   ],
+   [
+    "C",
+    "F – V – V."
+   ],
+   [
+    "D",
+    "V – F – F."
+   ],
+   [
+    "E",
+    "V – V – F."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q019": {
+  "motivo": "as duas reações (setas de equilíbrio, chaves \"precipitado branco\" e \"precipitado (vermelho tijolo)\", coeficiente 2 do KNO3) estavam embaralhadas; transcritas em KaTeX lendo o recorte; \"argen-tométrico\" unido; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Os rios da Amazônia apresentam diferenças marcantes na coloração e na transparência da água devido, principalmente, às características físico-químicas (pH, alcalinidade, condutividade, dureza, oxigênio dissolvido e matéria orgânica dissolvida), biológicas e geológicas, influenciando diretamente a composição e a formação dos diferentes tipos de água.”\n\n{{fonte:1}}\n\nAssim, a qualidade da água é resultante dos fenômenos naturais e das atividades antrópicas. Um dos parâmetros de potabilidade da água, estabelecidos pelo Conselho Nacional do Meio Ambiente (CONAMA), é a concentração de cloreto total. Dentre os métodos disponíveis para determinação de cloreto, o argentométrico (precipitação por prata), também conhecido como método de Mohr, é considerado um método direto e consiste na adição de nitrato de prata, até que haja a virada da coloração de amarelo para vermelho tijolo.\n\nEsse processo de determinação de íons cloretos envolve duas reações:\n\n1ª reação:\n\n\\(\\mathrm{NaCl(aq) + AgNO_3(aq) \\rightleftharpoons \\underbrace{AgCl(s)}_{\\text{precipitado branco}} + NaNO_3(aq)}\\)\n\n2ª reação:\n\n\\(\\mathrm{2\\,AgNO_3(aq)}\\ \\text{excesso} + \\mathrm{K_2CrO_4(aq) \\rightleftharpoons \\underbrace{Ag_2CrO_4(s)}_{\\text{precipitado (vermelho tijolo)}} + 2\\,KNO_3(aq)}\\)\n\nSe adicionarmos ___________________ na 1ª reação em equilíbrio, o sentido direto da reação será favorecido, ou seja, o equilíbrio desloca-se para a ____________.\n\nSe realizarmos a ____________ de uma substância de um sistema que se encontra em equilíbrio, será favorecida a reação que a produz, ou seja, se houver remoção do __________________, da 2ª reação que se encontra em equilíbrio, o equilíbrio desloca-se para a esquerda.\n\nAssinale alternativa que preenche corretamente as lacunas do texto."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9305-Q020": {
+  "motivo": "alternativas lidas no recorte (número de página \"13\" colado na C); itens com linhas partidas unidos; textos 1, 2 e 3 (imagens) são texto-base colado no começo: ver recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder à questão 20, leia os textos 1, 2 e 3 a seguir, que reproduzem as etapas iniciais de textos jornalísticos distintos sobre o mesmo evento.\n\nTEXTO 1\n\n{{img:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nTEXTO 2\n\n{{img:2}}\n\n{{fonte:3}}\n\n{{fonte:4}}\n\nTEXTO 3\n\n{{img:3}}\n\n{{fonte:5}}\n\n{{fonte:6}}\n\nCom base nos textos 1, 2 e 3, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) Nos textos 1 e 2, as manchetes se assemelham pelo destaque dado à agentividade do processo de releitura de O Rei Leão, mas diferem entre si pela apresentação do propósito da ação, este revelado apenas pelo texto 2.\n\n( ) O texto 3 enfoca o processo de criação de ilustrações que ressignificam a conhecida animação O Rei Leão e coloca a agentividade em segundo plano, o que é indicado pelo posicionamento da imagem no topo da página, antecedendo a manchete.\n\n( ) No texto 1, a legenda da imagem indica a fonte primária da ilustração de Vilmar Rossi Junior.\n\n( ) Em cada um dos três textos, a imagem poderia ser suprimida sem prejuízo das informações veiculadas.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – F – V – V."
+   ],
+   [
+    "B",
+    "F – F – F – V."
+   ],
+   [
+    "C",
+    "V – F – F – V."
+   ],
+   [
+    "D",
+    "F – V – F – F."
+   ],
+   [
+    "E",
+    "V – V – V – F."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q022": {
+  "motivo": "alternativas lidas no recorte (A F–V–F–F; B V–V–F–F; C F–V–V–F; D F–F–V–V; E V–F–F–V); \"mico- -leão\" corrigido; itens unidos; textos 1, 2 e 3 do começo são texto-base da questão 20 colado: texto-base misturado, ver recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder à questão 20, leia os textos 1, 2 e 3 a seguir, que reproduzem as etapas iniciais de textos jornalísticos distintos sobre o mesmo evento.\n\nTEXTO 1\n\n{{img:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nTEXTO 2\n\n{{img:2}}\n\n{{fonte:3}}\n\n{{fonte:4}}\n\nTEXTO 3\n\n{{img:3}}\n\n{{fonte:5}}\n\n{{fonte:6}}\n\nPara responder à questão 22, leia o excerto a seguir, extraído da versão integral do texto 1.\n\n01 “O personagem Pumba, que é um javali, foi representado como um cateto, mamífero que vive no Pantanal e na Amazônia. Já o pássaro Zazu aparece como um araçari-castanho, uma ave pequena 05 que faz parte da fauna amazônica. [...]  \nPara fazer o primata Rafiki, o ilustrador fez vários testes; o personagem quase virou um mico-leão-dourado, mas acabou sendo transformado em um macaco uacari. [...]  \n10 As hienas, que aparecem no filme como sendo bem malvadas, deram mais trabalho, segundo o artista. ‘Optei pelo cachorro-vinagre, pois apresenta comportamentos que se encaixam na substituição’, afirmou.”\n\n{{fonte:7}}\n\nCom relação à ordenação da informação no trecho e aos efeitos de sentido decorrentes, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) Os termos “mamífero” (ℓ. 02) e “uma ave pequena” (ℓ. 04) estabelecem uma relação hierárquica de inferioridade com relação, respectivamente, a “javali” (ℓ. 01) e a “araçari-castanho” (ℓ. 04).\n\n( ) As orações “que vive no Pantanal e na Amazônia” (ℓs. 02-03) e “que faz parte da fauna amazônica” (ℓ. 05) particularizam, respectivamente o significado de “mamífero” (ℓ. 02) e de “uma ave pequena” (ℓ. 04).\n\n( ) A inversão de ordem das orações que compõem o período “o personagem quase virou um mico-leão-dourado, mas acabou sendo transformado em um macaco uacari” (ℓs. 07-09) não impacta o significado pretendido.\n\n( ) A relação que se estabelece entre Pumba e cateto, Zazu e araçari-castanho, Rafiki e macaco uacari e entre hienas e cachorro-vinagre é de sinonímia.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – F – F."
+   ],
+   [
+    "B",
+    "V – V – F – F."
+   ],
+   [
+    "C",
+    "F – V – V – F."
+   ],
+   [
+    "D",
+    "F – F – V – V."
+   ],
+   [
+    "E",
+    "V – F – F – V."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9305-Q033": {
+  "motivo": "mapa conferido (imagem completa, com os 9 estados e valores); rótulos soltos (617, 8, 215...) já estão no mapa e foram retirados do texto; caixa \"Anotações\" e número solto removidos; figura colocada depois do parágrafo, como na prova",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir publicada no *site* G1, em 2019, apresenta a área de desmatamento da Amazônia por estado, entre agosto/2018 e julho/2019, segundo dados do Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite (Prodes) (2019).\n\n{{img:2}}\n\n{{fonte:1}}\n\nA partir disso, considere as afirmativas a seguir.\n\nI → A mediana da área desmatada é de 688 km<sup>2</sup>.\n\nII → A média aritmética da área desmatada é de 1.084,67 km<sup>2</sup>.\n\nIII → A amplitude total da área desmatada é de 3.862 km<sup>2</sup>.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9305-Q038-ING": {
+  "motivo": "o recorte da pasta mostrava a página do espanhol; conferi a página 25 do PDF (versão em inglês): texto reescrito sem hifenização (\"becau-se\", \"medici-nes\"), números de linha mantidos no começo da linha ou ao lado da palavra inteira mais próxima; alternativas lidas na página 25 (A F–F–V–F; B V–V–F–F; C F–F–V–V; D F–V–V–V; E V–V–F–V)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder às questões de 38 a 40, considere o texto a seguir.\n\n**WHY IS THE AMAZON RAINFOREST IMPORTANT**\n\n01 South America’s Amazon contains nearly a third of all the tropical rainforests left on Earth. Despite covering only around 1% of the planet’s surface, the Amazon rainforest is home to 10% of all the wildlife 05 species we know about – and probably a lot that we don’t know yet.\n\nOur research shows that, on average, a ‘new’ species of animal or plant is being discovered in the Amazon every other day. However, tragically, because 10 huge parts of the rainforest are being destroyed so fast, we may never know all the riches it holds.\n\nThe Amazon is of vital importance because people around the world, as well as locally, depend on the rainforest. Not just for food, water, wood and medicines, 15 but to help stabilise the climate – 150-200 billion tonnes of carbon is stored in the Amazon rainforest. The trees in the Amazon also release 20 billion tonnes of water into the atmosphere per day, playing a critical role in global and regional carbon and water cycles.\n\n20 The Amazon is under siege like never before. Deforestation and fires remain dangerously high, and protected areas and Indigenous lands face increasing threats. It needs our help more than ever. We cannot tackle the climate crisis without the 25 Amazon’s vital life-sustaining role.\n\n{{fonte:1}}\n\nSobre os motivos da importância da Floresta Amazônica, apresentados no texto, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) Abriga 10% da vida selvagem do planeta.\n\n( ) Está sendo destruída muito rapidamente.\n\n( ) O mundo depende dos recursos dela extraídos.\n\n( ) O combate à crise climática depende da preservação dessa floresta.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – F – V – F."
+   ],
+   [
+    "B",
+    "V – V – F – F."
+   ],
+   [
+    "C",
+    "F – F – V – V."
+   ],
+   [
+    "D",
+    "F – V – V – V."
+   ],
+   [
+    "E",
+    "V – V – F – V."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q001": {
+  "motivo": "este id só tinha o texto-base (tirinha) e números soltos; a questão 01 (V/F dos quadrinhos), que estava no id Q003, foi reposta aqui lendo o recorte da página 5 (gabarito C = V – F – V – V, confere); alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder às questões 01 e 02, leia o texto a seguir.\n\n{{img:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nEm relação ao conteúdo explorado no texto, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) No quadrinho 1, a metáfora dos óculos representa a cultura como um filtro para que as pessoas olhem para o mundo.\n\n( ) No quadrinho 2, a naturalidade do olhar das pessoas permite enxergar os elementos culturais.\n\n( ) No quadrinho 3, são apresentados alguns elementos que constituem a cultura de uma comunidade.\n\n( ) No quadrinho 4, há uma pessoa lavando uma das lentes, o que remete à retirada de todos os preconceitos e ao reconhecimento da diversidade de olhares.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "V – V – F – V."
+   ],
+   [
+    "B",
+    "V – F – F – F."
+   ],
+   [
+    "C",
+    "V – F – V – V."
+   ],
+   [
+    "D",
+    "F – F – V – V."
+   ],
+   [
+    "E",
+    "F – V – V – F."
+   ]
+  ],
+  "fontes": [
+   "Fonte: SOCIOLOGIA ILUSTRADA. Publicado em: 04 maio 2023.",
+   "Disponível em: <https://facebook.com/photo.php?fbid=698043275659444&id=100063613330351&set=a.131127662351011>. Acesso em: 27 dez. 2023. (Adaptado)"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q007": {
+  "motivo": "figura (célula em divisão) conferida; número solto \"6\" do começo retirado; alternativa E tinha duas imagens soltas (caixas Anotações) coladas: retiradas; itens unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A ancestralidade genética é a relação de um indivíduo com seus ancestrais biológicos (pais, avós, bisavós, etc). O DNA que herdamos é resultado de eventos que ocorrem na formação de gametas. As análises de ancestralidade genética revelam que as populações humanas têm origens muito variadas. O material genético herdado por um indivíduo se assemelha a um mosaico, formado por sequências de DNA que têm origens étnicas diferentes. O mosaico de genes com diferentes origens étnicas é construído ao longo das gerações, principalmente por meio dos processos de recombinação e segregação de cromossomos, que ocorrem durante a formação dos gametas.\n\nObserve a figura.\n\n{{img:1}}\n\n{{fonte:1}}\n\nConsiderando esse contexto, assinale V (verdadeiro) ou F (falso) em cada afirmativa.\n\n( ) Os gametas são células formadas por divisão do tipo meiose, realizada em duas etapas denominadas de meiose I e meiose II.\n\n( ) A figura representa uma fase da meiose I, etapa em que ocorre a separação dos cromossomos homólogos, depois da troca de segmentos entre eles.\n\n( ) Na meiose II ocorre a separação das cromátides irmãs, resultando na produção de células com o número de cromossomos que se encontra tipicamente nas células somáticas.\n\n( ) A figura representa uma célula em anáfase.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas": {
+   "E": "F – V – F – F."
+  },
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q010": {
+  "motivo": "a fórmula estrutural da glicose (cadeia aberta) estava cortada e com rótulos soltos; recortada inteira da página 9; número solto \"8\" retirado; \"bata-tinha\" unido; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Os imigrantes italianos foram os responsáveis por trazer a pizza e a sopa; os alemães trouxeram a cerveja, as carnes salgadas e defumadas, a batatinha, as linguiças e salsichas; os portugueses vieram com o pão.”\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nO pão, a pizza e a batatinha contêm polissacarídeos (amidos), que, quando metabolizados, formam a glicose.\n\n{{imgx:1}}\n\nDe acordo com a estrutura química da glicose de cadeia aberta, representada na figura, considere as afirmativas a seguir.\n\nI → Apresenta um ou mais átomos de carbono assimétrico (ou quiral), podendo, portanto, apresentar enantiômeros (ou isômeros ópticos).\n\nII → Apresenta átomos de carbonos saturados ligados diretamente aos grupos hidroxilas (-OH), o que caracteriza a função orgânica dos álcoois.\n\nIII → Possui três carbonos secundários na sua estrutura.\n\nIV → As funções orgânicas presentes são álcool e aldeído.\n\nEstão corretas"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_agB_img/P9307_Q010_glicose.png"
+  ]
+ },
+ "P9307-Q014": {
+  "motivo": "figura da cesta estava sem as medidas (40, 30, 30 soltas no texto); recortada inteira da página 11; caixa \"Anotações\" retirada da alternativa E; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A arte indígena compõe uma importante parte da cultura brasileira. Podemos destacar algumas expressões artísticas dos povos indígenas que habitam as diferentes regiões do Brasil, tais como: pintura, tecelagem e cestaria.\n\nUma cesta de vime produzida por uma comunidade indígena tem o formato de um tronco de cone reto com dimensões, em centímetros, dadas conforme a figura a seguir.\n\n{{imgx:1}}\n\nUsando π=3,14, qual é, em centímetros cúbicos, o volume da cesta?"
+   ]
+  ],
+  "alternativas": {
+   "E": "116 180"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_agB_img/P9307_Q014_cesta.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q018": {
+  "motivo": "a questão 18 foi cortada em duas pelo extrator: o enunciado ficou aqui e a figura, o resto do enunciado e as alternativas foram parar no id Q020; refeita inteira lendo o recorte da página 14 (gabarito A = 70π e 230π, confere: 20π × 15 = 300π; 8 losangos de 8,75π = 70π); figura recortada inteira (com medidas 20 cm, 4 cm, 7 cm, 4 cm e \"8 losangos\")",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma professora está trabalhando com a sua turma a respeito das contribuições musicais dos indígenas brasileiros. Como parte desse trabalho, ela propõe uma atividade que consiste em decorar a lateral de um tambor inspirado nos tambores indígenas. A figura a seguir ilustra a decoração apresentada por um de seus alunos.\n\n{{imgx:1}}\n\nA faixa central é composta por exatamente 8 losangos amarelos de mesma dimensão, enquanto o restante da lateral foi pintado na cor azul.\n\nAs áreas totais, em centímetros quadrados, das regiões decoradas com as cores amarelo e azul são, respectivamente, iguais a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "70π e 230π."
+   ],
+   [
+    "B",
+    "70π e 300π."
+   ],
+   [
+    "C",
+    "140π e 160π."
+   ],
+   [
+    "D",
+    "140π e 460π."
+   ],
+   [
+    "E",
+    "140π e 600π."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_agB_img/P9307_Q018_tambor.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q020": {
+  "motivo": "este id tinha o resto da questão 18 (figura do tambor e alternativas de áreas); a questão 20 de verdade (Oktoberfest, reação do 2-metil-2-propanol) estava faltando e foi transcrita da página 16 (gabarito C = \"há sempre, nas reações de eliminação, a saída de um átomo ou de um grupo de átomos\", coerente); reação recortada da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“A *Oktoberfest*, que, no princípio, surgiu como uma forma de manifestação contra as atitudes tomadas pelo Estado Novo, que proibia atividades culturais que identificassem a germanidade, é hoje uma festa que simboliza a alegria alemã.”\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nO álcool etílico é uma das substâncias presentes no chope, bebida muito consumida nas *Oktoberfests*. Outros álcoois também são usados pelas indústrias de alimentos, por exemplo, na produção de gomas de mascar. Uma das reações para fabricação desse tipo de polímero é apresentada a seguir.\n\n{{imgx:1}}\n\nObservando a reação acima, é correto afirmar que"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "as reações orgânicas de eliminação são aquelas em que átomos ou grupos de átomos de uma molécula são retirados ou eliminados dela, criando-se um novo composto orgânico, além de um composto orgânico que é formado pela parte que foi eliminada."
+   ],
+   [
+    "B",
+    "um tipo de reação de eliminação é a desidratação, na qual a molécula que se perde é uma molécula de álcool."
+   ],
+   [
+    "C",
+    "há sempre, nas reações de eliminação, a saída de um átomo ou de um grupo de átomos de uma molécula."
+   ],
+   [
+    "D",
+    "ocorre, na reação do 2-metil-2-propanol, a saída do grupo OH, e no carbono vizinho ao grupo OH ocorre a saída do hidrogênio, formando uma molécula de água e uma ligação sigma."
+   ],
+   [
+    "E",
+    "o ácido oxálico, nessa reação, é usado como catalisador, diminuindo a velocidade da reação de obtenção do isobutileno."
+   ]
+  ],
+  "fontes": [
+   "Fonte: INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. *A contribuição alemã para a formação da cultura brasileira*.",
+   "Disponível em: <https://brasil500anos.ibge.gov.br/territorio-brasileiro-e-povoamento/alemaes/a-contribuicao-alema-para-a-formacao-da-cultura-brasileira.html>. Acesso em: 05 out. 2023 (Adaptado)"
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_agB_img/P9307_Q020_reacao.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q030": {
+  "motivo": "alternativas lidas no recorte; número solto \"20\" do começo retirado; itens com linhas partidas unidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Para além da anulação e desqualificação do conhecimento dos povos subjugados, o epistemicídio implica um processo persistente de produção da indigência cultural: pela negação ao acesso à educação, sobretudo a de qualidade; pela produção da inferiorização intelectual; pelos diferentes mecanismos de deslegitimação do negro como portador e produtor de conhecimento e pelo rebaixamento da sua capacidade cognitiva; pela carência material e/ou pelo comprometimento da sua autoestima pelos processos de discriminação correntes no processo educativo. Isso porque não é possível desqualificar as formas de conhecimento dos povos dominados sem desqualificá-los também, individual e coletivamente, como sujeitos cognoscentes. E, ao fazê-lo, destitui-lhe a razão, a condição para alcançar o conhecimento considerado legítimo ou legitimado. Por isso o epistemicídio fere de morte a racionalidade do subjugado, sequestrando a própria capacidade de aprender. É uma forma de sequestro da razão em duplo sentido: pela negação da racionalidade do Outro ou pela assimilação cultural que, em outros casos, lhe é imposta.”\n\n{{fonte:1}}\n\nDe acordo com o texto, assinale V (verdadeiro) ou F (falso) em cada afirmativa a seguir.\n\n( ) A definição de uma proporção de vagas preferenciais em instituições federais de educação superior vinculadas ao Ministério da Educação para autodeclarados pretos, pardos e indígenas e para pessoas com deficiência, contribui para a continuação do epistemicídio contra esses grupos sociais.\n\n( ) O epistemicídio é um fenômeno relativo à produção e reprodução do conhecimento que gera desinformação e limita a circulação dos saberes de grupos oprimidos.\n\n( ) A imposição de padrões culturais e científicos de grupos dominantes é uma forma de epistemicídio.\n\nA sequência correta é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "F – V – V."
+   ],
+   [
+    "B",
+    "V – F – V."
+   ],
+   [
+    "C",
+    "V – F – F."
+   ],
+   [
+    "D",
+    "V – V – F."
+   ],
+   [
+    "E",
+    "F – V – F."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q032": {
+  "motivo": "segmentos (barras sobre AC, AD, BD, BE, CE) e ângulos (B^AE, F^AJ) estavam embaralhados/faltando; refeitos em KaTeX lendo o recorte; faltava o vértice A na lista \"A, B, C, D e E\"; caixa \"Anotações\" e a imagem do \"Â\" solto retiradas; figura conferida (tem todas as letras)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As mandalas são utilizadas na cultura brasileira em diversos contextos, tais como religiosos, decorativos, entre outros.\n\nConsidere uma mandala composta por um pentágono inscrito em uma circunferência, cujos vértices são A, B, C, D e E. Traçando os segmentos \\(\\overline{AC}\\), \\(\\overline{AD}\\), \\(\\overline{BD}\\), \\(\\overline{BE}\\) e \\(\\overline{CE}\\), obtemos uma estrela como ilustra a figura a seguir.\n\n{{img:2}}\n\nCom base no exposto, considere as afirmativas a seguir.\n\nI → O ângulo \\(B\\hat{A}E\\) mede 72°.\n\nII → O triângulo ACD é isósceles.\n\nIII → O ângulo \\(F\\hat{A}J\\) mede 36°.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   3
+  ]
+ },
+ "P9307-Q040-ESP": {
+  "motivo": "alternativas lidas no recorte da página 27 (A apenas I; B apenas II; C apenas I e II; D apenas I e III; E apenas II e III): as 10 \"alternativas\" do extrator misturavam as alternativas da questão 38 em inglês e o texto-base em inglês; imagens soltas (foto do texto em inglês e caixa Anotações) retiradas; número de página \"25\" solto no meio do texto retirado; texto-base em espanhol colado no enunciado e rótulos {{fonte}} soltos: texto-base misturado, ver recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder às questões 38 a 40, considere o texto a seguir.\n\n**Marcos legales que estructuran la cultura**\n\n**y la diversidad cultural en Brasil**\n\n01 Brasil, por su formación histórica, tiene la di-\n\nversidad como marca de su sociedad. Los pueblos indígenas, ocupantes originales del territorio, que hablaban diferentes idiomas, fueron desplazados 05 tierra adentro gradualmente a medida que los con-\n\nquistadores y colonizadores europeos avanzaban a lo largo de la costa y establecían el dominio portugués. Al mismo tiempo, millones de africanos de distintas naciones, con diferentes formas de orga- 10 nización social, idioma y cultura, fueron llevados a\n\nla esclavitud para apoyar la economía colonial. La combinación de estas distintas matrices culturales dio origen al pueblo brasileño, que se caracteriza por la diversidad cultural presente en las artes, cocina, 15 tradiciones, valores y costumbres. Esta diversidad\n\nes una característica fundamental y estructurante de la sociedad brasileña. Los derechos culturales son fundamentales para que todas las personas puedan expresar y disfrutar libremente su 20 cultura, sin ningún tipo de restricción o discrimi-\n\nnación. La Constitución Federal Brasileña de 1988 reconoce y valora la diversidad cultural, garantizando en sus artículos 215, 216 y 216-A, la promoción y preservación del patrimonio cultural brasileño en to- 25 das sus manifestaciones. Dichos artículos constitucio-\n\nnales representan importantes y esenciales avances en la garantía de los derechos culturales, [...] como se destaca a continuación:\n\n“[...]  \n30 Art. 215. El Estado garantizará a todas las personas el\n\npleno ejercicio de los derechos culturales y el acceso a las fuentes de la cultura nacional, y apoyará y fomentará la valoración y difusión de las manifestaciones culturales. 1º El Estado protegerá las manifestaciones de las cultu- 35 ras populares, indígenas y afrobrasileñas, y las de otros\n\ngrupos participantes del proceso civilizatorio nacional. 2.º La ley preverá la fijación de fechas conmemorati-vas de alta significación para los distintos segmentos étnicos nacionales.\n\n40 3º La ley establecerá el Plan Nacional de Cultura, de duración plurianual, visando el desarrollo cultural del País y la integración de las acciones del poder público que conduzcan a:\n\nI - defensa y valorización del patrimonio cultural 45 brasileño;  \nII - producción, promoción y difusión de bienes culturales;  \nIII - formación de personal calificado para la gestión\n\nde la cultura en sus múltiples dimensiones;\n\n{{fonte:1}}\n\nV - valorización de la diversidad étnica y regional. [...]  \nArt. 216. El patrimonio cultural brasileño está constituido por bienes de naturaleza material e inmaterial, to- 55 mados individualmente o en conjunto, que hacen referencia a la identidad, acción, memoria de los diferentes grupos que forman la sociedad brasileña, que incluyen: I - formas de expresión;  \n60 II - las formas de crear, hacer y vivir;\n\nIII - creaciones científicas, artísticas y tecnológicas;\n\nIV - obras, objetos, documentos, edificios y otros espacios destinados a manifestaciones artísticas y culturales; V - conjuntos urbanos y sitios de valor histórico, pai-sajístico, artístico [...]”.\n\n65 Es importante recalcar que la promoción de los derechos culturales no está restringida al Estado. Cada individuo y los más diversos movimientos sociales organizados en la sociedad tienen responsabilidad social, que se expresa en el artículo 216-A 70 de la Constitución Federal de Brasil, a continuación:\n\nArt. 216-A. El Sistema Nacional de Cultura, organizado de manera colaborativa, descentralizada y participativa, instituye un proceso de gestión y promoción conjunta de políticas públicas culturales, democráticas 75 y permanentes, consensuadas entre las entidades de la Federación y la sociedad, con el objetivo de promover desarrollo humano, social y económico con pleno ejercicio de los derechos culturales.\n\nLa cultura es reconocida como un elemento esen- 80 cial de la identidad y expresión de las personas en\n\notros marcos jurídicos internacionales importantes, de los que Brasil también es signatario, como la Declaración Universal de los Derechos Humanos (1948) y la Convención Internacional sobre De- 85 rechos Económicos, Sociales y Culturales (1976).\n\nAdemás de estos, también se encuadra en la Declaración Universal sobre la Diversidad Cultural (2001) y la Declaración de Friburgo (2007) que cubren aspectos de los derechos culturales, incluido el plura- 90 lismo cultural, las dimensiones simbólica, cultural y económica de la cultura.\n\nEn agosto de 2007, Brasil promulgó a través del Decreto N° 6.177, la Convención sobre la Protección y Promoción de la Diversidad de las Expresiones 95 Culturales, que fue firmada en París durante la 33ª Reunión de la Conferencia General de la UNESCO, el 20 de octubre de 2005. Esta Convención destaca la diversidad cultural como un factor esencial para la humanidad, nutriendo las capacidades y valores hu- 100 manos e impulsando el desarrollo sostenible de las\n\ncomunidades, pueblos y naciones. En la Conferencia Mundial de la UNESCO sobre Políticas Culturales y Desarrollo Sostenible MONDIACULT, en septiembre de 2022, la comunidad internacional en el área de 105 la cultura expresó su compromiso de “promover un\n\nambiente propicio para el respeto y ejercicio de todos los derechos humanos, en particular los derechos individuales y colectivos en todos los dominios de la cultura”, incluido el entorno digital. El objeti- 110 vo es construir un mundo más justo y equitativo,\n\nreduciendo las desigualdades, especialmente para grupos vulnerables como mujeres, jóvenes, niños, pueblos indígenas, afrodescendientes, LGBTQIAP+ y personas con discapacidad.\n\n115 Todos los marcos legales mencionados y la\n\nincorporación de la diversidad y los derechos culturales en la Constitución brasileña de 1988 como componentes estructurales y estructuran-tes fueron fundamentales para [...] momentos 120 históricos difíciles.\n\nNuestra pluralidad cultural debe ser apropiada y valorada como un bien de desarrollo, ampliando nuestra capacidad de diálogo intercultural a favor de la diversidad global y el pleno ejercicio de 125 los derechos culturales en nuestro territorio, en\n\nla región y en el mundo. Al fin y al cabo, respetar la diversidad cultural es garantizar la dignidad humana y promover la cultura es contribuir a la construcción de un planeta más feliz, más justo, 130 más creativo e innovador.\n\nFonte: COMISIÓN DE DIVERSIDADE CULTURAL DEL MERCOSUR. Marcos Legales que estructuran la cultura y la diversidad cultural en Brasil. *In*: *Cuadernos de la diversidad cultural*: Buenas prácticas del\n\n{{fonte:2}}\n\nEm relação à expressão “Al fin y al cabo” (ℓ. 126), considere as afirmativas a seguir.\n\nI → É um reformulador que retoma o que foi mencionado anteriomente, apresentando um enunciado que introduz uma conclusão ou uma síntese.\n\nII → Pode ser substituída, sem prejuízo de sentido original do texto, pelo reformulador “en efecto”, pois tem a mesma orientação argumentativa.\n\nIII → O enunciado introduzido por tal expressão possui mais força argumentativa que os enunciados que o precedem.\n\n{{fonte:3}}\n\n{{fonte:4}}\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas II."
+   ],
+   [
+    "C",
+    "apenas I e II."
+   ],
+   [
+    "D",
+    "apenas I e III."
+   ],
+   [
+    "E",
+    "apenas II e III."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q040-ING": {
+  "motivo": "o extrator trouxe o texto e as alternativas da versão em espanhol; a questão 40 em inglês (texto \"What is Multiculturalism?\" e charge) foi lida na página 28 e reescrita; a charge foi recortada da página; fotos/caixas soltas retiradas; alternativas lidas no recorte (gabarito C confere)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o texto e a charge a seguir.\n\n“**What is Multiculturalism?**\nMulticulturalism is a system of beliefs and behaviors that recognizes and respects the presence of all diverse groups in an organization or society, acknowledges and values their socio-cultural differences, and encourages and enables their continued contribution within an inclusive cultural context which empowers all within the organization or society.”\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n{{imgx:1}}\n\n{{fonte:3}}\n\n{{fonte:4}}\n\nCom base no conceito de multiculturalismo apresentado no texto, assinale a alternativa que resume a questão problematizada pela charge."
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Algumas empresas gostariam de receber tratamento privilegiado."
+   ],
+   [
+    "B",
+    "As empresas que tratam todos como iguais aderem à política de inclusão social e cultural."
+   ],
+   [
+    "C",
+    "O agir multicultural demanda atitudes flexíveis e sensíveis às características de cada grupo cultural."
+   ],
+   [
+    "D",
+    "Um ambiente multiculturalmente acolhedor exige que todos sejam tratados com igualdade."
+   ],
+   [
+    "E",
+    "O tratamento igual para todos é visto como uma solução empresarial por respeitar as particularidades de cada cultura."
+   ]
+  ],
+  "fontes": [
+   "Fonte: ROSADO, C. *What makes a school multicultural?* Equity Literacy Institute and EdChange project, 2020.",
+   "Disponível em: <http://www.edchange.org/multicultural/papers/caleb/multicultural.html>. Acesso em: 26 out. 2023. (Adaptado)",
+   "DEY, S. *Cultural Competence – FAU*. 2019.",
+   "Disponível em: <https://prezi.com/yjmfvy_p2jlk/cultural-competence-fau/>. Acesso em: 26 out. 2023. (Adaptado)"
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_agB_img/P9307_Q040ING_charge.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "_area": {
+  "P9303": [
+   [
+    1,
+    99,
+    ""
+   ]
+  ],
+  "P9305": [
+   [
+    1,
+    99,
+    ""
+   ]
+  ],
+  "P9307": [
+   [
+    1,
+    99,
+    ""
+   ]
+  ],
+  "P9297": [
+   [
+    1,
+    12,
+    "Língua Portuguesa"
+   ],
+   [
+    13,
+    24,
+    "Matemática"
+   ],
+   [
+    25,
+    38,
+    "Ciências Físicas e Biológicas"
+   ],
+   [
+    39,
+    50,
+    "Estudos Sociais"
+   ]
+  ],
+  "P9299": [
+   [
+    1,
+    10,
+    "Língua Portuguesa"
+   ],
+   [
+    11,
+    20,
+    "Matemática"
+   ],
+   [
+    21,
+    26,
+    "Biologia"
+   ],
+   [
+    27,
+    32,
+    "Física"
+   ],
+   [
+    33,
+    38,
+    "Química"
+   ],
+   [
+    39,
+    42,
+    "História"
+   ],
+   [
+    43,
+    46,
+    "Geografia"
+   ],
+   [
+    47,
+    48,
+    "Filosofia"
+   ],
+   [
+    49,
+    50,
+    "Sociologia"
+   ]
+  ]
+ },
  "P9297-Q009": {
   "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
   "texto_sub": [
@@ -514,13 +1483,14 @@
   ]
  },
  "P9297-Q030": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "loco-motoras",
     "locomotoras"
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9297-Q040": {
   "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
@@ -532,16 +1502,17 @@
   ]
  },
  "P9299-Q041": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "obli-terar",
     "obliterar"
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9299-Q043": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "Tran-formou-se",
@@ -551,7 +1522,8 @@
     "intensifi-\\s+car-se",
     "intensificar-se"
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9299-Q045": {
   "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
@@ -563,7 +1535,7 @@
   ]
  },
  "P9303-Q027": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "lar-deada",
@@ -573,28 +1545,31 @@
     "lar-dos",
     "lardos"
    ]
-  ]
+  ],
+  "descarta_inicio": 1
  },
  "P9305-Q006": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "húmi-cas",
     "húmicas"
    ]
-  ]
+  ],
+  "descarta_inicio": 1
  },
  "P9305-Q008": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "fi-toterápicas",
     "fitoterápicas"
    ]
-  ]
+  ],
+  "descarta_inicio": 1
  },
  "P9305-Q027": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "per-manecera",
@@ -604,25 +1579,28 @@
     "alen-cariana",
     "alencariana"
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9305-Q028": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "interpola-das",
     "interpoladas"
    ]
-  ]
+  ],
+  "descarta_inicio": 1
  },
  "P9305-Q036": {
-  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
+  "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto); lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
   "texto_sub": [
    [
     "cerimonialmen-te",
     "cerimonialmente"
    ]
-  ]
+  ],
+  "descarta_inicio": 2
  },
  "P9305-Q040-ESP": {
   "motivo": "palavra partida no fim da linha: junta (hífen de quebra, não da palavra); compostos reais mantidos (conferido no contexto)",
@@ -650,6 +1628,314 @@
     "simplificadoras"
    ]
   ]
+ },
+ "P9158-Q010": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9158-Q011": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9158-Q012": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9158-Q013": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9158-Q014": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9158-Q015": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9158-Q046": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9159-Q016": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9159-Q031": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9159-Q046": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9159-Q061": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9161-Q016": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9297-Q022": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9297-Q027": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9297-Q031": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9297-Q038": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9297-Q039": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 4
+ },
+ "P9297-Q041": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 4
+ },
+ "P9297-Q042": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9297-Q044": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9297-Q045": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9297-Q046": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9297-Q049": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9297-Q050": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q010": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 2
+ },
+ "P9299-Q014": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q019": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q024": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q025": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q027": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 4
+ },
+ "P9299-Q031": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q033": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 4
+ },
+ "P9299-Q039": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 2
+ },
+ "P9299-Q042": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9299-Q047": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 4
+ },
+ "P9299-Q048": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 2
+ },
+ "P9299-Q049": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 2
+ },
+ "P9303-Q002": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 2
+ },
+ "P9303-Q004": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9303-Q011": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9303-Q012": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9303-Q020": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9303-Q031": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9303-Q032": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9303-Q034": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9303-Q035": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9305-Q004": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9305-Q009": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9305-Q014": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9305-Q015": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9305-Q026": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9305-Q035": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9305-Q037": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9307-Q008": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9307-Q012": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9307-Q013": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9307-Q015": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9307-Q016": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9307-Q021": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 2
+ },
+ "P9307-Q024": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9307-Q025": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9307-Q028": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9307-Q034": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 3
+ },
+ "P9307-Q019": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9307-Q038-ING": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9940-Q013": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9940-Q016": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9940-Q017": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9940-Q026": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9940-Q045": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q022": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q034": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q037": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q041": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q048": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q052": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
+ },
+ "P9164-Q056": {
+  "motivo": "lixo da página anterior no começo do enunciado (caixa Anotações, número de página, título de área) retirado",
+  "descarta_inicio": 1
  },
  "P9297-Q032": {
   "motivo": "figura do DNA recortada inteira da página (com rótulos 1–4); lixo 'Anotações'/número de página do começo retirado; conferido no recorte",
@@ -698,6 +1984,121 @@
    "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9299_Q037_A.png",
    "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9299_Q037_B.png",
    "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/ufsm_img/P9299_Q037_C.png"
+  ]
+ },
+ "P9307-Q003": {
+  "motivo": "id deslocado: o conteúdo era o da questão 01; reescrita a questão 03 (diversidade cultural, I–III) lida na página 5 do PDF; alternativas A–E conferidas (duas colunas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Brasil possui uma notável diversidade criativa de expressões culturais, e sua diversidade cultural pode ser uma questão central para o desenvolvimento de projetos no país.\n\nEm relação aos aspectos relacionados à preservação e ao reconhecimento da diversidade cultural brasileira, considere as afirmativas a seguir.\n\nI → Merecem ser considerados os valores das tradições, das artes, dos costumes e das expressões populares e indígenas.\n\nII → A sustentabilidade do uso e do investimento em infraestrutura nas reservas naturais e o valor pelo conhecimento tradicional sobre a natureza são merecedores de atenção.\n\nIII → O reconhecimento da influência africana na cultura e na história brasileira, a consolidação dos direitos humanos e a luta contra a discriminação fazem parte do esforço para a consolidação da diversidade cultural brasileira.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas II."
+   ],
+   [
+    "C",
+    "apenas I e III."
+   ],
+   [
+    "D",
+    "apenas II e III."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ],
+  "fontes": []
+ },
+ "P9307-Q005": {
+  "motivo": "id deslocado: o conteúdo era o das questões 04/02/03 misturadas; reescrita a questão 05 (censo) lida na página 6; fonte vinda da Q006",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Em anos de censo demográfico, o recenseador é orientado a formular a seguinte pergunta: ‘Sua cor ou raça é: branca, preta, amarela, parda ou indígena?’. A resposta é uma autodeclaração, mas nem sempre o entrevistado tem a resposta na ponta da língua.”\n\n{{fonte:1}}\n\nA dificuldade na identificação e na autodeclaração se dá pela"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "superação do racismo estrutural."
+   ],
+   [
+    "B",
+    "miscigenação e diversidade étnica que caracteriza o povo brasileiro."
+   ],
+   [
+    "C",
+    "reversão do quadro herdado da história colonial brasileira em que o preconceito e a discriminação foram suplantados."
+   ],
+   [
+    "D",
+    "expansão do atual fluxo migratório com a entrada no país de haitianos, bolivianos, colombianos e venezuelanos."
+   ],
+   [
+    "E",
+    "distribuição irregular da população brasileira que se configurou desde o início da colonização quando se fixou nas zonas litorâneas."
+   ]
+  ],
+  "fontes": [
+   "Fonte: BOULOS Jr. A.; ADÃO, E.; FURQUIM Jr. L. *Multidiversos*: ciências humanas: populações, territórios e fronteiras: ensino médio. 1. ed. São Paulo: FTD, 2020. p. 138."
+  ],
+  "apos_alternativas": ""
+ },
+ "P9307-Q006": {
+  "motivo": "o enunciado trazia junto a questão 05 (censo); fica só a questão 06, conferida na página 6",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Brasil é um país mestiço, em grande medida, pela violência do seu passado. Para cá foram trazidos cerca de 40% dos africanos escravizados para o trabalho na América. De 25 a 95 por cento das populações originárias foram dizimadas depois da chegada dos europeus no Brasil. A integração e a mistura desses povos ocorreu pelo arbítrio e pela coerção dos brancos. Esse processo histórico nos legou algumas características, EXCETO"
+   ]
+  ],
+  "fontes": []
+ },
+ "P9307-Q039-ING": {
+  "motivo": "o extrator trouxe a questão 39 da versão em espanhol (V/F); reescrita a 39 da versão em INGLÊS, lida na página 28 (gabarito D do inglês: apenas II e III); texto-base copiado da Q038-ING",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para responder às questões 38 e 39, considere o texto a seguir.\n\n**Cultural Diversity in Brazil**\n\n01 *Brazil has a remarkable creative diversity of cultural expressions. Its cultural diversity can be a central issue for the development of projects in the country, especially focusing on Indigenous People* 05 *and African descents.*\n\n**Preserving Indigenous Cultures**\n\nIndigenous cultures possess a wealth of knowledge essential to achieving the Sustainable Development Goals and preserving the world’s environment 10 and biodiversity.\n\nPhilosophy, values and ways of thinking, reflected in the languages, oral traditions and diverse cultural events, are the foundation of community life. In a world of increasing global interactions, the revitalisation 15 of traditional and simplified cultures ensures the survival of cultural diversity within each community, contributing to the achievement of a plural world.\n\nThe disappearance of indigenous languages significantly threatens indigenous communities, their 20 unique heritage and global diversity, and their potential for creativity and innovation.\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nConsidere as afirmativas a seguir sobre a preservação das culturas indígenas.\n\nI → A sustentabilidade mundial depende das culturas indígenas.\n\nII → Preservar as culturas indígenas significa preservar suas línguas.\n\nIII → O conhecimento acumulado pelos indígenas é crucial para a preservação do meio ambiente.\n\nEstá(ão) correta(s)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apenas I."
+   ],
+   [
+    "B",
+    "apenas III."
+   ],
+   [
+    "C",
+    "apenas I e II."
+   ],
+   [
+    "D",
+    "apenas II e III."
+   ],
+   [
+    "E",
+    "I, II e III."
+   ]
+  ],
+  "fontes": [
+   "Fonte: UNESCO. *Cultural diversity in Brazil*. Brasilia: UNESCO, 2023.",
+   "Disponível em <https://www.unesco.org/en/fieldoffice/brasilia/expertise/cultural-diversity>. Acesso em: 16 out. 2023. (Adaptado)"
+  ],
+  "remove_imagens": [
+   1
   ]
  }
 }

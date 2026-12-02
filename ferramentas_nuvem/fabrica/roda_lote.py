@@ -457,6 +457,7 @@ def classifica():
                 if _f: _m=next((m_ for a_,b_,m_ in _f if a_<=_n<=b_),None)
                 else: _m={"inglês":{"ingles"},"espanhol":{"espanhol"}}.get(r.get("idioma")) if _n>=38 else None
                 sims=(X@v.T).toarray().ravel()*([m in _m for m in mats] if _m else 1)
+                if not _f and _n<38: sims=sims*[m not in ("ingles","espanhol") for m in mats]   # 2024-1: ate a 37 nao ha lingua estrangeira
             top=sims.argsort()[::-1][:10]; voto=collections.Counter()
             for i in top: voto[base[i]["subassunto_codigo"]]+=sims[i]
             sub,peso=voto.most_common(1)[0]; conf=round(peso/max(1e-9,sum(voto.values())),2)
