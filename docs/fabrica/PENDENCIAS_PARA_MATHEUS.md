@@ -151,3 +151,8 @@
 - **Gabaritos:** definitivos oficiais (Diário Oficial 2021 e 2022, lidos duas vezes na imagem; Edital 02/2023, duas leituras de texto). 2023: questões 47 e 52 anuladas (`final/notas_gabarito_uems.json`). 0 gabaritos do banco antigo corrigidos.
 - **Atenção:** classificação automática (vizinho mais parecido), sem conferência uma a uma.
 - **Pergunta:** o Matheus consegue o caderno de prova da UEMS 2024 (e anos anteriores a 2021, se existirem)? **Recomendação:** merge do PR #95 (195 questões novas, sem gabarito corrigido).
+## UEMA (fábrica v2, parte 96, ids 1330000+) — PR #96 no Banco-de-questoes (sem merge)
+- **Entraram:** 6 provas objetivas completas, 322 questões (`UEMA 2021 PAES - dia 1` e `- dia 2`, `UEMA 2022 60+ - dia 1`, `UEMA 2022 PAES - dia 1`, `UEMA 2022 EAD - dia 1`, `UEMA 2023 PAES - dia 1`). Inglês e Espanhol na mesma prova. **Ficou fora:** só redação/Prova de Produção Textual.
+- **Gabaritos:** só existe o PRELIMINAR da UEMA no Drive; tratado como oficial (`final/notas_gabarito_uema.json`). Uma anulada (2021 dia 1, Espanhol, Q10). Nenhum gabarito do banco antigo corrigido.
+- **Nomes:** "dia 1/dia 2" de 2021 segue a data de aplicação (04/07 e 05/07); as outras provas têm nome pela modalidade (PAES, 60+, EAD).
+- **Recomendação:** merge do PR (mudança grande: 322 questões novas; precisa da aprovação do Matheus). Sessão: session_01LaGmkUbGzWdfWFJDHQZgHg.

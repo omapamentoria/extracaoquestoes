@@ -23,9 +23,11 @@ def parse(pid):
         if re.match(r"L[ÍI]NGUA ESPANHOLA",s): lang="espanhol"; pre=[]; cur=None; continue
         if re.match(r"CI[ÊE]NCIAS HUMANAS",s): break
         if lang is None: continue
-        m=re.match(r"Quest[ãa]o\s+(\d+)\s*$",s)
+        m=re.match(r"Quest[ãa]o\s+(\d+)(?:\s*-\s*(.*)|\s{3,}(.*))?$",s)
         if m:
-            cur={"lang":lang,"num":int(m.group(1)),"pre":pre,"stmt":[],"alts":{},"_last":None}; pre=[]; res.append(cur); continue
+            cur={"lang":lang,"num":int(m.group(1)),"pre":pre,"stmt":[],"alts":{},"_last":None}; pre=[]; res.append(cur)
+            if m.group(2) or m.group(3): cur["stmt"].append(m.group(2) or m.group(3))
+            continue
         if cur is None: pre.append(l); continue
         ma=re.match(r"^([a-e])\)\s*(.*)$",s)
         if ma:
@@ -59,6 +61,7 @@ def paragrafa(L):
             if i>=base+3: quebra=True
             elif prev is not None and len(prev)<0.62*mx and not prev.endswith("-"): quebra=True
             elif i>base+8: quebra=True
+        if quebra and prev is not None and not re.search(r'[.?!:;"”)\]]$',prev) and re.match(r'[a-zà-ú]',s): quebra=False
         if quebra: ps.append(" ".join(cur)); cur=[]
         cur.append(s); prev=s
     if cur: ps.append(" ".join(cur))
