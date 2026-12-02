@@ -178,3 +178,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## PUC-RS (sessão fábrica, 02/12/2026)
 - Publicado: 2011–2016 (V1), 2018, 2020–2024 verão (PRs #124–#126). Faltam: 2016 V2, 2017, 2019 (sem gabarito oficial); 27 questões com figura/recorte ilegível (`_fora` em `correcoes/pucrs*.json`). Detalhes em `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
+
+## PUC-PR (sessão fábrica, 02/12/2026)
+- Publicado (PR #129): 9 provas, 432 questões (2022–2025, medicina, demais cursos, Toledo). Fora: 2021 e 2022 verão (alternativas embaralhadas, sem letra), 2014–2020 (gabarito sem fonte oficial). Ferramentas: `prepara_pucpr.py`, `gab_pucpr.py`.
