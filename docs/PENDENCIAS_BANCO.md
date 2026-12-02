@@ -184,3 +184,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## UNIFAE (sessão fábrica, 02/12/2026)
 - Publicado (PR #130): Prova II 2025.1, 40 questões, completa. Fora: Prova I discursiva. Só existe esta edição no Drive.
+- USCS (02/12): 10 provas objetivas publicadas (PR #131). Fora: 2023.2 (gabarito de outra versão) e 2023.1 (só discursiva). Ver PENDENCIAS_PARA_MATHEUS.md.

@@ -1,0 +1,1148 @@
+{
+ "P7336-Q009": {
+  "motivo": "hifen de quebra de linha (fran-cesismo/france-sismo) tirado: a palavra e francesismo",
+  "statement_sub": [
+   [
+    "fran\\-cesismo",
+    "francesismo"
+   ]
+  ],
+  "alt_sub": {
+   "C": [
+    "france\\-sismo",
+    "francesismo"
+   ]
+  }
+ },
+ "P7336-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a equação matricial \\(\\begin{bmatrix} x & -1 \\\\ 0 & w \\end{bmatrix}+\\begin{bmatrix} 2 & 4 \\\\ 4-z & 9 \\end{bmatrix}=\\begin{bmatrix} 3 & y \\\\ z & 7 \\end{bmatrix}\\), em que x, y, z e w são números reais. Sendo M a matriz \\(\\begin{bmatrix} w & x \\\\ y & z \\end{bmatrix}\\), o determinante da matriz M é igual a"
+   ]
+  ],
+  "motivo": "matrizes (símbolos sem tradução no PDF) lidas no recorte e escritas em KaTeX"
+ },
+ "P7336-Q029": {
+  "motivo": "charge conferida no recorte; '(www.todamateria.com.br)' é a fonte da figura (fica)"
+ },
+ "P7336-Q035": {
+  "motivo": "tirinha conferida no recorte; '(www.greenhumour.com)' é a fonte da figura (fica)"
+ },
+ "P7339-Q003": {
+  "motivo": "hifens de quebra de linha tirados (conferido no recorte)",
+  "statement_sub": [
+   [
+    "judi\\-ciosa",
+    "judiciosa"
+   ],
+   [
+    "des\\-moralizadora",
+    "desmoralizadora"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "exa\\-cerba",
+    "exacerba"
+   ]
+  }
+ },
+ "P7339-Q004": {
+  "motivo": "hifens de quebra de linha tirados (conferido no recorte)",
+  "statement_sub": [
+   [
+    "judi\\-ciosa",
+    "judiciosa"
+   ],
+   [
+    "des\\-moralizadora",
+    "desmoralizadora"
+   ],
+   [
+    "conde\\-nasse",
+    "condenasse"
+   ]
+  ]
+ },
+ "P7339-Q006": {
+  "motivo": "hifens de quebra de linha tirados (conferido no recorte); texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 7–8' grudado nela) levado para as questões 007/008",
+  "statement_sub": [
+   [
+    "judi\\-ciosa",
+    "judiciosa"
+   ],
+   [
+    "des\\-moralizadora",
+    "desmoralizadora"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7339-Q007": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do Capítulo XXIV de *Memórias Póstumas* *de Brás Cubas*, de Machado de Assis, para responder às questões **07** e **08**.\n\nCurto, mas alegre\n\nFiquei prostrado. E contudo era eu, nesse tempo, um fiel compêndio de trivialidade e presunção. Jamais o problema da vida e da morte me oprimira o cérebro; nunca até esse dia me debruçara sobre o abismo do Inexplicável; faltava-me o essencial, que é o estímulo, a vertigem...\n\nPara lhes dizer a verdade toda, eu refletia as opiniões de um cabeleireiro, que achei em Módena, e que se distinguia por não as ter absolutamente. Era a flor dos cabeleireiros, por mais demorada que fosse a operação do toucado. Não tinha outra filosofia. Nem eu. Não digo que a universidade me não tivesse ensinado alguma; mas eu decorei-lhe só as fórmulas, o vocabulário, o esqueleto. Colhi de todas as coisas a fraseologia, a casca, a ornamentação.\n\nTalvez espante ao leitor a franqueza com que lhe exponho e realço a minha mediocridade; advirta que a franqueza é a primeira virtude de um defunto.\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7339-Q006) posto no começo da questão"
+ },
+ "P7339-Q008": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do Capítulo XXIV de *Memórias Póstumas* *de Brás Cubas*, de Machado de Assis, para responder às questões **07** e **08**.\n\nCurto, mas alegre\n\nFiquei prostrado. E contudo era eu, nesse tempo, um fiel compêndio de trivialidade e presunção. Jamais o problema da vida e da morte me oprimira o cérebro; nunca até esse dia me debruçara sobre o abismo do Inexplicável; faltava-me o essencial, que é o estímulo, a vertigem...\n\nPara lhes dizer a verdade toda, eu refletia as opiniões de um cabeleireiro, que achei em Módena, e que se distinguia por não as ter absolutamente. Era a flor dos cabeleireiros, por mais demorada que fosse a operação do toucado. Não tinha outra filosofia. Nem eu. Não digo que a universidade me não tivesse ensinado alguma; mas eu decorei-lhe só as fórmulas, o vocabulário, o esqueleto. Colhi de todas as coisas a fraseologia, a casca, a ornamentação.\n\nTalvez espante ao leitor a franqueza com que lhe exponho e realço a minha mediocridade; advirta que a franqueza é a primeira virtude de um defunto.\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7339-Q006) posto no começo da questão"
+ },
+ "P7339-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a matriz \\(M=\\begin{bmatrix} 1 & -1 & -3 \\\\ -1 & 2 & 5 \\end{bmatrix}\\), cuja lei de formação foi dada em partes, com uma lei para a primeira linha e uma lei para a segunda linha. A alternativa que corresponde à lei de formação da matriz M, dada em partes, é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(m_{ij}=\\begin{cases} 1+2j, & \\text{se } j=1 \\\\ i-2j, & \\text{se } j=2 \\end{cases}\\)",
+   "B": "\\(m_{ij}=\\begin{cases} i+j, & \\text{se } i=1 \\\\ 2i+2j, & \\text{se } i=2 \\end{cases}\\)",
+   "C": "\\(m_{ij}=\\begin{cases} 4-3i, & \\text{se } i=1 \\\\ 3j-2i, & \\text{se } i=2 \\end{cases}\\)",
+   "D": "\\(m_{ij}=\\begin{cases} i^2-2j, & \\text{se } j=1 \\\\ 2j-i^2, & \\text{se } j=2 \\end{cases}\\)",
+   "E": "\\(m_{ij}=\\begin{cases} 3i-2j, & \\text{se } i=1 \\\\ 3j-i^2, & \\text{se } i=2 \\end{cases}\\)"
+  },
+  "motivo": "matriz e leis de formação (símbolos desenhados no PDF) lidas no recorte e escritas em KaTeX"
+ },
+ "P7339-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A base de uma pirâmide reta é um quadrado de lado medindo 8 cm. Sabendo que o volume da pirâmide é igual a \\(64\\sqrt{17}\\) cm<sup>3</sup>, a sua área lateral é"
+   ]
+  ],
+  "motivo": "raiz quadrada lida no recorte: o PDF trazia \\overline{17} (sem o sinal de raiz)"
+ },
+ "P7339-Q028": {
+  "motivo": "hífen de quebra de linha tirado (declaravam)",
+  "statement_sub": [
+   [
+    "declara\\-vam",
+    "declaravam"
+   ]
+  ]
+ },
+ "P7339-Q035": {
+  "motivo": "imagem conferida no recorte; '(www.br.pinterest.com)' é a fonte da figura (fica)"
+ },
+ "P7339-Q037": {
+  "motivo": "foto conferida no recorte; '(http://rencontrezone.com)' é a fonte da figura (fica)"
+ },
+ "P7345-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um grupo de 1 308 espectadores de esporte, quem assiste basquetebol, não assiste a outros esportes e quem não assiste basquetebol, assiste voleibol ou handebol. A razão entre o número de pessoas que assiste basquetebol e o número de pessoas que assiste voleibol é igual a \\(\\frac{4}{9}\\) e a razão entre o número de pessoas que assiste handebol e o número de pessoas que assiste basquetebol é igual a \\(\\frac{3}{5}\\). Sabendo que 1 235 pessoas assistem basquetebol ou voleibol e que 73 pessoas assistem apenas a handebol, o número de pessoas que assistem apenas voleibol é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "frações (que viraram imagem solta) lidas no recorte: 4/9 e 3/5"
+ },
+ "P7345-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um grupo de 80 pessoas, 20 nasceram na região Sul, 25 na região Norte e os demais na região Sudeste. Todas as pessoas que nasceram na região Sul são mulheres, \\(\\frac{2}{5}\\) dos que nasceram na região Norte são homens e \\(\\frac{4}{7}\\) das que nasceram na região Sudeste são mulheres. Selecionando ao acaso uma mulher desse grupo, a probabilidade que ela tenha nascido na região Sul é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "1",
+   "D": "\\(\\frac{4}{11}\\)",
+   "E": "\\(\\frac{3}{11}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "frações lidas no recorte e escritas em KaTeX; alternativa C é '1'"
+ },
+ "P7345-Q015": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere as funções \\(f(x)=3^{x}+p\\) e \\(g(x)=\\log_{2}(x+q)\\), em que p e q são constantes reais, e o esboço do gráfico dessas funções.\n\n{{img:1}}\n\nA imagem das funções f e g são, respectivamente,"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\mathbb{R}\\) e \\(\\mathbb{R}\\).",
+   "B": "\\((-6,+\\infty)\\) e \\(\\mathbb{R}\\).",
+   "C": "\\((-\\infty,3)\\) e \\((-6,+\\infty)\\).",
+   "D": "\\((-6,+\\infty)\\) e \\((-\\infty,3)\\).",
+   "E": "\\(\\mathbb{R}\\) e \\((-\\infty,3)\\)."
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "motivo": "alternativas (símbolos ℝ e intervalos) lidas no recorte e escritas em KaTeX; gráfico (img 1) conferido"
+ },
+ "P7345-Q016": {
+  "motivo": "frase 'Sabendo que cos α = 4/5 e cos β = 7/8, o perímetro do' (fórmulas) estava perdida; recuperada do recorte. Figura conferida",
+  "statement_sub": [
+   [
+    "pentágono\\ ABCDE\\ é",
+    "Sabendo que \\(\\cos\\alpha=\\frac{4}{5}\\) e que \\(\\cos\\beta=\\frac{7}{8}\\), o perímetro do pentágono ABCDE é"
+   ]
+  ]
+ },
+ "P7345-Q018": {
+  "alternativas": {
+   "A": "2 cm",
+   "B": "\\(\\sqrt{3}\\) cm",
+   "C": "\\(\\sqrt{2}\\) cm",
+   "D": "3 cm",
+   "E": "1 cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (texto/raiz desenhados) lidas no recorte; figura (img 1) conferida; '*fora de escola*' é a fonte da figura (fica)"
+ },
+ "P7345-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determinado código, escrito em linguagem de programação natural, tem o objetivo de contar todos os múltiplos de 2 ou de 3 compreendidos entre 1 e 100 usando um algoritmo do tipo força bruta. Os comandos desse código estão descritos a seguir.\n\n| 1 | resposta = 0 |\n|---|---|\n| 2 | contador = 0 |\n| 3 | repita 100 vezes as instruções entre chaves |\n| 4 | { |\n| 5 | aumente o valor da variável contador em 1 |\n| 6 | se contador for múltiplo de 2, então aumente o valor da variável resposta em 1 |\n| 7 | se contador for múltiplo de 3, então aumente o valor da variável resposta em 1 |\n| 8 | se contador for múltiplo de 6, então aumente o valor da variável resposta em 1 |\n| 9 | } |\n| 10 | imprima o valor da variável resposta |\n\nApós a execução do código, foi constatado que o valor da variável resposta, impresso pelo programa, estava errado, pois havia um erro na lógica da programação. Uma das possíveis soluções para corrigir esse erro é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "motivo": "tabela do código refeita linha a linha no recorte (faltavam as linhas 4 e 6); imagens 1 e 2 eram só pedaços da tabela"
+ },
+ "P7345-Q035": {
+  "motivo": "pôster conferido no recorte; '(https://doe.sd.gov)' é a fonte da figura (fica)"
+ },
+ "P7345-Q036": {
+  "motivo": "foto conferida no recorte; '(https://knowledge.insead.edu)' é a fonte da figura (fica)"
+ },
+ "P7345-Q040": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma malha quadriculada, cujo lado de cada quadrícula vale \\(1\\times10^{-2}\\) m, foram distribuídas as cargas elétricas \\(Q_1\\), \\(Q_2\\) e \\(Q_3\\), cada uma de valor respectivamente igual a \\(2\\times10^{-6}\\) C, \\(-6\\times10^{-6}\\) C e \\(3\\times10^{-6}\\) C, conforme mostrado na figura.\n\n{{imgx:1}}\n\nSendo k o valor da constante eletrostática do meio em que as cargas se encontram, o potencial elétrico no ponto P, devido a essas três cargas, vale"
+   ]
+  ],
+  "alternativas": {
+   "A": "0 V.",
+   "B": "\\(-1\\times k\\times10^{-4}\\) V.",
+   "C": "\\(-2\\times k\\times10^{-4}\\) V.",
+   "D": "\\(2\\times k\\times10^{-4}\\) V.",
+   "E": "\\(4\\times k\\times10^{-4}\\) V."
+  },
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img/P7345-Q040_fig.png"
+  ],
+  "motivo": "a malha com as cargas e o ponto P (desenho) virou tabela vazia: trocada pelo recorte da figura; fórmulas em KaTeX"
+ },
+ "P7350-Q003": {
+  "motivo": "hífen de quebra de linha tirado (reconstruída); texto-base (vindo de P7350-Q002) posto no começo da questão",
+  "alt_sub": {
+   "A": [
+    "re\\-construída",
+    "reconstruída"
+   ]
+  },
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do poema “Eu não tenho minha aldeia”, publicado pela escritora indígena brasileira Eliane Potiguara em sua conta do Instagram em 22.04.2021, para responder às questões de **03** a **05**.\n\nEu não tenho minha aldeia  \nMinha aldeia é minha casa espiritual  \nDeixada pelos meus pais e avós  \nA maior herança indígena.  \n[...]\n\nEu não tenho minha aldeia  \nMas tenho o fogo interno  \nDa ancestralidade que queima  \nQue não deixa mentir  \nQue mostra o caminho  \nPorque a força interior  \nÉ mais forte que a fortaleza dos preconceitos.\n\nAh! Já tenho minha aldeia  \nMinha aldeia é Meu Coração ardente  \nÉ a casa de meus antepassados  \nE do topo dela eu vejo o mundo  \nCom o olhar mais solidário que nunca  \nOnde eu possa jorrar  \nMilhares de luzes  \nQue brotarão mentes  \nDespossuídas de racismo e preconceito.\n\n"
+   ]
+  ]
+ },
+ "P7350-Q002": {
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "adjetivo."
+  },
+  "motivo": "texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 3–5' grudado nela) levado para as questões 003/004/005"
+ },
+ "P7350-Q004": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do poema “Eu não tenho minha aldeia”, publicado pela escritora indígena brasileira Eliane Potiguara em sua conta do Instagram em 22.04.2021, para responder às questões de **03** a **05**.\n\nEu não tenho minha aldeia  \nMinha aldeia é minha casa espiritual  \nDeixada pelos meus pais e avós  \nA maior herança indígena.  \n[...]\n\nEu não tenho minha aldeia  \nMas tenho o fogo interno  \nDa ancestralidade que queima  \nQue não deixa mentir  \nQue mostra o caminho  \nPorque a força interior  \nÉ mais forte que a fortaleza dos preconceitos.\n\nAh! Já tenho minha aldeia  \nMinha aldeia é Meu Coração ardente  \nÉ a casa de meus antepassados  \nE do topo dela eu vejo o mundo  \nCom o olhar mais solidário que nunca  \nOnde eu possa jorrar  \nMilhares de luzes  \nQue brotarão mentes  \nDespossuídas de racismo e preconceito.\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7350-Q002) posto no começo da questão"
+ },
+ "P7350-Q005": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do poema “Eu não tenho minha aldeia”, publicado pela escritora indígena brasileira Eliane Potiguara em sua conta do Instagram em 22.04.2021, para responder às questões de **03** a **05**.\n\nEu não tenho minha aldeia  \nMinha aldeia é minha casa espiritual  \nDeixada pelos meus pais e avós  \nA maior herança indígena.  \n[...]\n\nEu não tenho minha aldeia  \nMas tenho o fogo interno  \nDa ancestralidade que queima  \nQue não deixa mentir  \nQue mostra o caminho  \nPorque a força interior  \nÉ mais forte que a fortaleza dos preconceitos.\n\nAh! Já tenho minha aldeia  \nMinha aldeia é Meu Coração ardente  \nÉ a casa de meus antepassados  \nE do topo dela eu vejo o mundo  \nCom o olhar mais solidário que nunca  \nOnde eu possa jorrar  \nMilhares de luzes  \nQue brotarão mentes  \nDespossuídas de racismo e preconceito.\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7350-Q002) posto no começo da questão"
+ },
+ "P7350-Q008": {
+  "motivo": "hífens de quebra de linha tirados (conferido no recorte); texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 9–10' grudado nela) levado para as questões 009/010",
+  "statement_sub": [
+   [
+    "incon\\-ciliável",
+    "inconciliável"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P7350-Q009": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do ensaio de José Miguel Wisnik sobre a Semana de Arte Moderna de 1922 para responder às questões **09** e **10**.\n\nA Semana de Arte Moderna é, hoje, uma pauta cultural e midiática que rememora a eclosão de cenas de modernismo explícito em fevereiro de 1922 no Theatro Municipal de São Paulo. […] O modernismo paulista vocalizou pela primeira vez no Brasil, de maneira programática, com alarde exibicionista e provocador, questões então candentes como a quebra dos tabus estéticos da representação realista da natureza, da linearidade sintática, da poesia metrificada, da consonância tonal em música — rupturas que marcariam a linguagem artística do século 20. Anunciava com estrépito, embora as obras daquele momento em geral não acompanhassem o tamanho do espalhafato, uma arte não linear, não naturalista, não aprazível e liberadora de novas potências. […] Restrita em grande parte, na sua época, aos contornos paulistas, com o tempo a Semana tornou-se uma referência histórica, uma data reverencial e um mito de origem, consolidando-se depois como marco da vida brasileira no século 20.\n\n(www.folha.uol.com.br)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7350-Q008) posto no começo da questão"
+ },
+ "P7350-Q010": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do ensaio de José Miguel Wisnik sobre a Semana de Arte Moderna de 1922 para responder às questões **09** e **10**.\n\nA Semana de Arte Moderna é, hoje, uma pauta cultural e midiática que rememora a eclosão de cenas de modernismo explícito em fevereiro de 1922 no Theatro Municipal de São Paulo. […] O modernismo paulista vocalizou pela primeira vez no Brasil, de maneira programática, com alarde exibicionista e provocador, questões então candentes como a quebra dos tabus estéticos da representação realista da natureza, da linearidade sintática, da poesia metrificada, da consonância tonal em música — rupturas que marcariam a linguagem artística do século 20. Anunciava com estrépito, embora as obras daquele momento em geral não acompanhassem o tamanho do espalhafato, uma arte não linear, não naturalista, não aprazível e liberadora de novas potências. […] Restrita em grande parte, na sua época, aos contornos paulistas, com o tempo a Semana tornou-se uma referência histórica, uma data reverencial e um mito de origem, consolidando-se depois como marco da vida brasileira no século 20.\n\n(www.folha.uol.com.br)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7350-Q008) posto no começo da questão"
+ },
+ "P7350-Q014": {
+  "alternativas": {
+   "A": "\\(\\frac{3}{16}\\)",
+   "B": "\\(\\frac{13}{80}\\)",
+   "C": "\\(\\frac{3}{13}\\)",
+   "D": "\\(\\frac{1}{6}\\)",
+   "E": "\\(\\frac{1}{40}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações) lidas no recorte e escritas em KaTeX"
+ },
+ "P7350-Q021": {
+  "motivo": "hífen duplicado/quebra de linha arrumados (países-membros; competitividade)",
+  "alt_sub": {
+   "A": [
+    "países\\-\\ \\-membros",
+    "países-membros"
+   ],
+   "B": [
+    "compe\\-tividade",
+    "competitividade"
+   ]
+  }
+ },
+ "P7350-Q027": {
+  "motivo": "gravura conferida no recorte; '(https://rosanapaulino.com.br)' é a fonte da figura (fica)"
+ },
+ "P7350-Q035": {
+  "motivo": "tirinha conferida no recorte; '(www.gocomics.com)' é a fonte da figura (fica)"
+ },
+ "P7350-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um observador posicionado no ponto P atenta-se para o que é possível ser visto por reflexão no espelho plano E, que se encontra posicionado sobre uma malha quadriculada na qual existem dois obstáculos opacos à luz, conforme indica a figura.\n\n{{imgx:1}}\n\nTendo em vista a posição do espelho, do observador e dos obstáculos, esse observador é capaz de ver, por reflexão no espelho, apenas os pontos"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img/P7350-Q038_fig.png"
+  ],
+  "motivo": "a malha com espelho, obstáculos e pontos (desenho) virou tabela vazia: trocada pelo recorte da figura"
+ },
+ "P7350-Q040": {
+  "alternativas": {
+   "A": "\\(\\frac{5}{3}R\\)",
+   "B": "\\(\\frac{15}{8}R\\)",
+   "C": "\\(\\frac{3}{5}R\\)",
+   "D": "4R",
+   "E": "8R"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (frações) lidas no recorte; circuito (img 1) conferido"
+ },
+ "P7354-Q002": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a tirinha *robertinho idealista*, publicada pelo cartunista André Dahmer em seu perfil no Instagram em 19.10.2023, para responder às questões **01** e **02**.\n\n{{img:1}}\n\n“Não tenho sanduíche de queijo, <u>mas</u> tenho ética.” (2<sup>o</sup> quadrinho)\n\nO termo sublinhado inicia uma oração que estabelece"
+   ]
+  ],
+  "motivo": "cabeçalho da tirinha (\"Leia a tirinha robertinho idealista… André Dahmer… 19.10.2023\") que faltava recolocado; a fonte \"(AvóDezanove…, 2009.)\" que veio colada aqui é do romance das Q3–6 e saiu; romance (texto-base das Q3–6, que veio depois da alternativa E) levado para as Q3–6; texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 3–6' grudado nela) levado para as questões 003/004/005/006",
+  "fontes": [],
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "um fato que representa a finalidade para a informação que o precede."
+  }
+ },
+ "P7354-Q003": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *AvóDezanove e o segredo do soviético*, do escritor angolano Ondjaki, para responder às questões de **03** a **06**.\n\nA explosão até acordou os pássaros adormecidos nas árvores e os peixes devagarosos do mar — aconteceram cores de um carnaval nunca visto, amarelo misturado com vermelho a fingir que é laranja num verde azulado, brilhos a imitar a força das estrelas deitadas no céu e barulho tipo guerra dos aviões Mig. Era afinal uma explosão bonita de ser demorada nos ruídos das cores lindas que os nossos olhos olharam para nunca mais esquecer.\n\nNós, as crianças, ficamos a olhar o céu se encher de umas maravilhas acesas como se todos os arcos-íris do mundo tivessem vindo a correr fazer um brinde no tecto da nossa cidade escura de Luanda.\n\nUma explosão podia ser tão bonita, e as nossas bocas abertas testemunhavam um silêncio de pessoas perto de um barulho desenhado nas alturas dos pássaros todos que nessa noite aprenderam que o mundo era um lugar muito estranho, com pessoas de tantas nacionalidades e que em Luanda tudo podia mesmo acontecer de repentemente.\n\nFoi na PraiaDoBispo, no largo onde havia a bomba de gasolina, perto da entrada da famosa obra do Mausoléu.\n\nDe tanto olharem as cores com barulhos voadores no céu iluminado, poucos notaram que a enorme obra, que os mais-velhos diziam ser vertical, alta e com figura de um foguetão, essa obra de tantas tarefas com poeira e mil trabalhadores cansados, tinha começado a não existir mais, sobrando apenas uma poeira cinzenta que demorou muito tempo a baixar.\n\nTudo aconteceu muito perto de casa da minha AvóAgnette, mais conhecida na PraiaDoBispo por AvóDezanove.\n\nFoi num tempo que os mais-velhos chamam de antigamente.\n\n(*AvóDezanove e o segredo do soviético*, 2009.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7354-Q002) posto no começo da questão"
+ },
+ "P7354-Q004": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *AvóDezanove e o segredo do soviético*, do escritor angolano Ondjaki, para responder às questões de **03** a **06**.\n\nA explosão até acordou os pássaros adormecidos nas árvores e os peixes devagarosos do mar — aconteceram cores de um carnaval nunca visto, amarelo misturado com vermelho a fingir que é laranja num verde azulado, brilhos a imitar a força das estrelas deitadas no céu e barulho tipo guerra dos aviões Mig. Era afinal uma explosão bonita de ser demorada nos ruídos das cores lindas que os nossos olhos olharam para nunca mais esquecer.\n\nNós, as crianças, ficamos a olhar o céu se encher de umas maravilhas acesas como se todos os arcos-íris do mundo tivessem vindo a correr fazer um brinde no tecto da nossa cidade escura de Luanda.\n\nUma explosão podia ser tão bonita, e as nossas bocas abertas testemunhavam um silêncio de pessoas perto de um barulho desenhado nas alturas dos pássaros todos que nessa noite aprenderam que o mundo era um lugar muito estranho, com pessoas de tantas nacionalidades e que em Luanda tudo podia mesmo acontecer de repentemente.\n\nFoi na PraiaDoBispo, no largo onde havia a bomba de gasolina, perto da entrada da famosa obra do Mausoléu.\n\nDe tanto olharem as cores com barulhos voadores no céu iluminado, poucos notaram que a enorme obra, que os mais-velhos diziam ser vertical, alta e com figura de um foguetão, essa obra de tantas tarefas com poeira e mil trabalhadores cansados, tinha começado a não existir mais, sobrando apenas uma poeira cinzenta que demorou muito tempo a baixar.\n\nTudo aconteceu muito perto de casa da minha AvóAgnette, mais conhecida na PraiaDoBispo por AvóDezanove.\n\nFoi num tempo que os mais-velhos chamam de antigamente.\n\n(*AvóDezanove e o segredo do soviético*, 2009.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7354-Q002) posto no começo da questão"
+ },
+ "P7354-Q005": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *AvóDezanove e o segredo do soviético*, do escritor angolano Ondjaki, para responder às questões de **03** a **06**.\n\nA explosão até acordou os pássaros adormecidos nas árvores e os peixes devagarosos do mar — aconteceram cores de um carnaval nunca visto, amarelo misturado com vermelho a fingir que é laranja num verde azulado, brilhos a imitar a força das estrelas deitadas no céu e barulho tipo guerra dos aviões Mig. Era afinal uma explosão bonita de ser demorada nos ruídos das cores lindas que os nossos olhos olharam para nunca mais esquecer.\n\nNós, as crianças, ficamos a olhar o céu se encher de umas maravilhas acesas como se todos os arcos-íris do mundo tivessem vindo a correr fazer um brinde no tecto da nossa cidade escura de Luanda.\n\nUma explosão podia ser tão bonita, e as nossas bocas abertas testemunhavam um silêncio de pessoas perto de um barulho desenhado nas alturas dos pássaros todos que nessa noite aprenderam que o mundo era um lugar muito estranho, com pessoas de tantas nacionalidades e que em Luanda tudo podia mesmo acontecer de repentemente.\n\nFoi na PraiaDoBispo, no largo onde havia a bomba de gasolina, perto da entrada da famosa obra do Mausoléu.\n\nDe tanto olharem as cores com barulhos voadores no céu iluminado, poucos notaram que a enorme obra, que os mais-velhos diziam ser vertical, alta e com figura de um foguetão, essa obra de tantas tarefas com poeira e mil trabalhadores cansados, tinha começado a não existir mais, sobrando apenas uma poeira cinzenta que demorou muito tempo a baixar.\n\nTudo aconteceu muito perto de casa da minha AvóAgnette, mais conhecida na PraiaDoBispo por AvóDezanove.\n\nFoi num tempo que os mais-velhos chamam de antigamente.\n\n(*AvóDezanove e o segredo do soviético*, 2009.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7354-Q002) posto no começo da questão"
+ },
+ "P7354-Q006": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia o trecho do romance *AvóDezanove e o segredo do soviético*, do escritor angolano Ondjaki, para responder às questões de **03** a **06**.\n\nA explosão até acordou os pássaros adormecidos nas árvores e os peixes devagarosos do mar — aconteceram cores de um carnaval nunca visto, amarelo misturado com vermelho a fingir que é laranja num verde azulado, brilhos a imitar a força das estrelas deitadas no céu e barulho tipo guerra dos aviões Mig. Era afinal uma explosão bonita de ser demorada nos ruídos das cores lindas que os nossos olhos olharam para nunca mais esquecer.\n\nNós, as crianças, ficamos a olhar o céu se encher de umas maravilhas acesas como se todos os arcos-íris do mundo tivessem vindo a correr fazer um brinde no tecto da nossa cidade escura de Luanda.\n\nUma explosão podia ser tão bonita, e as nossas bocas abertas testemunhavam um silêncio de pessoas perto de um barulho desenhado nas alturas dos pássaros todos que nessa noite aprenderam que o mundo era um lugar muito estranho, com pessoas de tantas nacionalidades e que em Luanda tudo podia mesmo acontecer de repentemente.\n\nFoi na PraiaDoBispo, no largo onde havia a bomba de gasolina, perto da entrada da famosa obra do Mausoléu.\n\nDe tanto olharem as cores com barulhos voadores no céu iluminado, poucos notaram que a enorme obra, que os mais-velhos diziam ser vertical, alta e com figura de um foguetão, essa obra de tantas tarefas com poeira e mil trabalhadores cansados, tinha começado a não existir mais, sobrando apenas uma poeira cinzenta que demorou muito tempo a baixar.\n\nTudo aconteceu muito perto de casa da minha AvóAgnette, mais conhecida na PraiaDoBispo por AvóDezanove.\n\nFoi num tempo que os mais-velhos chamam de antigamente.\n\n(*AvóDezanove e o segredo do soviético*, 2009.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7354-Q002) posto no começo da questão"
+ },
+ "P7354-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a progressão aritmética de primeiro termo igual a 2 e razão não nula. Sabendo que o primeiro e o terceiro termos dessa progressão aritmética iniciam, nessa ordem, uma progressão geométrica cuja razão é igual ao quarto termo da progressão aritmética, o sétimo termo dessa progressão aritmética é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "−2",
+   "B": "−1",
+   "C": "−3",
+   "D": "\\(-\\frac{5}{2}\\)",
+   "E": "\\(-\\frac{3}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas no PDF) lidas no recorte"
+ },
+ "P7354-Q013": {
+  "alternativas": {
+   "A": "\\(\\frac{7}{13}\\)",
+   "B": "\\(\\frac{10}{13}\\)",
+   "C": "\\(\\frac{9}{13}\\)",
+   "D": "\\(\\frac{8}{13}\\)",
+   "E": "\\(\\frac{11}{13}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas no PDF) lidas no recorte; gabarito C conferido (1−28/91=9/13)"
+ },
+ "P7354-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Certa plataforma de música estimou que o número de reproduções por dia de determinada faixa musical é dado pela fórmula \\(N(t)=200\\,000\\left(\\frac{9}{10}\\right)^{t}\\), em que t denota o número de dias após o lançamento da faixa musical. Segundo essa estimativa, usando \\(\\log_{10}2=\\frac{3}{10}\\) e \\(\\log_{10}3=\\frac{477}{1000}\\), o primeiro dia após o lançamento dessa faixa musical em que ela será reproduzida menos do que 1000 vezes será o"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "fórmula N(t) e valores dos logaritmos (desenhados no PDF) lidos no recorte; gabarito C conferido pela conta (t>50, 51º dia)"
+ },
+ "P7354-Q017": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No triângulo ABC, o ponto P está sobre o lado \\(\\overline{AB}\\) e o ponto Q está sobre o lado \\(\\overline{AC}\\), de forma que os segmentos \\(\\overline{PQ}\\) e \\(\\overline{BC}\\) sejam paralelos, como na figura:\n\n{{imgx:1}}\n\nSabendo que AQ = 3 cm, AC = 5 cm e que a área do triângulo ABC é 20 cm<sup>2</sup>, a área do triângulo QPC é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{23}{4}\\) cm<sup>2</sup>",
+   "B": "\\(\\frac{21}{8}\\) cm<sup>2</sup>",
+   "C": "\\(\\frac{22}{7}\\) cm<sup>2</sup>",
+   "D": "\\(\\frac{24}{5}\\) cm<sup>2</sup>",
+   "E": "\\(\\frac{20}{9}\\) cm<sup>2</sup>"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q017_figura.png"
+  ],
+  "motivo": "o começo do enunciado que o extrator deixou dentro da imagem foi passado para o texto, a figura foi recortada limpa da página (inclui \"fora de escala\") e as alternativas foram lidas no recorte; gabarito D conferido pela conta (24/5)"
+ },
+ "P7354-Q018": {
+  "alternativas": {
+   "A": "\\(3\\sqrt{5}\\) cm",
+   "B": "\\(\\sqrt{15}\\) cm",
+   "C": "\\(\\sqrt{5}\\) cm",
+   "D": "\\(5\\sqrt{3}\\) cm",
+   "E": "\\(5\\sqrt{5}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (raízes desenhadas no PDF) lidas no recorte; figura conferida; gabarito B conferido (15π → r=√15)"
+ },
+ "P7354-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A aresta \\(\\overline{AB}\\) do tetraedro ABCD é perpendicular ao plano que contém a base BCD. As arestas \\(\\overline{AB}\\), \\(\\overline{BC}\\) e \\(\\overline{BD}\\) medem 3 cm e o ângulo \\(C\\hat{B}D\\) mede \\(\\theta\\), como na figura:\n\n{{imgx:1}}\n\nSabendo que \\(\\operatorname{sen}\\theta=\\frac{5}{6}\\), o volume do tetraedro é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{14}{5}\\) cm<sup>3</sup>",
+   "B": "\\(\\frac{12}{7}\\) cm<sup>3</sup>",
+   "C": "\\(\\frac{15}{4}\\) cm<sup>3</sup>",
+   "D": "\\(\\frac{13}{6}\\) cm<sup>3</sup>",
+   "E": "\\(\\frac{16}{3}\\) cm<sup>3</sup>"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q019_figura.png"
+  ],
+  "motivo": "o enunciado que o extrator deixou dentro da imagem foi passado para o texto e a figura recortada limpa; fração sen θ=5/6 e alternativas lidas no recorte; \"(C)\" solto na alternativa E era da questão 20 (saiu); gabarito C conferido (V=15/4)"
+ },
+ "P7354-Q020": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise a tabela que apresenta os gastos mensais de determinada família com alguns produtos da cesta básica nos meses de dezembro de 2022 e dezembro de 2023.\n\n{{img:1}}\n\nO gráfico que melhor representa a variação percentual dos preços no período de dezembro de 2022 a dezembro de 2023 é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q020_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q020_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q020_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q020_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7354_Q020_E.png"
+  ],
+  "motivo": "alternativas são 5 gráficos de barras (A a E), recortados um a um da página; o \"(D)\" solto no enunciado era rótulo do gráfico D (saiu); tabela conferida célula por célula. O extrator não leu o gabarito: o oficial (GABARITO.pdf) diz E, que bate com as variações calculadas (15,8%; 10,9%; 4,5%; 18,6%; 8,5%)"
+ },
+ "P7354-Q024": {
+  "motivo": "conferido no recorte: pirâmide etária (imagem) e \"(www.populationpyramid.net)\" é a fonte dela; alternativas conferidas; nada a mudar"
+ },
+ "P7354-Q029": {
+  "motivo": "conferido no recorte: aquarela (imagem) e \"(https://catalogue.nla.gov.au)\" é a fonte dela; alternativas conferidas; nada a mudar"
+ },
+ "P7359-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A soma das soluções possíveis da equação \\(\\operatorname{sen}(x\\pi)=\\frac{1}{2}\\), com \\(0\\le x\\le 4\\), é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{9}{2}\\)",
+   "B": "6",
+   "C": "\\(\\frac{7}{6}\\)",
+   "D": "1",
+   "E": "3"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "fração do enunciado e alternativas (desenhadas no PDF) lidas no recorte; gabarito B conferido pela conta (soma = 6)"
+ },
+ "P7359-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Num parque ecológico, há três pontos de interesse: um mirante, uma cachoeira e um lago, de coordenadas cartesianas (2, 0), (4, 4) e (0, 6), respectivamente.\n\nNo ponto médio do caminho entre o mirante e a cachoeira encontra-se um banheiro. Há trilhas em linha reta ligando todos esses quatro pontos entre si.\n\nA distância aproximada percorrida por alguém que inicia uma caminhada no lago, vai até o banheiro, visita a cachoeira, e depois termina seu trajeto indo até o mirante, utilizando-se \\(\\sqrt{5}\\cong 2{,}2\\), é de"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "a imagem 1 era só o trecho \"√5 ≅ 2,2\" do fim do enunciado (não há figura na questão); passado para o texto; gabarito D conferido (5+2,2+4,4=11,6)"
+ },
+ "P7359-Q015": {
+  "alternativas": {
+   "A": "1",
+   "B": "\\(\\frac{5}{8}\\)",
+   "C": "\\(\\frac{9}{8}\\)",
+   "D": "\\(\\frac{3}{8}\\)",
+   "E": "0"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "motivo": "alternativas (frações desenhadas no PDF) lidas no recorte; gabarito C conferido (9−8k=0)"
+ },
+ "P7359-Q024": {
+  "motivo": "conferido no recorte: figura (projeção) e \"((https://atlasescolar.ibge.gov.br.)\" é a fonte dela (parêntese duplo como no PDF); nada a mudar"
+ },
+ "P7359-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a tirinha do cartunista Bob Scott.\n\n{{img:1}}\n\n(www.gocomics.com)\n\nNo trecho do segundo quadrinho “Think of everything we <u>could</u> do if we weren’t posting all day”, o termo sublinhado pode ser substituído, sem alteração de sentido, por:"
+   ]
+  ],
+  "motivo": "o termo sublinhado \"could\" tinha virado fração e a palavra \"pode\" sumido; texto refeito conforme o recorte; \"(www.gocomics.com)\" é a fonte da tirinha"
+ },
+ "P7359-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na Medicina, espelhos esféricos são utilizados no auxílio de diagnósticos ou em procedimentos cirúrgicos. Considere um objeto, representado pelo ponto O, posicionado à frente de um espelho esférico côncavo E que obedece às leis de nitidez de Gauss e que possui um foco F e um centro de curvatura C, como mostra a figura.\n\n{{imgx:1}}\n\nA imagem do objeto O conjugada pelo espelho E é representada, na figura, pelo ponto"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7359_Q039_figura.png"
+  ],
+  "motivo": "a figura (quadriculado com espelho, pontos O, F, C, V, W, X, Y, Z) tinha virado uma tabela vazia; tabela tirada e figura recortada da página"
+ },
+ "P7361-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em certo parque que estava vazio entraram 7 cachorros de raça (R) às 6 h. Desse momento até as 7h, entraram mais 7 cachorros R a cada minuto. Nesse período, entraram 2 cachorros sem raça definida (SRD) às 6h, depois mais 5 cachorros SRD às 6h01, depois mais 8 cachorros SRD às 6h02 e assim sucessivamente, entrando no parque, a cada minuto, 3 cachorros SRD a mais do que entraram no minuto anterior. Considerando que, nesse período, os cachorros que entraram no parque não saíram, a razão entre o número de cachorros R e o número de cachorros SRD será igual a \\(\\frac{1}{5}\\) às"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "a fração 1/5 (imagem solta no começo) foi posta no lugar certo do enunciado; gabarito A conferido (14/(3t+4)=1/5 → t=22, 6h22)"
+ },
+ "P7361-Q014": {
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\)",
+   "B": "\\(\\frac{1}{6}\\)",
+   "C": "\\(\\frac{2}{5}\\)",
+   "D": "\\(\\frac{7}{13}\\)",
+   "E": "\\(\\frac{10}{13}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas no PDF) lidas no recorte; gabarito A conferido (30/150)"
+ },
+ "P7361-Q017": {
+  "alternativas": {
+   "A": "\\(\\frac{2\\sqrt{3}}{3}\\) cm",
+   "B": "\\(\\frac{4\\sqrt{3}}{3}\\) cm",
+   "C": "\\(3\\sqrt{3}\\) cm",
+   "D": "\\(\\sqrt{3}\\) cm",
+   "E": "\\(\\frac{\\sqrt{3}}{3}\\) cm"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "motivo": "alternativas (raízes/frações desenhadas no PDF) lidas no recorte; figura do trapézio mantida e \"fora de escala\" é a legenda dela; gabarito D conferido (h=√3)"
+ },
+ "P7361-Q024": {
+  "motivo": "conferido no recorte: gráfico de pizza (imagem) e \"(www.epe.gov.br)\" é a fonte dele; alternativas conferidas; nada a mudar"
+ },
+ "P7361-Q027": {
+  "motivo": "hífen de quebra de linha (empenhassem), conferido no recorte; fonte conferida",
+  "statement_sub": [
+   [
+    "empenhas\\-sem",
+    "empenhassem"
+   ]
+  ]
+ },
+ "P7361-Q033": {
+  "motivo": "hífen de quebra de linha (relaxarem), conferido no recorte",
+  "alt_sub": {
+   "E": [
+    "rela\\-xarem",
+    "relaxarem"
+   ]
+  }
+ },
+ "P7361-Q038": {
+  "motivo": "símbolo desenhado (vetor v) entre \"velocidade\" e \"de\" lido no recorte",
+  "statement_sub": [
+   [
+    "com\\ uma\\ velocidade\\ de",
+    "com uma velocidade \\(\\vec{v}\\) de"
+   ]
+  ]
+ },
+ "P7367-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um trem partiu da estação de certa cidade com 720 passageiros, entre crianças e adultos, sendo a razão entre o número de crianças e o número de adultos igual a \\(\\frac{4}{11}\\). Na primeira parada desse trem, embarcaram mais 30 crianças e 20 adultos e desembarcaram um mesmo número n de crianças e adultos, o que fez a razão indicada passar a ser igual a \\(\\frac{1}{3}\\).\n\nO número de passageiros que desembarcaram na primeira parada foi"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "frações 4/11 e 1/3 do enunciado lidas no recorte e postas no texto; hífens de quebra de linha tirados; gabarito A conferido (n=59, 2n=118)"
+ },
+ "P7367-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um abrigo para cachorros, 150 são filhotes e 120 são adultos. Entre os cachorros filhotes, 76% estão com a vacinação em dia e, entre os cachorros adultos, 80% estão com a vacinação em dia.\n\nUm dos cachorros com a vacinação em dia será escolhido aleatoriamente. A probabilidade de esse cachorro ser filhote é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{25}{27}\\)",
+   "B": "\\(\\frac{21}{40}\\)",
+   "C": "\\(\\frac{20}{27}\\)",
+   "D": "\\(\\frac{18}{35}\\)",
+   "E": "\\(\\frac{19}{35}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas no PDF) lidas no recorte; hífens de quebra de linha tirados; gabarito E conferido (114/210=19/35)"
+ },
+ "P7367-Q024": {
+  "motivo": "conferido no recorte: dois gráficos (bioma 1 e bioma 2) em uma imagem e \"(https://brasil.mapbiomas.org)\" é a fonte; alternativas conferidas; nada a mudar"
+ },
+ "P7372-Q001": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tirinha da cartunista Clara Gomes para responder às questões de **01** a **03**.\n\n{{imgx:1}}\n\n(https://bichinhosdejardim.com)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_tirinha.png"
+  ],
+  "motivo": "tirinha (3 quadrinhos) e cabeçalho \"Leia a tirinha da cartunista Clara Gomes… questões de 01 a 03\" que o extrator não ligou a nenhuma questão (ficavam no alto da página 3), recortados da página; \"(https://bichinhosdejardim.com)\" é a fonte da tirinha"
+ },
+ "P7372-Q002": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a tirinha da cartunista Clara Gomes para responder às questões de **01** a **03**.\n\n{{imgx:1}}\n\n(https://bichinhosdejardim.com)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_tirinha.png"
+  ],
+  "motivo": "tirinha (3 quadrinhos) e cabeçalho \"Leia a tirinha da cartunista Clara Gomes… questões de 01 a 03\" que o extrator não ligou a nenhuma questão (ficavam no alto da página 3), recortados da página; \"(https://bichinhosdejardim.com)\" é a fonte da tirinha"
+ },
+ "P7372-Q003": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a tirinha da cartunista Clara Gomes para responder às questões de **01** a **03**.\n\n{{imgx:1}}\n\n(https://bichinhosdejardim.com)\n\nNa primeira fala da joaninha, a expressão “um pouco” equivale, em sentido, a"
+   ]
+  ],
+  "alternativas": {
+   "A": "gentilmente.",
+   "B": "urgentemente.",
+   "C": "raramente.",
+   "D": "temporariamente.",
+   "E": "inicialmente."
+  },
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_tirinha.png"
+  ],
+  "motivo": "tirinha (3 quadrinhos) e cabeçalho \"Leia a tirinha da cartunista Clara Gomes… questões de 01 a 03\" que o extrator não ligou a nenhuma questão (ficavam no alto da página 3), recortados da página; \"(https://bichinhosdejardim.com)\" é a fonte da tirinha; a fonte da canção \"Pivete\" que estava colada no começo foi para o texto da canção; texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 4–6' grudado nela) levado para as questões 004/005/006; letra da canção \"Pivete\" refeita lendo o recorte (o extrator a embaralhou: as duas colunas misturadas), com a numeração das linhas (1, 10, 20, 30, 40), fonte e notas 1 e 2",
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P7372-Q004": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a letra da canção “Pivete”, de 1978, composta por Chico Buarque de Hollanda e Francis Hime e ambientada na cidade do Rio de Janeiro, para responder às questões de **04** a **06**.\n\n1 No sinal fechado  \nEle vende chiclete  \nCapricha na flanela  \nE se chama Pelé  \nPinta na janela  \nBatalha algum trocado  \nAponta um canivete  \nE até  \nDobra a Carioca, olerê  \n10 Desce a Frei Caneca, olará  \nSe manda pra Tijuca  \nSobe o Borel  \nMeio se maloca  \nAgita numa boca  \nDescola uma mutuca  \nE um papel  \nSonha aquela mina, olerê  \nPrancha, parafina, olará  \nDorme gente fina  \n20 Acorda pinel  \nZanza na sarjeta  \nFatura uma besteira  \nE tem as pernas tortas  \nE se chama Mané<sup>1</sup>  \nArromba uma porta  \nFaz ligação direta  \nEngata uma primeira  \nE até  \nDobra a Carioca, olerê  \n30 Desce a Frei Caneca, olará  \nSe manda pra Tijuca  \nNa contramão  \nDança para-lama  \nJá era para-choque  \nAgora ele se chama  \nEmersão  \nSobe no passeio, olerê  \nPega no Recreio, olará  \nNão se liga em freio  \n40 Nem direção  \nNo sinal fechado  \nEle transa chiclete  \nE se chama pivete  \nE pinta na janela  \nCapricha na flanela  \nDescola uma bereta<sup>2</sup>  \nBatalha na sarjeta  \nE tem as pernas tortas\n\n(Chico Buarque de Hollanda. *Tantas palavras*, 2006.)\n\n<sup>1</sup> Mané: apelido para Mané Garrincha, importante jogador de futebol brasileiro das décadas de 1950, 60 e 70, assim como Pelé.  \n<sup>2</sup> bereta: pistola portátil da marca Beretta.\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q003) posto no começo da questão"
+ },
+ "P7372-Q005": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a letra da canção “Pivete”, de 1978, composta por Chico Buarque de Hollanda e Francis Hime e ambientada na cidade do Rio de Janeiro, para responder às questões de **04** a **06**.\n\n1 No sinal fechado  \nEle vende chiclete  \nCapricha na flanela  \nE se chama Pelé  \nPinta na janela  \nBatalha algum trocado  \nAponta um canivete  \nE até  \nDobra a Carioca, olerê  \n10 Desce a Frei Caneca, olará  \nSe manda pra Tijuca  \nSobe o Borel  \nMeio se maloca  \nAgita numa boca  \nDescola uma mutuca  \nE um papel  \nSonha aquela mina, olerê  \nPrancha, parafina, olará  \nDorme gente fina  \n20 Acorda pinel  \nZanza na sarjeta  \nFatura uma besteira  \nE tem as pernas tortas  \nE se chama Mané<sup>1</sup>  \nArromba uma porta  \nFaz ligação direta  \nEngata uma primeira  \nE até  \nDobra a Carioca, olerê  \n30 Desce a Frei Caneca, olará  \nSe manda pra Tijuca  \nNa contramão  \nDança para-lama  \nJá era para-choque  \nAgora ele se chama  \nEmersão  \nSobe no passeio, olerê  \nPega no Recreio, olará  \nNão se liga em freio  \n40 Nem direção  \nNo sinal fechado  \nEle transa chiclete  \nE se chama pivete  \nE pinta na janela  \nCapricha na flanela  \nDescola uma bereta<sup>2</sup>  \nBatalha na sarjeta  \nE tem as pernas tortas\n\n(Chico Buarque de Hollanda. *Tantas palavras*, 2006.)\n\n<sup>1</sup> Mané: apelido para Mané Garrincha, importante jogador de futebol brasileiro das décadas de 1950, 60 e 70, assim como Pelé.  \n<sup>2</sup> bereta: pistola portátil da marca Beretta.\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q003) posto no começo da questão"
+ },
+ "P7372-Q006": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a letra da canção “Pivete”, de 1978, composta por Chico Buarque de Hollanda e Francis Hime e ambientada na cidade do Rio de Janeiro, para responder às questões de **04** a **06**.\n\n1 No sinal fechado  \nEle vende chiclete  \nCapricha na flanela  \nE se chama Pelé  \nPinta na janela  \nBatalha algum trocado  \nAponta um canivete  \nE até  \nDobra a Carioca, olerê  \n10 Desce a Frei Caneca, olará  \nSe manda pra Tijuca  \nSobe o Borel  \nMeio se maloca  \nAgita numa boca  \nDescola uma mutuca  \nE um papel  \nSonha aquela mina, olerê  \nPrancha, parafina, olará  \nDorme gente fina  \n20 Acorda pinel  \nZanza na sarjeta  \nFatura uma besteira  \nE tem as pernas tortas  \nE se chama Mané<sup>1</sup>  \nArromba uma porta  \nFaz ligação direta  \nEngata uma primeira  \nE até  \nDobra a Carioca, olerê  \n30 Desce a Frei Caneca, olará  \nSe manda pra Tijuca  \nNa contramão  \nDança para-lama  \nJá era para-choque  \nAgora ele se chama  \nEmersão  \nSobe no passeio, olerê  \nPega no Recreio, olará  \nNão se liga em freio  \n40 Nem direção  \nNo sinal fechado  \nEle transa chiclete  \nE se chama pivete  \nE pinta na janela  \nCapricha na flanela  \nDescola uma bereta<sup>2</sup>  \nBatalha na sarjeta  \nE tem as pernas tortas\n\n(Chico Buarque de Hollanda. *Tantas palavras*, 2006.)\n\n<sup>1</sup> Mané: apelido para Mané Garrincha, importante jogador de futebol brasileiro das décadas de 1950, 60 e 70, assim como Pelé.  \n<sup>2</sup> bereta: pistola portátil da marca Beretta.\n\n"
+   ],
+   [
+    "\\{\\{fonte:1\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q003) posto no começo da questão; texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 7–10' grudado nela) levado para as questões 007/008/009/010; a fonte da crônica (Drummond) que estava no começo da questão saiu (a Q6 é da canção); hífens de quebra de linha da crônica conferidos no recorte (insinuou, atropelaram, retificou)",
+  "fontes": [],
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "“No sinal fechado” (1<u><sup>a</sup></u> linha) e “Zanza na sarjeta” (21<u><sup>a</sup></u> linha)."
+  }
+ },
+ "P7372-Q007": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia um trecho da crônica “Caso de secretária”, de Carlos Drummond de Andrade, para responder às questões de **07** a **10**.\n\n1 Foi trombudo para o escritório. Era dia de seu aniversário, e a esposa nem sequer o abraçara, não fizera a mínima alusão à data. As crianças também tinham se esquecido. Então era assim que a família o tratava? Ele que vivia para os seus, que se arrebentava de trabalhar, não merecer um beijo, uma palavra ao menos!\n\nMas no escritório, havia flores à sua espera, sobre a mesa. Havia o sorriso e o abraço da secretária, que poderia muito bem ter ignorado o aniversário, e entretanto o lembrara. Era mais do que uma auxiliar, atenta, experimentada e eficiente, pé-de-boi da firma, como até então a considerara; era um coração amigo.\n\nPassada a surpresa, sentiu-se ainda mais borocoxô: o carinho da secretária não curava, abria mais a ferida. Pois então uma estranha se lembrava dele com tais requintes, e a mulher e os filhos, nada? [...]  \nDurante o dia, a secretária redobrou de atenções. Parecia querer consolá-lo, como se medisse toda a sua solidão moral, o seu abandono. Sorria, tinha palavras amáveis, e o ditado da correspondência foi entremeado de suaves brincadeiras da parte dela.\n\n[...]  \n5 — Se o senhor quisesse, podíamos jantar juntos — insinuou ela, discretamente.\n\nE não é que podiam mesmo? Em vez de passar uma noite besta, ressentida — o pessoal lá em casa pouco está me ligando —, teria horas amenas, em companhia de uma mulher que — reparava agora — era bem bonita.\n\nDaí por diante o trabalho foi nervoso, nunca mais que se fechava o escritório. Teve vontade de mandar todos embora, para que todos comemorassem o seu aniversário, ele principalmente. Conteve-se, no prazer ansioso da espera.\n\n— Aonde você prefere ir? — perguntou, ao saírem.\n\n— Se não se importa, vamos passar primeiro em meu apartamento. Preciso trocar de roupa.\n\n10 Ótimo, pensou ele; — faz-se a inspeção prévia do terreno, e, quem sabe?\n\n— Mas antes quero um drinque, para animar — ela retificou.\n\n[...]  \nNo apartamento, ela apontou-lhe o banheiro e disse-lhe que o usasse sem cerimônia. Dentro de quinze minutos ele poderia entrar no quarto, não precisava bater — e o sorriso dela, dizendo isto, era uma promessa de felicidade.\n\nEle nem percebeu ao certo se estava se arrumando ou se desarrumando, de tal modo os quinze minutos se atropelaram, querendo virar quinze segundos, no calor escaldante do banheiro e da situação. Liberto da roupa incômoda, abriu a porta do quarto. Lá dentro, sua mulher e seus filhos, em coro com a secretária, esperavam-no atacando “Parabéns pra você”.\n\n(Carlos Drummond de Andrade. *70 historinhas*, 2016.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q006) posto no começo da questão"
+ },
+ "P7372-Q008": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia um trecho da crônica “Caso de secretária”, de Carlos Drummond de Andrade, para responder às questões de **07** a **10**.\n\n1 Foi trombudo para o escritório. Era dia de seu aniversário, e a esposa nem sequer o abraçara, não fizera a mínima alusão à data. As crianças também tinham se esquecido. Então era assim que a família o tratava? Ele que vivia para os seus, que se arrebentava de trabalhar, não merecer um beijo, uma palavra ao menos!\n\nMas no escritório, havia flores à sua espera, sobre a mesa. Havia o sorriso e o abraço da secretária, que poderia muito bem ter ignorado o aniversário, e entretanto o lembrara. Era mais do que uma auxiliar, atenta, experimentada e eficiente, pé-de-boi da firma, como até então a considerara; era um coração amigo.\n\nPassada a surpresa, sentiu-se ainda mais borocoxô: o carinho da secretária não curava, abria mais a ferida. Pois então uma estranha se lembrava dele com tais requintes, e a mulher e os filhos, nada? [...]  \nDurante o dia, a secretária redobrou de atenções. Parecia querer consolá-lo, como se medisse toda a sua solidão moral, o seu abandono. Sorria, tinha palavras amáveis, e o ditado da correspondência foi entremeado de suaves brincadeiras da parte dela.\n\n[...]  \n5 — Se o senhor quisesse, podíamos jantar juntos — insinuou ela, discretamente.\n\nE não é que podiam mesmo? Em vez de passar uma noite besta, ressentida — o pessoal lá em casa pouco está me ligando —, teria horas amenas, em companhia de uma mulher que — reparava agora — era bem bonita.\n\nDaí por diante o trabalho foi nervoso, nunca mais que se fechava o escritório. Teve vontade de mandar todos embora, para que todos comemorassem o seu aniversário, ele principalmente. Conteve-se, no prazer ansioso da espera.\n\n— Aonde você prefere ir? — perguntou, ao saírem.\n\n— Se não se importa, vamos passar primeiro em meu apartamento. Preciso trocar de roupa.\n\n10 Ótimo, pensou ele; — faz-se a inspeção prévia do terreno, e, quem sabe?\n\n— Mas antes quero um drinque, para animar — ela retificou.\n\n[...]  \nNo apartamento, ela apontou-lhe o banheiro e disse-lhe que o usasse sem cerimônia. Dentro de quinze minutos ele poderia entrar no quarto, não precisava bater — e o sorriso dela, dizendo isto, era uma promessa de felicidade.\n\nEle nem percebeu ao certo se estava se arrumando ou se desarrumando, de tal modo os quinze minutos se atropelaram, querendo virar quinze segundos, no calor escaldante do banheiro e da situação. Liberto da roupa incômoda, abriu a porta do quarto. Lá dentro, sua mulher e seus filhos, em coro com a secretária, esperavam-no atacando “Parabéns pra você”.\n\n(Carlos Drummond de Andrade. *70 historinhas*, 2016.)\n\n"
+   ],
+   [
+    "co\\-memorassem",
+    "comemorassem"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q006) posto no começo da questão; hífen de quebra de linha (comemorassem), conferido no recorte"
+ },
+ "P7372-Q009": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia um trecho da crônica “Caso de secretária”, de Carlos Drummond de Andrade, para responder às questões de **07** a **10**.\n\n1 Foi trombudo para o escritório. Era dia de seu aniversário, e a esposa nem sequer o abraçara, não fizera a mínima alusão à data. As crianças também tinham se esquecido. Então era assim que a família o tratava? Ele que vivia para os seus, que se arrebentava de trabalhar, não merecer um beijo, uma palavra ao menos!\n\nMas no escritório, havia flores à sua espera, sobre a mesa. Havia o sorriso e o abraço da secretária, que poderia muito bem ter ignorado o aniversário, e entretanto o lembrara. Era mais do que uma auxiliar, atenta, experimentada e eficiente, pé-de-boi da firma, como até então a considerara; era um coração amigo.\n\nPassada a surpresa, sentiu-se ainda mais borocoxô: o carinho da secretária não curava, abria mais a ferida. Pois então uma estranha se lembrava dele com tais requintes, e a mulher e os filhos, nada? [...]  \nDurante o dia, a secretária redobrou de atenções. Parecia querer consolá-lo, como se medisse toda a sua solidão moral, o seu abandono. Sorria, tinha palavras amáveis, e o ditado da correspondência foi entremeado de suaves brincadeiras da parte dela.\n\n[...]  \n5 — Se o senhor quisesse, podíamos jantar juntos — insinuou ela, discretamente.\n\nE não é que podiam mesmo? Em vez de passar uma noite besta, ressentida — o pessoal lá em casa pouco está me ligando —, teria horas amenas, em companhia de uma mulher que — reparava agora — era bem bonita.\n\nDaí por diante o trabalho foi nervoso, nunca mais que se fechava o escritório. Teve vontade de mandar todos embora, para que todos comemorassem o seu aniversário, ele principalmente. Conteve-se, no prazer ansioso da espera.\n\n— Aonde você prefere ir? — perguntou, ao saírem.\n\n— Se não se importa, vamos passar primeiro em meu apartamento. Preciso trocar de roupa.\n\n10 Ótimo, pensou ele; — faz-se a inspeção prévia do terreno, e, quem sabe?\n\n— Mas antes quero um drinque, para animar — ela retificou.\n\n[...]  \nNo apartamento, ela apontou-lhe o banheiro e disse-lhe que o usasse sem cerimônia. Dentro de quinze minutos ele poderia entrar no quarto, não precisava bater — e o sorriso dela, dizendo isto, era uma promessa de felicidade.\n\nEle nem percebeu ao certo se estava se arrumando ou se desarrumando, de tal modo os quinze minutos se atropelaram, querendo virar quinze segundos, no calor escaldante do banheiro e da situação. Liberto da roupa incômoda, abriu a porta do quarto. Lá dentro, sua mulher e seus filhos, em coro com a secretária, esperavam-no atacando “Parabéns pra você”.\n\n(Carlos Drummond de Andrade. *70 historinhas*, 2016.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q006) posto no começo da questão"
+ },
+ "P7372-Q010": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia um trecho da crônica “Caso de secretária”, de Carlos Drummond de Andrade, para responder às questões de **07** a **10**.\n\n1 Foi trombudo para o escritório. Era dia de seu aniversário, e a esposa nem sequer o abraçara, não fizera a mínima alusão à data. As crianças também tinham se esquecido. Então era assim que a família o tratava? Ele que vivia para os seus, que se arrebentava de trabalhar, não merecer um beijo, uma palavra ao menos!\n\nMas no escritório, havia flores à sua espera, sobre a mesa. Havia o sorriso e o abraço da secretária, que poderia muito bem ter ignorado o aniversário, e entretanto o lembrara. Era mais do que uma auxiliar, atenta, experimentada e eficiente, pé-de-boi da firma, como até então a considerara; era um coração amigo.\n\nPassada a surpresa, sentiu-se ainda mais borocoxô: o carinho da secretária não curava, abria mais a ferida. Pois então uma estranha se lembrava dele com tais requintes, e a mulher e os filhos, nada? [...]  \nDurante o dia, a secretária redobrou de atenções. Parecia querer consolá-lo, como se medisse toda a sua solidão moral, o seu abandono. Sorria, tinha palavras amáveis, e o ditado da correspondência foi entremeado de suaves brincadeiras da parte dela.\n\n[...]  \n5 — Se o senhor quisesse, podíamos jantar juntos — insinuou ela, discretamente.\n\nE não é que podiam mesmo? Em vez de passar uma noite besta, ressentida — o pessoal lá em casa pouco está me ligando —, teria horas amenas, em companhia de uma mulher que — reparava agora — era bem bonita.\n\nDaí por diante o trabalho foi nervoso, nunca mais que se fechava o escritório. Teve vontade de mandar todos embora, para que todos comemorassem o seu aniversário, ele principalmente. Conteve-se, no prazer ansioso da espera.\n\n— Aonde você prefere ir? — perguntou, ao saírem.\n\n— Se não se importa, vamos passar primeiro em meu apartamento. Preciso trocar de roupa.\n\n10 Ótimo, pensou ele; — faz-se a inspeção prévia do terreno, e, quem sabe?\n\n— Mas antes quero um drinque, para animar — ela retificou.\n\n[...]  \nNo apartamento, ela apontou-lhe o banheiro e disse-lhe que o usasse sem cerimônia. Dentro de quinze minutos ele poderia entrar no quarto, não precisava bater — e o sorriso dela, dizendo isto, era uma promessa de felicidade.\n\nEle nem percebeu ao certo se estava se arrumando ou se desarrumando, de tal modo os quinze minutos se atropelaram, querendo virar quinze segundos, no calor escaldante do banheiro e da situação. Liberto da roupa incômoda, abriu a porta do quarto. Lá dentro, sua mulher e seus filhos, em coro com a secretária, esperavam-no atacando “Parabéns pra você”.\n\n(Carlos Drummond de Andrade. *70 historinhas*, 2016.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q006) posto no começo da questão"
+ },
+ "P7372-Q030": {
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [
+   "(Kauê Lopes dos Santos. *Africano: uma introdução ao continente*, 2022.)"
+  ],
+  "alternativas": {
+   "E": "constituído pela adoção de políticas determinadas por organismos internacionais de preservação de recursos ambientais."
+  },
+  "motivo": "a figura depois da alternativa E é o anúncio Nescafé das questões 31 e 32 (não é desta questão): saiu, junto com o cabeçalho \"Analise o anúncio…\" que estava grudado na alternativa E e com a fonte \"(www.adsoftheworld.com…)\", levados para Q31 e Q32"
+ },
+ "P7372-Q031": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Analise o anúncio criado por estudantes de um curso de publicidade para responder às questões **31** e **32**.\n\n{{imgx:1}}\n\n(www.adsoftheworld.com, 2019. Adaptado.)\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_anuncio.png"
+  ],
+  "motivo": "anúncio Nescafé (recortado da página) com cabeçalho e fonte, que estavam fora de qualquer questão"
+ },
+ "P7372-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Analise o anúncio criado por estudantes de um curso de publicidade para responder às questões **31** e **32**.\n\n{{imgx:1}}\n\n(www.adsoftheworld.com, 2019. Adaptado.)\n\nIn the excerpt “We know that teens change their choices everyday. <u>So,</u> Nescafé has solved this problem”, the underlined word can be replaced, with no change in meaning, by:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_anuncio.png"
+  ],
+  "motivo": "anúncio Nescafé (recortado da página) com cabeçalho e fonte posto no começo; a fonte \"(Lucy Mangan…)\" que estava colada aqui é da resenha das Q33–35; resenha (que veio depois da alternativa E) levada para Q33–35; texto-base que veio depois da alternativa E (e o cabeçalho 'Leia o texto… questões 33–35' grudado nela) levado para as questões 033/034/035",
+  "fontes": [],
+  "apos_alternativas": "",
+  "alternativas": {
+   "E": "Likewise."
+  }
+ },
+ "P7372-Q033": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a resenha crítica sobre a minissérie *Adolescência* para responder às questões de **33** a **35**.\n\n*Adolescence* Review — The closest thing to  \nTV perfection in decades\n\n{{imgx:1}}\n\nThe four-part series *Adolescence*, a drama about a teen accused of murder, is astonishing. Its brilliant performances, and the devastating questions it asks, will linger with you.\n\nIt begins with the police bursting into 14-year-old Jamie Miller’s family home and arresting him on suspicion of murdering his classmate Katie the night before. The first two episodes immerse us in the world of the police station, and the detectives’ building of the case against Jamie, although he denies involvement. He chooses his dad, Eddie, as his appropriate adult. We will watch this man’s disbelief turn over the course of the story into immeasurable sorrow. It is no spoiler to say that Jamie killed Katie — the evidence is given to us early and incontrovertibly. The drama’s concern is with why.\n\nWe are led into a teenage world that is lived primarily online and which adults are, whatever they might think, incapable of properly monitoring or understanding. Detective Luke only really begins to understand the possible “why” when his own teenage son translates the emojis used in Katie’s comments under some of Jamie’s Instagram posts. The world of “incel” culture — the message spread between boys and young men about what they are entitled to expect and to take from girls and women — comes alive.\n\nIf the final episode, which concentrates on the family’s desperate attempts to hold themselves together, feels slightly weaker, it is only in the context of what has gone before. Its refusal to offer easy solutions (no abusive parents, no dark family secrets), no clear explanation as to what leads one boy to murder and others not, feels brave and real.\n\n*Adolescence* asks who and what we are teaching boys and how we expect them to navigate this increasingly toxic and impossible world when our concept of masculinity still seems to depend on boys and men doing so alone. And it keeps the victim present enough that the question of how many girls and women will die while we try to work it all out stays with us, too.\n\n(Lucy Mangan. www.theguardian.com, 13.03.2025. Adaptado.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q032) posto no começo da questão",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_resenha_foto.png"
+  ]
+ },
+ "P7372-Q034": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a resenha crítica sobre a minissérie *Adolescência* para responder às questões de **33** a **35**.\n\n*Adolescence* Review — The closest thing to  \nTV perfection in decades\n\n{{imgx:1}}\n\nThe four-part series *Adolescence*, a drama about a teen accused of murder, is astonishing. Its brilliant performances, and the devastating questions it asks, will linger with you.\n\nIt begins with the police bursting into 14-year-old Jamie Miller’s family home and arresting him on suspicion of murdering his classmate Katie the night before. The first two episodes immerse us in the world of the police station, and the detectives’ building of the case against Jamie, although he denies involvement. He chooses his dad, Eddie, as his appropriate adult. We will watch this man’s disbelief turn over the course of the story into immeasurable sorrow. It is no spoiler to say that Jamie killed Katie — the evidence is given to us early and incontrovertibly. The drama’s concern is with why.\n\nWe are led into a teenage world that is lived primarily online and which adults are, whatever they might think, incapable of properly monitoring or understanding. Detective Luke only really begins to understand the possible “why” when his own teenage son translates the emojis used in Katie’s comments under some of Jamie’s Instagram posts. The world of “incel” culture — the message spread between boys and young men about what they are entitled to expect and to take from girls and women — comes alive.\n\nIf the final episode, which concentrates on the family’s desperate attempts to hold themselves together, feels slightly weaker, it is only in the context of what has gone before. Its refusal to offer easy solutions (no abusive parents, no dark family secrets), no clear explanation as to what leads one boy to murder and others not, feels brave and real.\n\n*Adolescence* asks who and what we are teaching boys and how we expect them to navigate this increasingly toxic and impossible world when our concept of masculinity still seems to depend on boys and men doing so alone. And it keeps the victim present enough that the question of how many girls and women will die while we try to work it all out stays with us, too.\n\n(Lucy Mangan. www.theguardian.com, 13.03.2025. Adaptado.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q032) posto no começo da questão",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_resenha_foto.png"
+  ]
+ },
+ "P7372-Q035": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Leia a resenha crítica sobre a minissérie *Adolescência* para responder às questões de **33** a **35**.\n\n*Adolescence* Review — The closest thing to  \nTV perfection in decades\n\n{{imgx:1}}\n\nThe four-part series *Adolescence*, a drama about a teen accused of murder, is astonishing. Its brilliant performances, and the devastating questions it asks, will linger with you.\n\nIt begins with the police bursting into 14-year-old Jamie Miller’s family home and arresting him on suspicion of murdering his classmate Katie the night before. The first two episodes immerse us in the world of the police station, and the detectives’ building of the case against Jamie, although he denies involvement. He chooses his dad, Eddie, as his appropriate adult. We will watch this man’s disbelief turn over the course of the story into immeasurable sorrow. It is no spoiler to say that Jamie killed Katie — the evidence is given to us early and incontrovertibly. The drama’s concern is with why.\n\nWe are led into a teenage world that is lived primarily online and which adults are, whatever they might think, incapable of properly monitoring or understanding. Detective Luke only really begins to understand the possible “why” when his own teenage son translates the emojis used in Katie’s comments under some of Jamie’s Instagram posts. The world of “incel” culture — the message spread between boys and young men about what they are entitled to expect and to take from girls and women — comes alive.\n\nIf the final episode, which concentrates on the family’s desperate attempts to hold themselves together, feels slightly weaker, it is only in the context of what has gone before. Its refusal to offer easy solutions (no abusive parents, no dark family secrets), no clear explanation as to what leads one boy to murder and others not, feels brave and real.\n\n*Adolescence* asks who and what we are teaching boys and how we expect them to navigate this increasingly toxic and impossible world when our concept of masculinity still seems to depend on boys and men doing so alone. And it keeps the victim present enough that the question of how many girls and women will die while we try to work it all out stays with us, too.\n\n(Lucy Mangan. www.theguardian.com, 13.03.2025. Adaptado.)\n\n"
+   ]
+  ],
+  "motivo": "texto-base (vindo de P7372-Q032) posto no começo da questão",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_b/P7372_resenha_foto.png"
+  ]
+ },
+ "P7375-Q022": {
+  "motivo": "hífen de quebra de linha (descongelando), conferido no recorte; fonte conferida",
+  "statement_sub": [
+   [
+    "descon\\-gelando",
+    "descongelando"
+   ]
+  ]
+ },
+ "P7334-Q004": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q007": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q010": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q014": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q017": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q020": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q023": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q026": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q029": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q031": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q036": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q040": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, as circunferências de raios R<sub>1</sub> e R<sub>2</sub>, com R<sub>1</sub> < R<sub>2</sub>, são concêntricas.\n\n{{img:1}}\n\nPara que a área do círculo de raio R<sub>1</sub> seja o dobro da área da coroa circular limitada pelas circunferências, é preciso que a razão \\(\\frac{R_2}{R_1}\\) seja igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{2}\\)",
+   "B": "\\(\\frac{\\sqrt{10}}{2}\\)",
+   "C": "\\(\\frac{\\sqrt{6}}{2}\\)",
+   "D": "\\(\\sqrt{3}\\)",
+   "E": "2"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "razão R2/R1 e alternativas (desenhadas no PDF) lidas no recorte; gabarito C conferido pela conta (πR1²=2π(R2²−R1²) ⇒ R2/R1=√6/2)"
+ },
+ "P7334-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra um prisma reto cuja base é o triângulo ABC e cuja altura mede 24 cm. O ponto P está sobre a aresta \\(\\overline{AD}\\) desse prisma.\n\n{{imgx:1}}\n\nSe x é a medida do segmento \\(\\overline{DP}\\), então o valor de x para que o volume da pirâmide EFDP seja igual a um oitavo do volume do sólido BCFEPA é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_c/P7334_Q019_fig.png"
+  ],
+  "motivo": "traços sobre AD e DP (desenhados no PDF) lidos no recorte; o rótulo \"DP\" colado embaixo da figura foi cortado"
+ },
+ "P7336-Q001": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Para responder às questões de números **01** e **02**, examine a charge do cartunista Tim O’Brien, publicada no Instagram por CartoonStock, em 27.05.2021.\n\n{{imgx:1}}\n\n"
+   ]
+  ],
+  "motivo": "; cabeçalho e charge (figura + legenda) das questões 01 e 02, que o extrator não pegou, recortados da página 2 e recolocados",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_c/P7336_charge_Q01_02.png"
+  ]
+ },
+ "P7336-Q002": {
+  "statement_sub": [
+   [
+    "\\A",
+    "Para responder às questões de números **01** e **02**, examine a charge do cartunista Tim O’Brien, publicada no Instagram por CartoonStock, em 27.05.2021.\n\n{{imgx:1}}\n\n"
+   ]
+  ],
+  "motivo": "; cabeçalho e charge (figura + legenda) das questões 01 e 02, que o extrator não pegou, recortados da página 2 e recolocados",
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_c/P7336_charge_Q01_02.png"
+  ]
+ },
+ "P7354-Q001": {
+  "statement_sub": [
+   [
+    "para\\ responder\\ às\\ questões\\ \\*\\*01\\*\\*\\ e\\ \\*\\*02\\*\\*\\.",
+    "Leia a tirinha *robertinho idealista*, publicada pelo cartunista André Dahmer em seu perfil no Instagram em 19.10.2023, para responder às questões **01** e **02**."
+   ]
+  ],
+  "motivo": "início do cabeçalho da tirinha que faltava (igual ao da Q02)"
+ },
+ "P7359-Q001": {
+  "statement_sub": [
+   [
+    "Analise\\-a\\ para",
+    "A tirinha a seguir faz parte de uma coletânea de histórias das personagens Calvin e Haroldo, criadas por Bill Waterson. Analise-a para"
+   ]
+  ],
+  "motivo": "primeira frase do cabeçalho da tirinha, que faltava"
+ },
+ "P7359-Q002": {
+  "statement_sub": [
+   [
+    "Analise\\-a\\ para",
+    "A tirinha a seguir faz parte de uma coletânea de histórias das personagens Calvin e Haroldo, criadas por Bill Waterson. Analise-a para"
+   ]
+  ],
+  "motivo": "primeira frase do cabeçalho da tirinha, que faltava"
+ },
+ "P7359-Q003": {
+  "statement_sub": [
+   [
+    "Analise\\-a\\ para",
+    "A tirinha a seguir faz parte de uma coletânea de histórias das personagens Calvin e Haroldo, criadas por Bill Waterson. Analise-a para"
+   ]
+  ],
+  "motivo": "primeira frase do cabeçalho da tirinha, que faltava"
+ }
+}

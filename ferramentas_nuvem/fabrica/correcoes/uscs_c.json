@@ -1,0 +1,111 @@
+{
+ "P7334-Q004": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q007": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q010": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q014": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q017": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q020": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q023": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q026": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q029": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q031": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q036": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q040": {
+  "apos_alternativas": "",
+  "motivo": "número de página do caderno (em duas colunas) que ficou depois da alternativa E; não faz parte da questão"
+ },
+ "P7334-Q018": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura, as circunferências de raios R<sub>1</sub> e R<sub>2</sub>, com R<sub>1</sub> < R<sub>2</sub>, são concêntricas.\n\n{{img:1}}\n\nPara que a área do círculo de raio R<sub>1</sub> seja o dobro da área da coroa circular limitada pelas circunferências, é preciso que a razão \\(\\frac{R_2}{R_1}\\) seja igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{2}\\)",
+   "B": "\\(\\frac{\\sqrt{10}}{2}\\)",
+   "C": "\\(\\frac{\\sqrt{6}}{2}\\)",
+   "D": "\\(\\sqrt{3}\\)",
+   "E": "2"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "razão R2/R1 e alternativas (desenhadas no PDF) lidas no recorte; gabarito C conferido pela conta (πR1²=2π(R2²−R1²) ⇒ R2/R1=√6/2)"
+ },
+ "P7334-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra um prisma reto cuja base é o triângulo ABC e cuja altura mede 24 cm. O ponto P está sobre a aresta \\(\\overline{AD}\\) desse prisma.\n\n{{imgx:1}}\n\nSe x é a medida do segmento \\(\\overline{DP}\\), então o valor de x para que o volume da pirâmide EFDP seja igual a um oitavo do volume do sólido BCFEPA é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_uscs/img_c/P7334_Q019_fig.png"
+  ],
+  "motivo": "traços sobre AD e DP (desenhados no PDF) lidos no recorte; o rótulo \"DP\" colado embaixo da figura foi cortado"
+ },
+ "P7354-Q012": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a progressão aritmética de primeiro termo igual a 2 e razão não nula. Sabendo que o primeiro e o terceiro termos dessa progressão aritmética iniciam, nessa ordem, uma progressão geométrica cuja razão é igual ao quarto termo da progressão aritmética, o sétimo termo dessa progressão aritmética é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "−2",
+   "B": "−1",
+   "C": "−3",
+   "D": "\\(-\\frac{5}{2}\\)",
+   "E": "\\(-\\frac{3}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "alternativas (frações desenhadas no PDF) lidas no recorte"
+ }
+}
