@@ -1,0 +1,322 @@
+{
+ "P9627-Q006": {
+  "motivo": "seta de metamorfose lida no recorte: larva → pupa → imago",
+  "alt_sub": {
+   "D": [
+    "larva\\s*\\W?\\s*pupa\\s*\\W?\\s*imago",
+    "larva \\(\\rightarrow\\) pupa \\(\\rightarrow\\) imago"
+   ]
+  }
+ },
+ "P9631-Q014": {
+  "motivo": "semirreações e valores de E° lidos no recorte; tabela reconstruída",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Tendo-se conhecimento das semi-reações e dos respectivos valores dos potenciais padrão de redução (\\(E^{o}_{red}\\)) é possível saber se uma reação de oxi-redução irá ocorrer espontaneamente ou não. Abaixo são dadas cinco reações não balanceadas, as semi-reações envolvidas e os respectivos \\(E^{o}_{red}\\).\n\nI. Au<sup>3+</sup> + Cu → Au + Cu<sup>2+</sup>\nII. Fe<sup>2+</sup> + Sn → Fe + Sn<sup>2+</sup>\nIII. Ag<sup>+</sup> + Ni → Ag + Ni<sup>2+</sup>\nIV. H<sup>+</sup> + Zn → H<sub>2</sub> + Zn<sup>2+</sup>\nV. I<sub>2</sub> + Cd → I<sup>-</sup> + Cd<sup>2+</sup>\n\n| semi-reação | E<sup>o</sup><sub>red</sub> (V) | semi-reação | E<sup>o</sup><sub>red</sub> (V) |\n|---|---|---|---|\n| Au<sup>3+</sup> + 3e → Au | + 1,50 | Sn<sup>2+</sup> + 2e → Sn | - 0,14 |\n| Ag<sup>+</sup> + 1e → Ag | + 0,8 | Ni<sup>2+</sup> + 2e → Ni | - 0,24 |\n| I<sub>2</sub> + 2e → 2 I<sup>-</sup> | + 0,54 | Cd<sup>2+</sup> + 2e → Cd | - 0,40 |\n| Cu<sup>2+</sup> + 2e → Cu | + 0,34 | Fe<sup>2+</sup> + 2e → Fe | - 0,44 |\n| 2H<sup>+</sup> + 2e → H<sub>2</sub> | 0 | Zn<sup>2+</sup> + 2e → Zn | - 0,76 |\n\nA única reação que NÃO ocorrerá espontaneamente será a de número"
+   ]
+  ]
+ },
+ "P9631-Q021": {
+  "motivo": "representação do núcleo filho e do núcleo pai lida no recorte",
+  "alternativas": {
+   "E": "Na emissão da partícula beta o núcleo filho terá a representação \\({}_{Z+1}^{A}Y\\), pois o núcleo pai tem a seguinte representação \\({}_{Z}^{A}X\\)."
+  }
+ },
+ "P9631-Q022": {
+  "motivo": "símbolo ΔH das reações lido no recorte (alternativas conferidas sem símbolo faltando)",
+  "statement_sub": [
+   [
+    "H = - 285,8",
+    "\\\\(\\\\Delta H\\\\) = - 285,8"
+   ],
+   [
+    "H = - 1411,0",
+    "\\\\(\\\\Delta H\\\\) = - 1411,0"
+   ],
+   [
+    "H = - 1560,0",
+    "\\\\(\\\\Delta H\\\\) = - 1560,0"
+   ]
+  ]
+ },
+ "P9631-Q023": {
+  "motivo": "tabela de leis de velocidade reconstruída a partir do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na tabela abaixo temos as leis de velocidades e as constantes de velocidades de algumas reações:\n\n| Reação | Lei de velocidade | Temperatura (K) | Constante de velocidade |\n|---|---|---|---|\n| **H<sub>2</sub> + I<sub>2</sub> → 2HI** | k[H<sub>2</sub>][I<sub>2</sub>] | 600 | 4,4 x 10<sup>-4</sup> L mol<sup>-1</sup> s<sup>-1</sup> |\n| **2HI → H<sub>2</sub> + I<sub>2</sub>** | k[HI]<sup>2</sup> | 600 | 9,7 x 10<sup>-6</sup> L mol<sup>-1</sup> s<sup>-1</sup> |\n| **2 NO<sub>2</sub> → 2NO + O<sub>2</sub>** | k[NO<sub>2</sub>]<sup>2</sup> | 600 | 0,54 L mol<sup>-1</sup> s<sup>-1</sup> |\n\nConsiderando a concentração de todos os reagentes de 0,1 mol L<sup>-1</sup>, assinale a alternativa INCORRETA."
+   ]
+  ],
+  "alternativas": {
+   "B": "Dentre as reações acima a de menor velocidade é a **H<sub>2</sub> + I<sub>2</sub> → 2HI.**"
+  }
+ },
+ "P9631-Q024": {
+  "motivo": "tabela de pressões parciais (A, B, C) reconstruída; título da tabela periódica removido da alternativa E",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A lei da ação das massas estabelece que no equilíbrio a composição da mistura de reação é uma constante. Assim, a reação 2SO<sub>2</sub>(g)+O<sub>2</sub>(g) ↔ 2SO<sub>3</sub> (g) possui constante de equilíbrio de 5x10<sup>-2</sup>. Sabendo que em quatro estudos diferentes foram obtidos os valores mostrados na tabela abaixo. Assinale a resposta INCORRETA.\n\n| pSO<sub>2</sub> (bar) | pO<sub>2</sub> (bar) | pSO<sub>3</sub> (bar) |\n|---|---|---|\n| 5,0x10<sup>-2</sup> | 4,0x10<sup>-2</sup> | 5,0x10<sup>-4</sup> |\n| 4,0x10<sup>-3</sup> | A | 8,0x10<sup>-4</sup> |\n| B | 5,0x10<sup>-2</sup> | 5,0x10<sup>-2</sup> |\n| 0,1 | 0,2 | C |"
+   ]
+  ],
+  "alternativas": {
+   "E": "Ao aumentarmos a quantidade de um dos reagentes o equilíbrio químico é perturbado e para reduzir esta perturbação mais produto deve ser produzido (princípio de Le Chatalier)."
+  }
+ },
+ "P9633-Q017": {
+  "motivo": "cadeia de decaimento com números atômicos e de massa lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o seguinte decaimento radiativo \\({}^{218}_{84}Po \\rightarrow {}^{214}_{82}Pb \\rightarrow {}^{214}_{83}Bi \\rightarrow {}^{214}_{84}Po \\rightarrow {}^{210}_{82}Pb \\rightarrow {}^{210}_{83}Bi\\). Assinale a sequência correta de partículas emitidas."
+   ]
+  ]
+ },
+ "P9633-Q020": {
+  "motivo": "esquema da reação lido no recorte: CH3-CH2OH (1) -Cat-> CH2=CH2 (2) -> [-CH2-CH2-]n (3)",
+  "statement_sub": [
+   [
+    "(?s)Cat\\n\\n\\*\\*CH<sub>3</sub>.*?\\{\\{img:1\\}\\}",
+    "\\\\(\\\\underset{1}{\\\\mathrm{CH_3{-}CH_2OH}}\\\\ \\\\xrightarrow{\\\\text{Cat}}\\\\ \\\\underset{2}{\\\\mathrm{CH_2{=}CH_2}}\\\\ \\\\longrightarrow\\\\ \\\\underset{3}{\\\\mathrm{[{-}CH_2{-}CH_2{-}]_n}}\\\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9635-Q014": {
+  "motivo": "equações de decaimento do Rn com partículas lidas no recorte",
+  "alternativas": {
+   "A": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + \\gamma\\).",
+   "B": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + \\beta\\).",
+   "C": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + \\alpha\\).",
+   "D": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + 2\\beta\\).",
+   "E": "\\({}^{222}_{86}Rn \\rightarrow {}^{218}_{84}Po + 2\\alpha\\)."
+  }
+ },
+ "P9637-Q020": {
+  "motivo": "unidade da alternativa E é μJ (não J), lida no recorte",
+  "alternativas": {
+   "E": "O trabalho realizado pela força elétrica, quando uma carga pontual de 1,0 nC é transportada de B para D passando por C, é igual a 0,72 μJ."
+  }
+ },
+ "P9637-Q021": {
+  "motivo": "μF, μC e μJ lidos no recorte",
+  "statement_sub": [
+   [
+    "2,00 μ F",
+    "2,00 μF"
+   ],
+   [
+    "60,0 μ C",
+    "60,0 μC"
+   ],
+   [
+    "\\n\\nμ VI\\. A energia armazena no capacitor C é igual a 900 J\\.",
+    "\nVI. A energia armazena no capacitor C é igual a 900 μJ."
+   ]
+  ]
+ },
+ "P9637-Q036": {
+  "motivo": "fórmulas HBr, KBrO, Br2, KBrO3 e KBrO4 lidas no recorte (cabeçalho QUÍMICA removido)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os estados de oxidação do bromo nas substâncias HBr, KBrO, Br<sub>2</sub>, KBrO<sub>3</sub> e KBrO<sub>4</sub> são, respectivamente,"
+   ]
+  ]
+ },
+ "P9637-Q039": {
+  "motivo": "fórmulas moleculares das alternativas B a E lidas no recorte",
+  "alternativas": {
+   "B": "C<sub>18</sub>H<sub>36</sub>O<sub>2</sub>",
+   "C": "C<sub>18</sub>H<sub>34</sub>O<sub>2</sub>",
+   "D": "C<sub>18</sub>H<sub>32</sub>O<sub>2</sub>",
+   "E": "C<sub>18</sub>H<sub>30</sub>O<sub>2</sub>"
+  }
+ },
+ "P9637-Q041": {
+  "motivo": "densidade 2,4 g/cm³ lida no recorte",
+  "statement_sub": [
+   [
+    "de\\n\\n3  \\n2,4 g/cm \\.",
+    "de 2,4 g/cm<sup>3</sup>."
+   ]
+  ]
+ },
+ "P9637-Q037": {
+  "motivo": "texto conferido com o recorte; apenas junta a quebra de linha",
+  "statement_sub": [
+   [
+    "de\\n\\num alceno",
+    "de um alceno"
+   ]
+  ]
+ },
+ "P9639-Q020": {
+  "motivo": "unidade μC nas alternativas D e E lida no recorte",
+  "alt_sub": {
+   "D": [
+    "μ\\s*C",
+    "μC"
+   ],
+   "E": [
+    "μ\\s*C",
+    "μC"
+   ]
+  }
+ },
+ "P9639-Q039": {
+  "motivo": "enunciado completo e reações com ΔH lidos no recorte (texto estava cortado)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Universidade de São Paulo (USP) anunciou, na tarde do dia 20/03/2014, que os alunos dos cursos da Escola de Artes, Ciências e Humanidades, localizada no campus da Zona Leste de São Paulo, iniciarão as aulas no dia 24/03/2014, mas alocados em prédios de outro campus da USP, em uma Fatec e em uma universidade privada. O motivo é o fato de o campus da USP Leste ainda estar interditado, depois que foram encontrados vestígios de gás metano e substâncias cancerígenas no terreno do local” (http://g1.globo.com/educacao/noticia). O gás metano pode ser originado da decomposição de matéria orgânica presente principalmente em lixões e aterro sanitário e é altamente prejudicial ao meio ambiente. Desta forma, costuma-se queimar esse gás, promovendo a sua combustão. No entanto, durante a queima pode ocorrer uma combustão incompleta, gerando CO, um gás altamente tóxico. Determine o valor do \\(\\Delta H\\) para a combustão incompleta do metano, a partir dos dados de \\(\\Delta H\\) das reações apresentadas abaixo.\n\n\\(\\mathrm{CH_{4(g)} + 3/2\\ O_{2(g)} \\rightarrow CO_{(g)} + 2\\ H_2O_{(g)}}\\)  \\(\\Delta H = ?\\)\n\n\\(\\mathrm{CH_{4(g)} + 2\\ O_{2(g)} \\rightarrow CO_{2(g)} + 2\\ H_2O_{(g)}}\\)  \\(\\Delta H = -890{,}4\\) kJ/mol\n\n\\(\\mathrm{2CO_{(g)} + O_{2(g)} \\rightarrow 2CO_{2(g)}}\\)  \\(\\Delta H = -283\\) kJ/mol"
+   ]
+  ]
+ },
+ "P9649-Q016": {
+  "motivo": "raiz de 2 na alternativa A lida no recorte",
+  "alternativas": {
+   "A": "O torque gerado por **F** tem módulo igual a \\(2{,}5\\sqrt{2}\\) N.m e orientação paralela à **F**."
+  }
+ },
+ "P9649-Q021": {
+  "motivo": "enunciado completo e unidades dos dados lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma jarra térmica com aquecimento elétrico e paredes adiabáticas pode ser utilizada para aquecer líquidos em seu interior utilizando um elemento resistivo que aquece devido ao Efeito Joule. Considere uma jarra térmica com aquecimento elétrico, projetada para operar a uma tensão de 100,0 V e corrente elétrica de 4,0 A através de seu elemento resistivo para produzir aquecimento. Deseja-se aquecer 0,50 litros de água da temperatura inicial de 15,0 °C até a temperatura final de 95,0 °C. Considere que não há troca de calor através das paredes da jarra e que o calor gerado pelo elemento resistivo é integralmente transferido para o líquido. Assinale a alternativa que mostra CORRETAMENTE o tempo necessário para causar esta variação de temperatura na água.\n\nDados: calor específico da água, \\(c = 1{,}00\\ \\frac{cal}{g\\,°C} = 4{,}20\\ \\frac{J}{g\\,°C}\\); densidade da água, \\(\\rho = 1{,}00\\ \\frac{g}{cm^3} = 1000\\ \\frac{kg}{m^3}\\)"
+   ]
+  ]
+ },
+ "P9649-Q036": {
+  "motivo": "enunciado e funções f(n) lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um supermercado faz uma promoção em um produto que custa \\(p\\) reais a unidade, da seguinte forma: na compra da segunda unidade, tem-se 50% de desconto e, assim sucessivamente, em todas as unidades pares compradas, ou seja, na quarta (sexta, oitava...) unidade há 50% de desconto. Assim, é INCORRETO afirmar"
+   ]
+  ],
+  "alternativas": {
+   "A": "uma função \\(f\\) que descreve o preço a pagar, \\(f(n)\\), na compra de \\(n\\) unidades, com \\(n\\) par, é \\(f(n) = \\frac{3n}{4}p\\).",
+   "B": "uma função \\(f\\) que descreve o preço a pagar, \\(f(n)\\), na compra de \\(n\\) unidades, com \\(n\\) ímpar, é \\(f(n) = \\left(\\frac{3n}{4} + \\frac{1}{4}\\right)p\\).",
+   "C": "uma função que descreve o preço a pagar, \\(f(n)\\), na compra de \\(n\\) unidades, com \\(n\\) natural qualquer, é \\(f(n) = \\left(\\frac{1+n}{2}\\right)p\\)."
+  }
+ },
+ "P9649-Q037": {
+  "motivo": "frações das alternativas A, B e C lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\frac{12}{50}\\).",
+   "B": "\\(\\frac{13}{50}\\).",
+   "C": "\\(\\frac{14}{50}\\)."
+  }
+ },
+ "P9649-Q039": {
+  "motivo": "polinômio, raízes e soma dos coeficientes lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As raízes do polinômio \\(P(x) = x^4 + bx^3 + cx^2 + dx + e\\), são iguais a \\(i\\), \\(-i\\), 3 e \\(\\frac{1}{2}\\). Sobre \\(P(x)\\), pode-se então afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "a soma dos coeficientes é igual a \\(\\frac{7}{2}\\).",
+   "B": "os coeficientes \\(b\\), \\(c\\), \\(d\\) e \\(e\\) são números inteiros pares.",
+   "C": "o coeficiente \\(e\\) é múltiplo de 3.",
+   "D": "os coeficientes \\(b\\), \\(c\\), \\(d\\) e \\(e\\) são números racionais.",
+   "E": "os coeficientes \\(b\\), \\(c\\), \\(d\\) e \\(e\\) não são números reais."
+  }
+ },
+ "P9649-Q040": {
+  "motivo": "A_1 do enunciado e expressões das alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    ":<sub>!</sub> é a área",
+    "\\\\(A_1\\\\) é a área"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{A_1}{3}\\left(\\frac{4^{30}-1}{4^{29}}\\right)\\).",
+   "B": "\\(A_1\\left(\\frac{4^{30}-1}{4^{29}}\\right)\\).",
+   "C": "\\(\\frac{A_1}{4}\\left(\\frac{2^{30}-1}{2^{29}}\\right)\\).",
+   "D": "\\(\\frac{A_1}{2}\\left(\\frac{4^{30}-1}{4^{29}}\\right)\\).",
+   "E": "\\(A_1\\left(\\frac{2^{30}-1}{2^{29}}\\right)\\)."
+  }
+ },
+ "P9649-Q041": {
+  "motivo": "função p(t) lida no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma área de proteção ambiental existe uma população de coelhos. Com o aumento natural da quantidade de coelhos, há muita oferta de alimento para os predadores. Os predadores com a oferta de alimento também aumentam seu número e abatem mais coelhos. O número de coelhos volta então a cair. Forma-se assim um ciclo de oscilação do número de coelhos nesta reserva. Considerando-se que a população \\(p(t)\\) de coelhos fica bem modelada por \\(p(t) = 1000 - 250\\,\\mathrm{sen}\\left(\\frac{2\\pi t}{360}\\right)\\), sendo \\(t \\geq 0\\) a quantidade de dias decorridos, e o argumento da função seno é medido em radianos, pode-se afirmar que"
+   ]
+  ]
+ },
+ "P9649-Q042": {
+  "motivo": "retas e alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas retas \\(y = ax\\) e \\(y = bx + c\\), com \\(a\\), \\(b\\) e \\(c\\) constantes reais, encontram-se no ponto \\((3,2)\\). Sabe-se ainda que \\(b = -3a\\). Assim, é CORRETO afirmar que as equações das retas são"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(y = \\frac{2}{3}x\\) e \\(y = -2x + 8\\).",
+   "B": "\\(y = \\frac{3}{2}x\\) e \\(y = -3x + 2\\).",
+   "C": "\\(y = \\frac{2}{3}x\\) e \\(y = -3x + 2\\).",
+   "D": "\\(y = -x\\) e \\(y = 3x - 3\\).",
+   "E": "\\(y = 3x\\) e \\(y = -9x + 2\\)."
+  }
+ },
+ "P9637-Q029": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\A\"O\\ Império\\ foi\\ herdeiro\\ d",
+    "\"O Império foi herdeiro d"
+   ]
+  ]
+ },
+ "P9637-Q038": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\AUma\\ amostra\\ desconhecida\\ ",
+    "Uma amostra desconhecida "
+   ]
+  ]
+ },
+ "P9637-Q040": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\ARecentemente,\\ uma\\ fonte\\ d",
+    "Recentemente, uma fonte d"
+   ]
+  ]
+ },
+ "P9637-Q047": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\AAssinale\\ a\\ alternativa\\ CO",
+    "Assinale a alternativa CO"
+   ]
+  ]
+ },
+ "P9639-Q036": {
+  "motivo": "texto conferido com o recorte; os marcadores eram apenas as letras das alternativas, sem símbolo faltando",
+  "statement_sub": [
+   [
+    "(?s)\\A\\*\\*QUÍMICA\\*\\*",
+    "**QUÍMICA**"
+   ]
+  ]
+ },
+ "_fora": {
+  "P9627-Q016": "estruturas químicas (projeções de Fischer de glicose e frutose) são desenho; sem a imagem o enunciado fica ilegível (e alternativas A e D são idênticas na prova)",
+  "P9627-Q019": "estruturas químicas desenhadas (glicina, eritrose, glicerol) necessárias para a questão; texto não reproduz a figura"
+ }
+}

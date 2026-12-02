@@ -1,0 +1,230 @@
+{
+ "P9627-Q017": {
+  "motivo": "figura conferida no recorte (esquema A -> B + C; '+' e 'C' são partes do esquema)"
+ },
+ "P9627-Q022": {
+  "motivo": "figura conferida no recorte ('(B)' é rótulo do produto)"
+ },
+ "P9633-Q015": {
+  "motivo": "figura/tabela conferida no recorte (pKa e reações conferem)"
+ },
+ "P9635-Q019": {
+  "motivo": "figura após a alternativa E pertence à questão 20; enunciado e alternativas conferem"
+ },
+ "P9637-Q034": {
+  "motivo": "figura após a alternativa E pertence à questão 35; texto confere"
+ },
+ "P9637-Q045": {
+  "motivo": "figura após a alternativa E é decoração/outra questão; texto confere"
+ },
+ "P9639-Q031": {
+  "motivo": "figura após a alternativa E pertence à questão seguinte; texto confere"
+ },
+ "P9639-Q034": {
+  "motivo": "figuras após a alternativa E pertencem à questão seguinte; texto confere"
+ },
+ "P9637-Q012": {
+  "motivo": "hífens conferidos no recorte: aplicando-as, conservar-se, fazendo-as são hífens da palavra; sem quebra errada"
+ },
+ "P9649-Q001": {
+  "motivo": "hífen da URL e de 'para-humanos' conferidos no recorte; texto confere"
+ },
+ "P9649-Q015": {
+  "motivo": "hífens (ação-reação) conferidos no recorte; texto confere"
+ },
+ "P9649-Q029": {
+  "motivo": "'mão-de-obra' é palavra composta (hífens mantidos); texto confere"
+ },
+ "P9631-Q019": {
+  "motivo": "imagem 1 é a questão 20 (outra questão) colada por engano; enunciado e alternativas conferem",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9639-Q004": {
+  "motivo": "imagem 1 é a questão 5 (outra questão); enunciado e alternativas conferem",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9635-Q010": {
+  "motivo": "enunciado reescrito do recorte (começava cortado); alternativas B e C são idênticas no impresso (Aninha e Paulo), copiadas fielmente",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No tratamento da Gripe A (sinônimos: Influenza H1N1 ou Gripe suína) é utilizado o medicamento antiviral conhecido como Tamiflu (Roche®). O princípio ativo do medicamento é o fosfato de oseltamivir. Abaixo transcrevemos o mecanismo de ação deste medicamento:\n\n“O fosfato de oseltamivir é uma pró-droga do carboxilato de oseltamivir, um inibidor potente e seletivo das enzimas neuraminidases do vírus da gripe, que são glicoproteínas encontradas na superfície do vírus. A atividade da enzima viral, neuraminidase, é importante tanto para a entrada do vírus em células não infectadas quanto para a liberação de partículas virais formadas recentemente de células infectadas e a expansão posterior do vírus infeccioso no organismo. O carboxilato de oseltamivir reduz a proliferação de ambos os vírus das gripes A e B pela inibição da liberação de vírus infecciosos de células infectadas.”\n\nhttp://www.medicinanet.com.br/bula/4898/tamiflu.htm.\n\nNa aula de Biologia, a professora pediu para os alunos relacionarem as informações da bula com os conhecimentos que os alunos tinham sobre os vírus. O seguinte diálogo aconteceu na sala de aula:\n\nAninha: *- Os vírus são organismos celulares que causam várias doenças nos animais e também nas plantas.*  \nPaulo: *- A infecção viral tem início quando proteínas presentes na superfície do vírus ligam-se, de maneira específica, em receptores na membrana plasmática da célula hospedeira.*  \nAninha: *- E, dentro do nosso organismo, os vírus iniciam a produção de novos vírus diretamente a partir do RNA da célula hospedeira.*  \nClara: *- A bula diz que a neuraminidase é uma glicoproteína encontrada na superfície do vírus. Logo, o vírus da gripe é envelopado ou encapsulado, isto é, apresenta um envoltório proteico externo ao nucleocapsídeo.*  \nJoão: *- Os vírus são parasitas intracelulares obrigatórios. Assim ao impedir que novas células sejam infectadas impede-se que novos vírus sejam produzidos.*  \nPedro: *- Aninha só errou ao dizer que vírus são células. Eles são acelulares.*\n\nEstão corretos"
+   ]
+  ]
+ },
+ "P9637-Q042": {
+  "motivo": "alternativas lidas na tabela do recorte; imagem 1 e 'SOCIOLOGIA' são lixo",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Atualmente, encontra-se no mercado álcool grau 46<sup>o</sup> INPM. Esta medida baseia-se na porcentagem, em massa, de álcool presente na mistura. Para a mesma, pode-se afirmar que as concentrações de água e álcool, em mol L<sup>-1</sup>, estão apresentadas respectivamente abaixo. Para efeito de cálculos, considere a densidade da solução acima igual a 1,0 g/mL."
+   ]
+  ],
+  "alternativas": {
+   "A": "30 mol L<sup>-1</sup> e 46 mol L<sup>-1</sup>",
+   "B": "30 mol L<sup>-1</sup> e 10 mol L<sup>-1</sup>",
+   "C": "54 mol L<sup>-1</sup> e 46 mol L<sup>-1</sup>",
+   "D": "46 mol L<sup>-1</sup> e 54 mol L<sup>-1</sup>",
+   "E": "4,6 mol L<sup>-1</sup> e 5,4 mol L<sup>-1</sup>"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9649-Q019": {
+  "motivo": "alternativas lidas na tabela do recorte; imagem 1 é a questão 20",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em relação aos conteúdos de Física Moderna, assinale a alternativa INCORRETA entre as afirmações abaixo."
+   ]
+  ],
+  "alternativas": {
+   "A": "O modelo atômico de Bohr ficou historicamente conhecido como modelo do \"Pudim de Passas\".",
+   "B": "O decaimento beta é o processo pelo qual um núcleo instável emite uma partícula beta, que pode ser um elétron ou um pósitron.",
+   "C": "Quando um elétron de um átomo de hidrogênio passa do primeiro estado estacionário excitado (n = 2) para o estado fundamental (n = 1), ele emite um fóton.",
+   "D": "Partículas atômicas como elétrons, prótons e nêutrons possuem propriedades ondulatórias, como o comprimento de onda.",
+   "E": "Bons condutores de eletricidade são materiais com grande quantidade de partículas chamadas \"elétrons livres\"."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9649-Q024": {
+  "motivo": "enunciado e alternativas lidos no recorte; imagem 2 (caixa de alternativas) removida, imagem 1 (mapas) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Texto 1:**  \nO Brasil que, desde 2009, tornou-se o maior consumidor de agrotóxicos do Planeta, teve um aumento na taxa de crescimento das vendas desses produtos da ordem de 200%, no período de 2000 a 2010. A média de consumo de agrotóxicos no País por hectare era de 7kg em 2005 e passou para 10,1kg por hectare em 2011 (Valor Econômico, 30/07/2012), ou seja, um escandaloso aumento de 43% em um curto período de seis anos.\n\nDisponível em: BOMBARDI, Larissa Mies. Violência Silenciosa: o uso de Agrotóxicos no Brasil. *Anais do VI Simpósio Internacional de Geografia Agrária:* Universidade Federal da Paraíba. João Pessoa, 2013. Acesso em: 18 de agosto de 2017\n\n**Texto 2:**\n\nOs agrotóxicos têm dois grandes grupos de impactos sobre a saúde. O primeiro é o das intoxicações agudas, aquelas que acontecem logo após a exposição ao agrotóxico, de período curto, mas de concentração elevada. Por exemplo, quando se pulveriza uma plantação com aplicador costal, trator ou aérea. Esse tipo de intoxicação gera um quadro clínico que pode variar da dor de cabeça, náusea, alergias cutâneas e ardor na pele e nas mucosas das vias aéreas superiores até convulsão, coma e morte.\n\n[...]  \nO segundo grande grupo de impactos dos agrotóxicos sobre a saúde é o dos chamados efeitos crônicos, que são muito ampliados. Temos o que se chama de interferentes endócrinos, que é o fato de alguns agrotóxicos conseguirem se comportar como se fossem o hormônio feminino ou masculino dentro do nosso corpo; enganam os receptores das células para que aceitem uma mensagem deles.\n\nDisponível em: < https://www.cptne2.org.br/index.php/publicacoes/noticias/agrotoxicos/3023-entrevista-os-impactos-dos-agrotoxicos-no-pais>.  \nAcesso em: 18 de agosto de 2017.\n\n{{img:1}}\n\nFonte: BOMBARDI, Larissa Mies. Intoxicação e morte por agrotóxicos no Brasil: a nova versão do capitalismo oligopolizado. In: *Boletim Dataluta.* Presidente Prudente, Set. 2011.\n\nConsiderando-se as informações apresentadas nos textos e mapas e com base nos estudos sobre a utilização de agrotóxicos no Brasil, é INCORRETO afirmar."
+   ]
+  ],
+  "alternativas": {
+   "A": "Há um expressivo número de pessoas, em especial, agricultores, trabalhadores rurais e seus familiares sendo cotidianamente intoxicados e até mesmo vindo a óbito devido ao uso de agrotóxicos.",
+   "B": "O uso indiscriminado de agrotóxicos no Brasil está vinculado à expansão do agronegócio e à atuação dos monopólios fabricantes de agroquímicos, além de causar degradação ambiental e contaminação de cerca de 64% dos alimentos consumidos no País.",
+   "C": "Embora possam trazer riscos à saúde humana, a utilização de agrotóxicos no Brasil está submetida à rígida fiscalização pelo governo federal, através da Agência Nacional de Vigilância Sanitária (ANVISA) e outros mecanismos de controle, que testam, registram e impedem o uso de substâncias nocivas à saúde humana, inclusive daquelas proibidas em outros países.",
+   "D": "O consumo de alimentos contaminados com agrotóxicos pode ser responsável por diversos cânceres, alterações neurocomportamentais, asma, hepatopatias tóxicas, infertilidade masculina, abortos, malformações congênitas, além de desregulação endócrina e imunogenética.",
+   "E": "O uso de agrotóxicos no Brasil, inclusive de substâncias proibidas em outros países, garante à indústria química brasileira um mercado que supera os 12 bilhões de dólares e permite aos produtores de *commodities* agrícolas o aumento da produtividade e do lucro."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P9649-Q038": {
+  "motivo": "equação matricial e alternativas lidas no recorte e escritas em KaTeX; imagens removidas (C: leitura de ∉ em α1 conferir)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Existem dois valores reais, \\(\\alpha_1\\) e \\(\\alpha_2\\), que \\(\\alpha\\) pode assumir de modo que a equação matricial \\(\\begin{bmatrix}10 & 4\\\\ 4 & 10\\end{bmatrix}\\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\alpha\\begin{bmatrix}x\\\\ y\\end{bmatrix}\\) admita solução não trivial. Assim, é CORRETO afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 20\\).",
+   "B": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 100\\).",
+   "C": "\\(\\alpha_1 \\notin Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 20\\).",
+   "D": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 16\\).",
+   "E": "\\(\\alpha_1 \\in Z,\\ \\alpha_2 \\in Z\\) e \\(\\alpha_1 \\cdot \\alpha_2 = 84\\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P9637-Q030": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre o período denominado de \"Idade Média Ocidental\", é INCORRETO afirmar que"
+   ]
+  ],
+  "alternativas": {
+   "A": "a literatura produzida entre os séculos XII e XIII, chamada de ciclo arturiano, é formada por um conjunto de textos que tratam do Rei Artur e dos Cavaleiros da Távola Redonda.",
+   "B": "uma grande transformação social ocorreu a partir das invasões germânicas, fenômeno que chamamos de *Feudalismo*. As suas principais características são: o poder descentralizado dos senhores feudais, uma economia baseada na agricultura e a utilização do trabalho dos servos.",
+   "C": "entre os séculos XI e XIII, expedições foram formadas sob o comando da Igreja. A tarefa dos cavaleiros foi o combate aos chamados \"Infiéis\" e a reunificação do mundo cristão.",
+   "D": "os trabalhadores do campo, que ocupavam e cultivavam a terra, eram proprietários das mesmas e não pagavam impostos.",
+   "E": "o florescimento da literatura de cavalaria se desenvolve concomitante ao aparecimento de um novo estilo na arquitetura e nas artes em geral: o gótico que surge como resposta à austeridade do estilo românico."
+  }
+ },
+ "P9649-Q014": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A neuroética é uma área de pesquisa interdisciplinar que se concentra nas questões éticas levantadas pelo entendimento cada vez maior acerca do cérebro e de nossa capacidade de monitorá-lo e influenciá-lo bem como examina as questões éticas que emergem do entendimento cada vez mais aprofundado das bases biológicas das ações e das escolhas éticas (ROSKIES, ADINA, 2016).\n\nDiante dessa definição do campo da neuroética, marque a alternativa que NÃO apresenta um problema especificamente neuroético."
+   ]
+  ],
+  "alternativas": {
+   "A": "Questões referentes à privacidade, decorrentes de tecnologias capazes de decodificar o conteúdo mental.",
+   "B": "A manipulação de consumidores mediante técnicas de *neuromarketing* que influenciam suas tomadas de decisão.",
+   "C": "Questões referentes à utilização de seres humanos como cobaias no teste de tecnologias da indústria cosmética.",
+   "D": "A preservação de identidades pessoais diante de procedimentos de alteração neurológica de memória, humor, desejos ou impulsividade.",
+   "E": "Questões referentes à autonomia, decorrentes do desenvolvimento de drogas capazes de levar a comportamentos estereotipados."
+  }
+ },
+ "P9649-Q025": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte; imagem 1 inexistente no recorte, removida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Segundo dados do DATALUTA (Banco de Dados da Luta pela Terra), no ano de 2015, havia no Brasil, mais de 38 mil famílias lutando por acesso à terra, organizadas em 21 movimentos sociais. O DATALUTA revela ainda que as áreas ocupadas por latifúndios cresceram 375% nos últimos 30 anos. Já os dados divulgados pela Comissão Pastoral da Terra (CPT) evidenciam que 61 pessoas que estavam lutando pela terra foram assassinadas em 2016. Em 2017, somente nos primeiros cinco meses do ano, 36 pessoas foram assassinadas no campo brasileiro. Em relação à realização da reforma agrária, movimentos e organizações do campo denunciaram que no ano de 2016 nenhuma família foi assentada e nenhuma propriedade que descumpre a função social da terra foi desapropriada para este fim, como determina a Constituição Federal. O relatório “Terrenos da desigualdade: terra, agricultura e desigualdade no Brasil rural”, publicado pela Oxfam (2016), contribui para a compreensão dessas questões. Baseado em dados da Procuradoria-Geral da Fazenda Nacional, o relatório evidencia que 4.013 pessoas físicas e jurídicas detentoras de terra possuem dívidas individuais acima de R$ 50 milhões e que somadas chegam a R$ 906 bilhões, uma dívida maior que o PIB de 26 estados, ou da metade do que o Estado brasileiro arrecadou em 2015. As terras pertencentes a esse grupo abrangem mais de 6,5 milhões de hectares, segundo informações cadastradas no Sistema Nacional de Cadastro Rural. O Instituto Nacional de Colonização e Reforma Agrária (INCRA) estima que com essas terras seria possível assentar 214.827 famílias – considerando o tamanho médio do lote de 30,58 ha/famílias assentadas.\n\nDe acordo com a análise do texto e considerando-se a dinâmica da questão agrária brasileira, assinale a afirmação INCORRETA."
+   ]
+  ],
+  "alternativas": {
+   "A": "Os grandes proprietários rurais são os responsáveis pela produção da grande maioria dos produtos alimentícios e pelo sustento das contas públicas do Estado brasileiro. Eles geram a maioria dos empregos no meio rural e riquezas ao País, contraem empréstimos públicos a juros altos e pagam vultosas quantias em Imposto Sobre Circulação de Mercadorias (ICMS) na exportação de produtos primários, como a soja.",
+   "B": "A agricultura familiar representa 90,2% do total das unidades de produção no Brasil, e, embora ocupe a menor quantidade de área, aproximadamente 30% do total destinado à agricultura, é a que mais produz alimentos (cerca de 70%). E, apesar de ser responsável por 74,4% dos empregos gerados no campo (12,3 milhões de pessoas) é a menos assistida pelo Estado.",
+   "C": "Atualmente, menos de 1% dos grandes proprietários concentra 45% de toda a área rural do Brasil, enquanto os pequenos proprietários, com menos de 10 hectares, ocupam menos de 2,3% da área rural, ou seja, a concentração fundiária é um dos principais motivos para a violência no campo.",
+   "D": "A paralisação das ações da reforma agrária, a conjuntura política do País e as medidas postas em prática nos últimos 02 anos impulsionaram o contexto de violência vivido pelas comunidades camponesas.",
+   "E": "O crescimento da bancada ruralista no congresso nacional tem agravado a suspensão do conjunto das políticas públicas destinadas às comunidades camponesas e aos trabalhadores/as rurais no Brasil, paralisando ainda a reforma agrária, a demarcação de terras indígenas, quilombolas e unidades de conservação."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P9649-Q049": {
+  "motivo": "enunciado e alternativas A–E lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um episódio de uma série dos anos oitenta, chamada “MacGyver, profissão perigo”, o protagonista foi trancado em um quarto e conseguiu escapar de seus perseguidores ao fazer uma fumaça branca (NH<sub>4</sub>Cl) misturando vapores de HCl e NH<sub>3</sub>, presentes em produtos de limpezas. A relação CORRETA entre as velocidades médias V e as massas M das moléculas dos vapores envolvidos (HCl e NH<sub>3</sub>) neste experimento é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "V<sub>NH3</sub> = V<sub>HCl</sub> e M<sub>NH3</sub> > M<sub>HCl</sub>",
+   "B": "V<sub>NH3</sub> > V<sub>HCl</sub> e M<sub>NH3</sub> > M<sub>HCl</sub>",
+   "C": "V<sub>NH3</sub> > V<sub>HCl</sub> e M<sub>NH3</sub> < M<sub>HCl</sub>",
+   "D": "V<sub>NH3</sub> < V<sub>HCl</sub> e M<sub>NH3</sub> < M<sub>HCl</sub>",
+   "E": "V<sub>NH3</sub> = V<sub>HCl</sub> e M<sub>NH3</sub> < M<sub>HCl</sub>"
+  }
+ },
+ "P9649-Q006": {
+  "motivo": "tabela virou texto simples: enunciado e alternativas lidos no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma viagem à Espanha, Ana foi a um típico restaurante e pediu um prato de Paella, muito tradicional na região. Gostou tanto do sabor que, ao voltar para o Brasil, resolveu fazer a receita para a sua família. Ao pesquisar na internet, encontrou a seguinte receita:\n\n**Paella tradicional - Ingredientes**  \n1 kg de polvo  \n1kg de lula  \n2 kg de mexilhões  \n½ kg de camarão médio  \n½ kg de arroz  \n400 g de pimentões  \n400 g tomates  \nSal, pimenta, azeite e açafrão a gosto.  \nAssim, pode-se dizer que esta receita"
+   ]
+  ],
+  "alternativas": {
+   "A": "tem como ingredientes representantes dos filos Mollusca e Arthropoda.",
+   "B": "tem como ingredientes apenas crustáceos e moluscos cefalópodes.",
+   "C": "tem como ingredientes apenas moluscos bivalves e crustáceos.",
+   "D": "tem como ingredientes moluscos gastrópodes e bivalves, além de crustáceos.",
+   "E": "tem como ingredientes apenas representantes do filo Mollusca."
+  }
+ },
+ "_fora": {
+  "P9633-Q016": "imagem 2 (produto) cortada: falta o HO e a figura está partida em pedaços; não dá para consertar por texto",
+  "P9637-Q005": "gráfico partido em 2 imagens cortadas (falta o eixo do tempo e os pontos)",
+  "P9637-Q015": "figura do comboio sem o observador (cortado); rótulo solto",
+  "P9637-Q016": "imagem só tem a mola; falta o cubo e o recipiente (figura cortada)",
+  "P9637-Q017": "imagem só tem um pedaço dos recipientes (figura cortada)",
+  "P9631-Q015": "alternativas são estruturas desenhadas; E sem imagem",
+  "P9631-Q017": "alternativas são estruturas desenhadas; A e D sem imagem",
+  "P9635-Q021": "alternativas são estruturas desenhadas; A sem imagem"
+ }
+}
