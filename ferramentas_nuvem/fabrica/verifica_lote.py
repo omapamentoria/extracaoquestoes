@@ -21,6 +21,8 @@ def oficial(pid,nums):
         return {k:v for k,v in gab_uneb.le_pid(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"],pid).items() if k[1]!="francês"}
     if c.get("vestibular")=="UNIFAL":   # UNIFAL-MG: gab_unifal.py (2025 = foto lida a olho; 2026 = PDF, leitura B pdfplumber)
         import gab_unifal; return gab_unifal.le_b(R+"/"+CAT[(c["gabarito_ids"] or "").split()[0]]["caminho"],None,pid)
+    if c.get("vestibular")=="UNAERP":   # UNAERP: tabela por Tipo (gab_unaerp.py); leitura B (pdfplumber)
+        import gab_unaerp; return gab_unaerp.le_b(R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"],None,pid)
     if c.get("vestibular")=="UEMA":   # UEMA: tabela com colunas Inglesa/Espanhola (gab_uema.py); leitura B (pdfplumber)
         import gab_uema; return gab_uema.le_b(R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"])
     if c.get("vestibular")=="UFU":   # UFU: tabela por tipo; inglês/espanhol repetem os numeros (gab_ufu.py): o bloco vem da ordem dos rótulos no gabarito

@@ -166,3 +166,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - **Anhembi Morumbi (02/12):** 11 provas (520 q) no PR #106. Fora: 2021 (gabarito de outra versão do caderno), 2018 Prova II e 2010–2012 (sem gabarito oficial). Comentários a produzir pelo Gemini.
 
 - Insper (02/12): 4 provas objetivas completas no PR #107 (parte 114); sem pendências. Classificação automática.
+- **UNAERP (02/12):** 4 provas objetivas completas (240 q, parte 116) no PR #109 do Banco. Fora: Medicina 2021-1 Ribeirão e Medicina 2023-1 Guarujá (sem caderno no Drive). Comentários a produzir pelo Gemini.
