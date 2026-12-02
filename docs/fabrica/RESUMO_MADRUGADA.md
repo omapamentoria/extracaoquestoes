@@ -26,3 +26,4 @@
 - 01/12 09h55 UTC: UFU #76 (conflito resolvido por id com junta_json, 0 conflitos reais) e UNEMAT #75 mergeados com aprovação do Matheus. Faltam ~39 instituições (~680 PDFs) + 3 rodando (UFPEL, UFMS, UFLA).
 
 - 02/12 02:05Z: UFLA #85 mesclada (7 provas, 413 q). Abertas UFSM (91), UFT (92), UNIOESTE (93). UFPEL retomada; UFMS #84 aguardando ajuste de nomes.
+- 02/12 02:20Z: 8 em andamento: UFSM, UFT, UNIOESTE (iniciadas), UNIMONTES 94, UEMG 95, UEMA 96 (novas), UFPEL e UFMS (liberadas; haviam parado esperando 'o usuário'). Aberto: #84 UFMS.
