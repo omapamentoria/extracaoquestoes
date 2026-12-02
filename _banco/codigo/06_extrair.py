@@ -1887,7 +1887,7 @@ ULT_LETRA = "D" if _letras.get("D", 0) >= 5 and _letras.get("E", 0) < 0.3 * _let
 N_ALT = "ABCDE".index(ULT_LETRA) + 1
 TEM_TEXTO_PARA = any(RE_TEXTO_PARA.match(txt_puro(l)) for *_, l in _ord_l)
 if PERFIL == "auto":
-    PERFIL = "enem" if ESTILO_Q in ("questao", "questao_nb") and not TEM_TEXTO_PARA and not (P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2018") else "ssa"   # PUC-RS 2020+: tem textos-base ("INSTRUCAO: Responder as questoes de 21 a 25") -> fluxo ssa
+    PERFIL = "enem" if ESTILO_Q in ("questao", "questao_nb") and not TEM_TEXTO_PARA and not (P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2017") else "ssa"   # PUC-RS 2020+: tem textos-base ("INSTRUCAO: Responder as questoes de 21 a 25") -> fluxo ssa
 print(f"formato: cabeçalho={ESTILO_Q} (sequência de {_cad[ESTILO_Q][0] if ESTILO_Q else 0}, começa na {PRIMEIRA_Q}, pág. {PAG_Q1}), "
       f"alternativas={N_ALT}{' com A.' if ALT_PONTO else ''}, fluxo={PERFIL}, 'texto para as questões'={TEM_TEXTO_PARA}")
 # codigo interno de questao (simulados): no cabecalho ("QUESTAO 95  R387") e na linha logo abaixo ("196SE02BIO2019II")
@@ -2156,7 +2156,7 @@ RE_INICIO_ROTULO = re.compile(r"(?i)^\W*(observe|leia|considere|analise|examine|
 def rotulo_de(i_):
     """faixa de questoes se a linha i_ comeca um rotulo de texto-base, senao None"""
     t_ = txt_puro(itens[i_]["obj"]).strip()
-    if P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2018":    # PUC-RS 2018+: "INSTRUCAO: Responder as questoes de 21 a 25 com base no texto 1." / "Para responder a questao 10, ..."
+    if P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2017":    # PUC-RS 2018+: "INSTRUCAO: Responder as questoes de 21 a 25 com base no texto 1." / "Para responder a questao 10, ..."
         if os.environ.get("DBGR") and re.search(r"(?i)respond", t_): print("DBGR", repr(t_[:90]), ESTILO_Q)
         _mp = re.match(r"(?i)^\W*(?:instru[çc][ãa]o\W*)?(?:para\s+)?respond\w*\s+(?:[àa]s?\s+)?quest\w*\s+(?:de\s+)?(\d{1,3})(?:\s*(?:a|e|ao|[-–])\s*(\d{1,3}))?", t_)
         if not _mp: _mp = re.match(r"(?i)^\W*(?:instru[çc][ãa]o\W*)?(?:as\s+|a\s+)?quest\w*\s+(\d{1,3})(?:\s*(?:a|e|ao|[-–])\s*(\d{1,3}))?\s+refere", t_)   # "As questoes 51 e 52 referem-se ao poema..."
