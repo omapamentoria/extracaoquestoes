@@ -230,3 +230,6 @@
 - **Entraram (3 provas, 120 questões, parte 119, ids 1790000–1790119):** `UNIFADRA 2025 regular - dia 1`, `UNIFADRA 2026 regular - dia 1`, `UNIFADRA 2027 regular - dia 1` (40 objetivas cada). Nada ficou fora (Prova II/discursivas e Redação não entram).
 - **Gabaritos:** oficiais, duas leituras iguais, 0 anuladas, 0 do banco antigo corrigidos. **Atenção:** classificação automática, sem conferência uma a uma. A Redação estava colada na Q40 de cada prova e foi removida; textos-base de Q4–7 e Q8–10 (2025) recolocados.
 - **Recomendação:** merge do PR #113 (120 questões novas, mudança grande: aprovação do Matheus).
+
+## UNITAU (PR #118) — NÃO mesclado, precisa da sua decisão
+- Prova: Medicina verão 2026, 60 questões, completa. O catálogo não trazia gabarito; a sessão usou uma cópia do gabarito oficial da UNITAU hospedada pela Estratégia (uma única fonte, Q52 anulada). Pela regra do gabarito (oficial ou duas fontes que concordem), uma fonte só não basta. Se você aceitar essa cópia como oficial, é só dizer "pode mesclar o #118". Se quiser, procuro a segunda fonte.

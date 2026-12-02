@@ -64,3 +64,4 @@
 - 02/12 05:50Z: ESPCEX #115 mesclada (2 provas: dia 1 e dia 2, 100 q).
 - 02/12 05:55Z: UNIVESP #116 mesclada (2 provas, 112 q).
 - 02/12 06:00Z: UNP #117 mesclada (Prova II Medicina 2022, 40 q).
+- 02/12 06:05Z: UNITAU #118 NÃO mesclado (gabarito de fonte única, hospedado por terceiro); registrado nas pendências.
