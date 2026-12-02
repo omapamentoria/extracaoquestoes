@@ -82,3 +82,4 @@
 - 10:21Z Merge #127 PUC-RS lote 4: 199 q; provas completas inverno 2016 d1, verão 2017 d1 e d2. Gabarito = impressão da página oficial vestibular.pucrs.br (via Educabras), marcado 'fonte não oficial' em notas_gabarito_pucrs.json. Faltam 2017 V2 e 2019 (sem nem preliminar).
 - 10:28Z Merge #128 UFPEL: 4 provas PAVE completas/157 q (parte 87). Atenção: P8850-Q22 pode ter gabarito oficial errado (mantido oficial). Ferramentas da sessão no ramo claude/fabrica-v2-ufpel a juntar na retomada.
 - 10:33Z Merge #84 UFMS: 9 provas completas/585 registros (483 novos), 4 provas a mais com gabaritos definitivos achados em ingresso.ufms.br; 14 anuladas; 0 gabaritos antigos corrigidos. Fora: digitais 2024/2026.
+- 10:45Z Merge #129 PUC-PR: 9 provas completas/432 q (parte 110). Gabarito = destaque da própria prova (2 leituras). Fora: 2021 (2), 2022 verão (2) alternativas embaralhadas; 2014–2020 (17) sem gabarito oficial. Nenhuma sessão ativa agora.
