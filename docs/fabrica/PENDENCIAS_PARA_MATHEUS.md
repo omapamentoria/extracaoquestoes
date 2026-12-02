@@ -212,3 +212,7 @@
 ## USCS (02/12) — PUBLICADA PARCIAL — PR #131 (mesclado) — sessão session_01LaGmkSMwk8b6btKAerVmcL
 - Entraram: 10 provas (2021 2º sem., 2022 1º/2º, 2024 1º/2º, 2025 1º/2º, 2026 1º/2º, 2027 1º), 400 questões. Gabarito oficial da prova.
 - Fora: USCS 2023.2 (gabarito do Drive é da Versão 3 e não bate com o caderno "Prova 2 (1).pdf") e 2023.1 (Drive só tem a discursiva). Pendência: gabarito certo da USCS 2023.2.
+
+## Rodada "completar OFICIAIS do drive antigo" (02/12, ordem do Matheus; simulados SAS/Poliedro/Bernoulli/Somos/Hexag ficam para DEPOIS)
+- Sessões: ENEM session_01LaGmkVhw7a92QjBJLWTECn (parte 132); FUVEST session_01LaGmkVZsSEuuYBJPCNc9iS (133); públicas session_01LaGmkSeDYPCTNziWtkTEPH (134: UNEMAT, UFGD, UEL, UFMS, FAMERP, UERJ, UFU); outras session_01LaGmkT3Wm2XzKnnR55u5Uz (135: FATEC, USS, UNICAMP, ENCCEJA); AVISOS session_01LaGmkV5S9qAuebAXfLY5Fy (erros dos alunos 2026; PRs #15–#17 e docs/fabrica/AVISOS_POR_BANCA.md).
+- Pesquisa base: docs/fabrica/PESQUISA_DRIVE_ANTIGO.md. Fica na pendência: simulados (SAS, Poliedro, Bernoulli, Somos, Hexag, Farias Brito, Objetivo), 621 questões sem imagem no GitHub (docs/fabrica/IMAGENS_AUSENTES_NO_GITHUB.md).
