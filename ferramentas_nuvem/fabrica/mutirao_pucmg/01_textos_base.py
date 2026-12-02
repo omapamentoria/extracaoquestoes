@@ -107,7 +107,9 @@ def processa(pid):
             if not le_:
                 idx=[k0] if k0<len(qs) else []
                 rel["blocos"].append({"antes":k0,"SEM_ROTULO":True,"proxima":qs[k0]["numero"] if idx else None,"chars":len(body),"ini":body[:60]})
-                if not idx: continue
+                if not idx:
+                    if k0>0 and re.search(r"DESTACAR E CONFERIR|gabarito|GABARITO",alltxt): qs[k0-1]["apos_alternativas"]=""   # folha de respostas destacavel do caderno
+                    continue
                 txt=body
                 for j in idx:
                     if norm(txt)[:30] not in norm(qs[j]["enunciado"]): qs[j]["enunciado"]=txt+"\n\n"+qs[j]["enunciado"]
