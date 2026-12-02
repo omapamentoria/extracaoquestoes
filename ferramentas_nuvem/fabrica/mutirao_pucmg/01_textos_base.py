@@ -108,7 +108,15 @@ def processa(pid):
                 idx=[k0] if k0<len(qs) else []
                 rel["blocos"].append({"antes":k0,"SEM_ROTULO":True,"proxima":qs[k0]["numero"] if idx else None,"chars":len(body),"ini":body[:60]})
                 if not idx:
-                    if k0>0 and re.search(r"DESTACAR E CONFERIR|gabarito|GABARITO",alltxt): qs[k0-1]["apos_alternativas"]=""   # folha de respostas destacavel do caderno
+                    if k0>0 and re.search(r"DESTACAR E CONFERIR|gabarito|GABARITO",alltxt):
+                        qa=qs[k0-1]; mk={int(m) for m in re.findall(r"\{\{img:(\d+)\}\}",qa.get("apos_alternativas") or "")}
+                        qa["apos_alternativas"]=""
+                        if mk:   # imagens da folha destacavel (cartela do gabarito) saem; as outras sao renumeradas
+                            fica=[im for im in qa["imagens"] if im["id"] not in mk]; nova={im["id"]:j for j,im in enumerate(fica,1)}
+                            ren=lambda t:re.sub(r"\{\{img:(\d+)\}\}",lambda m:"{{img:%d}}"%nova[int(m.group(1))] if int(m.group(1)) in nova else "",t or "")
+                            for im in fica: im["id"]=nova[im["id"]]
+                            qa["imagens"]=fica; qa["enunciado"]=ren(qa["enunciado"])
+                            for a in qa["alternativas"]: a["texto"]=ren(a["texto"])   # folha de respostas destacavel do caderno
                     continue
                 txt=body
                 for j in idx:
