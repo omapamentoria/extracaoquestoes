@@ -86,3 +86,4 @@
 - 11:19Z Acordada: sem PR de banca aberto, sem sessão trabalhando. Aguardando resposta do Matheus (UNEB 2023 revisão visual; busca de gabarito FAMINAS 2017/FMJ 2015/Humanitas 2019/UNIMES 2020).
 - 12:19Z Acordada: nada novo (só #15–#17). Sem sessões trabalhando; aguardando Matheus.
 - 12:52Z Matheus mandou pôr na pendência: UNEB 2023/24, provas sem gabarito (FAMINAS 2017, FMJ 2015, Humanitas 2019, UNIMES 2020, PUC-RS 2017V2/2019), PUC-PR 2014–2022. Descobri que USCS e UNIFAE (fila A) nunca foram abertas; listas D e E também.
+- 13:19Z Acordada: abri USCS (sessão session_01LaGmkSMwk8b6btKAerVmcL, parte 130/1950000) e UNIFAE (session_01LaGmkSbAjNfDphSrU43wZV, parte 131/1970000), que eram da fila A e nunca tinham sido abertas. Próximo livre: PARTE=132, ID_BASE=1990000.
