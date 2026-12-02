@@ -1,0 +1,461 @@
+{
+ "P6004-Q030": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q033": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q034": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q035": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q046": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6004-Q049": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q023": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q032": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6009-Q001": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6009-Q034": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6009-Q049": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q024": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q027": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q048": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q049": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6011-Q051": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6017-Q025": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6025-Q019": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6025-Q025": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6029-Q013": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6029-Q022": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6029-Q029": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6032-Q020": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P7036-Q021": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P9970-Q030": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P9970-Q037": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q002": {
+  "motivo": "conferido: sem alteração"
+ },
+ "P6007-Q038": {
+  "motivo": "conferido: sem alteração (alternativas são estruturas químicas desenhadas, mantidas como imagem)"
+ },
+ "P6004-Q027": {
+  "motivo": "lacunas do texto são linhas em branco no recorte; crédito da foto confere",
+  "statement_sub": [
+   [
+    "(?s)Os estômatos, localizados.*?Assinale",
+    "Os estômatos, localizados ________, permitem a entrada de ________ para que ocorra a síntese de ________.\n\nAssinale"
+   ]
+  ]
+ },
+ "P6007-Q028": {
+  "motivo": "lacunas do texto são linhas em branco no recorte",
+  "statement_sub": [
+   [
+    "(?s)A reprodução da sanguessuga.*?Assinale",
+    "A reprodução da sanguessuga é bastante semelhante à da ________, sendo ambas ________. Os filhotes eclodem diretamente ________.\n\nAssinale"
+   ]
+  ]
+ },
+ "P6004-Q032": {
+  "motivo": "I, II e III são os rótulos das gerações dentro do heredograma, não fazem parte do texto",
+  "statement_sub": [
+   [
+    "\\n\\nI\\n\\nII\\n\\nIII\\n\\n",
+    "\n\n"
+   ]
+  ]
+ },
+ "P6004-Q060": {
+  "motivo": "redação e marcadores de fonte não pertencem à questão; alternativa E limpa",
+  "statement_sub": [
+   [
+    "(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*REDAÇÃO\\*\\*.*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6007-Q060": {
+  "motivo": "tabela periódica/redação não pertencem à questão; alternativa E limpa",
+  "statement_sub": [
+   [
+    "(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*Class.*",
+    ""
+   ]
+  },
+  "apos_alternativas": ""
+ },
+ "P6009-Q060": {
+  "motivo": "marcadores de fonte e texto após alternativas são da redação/tabela periódica, não da questão",
+  "statement_sub": [
+   [
+    "(?:\\{\\{fonte:\\d+\\}\\}\\n\\n)+",
+    ""
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P6007-Q053": {
+  "motivo": "rótulos 'Figura 1' e 'Figura 2' com marcação quebrada, conferidos no recorte",
+  "statement_sub": [
+   [
+    "F\\*\\*igura 1\\*\\*",
+    "Figura 1"
+   ],
+   [
+    "F\\*\\*igura 2\\*\\*",
+    "Figura 2"
+   ]
+  ]
+ },
+ "P6025-Q017": {
+  "motivo": "'A área do quadrilátero PQRS é' é da questão 18 (coluna ao lado), removido; tabela conferida célula a célula",
+  "statement_sub": [
+   [
+    "\\n\\nA área do quadrilátero PQRS é\\n\\n",
+    "\n\n"
+   ]
+  ]
+ },
+ "P6007-Q050": {
+  "motivo": "razão α_A/α_B era imagem solta; posta no texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O comprimento inicial de uma barra A é o dobro de uma barra B e, para que ambas sofram a mesma dilatação, a variação de temperatura da barra B deve ser 3 vezes a da barra A.\n\nA partir dessas informações, é correto concluir que a razão entre os coeficientes de dilatação linear do material da barra A e do material da barra B, \\(\\frac{\\alpha_A}{\\alpha_B}\\), é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6007-Q056": {
+  "motivo": "alternativas eram imagens de frações: 1/2, 1/4, 5/12, 3/4, 5/8",
+  "alternativas": {
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{5}{12}\\)",
+   "D": "\\(\\frac{3}{4}\\)",
+   "E": "\\(\\frac{5}{8}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P6007-Q058": {
+  "motivo": "imagem 1 era 5√5 solto; posta no texto; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um ponto P do primeiro quadrante pertence à reta r: y = 2x – 7 e dista \\(5\\sqrt{5}\\) do ponto A(4, 1). A distância de P ao ponto de coordenadas (0, 0) é igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\sqrt{202}\\)",
+   "B": "\\(\\sqrt{101}\\)",
+   "C": "\\(\\sqrt{303}\\)",
+   "D": "\\(\\sqrt{404}\\)",
+   "E": "\\(\\sqrt{505}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6007-Q059": {
+  "motivo": "raio 2√3 cm era imagem; figura da circunferência conferida; alternativas lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Cinco pontos A, B, C, D e E estão sobre uma circunferência de raio \\(2\\sqrt{3}\\) cm, formando um triângulo equilátero AED e um retângulo ABCD, conforme figura.\n\n{{img:2}}\n\nA área do retângulo ABCD, em cm<sup>2</sup>, mede"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(10\\sqrt{2}\\)",
+   "B": "\\(6\\sqrt{2}\\)",
+   "C": "\\(12\\sqrt{3}\\)",
+   "D": "\\(8\\sqrt{3}\\)",
+   "E": "\\(9\\sqrt{3}\\)"
+  },
+  "remove_imagens": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P6009-Q048": {
+  "motivo": "alternativas desenhadas lidas no recorte",
+  "alternativas": {
+   "A": "F<sub>h</sub> = P × sen 2θ",
+   "B": "F<sub>h</sub> = P × tg θ",
+   "C": "F<sub>h</sub> = \\(\\frac{P}{2}\\) × tg \\(\\frac{\\theta}{2}\\)",
+   "D": "F<sub>h</sub> = P × tg \\(\\frac{\\theta}{2}\\)",
+   "E": "F<sub>h</sub> = \\(\\frac{P}{2}\\) × sen \\(\\frac{\\theta}{2}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6011-Q052": {
+  "motivo": "índice de refração √2 era imagem solta no começo; posto no texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dentro de um recipiente contendo água, existe uma fonte luminosa emitindo um raio de luz monocromático, como mostra a figura.\n\n{{img:1}}\n\nO ar tem índice de refração 1, enquanto a água tem índice de refração \\(\\sqrt{2}\\). O maior ângulo de incidência entre o raio de luz e a interface formada entre a água e o ar, de modo a ocorrer refração luminosa, é"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P6011-Q059": {
+  "motivo": "alternativas desenhadas lidas no recorte",
+  "alternativas": {
+   "A": "\\(\\frac{3}{2}A_2\\)",
+   "B": "\\(A_2 + \\frac{1}{2}A_1\\)",
+   "C": "\\(A_1 + \\frac{1}{2}A_2\\)",
+   "D": "\\(\\frac{2}{3}(A_1 + A_2)\\)",
+   "E": "\\(2A_1\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6020-Q014": {
+  "motivo": "alternativas eram frações em imagem; a E (1/2) estava faltando: 1/5, 1/10, 3/10, 2/5, 1/2",
+  "alternativas": {
+   "A": "\\(\\frac{1}{5}\\)",
+   "B": "\\(\\frac{1}{10}\\)",
+   "C": "\\(\\frac{3}{10}\\)",
+   "D": "\\(\\frac{2}{5}\\)",
+   "E": "\\(\\frac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P6020-Q016": {
+  "motivo": "alternativas B, C, E eram imagens e a E estava fora do lugar: -1, -1/4, -3/2, -3, -1/2",
+  "alternativas": {
+   "A": "–1",
+   "B": "\\(-\\frac{1}{4}\\)",
+   "C": "\\(-\\frac{3}{2}\\)",
+   "D": "–3",
+   "E": "\\(-\\frac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ]
+ },
+ "P6020-Q017": {
+  "motivo": "alternativa D lida no recorte: y = (x+3)/2; imagem 2 era resto da página",
+  "alternativas": {
+   "D": "y = \\(\\frac{x+3}{2}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P6025-Q020": {
+  "motivo": "imagem 1 era só um destaque solto; faltava 'A instrução Para i variando de p até q repete o código que' (destaque no PDF); programa em caixa verde segue como imagem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "\\n\\nsegue entre chaves",
+    "\n\nA instrução Para i variando de p até q repete o código que segue entre chaves"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P6029-Q011": {
+  "motivo": "alternativas lidas no recorte: 1/3, 2/3, 1/2, 3/4, 1/4; figura do estacionamento mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O estacionamento de uma loja possui quatro vagas e, inicialmente, todas estavam desocupadas. A probabilidade de que, após a chegada aleatória de três automóveis, a única vaga ainda disponível seja exatamente a indicada na figura\n\n{{img:1}}\n\né:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "\\(\\frac{3}{4}\\)",
+   "E": "\\(\\frac{1}{4}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P6029-Q018": {
+  "motivo": "alternativas lidas no recorte: 800, 8000, 8000π, 8000/π², 8000/π",
+  "alternativas": {
+   "A": "800",
+   "B": "8000",
+   "C": "\\(8000\\pi\\)",
+   "D": "\\(\\frac{8000}{\\pi^2}\\)",
+   "E": "\\(\\frac{8000}{\\pi}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P7036-Q014": {
+  "motivo": "fração 1/9 era imagem solta no começo; posta no texto (confere com recorte)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa comprou 4 produtos, cujos preços, em ordem crescente, formavam uma progressão aritmética de razão igual a \\(\\frac{1}{9}\\) do menor preço. Sabendo que o maior preço foi R$ 48,00, o valor total pago nessa compra foi"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7036-Q016": {
+  "motivo": "figura (imagem 1) já traz a frase 'Sabendo que o ângulo ACD mede 120º...'; mantida; alternativas lidas: 3√2, 3√3, 2√3, 2√2, √3 cm",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o triângulo retângulo ABD inscrito em uma circunferência de centro C e diâmetro AB = 12 cm, conforme mostra a figura.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(3\\sqrt{2}\\ \\text{cm}\\)",
+   "B": "\\(3\\sqrt{3}\\ \\text{cm}\\)",
+   "C": "\\(2\\sqrt{3}\\ \\text{cm}\\)",
+   "D": "\\(2\\sqrt{2}\\ \\text{cm}\\)",
+   "E": "\\(\\sqrt{3}\\ \\text{cm}\\)"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "P7036-Q018": {
+  "motivo": "fração 5/6 era imagem solta; posta no texto",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma sala de aula há 6 alunos com agasalho e os demais alunos estão sem agasalho. Sorteando-se aleatoriamente um aluno dessa sala, a probabilidade de que ele esteja sem agasalho é \\(\\frac{5}{6}\\). O número de alunos dessa sala que estão sem agasalho é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P7036-Q038": {
+  "motivo": "ampliação 1/20 era imagem solta no começo; posta no texto; figuras 1 e 2 mantidas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um estudante projeta construir uma câmera fotográfica rudimentar, apresentada na figura 1, que consiste em um filme fotográfico posicionado no fundo de uma lata cuja boca será coberta por um material opaco com um pequeno orifício em seu centro. Para a construção da câmera, o estudante deseja utilizar uma das latas vazias dispostas na dispensa de sua casa, conforme a figura 2.\n\nFigura 1\n\n{{img:1}}\n\nFigura 2\n\n{{img:2}}\n\nPara que a imagem de um objeto, fotografado a 5 metros da câmera, possua uma ampliação de \\(\\frac{1}{20}\\), é necessário que o estudante utilize a lata de"
+   ]
+  ],
+  "remove_imagens": [
+   3
+  ]
+ },
+ "_fora": {
+  "P6009-Q059": "recorte mostra só as alternativas A (6) e B (2√3); C, D e E não aparecem (página cortada), impossível completar"
+ }
+}
