@@ -34,6 +34,8 @@ def run(pid):
         import gab_unemat; g=gab_unemat.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],None,pid)
     elif c.get("vestibular")=="UNIOESTE":
         import gab_unioeste; g=gab_unioeste.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"],2 if "grupo 2" in (c.get("prova_completa_nome") or "") else None)
+    elif c.get("vestibular")=="UEMA":
+        import gab_uema; g=gab_uema.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     else: g=gab_upe.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     if c.get("vestibular")=="UFMS" and any(isinstance(t,dict) and t.get("idioma") for t in T.values()):
         qs=[x for x in qs if not (x["numero"]<=5 and not x.get("idioma"))]
