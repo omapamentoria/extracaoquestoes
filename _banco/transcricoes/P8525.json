@@ -95,6 +95,93 @@
     }
    ],
    "nota": "não extraída pelo extrator (o texto 'Q054' ficou dentro do pendente Q055); transcrita lendo a imagem da página 20; figura = charge 'Toyotismo' (cópia de T12_img1.png)"
+  },
+  "1-ESP": {
+   "modelo": 6,
+   "idioma": "espanhol",
+   "area": "Linguagens, Códigos e suas Tecnologias",
+   "enunciado": "Observe os trechos extraídos do texto e assinale a alternativa que contenha um caso de apócope em adjetivo.",
+   "alternativas": {
+    "A": "“La rayuela encuentra diferentes nombres según la región de nuestro país”.",
+    "B": "“Primero se traza el cuadro[...]”.",
+    "C": "“Este juego tiene una gran variedad de reglas [...].",
+    "D": "“Deberán saltar con una sola pierna [...]”",
+    "E": "“[...] van de la tierra al cielo”."
+   },
+   "sem_tb": true,
+   "nota": "transcrita do texto do PDF; conferido na imagem; alternativa C sem aspas de fechamento, como impresso"
+  },
+  "2-ESP": {
+   "modelo": 6,
+   "idioma": "espanhol",
+   "area": "Linguagens, Códigos e suas Tecnologias",
+   "enunciado": "Assinale a alternativa que contenha um exemplo, extraído do texto, de “heterogenérico”.",
+   "alternativas": {
+    "A": "“una bolsa de polietileno de color blanco”.",
+    "B": "“la Policía Nacional capturó”.",
+    "C": "“un perro que pasaba frente a su vivienda”.",
+    "D": "“las denuncias realizadas por vecinos”.",
+    "E": "“lesión de sus animales domésticos”."
+   },
+   "sem_tb": true,
+   "nota": "transcrita do texto do PDF; conferido na imagem"
+  },
+  "3-ESP": {
+   "modelo": 6,
+   "idioma": "espanhol",
+   "area": "Linguagens, Códigos e suas Tecnologias",
+   "enunciado": "Sobre o texto, é correto afirmar que:",
+   "alternativas": {
+    "A": "Vera sofre um acidente que quase a matou há 25 anos atrás, quando tentava salvar a vida de um rapaz. Depois de um longo período em coma, ela desperta e se depara com uma nova realidade, na qual seu marido não a reconhece mais. Agora, ela precisa lutar contra o tempo para recuperar sua própria vida.",
+    "B": "Vera impede que seu marido mate um rapaz 25 anos antes, mas não percebe que sua boa ação acaba alterando seu próprio futuro e agora precisa entender quem era aquele rapaz e o que fez sua vida mudar terrivelmente.",
+    "C": "Vera, uma mulher feliz, casada e com uma filha, salva a vida de um rapaz de 25 anos e, sem perceber, entra em uma situação de vida e morte, em que ela terá apenas algumas horas para salvar a vida de seu marido.",
+    "D": "Devido a uma interferência entre dois tempos, Vera tem a possibilidade de salvar a vida de um menino que viveu na sua casa 25 anos antes, mas sua boa ação acaba por alterar o seu próprio futuro.",
+    "E": "Um rapaz de 25 anos é encontrado morto, e Vera descobre que isso provocou uma reação em cadeia que faz com que seu marido nem a reconheça. Vera precisa correr contra o relógio para salvar a vida da própria filha."
+   },
+   "sem_tb": true,
+   "nota": "transcrita do texto do PDF; conferido na imagem"
+  },
+  "4-ESP": {
+   "modelo": 6,
+   "idioma": "espanhol",
+   "area": "Linguagens, Códigos e suas Tecnologias",
+   "enunciado": "Há uma repetição intencional da forma verbal em negrito ***ha dado***, que está conjugada na 3ª pessoa do singular. Sobre esse tempo verbal, é correto afirmar que:",
+   "alternativas": {
+    "A": "está conjugado no *Pretérito indefinido,* pois descreve ações que foram realizadas em uma época distante.",
+    "B": "está conjugado no *Pretérito pluscuamperfecto,* pois se refere a um período da vida que já foi encerrado, a juventude.",
+    "C": "está conjugado no *Pretérito perfecto,* pois se refere a ações que, de alguma forma seguem vinculadas ao presente.",
+    "D": "está conjugado no *presente* do indicativo, pois as ações têm efeito no presente.",
+    "E": "está conjugado no *pretérito Imperfecto,* pois descreve os desejos da juventude."
+   },
+   "sem_tb": true,
+   "nota": "transcrita do texto do PDF; conferido na imagem"
+  },
+  "5-ESP": {
+   "modelo": 6,
+   "idioma": "espanhol",
+   "area": "Linguagens, Códigos e suas Tecnologias",
+   "enunciado": "Assinale a alternativa que contenha a classificação silábica correta da palavra destacada no texto, **película:**",
+   "alternativas": {
+    "A": "grave.",
+    "B": "esdrújula.",
+    "C": "llana.",
+    "D": "aguda.",
+    "E": "Sobresdrújula."
+   },
+   "sem_tb": true,
+   "nota": "transcrita do texto do PDF; conferido na imagem"
+  },
+  "7": {
+   "modelo": 7,
+   "enunciado": "Esta questão incide sobre as orações subordinadas grifadas (na ordem em que aparecem no texto) e avalia conhecimentos de sintaxe. Assinale a alternativa correta.",
+   "alternativas": {
+    "A": "As quatro orações são adjetivas restritivas.",
+    "B": "A quarta (em [5]) é substantiva predicativa.",
+    "C": "A segunda (em [3]) é substantiva objetiva indireta.",
+    "D": "As duas primeiras (em [1] e [3]) são adjetivas restritivas; as duas últimas (em [5]) são adjetivas explicativas.",
+    "E": "A segunda (em [3]) é substantiva completiva nominal; a terceira (em [5]) é substantiva objetiva indireta."
+   },
+   "nota": "o extrator cortou o enunciado ('Assinale') e as alternativas C, D e E (hífen de quebra de linha); transcrita da página 5; texto-base = Gafisa (tb GAF)"
   }
  },
  "_tb": {
@@ -122,6 +209,69 @@
    "questoes": [
     "4-ING",
     "5-ING"
+   ]
+  },
+  "ESP1": {
+   "texto": "Leia o texto a seguir para responder à questão **01**.\n\n¿Cómo jugar a la rayuela?\n\nLa rayuela encuentra diferentes nombres según la región de nuestro país: “pata coja”, “reina mora”, “golosa” o “carroza”. Te presentamos un juego que marca la época en que el hombre empezó a plasmar en la tierra lo que veía en el cielo. Este juego tiene una gran variedad de reglas y maneras de hacer el dibujo. Se trata básicamente de un juego de casilleros que se traza sobre el suelo, por lo general por medio de una tiza. Primero se traza el cuadro que lleva el número uno, sigue el dos, el tres. El cuatro y cinco van en la misma línea, pero con su propio cuadrado. Sigue el seis, luego el siete y ocho (estos se hacen igual que el 4 y 5). Sigue el nueve y por último el cielo o llegada. Este juego requiere que los jugadores tengan muy buen equilibrio. Deberán saltar con una sola pierna y donde estén los dos cuadrados o casilleros juntos podrán apoyar sus dos piernas, una en cada cuadrado.\n\nPara jugar a la rayuela, se trazan los 12 casilleros que van de la tierra al cielo. Se arroja una piedra o tapa de gaseosa progresivamente hasta el cielo, empezando por el uno. Saltando en una pierna (por eso pata coja) o en dos según los casilleros de ese nivel (dependiendo del dibujo hecho), se debe evitar pisar el casillero donde está la piedra. Una vez superado, se detiene uno en un descanso, se retira la piedra y se sigue saltando hasta el cielo. Es más fácil retirarla cuando hay dos casilleros que se pueden pisar al mismo tiempo. El juego finaliza cuando uno de los jugadores llega al cielo. Pierde el turno el que tira mal la piedra, también el que pierde el equilibrio, así como el que pisa la raya limitante de los casilleros – por eso el nombre de rayuela, aunque otros dicen que en su origen el “tejo” o piedra debía acercarse lo más posible a una raya en el suelo.\n\n(Adaptado de: https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/juguemos-en-el-bosque/la-rayuela-o-golosa#:~:text=Saltando%20en%20una%20pierna%20(por,sigue%20saltando%20hasta%20el%20cielo. Acceso en: 23 oct. 2022)",
+   "fontes": [],
+   "imagens": [],
+   "questoes": [
+    "1-ESP"
+   ]
+  },
+  "ESP2": {
+   "texto": "Leia a notícia para responder à questão **02**.\n\nPolicía captura a sospechoso de envenenar a perros en Amambay\n\nLa Policía Nacional capturó este lunes al sospechoso de envenenar a perros en Pedro Juan Caballero, Departamento de Amambay. En el 2017 ya había sido detenido por disparar con escopeta contra un perro que pasaba frente a su vivienda.\n\nAgentes de la Policía Nacional de la Comisaría 2ª Barrio General Díaz aprehendieron este lunes a las 11:24 a Delio Román Calonga, de 61 años, tras un allanamiento en su vivienda ubicada sobre las calles Benjamin Aceval esquina Lomas Valentina, del barrio San Blas, de Pedro Juan Caballero.\n\nEl allanamiento se realizó en prosecución a las denuncias realizadas por vecinos, sobre los hechos de envenenamiento, maltrato y lesión de sus animales domésticos, informó Marciano Candia, periodista de Última Hora.\n\nDel lugar fueron incautadas varias evidencias relacionadas a los hechos investigados como una bolsa de polietileno de color blanco, conteniendo en su interior insecticida, un frasco de raticida en polvo y seis tacos de madera para juegos de villar.\n\n(Fuente: https://www.ultimahora.com/policia-captura-sospechoso-envenenar-perros-amambay-n3028992.html Acceso en 24 oct. 2022.)",
+   "fontes": [],
+   "imagens": [],
+   "questoes": [
+    "2-ESP"
+   ]
+  },
+  "ESP3": {
+   "texto": "Leia a sinopse a seguir:\n\nDurante la tormenta (Oriol Paulo, 2018)\n\nLa película narra cómo una interferencia entre dos tiempos provoca un inquietante efecto mariposa. A consecuencia de esa incidencia, Vera, una madre felizmente casada, tiene la posibilidad de salvar la vida de un chico que vivió en su casa 25 años antes. Pero las consecuencias de su buena acción provocan una reacción en cadena que hace que despierte en una nueva realidad donde su hija nunca ha nacido y su marido ni siquiera la conoce. En una carrera contrarreloj, tendrá que encontrar qué pieza lo cambió todo cuando salvó la vida al chico, a la vez que irá descubriendo, desde su nuevo rol, que su antigua vida quizá no era más que un espejismo.\n\nDisponível em: https://www.ecartelera.com/peliculas/mirage/ Acesso em: 27 out. 2022",
+   "fontes": [],
+   "imagens": [],
+   "questoes": [
+    "3-ESP"
+   ]
+  },
+  "ESP4": {
+   "texto": "Leia um fragmento da letra da música *Gracias a la Vida,* escrita pela artista chilena Violeta Parra e imortalizada na voz de Mercedes Sosa:\n\nGracias a la vida\n\nGracias a la vida que me **ha dado** tanto  \nMe dio dos luceros que cuando los abro  \nPerfecto distingo lo negro del blanco  \nY en el alto cielo su fondo estrellado  \nY en las multitudes el hombre que yo amo\n\nGracias a la vida que me **ha dado** tanto  \nMe **ha dado** el oído que en todo su ancho  \nCada noche y días  \nGrillos y canarios, martillos, turbinas  \nLadridos, chubascos  \nY la voz tan tierna de mi bien amado\n\nGracias a la vida que me **ha dado** tanto  \nMe **ha dado** el sonido y el abecedario  \nCon él las palabras que pienso y declaro  \nMadre, amigo, hermano y luz alumbrando  \nLa ruta del alma del que estoy amando  \n[…]\n\n(Disponível em: https://www.cifraclub.com.br/mercedes-sosa/gracias-la-vida/letra/. Acesso em 31 out. 2022)",
+   "fontes": [],
+   "imagens": [],
+   "questoes": [
+    "4-ESP"
+   ]
+  },
+  "ESP5": {
+   "texto": "Leia o texto a seguir:\n\nAmor por España\n\nHe amado España antes de rodar Conan. Después de hacer la **película**, España empezó a ocupar un gran lugar en mi corazón», dijo el gran -literalmente- Arnold Schwarzenegger una de las últimas veces que visitó nuestro país. «Nunca olvidaré el momento fantástico que tuve en España, pero sobre todo en Almería», dijo tras un homenaje que le dieron en la ciudad andaluza hace unos años, en el que recordó otra de esas anécdotas a medio camino entre la leyenda y la realidad: el día que estaba «crucificado y colgando de un árbol» y un buitre comenzó a «picotearle», por lo que estuvieron haciendo la escena «una y otra vez durante doce horas». «Al final cogí al buitre por el cuello con los dientes y le pegué un mordisco... Finalmente esa escena entró en la película», contó el propio actor, que reconoció que «nada habría sido posible sin Conan, que me lanzó al estrellato.\n\n(Disponível em: https://www.abc.es/play/cine/noticias/abci-guardia-civil-ocupo-rodaje-conan-barbaro-pleno-golpe-estado-23-f-201808300031_noticia.html. Acesso em: 30 out. 2022.)",
+   "fontes": [],
+   "imagens": [],
+   "questoes": [
+    "5-ESP"
+   ]
+  },
+  "GAF": {
+   "texto": "A questão **06** refere-se ao seguinte texto:\n\n[1] Pare para pensar: você sabe qual é a marca de seu carro? E qual o fabricante do computador **que você tem em casa?** [2] Então por que, quando você compra um apartamento, você não sabe o nome da construtora? [...]. [3] Verifique o histórico **de quem está construindo seu imóvel**, veja **suas** credenciais, pergunte, pesquise. [4] E a Gafisa ajuda você a fazer isso: acesse www.gafisa.com.br/comprasegura ou pegue **sua** versão de bolso em um dos estandes da Gafisa. [5] Lá você vai encontrar todas as perguntas **que você precisa fazer** e todas as respostas **que deve ouvir**. [6] E vai descobrir por que um Gafisa é, e sempre será, um Gafisa. [7] Acesse www.gafisa.com.br/comprasegura\n\n(Fonte: *Folha de S. Paulo* – Caderno Dinheiro, p. B 20, 29/11/2008. [grifos nossos] Disponível em: https://acervo.folha.com.br/leitor.do?numero=17736&anchor=5209214&origem=busca&originURL=&pd=5359439939071446f27a-3c7a1068d137. Acesso em: 31 out. 2022)",
+   "fontes": [],
+   "imagens": [],
+   "questoes": [
+    "6",
+    "7"
+   ]
+  },
+  "CHG": {
+   "texto": "As questões **13** e **14** tomam como referência a seguinte charge:\n\n{{img:1}}\n\n(Fonte: *Folha de S. Paulo*, Caderno E, p. 16, 28/08/2010. Disponível em: https://acervo.folha.com.br/Acesso em: 30 out. 2022)",
+   "fontes": [],
+   "imagens": [
+    {
+     "id": 1,
+     "arquivo": "img/T10_img1.png"
+    }
+   ],
+   "questoes": [
+    "13",
+    "14"
    ]
   }
  },
