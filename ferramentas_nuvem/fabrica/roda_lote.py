@@ -92,17 +92,19 @@ def gabarito():
         if CAT[pid].get("vestibular") in ("PUC-RJ","PUC-RS"):   # PUC-RJ: o gabarito vem marcado no PDF "com gabarito" do próprio vestibular (mutirao_pucrj/gabaritos/<PID>.json: 00_normaliza.py p/ 2021-22, 01_gabaritos_2023_2024.py)
             _gj=f"{FA}/mutirao_{'pucrj' if CAT[pid]['vestibular']=='PUC-RJ' else 'pucrs'}/gabaritos/{pid}.json"
             if not os.path.exists(_gj): P[pid].update(estado="vermelha",motivo="PUC-RJ/PUC-RS: sem gabarito lido do oficial"); continue
-            gg=json.load(open(_gj))["gab"]; _num={x["numero"] for x in qs}
+            gg=json.load(open(_gj))["gab"]
+            _ch=lambda x:(str(x["numero"])+{"espanhol":"-ESP","inglês":"-ING"}[x["idioma"]]) if x.get("idioma") in ("espanhol","inglês") and (str(x["numero"])+{"espanhol":"-ESP","inglês":"-ING"}[x["idioma"]]) in gg else str(x["numero"])   # PUC-RS 2021+: Espanhol/Ingles repetem 1-10
+            _num={_ch(x) for x in qs}
             for x in qs:
-                o=gg.get(str(x["numero"]))
+                o=gg.get(_ch(x))
                 if o is not None:
                     x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
                     x["alertas"]=[w for w in x.get("alertas",[]) if w not in ("sem gabarito","sem gabarito (resposta esperada)")]
             json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
             P[pid]["gabarito"]={"leitor":"gab_pucrj/gab_pucrs (gabarito do vestibular)","chaves":len(gg),"conferidas":len(qs),"divergencias":[]}
-            P[pid]["nao_extraidas"]=sorted(int(k) for k in gg if int(k) not in _num)
-            _sl=[x for x in qs if x.get("formato")!="objetiva" and gg.get(str(x["numero"]))]
-            P[pid]["sem_letra"]=[x["id"] for x in _sl]; P[pid]["sem_letra_oficial"]={x["id"]:gg[str(x["numero"])] for x in _sl}
+            P[pid]["nao_extraidas"]=sorted(int(k.split("-")[0]) for k in gg if k not in _num)
+            _sl=[x for x in qs if x.get("formato")!="objetiva" and gg.get(_ch(x))]
+            P[pid]["sem_letra"]=[x["id"] for x in _sl]; P[pid]["sem_letra_oficial"]={x["id"]:gg[_ch(x)] for x in _sl}
             continue
         if not g and pid in ("P9578","P9600"): g="P9572"   # UNICAMP 2018/2027: gabarito vem do site da Comvest (gab_unicamp.EXTRA/IMAGEM)
         if not g: P[pid].update(estado="vermelha",motivo="sem gabarito ligado no catálogo"); continue

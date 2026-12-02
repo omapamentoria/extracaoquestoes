@@ -2126,6 +2126,9 @@ def novo_bloco():
     return {"partes": [], "paginas": set(), "caixas": collections.defaultdict(list)}
 
 ordem_idioma = []; passagem = 0
+PUCRS20 = P.get("vestibular") == "PUC-RS" and str(P.get("ano") or "0") >= "2020"
+def _pucrs_idi(n):    # PUC-RS 2020+: Espanhol (1-10) e depois Ingles (1-10): o 2o bloco comeca depois que ja existe a questao 10
+    return None if n > 10 else ("inglês" if any(q_["numero"] >= 10 for q_ in questoes) else "espanhol")
 if P.get("vestibular") == "UECE":       # 3 linguas em sequencia (espanhol, frances, ingles) na faixa de "Lingua Estrangeira (08 questoes: 78-85)" da capa
     _cv0 = subprocess.run(["pdftotext", "-l", "3", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
     _m0 = re.search(r"(?is)l[íi]ngua\s+estrangeira\s*\(\s*\d+\s*quest\S*\s*:\s*(\d+)\s*[-–]\s*(\d+)", _cv0)
@@ -2166,7 +2169,7 @@ for i_it, it in enumerate(itens):
         if re.fullmatch(r"(?i)\W*(espa[çc]o\s+(reservado\s+)?(para|de)\s+)?rascunho\W*", t):
             l["uso"] = "rascunho"; continue          # area de rascunho do caderno: nao e conteudo
         if P.get("vestibular") == "UFT" and re.fullmatch(r"(?i)\W*PROVA\s+DE\s+L[ÍI]NGUA\s+(inglesa|espanhola)\W*", t): l["uso"] = "titulo de idioma"; ult_linha, ult_it = l, it; continue
-        mu = re.fullmatch(r"(?i)\W*L[ÍI]NGUA\s+(espanhola|francesa|inglesa)\W*", t) if P.get("vestibular") == "UECE" and iniciou else None
+        mu = re.fullmatch(r"(?i)\W*L[ÍI]NGUA\s+(espanhola|francesa|inglesa)\W*", t) if (P.get("vestibular") == "UECE") and iniciou else None
         if mu:      # UECE: a mesma faixa de questoes (ex.: 78-85) vem em 3 linguas, uma depois da outra
             lg = {"e": "espanhol", "f": "francês", "i": "inglês"}[mu.group(1)[0].lower()]
             if lg not in ordem_idioma:
@@ -2202,7 +2205,7 @@ for i_it, it in enumerate(itens):
         if PERFIL == "enem" and n_cab is not None:
             n = n_cab; m = RE_Q_ENEM.match(t) if ESTILO_Q != "questao_nb" else RE_Q_ENEM.match(junta_dig(t))
             if faixa_idioma and not (faixa_idioma[0] <= n <= faixa_idioma[1]): idioma = None
-            atual = {"numero": n, "area": area, "idioma": (idioma if faixa_idioma and faixa_idioma[0] <= n <= faixa_idioma[1] else None), **novo_bloco()}
+            atual = {"numero": n, "area": area, "idioma": (_pucrs_idi(n) if PUCRS20 else (idioma if faixa_idioma and faixa_idioma[0] <= n <= faixa_idioma[1] else None)), **novo_bloco()}
             questoes.append(atual); base_atual = None
             atual["caixas"][it["pg"]].append([l["x0"], l["top"], l["x1"], l["bottom"]])
             resto = (t if ESTILO_Q != "questao_nb" else junta_dig(t))[m.end():].strip() if m else ""
@@ -2236,7 +2239,7 @@ for i_it, it in enumerate(itens):
                 if recomeco: passagem += 1
                 # um numero pode faltar (nao existe como texto): a questao seguinte nao se perde (fica em "numeros faltando")
                 if (esperado is None and n == PRIMEIRA_Q) or n == esperado or (esperado is not None and n == esperado + 1) or recomeco:
-                    atual = {"numero": n, "area": area, "idioma": idioma_de(n), **novo_bloco()}; questoes.append(atual); esperado = n + 1
+                    atual = {"numero": n, "area": area, "idioma": (_pucrs_idi(n) if PUCRS20 else idioma_de(n)), **novo_bloco()}; questoes.append(atual); esperado = n + 1
                     atual["base_ref"] = base_atual["id"] if base_atual is not None and not base_atual.get("congelado") and base_atual["partes"] else None
                     if base_atual is not None: base_atual["congelado"] = True
                     if re.fullmatch(r"(\{\s*)?((?i:quest[ãa]o)\s+)?0*\d{1,3}\s*[.)–-]?(\s*\})?", t): l["uso"] = "cabecalho da questao"   # so o numero

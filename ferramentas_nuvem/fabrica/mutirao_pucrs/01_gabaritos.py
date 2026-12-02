@@ -13,8 +13,13 @@ def baixa(c):
     return f
 cache={}
 BLOCO={(1,'FIS'):(1,10),(1,'BIO'):(11,20),(1,'POR'):(21,30),(2,'QUI'):(1,10),(2,'GEO'):(11,20),(2,'HIS'):(21,30),(2,'LIT'):(31,40),(2,'MAT'):(41,50),(2,'ESP'):(51,60),(2,'ING'):(51,60)}
+import gab_pucrs_2124 as G2
 for a in AJ:
     g=a["gabarito_ids"]
+    if int(a["ano"])>=2021:
+        f=baixa(CAT[g]); A=G2.le_A(f); B=G2.le_B(f)
+        if A!=B or len(A)!=80: print("DIVERGE/INCOMPLETO",g,len(A),len(B)); continue
+        json.dump({"gab":A,"fonte":CAT[g]["arquivo"],"leituras":"pdftotext-layout == pdfplumber"},open(f"{D}/gabaritos/{a['id']}.json","w"),ensure_ascii=False,indent=1); continue
     if g not in cache:
         f=baixa(CAT[g]); A=G.le_A(f); B=G.le_B(f)
         if A!=B: print("DIVERGE",g,[k for k in set(A)|set(B) if A.get(k)!=B.get(k)][:10]); cache[g]=None

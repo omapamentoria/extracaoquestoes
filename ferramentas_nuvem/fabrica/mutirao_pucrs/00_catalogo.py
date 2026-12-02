@@ -8,10 +8,15 @@ GAB1D={"2014":"P6862","2015":"P6884"}
 for d in base:
     if d["papel"]!="prova": continue
     m=re.search(r"PUC-RS_(\d{4})(?:_V(\d))?_(\d)D_",d["arquivo"])
-    if not m or not 2011<=int(m.group(1))<=2015: continue
+    if not m or not 2011<=int(m.group(1))<=2016: continue
     ano,v,dia=m.group(1),m.group(2),m.group(3)
-    x=dict(d); x["edicao"]={"1":"verão","2":"inverno"}[v]; x["dia"]=dia
+    if ano=="2016" and v=="2": continue   # 2016 V2: sem gabarito proprio no Drive (o unico gabarito e o do caderno V1): fora
+    x=dict(d); x["edicao"]="regular" if ano=="2016" else {"1":"verão","2":"inverno"}[v]; x["dia"]=dia
     if not x["gabarito_ids"]: x["gabarito_ids"]=GAB1D[ano]
     out.append(x)
+# 2021-2024: prova unica (Medicina) de 80 questoes (Espanhol 1-10 / Ingles 1-10 / 11-70); gabarito do vestibular de VERAO
+for d in base:
+    if d["papel"]=="prova" and d["id"] in ("P6958","P6960","P6962","P6965"):
+        x=dict(d); x["edicao"]="verão"; x["dia"]="1"; out.append(x)
 json.dump(out,open(R+"/_banco/catalogo_drive2/2117_pucrs_ajustes.json","w"),ensure_ascii=False,indent=1)
 print(len(out),"provas ajustadas")
