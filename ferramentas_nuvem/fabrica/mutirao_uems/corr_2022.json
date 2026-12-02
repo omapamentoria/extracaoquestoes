@@ -1,15 +1,10 @@
 {
  "P8523-Q010": {
   "motivo": "lido na página 5: o extrator colou no enunciado o texto-base e as questões 02 a 09 (espanhol, português) da prova; o enunciado real da questão 10 é só o parágrafo “Há, no texto, um enunciado...”; alternativas A–E conferidas; imagem 1 (quadrinho da Mafalda, de outra questão) removida; o texto-base é o de 09 a 11, transcrito em P8523.json (_tb T9)",
-  "statement_sub": [
-   [
-    "(?s)\\A.*\\Z",
-    "Há, no texto, um enunciado que, embora compatível com a situação comunicativa em que é empregado, pode ser considerado um erro se levarmos em conta o papel social de quem o produz. Em qual alternativa se identifica esse enunciado?"
-   ]
-  ],
   "remove_imagens": [
    1
-  ]
+  ],
+  "enunciado_proprio": "Há, no texto, um enunciado que, embora compatível com a situação comunicativa em que é empregado, pode ser considerado um erro se levarmos em conta o papel social de quem o produz. Em qual alternativa se identifica esse enunciado?"
  },
  "P8523-Q017": {
   "motivo": "lido no recorte: polinômio x²−36 com x>6, perímetro 64 m e alternativas em m² (imagens pequenas viraram texto)",

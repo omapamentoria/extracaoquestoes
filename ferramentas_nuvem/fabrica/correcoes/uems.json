@@ -1,1 +1,595 @@
-{}
+{
+ "P8521-Q004-ESP": {
+  "motivo": "lido no recorte: a questão de espanhol é só 'Assinale a alternativa em que o verbo VENIR se conjuga no Modo Potencial.' (o texto/questão 04 de inglês e as alternativas tinham sido colados no enunciado; vão para a transcrição 4-ING); alternativa B é 'en los' (estava 'em los') e C é 'una' (estava 'uma'); fonte BUENO fica depois da alternativa E, como no impresso",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Assinale a alternativa em que o verbo VENIR se conjuga no Modo Potencial."
+   ]
+  ],
+  "alternativas": {
+   "B": "“Las luces vendrían a reflejarse en los torsos sudados”.",
+   "C": "“Viene una taza de maravilloso caldo de oro”."
+  },
+  "apos_alternativas": "{{fonte:1}}",
+  "fontes": [
+   "BUENO, Salvador. **Leyendas cubanas**. La Habana: Aurelia Internacional S.A/Ediciones Cubanas, 2016. p. 23."
+  ]
+ },
+ "P8521-Q008": {
+  "motivo": "lido na página 6: 'Super-heróis' e 'inicia-se' têm hífen de verdade (conferido); versos 2-3 e 11-12 estavam quebrados/colados: verso 2 é 'O TIO PATINHAS TENTOU GANHAR MINHA CABEÇA', 12 é 'DEVE SABER DE PERTO A CONDIÇÃO DA GENTE'; alternativas conferidas no recorte",
+  "statement_sub": [
+   [
+    "MINHA\\n\\nCABEÇA",
+    "MINHA CABEÇA"
+   ],
+   [
+    "SERTÃO 12 DEVE",
+    "SERTÃO  \n12 DEVE"
+   ],
+   [
+    "CONDIÇÃO DA\\n\\nGENTE",
+    "CONDIÇÃO DA GENTE"
+   ]
+  ]
+ },
+ "P8521-Q017": {
+  "motivo": "lido no recorte: função f(x) = a + b·cos(cx), D_f = [0; 4], Im_f = [–1; 3]; E = (a·b)/c · π; gráfico mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura seguinte representa um período da função \\( f(x) = a + b \\cdot \\cos(cx) \\), com \\( c > 0 \\), de domínio \\( D_f = [0; 4] \\) e conjunto imagem \\( Im_f = [-1; 3] \\).\n\n{{img:1}}\n\nSendo assim, o valor da expressão \\( E = \\dfrac{a \\cdot b}{c} \\cdot \\pi \\) é:"
+   ]
+  ]
+ },
+ "P8521-Q019": {
+  "motivo": "lido no recorte: 'circunferência λ′ de centro em A e raio R′ = OB' (símbolos λ′ e R′ não saíram do PDF); o contexto (O = (0; 0), A = (3; 3), B = (0; yB), circunferência λ) é o texto-base compartilhado com a Q18 (página 9), fora do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma equação da circunferência \\( \\lambda' \\) de centro em \\( A \\) e raio \\( R' = OB \\) é:"
+   ]
+  ]
+ },
+ "P8521-Q020": {
+  "motivo": "lido no recorte: enunciado e alternativas (8π, 15π, 16π, 17π, 34π cm) conferem com o impresso"
+ },
+ "P8521-Q021": {
+  "motivo": "lido no recorte: z1, z2, z3 com índices; z2 − 2z3 = 1 − i; |z1| e θ3 (argumento de z3); alternativas A |z1| = 2, B θ3 = π/4, C |z1| = √2, D |z1|θ3 = π, E θ3/|z1| = (√2/2)π",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere os números complexos \\( z_1 \\), \\( z_2 \\) e \\( z_3 \\), tais que \\( z_1 + z_2 = 2 \\), \\( z_1 + z_3 = 1 \\) e \\( z_2 - 2z_3 = 1 - i \\), onde \\( i \\) é a unidade imaginária (\\( i^2 = -1 \\)).\n\nSendo \\( |z_1| \\) e \\( \\theta_3 \\), respectivamente, o módulo de \\( z_1 \\) e o argumento (em radianos) de \\( z_3 \\), então:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( |z_1| = 2 \\).",
+   "B": "\\( \\theta_3 = \\pi/4 \\).",
+   "C": "\\( |z_1| = \\sqrt{2} \\).",
+   "D": "\\( |z_1|\\,\\theta_3 = \\pi \\).",
+   "E": "\\( \\dfrac{\\theta_3}{|z_1|} = \\dfrac{\\sqrt{2}}{2}\\,\\pi \\)."
+  }
+ },
+ "P8521-Q023": {
+  "motivo": "lido no recorte: tabela confere (cabeçalho Calça/Blusa/Bolsa e nomes em negrito; os números das células NÃO estão em negrito no impresso: tirei o negrito); valores e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\| \\*\\*Ana\\*\\* \\| \\*\\*3\\*\\* \\| \\*\\*4\\*\\* \\| \\*\\*0\\*\\* \\|",
+    "| **Ana** | 3 | 4 | 0 |"
+   ],
+   [
+    "\\| \\*\\*Bia\\*\\* \\| \\*\\*0\\*\\* \\| \\*\\*5\\*\\* \\| \\*\\*1\\*\\* \\|",
+    "| **Bia** | 0 | 5 | 1 |"
+   ],
+   [
+    "\\| \\*\\*Cléo\\*\\* \\| \\*\\*1\\*\\* \\| \\*\\*0\\*\\* \\| \\*\\*2\\*\\* \\|",
+    "| **Cléo** | 1 | 0 | 2 |"
+   ]
+  ]
+ },
+ "P8521-Q024": {
+  "motivo": "lido no recorte: O (centro) e C (ponto em AB) são letras de figura que não saíram do PDF; figura mantida (2x e x indicados na figura); alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir representa um hexágono regular. O ponto \\( O \\) é o centro do hexágono, e \\( A \\) e \\( B \\) são dois dos vértices.\n\n{{img:1}}\n\nO ponto \\( C \\) divide o segmento \\( AB \\) na proporção 1:2. Assim, o ângulo \\( A\\hat{O}C \\) é igual a:"
+   ]
+  ]
+ },
+ "P8521-Q025": {
+  "motivo": "lido no recorte: matriz A quadrada de ordem 3 com det = 12; expressão det(y · Aᵗ · A⁻¹) = 8; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A utilização de matrizes e determinantes é largamente aplicada no estudo de sistemas lineares. Assim sendo, utilizando as propriedades das matrizes e determinantes e sabendo que uma matriz \\( A \\) quadrada de ordem 3 tem determinante igual a 12, o valor de \\( y \\) na expressão \\( \\det(y \\cdot A^{t} \\cdot A^{-1}) = 8 \\) é:"
+   ]
+  ]
+ },
+ "P8521-Q026": {
+  "motivo": "lido no recorte (ampliado 3x): ângulo de 60°, largura ℓ; alternativas A 2ℓ√3/3, B ℓ(√3+1)/3, C ℓ(2√3+3)/3, D ℓ(√3−1)/3, E ℓ(2√3−3)/3",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um rio de margens paralelas, um nadador que pretende atravessá-lo de uma margem para a outra, perpendicularmente a elas, deve nadar fazendo um ângulo de \\( 60^\\circ \\) em relação à margem de onde ele sai, devido à correnteza do rio.\n\nConsiderando a largura do rio igual a \\( \\ell \\), caso não existisse correnteza e o nadador continuasse a nadar com o mesmo ângulo, ele teria percorrido um comprimento a mais de:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( \\dfrac{2\\ell\\sqrt{3}}{3} \\).",
+   "B": "\\( \\dfrac{\\ell(\\sqrt{3}+1)}{3} \\).",
+   "C": "\\( \\dfrac{\\ell(2\\sqrt{3}+3)}{3} \\).",
+   "D": "\\( \\dfrac{\\ell(\\sqrt{3}-1)}{3} \\).",
+   "E": "\\( \\dfrac{\\ell(2\\sqrt{3}-3)}{3} \\)."
+  }
+ },
+ "P8521-Q027": {
+  "motivo": "lido no recorte: 'Considere π = 3'; figura mantida; alternativas em cm³ conferem",
+  "statement_sub": [
+   [
+    "Considere\\s+\\(cid:27\\) = 3\\.",
+    "Considere \\( \\pi = 3 \\)."
+   ]
+  ]
+ },
+ "P8521-Q029": {
+  "motivo": "lido no recorte: f: ℝ → ℝ por partes (2x² − 8 se x < 2; x² + 7x + 10 se x ≥ 2) e equação f(x) = 0",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere \\( f(x): \\mathbb{R} \\to \\mathbb{R} \\), definida por:\n\n\\( f(x)=\\begin{cases} 2x^2 - 8, & \\text{se } x < 2 \\\\ x^2 + 7x + 10, & \\text{se } x \\ge 2 \\end{cases} \\)\n\nAssim, a equação \\( f(x) = 0 \\) possui:"
+   ]
+  ]
+ },
+ "P8521-Q030": {
+  "motivo": "lido no recorte da página 12: enunciado e alternativas A–E conferem; o cabeçalho 'CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS' (faixa da página) estava colado na alternativa E, e as alternativas B–E da questão 31 (coluna da direita) estavam coladas depois: saem daqui e vão para a Q031",
+  "alternativas": {
+   "E": "32%."
+  },
+  "apos_alternativas": ""
+ },
+ "P8521-Q031": {
+  "motivo": "lido no recorte da página 12: faltavam as alternativas B–E (estavam coladas no fim da Q030); A–E conforme impresso; tabela (imagem) mantida",
+  "alternativas": {
+   "A": "I=Epistasia de um dos alelos; II=Cães labradores com pedigree.",
+   "B": "I=Alelos mutagênicos; II=Doenças multifatoriais do sistema sanguíneo.",
+   "C": "I=Variação da dominância de alelos recessivos; II=Fibrose cística irregular.",
+   "D": "I=Herança poligênica recessiva de alelos múltiplos; II=Distrofia Muscular Duchenne.",
+   "E": "I=Dominância incompleta de ambos os alelos; II=Alelos do grupo sanguíneo ABO I<sup>A</sup>, I<sup>B</sup>, i."
+  }
+ },
+ "P8521-Q036": {
+  "motivo": "lido no recorte: 30.000 m³/s, desnível de 20 m, g = 10 m/s², densidade da água 1 g/cm³ (unidades não saíram do PDF); gráfico e fonte mantidos",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia atentamente as informações a seguir.\n\n{{img:1}}\n\n{{fonte:1}}\n\nConsidere, para efeito de cálculo, que na usina de Ilha Solteira existem 20 unidades geradoras de energia elétrica de igual potência. A vazão total das unidades é igual a \\( 30.000\\ m^3/s \\), de um desnível até a turbina de \\( 20\\ m \\). A aceleração da gravidade local é igual a \\( 10\\ m/s^2 \\); a densidade da água \\( 1\\ g/cm^3 \\). Sendo assim, o rendimento da Hidrelétrica de Ilha Solteira é de aproximadamente:"
+   ]
+  ]
+ },
+ "P8521-Q039": {
+  "motivo": "lido no recorte: 'gavião-real' é palavra composta (hífen mantido); enunciado e alternativas conferem com o impresso"
+ },
+ "P8521-Q046": {
+  "motivo": "lido no recorte: 'Fonte: https://pt.climate-data.org/' é legenda da figura (fica); alternativa B traz 'cm chuvas' (erro impresso, mantido); enunciado e alternativas conferem"
+ },
+ "P8521-Q060": {
+  "motivo": "lido no recorte e na página 21-22: a questão continua na página seguinte; transcrito enunciado completo e alternativas A–E (que o extrator não achou)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“A Ferrovia Noroeste do Brasil (NOB) nasceu sob o signo da defesa do Estado Nacional e da expansão das relações capitalistas para a fronteira Oeste brasileira. Os trilhos ressignificaram a dinâmica política no Sul de Mato Grosso e transformaram o espaço[...]. Pelo trem não chegavam apenas mercadorias, mas ideias, informações e, principalmente, pessoas” (TRUBILIANO, 2015).\n\nA implantação da Estrada de Ferro NOB em Campo Grande, em 1914, propiciou transformações nos aspectos políticos, socioespaciais e econômicos no território do sul do Mato Grosso. Em relação à dinâmica socioespacial, podemos destacar o:"
+   ]
+  ],
+  "alternativas": {
+   "A": "aparecimento de cidades, impulsionando o crescimento de outras, como Campo Grande.",
+   "B": "surgimento da lavoura de soja, especificamente na região sul.",
+   "C": "aparecimento de indústrias de tecnologias de informação.",
+   "D": "surgimento do complexo agroindustrial de suinocultura.",
+   "E": "surgimento da bovinocultura de corte e de leite."
+  }
+ },
+ "P8525-Q001-ESP": {
+  "motivo": "lido no recorte: a questão de espanhol é só 'Observe os trechos extraídos do texto e assinale a alternativa que contenha um caso de apócope em adjetivo.'; o texto de inglês (Texto I) e as questões 01-02 de inglês tinham sido colados no enunciado e vão para a transcrição; alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe os trechos extraídos do texto e assinale a alternativa que contenha um caso de apócope em adjetivo."
+   ]
+  ],
+  "fontes": []
+ },
+ "P8525-Q002-ESP": {
+  "motivo": "lido no recorte: a questão de espanhol é só 'Assinale a alternativa que contenha um exemplo, extraído do texto, de “heterogenérico”.'; texto e questões de inglês colados no enunciado saem (vão para a transcrição); alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Assinale a alternativa que contenha um exemplo, extraído do texto, de “heterogenérico”."
+   ]
+  ],
+  "fontes": []
+ },
+ "P8525-Q003-ESP": {
+  "motivo": "lido no recorte: enunciado é a sinopse de 'Durante la tormenta' + 'Sobre o texto, é correto afirmar que:'; o texto Online games e a questão 03 de inglês estavam colados no início e saem (vão para a transcrição); alternativas conferem (próprio sem hífen)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a sinopse a seguir:\n\nDurante la tormenta (Oriol Paulo, 2018)\n\nLa película narra cómo una interferencia entre dos tiempos provoca un inquietante efecto mariposa. A consecuencia de esa incidencia, Vera, una madre felizmente casada, tiene la posibilidad de salvar la vida de un chico que vivió en su casa 25 años antes. Pero las consecuencias de su buena acción provocan una reacción en cadena que hace que despierte en una nueva realidad donde su hija nunca ha nacido y su marido ni siquiera la conoce. En una carrera contrarreloj, tendrá que encontrar qué pieza lo cambió todo cuando salvó la vida al chico, a la vez que irá descubriendo, desde su nuevo rol, que su antigua vida quizá no era más que un espejismo.\n\n{{fonte:1}}\n\nSobre o texto, é correto afirmar que:"
+   ]
+  ],
+  "fontes": [
+   "Disponível em: https://www.ecartelera.com/peliculas/mirage/ Acesso em: 27 out. 2022"
+  ]
+ },
+ "P8525-Q006": {
+  "motivo": "lido no recorte e na página 5: o enunciado estava misturado com texto/questões de inglês (04, 05), outra coluna e a questão 07; Q06 = texto da Gafisa (trechos sublinhados 'grifos nossos' em negrito) + 'Com base na leitura global...'; alternativas A–E completas, sem hífens de quebra",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A questão **06** refere-se ao seguinte texto:\n\n[1] Pare para pensar: você sabe qual é a marca de seu carro? E qual o fabricante do computador **que você tem em casa?** [2] Então por que, quando você compra um apartamento, você não sabe o nome da construtora? [...]. [3] Verifique o histórico de **quem está construindo seu imóvel**, veja suas credenciais, pergunte, pesquise. [4] E a Gafisa ajuda você a fazer isso: acesse www.gafisa.com.br/comprasegura ou pegue **sua** versão de bolso em um dos estandes da Gafisa. [5] Lá você vai encontrar todas as perguntas **que você precisa fazer** e todas as respostas **que deve ouvir**. [6] E vai descobrir por que um Gafisa é, e sempre será, um Gafisa. [7] Acesse www.gafisa.com.br/comprasegura\n\n(Fonte: *Folha de S. Paulo* – Caderno Dinheiro, p. B 20, 29/11/2008. [grifos nossos] Disponível em: https://acervo.folha.com.br/leitor.do?numero=17736&anchor=5209214&origem=busca&originURL=&pd=5359439939071446f27a-3c7a1068d137. Acesso em: 31 out. 2022)\n\nCom base na leitura global do texto e na análise de sua organização e sua progressão textual e dos recursos linguísticos empregados, assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Em [2], a palavra “Então” foi empregada em seu sentido temporal de ‘agora’, associada ao uso das formas verbais no presente.",
+   "B": "Em [5], os verbos “precisar” e “dever” são empregados como sinônimos: ambos pressupõem a obrigatoriedade das ações do interlocutor/leitor.",
+   "C": "Nos enunciados interrogativos de [1], fica pressuposto um sentido de constatação, comprovado em [2]: o interlocutor é conhecedor das marcas em questão.",
+   "D": "Em [1] e [2], os enunciados interrogativos estão empregados com sua função própria: buscar uma resposta ou ativar conhecimentos prévios do interlocutor/leitor.",
+   "E": "Os pronomes “você” (6 ocorrências), “sua” (em [4]) e “suas” (em [3]) remetem a um elemento referenciado dentro do texto, e seu uso sugere proximidade entre locutor e interlocutor/leitor."
+  },
+  "fontes": []
+ },
+ "P8525-Q027": {
+  "motivo": "lido no recorte: seno de 13π/4 e cosseno de 1140º; as 5 imagens eram só a fração 13π/4 (transcritas em KaTeX) e o enunciado estava embaralhado; alternativas A–E completas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O professor Aristeu solicitou que os alunos calculassem o valor de seno \\( \\dfrac{13\\pi}{4} \\) e de cosseno de 1140º e, que após efetuarem os cálculos, marcassem sobre o ciclo trigonométrico as respectivas localizações. Mariana prontamente respondeu de maneira correta, relatando ao professor Aristeu o que está expresso na alternativa:"
+   ]
+  ],
+  "alternativas": {
+   "A": "O ponto referente ao seno \\( \\dfrac{13\\pi}{4} \\) está localizado no 3º quadrante do círculo trigonométrico, enquanto o cosseno de 1140º está localizado no primeiro quadrante.",
+   "B": "O ponto referente ao seno \\( \\dfrac{13\\pi}{4} \\) está localizado no 1º quadrante do círculo trigonométrico, enquanto o cosseno de 1140º está localizado no terceiro quadrante.",
+   "C": "O ponto referente ao seno \\( \\dfrac{13\\pi}{4} \\) está localizado no 1º quadrante do círculo trigonométrico, enquanto o cosseno de 1140º está localizado no quarto quadrante.",
+   "D": "O ponto referente ao seno \\( \\dfrac{13\\pi}{4} \\) está localizado no 4º quadrante do círculo trigonométrico, enquanto o cosseno de 1140º está localizado no primeiro quadrante.",
+   "E": "O ponto referente ao seno \\( \\dfrac{13\\pi}{4} \\) está localizado no 2º quadrante do círculo trigonométrico, enquanto o cosseno de 1140º está localizado no quarto quadrante."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P8525-Q029": {
+  "motivo": "lido no recorte: tabela (frequências 8 3 7 1 4 6 4 2 5 7 3; ganhos 19 36 21 33 25 32 30 17 18 20 23), enunciado e alternativas conferem com o impresso"
+ },
+ "P8525-Q045": {
+  "motivo": "lido no recorte e no PNG: a imagem 1 é a tabela inteira do rótulo (Composição química e características físico-químicas), mantida como figura; enunciado e alternativas conferem"
+ },
+ "P8525-Q055": {
+  "motivo": "lido na página 20: o enunciado deste pendente era o da questão 54 (charge Toyotismo + alternativas), colado pelo extrator; a Q55 é 'O franquismo se caracterizou por:' com as alternativas A–E já extraídas (conferidas, hífens de quebra juntados); a charge/fonte/alternativas da Q54 vão para a transcrição 54",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O franquismo se caracterizou por:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "fontes": []
+ },
+ "P8525-Q058": {
+  "motivo": "lido no recorte da página 21: '(Fonte: https://veja.abril.com.br/cultura/anita)' é legenda da figura (fica); alternativa E traz 'desvalorizada' (impresso, mantido); enunciado e alternativas conferem"
+ },
+ "P8523-Q010": {
+  "motivo": "lido na página 5: o extrator colou no enunciado o texto-base e as questões 02 a 09 (espanhol, português) da prova; o enunciado real da questão 10 é só o parágrafo “Há, no texto, um enunciado...”; alternativas A–E conferidas; imagem 1 (quadrinho da Mafalda, de outra questão) removida; o texto-base é o de 09 a 11, transcrito em P8523.json (_tb T9)",
+  "remove_imagens": [
+   1
+  ],
+  "enunciado_proprio": "Há, no texto, um enunciado que, embora compatível com a situação comunicativa em que é empregado, pode ser considerado um erro se levarmos em conta o papel social de quem o produz. Em qual alternativa se identifica esse enunciado?"
+ },
+ "P8523-Q017": {
+  "motivo": "lido no recorte: polinômio x²−36 com x>6, perímetro 64 m e alternativas em m² (imagens pequenas viraram texto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A área de um terreno na forma retangular é expressa pelo polinômio \\( x^2-36 \\), com \\( x>6 \\). Ao fatorar o polinômio, encontram-se as medidas dos seus lados. Se o perímetro do retângulo é \\( 64\\ m \\), então sua área é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( 256\\ m^2 \\).",
+   "B": "\\( 220\\ m^2 \\).",
+   "C": "\\( 64\\ m^2 \\).",
+   "D": "\\( 36\\ m^2 \\).",
+   "E": "\\( 16\\ m^2 \\)."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P8523-Q019": {
+  "motivo": "lido no recorte: “o valor de x + y é” era imagem pequena; alternativa A = “40 m.”; figura (círculo, pontos A–F) mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na cidade de Cassilândia, Glauber mora próximo da praça circular, conforme a ilustração a seguir:\n\n{{img:1}}\n\nAs distâncias medidas, em metros, da casa de Glauber (ponto A) a cinco pontos da praça estão representadas na ilustração. Assim, o valor de \\( x+y \\) é:"
+   ]
+  ],
+  "alternativas": {
+   "A": "40 m."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8523-Q020": {
+  "motivo": "lido no recorte: a imagem 1 trazia, além da figura, o texto “As ruas r, s e t são segmentos de retas paralelas... valor de y/x é”; texto transcrito e figura recortada à parte (rótulos 3x, 12, 4, x + 6, y)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Cinco ruas de Campo Grande estão representadas na figura a seguir:\n\n{{imgx:1}}\n\nAs ruas \\( r, s \\) e \\( t \\) são segmentos de retas paralelas e são cortadas pelas ruas \\( m \\) e \\( n \\), que são segmentos de retas transversais. Assim, o valor de \\( \\dfrac{y}{x} \\) é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q020_fig.png"
+  ]
+ },
+ "P8523-Q021": {
+  "motivo": "lido no recorte: alternativas eram imagem (26,6̄%; 40%; 60%; 73,3̄%; 100%, com traço de dízima periódica sobre o 6 e o 3); figura das bolas mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma urna, são colocadas as bolas numeradas conforme a figura a seguir:\n\n{{img:1}}\n\nA probabilidade de se tirar, ao acaso, uma bola numerada com um número múltiplo de 2 e 3 é de:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( 26{,}\\overline{6}\\% \\).",
+   "B": "\\( 40\\% \\).",
+   "C": "\\( 60\\% \\).",
+   "D": "\\( 73{,}\\overline{3}\\% \\).",
+   "E": "\\( 100\\% \\)."
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8523-Q023": {
+  "motivo": "lido no recorte: as alternativas NÃO são idênticas (o extrator perdeu os números): A) −2, B) −1, C) 0, D) 1, E) 2; enunciado “(f∘g − g∘f)(−1)” era fórmula; gráfico mantido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir representa o gráfico de duas funções reais \\( f, g \\).\n\n{{img:1}}\n\nCom base nos dados da figura, qual o valor para \\( (f \\circ g - g \\circ f)(-1) \\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( -2 \\).",
+   "B": "\\( -1 \\).",
+   "C": "\\( 0 \\).",
+   "D": "\\( 1 \\).",
+   "E": "\\( 2 \\)."
+  }
+ },
+ "P8523-Q024": {
+  "motivo": "lido no recorte: V(x)=π(25x³−65x²−29x−3), r(x)=5x+1; alternativas A–E eram fórmulas (o extrator só leu D/E truncadas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O volume de um cilindro é dado pelo polinômio \\( V(x)=\\pi(25x^3-65x^2-29x-3) \\) e o raio por \\( r(x)=5x+1 \\). Qual a altura do cilindro em função da variável \\( x \\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( h(x)=25x^2-30x+9 \\)",
+   "B": "\\( h(x)=5x^2-14x-3 \\)",
+   "C": "\\( h(x)=x^2-6x+9 \\)",
+   "D": "\\( h(x)=5x-3 \\)",
+   "E": "\\( h(x)=x-3 \\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P8523-Q025": {
+  "motivo": "lido no recorte: R$ 3.600,00 em 40 parcelas em PA, 30 pagas, um terço da dívida sem pagar; alternativas R$ 51,00 / 60,00 / 75,00 / 83,00 / 90,00 (eram imagens pequenas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um homem negociou uma dívida de R$ 3.600,00 em 40 parcelas mensais que formam uma Progressão Aritmética. Quando 30 parcelas foram pagas, ele morreu, deixando um terço da dívida sem pagar. Qual o valor da primeira parcela que foi paga?"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 51,00.",
+   "B": "R$ 60,00.",
+   "C": "R$ 75,00.",
+   "D": "R$ 83,00.",
+   "E": "R$ 90,00."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "P8523-Q026": {
+  "motivo": "lido no recorte: inequação 1+log₅(x²+1) ≥ log₅(ax²+4x+a), intervalo (A,B], alternativas 1. a 5. (tudo era imagem)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sobre logaritmos, considere a inequação a seguir:\n\n\\( 1+\\log_5(x^2+1) \\ge \\log_5(ax^2+4x+a) \\).\n\nO conjunto dos valores de \\( a \\), para os quais a inequação é válida para todo \\( x \\in \\mathbb{R} \\), é descrito na forma \\( (A,B] \\). Qual o valor de \\( B-A \\)?"
+   ]
+  ],
+  "alternativas": {
+   "A": "1.",
+   "B": "2.",
+   "C": "3.",
+   "D": "4.",
+   "E": "5."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8523-Q027": {
+  "motivo": "lido no recorte: 1 hexágono regular e 6 triângulos de lado 1 cm; alternativas 7√3/4, 3√3, 7√3/2, 6√3, 7√3 (fórmulas que o extrator perdeu); figura da estrela mantida",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Estrela de Davi, símbolo judaico, consiste em dois triângulos equiláteros iguais, mas de posições opostas com o mesmo baricentro, conforme mostra a figura a seguir:\n\n{{img:1}}\n\nA estrela é formada por \\( 1 \\) hexágono regular e \\( 6 \\) triângulos equiláteros nas pontas. Se os \\( 6 \\) triângulos das pontas possuem lados medindo \\( 1\\ \\mathit{cm} \\), qual a área da Estrela de Davi?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\( \\dfrac{7\\sqrt{3}}{4} \\)",
+   "B": "\\( 3\\sqrt{3} \\)",
+   "C": "\\( \\dfrac{7\\sqrt{3}}{2} \\)",
+   "D": "\\( 6\\sqrt{3} \\)",
+   "E": "\\( 7\\sqrt{3} \\)"
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P8523-Q028": {
+  "motivo": "lido no recorte: 25 funcionários; tabela (Até 10 | 3; De 10 até 20 | 10; De 20 até 30 | 6; De 30 até 40 | 6); alternativas 13,2 / 17,2 / 21 / 23 / 26 (eram imagens)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um escritório de advocacia, existem 25 funcionários. Cada funcionário viaja para o trabalho, todas as manhãs, em seu próprio carro. A distribuição dos tempos de condução (em minutos) da casa ao trabalho dos funcionários é apresentada no quadro a seguir:\n\n| Tempo de condução (minutos) | Funcionários |\n|---|---|\n| Até 10 | 3 |\n| De 10 até 20 | 10 |\n| De 20 até 30 | 6 |\n| De 30 até 40 | 6 |\n\nCom base nos dados do quadro, qual a média dos tempos de condução?"
+   ]
+  ],
+  "alternativas": {
+   "A": "13,2.",
+   "B": "17,2.",
+   "C": "21.",
+   "D": "23.",
+   "E": "26."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P8523-Q029": {
+  "motivo": "lido no recorte: alternativas são as letras das figuras: A., B., C., D., E. (o extrator leu pedaços da figura como alternativa); enunciado e figura conferidos",
+  "alternativas": {
+   "A": "A.",
+   "B": "B.",
+   "C": "C.",
+   "D": "D.",
+   "E": "E."
+  }
+ },
+ "P8523-Q030": {
+  "motivo": "lido no recorte: R$ 15.000,00 em dois esquemas A e B a 10% e 15% ao ano (juros simples), juros em dois anos R$ 3.500,00; alternativas R$ 2.500,00 a R$ 12.500,00 (imagens); título “CIÊNCIAS DA NATUREZA” é cabeçalho da próxima seção, removido",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um investidor aplicou a quantia de R$ 15.000,00 em dois esquemas de investimentos diferentes \\( A \\) e \\( B \\) a uma taxa de juros simples de 10% e 15% ao ano, respectivamente. Qual o valor investido no plano \\( B \\) se o valor total dos juros ganhos em dois anos foi de R$ 3.500,00?"
+   ]
+  ],
+  "alternativas": {
+   "A": "R$ 2.500,00.",
+   "B": "R$ 5.000,00.",
+   "C": "R$ 7.500,00.",
+   "D": "R$ 10.000,00.",
+   "E": "R$ 12.500,00."
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P8523-Q037": {
+  "motivo": "lido no recorte: “τ =” fica no meio de cada alternativa (o extrator jogou o símbolo para o fim); enunciado conferido, só sobrava “τ =” solto no fim",
+  "statement_sub": [
+   [
+    "\\n\\nτ =\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "Perfeitamente elástica e τ = 7,2 x 10<sup>8</sup>.",
+   "B": "Inelástica e τ = 3,5 x10<sup>7</sup>.",
+   "C": "Parcialmente elástica e τ = 5,2 x 10<sup>6</sup>.",
+   "D": "Inelástica e τ = 7,5 x 10<sup>5</sup>.",
+   "E": "Parcialmente elástica e τ = 5,0 x 10<sup>4</sup>."
+  }
+ },
+ "P8523-Q042": {
+  "motivo": "lido na página 16: o extrator misturou o texto com as letras D) e E) das estruturas; alternativas A–E são desenhos de moléculas com o nome impresso (IBUPROFENO, PARACETAMOL, ÁCIDO ACETIL SALICÍLICO, BENZOCAÍNA, Dipirona sódica) e foram recortadas; texto-base e comando reconstituídos na ordem impressa",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Prêmio Nobel de Química de 2021 foi para o alemão Benjamin List e para o norte-americano David MacMillan pelo desenvolvimento de uma nova ferramenta de construção de moléculas: **a organocatálise assimétrica**. Durante muito tempo, os cientistas pensavam que havia apenas dois tipos de catalisadores: os metais e as enzimas. Os organocatalisadores desenvolvidos, em geral, são moléculas pequenas, baratas, atóxicas, estáveis, comercialmente disponíveis ou fáceis de preparar. Isso traz muitas vantagens para o processo de catálise e para a sua aplicação. Mas por que se chama organocatálise assimétrica? Porque ela auxilia no preparo de **enantiômeros** de forma seletiva. Essa propriedade é extremamente importante na obtenção de produtos farmacêuticos.\n\n(Disponível em: <http://cfq.org.br/noticia/tema-vencedor-do-nobel-organocatalise-prepara-moleculas-de-forma-seletiva/>. Acesso em: 09 nov. 2021 adaptado.)\n\nCom base no texto, é correto afirmar que essa nova classe de catalisadores facilitará a obtenção do medicamento:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_A.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_B.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_C.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_D.png",
+   "/home/user/extracaoquestoes/_banco/questoes/UEMS/2022/P8523/img/X_Q042_E.png"
+  ]
+ },
+ "P8523-Q046": {
+  "motivo": "lido no recorte: URL da fonte quebrada em “plan / ta-da-suzano” (é “planta-da-suzano”, sem hífen) e “Jornal Folha de S. / Paulo”; alternativas conferidas (bem-estar tem hífen)",
+  "statement_sub": [
+   [
+    "plan ta-da-suzano",
+    "planta-da-suzano"
+   ],
+   [
+    "S\\.\\n\\nPaulo",
+    "S. Paulo"
+   ]
+  ]
+ },
+ "P8523-Q053": {
+  "motivo": "lido no recorte: “Centro-\\nOeste” é palavra composta (Centro-Oeste, mesmo hífen do enunciado) e “drogas-do-sertão” mantém hífens; o extrator tinha deixado “Centro- Oeste” com espaço",
+  "alt_sub": {
+   "E": [
+    "Centro- Oeste",
+    "Centro-Oeste"
+   ]
+  }
+ },
+ "P8523-Q058": {
+  "motivo": "lido no recorte: linha da fonte partida em “Acesso em:” / “dez. 2021)”: juntada; alternativas conferidas",
+  "statement_sub": [
+   [
+    "Acesso em:\\n\\ndez\\. 2021",
+    "Acesso em: dez. 2021"
+   ]
+  ]
+ },
+ "P8523-Q059": {
+  "motivo": "lido no recorte: URL da fonte quebrada em “hu / mberto-espindola” (é “humberto-espindola”): juntada; alternativas conferidas",
+  "statement_sub": [
+   [
+    "hu\\n\\nmberto-espindola",
+    "humberto-espindola"
+   ]
+  ]
+ }
+}

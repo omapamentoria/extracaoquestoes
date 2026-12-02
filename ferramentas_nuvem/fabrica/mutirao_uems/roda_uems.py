@@ -28,7 +28,8 @@ def run(pid):
     g=gab_uems.le(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"])
     if g!=gab_uems.le_b(R+"/"+CAT[CAT[pid]["gabarito_ids"].split()[0]]["caminho"]): return r
     qs=json.load(open(qp))
-    for x in qs:
+    for x in qs:   # area pela numeracao fixa da UEMS (1-15 linguagens, 16-30 matematica, 31-45 natureza, 46-60 humanas)
+        n=x["numero"]; x["area"]="LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS" if n<=15 else "MATEMÁTICA E SUAS TECNOLOGIAS" if n<=30 else "CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS" if n<=45 else "CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS"
         o=g.get((x["numero"],x.get("idioma"))) or g.get((x["numero"],None))
         if o is not None:
             x["gabarito"]=None if o=="anulada" else o; x["anulada"]=(o=="anulada")
