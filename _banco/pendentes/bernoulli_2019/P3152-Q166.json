@@ -1,0 +1,43 @@
+{
+ "origem": "P3152-Q166",
+ "prova": "P3152",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Simulados (+ 100 simulados)/Simulados Bernoulli/B3rn0 2019/Simulado 03-2019/3- Segundo dia.pdf",
+ "paginas": [
+  34
+ ],
+ "motivos": [
+  {
+   "tipo": "figura",
+   "texto": "texto curto solto junto da imagem (“**2º passo**”): pode ser rótulo da figura — conferir"
+  }
+ ],
+ "recorte": "P3152-Q166.png",
+ "statement": "**Como decifrar um cartão de crédito?**\n\nUm jeito simples para tentar evitar falcatruas e clonagens é prestar atenção aos dados impressos no plástico. Assim\n\ncomo notas de dinheiro legítimas contêm marcas-d’água e letras minúsculas que só podem ser identificadas com lupa,\n\ncartões também vêm com informações para provar sua autenticidade. Confira, a seguir, que o dígito verificador, o último\n\ndígito, mostrará – por meio de uma fórmula – se o número do cartão é verdadeiro. Este exemplo foi realizado com um cartão\n\nde números 4417 1234 5678 9113.\n\n**1º passo**  \nExclua o último dígito. Depois,  \n1 2 3 4  \n5 6 7 8\n\n9 1 1 multiplique – da esquerda para  \na direita – o primeiro algarismo  \nx 2 x 1 x 2 x 1  \nx 2 x 1 x 2 x 1  \nx 2 x 1 x 2 por 2, o segundo por 1, o terceiro  \n= = = =  \n= = = =\n\n= = = 2 2 6 4 10 6 14 8\n\n18 1 2 por 2, o quarto por 1 e assim sucessivamente.\n\n**2º passo**\n\n{{img:1}}\n\nSome todos os números. Aqueles  \n8 + 4 + 2 + 7 + 2 + 2 + 6 + 4 + 1 + 0 + 6 + 1 + 4 + 8 + 1 + 8 + 1 + 2 = 67  \nque forem dezenas devem ser  \nseparados e somados como  \nunidades (ex.: 14 = 1 + 4).\n\n**3º passo**\n\n**5º passo**  \nEfetue a divisão euclidiana do  \nO resultado deverá ser igual ao  \nresultado da soma obtida  \ndígito verificador. Se isso acontecer,  \nanteriormente por 10 (67 : 10).\n\no número do cartão poderá ser validado  \n(3 é o dígito verificador e o cartão possui um número válido)  \n**4º passo**  \nSubtraia de 10 o resto da divisão  \nencontrada no passo anterior  \n(10 – 7 = 3).\n\n{{fonte:1}}\n\nUm lojista se depara com um cartão que contém números muito suspeitos de ser uma fraude. Com as informações da\n\nreportagem, ele decide fazer o teste. O número do cartão suspeito, sem o dígito verificador, é 5555 1234 1111 567_.\n\nPara ser um cartão verdadeiro, o número verificador desse cartão deve ser",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "0."
+  },
+  {
+   "letra": "B",
+   "texto": "3."
+  },
+  {
+   "letra": "C",
+   "texto": "4."
+  },
+  {
+   "letra": "D",
+   "texto": "6."
+  },
+  {
+   "letra": "E",
+   "texto": "7."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [
+  "_banco/questoes/ENEM/2019/P3152/img/Q166_img1.png"
+ ],
+ "gabarito": "D"
+}

@@ -1,0 +1,48 @@
+{
+ "origem": "P3351-Q140",
+ "prova": "P3351",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Simulados (+ 100 simulados)/Simulados Bernoulli/B3rn0 2025/B3rno - 00 - 2025/berno prova 00-2025 - 2º dia.pdf",
+ "paginas": [
+  22
+ ],
+ "motivos": [
+  {
+   "tipo": "símbolo",
+   "texto": "símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página"
+  },
+  {
+   "tipo": "figura",
+   "texto": "texto curto solto junto da imagem (“*Status bit*”): pode ser rótulo da figura — conferir"
+  }
+ ],
+ "recorte": "P3351-Q140.png",
+ "statement": "Um *byte*, na linguagem computacional, corresponde a 8 *bits*. A figura mostra uma representação para um *byte*, em que cada retângulo corresponde a um *bit* numerado de 0 a 7. Em relação à base decimal, o dígito na posição 0 tem valor 20 = 1, o dígito na posição 1 tem valor 21 = 2, o dígito na posição 2 tem valor 22 = 4, e assim sucessivamente. Se todos os *bits* são identificados com *status* 1, então eles representam o número 255, mas se todos os *bits* são identificados com *status* 0, eles representam o número 0. Assim, um conjunto de 8 *bits* de memória, ou seja, um *byte*, pode conter qualquer número de 0 a 255. Na figura pode-se ver a representação do número 219:\n\n*Bit*\n\n*Status bit*\n\n{{img:1}}\n\nValor posição 27 26 25\n\n{{img:2}}\n\n24 23 22  \n21 20  \nValor  \n128 + 64 + 0 + 16 + 8 + 0 + 2 + 1\n\nRepresentação binária de um número\n\n{{fonte:1}}\n\nDe acordo com o texto, se o *status* de todos os *bits* nos retângulos numerados por pares, incluindo o 0, for 1 e o *status* de todos os *bits* nos retângulos numerados por ímpares for 0, qual número na base decimal esse *byte* representa?",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "84"
+  },
+  {
+   "letra": "B",
+   "texto": "85"
+  },
+  {
+   "letra": "C",
+   "texto": "86"
+  },
+  {
+   "letra": "D",
+   "texto": "170"
+  },
+  {
+   "letra": "E",
+   "texto": "171"
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [
+  "_banco/questoes/ENEM/2025/P3351/img/Q140_img1.png",
+  "_banco/questoes/ENEM/2025/P3351/img/Q140_img2.png"
+ ],
+ "gabarito": "B"
+}

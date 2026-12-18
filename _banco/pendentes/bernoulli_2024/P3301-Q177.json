@@ -1,0 +1,41 @@
+{
+ "origem": "P3301-Q177",
+ "prova": "P3301",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Simulados (+ 100 simulados)/Simulados Bernoulli/B3rn0 2024/B3rn0 - 03-2024/3º Berno 2024 - prova d2 - @wagnernamed.pdf",
+ "paginas": [
+  32
+ ],
+ "motivos": [
+  {
+   "tipo": "tabela",
+   "texto": "tabela transcrita automaticamente — conferir"
+  }
+ ],
+ "recorte": "P3301-Q177.png",
+ "statement": "Para monitorar o acesso e a navegação dos usuários de um banco digital, uma empresa de segurança virtual adota diversos critérios. Um deles consiste em gerar duas letras de acesso a partir de uma senha numérica de seis dígitos, definida pelo cliente. Tais letras são informadas automaticamente a partir de um algoritmo composto pelos seguintes procedimentos:\n\nI. Respeitando a ordem dos dígitos definidos, obtêm-se três números. Por exemplo, para a senha 250412, consideram-se  \nos números 25, 04 e 12.\n\nII. Calcula-se o produto dos três números obtidos.\n\nIII. Divide-se o produto anterior por 8, atribuindo ao resto da divisão a primeira letra de acesso, segundo a correspondência mostrada na tabela a seguir:\n\n| **Resto** | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| **Letra** | A | B | C | D | E | F | G | H |\n\nIV. Divide-se o quociente da primeira divisão por 8, atribuindo ao resto da nova divisão a segunda letra de acesso, também segundo a correspondência da tabela anterior.\n\nConforme esses procedimentos, ao cadastrar a senha 100283, as letras de acesso geradas para esse usuário são, nessa ordem,",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "D e E."
+  },
+  {
+   "letra": "B",
+   "texto": "E e D."
+  },
+  {
+   "letra": "C",
+   "texto": "E e H."
+  },
+  {
+   "letra": "D",
+   "texto": "G e D."
+  },
+  {
+   "letra": "E",
+   "texto": "H e E."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [],
+ "gabarito": "C"
+}
