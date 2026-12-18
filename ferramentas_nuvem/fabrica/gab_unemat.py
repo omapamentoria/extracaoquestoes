@@ -24,12 +24,26 @@ def _cad(txt,pid):
     if pid not in CAD: return txt
     p=re.split(r"(?=GABARITO OFICIAL\s*-\s*CADERNO)",txt)
     return "".join(x for x in p if re.match(r"GABARITO OFICIAL\s*-\s*CADERNO\s*"+CAD[pid]+r"\b",x))
+def _antigo(pdf,pid,leitura):
+    import sys; sys.path[:0]=['/home/user/extracaoquestoes/ferramentas_nuvem/enem']
+    from catalogo import CAT as _C
+    c=_C.get(pid) or {}
+    try: ano=int(c.get('ano') or 0)
+    except ValueError: ano=0
+    if not (2006<=ano<=2012): return None
+    import gab_unemat_antigo as A
+    cad='II' if re.search(r'_P2\b',c['caminho']) else 'I'
+    return A.le(pdf,cad,leitura,ano)
 def le(pdf,cor=None,pid=None):
+    r=_antigo(pdf,pid,'a')
+    if r is not None: return r
     pdf=EXTRA.get(pid,pdf)
     txt=_cad(subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout,pid)
     toks=[(int(m.group(1)),_v(m.group(2))) for m in re.finditer(r"(?<![\d/])(\d{1,2})\s+(ANULADA|NULA|[A-E])\*{0,2}(?![A-Za-z0-9/])",txt) if 1<=int(m.group(1))<=60]
     return _monta(toks,_ordem(txt))
 def le_b(pdf,cor=None,pid=None):
+    r=_antigo(pdf,pid,'b')
+    if r is not None: return r
     import pdfplumber
     pdf=EXTRA.get(pid,pdf)
     toks=[]; alltxt=""

@@ -1,0 +1,114 @@
+{
+ "P9551-Q002": {
+  "motivo": "alternativas d e e ficam no topo da coluna seguinte (pág. 4) e os expoentes saíram soltos; lidas pela imagem da página",
+  "statement_sub": [
+   [
+    "\\n\\n-1\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "H<sup>+</sup>= 5. 10<sup>-1</sup> mol/litro e pOH= 9,0",
+   "B": "H<sup>+</sup> = 1. 10<sup>-5</sup> mol/litro e pOH= 5,0",
+   "C": "H<sup>+</sup>= 1. 10<sup>-9</sup> mol/litro e pOH= 9,0",
+   "D": "H<sup>+</sup>= 5. 10<sup>-5</sup> mol/litro e pOH= 14,0",
+   "E": "H<sup>+</sup>= 1. 10<sup>-5</sup> mol/litro e pOH= 9,0"
+  }
+ },
+ "P9551-Q005": {
+  "motivo": "seta de reação (glifo sem tradução) lida pela imagem: →",
+  "texto_sub": [
+   [
+    "",
+    "→"
+   ]
+  ]
+ },
+ "P9551-Q020": {
+  "motivo": "o texto depois das alternativas era só o título de área (cabeçalho da página); tirado",
+  "apos_alternativas": ""
+ },
+ "P9551-Q028": {
+  "motivo": "a figura depois da alternativa E é a propaganda das questões 29 e 30 (conferido na imagem); não faz parte desta questão"
+ },
+ "P9551-Q040": {
+  "motivo": "depois da alternativa E vinham o título REDAÇÃO e a proposta de redação (prova discursiva, fora do escopo); tirados",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*REDAÇÃO\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P9554-Q003": {
+  "motivo": "palavra com hífen conferida no PDF (composta de verdade: hífen mantido); a linha 'Q U Í M' é o cabeçalho da página"
+ },
+ "P9554-Q004": {
+  "motivo": "seta de reação ((cid:206)) lida pela imagem: →",
+  "texto_sub": [
+   [
+    "\\(cid:206\\)",
+    "→"
+   ]
+  ]
+ },
+ "P9554-Q010": {
+  "motivo": "palavra com hífen conferida no PDF (composta de verdade: hífen mantido)"
+ },
+ "P9554-Q014": {
+  "motivo": "palavra com hífen conferida no PDF (composta de verdade: hífen mantido)"
+ },
+ "P9554-Q019": {
+  "motivo": "palavra com hífen conferida no PDF (composta de verdade: hífen mantido)"
+ },
+ "P9554-Q023": {
+  "motivo": "a figura é a tira de Orlandeli inteira (conferido na imagem da página); a linha do endereço é a fonte da tira"
+ },
+ "P9554-Q040": {
+  "motivo": "depois da alternativa E vinham o título PROPOSTA DE REDAÇÃO e a proposta (prova discursiva, fora do escopo); tirados",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*PR OPOS TA D E RED A ÇÃ O\\*\\*\\s*$",
+    ""
+   ]
+  }
+ },
+ "P9542-Q003": {
+  "motivo": "a linha 'QUÍMICA' é o cabeçalho da página"
+ },
+ "P9542-Q008": {
+  "motivo": "tabela transcrita conferida com a imagem da página: valores iguais"
+ },
+ "P9542-Q010": {
+  "motivo": "o símbolo do iodeto (131/53 I-) e 'usado para' estavam numa imagem; passam a texto (conferido na imagem); o título HISTÓRIA depois da alternativa E é cabeçalho da página",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Isótopos radioativos do iodo têm grande importância na medicina. São usados no diagnóstico e no tratamento de problemas da tireoide. O isótopo do iodeto <sup>131</sup><sub>53</sub>I<sup>-</sup> usado para esse fim apresenta os seguintes números de prótons, nêutrons e elétrons, respectivamente:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "apos_alternativas": ""
+ },
+ "P9542-Q030": {
+  "motivo": "o título LITERATURA depois da alternativa E é cabeçalho da página; tirado",
+  "apos_alternativas": ""
+ },
+ "P9542-Q035": {
+  "motivo": "palavra com hífen conferida no PDF (imprimi-lo)"
+ },
+ "P9542-Q040": {
+  "motivo": "depois da alternativa E vinha a proposta de interpretação de textos/redação (prova discursiva, fora do escopo); tirada",
+  "apos_alternativas": "",
+  "alt_sub": {
+   "E": [
+    "\\s*\\*\\*INTERPRETAÇÃO DE TEXTOS\\*\\*\\s*$",
+    ""
+   ]
+  }
+ }
+}

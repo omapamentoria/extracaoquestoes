@@ -107,8 +107,8 @@ def letra_alt(l):
     m = re.match(r"^([A-E])\s*\(\s*\)", t)   # PUC-GO: "A (  ) texto"
     if m: return m.group(1)
     if ALT_PONTO:
-        m = re.match(r"^([A-E])\.(\s|$)", t)
-        if m: return m.group(1)
+        m = re.match(r"^([A-Ea-e])\.(\s|$)", t)   # "a." minuscula tambem (UNEMAT 2006-2012)
+        if m: return m.group(1).upper()
     # "A preocupação..." com a letra em negrito e espaco largo antes do texto normal (simulados MD) - so na prova que usa
     # PDF do OCR: bolinha de alternativa do ENEM achada na imagem (ocr_pdf.py, com a letra lida sozinha) logo a
     # esquerda do comeco da linha. (A letra que o tesseract leu dentro da bolinha ja saiu das palavras.)
@@ -1624,7 +1624,7 @@ def detecta_figuras(pg):
     figs = divididas
     # alternativas em imagem: varias "bolinhas" (A, B, C...) ao lado da mesma figura -> corta uma imagem por alternativa
     bol = [l for l in linhas if (eh_bolinha(l["ws"][0]["fontname"]) and re.fullmatch(r"([A-Ea-e])\1?", l["ws"][0]["text"]))
-           or re.fullmatch(r"\(?[a-eA-E]\)", txt_puro(l).strip()) or (ALT_PONTO and re.fullmatch(r"[A-E]\.", txt_puro(l).strip()))]
+           or re.fullmatch(r"\(?[a-eA-E]\)", txt_puro(l).strip()) or (ALT_PONTO and re.fullmatch(r"[A-Ea-e]\.", txt_puro(l).strip()))]
     novas = []
     for f in figs:
         bs = [l for l in bol if l["top"] < f[3] and l["bottom"] > f[1] - 12 and f[0] - 30 <= l["x0"] <= f[2]]
@@ -1838,7 +1838,7 @@ MARGEM_DIR = (paginas[0]["page"].width - _moda[0][0]) if len(_x1s) > 20 else 40
 #  - marcador de alternativa "A." (so vale se A., B., C., D. aparecem muitas vezes);
 #  - numero de alternativas (4 ou 5): se quase nao ha "E", a prova tem 4 (a-d).
 _ord_l = sorted(((pg["n"], round(l["col"][0]), l["top"], l) for pg in paginas for l in pg["linhas"]), key=lambda x: x[:3])
-_pontos = collections.Counter(m.group(1) for *_, l in _ord_l for m in [re.match(r"^([A-E])\.(\s|$)", txt_puro(l))] if m)
+_pontos = collections.Counter(m.group(1).upper() for *_, l in _ord_l for m in [re.match(r"^([A-Ea-e])\.(\s|$)", txt_puro(l))] if m)
 ALT_PONTO = min(_pontos.get(k, 0) for k in "ABCD") >= 5 and max(_pontos.values()) <= 3 * min(_pontos.get(k, 0) for k in "ABCD")
 def _cadeia(estilo):
     """maior sequencia n, n+1, n+2... de cabecalhos do estilo, com cada numero na mesma pagina ou depois do anterior
