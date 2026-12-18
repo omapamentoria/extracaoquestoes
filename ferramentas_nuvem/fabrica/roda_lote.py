@@ -106,6 +106,14 @@ def gabarito():
             _sl=[x for x in qs if x.get("formato")!="objetiva" and gg.get(_ch(x))]
             P[pid]["sem_letra"]=[x["id"] for x in _sl]; P[pid]["sem_letra_oficial"]={x["id"]:gg[_ch(x)] for x in _sl}
             continue
+        if CAT[pid].get("instituicao")=="Bernoulli":   # simulado Bernoulli: folha de gabarito da propria casa (mesmo ano e volume), leitura A (vetores) = B (pixels); mutirao_bernoulli/bern_gab.py
+            sys.path.insert(0,FA+"/mutirao_bernoulli"); import bern_gab
+            info,erros=bern_gab.aplica(qs,pid,CORR.get("_bern_gab",{}))
+            if erros: P[pid].update(estado="vermelha",motivo="gabarito Bernoulli: "+"; ".join(erros)); continue
+            json.dump(qs,open(pasta(pid)+"/questoes.json","w"),ensure_ascii=False,indent=1)
+            P[pid]["gabarito"]={"leitor":"gab_bernoulli (vetores) = pixels","chaves":info["conferidas"],"conferidas":len(qs),"divergencias":[],"folhas":info["folhas"],"conf_resolucao":info["conf_resolucao"],"so_folha":info["so_folha"],"duvida":info["duvida"]}
+            P[pid]["nao_extraidas"]=info["nao_extraidas"]; P[pid]["sem_letra"]=[x["id"] for x in qs if x.get("gabarito") is None and not x.get("anulada")]; P[pid]["sem_letra_oficial"]={}
+            continue
         if not g and pid in ("P9578","P9600"): g="P9572"   # UNICAMP 2018/2027: gabarito vem do site da Comvest (gab_unicamp.EXTRA/IMAGEM)
         if not g: P[pid].update(estado="vermelha",motivo="sem gabarito ligado no catálogo"); continue
         melhor=None

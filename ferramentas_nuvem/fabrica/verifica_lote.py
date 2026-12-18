@@ -13,6 +13,15 @@ for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/
     _j=json.load(open(cf)); FORA|=set(_j.get("_fora",{})); DECISAO.update(_j.get("_gabarito_decisao",{}))
 def oficial(pid,nums):
     c=CAT[pid]
+    if c.get("instituicao")=="Bernoulli":   # simulado Bernoulli: releitura da folha por PIXELS (leitura B), folha do mesmo ano+volume
+        sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_bernoulli"); import folhas as _F,gab_bernoulli as _gb
+        out_={}
+        for r_ in _F.folhas_de(pid):
+            for (pg_,idi_),v_ in _gb.le_b(R+"/"+CAT[r_["pid"]]["caminho"]).items():
+                for n_,l_ in v_.items():
+                    if "?" in l_: continue
+                    out_[(n_,idi_ if idi_ and n_<=5 else None)]=l_
+        return out_
     if c.get("vestibular")=="PUC-RJ":   # PUC-RJ: marcas lidas do PDF com gabarito (mutirao_pucrj/gabaritos/<PID>.json)
         import json as _j; gg=_j.load(open(R+f"/ferramentas_nuvem/fabrica/mutirao_pucrj/gabaritos/{pid}.json"))["gab"]
         return {(int(k),None):v for k,v in gg.items()}

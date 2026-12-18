@@ -29,6 +29,8 @@ PROPRIO_DESDE=121560   # ids criados por esta frente (provas completas): numa no
 def candidato(q):
     if q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return False
     if os.environ.get("NAO_CASA_ENTRE_PROVAS") and q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "") and not (q.get("origem_texto") or "").startswith(pid+"-"): return False   # provas gemeas (UEL Espanhol x Inglês): cada prova fica com as suas 60 questões
+    if c.get("instituicao")=="Bernoulli":   # simulado Bernoulli (mutirao_bernoulli): so as questoes extraidas deste mesmo PDF (origem Pxxxx-Qnnn); nunca de outro volume
+        return (q.get("origem_texto") or "").startswith(pid+"-")
     if c["vestibular"]!="ENEM":   # outras instituicoes (fabrica v2): mesma instituicao e mesmo ano, qualquer edicao/dia
         if q["id"]<PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return True   # banco antigo extraido deste mesmo PDF (o "ano" do rotulo antigo pode estar trocado)
         return str(q.get("vestibular") or q.get("exam") or "").upper()==c["vestibular"].upper() and str(q.get("ano"))==str(c["ano"])

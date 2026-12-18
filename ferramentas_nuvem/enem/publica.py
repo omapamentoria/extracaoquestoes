@@ -76,7 +76,7 @@ for ij in INTS:
     if PEND: rel["pendentes (não publicadas)"]+=len(PEND)
     d["novas"]=[r for r in d["novas"] if r["origem_texto"] not in set(FORA)|PEND]; d["casadas"]=[x for x in d["casadas"] if x["origem_texto"] not in set(FORA)|PEND]
     # ENEM 2009+: areas de 45 questoes (ou 50 no dia com idioma); ENEM 1998-2008: prova unica de 63, sem area no caderno
-    if c["vestibular"]=="ENEM" and int(c["ano"])>=2009: assert all(v in (45,50) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)
+    if c["vestibular"]=="ENEM" and c.get("instituicao")!="Bernoulli" and int(c["ano"])>=2009: assert all(v in (45,50) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)
     def esp(q):
         k=0
         for campo in ("statement","apos_alternativas"):
@@ -85,10 +85,14 @@ for ij in INTS:
         for a in q["alternativas"]: a["texto"],n=ESP.corrige(a["texto"]); k+=n
         return k
     # padrao da plataforma: "EXAME ANO edicao - dia N - caderno cor" (cor em minusculo, masculino); prova de dia unico = dia 1
-    COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_,edicao=c.get("edicao") or "regular"); EXAME=c["vestibular"].upper()
+    COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; _cd=(c.get("caderno") or "").lower(); cor_=COR.get(_cd,_cd); c=dict(c,caderno=cor_,edicao=c.get("edicao") or "regular"); EXAME=c["vestibular"].upper()
     nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
     if c["vestibular"]!="ENEM": nome=f"{c['vestibular'].upper()} {c['ano']} {c['edicao']} - dia {c.get('dia') or 1}"   # padrao aprovado em 30/11: fora do ENEM nao ha caderno de cor (prova_completa_cor fica vazio)
     if c.get("prova_completa_nome"): nome=c["prova_completa_nome"]   # nome fixo do catalogo (quando "dia N" seria deduzido: UNIOESTE etapas/grupos)
+    BERN=c.get("instituicao")=="Bernoulli"
+    if BERN:   # simulado Bernoulli: nome unico por simulado + dia (mutirao_bernoulli/bern_meta.py)
+        sys.path.insert(0,R+"/ferramentas_nuvem/fabrica/mutirao_bernoulli"); import bern_meta; BM=bern_meta.meta(d["pid"])
+        nome=BM["nome"]; c=dict(c,edicao=BM["edicao"],dia=BM["dia"],ano=BM["ano"])
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
     def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"idioma":r["idioma"]} if r.get("idioma") else {}),**({"prova_completa":nome,
                            "prova_completa_cor":c["caderno"],"prova_completa_ordem":r["numero"]} if COMPLETA else {})}
@@ -118,6 +122,10 @@ for ij in INTS:
     for x in d["casadas"]:
         f,q=idx[x["id_banco"]]; r=x["registro"]
         q.update(campos(r)); rel["atualizadas"]+=1; mexidos.add(f)
+        if BERN:   # corrige rotulo do simulado (2024-2026 estavam todos como "Simulado Bernoulli 3") e dia
+            _novo={"ano":BM["ano"],"edicao":BM["edicao"],"simulado_n":BM["simulado_n"],"dia":BM["dia"],"tipo_prova":"simulado","instituicao":"Bernoulli"}
+            if any(q.get(k)!=v for k,v in _novo.items()): rel["rótulo do simulado corrigido"]+=1
+            q.update(_novo)
         if r["area_prova"] and q.get("area_prova")!=r["area_prova"]: rel["area_prova corrigida"]+=1; q["area_prova"]=r["area_prova"]
         if q["id"]>=10000 and (q.get("edicao") or "")!=c["edicao"] and (q.get("edicao") or "") in corr.get("_edicao_banco",{}).get(d["pid"],[]):
             q["edicao"]=c["edicao"]; rel["edição corrigida (estava trocada no banco)"]+=1
@@ -172,7 +180,7 @@ for ij in INTS:
         q={"id":nid,"exam":EXAME,"prova":c["arquivo"],"ano":str(c["ano"]),"number":num(r),"subject":"","tema_n1":"","tema_n2":"","tema_n3":"","tema_n4":"",
            "statement":r["statement"],"fontes":r["fontes"],"alternativas":r["alternativas"],"apos_alternativas":r["apos_alternativas"],
            "gabarito":r["gabarito"],"tem_imagem":"sim" if imgs else "nao","imagens":imgs,"url":"","vestibular":EXAME,"edicao":c["edicao"],
-           "dia":str(c["dia"] or ""),"formato":"objetiva","tipo_prova":"oficial","instituicao":"","simulado_n":"","area_prova":r["area_prova"],
+           "dia":str(c["dia"] or ""),"formato":"objetiva","tipo_prova":"simulado" if BERN else "oficial","instituicao":"Bernoulli" if BERN else "","simulado_n":BM["simulado_n"] if BERN else "","area_prova":r["area_prova"],
            "idioma":r["idioma"],"origem_texto":r["origem_texto"],**json.loads(json.dumps(VAZIO)),"nota_revisao":None,
            "area_codigo":area_cod(r["area_prova"]),"materia_codigo":"","assunto_codigo":"","subassunto_codigo":""}
         q.update(campos(r)); rel["novas"]+=1

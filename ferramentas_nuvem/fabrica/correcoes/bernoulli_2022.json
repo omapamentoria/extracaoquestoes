@@ -1,0 +1,45 @@
+{
+ "P3225-Q097": {
+  "motivo": "conferido no recorte: estruturas (imagem) e legendas Flavona/Flavonol conforme a página"
+ },
+ "P3225-Q099": {
+  "motivo": "conferido no recorte: tabela de densidade idêntica (8 linhas)"
+ },
+ "P3225-Q119": {
+  "motivo": "conferido no recorte: tabela de ervilhas é imagem e fica como imagem"
+ },
+ "P3225-Q155": {
+  "motivo": "conferido no recorte: fórmula e tabela de relevância idênticas"
+ },
+ "P3225-Q160": {
+  "motivo": "conferido no recorte: tabela dos espectadores I-V idêntica"
+ },
+ "P3225-Q135": {
+  "motivo": "rótulo do eixo 't (s)' (fora da imagem) lido como LaTeX estranho; no recorte é só t (s)",
+  "statement_sub": [
+   [
+    "\\*t\\* \\\\\\(\\\\overrightarrow\\{\\(s\\)\\}\\\\\\)",
+    "*t* (s)"
+   ]
+  ]
+ },
+ "P3225-Q136": {
+  "motivo": "a tabela de itens (imagem) fica entre o enunciado e 'Nessas condições'; estava depois da alternativa E",
+  "statement_sub": [
+   [
+    "conforme a tabela\\.\n\n",
+    "conforme a tabela.\n\n{{img:1}}\n\n"
+   ]
+  ],
+  "alternativas": {
+   "E": "R$ 19,30."
+  }
+ },
+ "P3225-Q180": {
+  "motivo": "rodapé da página (endereço e site da Bernoulli) entrou na alternativa E e após as alternativas",
+  "alternativas": {
+   "E": "35°."
+  },
+  "apos_alternativas": ""
+ }
+}
