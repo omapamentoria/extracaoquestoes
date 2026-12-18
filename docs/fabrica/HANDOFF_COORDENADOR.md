@@ -23,3 +23,7 @@ Gabaritos que faltam (sem nem preliminar): PUC-RS 2017 V2 e 2019, USCS 2023.2, F
 - Matheus mandou RETOMAR: 4 sessões de oficiais + AVISOS reativadas (sem OCR, conferindo gabaritos). Abertas: Simulados SAS `session_01LaGmkSNu3jTRwcUsdD3caR` (partes 136–137, ids 2070000–2109999) e Simulados Bernoulli `session_01LaGmkUZ8VyArHK2ePinko4` (partes 138–139, ids 2110000–2149999). Próxima faixa livre: PARTE=140, ID_BASE=2150000.
 - FPS: 344 questões no banco (ids 7587–8241), nenhuma com prova_completa; os PDFs da FPS NÃO estão no catálogo nem no Drive acessível: aguardar o Matheus indicar a pasta/arquivos.
 - Poliedro, Somos, Hexag, Farias Brito e Objetivo: ainda não abertos (depois de SAS/Bernoulli).
+
+## Autorização permanente do Matheus (18/12/2026)
+- Ele não quer autorizar PR por PR. Os PRs de extração/completar provas (oficiais, simulados, FPS, bancas) o coordenador CONFERE (confere_pr.py + checagem do banco inteiro: ids únicos, ordem, classificação, gabarito, junção limpa) e MESCLA na hora, sem perguntar, mesmo com mais de 30 questões ou mais de 10 gabaritos corrigidos (comentário apagado + lista final/comentarios_a_refazer_*.json). Informar o resultado depois, em poucas linhas.
+- Continuam a perguntar: tirar questão da publicação (exceto duplicata óbvia já aprovada), os PRs de avisos de alunos (#15–#17), qualquer coisa do CLAUDE.md e da plataforma (Lovable/Supabase), e PR que falhar na conferência.
