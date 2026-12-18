@@ -1,0 +1,79 @@
+{
+ "origem": "P8213-Q044",
+ "prova": "P8213",
+ "arquivo": "DRIVE NOVO/Públicas/UEL/2024/UEL 2024-1 PRIMEIRA FASE - aplicada em 29-10-23.PDF",
+ "paginas": [
+  18
+ ],
+ "motivos": [
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “tão a sequência a (cid:48) 1 , a (cid:48) 2 , a (cid:48) 3 , . . . , a” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ ” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “a (cid:48) n = 1 , se n > 1 e a n +1 + a n − 1 = 1” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “=” e “1” na linha “a (cid:48) n = 1 , se n > 1 e a n +1 + a n − 1 = 1” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (caractere que o PDF não traduz: chave, parêntese grande ou sinal de fórmula) na linha “ ” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "transcrição",
+   "texto": "PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página"
+  },
+  {
+   "tipo": "figura",
+   "texto": "texto curto solto junto da imagem (“Por exemplo,”): pode ser rótulo da figura — conferir"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "caractere estranho no texto"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)"
+  }
+ ],
+ "recorte": "P8213-Q044.png",
+ "statement": "Leia o texto a seguir.\n\nEm 1970, o matemático John Conway inventou o “Jogo da Vida”, exemplo teórico de como regras fixas e simples permitem, com o passar das gerações, a criação, a sobrevivência e o fim de vidas\n\nsimuladas. Daí o nome do jogo!\n\n{{fonte:1}}\n\nAdmita uma variação do Jogo da Vida como dada a seguir. Para cada geração t ∈ N = {1, 2,...}, há uma sequência numérica infinita a<sub>1</sub>, a<sub>2</sub>, a<sub>3</sub>,..., a<sub>n</sub>,... tal que a<sub>n</sub> ∈ {0, 1} para todo n ∈ N. O número 1 indica que há vida naquela posição e 0 o contrário.\n\nAs gerações se sucedem da seguinte forma:\n\nse a<sub>1</sub>, a<sub>2</sub>, a<sub>3</sub>,..., a<sub>n</sub>,... é a sequência da geração t, então a sequência a<sup>(cid:48)</sup><sub>1</sub>, a<sup>(cid:48)</sup><sub>2</sub>, a<sup>(cid:48)</sup><sub>3</sub>,..., a<sup>(cid:48)</sup><sub>n</sub>,... da geração t + 1 é dada por:\n\n  \n1,  \nse n = 1 e a<sub>2</sub> = 1  \n\n\na<sup>(cid:48)</sup><sub>n</sub> = 1, se n > 1 e a<sub>n</sub><sub>+1</sub> + a<sub>n</sub><sub>−</sub><sub>1</sub> = 1\n\n  \n0,  \nnos demais casos\n\nPor exemplo,\n\n{{img:1}}\n\nSupondo agora que 1, 0, 0, 0, 0, 0,... é a sequência da geração t, assinale a alternativa que apresenta, corretamente, a sequência da geração t + 1.",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "0, 0, 0, 0, 0,..."
+  },
+  {
+   "letra": "B",
+   "texto": "0, 1, 0, 0, 0,..."
+  },
+  {
+   "letra": "C",
+   "texto": "1, 1, 0, 0, 0,..."
+  },
+  {
+   "letra": "D",
+   "texto": "1, 1, 0, 1, 0,..."
+  },
+  {
+   "letra": "E",
+   "texto": "1, 1, 1, 1, 1,..."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [
+  "_banco/questoes/UEL/2024/P8213/img/Q044_img1.png"
+ ],
+ "gabarito": "B"
+}

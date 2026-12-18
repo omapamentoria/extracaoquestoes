@@ -1,0 +1,51 @@
+{
+ "origem": "P8186-Q031",
+ "prova": "P8186",
+ "arquivo": "DRIVE NOVO/Públicas/UEL/2023/Vestibular de Verão/UEL 2023-1 - 1 FASE aplicada em 05-03-23.PDF",
+ "paginas": [
+  14
+ ],
+ "motivos": [
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “I. a 4 , 4 (cid:54) = 0” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "transcrição",
+   "texto": "PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)"
+  }
+ ],
+ "recorte": "P8186-Q031.png",
+ "statement": "Imagine um jogo para celular chamado “Onde estão os uns?”. O aplicativo gera, de modo honesto, aleatório e sigiloso, uma matriz A = (a<sub>i,j</sub>) de dimensão 7 x 7 com 46 entradas de valor 0 e apenas 3 entradas de valor 1. O objetivo do jogador é, a partir de dicas fornecidas pelo aplicativo, descobrir quais são as entradas da matriz com valor 1, daí o nome do jogo. Logo após o seu início, admita que as seguintes dicas são fornecidas:\n\nI. a<sub>4</sub><sub>,</sub><sub>4</sub> (cid:54)= 0\n\nII. Se a<sub>i,i</sub> = 1, então i = 4\n\nIII. a<sub>i,j</sub> = a<sub>j,i</sub> para todo i, j ∈ {1, 2, · · · , 7}\n\n{{img:1}}\n\nConsiderando todas as possíveis matrizes que poderiam ser geradas pelo aplicativo satisfazendo  \no enunciado e as dicas, assinale a alternativa que apresenta, corretamente, a probabilidade de a matriz gerada ter entrada a<sub>6</sub><sub>,</sub><sub>4</sub> = 1",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "1/2"
+  },
+  {
+   "letra": "B",
+   "texto": "1/21"
+  },
+  {
+   "letra": "C",
+   "texto": "1/28"
+  },
+  {
+   "letra": "D",
+   "texto": "3/49"
+  },
+  {
+   "letra": "E",
+   "texto": "2/3"
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [
+  "_banco/questoes/UEL/2023/P8186/img/Q031_img1.png"
+ ],
+ "gabarito": "B"
+}
