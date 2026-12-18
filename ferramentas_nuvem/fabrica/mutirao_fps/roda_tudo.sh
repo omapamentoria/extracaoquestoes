@@ -2,7 +2,7 @@
 # FPS: refaz tudo (sem reextrair): prepara PDFs/extracao, zera o clone do banco e roda o lote.
 # Uso: roda_tudo.sh [PIDs...]   (sem PID: todas as provas FPS do catalogo)
 cd /home/user/extracaoquestoes
-export ID_BASE=2070000 PARTE=136 NAO_CASA_ENTRE_PROVAS=1
+export ID_BASE=2150000 PARTE=140 NAO_CASA_ENTRE_PROVAS=1
 PIDS="$@"; [ -z "$PIDS" ] && PIDS=$(python3 -c "
 import sys;sys.path.insert(0,'ferramentas_nuvem/enem')
 from catalogo import CAT
