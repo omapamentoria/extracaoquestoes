@@ -145,6 +145,7 @@ def cand_cabecalho(l):
     # (ou "Questao 92 - Ciencias da Natureza...", ENEM digital)
     if m and (len(ws) <= 3 or re.match(r"\s*[-–—]\s", t_j[m.end():])): out.append(("questao_nb", int(m.group(1))))
     m = RE_Q_NUM.match(t)
+    if m and P.get("vestibular") == "FPS" and not re.match(r"^\d{2}\s*\.\s*\S", t): m = None   # FPS: cabecalho = dois digitos + ponto ("01. ..."); itens "1)" "2)" das assertivas e "01 -" da capa nao contam
     if m and not l.get("pequena") and (P.get("vestibular") != "UFRGS" or ws[0]["bold"]): out.append(("ponto", int(m.group(1))))   # UFRGS: a numeracao de linhas dos textos (01. 02. ...) nao e negrito; so o cabecalho da questao e
     # (ou "24." sozinho na linha, ENEM 2004)
     if len(ws) == 1 and re.fullmatch(r"0*\d{1,3}\.?", t) and (ws[0]["bold"] or os.environ.get("NUM_SOZINHO")) and 0.85 * CORPO <= l["size"] <= 2 * CORPO: out.append(("solto", int(t.rstrip("."))))
@@ -1884,6 +1885,10 @@ if P.get("vestibular") == "UECE":      # a pagina de instrucoes tem itens "1.", 
     else:
       for _pg in paginas:
         if any(re.match(r"^\s*0?1\s*[.)]\s*\S", txt_puro(_l)) and not re.search(r"(?i)candidato|prova|caderno", txt_puro(_l)[:60]) for _l in _pg["linhas"]):
+            PAG_Q1 = _pg["n"]; break
+if P.get("vestibular") == "FPS":       # FPS: a capa tem itens de instrucao "01 - Só abra...", "02 - Preencha..." (hifen); a 1a questao de verdade e a 1a "01." (ponto) depois da capa
+    for _pg in paginas:
+        if any(re.match(r"^\s*0?1\s*\.\s*\S", txt_puro(_l)) and not re.search(r"(?i)candidato|prova|caderno|fiscal", txt_puro(_l)[:60]) for _l in _pg["linhas"]):
             PAG_Q1 = _pg["n"]; break
 _letras = collections.Counter(letra_alt(l) for *_, l in _ord_l)
 ULT_LETRA = "D" if _letras.get("D", 0) >= 5 and _letras.get("E", 0) < 0.3 * _letras.get("D", 0) else "E"

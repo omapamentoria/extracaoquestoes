@@ -47,6 +47,9 @@ def oficial(pid,nums):
         import gab_unaerp; return gab_unaerp.le_b(R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"],None,pid)
     if c.get("vestibular")=="PUC-PR":   # PUC-PR: destaque ciano (leitura B por pixels) do arquivo definitivo/da propria prova
         import gab_pucpr; return gab_pucpr.le_b_pid(pid)
+    if c.get("vestibular")=="FPS":   # FPS: quadro por tipo (gab_fps.py), leitura B (pdftotext -bbox); anulada = "anulada"
+        import gab_fps
+        return {k:v for k,v in gab_fps.le_b(R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"],c.get("tipo_fps")).items()}
     if c.get("vestibular")=="UEMA":   # UEMA: tabela com colunas Inglesa/Espanhola (gab_uema.py); leitura B (pdfplumber)
         import gab_uema; return gab_uema.le_b(R+"/"+CAT[c["gabarito_ids"].split()[0]]["caminho"])
     if c.get("vestibular")=="UFU":   # UFU: tabela por tipo; inglês/espanhol repetem os numeros (gab_ufu.py): o bloco vem da ordem dos rótulos no gabarito

@@ -31,7 +31,7 @@ def candidato(q):
     if os.environ.get("NAO_CASA_ENTRE_PROVAS") and q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "") and not (q.get("origem_texto") or "").startswith(pid+"-"): return False   # provas gemeas (UEL Espanhol x Inglês): cada prova fica com as suas 60 questões
     if c["vestibular"]!="ENEM":   # outras instituicoes (fabrica v2): mesma instituicao e mesmo ano, qualquer edicao/dia
         if q["id"]<PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return True   # banco antigo extraido deste mesmo PDF (o "ano" do rotulo antigo pode estar trocado)
-        return str(q.get("vestibular") or q.get("exam") or "").upper()==c["vestibular"].upper() and str(q.get("ano"))==str(c["ano"])
+        return str(q.get("vestibular") or q.get("exam") or "").upper()==c["vestibular"].upper() and str(q.get("ano")) in (str(c["ano"]),str(c.get("ano_banco_antigo") or c["ano"]))   # ano_banco_antigo: FPS 2025.1 (prova de 30/11/2024) esta como 2024 no banco antigo
     if q["id"]<10000:   # banco antigo (FPS/SSA/ENEM de site), sem vestibular/edicao: mesmo ano, qualquer aplicacao
         return q.get("exam")=="ENEM" and str(q.get("ano"))==str(c["ano"])
     # correcoes "_edicao_banco": {"<pid>": ["edicao errada no banco", ...]}: questoes publicadas com a edicao trocada
