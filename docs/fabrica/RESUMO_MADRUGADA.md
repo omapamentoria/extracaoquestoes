@@ -96,3 +96,4 @@
 - 19:35Z PAUSA: Matheus mandou pausar todas as sessões de extração para usar créditos na plataforma. Retomar quando ele mandar.
 - 18/12 Merge #132 ENEM oficiais (PPL 2019 e 2022, 4 provas completas, 370 q: 54 novas + 316 atualizadas; 0 gabaritos corrigidos), aprovado pelo Matheus. Fora: PPL 2021, 2010, 1998/1999, espanhol 2020 digital (OCR/leitor depois). Sugestão pendente: retirar duplicata 107992 (cópia da 5814).
 - 18/12 Merge #134 UNEMAT caderno II (3 provas, 120 q novas, parte 134; 0 gabaritos corrigidos), aprovado pelo Matheus. Retirada da duplicata 107992 (#133).
+- 18/12 Merge #135 FUVEST 1ª fase 2022, 2024, 2026 (3 provas completas, 270 q: 206 novas + 64 atualizadas; 0 gabaritos corrigidos), aprovado pelo Matheus. Fora: 2010-2013 (transcrição), 2014/2015/2018/2021 (OCR depois).
