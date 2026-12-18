@@ -4,3 +4,13 @@ R="/home/user/extracaoquestoes"
 CAT={d["id"]:d for d in json.load(open(R+"/_banco/catalogo_debug.json"))}
 # drive2_*.json (catálogo automático) primeiro; os <ano>.json (feitos à mão pelas sessões) valem por cima
 for _f in sorted(glob.glob(R+"/_banco/catalogo_drive2/*.json"),key=lambda f:(os.path.basename(f)[0].isdigit(),f)): CAT.update({d["id"]:d for d in json.load(open(_f))})
+# Drive antigo: o catalogo_debug.json nao traz drive_id; completa pelo mapa_drive.json (pid -> id do Drive)
+try:
+    for _m in json.load(open(R+"/ferramentas_nuvem/mapa_drive.json")):
+        if _m["pid"] in CAT and not CAT[_m["pid"]].get("drive_id"): CAT[_m["pid"]]["drive_id"]=_m["id"]
+except Exception: pass
+# Simulados SAS: numero do simulado pela pasta ("Simu 01-2021", "S4S 03 - 2026"); "S4S" e a sigla da casa, nao o numero 4
+import re as _re
+def sas_n(pid):
+    c=CAT[pid]; m=_re.search(r"(?:Simu|S4S)\s*0?(\d{1,2})\s*-\s*(\d{4})",c.get("caminho",""))
+    return str(int(m.group(1))) if m else str(int(c["simulado_n"])) if str(c.get("simulado_n","")).strip().isdigit() else ""
