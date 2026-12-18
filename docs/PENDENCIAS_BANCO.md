@@ -185,3 +185,6 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 ## UNIFAE (sessão fábrica, 02/12/2026)
 - Publicado (PR #130): Prova II 2025.1, 40 questões, completa. Fora: Prova I discursiva. Só existe esta edição no Drive.
 - USCS (02/12): 10 provas objetivas publicadas (PR #131). Fora: 2023.2 (gabarito de outra versão) e 2023.1 (só discursiva). Ver PENDENCIAS_PARA_MATHEUS.md.
+
+## ENEM PPL 2019 e 2022 (sessão ENEM oficiais, 18/12/2026) — PR #132 aguardando o Matheus
+- 4 provas completas (2019 PPL dias 1–2, 2022 PPL dias 1–2), 370 questões, 54 novas (ids 1990000+, parte 132) sem comentário (falta lote do Gemini). Fora: 2021 PPL (fonte do PDF quebrada, precisa OCR), 2010 regular (sem gabarito em texto), ENEM 1998/1999 (leitor de gabarito antigo), espanhol 2020 digital. Duplicata antiga 107992 (= 5814). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.

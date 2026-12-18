@@ -1,0 +1,586 @@
+{
+ "P2452-Q001-ING": {
+  "motivo": "conferido no recorte: infográfico inteiro na imagem, enunciado e alternativas iguais ao PDF"
+ },
+ "P2452-Q004-ESP": {
+  "motivo": "conferido no recorte da pág. 5 (duas colunas): o extrator tinha tomado as alternativas, na coluna da direita, por 5 imagens; alternativas e pergunta final transcritas do PDF (camada de texto)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dicen que hablamos muy alto. Algunos, incluso, piensan que no hablamos sino que gritamos. La corresponsal mexicana Patricia Alvarado admite que, a veces, pedimos perdón, pero es “para arrebatarle la palabra al otro y seguir hablando”. Nos reprochan que escuchamos poco. O nada. “Cuando dos españoles se enfrentan están más pendientes de las palabras que van a utilizar en la réplica que en reflexionar sobre los argumentos que les están exponiendo”, opina el alemán Paul Ingendaay, del *Frankfurter Allgemeine*. “Ninguna autocrítica le sirve al español para cambiar”.\n\n{{fonte:1}}\n\nDe acordo com o texto, ao participarem de um diálogo, os espanhóis habitualmente"
+   ]
+  ],
+  "alternativas": {
+   "A": "se enfurecem com os ouvintes e exageram no gestual.",
+   "B": "se apoderam do turno de fala e opinam com obstinação.",
+   "C": "se ofendem com a audiência e censuram os argumentos contrários.",
+   "D": "se desculpam com o grupo e reconhecem o tom de voz inadequado.",
+   "E": "se interessam por entender as considerações e preferem diálogos cordiais."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P2452-Q022": {
+  "motivo": "conferido no recorte: figura descartada era só a linha pontilhada do fim da página"
+ },
+ "P2452-Q033": {
+  "motivo": "conferido: hífen de 'porquinho-da-índia' é da palavra"
+ },
+ "P2452-Q045": {
+  "motivo": "conferido no recorte: descartado era só pontilhado/cabeçalho da próxima área"
+ },
+ "P2468-Q028": {
+  "motivo": "conferido no recorte: poema com esquema (imagem); versos que estavam colados foram separados e a chave corpúsculo/crepúsculo ficou como texto",
+  "statement_sub": [
+   [
+    "\\[e prótons Matéria",
+    "[e prótons\n\nMatéria"
+   ],
+   [
+    "\\[partículas — Cada partícula um",
+    "[partículas\n\n— Cada partícula um"
+   ],
+   [
+    "corpúsculo É desse pó luminoso, manto luzente de\n\ncrepúsculo",
+    "É desse pó luminoso, manto luzente de { corpúsculo / crepúsculo }"
+   ]
+  ]
+ },
+ "_casa": {
+  "P2452-Q005-ESP": [
+   4654,
+   "mesma questão (texto espanhol 'Reflexiones sobre la xenofobia'): o banco antigo tinha o mesmo texto com imagem do título"
+  ],
+  "P2452-Q034": [
+   103295,
+   "mesma questão (campanha contra o bullying), semelhança 0.967"
+  ],
+  "P2468-Q001-ESP": [
+   5943,
+   "mesma questão (Fútbol, pelota, gol...): o banco antigo perdeu o começo do poema"
+  ],
+  "P2468-Q006": [
+   6055,
+   "mesma questão (Preconceito), só muda a formatação"
+  ],
+  "P2468-Q028": [
+   5944,
+   "mesma questão (poema Harmonia do equilíbrio)"
+  ],
+  "P2468-Q046": [
+   108004,
+   "mesma questão (Admirável chip novo)"
+  ],
+  "P2452-Q004-ESP": [
+   4478,
+   "mesma questão (tirinha Gaturro/clave): o banco antigo já tinha o texto espanhol"
+  ],
+  "P2453-Q151": [
+   4633,
+   "mesma questão (constante elástica da mola)"
+  ],
+  "P2453-Q160": [
+   4722,
+   "mesma questão (cultura de bactérias, raio +10% ao dia); o banco antigo tinha a fórmula sem as potências"
+  ],
+  "P2453-Q106": [
+   4456,
+   "mesma questão (Lei de Hubble); o banco antigo tinha o texto com a fórmula diferente"
+  ]
+ },
+ "P2452-Q005-ESP": {
+  "motivo": "conferido no recorte da pág. 5 (duas colunas): o extrator perdeu o título e o começo do texto; refeito do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\Aal punto[^\\n]*\\n\\nmitigar",
+    "**Reflexiones sobre la xenofobia en Europa**\n\nLa xenofobia es una lacra que se resiste como el peor de los cánceres a lo largo de las últimas décadas, al punto que el escritor portugués José Saramago se llegó a preguntar: “¿Cómo ha sido posible encontrarnos con esta plaga de vuelta, después de haberla creído extinta para siempre, en qué mundo terrible estamos finalmente viviendo, cuando tanto habíamos creído haber progresado en la cultura, civilización, derechos humanos y otras prebendas...?” Qué hacer para mitigar"
+   ]
+  ]
+ },
+ "P2453-Q092": {
+  "motivo": "conferido no recorte: quadro das dietas é imagem (tabela fiel), enunciado e alternativas iguais"
+ },
+ "P2453-Q097": {
+  "motivo": "conferido no recorte: hífen de 'hidroxi-octadec' é da palavra (nome químico)"
+ },
+ "P2453-Q121": {
+  "motivo": "conferido no recorte: quadro de resíduos (com fórmulas e mol/L) é imagem fiel; enunciado e alternativas iguais"
+ },
+ "P2453-Q093": {
+  "motivo": "conferido no recorte: figura refeita incluindo os rótulos Lócus 1 e Lócus 2 (que ficavam fora da imagem extraída)",
+  "statement_sub": [
+   [
+    "Lócus 1\\n\\nLócus 2\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_enem_img/P2453_Q093_figura.png"
+  ]
+ },
+ "P2453-Q098": {
+  "motivo": "conferido no recorte: as 5 estruturas são imagens, A..E em ordem; a imagem 1 (alternativa A) estava no enunciado",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:1\\}\\}\\n\\nA fórmula estrutural",
+    "\n\nA fórmula estrutural"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}"
+  }
+ },
+ "P2453-Q138": {
+  "motivo": "conferido no recorte: figura do copo (imagem 1); as 5 trajetórias são imagens: A=img3, B=img4, C=img6, D=img2, E=img5 (ordem lida na página); rodapé de página removido",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{img:2\\}\\}\\n\\n\\{\\{img:3\\}\\}\\n\\nConsiderando",
+    "\n\nConsiderando"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:3}}",
+   "B": "{{img:4}}",
+   "C": "{{img:6}}",
+   "D": "{{img:2}}",
+   "E": "{{img:5}}"
+  }
+ },
+ "P2453-Q100": {
+  "motivo": "conferido no recorte: o símbolo desenhado era a raiz quadrada de pi (imagem de 46x49 px); linhas partidas juntadas",
+  "statement_sub": [
+   [
+    "alimentar um\\n\\nchuveiro",
+    "alimentar um chuveiro"
+   ],
+   [
+    "sabe-se que,\\n\\nneste",
+    "sabe-se que, neste"
+   ],
+   [
+    "\\(cid:31\\) = 1,8",
+    "\\(\\sqrt{\\pi} = 1{,}8\\)"
+   ],
+   [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P2453-Q106": {
+  "motivo": "conferido no recorte: as 2 imagens eram pedaços de linhas de texto e das alternativas; enunciado e alternativas refeitos do PDF (camada de texto + recorte)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Astrônomos medem a velocidade de afastamento de galáxias distantes pela detecção da luz emitida por esses sistemas. A Lei de Hubble afirma que a velocidade de afastamento de uma galáxia (em \\(\\frac{km}{s}\\)) é proporcional à sua distância até a Terra, medida em megaparsec (Mpc). Nessa lei, a constante de proporcionalidade é a constante de Hubble (\\(H_0\\)) e seu valor mais aceito é de 72 \\(\\frac{(km/s)}{Mpc}\\). O parsec (pc) é uma unidade de distância utilizada em astronomia que vale aproximadamente \\(3 \\times 10^{16}\\) m. Observações astronômicas determinaram que a velocidade de afastamento de uma determinada galáxia é de 1 440 \\(\\frac{km}{s}\\).\n\nUtilizando a Lei de Hubble, pode-se concluir que a distância até essa galáxia, medida em km, é igual a:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(20 \\times 10^{0}\\)",
+   "B": "\\(20 \\times 10^{6}\\)",
+   "C": "\\(6 \\times 10^{20}\\)",
+   "D": "\\(6 \\times 10^{23}\\)",
+   "E": "\\(6 \\times 10^{26}\\)"
+  },
+  "remove_imagens": [
+   1,
+   2
+  ]
+ },
+ "P2453-Q151": {
+  "motivo": "conferido no recorte: fórmulas e índices lidos da página (o PDF traz símbolos desenhados e linhas soltas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para certas molas, a constante elástica (*C*) depende do diâmetro médio da circunferência da mola (*D*), do número de espirais úteis (*N*), do diâmetro (*d*) do fio de metal do qual é formada a mola e do módulo de elasticidade do material (*G*). A fórmula evidencia essas relações de dependência.\n\n\\(C = \\frac{G \\cdot d^{4}}{8 \\cdot D^{3} \\cdot N}\\)\n\nO dono de uma fábrica possui uma mola \\(M_1\\) em um de seus equipamentos, que tem características \\(D_1\\), \\(d_1\\), \\(N_1\\) e \\(G_1\\), com uma constante elástica \\(C_1\\). Essa mola precisa ser substituída por outra, \\(M_2\\), produzida com outro material e com características diferentes, bem como uma nova constante elástica \\(C_2\\), da seguinte maneira: I) \\(D_2 = \\frac{D_1}{3}\\); II) \\(d_2 = 3d_1\\); III) \\(N_2 = 9N_1\\). Além disso, a constante de elasticidade \\(G_2\\) do novo material é igual a \\(4G_1\\).\n\nO valor da constante \\(C_2\\) em função da constante \\(C_1\\) é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(C_2 = 972 \\cdot C_1\\)",
+   "B": "\\(C_2 = 108 \\cdot C_1\\)",
+   "C": "\\(C_2 = 4 \\cdot C_1\\)",
+   "D": "\\(C_2 = \\frac{4}{3} \\cdot C_1\\)",
+   "E": "\\(C_2 = \\frac{4}{9} \\cdot C_1\\)"
+  }
+ },
+ "P2453-Q158": {
+  "motivo": "conferido no recorte: fórmulas lidas da página; o gráfico (imagem 1) está inteiro",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os movimentos ondulatórios (periódicos) são representados por equações do tipo \\(\\pm A\\,\\mathrm{sen}(wt+\\theta)\\), que apresentam parâmetros com significados físicos importantes, tais como a frequência \\(w = \\frac{2\\pi}{T}\\), em que *T* é o período; *A* é a amplitude ou deslocamento máximo; \\(\\theta\\) é o ângulo de fase \\(0 \\leq \\theta < \\frac{2\\pi}{w}\\), que mede o deslocamento no eixo horizontal em relação à origem no instante inicial do movimento.\n\nO gráfico representa um movimento periódico, *P* = *P*(*t*), em centímetro, em que *P* é a posição da cabeça do pistão do motor de um carro em um instante *t*, conforme ilustra a figura.\n\n{{img:1}}\n\nA expressão algébrica que representa a posição *P*(*t*), da cabeça do pistão, em função do tempo *t* é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(P(t) = 4\\,\\mathrm{sen}(2t)\\)",
+   "B": "\\(P(t) = -4\\,\\mathrm{sen}(2t)\\)",
+   "C": "\\(P(t) = -4\\,\\mathrm{sen}(4t)\\)",
+   "D": "\\(P(t) = 4\\,\\mathrm{sen}\\left(2t + \\frac{\\pi}{4}\\right)\\)",
+   "E": "\\(P(t) = 4\\,\\mathrm{sen}\\left(4t + \\frac{\\pi}{4}\\right)\\)"
+  }
+ },
+ "P2453-Q160": {
+  "motivo": "conferido no recorte: alternativas com potências lidas da página; sobra de símbolos após o enunciado removida",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\)<sup>2</sup>.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(Q = \\left(10^{3}\\,(1{,}1)^{d-1}\\,r\\right)^{2}\\pi\\)",
+   "B": "\\(Q = 10^{3}\\left((1{,}1)^{d-1}\\,r\\right)^{2}\\pi\\)",
+   "C": "\\(Q = 10^{3}\\left(1{,}1\\,(d-1)\\,r\\right)^{2}\\pi\\)",
+   "D": "\\(Q = 2 \\times 10^{3}\\,(1{,}1)^{d-1}\\,r\\,\\pi\\)",
+   "E": "\\(Q = 2 \\times 10^{3}\\left(1{,}1\\,(d-1)\\,r\\right)\\pi\\)"
+  }
+ },
+ "P2453-Q180": {
+  "motivo": "conferido no recorte: ângulo PRQ = π/5; o π solto no fim do enunciado e a falta de π na alternativa E eram quebra de linha do PDF",
+  "statement_sub": [
+   [
+    "(?s)\\n\\nO segmento \\*RP\\*.*\\Z",
+    "\n\nO segmento *RP* é um diâmetro dessa circunferência interna, e o ângulo \\(P\\hat{R}Q\\) tem medida igual a \\(\\frac{\\pi}{5}\\) radianos.\n\nPara uma pessoa ir do ponto *P* ao ponto *Q* andando pela circunferência interna no sentido anti-horário, ela percorrerá uma distância, em quilômetro, igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(0{,}009\\pi\\)",
+   "B": "\\(0{,}03\\pi\\)",
+   "C": "\\(0{,}06\\pi\\)",
+   "D": "\\(0{,}12\\pi\\)",
+   "E": "\\(0{,}18\\pi\\)"
+  }
+ },
+ "P2453-Q174": {
+  "motivo": "conferido: o texto após a alternativa E é só o rodapé da página",
+  "apos_alternativas": ""
+ },
+ "P2453-Q142": {
+  "motivo": "conferido no recorte: alternativa C é 'EF.' (maiúscula); texto após a E é só rodapé",
+  "apos_alternativas": "",
+  "alternativas": {
+   "C": "EF."
+  }
+ },
+ "P2453-Q156": {
+  "motivo": "conferido: texto após a E é só rodapé",
+  "apos_alternativas": ""
+ },
+ "P2453-Q168": {
+  "motivo": "conferido no recorte: letra F maiúscula (faces) nas alternativas; texto após a E é só rodapé",
+  "apos_alternativas": "",
+  "alternativas": {
+   "A": "V + F = A",
+   "B": "V + F = A − 1",
+   "C": "V + F = A + 1",
+   "D": "V + F = A + 2",
+   "E": "V + F = A + 3"
+  }
+ },
+ "P2453-Q177": {
+  "motivo": "conferido no recorte: tabela de vendas é imagem fiel; enunciado e alternativas iguais"
+ },
+ "P2453-Q135": {
+  "motivo": "conferido no recorte: figura dos eclipses (imagem) inteira; o descartado era só pontilhado e título da próxima área"
+ },
+ "P2453-Q149": {
+  "motivo": "conferido no recorte: Quadros 1 e 2 estão na imagem (fiéis); enunciado e alternativas iguais"
+ },
+ "P2453-Q131": {
+  "motivo": "conferido no recorte: equação química, índices e quadro de energias refeitos como no PDF",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n→\\n\\n2 h \\(g\\) \\+ O \\(g\\) 2 h O \\(g\\)\\n\\n2\\n\\n2\\n\\n2\\n\\n",
+    "\n\n\\(2\\,H_2(g) + O_2(g) \\longrightarrow 2\\,H_2O(g)\\)\n\n"
+   ],
+   [
+    "\\| \\*\\*Ligação química\\*\\* \\| \\( kJ \\) Energia de ligação mol \\|",
+    "| **Ligação química** | **Energia de ligação** \\(\\left(\\frac{kJ}{mol}\\right)\\) |"
+   ],
+   [
+    "(?s)Massas molares.*?= 18\\.\\n\\n2\\n\\n2  \\n2\\n\\n",
+    "Massas molares (\\(\\frac{g}{mol}\\)): \\(H_2\\) = 2; \\(O_2\\) = 32; \\(H_2O\\) = 18.\n\n"
+   ]
+  ]
+ },
+ "P2453-Q143": {
+  "motivo": "conferido: tabela igual ao quadro do recorte"
+ },
+ "P2453-Q163": {
+  "motivo": "conferido: tabela igual ao quadro do recorte"
+ },
+ "P2453-Q172": {
+  "motivo": "conferido: tabela igual ao quadro do recorte"
+ },
+ "P2453-Q176": {
+  "motivo": "conferido: tabela igual ao quadro do recorte"
+ },
+ "P2453-Q179": {
+  "motivo": "conferido: tabela igual ao quadro do recorte"
+ },
+ "P2453-Q137": {
+  "motivo": "conferido no recorte: tabela igual ao quadro; 'retoretângulo' como impresso"
+ },
+ "P2453-Q139": {
+  "motivo": "conferido no recorte: tabela igual; frase 'Utilize 3 como valor aproximado para π.' estava com o π solto antes",
+  "statement_sub": [
+   [
+    "π\\.  \\nUtilize 3 como valor aproximado para\\n\\n",
+    "Utilize 3 como valor aproximado para \\(\\pi\\).\n\n"
+   ]
+  ]
+ },
+ "P2453-Q150": {
+  "motivo": "conferido no recorte: o quadro usa ≤ (a extração trouxe <) e o rodapé da página estava no meio do enunciado",
+  "statement_sub": [
+   [
+    "\\| I \\| M < 22 \\|",
+    "| I | M ≤ 22 |"
+   ],
+   [
+    "\\| II \\| 22 < M < 27 \\|",
+    "| II | 22 < M ≤ 27 |"
+   ],
+   [
+    "\\| III \\| 27 < M < 32 \\|",
+    "| III | 27 < M ≤ 32 |"
+   ],
+   [
+    "\\| IV \\| 32 < M < 37 \\|",
+    "| IV | 32 < M ≤ 37 |"
+   ],
+   [
+    "de\\n\\nanalfabetos de sua",
+    "de analfabetos de sua"
+   ],
+   [
+    "MT - 2º dia \\| Caderno 7 - AZUL- Página 22  \\n",
+    ""
+   ]
+  ]
+ },
+ "P2453-Q152": {
+  "motivo": "conferido no recorte: nomes 'Leandro Vissoto' e 'Lucas' com inicial maiúscula",
+  "statement_sub": [
+   [
+    "\\| leandro Vissoto \\|",
+    "| Leandro Vissoto |"
+   ],
+   [
+    "\\| lucas \\|",
+    "| Lucas |"
+   ]
+  ]
+ },
+ "P2471-Q093": {
+  "motivo": "conferido no recorte: alternativas com ângulo e relação entre n1 e n2 lidas da página (o PDF traz símbolos < e > desenhados); figura inteira",
+  "alternativas": {
+   "A": "\\(45^\\circ\\) e \\(n_2 < n_1\\).",
+   "B": "nulo e \\(n_2 > n_1\\).",
+   "C": "nulo e \\(n_2 < n_1\\).",
+   "D": "\\(90^\\circ\\) e \\(n_2 > n_1\\).",
+   "E": "\\(90^\\circ\\) e \\(n_2 < n_1\\)."
+  }
+ },
+ "P2471-Q127": {
+  "motivo": "conferido no recorte: resistividade 1,7×10^-8 Ω·m (ômega desenhado)",
+  "statement_sub": [
+   [
+    "1,7×10<sup>−</sup><sup>8</sup> \\(cid:29\\)•m",
+    "\\(1{,}7 \\times 10^{-8}\\ \\Omega \\cdot \\mathrm{m}\\)"
+   ]
+  ]
+ },
+ "P2471-Q145": {
+  "motivo": "conferido no recorte: símbolos (≤, frações, potências) e alternativas iguais à página"
+ },
+ "P2471-Q146": {
+  "motivo": "conferido no recorte: as 5 alternativas são produtos de matrizes lidos da página (parênteses grandes desenhados no PDF); restos de símbolos no fim do enunciado removidos",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\(cid:31\\) 1 1\\(cid:28\\) \\(cid:31\\) \\*X\\* \\(cid:28\\)\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\begin{pmatrix} 1 & 1 \\\\ 2 & 3 \\end{pmatrix} \\cdot \\begin{pmatrix} X \\\\ Y \\end{pmatrix}\\)",
+   "B": "\\(\\begin{pmatrix} 1 & 2 \\\\ 1 & 3 \\end{pmatrix} \\cdot \\begin{pmatrix} X \\\\ Y \\end{pmatrix}\\)",
+   "C": "\\(\\begin{pmatrix} 2 & 1 \\\\ 3 & 1 \\end{pmatrix} \\cdot \\begin{pmatrix} X \\\\ Y \\end{pmatrix}\\)",
+   "D": "\\(\\begin{pmatrix} 2 & 3 \\\\ 1 & 1 \\end{pmatrix} \\cdot \\begin{pmatrix} Y \\\\ X \\end{pmatrix}\\)",
+   "E": "\\(\\begin{pmatrix} 1 & 1 \\\\ 2 & 3 \\end{pmatrix} \\cdot \\begin{pmatrix} Y \\\\ X \\end{pmatrix}\\)"
+  }
+ },
+ "P2471-Q160": {
+  "motivo": "conferido no recorte: alternativas com conjuntos lidas da página; figura da trajetória (imagem 1) inteira; sobra de símbolos no fim do enunciado removida",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\(cid:31\\) \\(cid:30\\),\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\{x_2\\}\\), sendo \\(x_2\\) a raiz positiva de \\(f(x)\\).",
+   "B": "\\(\\{x \\in \\mathbb{R} \\mid 0 \\leq x \\leq x_2\\}\\), sendo \\(x_2\\) a raiz positiva de \\(f(x)\\).",
+   "C": "\\(\\{x \\in \\mathbb{R} \\mid x_1 \\leq x \\leq x_2\\}\\), sendo \\(x_1\\) e \\(x_2\\) raízes de \\(f(x)\\), com \\(x_1 < x_2\\).",
+   "D": "\\(\\{x \\in \\mathbb{R} \\mid x \\geq 0\\}\\).",
+   "E": "\\(x \\in \\mathbb{R}\\)."
+  }
+ },
+ "P2471-Q155": {
+  "motivo": "conferido no recorte: alternativas com fração e raiz lidas da página; a imagem 1 era só a raiz da alternativa E",
+  "alternativas": {
+   "A": "\\(\\frac{0{,}2}{\\pi}\\)",
+   "B": "\\(\\frac{0{,}4}{\\pi}\\)",
+   "C": "\\(\\sqrt{\\frac{0{,}2}{\\pi}}\\)",
+   "D": "\\(\\sqrt{\\frac{0{,}4}{\\pi}}\\)",
+   "E": "\\(\\sqrt{\\frac{1{,}2}{\\pi}}\\)"
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P2471-Q096": {
+  "motivo": "conferido no recorte: quadro igual; índices químicos (O3, CH4, SO2) que estavam soltos foram colocados nas fórmulas",
+  "statement_sub": [
+   [
+    "Ozônio \\(O \\) 3",
+    "Ozônio (O<sub>3</sub>)"
+   ],
+   [
+    "Metano \\(CH \\) 4",
+    "Metano (CH<sub>4</sub>)"
+   ],
+   [
+    "Dióxido de enxofre \\(SO \\) 2",
+    "Dióxido de enxofre (SO<sub>2</sub>)"
+   ]
+  ]
+ },
+ "P2471-Q099": {
+  "motivo": "conferido no recorte: figuras (1) e (2) inteiras; rótulos (1) e (2) colocados junto de cada figura",
+  "statement_sub": [
+   [
+    "\\(1\\)\\n\\n\\(2\\)\\n\\n\\{\\{img:1\\}\\}\\n\\n\\{\\{img:2\\}\\}",
+    "(1)\n\n{{img:1}}\n\n(2)\n\n{{img:2}}"
+   ]
+  ]
+ },
+ "P2471-Q101": {
+  "motivo": "conferido no recorte: audiograma (gráfico) é imagem fiel; enunciado e alternativas iguais"
+ },
+ "P2471-Q104": {
+  "motivo": "conferido no recorte: quadro de revestimentos igual (cifrões conferidos)"
+ },
+ "P2471-Q121": {
+  "motivo": "conferido no recorte: quadro (imagem) com fórmulas e entalpias fiel; enunciado e alternativas iguais"
+ },
+ "P2471-Q126": {
+  "motivo": "conferido no recorte: esquema de separações (imagem) inteiro; enunciado e alternativas iguais"
+ },
+ "P2471-Q129": {
+  "motivo": "conferido no recorte: a imagem extraída cortava a parte de baixo do esquema (álcool etílico, ácido lático, exemplos); figura refeita inteira e as linhas soltas saíram do texto",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\n\\n2 C<sub>2</sub>.*?\\*\\*Exemplo:\\*\\*Vinho",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_enem_img/P2471_Q129_figura.png"
+  ]
+ },
+ "P2471-Q130": {
+  "motivo": "conferido no recorte: o rótulo V (fonte de tensão) ficava fora da imagem; figura refeita incluindo o V",
+  "statement_sub": [
+   [
+    "\\n\\n\\*\\*V\\*\\*\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_enem_img/P2471_Q130_figura.png"
+  ]
+ },
+ "P2471-Q134": {
+  "motivo": "conferido no recorte: quadro de solubilidade igual; as estruturas estavam partidas em 2 imagens com rótulos soltos (H, Cl); figura refeita inteira",
+  "statement_sub": [
+   [
+    "\\n\\nH\\n\\n\\{\\{img:1\\}\\}\\n\\nCl\\n\\n\\{\\{img:2\\}\\}",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_enem_img/P2471_Q134_figura.png"
+  ]
+ },
+ "P2471-Q136": {
+  "motivo": "conferido no recorte: tabela de médicos e população (imagem) fiel; enunciado e alternativas iguais"
+ },
+ "P2471-Q141": {
+  "motivo": "conferido no recorte: tabela igual"
+ },
+ "P2471-Q144": {
+  "motivo": "conferido no recorte: tabela igual"
+ },
+ "P2471-Q148": {
+  "motivo": "conferido no recorte: quadro/tabela igual à página; enunciado e alternativas iguais"
+ },
+ "P2471-Q150": {
+  "motivo": "conferido no recorte: quadro/tabela igual à página; enunciado e alternativas iguais"
+ },
+ "P2471-Q151": {
+  "motivo": "conferido no recorte: quadro/tabela igual à página; enunciado e alternativas iguais"
+ },
+ "P2471-Q153": {
+  "motivo": "conferido no recorte: quadro/tabela igual à página; enunciado e alternativas iguais"
+ },
+ "P2471-Q161": {
+  "motivo": "conferido no recorte: quadro (imagem, com ≤ e <) fiel; alternativa E é 'V' sem ponto como impresso"
+ },
+ "P2471-Q162": {
+  "motivo": "conferido no recorte: o quadro usa ≤ nas faixas (a extração trouxe <)",
+  "statement_sub": [
+   [
+    "\\| 1 000 < n < 2 500 \\|",
+    "| 1 000 ≤ *n* < 2 500 |"
+   ],
+   [
+    "\\| 2 500 < n \\|",
+    "| 2 500 ≤ *n* |"
+   ]
+  ]
+ },
+ "P2471-Q165": {
+  "motivo": "conferido no recorte: quadro igual"
+ },
+ "P2471-Q166": {
+  "motivo": "conferido no recorte: quadro igual"
+ },
+ "P2471-Q171": {
+  "motivo": "conferido no recorte: tabela igual"
+ },
+ "P2471-Q180": {
+  "motivo": "conferido no recorte: quadros dos reservatórios (imagem) fiéis; enunciado e alternativas iguais"
+ }
+}
