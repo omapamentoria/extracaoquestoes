@@ -98,3 +98,4 @@
 - 18/12 Merge #134 UNEMAT caderno II (3 provas, 120 q novas, parte 134; 0 gabaritos corrigidos), aprovado pelo Matheus. Retirada da duplicata 107992 (#133).
 - 18/12 Merge #135 FUVEST 1ª fase 2022, 2024, 2026 (3 provas completas, 270 q: 206 novas + 64 atualizadas; 0 gabaritos corrigidos), aprovado pelo Matheus. Fora: 2010-2013 (transcrição), 2014/2015/2018/2021 (OCR depois).
 - 18/12 Merge #137 SAS 2026: 9 provas completas (simulados 1,3,4,5 dias 1+2 e simulado 2 dia 1), 835 q (668 novas), 4 gabaritos do banco antigo corrigidos (comentários apagados). Fora: simulado 2 dia 2 (sem resolução no Drive). Autorização permanente do Matheus.
+- 18/12 Merge #147 Bernoulli consolidado (2019–2026): 2.794 q novas, 12 provas completas, 157 gabaritos do banco antigo corrigidos (comentários apagados; lista final/comentarios_a_refazer_2026-12_bernoulli.json). Relatório docs/fabrica/AUDITORIA_GABARITO_BERNOULLI.md. Autorização permanente do Matheus.
