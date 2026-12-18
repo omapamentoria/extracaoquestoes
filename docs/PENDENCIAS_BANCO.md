@@ -105,7 +105,8 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 - Ferramentas: `ferramentas_nuvem/fabrica/mutirao_uniceub/roda_todos.sh` (refaz tudo: roda sem correções → `01_correcoes.py` → roda de novo → `02_pos.py`). Lições: a redação vem colada na Q54 (fontes no começo do enunciado); texto-base da Q1 (romance) veio depois da alternativa E e sua fonte ficou na Q1; tirinha da Q13–14 caiu na Q12; as raízes desenhadas viram "\overline" no extrator (lidas no recorte).
 
 ## FUVEST 1ª fase (parte 74, ids 890000+) — PARCIAL
-- Completas: 2016, 2017, 2019, 2020, 2023, 2025, 2027 (PR #73). Falta: 2015, 2018, 2021 (PDF imagem/fonte desenhada), 2022, 2024, 2026 (extrator não acha parte das questões), e os simulados. Detalhes em `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
+- Completas: 2016, 2017, 2019, 2020, 2022, 2023, 2024, 2025, 2026, 2027 (PR #73 e PR #135, parte 133). Falta: 2010–2013 (~140 questões a transcrever), 2014, 2015, 2018, 2021 (fonte desenhada), e os simulados.
+- (antes do PR #135:) Falta: 2015, 2018, 2021 (PDF imagem/fonte desenhada), 2022, 2024, 2026 (extrator não acha parte das questões), e os simulados. Detalhes em `docs/fabrica/PENDENCIAS_PARA_MATHEUS.md`.
 
 - **UFJF (PISM):** 13 provas objetivas completas no PR #74 (260 questões, ids 910000+, parte 75). Fora: 2023 PISM 1 dias 1 e 2, 2023 PISM 2 dia 1, 2024 PISM 3 dia 1, 2022 PISM 3 dia 2, áreas exatas/saúde do PISM 3 dia 2 (ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md).
 - UNEMAT: 2006–2012 (24 provas) ainda fora do banco; ver docs/fabrica/PENDENCIAS_PARA_MATHEUS.md. PR #75 (2013–2016, 2022–2024) aguardando o Matheus.

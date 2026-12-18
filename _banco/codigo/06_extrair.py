@@ -892,6 +892,9 @@ def num_pagina(l, pg):
     t = txt_puro(l).strip()
     if not re.fullmatch(r"\d{1,3}", t): return False
     if l["size"] >= 2 * CORPO_PROV: return False
+    # FUVEST: numero em negrito no alto da pagina e o numero da questao (a questao 25, 26, 27 abrem 3 paginas seguidas e
+    # 'numero - pagina' vira constante: nao e numero de pagina)
+    if P.get("vestibular") == "FUVEST" and ((all(w["bold"] for w in l["ws"]) and l["size"] >= 0.85 * CORPO_PROV) or l["size"] >= 1.15 * CORPO_PROV): return False
     if int(t) - pg["n"] in OFF_PAG: return True
     return not (all(w["bold"] for w in l["ws"]) and l["size"] >= 0.85 * CORPO_PROV)
 if os.environ.get("DEBUGCAB"):

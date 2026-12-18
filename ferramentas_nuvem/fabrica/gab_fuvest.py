@@ -3,6 +3,7 @@
 # Uso: gab_fuvest.py <gabarito.pdf> <versao>
 import re,subprocess,sys
 VERSAO={"P7673":"V","P7678":"V","P7683":"V","P7688":"V","P7693":"V","P7697":"V","P7701":"V","P7705":"V","P7709":"X","P7714":"V",
+        "P1087":"V","P1090":"V","P1093":"V","P1096":"V",
         "P7719":"V1","P7724":"V1","P7738":"V1","P7736":"S1","P7740":"S1","P7741":"S1"}
 def _v(x): return "anulada" if x in ("*","N","X","ANULADA","anulada") else x
 def le(pdf,versao):

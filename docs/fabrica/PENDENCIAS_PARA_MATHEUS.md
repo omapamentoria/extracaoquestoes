@@ -13,6 +13,16 @@
 - **UNILUS 2022 (P7268, 28 págs) fora:** PDF escaneado (15 MB, sem texto), com o gabarito "Tipo 2" (P7266). Recomendação: fazer depois, por transcrição (sessão pesada), se o Matheus quiser essa prova.
 - **UNILUS 2021 fora:** o Drive só tem o gabarito (P7265); não há o caderno da prova. Recomendação: pedir o PDF da prova de 2021 ao Matheus.
 
+## FUVEST 1ª fase — PUBLICADA PARCIAL, rodada oficiais do drive antigo (sessão session_01LaGmkVZsSEuuYBJPCNc9iS, parte 133, ids 2010000+) — PR #135 no Banco (sem merge)
+- **Entraram (3 provas completas, 270 questões, `FUVEST ANO 1ª fase - dia 1`):** 2022, 2024, 2026 (90 cada). Gabarito oficial da versão certa (V, V, V1), 0 corrigidos do banco antigo, 1 anulada (2022 Q54). 206 novas + 64 atualizadas.
+- **Ficaram fora e por quê:**
+  - **2010, 2011, 2012, 2013** (PDF com texto; versão **V** confirmada pelo conteúdo comparando prova × resolução × gabarito, `versao.py`): ~35–44 questões cada ainda pendentes (fórmulas desenhadas/`(cid:)` a transcrever, 9–10 não extraídas em 2011/2012, tabelas/figuras). Nada novo publicado delas (as já publicadas continuam sem `prova_completa`). Recomendação: retomar com transcrição pelo recorte; ferramentas prontas em `ferramentas_nuvem/fabrica/mutirao_fuvest_oficiais/` (`confere_res.py` compara com a resolução do Objetivo).
+  - **2014** (texto com espaços corrompidos, 77 questões pendentes), **2015, 2018, 2021** (fonte desenhada: só lixo; OCR/transcrição pesada): fora por ordem de custo baixo ("OCR depois"). No drive novo, 2015/2018/2021 (P7673, P7688, P7701) também têm fonte desenhada.
+  - Simulados de cursinho com FUVEST no nome (Poliedro, Somos, Anglo, Ciclos): fora do escopo desta rodada.
+- **Sobras de rodadas anteriores a limpar (pequeno):** `**#####**` (faixa decorativa) dentro das alternativas/Note e adote de 2027 (P7738: Q23, Q31, Q37, Q39, Q66, Q75) e 2025 (P7719: Q34, Q63, Q75); expoente `10<sup>−</sup><sup>n</sup>` quebrado em 2020 (P7697: Q12, Q69).
+- **Avisos de alunos (AVISOS_POR_BANCA.md):** as 4 questões da FUVEST (P1090-Q007, P7693-Q036, P7693-Q042, P7709-Q087) já estavam corrigidas no ramo padrão; o gabarito delas bate com o oficial.
+- **Classificação:** sugestão automática pelo vizinho mais parecido, não conferida uma a uma.
+
 ## FUVEST 1ª fase — PUBLICADA PARCIAL (sessão 01LaGmkTphMcHDkMuH1ZbVEz, PR #73 no Banco, parte 74, ids 890000+)
 - **Entraram (7 provas completas, `FUVEST ANO 1ª fase - dia 1`):** 2016, 2017, 2019, 2020, 2023, 2025 (90 questões) e 2027 (80). Gabarito oficial da versão da prova (V/X/V1), 0 divergências.
 - **Ficaram fora (por prova):**
