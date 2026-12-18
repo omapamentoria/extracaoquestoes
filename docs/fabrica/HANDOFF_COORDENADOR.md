@@ -18,3 +18,8 @@ Completar PROVAS OFICIAIS do drive antigo (simulados SAS/Poliedro/Bernoulli/Somo
 
 ## Pendências do Matheus (detalhes em PENDENCIAS_PARA_MATHEUS.md)
 Gabaritos que faltam (sem nem preliminar): PUC-RS 2017 V2 e 2019, USCS 2023.2, FAMINAS 2017, FMJ 2015, Humanitas 2019, UNIMES 2020, UFPEL várias etapas; PUC-PR 2021/2022 verão (alternativas embaralhadas) e 2014–2020 (sem gabarito); UEMG 8 provas à mão e UNEB 2023/2024 (revisão visual): pendência; as 796/621 questões sem imagem no GitHub (652 do ENEM, simulados SAS/Bernoulli): reextrair dos PDFs depois. Provas "vermelhas" (somatória UEM/UFSC/UEPG, UnB certo/errado, UFPR sem gabarito, escaneadas) e pendências do ENEM (PPL 2019/2021/2022, espanhol 2020 digital, 2010 regular) estão na fila das oficiais. Tarefas do próprio Matheus: pedir ao Calixto "Atualizar" quando houver banco novo; Supabase Pro (já assinado); cópia das imagens (feita).
+
+## Atualização 18/12 (coordenador novo: session_01LaGmkUaGE1kwpnyN5J1fEr)
+- Matheus mandou RETOMAR: 4 sessões de oficiais + AVISOS reativadas (sem OCR, conferindo gabaritos). Abertas: Simulados SAS `session_01LaGmkSNu3jTRwcUsdD3caR` (partes 136–137, ids 2070000–2109999) e Simulados Bernoulli `session_01LaGmkUZ8VyArHK2ePinko4` (partes 138–139, ids 2110000–2149999). Próxima faixa livre: PARTE=140, ID_BASE=2150000.
+- FPS: 344 questões no banco (ids 7587–8241), nenhuma com prova_completa; os PDFs da FPS NÃO estão no catálogo nem no Drive acessível: aguardar o Matheus indicar a pasta/arquivos.
+- Poliedro, Somos, Hexag, Farias Brito e Objetivo: ainda não abertos (depois de SAS/Bernoulli).
