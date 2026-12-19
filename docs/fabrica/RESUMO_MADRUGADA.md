@@ -112,3 +112,4 @@
 - 19/12 Merge Poliedro #173 (2018: 308 q novas, 37 gabaritos antigos corrigidos). Poliedro concluído nesta rodada.
 - 19/12 Merges Somos #180 (2025: 795 q, 2 gabaritos corrigidos) e #183 (2024: 863 q, 11 gabaritos corrigidos). Banco: 81.963 q, 0 ids repetidos.
 - 19/12 Merges Somos #184 (2023, 13 gabaritos), #185 (2022, 8), #186 (2021, 22) [Somos: 56 gabaritos antigos corrigidos no total]; Hexag #182 (2023, 201 q), #187 (2021, 298 q). Fechado #175 (duplicata do #164). Banco: 83.211 q, 0 ids repetidos.
+- 19/12 Merges Hexag #188 (2020) e #189 (2019). Hexag concluído: 2019–2023, 2.003 q publicadas, 21 gabaritos antigos corrigidos (16 em 2022, 5 em 2019); 1.510 q fora (alternativas/fórmulas em imagem, sem OCR).
