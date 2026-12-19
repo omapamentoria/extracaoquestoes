@@ -149,6 +149,10 @@
   "P13651-Q001": [
    8030,
    "mesma questão do banco antigo (alternativas na mesma ordem; o antigo tinha o cabeçalho da página no enunciado); conferido"
+  ],
+  "P13633-Q015": [
+   7955,
+   "mesma questão do banco antigo (alternativas na mesma ordem, gabarito E); enunciado refeito no recorte"
   ]
  },
  "P13635-Q008": {
@@ -1287,5 +1291,142 @@
    "E": "9,0 × 10<sup>2</sup> V"
   },
   "motivo": "a constante k₀ = 9,0×10⁹ N·m²/C² saiu partida (expoentes soltos no meio da frase): lida no recorte e transcrita em KaTeX"
+ },
+ "P13633-Q010": {
+  "motivo": "conferido no recorte: o quadro 'QUÍMICA' abaixo é divisória da prova, não faz parte da questão"
+ },
+ "P13633-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Prezados senhores, o rótulo deste álcool possui a informação de que se trata de substância pura. Entretanto, verificou-se que o conteúdo do frasco é uma mistura racêmica dos dois isômeros opticamente ativos.” Esse foi o trecho de um e-mail enviado a uma indústria que vende produtos químicos. O álcool a que a comunicação se refere pode ser:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q011_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q011_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q011_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q011_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q011_E.png"
+  ],
+  "motivo": "as 5 alternativas são fórmulas de estrutura (extraídas em pedaços e fora de ordem): recortadas nítidas da página 4, uma por alternativa"
+ },
+ "P13633-Q015": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O último elétron distribuído no subnível mais energético de um átomo neutro X possui o seguinte conjunto de números quânticos: \\(n = 3;\\ l = 2;\\ m = -2;\\ s = +1/2\\).\n\nConsiderando que o primeiro elétron de um orbital tem spin (\\(s\\)) igual a -1/2, é correto afirmar que o elemento X:"
+   ]
+  ],
+  "motivo": "enunciado misturado pela extração (fórmula dos números quânticos); lido no recorte e transcrito. O registro antigo (7955) tem as mesmas alternativas na mesma ordem e o mesmo gabarito E"
+ },
+ "P13633-Q016": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico mostra a variação do pH durante uma titulação ácido-base.\n\n{{img:1}}\n\nSabendo que S é o ponto estequiométrico, também chamado de ponto de equivalência, indique entre as alternativas a que melhor representa a titulação associada ao gráfico."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q016_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q016_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q016_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q016_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q016_E.png"
+  ],
+  "motivo": "as 5 alternativas são desenhos de bureta/erlenmeyer (extraídos num bloco só): recortados um a um da página 6; gráfico mantido"
+ },
+ "P13633-Q017": {
+  "motivo": "tabela dos isótopos conferida no recorte (valores e unidades batem)"
+ },
+ "P13633-Q020": {
+  "motivo": "gráfico da série do urânio-238 conferido; o quadro 'BIOLOGIA' abaixo é divisória, descartado"
+ },
+ "P13633-Q026": {
+  "motivo": "esquema da fotossíntese conferido; 'Adaptado de' é o crédito"
+ },
+ "P13633-Q031": {
+  "motivo": "'livre-natantes' é hífen de verdade (palavra composta)"
+ },
+ "P13633-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os vírus são acelulares e necessitam de células para sua replicação. Portanto, são parasitas intracelulares obrigatórios. Os bacteriófagos, ou simplesmente fagos, são vírus que atacam bactérias. Em relação à ordem das etapas do ciclo de um bacteriófago e de suas características, observe o quadro abaixo e assinale a alternativa correta.\n\n| Etapas | Ordem das etapas | Características |\n|---|---|---|\n| (A) Maturação | 4 | Novos vírions são montados na célula bacteriana. |\n| (B) Liberação | 3 | A célula bacteriana rompe-se liberando novos vírions. |\n| (C) Biossíntese | 5 | O RNA viral determina a síntese dos componentes virais. |\n| (D) Adesão | 2 | O vírion adere à célula hospedeira. |\n| (E) Penetração | 1 | O vírion perfura a célula bacteriana e injeta seu DNA. |"
+   ]
+  ],
+  "alternativas": {
+   "A": "Maturação – etapa 4: novos vírions são montados na célula bacteriana.",
+   "B": "Liberação – etapa 3: a célula bacteriana rompe-se liberando novos vírions.",
+   "C": "Biossíntese – etapa 5: o RNA viral determina a síntese dos componentes virais.",
+   "D": "Adesão – etapa 2: o vírion adere à célula hospedeira.",
+   "E": "Penetração – etapa 1: o vírion perfura a célula bacteriana e injeta seu DNA."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "as alternativas são as linhas de um quadro (extração pegou só 4, em imagens): quadro transcrito do recorte e cada linha virou uma alternativa"
+ },
+ "P13633-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As células são unidades morfofisiológicas dos organismos. Analise as figuras abaixo e assinale qual célula pertence ao reino Animalia."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q033_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q033_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q033_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q033_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13633_Q033_E.png"
+  ],
+  "motivo": "as 5 alternativas são figuras de células (vinham numa imagem só, antes do enunciado): recortadas uma a uma da página 11"
+ },
+ "P13633-Q036": {
+  "motivo": "conferido; o quadro 'HISTÓRIA' abaixo é divisória, descartado"
+ },
+ "P13633-Q044": {
+  "motivo": "conferido; o quadro 'GEOGRAFIA' abaixo é divisória, descartado"
+ },
+ "P13633-Q052": {
+  "motivo": "ilustração da chuva convectiva conferida; 'Fonte' é o crédito; o quadro 'CÁLCULOS' abaixo é divisória"
  }
 }

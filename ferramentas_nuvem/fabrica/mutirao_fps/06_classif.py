@@ -27,6 +27,8 @@ for i,c in enumerate(C6,1): TAB[(P6,i)]=c
 P7="FPS MEDICINA 2018 1º semestre - dia 2"
 C7="A085-01 A085-01 A085-02 A085-01 A088-02 A085-01 A085-01 A088-04 A085-01 A085-01 A090-03 A086-03 A096-03 A095-01 A096-04 A095-02 A002-03 A011-01 A004-05 A003-05 A004-04 A002-02 A010-03 A002-03 A014-01 A014-04 A021-03 A018-03 A018-06 A019-01 A017-02 A020-03 A021-03 A021-05".split()
 for i,c in enumerate(C7,1): TAB[(P7,i)]=c
+P8="FPS MEDICINA 2019 2º semestre - dia 1"
+for n,c in {16:"A032-04",26:"A038-02",31:"A041-04",44:"A080-02"}.items(): TAB[(P8,n)]=c
 for f in glob.glob(sys.argv[1]+"/final/partes/banco_parte_*.json"):
     L=json.load(open(f)); n=0
     for q in L:
