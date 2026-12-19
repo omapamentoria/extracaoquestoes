@@ -111,3 +111,4 @@
 - 19/12 Merges Poliedro #177 (2023 s2 completo), #178 (2021 s2 completo + dias 1), #179 (2025 s1 completo), #181 (FUVEST Poliedro 2025, 3 gabaritos corrigidos). Poliedro: 73 gabaritos antigos errados achados. Pendente: #173 (2018, 37 gabaritos) dirty. Banco: 80.313 q.
 - 19/12 Merge Poliedro #173 (2018: 308 q novas, 37 gabaritos antigos corrigidos). Poliedro concluído nesta rodada.
 - 19/12 Merges Somos #180 (2025: 795 q, 2 gabaritos corrigidos) e #183 (2024: 863 q, 11 gabaritos corrigidos). Banco: 81.963 q, 0 ids repetidos.
+- 19/12 Merges Somos #184 (2023, 13 gabaritos), #185 (2022, 8), #186 (2021, 22) [Somos: 56 gabaritos antigos corrigidos no total]; Hexag #182 (2023, 201 q), #187 (2021, 298 q). Fechado #175 (duplicata do #164). Banco: 83.211 q, 0 ids repetidos.
