@@ -1,37 +1,38 @@
 # Fábrica v2 — lote fps
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 11:13 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 15:02 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
-| P13653 | prova_1o_dia_medicina_fps_2023_1_tipo_1_1.pdf | verde | 54 | 54 | 0 | 44 | 10 (10) | 0 | sim |
-| P13635 | prova_area_medicina_tipo_a_dia_16_jun_2019.pdf | verde | 34 | 34 | 0 | 32 | 2 (2) | 0 | sim |
+| P13615 | tipo_a_medicina_sabado.pdf | verde | 52 | 45 | 7 | 52 | 0 (0) | 0 | não |
 
-**Total:** 88 prontas sem IA, 0 pendentes, 76 novas, 12 já no banco, 0 gabaritos corrigidos pelo oficial.
+**Total:** 45 prontas sem IA, 7 pendentes, 52 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
+- figura: 4
+- alternativas: 2
+- outro: 1
 
 Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/fps/`. Mutirão: `ferramentas_nuvem/fabrica/mutirao.py fps`.
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 76; confiança baixa (para confirmar): 41
+- classificadas: 45; confiança baixa (para confirmar): 32
 
 ## Tempo de cada etapa
 
-- baixa: 0.0 s
+- baixa: 0.7 s
 - extrai: 0.0 s
-- gabarito: 0.2 s
-- casa: 5.4 s
-- separa: 0.0 s
-- classifica: 31.6 s
-- publica: 4.6 s
-- verifica: 3.2 s
+- gabarito: 0.4 s
+- casa: 6.7 s
+- separa: 3.7 s
+- classifica: 44.2 s
+- publica: 6.4 s
+- verifica: 5.8 s
 
 ## Verificação
 
 ```
-OK P13653 publicadas 54/54 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-OK P13635 publicadas 34/34 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P13615 publicadas 45/45 (pendentes fora 7) | prova completa não ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 ```
