@@ -13,6 +13,8 @@ for cf in glob.glob(R+"/ferramentas_nuvem/enem/correcoes/*.json")+glob.glob(R+"/
     _j=json.load(open(cf)); FORA|=set(_j.get("_fora",{})); DECISAO.update(_j.get("_gabarito_decisao",{}))
 def oficial(pid,nums):
     c=CAT[pid]
+    if c.get("instituicao")=="Hexag" and c.get("vestibular")=="ENEM":   # simulados Hexag: resolucao oficial da casa, 3 leituras (gab_hexag.py)
+        import gab_hexag; return gab_hexag.le_dia(R+"/"+CAT[(c.get("gabarito_ids") or c.get("resolucao_ids")).split()[0]]["caminho"],int(c.get("dia") or 1))[0] or {}
     if c.get("instituicao")=="SAS":   # simulados SAS: resolucao oficial da casa, releitura B (pdfplumber, gab_sas.py)
         import gab_sas; return gab_sas.le_melhor(R+"/"+CAT[(c.get("gabarito_ids") or c.get("resolucao_ids")).split()[0]]["caminho"])[0] or {}
     if c.get("vestibular")=="PUC-RJ":   # PUC-RJ: marcas lidas do PDF com gabarito (mutirao_pucrj/gabaritos/<PID>.json)

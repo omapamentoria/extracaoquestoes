@@ -67,7 +67,7 @@ for ij in INTS:
     for a,b,nome_area in corr.get("_area",{}).get(d["pid"],[]):
         for r in d["novas"]+[x["registro"] for x in d["casadas"]]:
             if a<=r["numero"]<=b: r["area_prova"]=nome_area
-    SAS=c.get("instituicao")=="SAS"; SAS_N=__import__("catalogo").sas_n(d["pid"]) if SAS else ""
+    CASA=c.get("instituicao"); SAS=CASA in ("SAS","Hexag"); SAS_N=__import__("catalogo").sas_n(d["pid"]) if SAS else ""
     if SAS and c.get("grupo")=="SIMULADO_ENEM" and d["pid"] not in corr.get("_area",{}):   # o extrator erra a area do simulado: pela numeracao do ENEM (1-45 LC [+5 do outro idioma], 46-90 CH, 91-135 CN, 136-180 MT)
         _AR=[(45,"LINGUAGENS, CÓDIGOS E SUAS TECNOLOGIAS"),(90,"CIÊNCIAS HUMANAS E SUAS TECNOLOGIAS"),(135,"CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS"),(180,"MATEMÁTICA E SUAS TECNOLOGIAS")]
         for r in d["novas"]+[x["registro"] for x in d["casadas"]]: r["area_prova"]=next((n_ for m_,n_ in _AR if int(r["numero"])<=m_),r["area_prova"])
@@ -92,11 +92,11 @@ for ij in INTS:
     COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_,edicao=c.get("edicao") or "regular"); EXAME=c["vestibular"].upper()
     nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
     if c["vestibular"]!="ENEM": nome=f"{c['vestibular'].upper()} {c['ano']} {c['edicao']} - dia {c.get('dia') or 1}"   # padrao aprovado em 30/11: fora do ENEM nao ha caderno de cor (prova_completa_cor fica vazio)
-    if SAS: nome=f"SAS {c['ano']} simulado {SAS_N} - dia {c.get('dia') or 1}"   # um nome unico por simulado + dia
+    if SAS: nome=f"{CASA} {c['ano']} simulado {SAS_N} - dia {c.get('dia') or 1}"   # um nome unico por simulado + dia
     if c.get("prova_completa_nome"): nome=c["prova_completa_nome"]   # nome fixo do catalogo (quando "dia N" seria deduzido: UNIOESTE etapas/grupos)
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
     def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"idioma":r["idioma"]} if r.get("idioma") else {}),**({"prova_completa":nome,
-                           "prova_completa_cor":("" if SAS else c["caderno"]),"prova_completa_ordem":r["numero"]} if COMPLETA else {}),**({"tipo_prova":"simulado","instituicao":"SAS","simulado_n":SAS_N,"edicao":f"Simulado SAS {SAS_N}"} if SAS else {})}
+                           "prova_completa_cor":("" if SAS else c["caderno"]),"prova_completa_ordem":r["numero"]} if COMPLETA else {}),**({"tipo_prova":"simulado","instituicao":CASA,"simulado_n":SAS_N,"edicao":f"Simulado {CASA} {SAS_N}"} if SAS else {})}
     def limpa(r):
         aplica(r); esp(r)
         if corr.get("_soft_hifen"):   # hífen suave (U+00AD) do PDF: COM espaço depois = quebra de linha (ênclise mantém o hífen), SEM espaço = hífen da palavra
@@ -177,7 +177,7 @@ for ij in INTS:
         q={"id":nid,"exam":EXAME,"prova":c["arquivo"],"ano":str(c["ano"]),"number":num(r),"subject":"","tema_n1":"","tema_n2":"","tema_n3":"","tema_n4":"",
            "statement":r["statement"],"fontes":r["fontes"],"alternativas":r["alternativas"],"apos_alternativas":r["apos_alternativas"],
            "gabarito":r["gabarito"],"tem_imagem":"sim" if imgs else "nao","imagens":imgs,"url":"","vestibular":EXAME,"edicao":c["edicao"],
-           "dia":str(c["dia"] or ""),"formato":"objetiva","tipo_prova":"simulado" if SAS else "oficial","instituicao":"SAS" if SAS else "","simulado_n":SAS_N,"area_prova":r["area_prova"],
+           "dia":str(c["dia"] or ""),"formato":"objetiva","tipo_prova":"simulado" if SAS else "oficial","instituicao":CASA if SAS else "","simulado_n":SAS_N,"area_prova":r["area_prova"],
            "idioma":r["idioma"],"origem_texto":r["origem_texto"],**json.loads(json.dumps(VAZIO)),"nota_revisao":None,
            "area_codigo":area_cod(r["area_prova"]),"materia_codigo":"","assunto_codigo":"","subassunto_codigo":""}
         q.update(campos(r)); rel["novas"]+=1
