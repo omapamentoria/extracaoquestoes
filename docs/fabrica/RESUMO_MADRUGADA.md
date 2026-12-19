@@ -109,3 +109,4 @@
 - 19/12 Merges Poliedro #169 (2021, 23 gabaritos corrigidos), #171 (2020), #172 (2019), #173 (2018, 37 gabaritos corrigidos). Poliedro: 70 gabaritos antigos corrigidos no total.
 - 19/12 Merges Poliedro #172 (2019) + correção de 2 ids duplicados (#174); Hexag #170 (2022: 496 q publicadas, 16 gabaritos antigos corrigidos). Banco: 80.144 q, 0 ids repetidos. Pendente: Poliedro #173 (2018) refazer sobre a base.
 - 19/12 Merges Poliedro #177 (2023 s2 completo), #178 (2021 s2 completo + dias 1), #179 (2025 s1 completo), #181 (FUVEST Poliedro 2025, 3 gabaritos corrigidos). Poliedro: 73 gabaritos antigos errados achados. Pendente: #173 (2018, 37 gabaritos) dirty. Banco: 80.313 q.
+- 19/12 Merge Poliedro #173 (2018: 308 q novas, 37 gabaritos antigos corrigidos). Poliedro concluído nesta rodada.
