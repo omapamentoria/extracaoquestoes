@@ -1,0 +1,90 @@
+{
+ "P3031-Q108": {
+  "motivo": "imagem mantida como imagem, cópia fiel da figura da página (conferência automática por regra; amostra conferida no recorte)"
+ },
+ "P3031-Q128": {
+  "motivo": "tabela conferida: todas as 18 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3031-Q146": {
+  "motivo": "tabela conferida: todas as 21 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3031-Q151": {
+  "motivo": "tabela conferida: todas as 6 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3034-Q170": {
+  "motivo": "tabela conferida: todas as 30 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3034-Q176": {
+  "motivo": "tabela conferida: todas as 18 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3039-Q098": {
+  "motivo": "tabela conferida: todas as 21 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3039-Q154": {
+  "motivo": "tabela conferida: todas as 10 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3039-Q160": {
+  "motivo": "tabela conferida: todas as 12 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3039-Q177": {
+  "motivo": "tabela conferida: todas as 24 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3035-Q029": {
+  "motivo": "o texto curto antes de 'TEXTO I' é o código interno do item (removido na publicação); figuras mantidas como imagem"
+ },
+ "P3035-Q038": {
+  "motivo": "o texto curto antes de 'TEXTO I' é o código interno do item (removido na publicação); figuras mantidas como imagem"
+ },
+ "P3034-Q093": {
+  "motivo": "série radioativa (setas com α/β) transcrita do recorte da página",
+  "statement_sub": [
+   [
+    "(?s)<sub>92</sub>U<sup>235</sup>.*?<sup>207</sup>",
+    "<sub>92</sub>U<sup>235</sup> →<sup>α</sup> <sub>90</sub>Th<sup>231</sup> →<sup>β</sup> <sub>91</sub>Pa<sup>231</sup> →<sup>α</sup> <sub>89</sub>Ac<sup>227</sup>\n\n→<sup>β</sup> <sub>90</sub>Th<sup>227</sup> →<sup>α</sup> <sub>88</sub>Ra<sup>223</sup> →<sup>α</sup> <sub>86</sub>Rn<sup>219</sup> →<sup>α</sup> <sub>84</sub>Po<sup>215</sup>\n\n→<sup>α</sup> <sub>82</sub>Pb<sup>211</sup> →<sup>β</sup> <sub>83</sub>Bi<sup>211</sup> →<sup>β</sup> <sub>84</sub>Po<sup>211</sup> →<sup>α</sup> <sub>82</sub>Pb<sup>207</sup>"
+   ]
+  ]
+ },
+ "P3034-Q120": {
+  "motivo": "símbolo ℓ de NaCℓ transcrito do recorte",
+  "alternativas": {
+   "C": "gelo contendo NaCℓ."
+  }
+ },
+ "P3034-Q140": {
+  "motivo": "alternativas com chave (função por partes) transcritas do recorte",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\(cid:\\d+\\).*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(V(t) = \\begin{cases} 100, & \\text{se } t \\leq 2 \\\\ 100 + 50t, & \\text{se } t > 2 \\end{cases}\\)"
+   ],
+   [
+    "B",
+    "\\(V(t) = \\begin{cases} 150, & \\text{se } t \\leq 2 \\\\ 50 + 50t, & \\text{se } t > 2 \\end{cases}\\)"
+   ],
+   [
+    "C",
+    "\\(V(t) = \\begin{cases} 150, & \\text{se } t \\leq 2 \\\\ 100 + 50t, & \\text{se } t > 2 \\end{cases}\\)"
+   ],
+   [
+    "D",
+    "\\(V(t) = \\begin{cases} 150, & \\text{se } t \\leq 2 \\\\ 150 + 50t, & \\text{se } t > 2 \\end{cases}\\)"
+   ],
+   [
+    "E",
+    "\\(V(t) = \\begin{cases} 200, & \\text{se } t \\leq 2 \\\\ 100 + 50t, & \\text{se } t > 2 \\end{cases}\\)"
+   ]
+  ]
+ },
+ "P3034-Q171": {
+  "motivo": "alternativa E com raiz transcrita do recorte",
+  "alternativas": {
+   "E": "\\(2 \\cdot (3 - \\sqrt{3})\\)"
+  }
+ }
+}

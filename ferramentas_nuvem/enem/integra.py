@@ -27,7 +27,7 @@ norm=lambda s:re.sub(r"\W+","",re.sub(r"<[^>]+>|\{\{[^}]+\}\}|\\[()]","",s or ""
 chave=lambda st,al:norm(st)[-1500:]+"|"+"|".join(norm(a["texto"]) for a in al)
 PROPRIO_DESDE=121560   # ids criados por esta frente (provas completas): numa nova rodada sao refeitos, nao casados
 def candidato(q):
-    if q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return False
+    if q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-") and not os.environ.get("POLI_INCREMENTAL"): return False   # POLI_INCREMENTAL: refazer uma prova Poliedro ja publicada (so entram as que faltavam)
     if os.environ.get("NAO_CASA_ENTRE_PROVAS") and q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "") and not (q.get("origem_texto") or "").startswith(pid+"-"): return False   # provas gemeas (UEL Espanhol x Inglês): cada prova fica com as suas 60 questões
     if c.get("instituicao")=="Poliedro":   # simulados Poliedro: questoes antigas extraidas deste mesmo PDF (origem Pxxxx-Qnnn) ou "Simulado Poliedro" do mesmo ano e dia; o casamento guloso por texto (>=0.80) separa
         if (q.get("origem_texto") or "").startswith(pid+"-") and q["id"]<PROPRIO_DESDE: return True

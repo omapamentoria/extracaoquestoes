@@ -4,6 +4,7 @@ import json,glob,os,sys,collections
 R="/home/user/extracaoquestoes"; sys.path.insert(0,R+"/ferramentas_nuvem/enem"); from catalogo import CAT,poli_n
 OUT=R+"/_banco/fabrica/poliedro_auditoria.json"; A=json.load(open(OUT)) if os.path.exists(OUT) else {}
 for lote in sys.argv[1:]:
+    if lote.endswith("b"): continue   # rodada incremental (so completa provas ja auditadas): nao sobrescreve os gabaritos errados achados na primeira
     rel=json.load(open(f"{R}/_banco/fabrica/{lote}/relatorio.json"))["provas"]
     for pid,v in rel.items():
         c=CAT[pid]
