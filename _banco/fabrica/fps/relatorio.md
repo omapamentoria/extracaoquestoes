@@ -1,6 +1,6 @@
 # Fábrica v2 — lote fps
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 11:11 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 11:13 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -23,11 +23,11 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/fps/`. Mu
 - baixa: 0.0 s
 - extrai: 0.0 s
 - gabarito: 0.2 s
-- casa: 5.7 s
+- casa: 5.4 s
 - separa: 0.0 s
-- classifica: 33.2 s
-- publica: 5.4 s
-- verifica: 3.3 s
+- classifica: 31.6 s
+- publica: 4.6 s
+- verifica: 3.2 s
 
 ## Verificação
 
