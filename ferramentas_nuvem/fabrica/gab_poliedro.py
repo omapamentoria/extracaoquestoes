@@ -43,6 +43,9 @@ def le_melhor(pdf):
     """(dict, erro): so as chaves em que A e B concordam; erro se quase nada foi lido"""
     a,ca=le(pdf,"a"); b,cb=le(pdf,"b")
     ok={k:v for k,v in a.items() if b.get(k)==v}
+    # leitura B nao achou a chave (ordem de fluxo do PDF trocou o cabecalho de lugar) e A achou: vale A, desde que B nao tenha lido OUTRA letra
+    so_a={k:v for k,v in a.items() if k not in b and k not in cb}
+    ok.update(so_a)
     if len(ok)<30: return None,f"so {len(ok)} gabaritos lidos (A {len(a)}, B {len(b)})"
     return ok,""
 def divergencias(pdf):

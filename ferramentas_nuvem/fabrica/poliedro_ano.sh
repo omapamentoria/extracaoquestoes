@@ -5,7 +5,7 @@ cd $B && git checkout -q -- . 2>/dev/null; git clean -fdq; git fetch -q --depth 
 cd $R && rm -rf _fabrica_tmp/$L/int_* 
 export ID_BASE=$IDB PARTE REFAZER=comentarios_a_refazer_2026-12_poliedro_$ANO.json
 python3 ferramentas_nuvem/fabrica/roda_lote.py --lote $L --banco $B --paralelo 3 $PIDS > /tmp/$L.1.log 2>&1
-python3 ferramentas_nuvem/fabrica/sas_auto.py $L >> /tmp/$L.1.log 2>&1
+python3 ferramentas_nuvem/fabrica/poliedro_auto.py $L >> /tmp/$L.1.log 2>&1
 cd $B && git checkout -q -- . ; git clean -fdq
 cd $R && rm -rf _fabrica_tmp/$L/int_*
 python3 ferramentas_nuvem/fabrica/roda_lote.py --lote $L --banco $B --paralelo 3 $PIDS > /tmp/$L.2.log 2>&1

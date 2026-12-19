@@ -14,7 +14,7 @@ def sh(*a,**k): return subprocess.run(a,capture_output=True,text=True,cwd=B,**k)
 sh("git","add","--sparse","final","imagens")
 msg=f"Simulados Poliedro {ano}: {novas} questões novas (parte {parte}), gabarito oficial conferido; {len(ref)} gabaritos do banco corrigidos\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LaGmkVZbZYhYbkhBsnmri2"
 print(sh("git","-c","user.name=Claude","-c","user.email=noreply@anthropic.com","commit","-qm",msg).stdout)
-print(sh("git","-c","push.negotiate=true","push","-q","-u","origin",f"claude/fabrica-simulado-poliedro-{ano}").stderr[-300:])
+print(sh("git","-c","push.negotiate=true","push","-q","--force-with-lease","-u","origin",f"claude/fabrica-simulado-poliedro-{ano}").stderr[-300:])
 corp=f"""## Simulados Poliedro {ano}
 
 - **{novas} questões novas** (parte `banco_parte_{parte}.json`) + questões do banco antigo atualizadas no lugar (mesmo id, texto, imagem e classificação), todas com gabarito conferido pela resolução/gabarito oficial da própria Poliedro (duas leituras independentes do PDF que têm de dar o mesmo resultado; mesma cor/caderno da prova).

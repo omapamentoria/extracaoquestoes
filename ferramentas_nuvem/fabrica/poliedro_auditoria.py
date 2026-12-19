@@ -8,7 +8,7 @@ for lote in sys.argv[1:]:
     for pid,v in rel.items():
         c=CAT[pid]
         if v.get("estado")!="verde":
-            A[pid]={"ano":c["ano"],"simulado":poli_n(pid),"dia":c["dia"],"lote":lote,"estado":"vermelha","motivo":v.get("motivo"),"conferidas":0,"ja_no_banco":0,"novas":0,"gabarito_banco_errado":[]}; continue
+            A[pid]={"ano":c["ano"],"simulado":poli_n(pid),"dia":c["dia"],"lote":lote,"estado":"vermelha","motivo":v.get("motivo"),"conferidas":0,"ja_no_banco":0,"novas":0,"gabarito_banco_errado":[],"explicacao_contradiz":[]}; continue
         f=f"{R}/_fabrica_tmp/{lote}/int_{pid}.json"
         d=json.load(open(f)) if os.path.exists(f) else {"casadas":[],"novas":[]}
         dif=[(x["id_banco"],x["numero"],x["idioma"],x["gab_banco"],x["gab_oficial"],bool(x["tem_coment"])) for x in d["casadas"] if x["gab_banco"]!=x["gab_oficial"]]
@@ -20,6 +20,6 @@ for lote in sys.argv[1:]:
 json.dump(A,open(OUT,"w"),ensure_ascii=False,indent=0)
 por=collections.defaultdict(lambda:[0,0,0,0,0])
 for p,a in A.items():
-    s=por[a["ano"]]; s[0]+=1; s[1]+=a["conferidas"]; s[2]+=a["ja_no_banco"]; s[3]+=len(a["gabarito_banco_errado"]); s[4]+=len(a["explicacao_contradiz"])
+    s=por[a["ano"]]; s[0]+=1; s[1]+=a["conferidas"]; s[2]+=a["ja_no_banco"]; s[3]+=len(a["gabarito_banco_errado"]); s[4]+=len(a.get("explicacao_contradiz",[]))
 print("ano | provas | conferidas | já no banco | gabaritos do banco errados | explicação contradiz")
 for a in sorted(por): print(a,*por[a],sep=" | ")
