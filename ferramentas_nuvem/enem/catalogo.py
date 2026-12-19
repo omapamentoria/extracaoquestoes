@@ -34,3 +34,5 @@ if "P3010" in CAT:
     CAT["P3034"].update(gabarito_ids="P3032"); CAT["P3035"].update(gabarito_ids="P3033")   # 2021 simulado 2: resolucoes com os nomes de dia trocados (P3032 = CN/dia 2, P3033 = LC/dia 1)
     CAT["P3079"].update(papel="prova",status="a extrair",questoes_estimadas=90,gabarito_ids="P3081",resolucao_ids="")   # 2024 simulado 2 dia 2: "resolucao d2" (32 pag.) e a PROVA; "prova d2" (91 pag.) e a resolucao
     CAT["P3081"].update(papel="resolucao",status="apoio (usado com a prova)",gabarito_ids="",resolucao_ids="")
+# Simulado Poliedro FUVEST: o proprio PDF diz "SIMULADO FUVEST 2023 / periodo de aplicacao 10/04/2023"; o catalogo (pasta "simulados fuvest 2024") esta com o ano errado
+if "P1225" in CAT: CAT["P1225"].update(ano="2023")

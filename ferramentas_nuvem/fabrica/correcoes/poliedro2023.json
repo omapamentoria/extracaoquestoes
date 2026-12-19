@@ -112,5 +112,70 @@
  },
  "P3068-Q179": {
   "motivo": "tabela conferida: todas as 24 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3057-Q036": {
+  "motivo": "'Divulgação' é o crédito da imagem da peça (figura mantida como imagem, conferida no recorte)"
+ },
+ "P3058-Q153": {
+  "motivo": "símbolo de ângulo (chapéu) em BPI transcrito do recorte da página",
+  "statement_sub": [
+   [
+    "BPI",
+    "\\\\(\\\\widehat{BPI}\\\\)"
+   ]
+  ]
+ },
+ "P3058-Q159": {
+  "motivo": "transcrito do recorte: alternativas A–E (ângulos com chapéu e razão de semelhança) e retirados os '( )' soltos do enunciado",
+  "statement_sub": [
+   [
+    "(?s)que\\s*\\n\\( \\).*\\Z",
+    "que"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "med\\(\\widehat{ABC}\\) = med\\(\\widehat{DFE}\\) e med\\(\\widehat{BAC}\\) = med\\(\\widehat{DEF}\\)."
+   ],
+   [
+    "B",
+    "\\(\\frac{AC}{DE}\\) = \\(\\frac{BC}{DF}\\) = \\(\\frac{AB}{EF}\\) = k, k ∈ \\(\\mathbb{Z}_{+}^{*}\\)."
+   ],
+   [
+    "C",
+    "AB = EF e BC = DF."
+   ],
+   [
+    "D",
+    "AC = DE, AB = EF e med\\(\\widehat{ABC}\\) = med\\(\\widehat{DFE}\\)."
+   ],
+   [
+    "E",
+    "AC = DE, BC = DF e med\\(\\widehat{ACB}\\) = med\\(\\widehat{EDF}\\)."
+   ]
+  ]
+ },
+ "P3058-Q161": {
+  "motivo": "sistemas de inequações (chaves) transcritos do recorte da página",
+  "statement_sub": [
+   [
+    "(?s)Os sistemas representativos dos dois jardins são expressos.*?computados para α e β\\.",
+    "Os sistemas representativos dos dois jardins são expressos por \\\\(\\\\alpha: \\\\begin{cases} -6 \\\\leq x \\\\leq 10 \\\\\\\\ -4 \\\\leq y \\\\leq 8 \\\\end{cases}\\\\) e \\\\(\\\\beta: \\\\begin{cases} -2 \\\\leq x \\\\leq 18 \\\\\\\\ -8 \\\\leq y \\\\leq 2 \\\\end{cases}\\\\), de modo que A e B correspondem, respectivamente, aos conjuntos dos pontos do plano cartesiano que satisfazem os sistemas computados para α e β."
+   ]
+  ]
+ },
+ "P3058-Q179": {
+  "motivo": "símbolos de arco (AB) e de ângulo (APB) transcritos; texto conferido com a questão",
+  "statement_sub": [
+   [
+    "AB",
+    "\\\\(\\\\overset{\\\\frown}{AB}\\\\)"
+   ],
+   [
+    "APB",
+    "\\\\(\\\\widehat{APB}\\\\)"
+   ]
+  ]
  }
 }

@@ -92,13 +92,15 @@ for ij in INTS:
     COR={"amarela":"amarelo","branca":"branco","rosa":"rosa"}; cor_=COR.get(c["caderno"].lower(),c["caderno"].lower()); c=dict(c,caderno=cor_,edicao=c.get("edicao") or "regular"); EXAME=c["vestibular"].upper()
     nome=f"ENEM {c['ano']} {c['edicao']} - dia {c.get('dia') or 1} - caderno {cor_}"
     if c["vestibular"]!="ENEM": nome=f"{c['vestibular'].upper()} {c['ano']} {c['edicao']} - dia {c.get('dia') or 1}"   # padrao aprovado em 30/11: fora do ENEM nao ha caderno de cor (prova_completa_cor fica vazio)
-    if SAS: nome=f"{CASA} {c['ano']} simulado {SAS_N} - dia {c.get('dia') or 1}"   # um nome unico por simulado + dia
+    _VP="" if c["vestibular"]=="ENEM" else c["vestibular"].upper()+" "   # simulado Poliedro de FUVEST/UNESP/UNICAMP: o nome leva o vestibular (nunca repetir o nome de um simulado ENEM)
+    if SAS: nome=f"{CASA} {_VP}{c['ano']} simulado {SAS_N} - dia {c.get('dia') or 1}"   # um nome unico por simulado + dia
     if c.get("prova_completa_nome"): nome=c["prova_completa_nome"]   # nome fixo do catalogo (quando "dia N" seria deduzido: UNIOESTE etapas/grupos)
     def num(r): return f"{r['numero']}-{'ING' if r['idioma']=='inglês' else 'ESP'}" if r["idioma"] else str(r["numero"])
     def campos(r): return {"number":num(r),"prova":c["arquivo"],"origem_texto":r["origem_texto"],**({"idioma":r["idioma"]} if r.get("idioma") else {}),**({"prova_completa":nome,
-                           "prova_completa_cor":("" if SAS else c["caderno"]),"prova_completa_ordem":r["numero"]} if COMPLETA else {}),**({"tipo_prova":"simulado","instituicao":CASA,"simulado_n":SAS_N,"edicao":f"Simulado {CASA} {SAS_N}"} if SAS else {})}
+                           "prova_completa_cor":("" if SAS else c["caderno"]),"prova_completa_ordem":r["numero"]} if COMPLETA else {}),**({"tipo_prova":"simulado","instituicao":CASA,"simulado_n":SAS_N,"edicao":f"Simulado {CASA} {_VP}{SAS_N}"} if SAS else {})}
     def limpa(r):
         aplica(r); esp(r)
+        if CASA=="Poliedro": r["statement"]=re.sub(r"\A\s*_ ?\d{2}_\w*ENEM_[A-Za-z0-9_]+[ \t]*\n*","",r["statement"])   # codigo interno do item da Poliedro (ex.: _25_2ENEM_BIO_LM_Q01) vazou no inicio do enunciado
         if corr.get("_soft_hifen"):   # hífen suave (U+00AD) do PDF: COM espaço depois = quebra de linha (ênclise mantém o hífen), SEM espaço = hífen da palavra
             _CL={"se","me","te","lhe","lhes","nos","vos","o","a","os","as","lo","la","los","las","no","na","nas"}
             def _sh(t):

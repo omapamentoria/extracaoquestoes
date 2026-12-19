@@ -30,6 +30,8 @@ Relatório geral: `docs/fabrica/AUDITORIA_GABARITO_Poliedro.md` (repositório ex
 https://claude.ai/code/session_01LaGmkVZbZYhYbkhBsnmri2
 """
 open("/tmp/prbody.md","w").write(corp)
-o=subprocess.run(["gh","api","repos/omapamentoria/Banco-de-questoes/pulls","-f",f"title=Simulados Poliedro {ano}: {novas} questões novas, {len(ref)} gabaritos corrigidos (parte {parte})","-f",f"head=claude/fabrica-simulado-poliedro-{ano}","-f","base=claude/busy-tesla-cibdm3","-F","body=@/tmp/prbody.md","--jq",".number,.html_url"],capture_output=True,text=True)
+EXIST=subprocess.run(["gh","api",f"repos/omapamentoria/Banco-de-questoes/pulls?head=omapamentoria:claude/fabrica-simulado-poliedro-{ano}","--jq",".[0].number"],capture_output=True,text=True).stdout.strip()
+if EXIST: o=subprocess.run(["gh","api","-X","PATCH",f"repos/omapamentoria/Banco-de-questoes/pulls/{EXIST}","-F","body=@/tmp/prbody.md","--jq",".html_url"],capture_output=True,text=True)
+else: o=subprocess.run(["gh","api","repos/omapamentoria/Banco-de-questoes/pulls","-f",f"title=Simulados Poliedro {ano}: {novas} questões novas, {len(ref)} gabaritos corrigidos (parte {parte})","-f",f"head=claude/fabrica-simulado-poliedro-{ano}","-f","base=claude/busy-tesla-cibdm3","-F","body=@/tmp/prbody.md","--jq",".number,.html_url"],capture_output=True,text=True)
 print(o.stdout,o.stderr[-300:])
 print(json.dumps({"ano":ano,"novas":novas,"prontas":pr,"pendentes":pend,"completas":comp,"corrigidos":len(ref),"ids":[x["id"] for x in ref]}))
