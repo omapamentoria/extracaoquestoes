@@ -1,0 +1,1651 @@
+{
+ "P3506-Q117": {
+  "motivo": "recorte conferido: alternativas são setas desenhadas (A diagonal para cima-direita, B esquerda, C baixo, D cima, E direita); recortadas uma a uma; imagem 2 (só a A) substituída",
+  "remove_imagens": [
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q117_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q117_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q117_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q117_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q117_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3509-Q093": {
+  "motivo": "recorte conferido: alternativas são trajetórias desenhadas (A círculo, B arco saindo de P descendo, C arco subindo até P, D reta vertical abaixo de P, E reta horizontal à esquerda de P); recortadas uma a uma, com o ponto P; imagens 2-4 (incompletas) saíram",
+  "remove_imagens": [
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q093_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q093_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q093_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q093_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q093_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3515-Q166": {
+  "motivo": "recorte conferido: 5 gráficos (A e B curvas, C reta, D e E pontos) com eixos 'Faturamento por passeio (R$)' e 'Número de lugares vazios'; refeitos como recortes únicos; números soltos do eixo saíram do enunciado e da alternativa A",
+  "statement_sub": [
+   [
+    "canoa é\\n\\n405[\\s\\S]*225$",
+    "canoa é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q166_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q166_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q166_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q166_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q166_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3509-Q114": {
+  "motivo": "recorte conferido: enunciado voltou inteiro ('o amperímetro (A) mediu uma corrente de 3,8 amperes...'); circuito refeito com os rótulos 26 V, 6 V, R, 2 Ω; alternativas A 1,3; B 2,4; C 4,0; D 5,7; E 7,0; rodapé fora",
+  "statement_sub": [
+   [
+    "amperímetro$",
+    "amperímetro (A) mediu uma corrente de 3,8 amperes quando o circuito foi ligado.\n\n{{imgx:1}}\n\nA resistência R, em ohm, equivale a"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q114_circ.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1,3."
+   ],
+   [
+    "B",
+    "2,4."
+   ],
+   [
+    "C",
+    "4,0."
+   ],
+   [
+    "D",
+    "5,7."
+   ],
+   [
+    "E",
+    "7,0."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P3505-Q004-ESP": {
+  "motivo": "conferido no recorte: charge inteira na imagem, enunciado e alternativas A–E iguais ao recorte"
+ },
+ "P3505-Q015": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam quebrados/desenhados como imagens de página (1-5); texto transcrito do recorte; imagens saíram; trecho da Q16 e rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quem olha para Ederson Rocha não imagina sua destreza com a bola e seu desempenho em quadra como ala direita. Com 90% de surdez nos dois ouvidos desde seu nascimento, ele já foi convocado quatro vezes pela Confederação Brasileira de Desportos de Surdos (CBDS) para participar de campeonatos internacionais no Brasil (São Paulo e Ceará) e no exterior (Turquia e Equador).\n\nO primeiro campeonato foi aos 15 anos, junto com o irmão, que também é surdo. A surdez dificultou a matrícula dos irmãos em escolinhas de futebol. Nessa época, chegaram a jogar com ouvintes da região em que moravam, mas não participavam de campeonatos.\n\nUm dia, surgiu uma oportunidade para jogarem na Associação Desportiva dos Surdos de Brasília – Taguatinga (ADSB). Começaram no banco de reservas. Até que em uma partida os dois entraram em quadra. “Arrasamos. Nosso time fez muitos gols e, depois disso, nunca mais paramos de jogar”, comentou de forma efusiva.\n\n{{fonte:1}}\n\nA situação descrita no texto exemplifica a importância de promover iniciativas que permitem o(a)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "inclusão de pessoas com deficiência em práticas esportivas."
+   ],
+   [
+    "B",
+    "criação de novos campeonatos para pessoas com deficiência auditiva."
+   ],
+   [
+    "C",
+    "tratamento de pessoas com deficiência por meio de práticas esportivas."
+   ],
+   [
+    "D",
+    "integração de pessoas surdas em atividades que priorizem o alto rendimento."
+   ],
+   [
+    "E",
+    "acompanhamento de familiares em campeonatos para atletas com deficiência."
+   ]
+  ]
+ },
+ "P3505-Q028": {
+  "motivo": "conferido no recorte: outdoor completo na imagem; enunciado (coluna da direita) e alternativas A–E iguais ao recorte"
+ },
+ "P3505-Q061": {
+  "motivo": "recorte conferido: mapa com título, legenda e escala refeito como um recorte único (o extraído estava fatiado e com rótulos soltos no texto); enunciado e alternativas A–E conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nSegundo o mapa, a exploração de recursos energéticos fósseis no território brasileiro está concentrada em áreas de"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3505-Q061_fig.png"
+  ]
+ },
+ "P3506-Q105": {
+  "motivo": "recorte conferido: as duas estruturas com os nomes Pseudoefedrina e Dextrometorfano refeitas como um recorte único; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nDextrometorfano",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q105_fig.png"
+  ]
+ },
+ "P3506-Q156": {
+  "motivo": "recorte conferido: 5 gráficos (eixos 'Valor cobrado pelo frete (R$)' e 'Distância percorrida (km)'); recortados um a um; números soltos do eixo saíram do enunciado e da alternativa A",
+  "statement_sub": [
+   [
+    "é\\n\\n700[\\s\\S]*\\Z",
+    "é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q156_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q156_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q156_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q156_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q156_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3506-Q166": {
+  "motivo": "recorte conferido: figura do triângulo com prateleiras P1–P5 e cotas de 40 cm refeita como um recorte único (as cotas estavam soltas no texto); enunciado e alternativas P1–P5 conferem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n(40 cm\\n\\n){5}40 cm",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q166_fig.png"
+  ]
+ },
+ "P3509-Q125": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam desenhados como imagens de página (1-5); texto transcrito; imagens saíram; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Fármacos enantiométricos recebem maior atenção em estudos farmacológicos, pois suas vias sintéticas, na maioria, não são estereosseletivas, levando à formação de ambos os enantiômeros. Hoje, sabe-se que muitos fármacos apresentam diferenças estereosseletivas significativas quanto à potência, toxicidade, absorção e metabolismo. Dessa forma, as agências mundiais regulamentadoras de saúde exigem o estudo dos enantiômeros isolados.\n\n{{fonte:1}}\n\nO fator que permite identificar e diferenciar essas espécies químicas presentes em determinado fármaco envolve o(a)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "densidade relativa."
+   ],
+   [
+    "B",
+    "temperatura de fusão."
+   ],
+   [
+    "C",
+    "rotação óptica específica."
+   ],
+   [
+    "D",
+    "índice de refração comum."
+   ],
+   [
+    "E",
+    "solubilidade em solventes orgânicos."
+   ]
+  ]
+ },
+ "P3509-Q137": {
+  "motivo": "recorte conferido: gráfico de barras (título, eixos, valores 5,6,6,8,9,7,8,6,10) refeito como recorte único; o '15' solto e o título duplicado saíram do texto",
+  "statement_sub": [
+   [
+    "\\*\\*Produtos defeituosos\\*\\*\\n\\n15\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q137_fig.png"
+  ]
+ },
+ "P3509-Q169": {
+  "motivo": "recorte conferido: gráfico de barras (título, eixo 0–120 000, valores 14 312; 19 960; 52 359; 98 396; anos 2021–2024) refeito como recorte único; rótulos soltos saíram do texto; (98 396−14 312)/14 312 ≈ 588% confere com B",
+  "statement_sub": [
+   [
+    "\\*\\*Série histórica de venda de veículos leves\\*\\*\\n\\n\\*\\*elétricos no Brasil\\*\\*\\n\\n120000\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3509-Q169_fig.png"
+  ]
+ },
+ "P3511-Q008": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam desenhados como imagens de página (1-5); texto transcrito; imagens saíram; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os povos indígenas querem preservar a experiência do ensino escolar nas centenas de endereços educacionais das aldeias, para mais de 50 etnias, com seus próprios fundamentos pedagógicos de uma educação diferenciada.\n\nDiante da ameaça de substituição das aulas presenciais por videoaulas, a ativista Alessandra Korap, do povo munduruku, explica: “O estado do Pará tem vários povos, mais de 50 povos indígenas. Imagine uma TV falando uma língua e os alunos não entendendo o que o professor está falando na TV. Aulas *on-line* não servem para a gente porque muitos alunos não falam português”. Para Korap, “isso é violação de direitos, violação de nossa cultura. Isso é muito grave”.\n\n{{fonte:1}}\n\nO discurso direto é empregado nesse texto com o objetivo de"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "criticar a falta de ensino de português nas aldeias indígenas."
+   ],
+   [
+    "B",
+    "evidenciar a necessidade de difundir as línguas dos povos indígenas."
+   ],
+   [
+    "C",
+    "ressaltar a importância de se discutir com os estudantes suas preferências."
+   ],
+   [
+    "D",
+    "mostrar a perspectiva de alguém que vivencia diretamente o cenário relatado."
+   ],
+   [
+    "E",
+    "divulgar as dificuldades das populações que dependem de tecnologia para estudar."
+   ]
+  ]
+ },
+ "P3511-Q018": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam desenhados como imagens de página (1-5); texto transcrito; imagens saíram; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Novas pesquisas sobre os impactos dos modelos de inteligência artificial (IA) sobre o mercado de trabalho procuram identificar o que exatamente esses modelos, a exemplo do ChatGPT, trazem de positivo e negativo para empregos e salários. Exemplo disso é a pesquisa recente no universo do trabalho *on-line* nos Estados Unidos, com milhares de pequenas empresas e *freelancers*, que identificou uma queda de 2% na demanda por esses trabalhadores e uma diminuição de mais de 5% na sua remuneração desde o lançamento público do ChatGPT. Esse estudo tratou de ocupações *on-line*, a exemplo de redatores, programadores, artistas gráficos, que mexem com marcas, logotipos, estandes de feiras, entretenimento, publicidade e publicações de todo tipo. Outra pesquisa, dessa vez da Universidade de Harvard, concluiu que atividades de consultoria a empresas e governos, analistas e planejadores que utilizaram ChatGPT como assistente melhoraram em cerca de 40% a qualidade de seus relatórios, quando comparados aos que não utilizaram o ChatGPT.\n\n{{fonte:1}}\n\nAo considerar os resultados de ambas as pesquisas sobre o ChatGPT, conclui-se que o uso da tecnologia"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "acelera o ritmo de trabalho, pela capacidade de produzir com qualidade."
+   ],
+   [
+    "B",
+    "afeta ocupações on-line, pela diminuição da perspectiva de carreira."
+   ],
+   [
+    "C",
+    "traz benefícios para setores, mas aumenta o custo com remunerações."
+   ],
+   [
+    "D",
+    "demanda estudos novos, pela particularidade das áreas de trabalho."
+   ],
+   [
+    "E",
+    "beneficia a execução de tarefas, mas afeta as vagas de emprego."
+   ]
+  ]
+ },
+ "P3511-Q023": {
+  "motivo": "conferido no recorte: cartaz completo na imagem; enunciado e alternativas A–E iguais ao recorte"
+ },
+ "P3513-Q003-ESP": {
+  "motivo": "conferido no recorte: cartum completo na imagem; enunciado e alternativas A–E iguais ao recorte"
+ },
+ "P3513-Q003-ING": {
+  "motivo": "recorte conferido: figura completa; a primeira linha da legenda (“I told you we could find the answer on the Internet:”) faltava na fonte e foi incluída; alternativas conferem",
+  "fontes": [
+   "***“I told you we could find the answer on the Internet:***  \n***The Hudson River was named after the Hudson Brothers, Bill, Mark,***  \n***and Brett, a lively music-comedy-variety act from the 1970's, loosely***  \n***patterned after the antics of The Beatles, Monkees, and Three Stooges.”***",
+   "Disponível em: https://glasbergen.com. Acesso em: 24 fev. 2025."
+  ],
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    "\n\n{{fonte:2}}"
+   ]
+  ]
+ },
+ "P3513-Q087": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam quebrados/desenhados como imagens de página (1-5); texto transcrito; imagens saíram; trecho da Q89 ao lado fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Congresso de Viena está indissoluvelmente associado à ideia de restauração. Numa dimensão conjuntural, as grandes potências restauraram as dinastias “legítimas” depostas por Napoleão. Mas, sobretudo, ao fazê-lo, restauravam a ordem – ou seja, um sistema de poder internacional amparado no consenso. O modelo desse tipo de sistema emergiu da Paz de Westfália e perdurou, com oscilações e rearranjos, durante um século e meio, até as Guerras Napoleônicas.\n\n{{fonte:1}}\n\nComo consequência imediata do evento analisado, verificou-se, na política internacional, a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "eclosão de levantes nacionalistas."
+   ],
+   [
+    "B",
+    "fragmentação do território europeu."
+   ],
+   [
+    "C",
+    "reparação de governos absolutistas."
+   ],
+   [
+    "D",
+    "renovação de acordos diplomáticos."
+   ],
+   [
+    "E",
+    "redução dos investimentos militares."
+   ]
+  ]
+ },
+ "P3515-Q100": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam desenhados como imagens de página (1-5); texto transcrito; imagens saíram; trecho da Q101 fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Recobrindo quase toda a superfície corporal, esse órgão atua como uma das primeiras linhas de defesa do organismo, impedindo a invasão de microrganismos e de substâncias potencialmente nocivas, ao mesmo tempo que reduz a perda de água por evaporação. Ele desempenha funções sensoriais, metabólicas e imunes, além de se regenerar constantemente em resposta a danos causados por fatores físicos, químicos ou biológicos do ambiente.\n\nO órgão descrito é formado principalmente por células"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "ósseas."
+   ],
+   [
+    "B",
+    "epiteliais."
+   ],
+   [
+    "C",
+    "nervosas."
+   ],
+   [
+    "D",
+    "adiposas."
+   ],
+   [
+    "E",
+    "musculares."
+   ]
+  ]
+ },
+ "P3515-Q101": {
+  "motivo": "recorte conferido: enunciado, esquema da biomassa (refeito como recorte único com título) e alternativas estavam desenhados como imagens de página; texto transcrito; imagens 1-5 saíram; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O metano representa uma fonte de energia cada vez mais comum devido ao simples sistema de produção e facilidade de emprego direto, como a queima. Pode ser produzido em áreas rurais, com vasta produção de biomassa, bem como em áreas urbanas, com grande quantidade de biomassa produzida por meio da parcela orgânica dos RSU (Resíduos Sólidos Urbanos). Para entendimento, foi utilizado um esquema demonstrativo de produção e utilização do metano conforme figura.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nO principal fator termoquímico que contribui para a eficiência da conversão da biomassa em energia é a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q101_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "capacidade do metano de atuar como agente redutor, que facilita reações de oxidação da biomassa."
+   ],
+   [
+    "B",
+    "classificação do biogás como gás inerte, que evita perdas de energia durante o processo de combustão."
+   ],
+   [
+    "C",
+    "conversão direta do metano em eletricidade, que exclui a necessidade de reações químicas exotérmicas."
+   ],
+   [
+    "D",
+    "presença de CO\\(_2\\) e H\\(_2\\)S no biogás, que aumentam a densidade energética do metano na produção de calor."
+   ],
+   [
+    "E",
+    "entalpia de combustão do metano, que libera grande quantidade de energia durante a reação com o comburente."
+   ]
+  ]
+ },
+ "P3515-Q102": {
+  "motivo": "recorte conferido: espectros (Redshift, Estacionário, Blueshift) com a escala 400–800 nm refeitos como recorte único (rótulos de nm estavam soltos no texto); enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n700 nm\\n\\n800 nm 400 nm  \\n500 nm\\n\\n600 nm",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q102_fig.png"
+  ]
+ },
+ "P3515-Q105": {
+  "motivo": "recorte conferido: 5 gráficos Temperatura (°C) × Tempo (min) com rótulos Sólido/Líquido/Gasoso, recortados um a um (eram fatias soltas e a alternativa D estava vazia); enunciado conferido",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q105_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q105_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q105_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q105_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q105_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3515-Q123": {
+  "motivo": "recorte conferido: esquema PET→BHET/MHET/TPA/EG refeito como recorte único (a imagem original cortava o 'H' inicial); 'H' solto saiu do texto; alternativas estavam em imagens de página (2-6) e foram transcritas",
+  "statement_sub": [
+   [
+    "\\n\\nH\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q123_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "os produtos da atividade enzimática são utilizados como substrato para produzir ATP."
+   ],
+   [
+    "B",
+    "os produtos da quebra do plástico ricos em carbono são utilizados para produzir glicose."
+   ],
+   [
+    "C",
+    "as moléculas do plástico são utilizadas como fonte de energia para iniciar o ciclo de Calvin."
+   ],
+   [
+    "D",
+    "as moléculas do plástico são utilizadas como aceptor final de elétrons em condições anaeróbicas."
+   ],
+   [
+    "E",
+    "as ligações químicas do plástico são utilizadas como fonte de energia para sintetizar carboidratos."
+   ]
+  ]
+ },
+ "P3515-Q134": {
+  "motivo": "recorte conferido: enunciado, quadro de raios iônicos e alternativas estavam desenhados como imagens de página; transcritos (quadro em tabela); imagens 1-5 saíram; trecho da Q135 fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O heteropoliácido \\(\\mathrm{H_3PW_{12}O_{40}}\\) é um composto químico de elevada acidez, amplamente utilizado como catalisador em diversas reações químicas. No entanto, sua alta solubilidade em solventes polares dificulta a recuperação e reutilização após o processo catalítico, tornando necessário o desenvolvimento de estratégias para contornar essa limitação. Uma abordagem eficaz consiste na substituição dos hidrogênios presentes em sua estrutura por cátions monovalentes de maior tamanho. Essa modificação resulta na formação de um sal de heteropoliácido, diminuindo sua solubilidade em solventes polares, facilitando sua separação e reutilização. No quadro a seguir, são apresentados alguns cátions e seus respectivos valores de raio iônico.\n\n| **Cátion** | **U\\(^{2+}\\)** | **Be\\(^{2+}\\)** | **Ca\\(^{2+}\\)** | **Cs\\(^{+}\\)** | **K\\(^{+}\\)** | **Li\\(^{+}\\)** | **Mg\\(^{2+}\\)** | **Na\\(^{+}\\)** | **Rb\\(^{+}\\)** | **Th\\(^{2+}\\)** |\n|---|---|---|---|---|---|---|---|---|---|---|\n| **Raio iônico (pm)** | 175 | 31 | 99 | 160 | 133 | 60 | 65 | 97 | 148 | 180 |\n\nOs elementos cujos cátions podem ser utilizados na obtenção dos sais de heteropoliácidos são"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "lítio e sódio."
+   ],
+   [
+    "B",
+    "tório e urânio."
+   ],
+   [
+    "C",
+    "césio e rubídio."
+   ],
+   [
+    "D",
+    "cálcio e potássio."
+   ],
+   [
+    "E",
+    "berílio e magnésio."
+   ]
+  ]
+ },
+ "P3515-Q135": {
+  "motivo": "recorte conferido: enunciado, estruturas ABS e LAS (refeitas como recorte único, com rótulos e SO3H / SO3⁻Na⁺) e alternativas estavam em imagens de página; texto transcrito; imagens 1-5 saíram; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sulfonato de alquilbenzeno (ABS) é um detergente sintético produzido a partir do benzeno e do propeno. Apesar de apresentar propriedades superiores às do sabão e de outros detergentes, como maior poder de limpeza, o ABS apresenta desvantagens ambientais importantes. A principal delas é a sua refratariedade à degradação biológica, causada pela presença de carbonos quaternários na molécula. Essa estrutura dificulta a atuação de microrganismos, prolongando a permanência do composto nos corpos-d'água, o que provoca a formação de espuma branca e densa, conhecida como “cisne-de-detergente”. Para contornar esse problema, o ABS passou a ser substituído por um detergente de estrutura linear, o sulfonato de alquilbenzeno linear (LAS), cuja cadeia hidrocarbonada facilita a degradação biológica, reduzindo os impactos ambientais. As cadeias carbônicas a seguir representam as moléculas de ABS e LAS.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nConsiderando a redução dos impactos negativos sobre os recursos hídricos, a substituição do ABS pelo LAS ocorre, pois o(a)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q135_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "fragmento apolar do ABS dificulta a sua degradação biológica."
+   ],
+   [
+    "B",
+    "grupo sulfonato do ABS dificulta a solubilidade do composto na água."
+   ],
+   [
+    "C",
+    "porção polar da molécula do ABS facilita a sua persistência no meio ambiente."
+   ],
+   [
+    "D",
+    "cadeia linear de hidrocarbonetos do LAS aumenta a solubilidade desse composto em água."
+   ],
+   [
+    "E",
+    "interação do tipo ligação de hidrogênio entre a água e o LAS degrada mais rapidamente este composto."
+   ]
+  ]
+ },
+ "P3515-Q164": {
+  "motivo": "recorte conferido: gráfico de linhas (título, legenda Smartphones/Notebooks, valores 800/1 050/1 300 e 600/800/1 000, eixo 400–1 400) refeito como recorte único; rótulos soltos saíram do texto; cálculo confere com o gabarito B",
+  "statement_sub": [
+   [
+    "\\*\\*Produção semanal de[\\s\\S]*\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q164_fig.png"
+  ]
+ },
+ "P3515-Q169": {
+  "motivo": "recorte conferido: gráfico de barras 2015–2024 (13,6; 40,2; 56,0; 46,5; 35,1; 50,3; 61,4; 61,5; 98,9; 74,5) com título refeito como recorte único; mediana 53,15 confere com E",
+  "statement_sub": [
+   [
+    "\\*\\*Saldo da Balança Comercial nos últimos\\*\\*  \\n\\*\\*10 anos \\(em US\\$ bilhões\\)\\*\\*\\n\\n120\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q169_fig.png"
+  ]
+ },
+ "P3515-Q170": {
+  "motivo": "recorte conferido: gráfico exponencial com eixo h (centímetro) e t (semana) refeito como recorte único; enunciado ('ao longo tempo (t)' como no original) e alternativas conferem",
+  "statement_sub": [
+   [
+    "h \\(centímetro\\)\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q170_fig.png"
+  ]
+ },
+ "P3517-Q005-ESP": {
+  "motivo": "recorte conferido: o cartaz inteiro (título '¿Serías capaz de abandonarla?', texto UPPE, 'Su vida depende de ti. Eres su familia.') não estava na imagem (só dois pedaços); refeito como recorte único; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nOs recursos utilizados nesse cartaz indicam que ele tem a função social de"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3517-Q005-ESP_fig.png"
+  ]
+ },
+ "P3518-Q102": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam desenhados como imagens de página (1-5); texto transcrito; imagens saíram; cabeçalho fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Atualmente, o medicamento mais caro do Sistema Único de Saúde (SUS) é uma terapia gênica para atrofia muscular espinhal (AME). Essa doença é resultado de uma mutação no gene SMN1 que provoca fraqueza e atrofia muscular. A terapia gênica para a AME envolve a introdução da cópia funcional do gene SMN1 nas células nervosas do paciente por meio de um vetor viral geneticamente modificado. O novo gene assume a função do gene defeituoso, produzindo a proteína necessária para manter vivas as células nervosas que controlam o movimento muscular.\n\n{{fonte:1}}\n\nNessa terapia, a produção da proteína ocorre quando a célula realiza a"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "duplicação do novo gene inserido no núcleo."
+   ],
+   [
+    "B",
+    "tradução do RNA transcrito a partir do novo gene."
+   ],
+   [
+    "C",
+    "transcrição do novo gene nos ribossomos da célula."
+   ],
+   [
+    "D",
+    "interrupção da duplicação do DNA do gene defeituoso."
+   ],
+   [
+    "E",
+    "modificação dos aminoácidos da macromolécula sintetizada."
+   ]
+  ]
+ },
+ "P3518-Q103": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam desenhados como imagens de página (1-5); texto transcrito; imagens saíram; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O abalo definitivo do modelo cosmológico aristotélico-ptolomaico veio com a teoria heliocêntrica proposta por Nicolau Copérnico. Segundo Copérnico, o Sol passava a ocupar o centro do Universo, enquanto a Terra e os demais planetas giravam ao seu redor. Copérnico, no entanto, manteve, ainda sob influência do antigo modelo cosmológico, a ideia de um Universo fechado por esferas, no qual os planetas descreviam órbitas circulares perfeitas.\n\n{{fonte:1}}\n\nA ideia mantida por Copérnico é diretamente confrontada pela"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Primeira Lei de Kepler."
+   ],
+   [
+    "B",
+    "Segunda Lei de Kepler."
+   ],
+   [
+    "C",
+    "Terceira Lei de Kepler."
+   ],
+   [
+    "D",
+    "Lei da Ação e Reação."
+   ],
+   [
+    "E",
+    "Lei da Gravitação Universal."
+   ]
+  ]
+ },
+ "P3518-Q167": {
+  "motivo": "recorte conferido: gráfico senoidal com eixos V (−10 a 10) e t (0 a 20) refeito como recorte único (o 'V' do eixo estava solto no texto); enunciado e alternativas conferem; gráfico compatível com V(t)=10sen(t) (gabarito A)",
+  "statement_sub": [
+   [
+    "\\n\\nV\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3518-Q167_fig.png"
+  ]
+ },
+ "P3518-Q180": {
+  "motivo": "recorte conferido: dois gráficos de barras com títulos e valores (faturamento: 30 000; 28 000; 36 000; 27 000; 45 600 / clientes: 200; 500; 600; 300; 400) refeitos como recortes; título e '700' soltos saíram do texto; a figura da pág. 32 (logo SAS, capa do simulado) não faz parte da questão",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n\\*\\*Número de clientes atendidos\\*\\*\\n\\n700\\n\\n\\{\\{img:2\\}\\}",
+    "{{imgx:1}}\n\n{{imgx:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3518-Q180_g1.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3518-Q180_g2.png"
+  ]
+ },
+ "P3511-Q003-ING": {
+  "motivo": "conferido no recorte: hifens de 'ups-and-downs', '50-cents-per-egg', 'Georgia-based', 'egg-laying' são hifens do original; texto e alternativas iguais ao recorte"
+ },
+ "P3505-Q035": {
+  "motivo": "recorte conferido: faltavam os travessões das falas do Texto I (“Empregado — Patrão”, “Patrão — Está bem”, vinham como glifo ilegível); resto e alternativas conferem",
+  "statement_sub": [
+   [
+    "Empregado \\uf034 Patrão",
+    "Empregado — Patrão"
+   ],
+   [
+    "Patrão \\uf034 Está bem",
+    "Patrão — Está bem"
+   ]
+  ]
+ },
+ "P3506-Q093": {
+  "motivo": "recorte conferido: semirreações reescritas (estavam com parênteses/estados quebrados): Li⁺(aq) + e⁻ → Li(s) E° = −3,05 V; Ag⁺(aq) + e⁻ → Ag(s) E° = +0,80 V; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "químicas:[\\s\\S]*?(?=\\n\\nDurante)",
+    "químicas:\n\n\\(\\mathrm{Li^{+}(aq) + e^{-} \\rightarrow Li(s)} \\qquad E^{\\circ} = -3{,}05\\ \\mathrm{V}\\)\n\n\\(\\mathrm{Ag^{+}(aq) + e^{-} \\rightarrow Ag(s)} \\qquad E^{\\circ} = +0{,}80\\ \\mathrm{V}\\)"
+   ]
+  ]
+ },
+ "P3506-Q096": {
+  "motivo": "recorte conferido: equações (1) CH3COOH(aq) ⇌ CH3COO⁻(aq) + H⁺(aq) e (2) CH3COO⁻(aq) + H⁺(aq) → CH4(g) + CO2(g) reescritas (vinham quebradas e com (cid:29)); rodapé '2º DIA CADERNO 1 AZUL' fora; alternativas conferem",
+  "statement_sub": [
+   [
+    "a seguir\\.\\n\\n[\\s\\S]*?(?=\\n\\n\\{\\{fonte:1\\}\\})",
+    "a seguir.\n\n\\(\\mathrm{CH_3COOH(aq) \\rightleftharpoons CH_3COO^{-}(aq) + H^{+}(aq)}\\) (1)\n\n\\(\\mathrm{CH_3COO^{-}(aq) + H^{+}(aq) \\rightarrow CH_4(g) + CO_2(g)}\\) (2)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P3506-Q119": {
+  "motivo": "recorte conferido: equações das alternativas reescritas; as extraídas estavam deslocadas (a equação correta da A estava solta no enunciado e a E vazia); A Pb(NO3)2(aq)+2NaCl(aq)→PbCl2(s)+2NaNO3(aq); B PbCl2(aq)+2NaNO3(s); C Pb(NO3)(aq)+NaCl(aq)→PbCl(s)+NaNO3(aq); D Pb(NO3)2(aq)+NaCl(aq)→PbCl2(s)+NaNO3(aq); E Pb(s)+2NaNO3(aq)+Cl2(g)",
+  "statement_sub": [
+   [
+    "(?<=chumbo\\?)\\n\\nPb NO[\\s\\S]*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\mathrm{Pb(NO_3)_2(aq) + 2NaCl(aq) \\rightarrow PbCl_2(s) + 2NaNO_3(aq)}\\)"
+   ],
+   [
+    "B",
+    "\\(\\mathrm{Pb(NO_3)_2(aq) + 2NaCl(aq) \\rightarrow PbCl_2(aq) + 2NaNO_3(s)}\\)"
+   ],
+   [
+    "C",
+    "\\(\\mathrm{Pb(NO_3)(aq) + NaCl(aq) \\rightarrow PbCl(s) + NaNO_3(aq)}\\)"
+   ],
+   [
+    "D",
+    "\\(\\mathrm{Pb(NO_3)_2(aq) + NaCl(aq) \\rightarrow PbCl_2(s) + NaNO_3(aq)}\\)"
+   ],
+   [
+    "E",
+    "\\(\\mathrm{Pb(NO_3)_2(aq) + 2NaCl(aq) \\rightarrow Pb(s) + 2NaNO_3(aq) + Cl_2(g)}\\)"
+   ]
+  ]
+ },
+ "P3506-Q137": {
+  "motivo": "recorte conferido: gráfico senoidal (Tensão (V) −15 a 15; Tempo (t) 0 a 30; período 10) refeito como recorte único; alternativas (fórmulas com π t/5, t/15) reescritas, sem '(cid:'; D = 10·sen(πt/5) é compatível com o gráfico",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "\\n\\n\\(cid:27\\) \\(cid:24\\)\\Z",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q137_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(V(t) = 10 \\cdot \\cos\\left(\\frac{\\pi t}{5}\\right)\\)"
+   ],
+   [
+    "B",
+    "\\(V(t) = 20 \\cdot \\cos\\left(\\frac{\\pi t}{5}\\right)\\)"
+   ],
+   [
+    "C",
+    "\\(V(t) = 10 \\cdot \\operatorname{sen}\\left(\\frac{\\pi t}{15}\\right)\\)"
+   ],
+   [
+    "D",
+    "\\(V(t) = 10 \\cdot \\operatorname{sen}\\left(\\frac{\\pi t}{5}\\right)\\)"
+   ],
+   [
+    "E",
+    "\\(V(t) = 20 \\cdot \\operatorname{sen}\\left(\\frac{\\pi t}{5}\\right)\\)"
+   ]
+  ]
+ },
+ "P3506-Q165": {
+  "motivo": "recorte conferido: matriz A 5×5 (0 4 6 2 5 / 3 0 8 4 2 / 7 3 0 5 4 / 4 6 3 0 7 / 1 5 4 6 0) reescrita em KaTeX (vinha com (cid:) e 'A +' em vez de 'A ='); soma das colunas 15,18,21,17,18 → ponto 1, confere com A",
+  "statement_sub": [
+   [
+    "\\(cid:30\\) 0 4 6 2 5[\\s\\S]*\\(cid:26\\)",
+    "\\(A = \\begin{pmatrix} 0 & 4 & 6 & 2 & 5 \\\\ 3 & 0 & 8 & 4 & 2 \\\\ 7 & 3 & 0 & 5 & 4 \\\\ 4 & 6 & 3 & 0 & 7 \\\\ 1 & 5 & 4 & 6 & 0 \\end{pmatrix}\\)"
+   ]
+  ]
+ },
+ "P3506-Q168": {
+  "motivo": "recorte conferido: gráfico de barras (milho 180 t / R$ 120; soja 120 t / R$ 220; eixo 0–240, legenda) refeito como recorte único; rótulos soltos saíram; preço médio ponderado R$ 160 confere com B",
+  "statement_sub": [
+   [
+    "\\*\\*Produção anual de grãos e preço por tonelada\\*\\*[\\s\\S]*Preço por tonelada \\(em real\\)",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q168_fig.png"
+  ]
+ },
+ "P3506-Q172": {
+  "motivo": "recorte conferido: gráfico de barras com título 'Distribuição de funcionários e voluntários por departamento' e legenda refeito como recorte único (o título faltava); 60 funcionários/150 voluntários = 0,40 confere com B",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nFuncionários Voluntários",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q172_fig.png"
+  ]
+ },
+ "P3506-Q175": {
+  "motivo": "recorte conferido: expressão C(t) = a·cos(πt/12) + d reescrita em KaTeX (vinha com (cid:) e partida em linhas); a=10, d=45 → máximo 48 exige d=38, redução 7,0 confere com D",
+  "statement_sub": [
+   [
+    "\\n\\n\\(cid:27\\) \\(cid:24\\)\\n\\nhora,[\\s\\S]*?são parâmetros positivos\\.",
+    " hora, pela expressão \\(C(t) = a \\cdot \\cos\\left(\\frac{\\pi t}{12}\\right) + d\\), em que *a* e *d* são parâmetros positivos."
+   ]
+  ]
+ },
+ "P3509-Q141": {
+  "motivo": "recorte conferido: fórmula m = 2,5·log(F0/F) reescrita em KaTeX (vinha partida com (cid:)); quadro de magnitudes e alternativas conferem; m = 2,5·log(1/2) ≈ −0,75, mais próxima de Canopus (A)",
+  "statement_sub": [
+   [
+    "A expressão que permite calcular a\\n\\n\\(cid:29\\) \\(cid:26\\) magnitude[\\s\\S]*?magnitude zero\\.",
+    "A expressão que permite calcular a magnitude *m* de uma estrela é \\(m = 2{,}5 \\cdot \\log\\left(\\frac{F_0}{F}\\right)\\), em que F é a luminosidade dela e F<sub>0</sub> é a luminosidade correspondente à magnitude zero."
+   ]
+  ]
+ },
+ "P3509-Q142": {
+  "motivo": "recorte conferido: equação L = 10·log(I/I0) reescrita em KaTeX (vinha partida com (cid:)); alternativas conferem; L' = 10·log(2I/I0) = 10·log 2 + L (D)",
+  "statement_sub": [
+   [
+    "O nível de intensidade \\(L\\) de um som é medido em[\\s\\S]*?mínima audível\\.",
+    "O nível de intensidade (L) de um som é medido em decibel por meio da equação \\(L = 10 \\cdot \\log\\left(\\frac{I}{I_0}\\right)\\), em que I é a intensidade sonora e I<sub>0</sub> é a intensidade mínima audível."
+   ]
+  ]
+ },
+ "P3509-Q175": {
+  "motivo": "recorte conferido: faltava o radical em 'aproximação para √3'; resto e alternativas conferem (V ≈ 3,5 m³)",
+  "statement_sub": [
+   [
+    "aproximação para 3\\.",
+    "aproximação para \\(\\sqrt{3}\\)."
+   ]
+  ]
+ },
+ "P3511-Q006": {
+  "motivo": "recorte conferido: cartaz 'Dez regras para comer melhor' (10 regras com ícones) refeito como recorte único (o texto extraído estava embaralhado em colunas); enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\*\\*DEZ REGRAS PARA[\\s\\S]*Fonte: Ministério da Saúde",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3511-Q006_fig.png"
+  ]
+ },
+ "P3515-Q104": {
+  "motivo": "recorte conferido: equação N2O4(g) ⇌ 2 NO2(g) ΔH > 0 com a seta de equilíbrio reescrita (a seta não saía no texto); resto e alternativas conferem",
+  "statement_sub": [
+   [
+    "N<sub>2</sub>O<sub>4</sub>\\(g\\).{1,4}2 NO<sub>2</sub>\\(g\\) ΔH > 0",
+    "\\(\\mathrm{N_2O_4(g) \\rightleftharpoons 2\\,NO_2(g)}\\) ΔH > 0"
+   ]
+  ]
+ },
+ "P3515-Q112": {
+  "motivo": "recorte conferido: alternativas são esquemas de forças desenhados (A setas para dentro, B setas para fora, C setas verticais, D ⊗ ⊗, E ⊙ ⊗), recortados um a um; vetor F restaurado no enunciado; figura 1 mantida",
+  "statement_sub": [
+   [
+    "magnético,\\n\\n\\uf072\\s+exercendo uma força magnética \\(F\\)",
+    "magnético, exercendo uma força magnética \\(\\vec{F}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q112_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q112_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q112_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q112_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q112_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3515-Q138": {
+  "motivo": "recorte conferido: matriz A 5×5 (12 15 20 10 18 / 18 17 16 30 14 / 14 12 15 18 20 / 16 14 17 25 15 / 12 10 9 31 10) reescrita em KaTeX (vinha com (cid:)); soma das linhas 75, 95, 79, 87, 72 → açude 5, confere com E",
+  "statement_sub": [
+   [
+    "\\(cid:30\\)12 15[\\s\\S]*\\(cid:26\\)",
+    "\\(A = \\begin{bmatrix} 12 & 15 & 20 & 10 & 18 \\\\ 18 & 17 & 16 & 30 & 14 \\\\ 14 & 12 & 15 & 18 & 20 \\\\ 16 & 14 & 17 & 25 & 15 \\\\ 12 & 10 & 9 & 31 & 10 \\end{bmatrix}\\)"
+   ]
+  ]
+ },
+ "P3515-Q143": {
+  "motivo": "recorte conferido: equação h(x) = −(1/3)x² + 8x reescrita em KaTeX (vinha partida, com parêntese solto); altura máxima 48 m → passam A, B e C (gabarito C); alternativas conferem",
+  "statement_sub": [
+   [
+    "h\\(x = [\\s\\S]*?do arco em\\n\\n\\)\\n\\nrelação",
+    "\\(h(x) = -\\frac{1}{3}x^{2} + 8x\\), a qual descreve a altura (h) do arco em relação"
+   ]
+  ]
+ },
+ "P3515-Q163": {
+  "motivo": "recorte conferido: B = λ/(4πd) em KaTeX; alternativas reescritas (vinham sem parêntese e com lixo): A Y = X + log(A) + log²(B); B Y = X + log(A) + log(B)/2; C Y = X + log(A) + log(B); D Y = X + log(A) + 2·log(B); E Y = X − log(A) − 2·log(B)",
+  "statement_sub": [
+   [
+    "\\\\\\(\\\\frac\\{λ\\}\\{4πd\\}\\\\\\)",
+    "\\(\\frac{\\lambda}{4\\pi d}\\)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(Y = X + \\log(A) + \\log^{2}(B)\\)"
+   ],
+   [
+    "B",
+    "\\(Y = X + \\log(A) + \\dfrac{\\log(B)}{2}\\)"
+   ],
+   [
+    "C",
+    "\\(Y = X + \\log(A) + \\log(B)\\)"
+   ],
+   [
+    "D",
+    "\\(Y = X + \\log(A) + 2 \\cdot \\log(B)\\)"
+   ],
+   [
+    "E",
+    "\\(Y = X - \\log(A) - 2 \\cdot \\log(B)\\)"
+   ]
+  ]
+ },
+ "P3515-Q180": {
+  "motivo": "recorte conferido: gráfico (P em cm × t em s, máx 4, mín −2, período 4) refeito como recorte único; alternativas reescritas em KaTeX sem '(cid:': A 3·sen(πt/4 + 1)... conforme recorte; C = 1 + 3·sen(πt/4) (período dobrado, gabarito C); figura da pág. (logo SAS/capa do simulado) fora",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "\\n\\n\\(cid:26\\)\\n\\n\\(cid:23\\)\\Z",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3515-Q180_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(P(t) = 3 \\cdot \\operatorname{sen}\\left(\\frac{\\pi}{4}t + 1\\right)\\)"
+   ],
+   [
+    "B",
+    "\\(P(t) = 3 \\cdot \\operatorname{sen}\\left(\\frac{\\pi}{2}t + 1\\right)\\)"
+   ],
+   [
+    "C",
+    "\\(P(t) = 1 + 3 \\cdot \\operatorname{sen}\\left(\\frac{\\pi}{4}t\\right)\\)"
+   ],
+   [
+    "D",
+    "\\(P(t) = 1 + \\operatorname{sen}\\left(\\frac{\\pi}{4}t + 3\\right)\\)"
+   ],
+   [
+    "E",
+    "\\(P(t) = 3 + \\operatorname{sen}\\left(\\frac{\\pi}{2}t\\right)\\)"
+   ]
+  ]
+ },
+ "P3518-Q108": {
+  "motivo": "recorte conferido: fórmula P_vento = 3·ρ·R²·v³/2 reescrita em KaTeX (o ρ vinha como (cid:29)); 3·1,2·40²·10³/2 = 2,88 MW por aerogerador ×40% ×5 = 5,76 MW, confere com C; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\\\frac\\{3\\\\,•\\\\,\\(cid:29\\)\\\\,•R\\^\\{2\\}\\\\,•\\\\,v\\^\\{3\\}\\}\\{2\\}",
+    "\\frac{3 \\cdot \\rho \\cdot R^{2} \\cdot v^{3}}{2}"
+   ],
+   [
+    "\\*ρ\\* é\\n\\na densidade",
+    "*ρ* é a densidade"
+   ]
+  ]
+ },
+ "P3518-Q122": {
+  "motivo": "recorte conferido: figura do motor (observadora, ímãs S/N, espira, B, E, i, a, b) e esquemas A–E das forças F_M completos; saiu o cabeçalho '2025 CIÊNCIAS DA NATUREZA...' do meio do enunciado e o rodapé '2º DIA CADERNO 1 AZUL' da alternativa E; vetor F_M restaurado; o glifo solto (vetor) antes de 'O esquema' também saiu",
+  "statement_sub": [
+   [
+    "\\n\\n\\*2025\\* CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS\\s+\\uf072\\s+(?=O esquema)",
+    "\n\n"
+   ],
+   [
+    "\\(\\*F<sub>M</sub>\\*\\)",
+    "(\\(\\vec{F}_M\\))"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "2<sup>o</sup> DIA CADERNO 1 AZUL\\n\\n",
+    ""
+   ]
+  }
+ },
+ "P3506-Q158": {
+  "motivo": "recorte conferido: figuras 1 e 2 mantidas; alternativas são projeções desenhadas em grade (A reta diagonal entre as laterais, B reta horizontal no topo, C poligonal em Y, D curva e reta, E curva em U), recortadas uma a uma (as tabelas vazias extraídas saíram)",
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q158_A.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q158_B.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q158_C.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q158_D.png",
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q158_E.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ]
+ },
+ "P3506-Q180": {
+  "motivo": "conferido no recorte: quadro de vendas (P 410/450/420; Q 185/170/160; R 200/224/212; S 165/205/201; T 410/408/390) e desvios padrão (17,0; 10,3; 9,8; 18,0; 9,0) iguais ao recorte; figura da pág. (logo SAS/capa do simulado) não faz parte da questão"
+ },
+ "P3509-Q091": {
+  "motivo": "recorte conferido: fórmulas do quadro reescritas (vinham embaralhadas: 'CH CH 3 3', 'C H 6 6', 'C H OH 6 13', 'CH OH 3', 'CH Cl 2 2'): CH3CH3, C6H6, C6H13OH, CH3OH, CH2Cl2; alternativas conferem",
+  "statement_sub": [
+   [
+    "\\| Etano \\| CH CH 3 3 \\|",
+    "| Etano | \\(\\mathrm{CH_3CH_3}\\) |"
+   ],
+   [
+    "\\| Benzeno \\| C H 6 6 \\|",
+    "| Benzeno | \\(\\mathrm{C_6H_6}\\) |"
+   ],
+   [
+    "\\| Hexanol \\| C H OH 6 13 \\|",
+    "| Hexanol | \\(\\mathrm{C_6H_{13}OH}\\) |"
+   ],
+   [
+    "\\| Metanol \\| CH OH 3 \\|",
+    "| Metanol | \\(\\mathrm{CH_3OH}\\) |"
+   ],
+   [
+    "\\| Diclorometano \\| CH Cl 2 2 \\|",
+    "| Diclorometano | \\(\\mathrm{CH_2Cl_2}\\) |"
+   ]
+  ]
+ },
+ "P3509-Q098": {
+  "motivo": "recorte conferido: quadro dos radionuclídeos (153Sm 3,0; 188Re 10,8; 117mSn 0,3; 213Bi 0,1; 212Bi 70,0; 211At 65,0) confere; a fonte (OLIVEIRA et al.) vai depois do quadro, como no recorte; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}(?=\\n\\n\\| \\*\\*Radionuclídeo)",
+    ""
+   ],
+   [
+    "\\n\\n\\{\\{fonte:2\\}\\}",
+    "\n\n{{fonte:1}}\n\n{{fonte:2}}"
+   ]
+  ]
+ },
+ "P3509-Q140": {
+  "motivo": "conferido no recorte: quadro (Básico 400/1; Intermediário 250/2; Avançado 200/3), enunciado e alternativas (1/9, 1/6, 1/3, 2/5, 2/3) iguais ao recorte"
+ },
+ "P3515-Q167": {
+  "motivo": "conferido no recorte: quadro (pesos 3 e 2; X 8 e 7; Y 6 e 9; Z 9 e 5), enunciado e alternativas iguais ao recorte"
+ },
+ "P3518-Q099": {
+  "motivo": "recorte conferido: equações das 5 etapas do ciclo do cobre reescritas em KaTeX (vinham com índices soltos no fim da linha); enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\| \\*\\*I\\*\\* \\|[^\\n]*",
+    "| **I** | \\(\\mathrm{Cu(s) + 4\\,HNO_3(aq) \\rightarrow Cu(NO_3)_2(aq) + 2\\,NO_2(g) + 2\\,H_2O(l)}\\) |"
+   ],
+   [
+    "\\| \\*\\*II\\*\\* \\|[^\\n]*",
+    "| **II** | \\(\\mathrm{Cu(NO_3)_2(aq) + 2\\,NaOH(aq) \\rightarrow Cu(OH)_2(s) + 2\\,NaNO_3(aq)}\\) |"
+   ],
+   [
+    "\\| \\*\\*III\\*\\* \\|[^\\n]*",
+    "| **III** | \\(\\mathrm{Cu(OH)_2(s) \\rightarrow CuO(s) + H_2O(l)}\\) |"
+   ],
+   [
+    "\\| \\*\\*IV\\*\\* \\|[^\\n]*",
+    "| **IV** | \\(\\mathrm{CuO(s) + H_2SO_4(aq) \\rightarrow CuSO_4(aq) + H_2O(l)}\\) |"
+   ],
+   [
+    "\\| \\*\\*V\\*\\* \\|[^\\n]*",
+    "| **V** | \\(\\mathrm{CuSO_4(aq) + Zn(s) \\rightarrow Cu(s) + ZnSO_4(aq)}\\) |"
+   ]
+  ]
+ },
+ "P3518-Q144": {
+  "motivo": "conferido no recorte: quadro (I 1 080/7 200; II 480/4 800; III 1 200/6 000; IV 720/3 000; V 300/2 400), enunciado e alternativas iguais ao recorte"
+ },
+ "P3518-Q119": {
+  "motivo": "recorte conferido: equações I–V reescritas em KaTeX (vinham com índices soltos no fim da linha); enunciado, fontes e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\| \\*\\*I\\*\\* \\|[^\\n]*",
+    "| **I** | \\(\\mathrm{K[Al(OH)_4](aq) + H_2SO_4(aq) \\rightarrow Al(OH)_3(s) + KHSO_4(aq) + H_2O(l)}\\) |"
+   ],
+   [
+    "\\| \\*\\*II\\*\\* \\|[^\\n]*",
+    "| **II** | \\(\\mathrm{Al_2O_3(s) + 2\\,NaOH(aq) + 3\\,H_2O(l) \\rightarrow 2\\,Na[Al(OH)_4](aq)}\\) |"
+   ],
+   [
+    "\\| \\*\\*III\\*\\* \\|[^\\n]*",
+    "| **III** | \\(\\mathrm{Al(OH)_3(s) + NaOH(aq) \\rightarrow Na[Al(OH)_4](aq)}\\) |"
+   ],
+   [
+    "\\| \\*\\*IV\\*\\* \\|[^\\n]*",
+    "| **IV** | \\(\\mathrm{Al(OH)_3(s) + KOH(aq) \\rightarrow K[Al(OH)_4](aq)}\\) |"
+   ],
+   [
+    "\\| \\*\\*V\\*\\* \\|[^\\n]*",
+    "| **V** | \\(\\mathrm{2\\,Al(OH)_3(s) \\rightarrow Al_2O_3(s) + 3\\,H_2O(g)}\\) |"
+   ]
+  ]
+ },
+ "P3518-Q135": {
+  "motivo": "recorte conferido: quadro reescrito: H2(g) + ½ O2(g) → H2O(l) −285,0 kJ; C3H8(g) + 5 O2(g) → 3 CO2(g) + 4 H2O(l) −2 220,0 kJ; cabeçalho 'Variação de entalpia (ΔH)' (vinha ΔΔH); ΔH = +1 080 kJ confere com D",
+  "statement_sub": [
+   [
+    "\\(ΔΔH\\)",
+    "(ΔH)"
+   ],
+   [
+    "\\| 1 H \\(g\\)[^\\n]*",
+    "| \\(\\mathrm{H_2(g) + \\frac{1}{2}\\,O_2(g) \\rightarrow H_2O(l)}\\) | −285,0 kJ |"
+   ],
+   [
+    "\\| C H \\(g\\)[^\\n]*",
+    "| \\(\\mathrm{C_3H_8(g) + 5\\,O_2(g) \\rightarrow 3\\,CO_2(g) + 4\\,H_2O(l)}\\) | −2 220,0 kJ |"
+   ]
+  ]
+ },
+ "P3506-Q131": {
+  "motivo": "recorte conferido: estruturas PHB, PHV e PHB-V com seus rótulos e 'n' refeitas como recorte único; 'n' e 'PHB-V' soltos saíram do texto; cabeçalho '2025 CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS' é rodapé de página, não da questão; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nn\\n\\nPHB-V",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3506-Q131_fig.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P3506-Q125": {
+  "motivo": "recorte conferido: as 5 estruturas (A benzeno, B isopropilcicloexeno, C mirceno, D 2-penteno, E 3-metilpentano) estão completas nas imagens 1-5, na ordem A–E; saiu só o rodapé '2025 CIÊNCIAS DA NATUREZA...' da alternativa E",
+  "alt_sub": {
+   "E": [
+    "\\*2025\\* CIÊNCIAS DA NATUREZA E SUAS TECNOLOGIAS\\n\\n",
+    ""
+   ]
+  }
+ },
+ "P3513-Q088": {
+  "motivo": "recorte conferido: enunciado e alternativas estavam quebrados/desenhados como imagens de página (1-5); texto transcrito; imagens saíram; trecho da Q89/Q90 ao lado e rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Utilizado por milhares de pessoas mundo afora, o aplicativo tem a função de exibir o melhor caminho ao usuário para qualquer destino. Este *app* funciona como um GPS, entretanto, além do caminho em si, mostra informações sobre trajetos, rotas, pedágios, *blitz* policiais, radares e outros pontos de interesse. Ele alerta sobre áreas propícias a acidentes, e também garante que os condutores passem por trajetos mais rápidos e livres de complicações. Entretanto, é bom ficar alerta, porque o *app* não evita algumas áreas que o condutor não queira ou não possa passar. Às vezes o aplicativo faz um caminho mais difícil a fim de economizar poucos minutos. Por isso, sempre vale a pena checar as opções de rotas.\n\n{{fonte:1}}\n\nA respeito do impacto das inovações tecnológicas na vida social, a reportagem mostra como os aplicativos podem desempenhar uma função"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "produtiva, diminuindo a necessidade de interferência humana."
+   ],
+   [
+    "B",
+    "regulatória, padronizando os fluxos de tráfego nas vias urbanas."
+   ],
+   [
+    "C",
+    "informativa, permitindo uma decisão mais assertiva na vida cotidiana."
+   ],
+   [
+    "D",
+    "educacional, proporcionando uma experiência pedagógica de mobilidade."
+   ],
+   [
+    "E",
+    "analítica, viabilizando melhorias no trânsito a partir dos dados de navegação."
+   ]
+  ]
+ },
+ "P3515-Q099": {
+  "motivo": "recorte conferido: alternativas C, D e E estavam desenhadas (imagens finas de página) e a B vinha com imagem solta; transcritas: A 6,0×10⁴ W; B 8,0×10⁵ W; C 4,8×10⁶ W; D 2,2×10⁸ W; E 1,3×10⁹ W (275·6·1000·10·80 ≈ 1,3×10⁹ W confere com E); imagens 1-4 saíram",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(6{,}0 \\times 10^{4}\\) W."
+   ],
+   [
+    "B",
+    "\\(8{,}0 \\times 10^{5}\\) W."
+   ],
+   [
+    "C",
+    "\\(4{,}8 \\times 10^{6}\\) W."
+   ],
+   [
+    "D",
+    "\\(2{,}2 \\times 10^{8}\\) W."
+   ],
+   [
+    "E",
+    "\\(1{,}3 \\times 10^{9}\\) W."
+   ]
+  ]
+ },
+ "P3515-Q124": {
+  "motivo": "recorte conferido: faltava 'química balanceada' no fim do enunciado; equação reescrita em KaTeX; alternativas estavam desenhadas (imagens 1-5) e foram transcritas: 0,02; 0,04; 0,06; 0,12; 0,16 mol·L⁻¹; (24,0 mL·0,10)/3/20,0 mL = 0,04 mol/L confere com B",
+  "statement_sub": [
+   [
+    "seguinte equação\\n\\nC<sub>6</sub>H<sub>8</sub>O<sub>7</sub> \\+ 3 NaOH → Na<sub>3</sub>C<sub>6</sub>H<sub>5</sub>O<sub>7</sub> \\+ 3 H<sub>2</sub>O",
+    "seguinte equação química balanceada.\n\n\\(\\mathrm{C_6H_8O_7 + 3\\,NaOH \\rightarrow Na_3C_6H_5O_7 + 3\\,H_2O}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(0{,}02\\ \\mathrm{mol \\cdot L^{-1}}\\)."
+   ],
+   [
+    "B",
+    "\\(0{,}04\\ \\mathrm{mol \\cdot L^{-1}}\\)."
+   ],
+   [
+    "C",
+    "\\(0{,}06\\ \\mathrm{mol \\cdot L^{-1}}\\)."
+   ],
+   [
+    "D",
+    "\\(0{,}12\\ \\mathrm{mol \\cdot L^{-1}}\\)."
+   ],
+   [
+    "E",
+    "\\(0{,}16\\ \\mathrm{mol \\cdot L^{-1}}\\)."
+   ]
+  ]
+ },
+ "P3517-Q052": {
+  "motivo": "recorte conferido: o enunciado ('A atuação da SADC diante da problemática apresentada reflete o propósito de') faltava e a fonte vinha antes do texto; alternativas estavam desenhadas como imagens de página (1-5); texto transcrito; 'CIÊNCIAS HUMANAS' (rodapé) saiu da fonte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na região da África Austral, a República Democrática do Congo enfrenta a maior crise de deslocação interna na África, com 6,8 milhões de pessoas deslocadas internamente. Em Moçambique, há cerca de um milhão de deslocados internos. Os Estados-membros da Comunidade de Desenvolvimento da África Austral (SADC) acolhem 1,2 milhão de refugiados e requerentes de asilo, incluindo muitos dos mais de um milhão de refugiados congoleses e requerentes de asilo em países dentro e fora da região, tal como relatado pela Agência das Nações Unidas para os Refugiados (ACNUR).\n\n{{fonte:1}}\n\nA atuação da SADC diante da problemática apresentada reflete o propósito de"
+   ]
+  ],
+  "fontes": [
+   "ESTADOS-MEMBROS da SADC estabelecem parceria [...]. *Banco Africano de Desenvolvimento*, 13 nov. 2023. Disponível em: https://afdb.org. Acesso em: 17 out. 2024 (adaptado)."
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "emergência de potências africanas no comércio global."
+   ],
+   [
+    "B",
+    "potencialização do aproveitamento de recursos locais."
+   ],
+   [
+    "C",
+    "promoção da maximização de empregos produtivos."
+   ],
+   [
+    "D",
+    "estabelecimento de integração regional profunda."
+   ],
+   [
+    "E",
+    "desenvolvimento de economia autossustentável."
+   ]
+  ]
+ },
+ "P3517-Q053": {
+  "motivo": "recorte conferido: as duas fotos ('Chernobyl, 1982' e 'Chernobyl, 2011') não estavam nas imagens (só fatias de texto); refeitas como recorte único; enunciado 'As mudanças observadas na paisagem são justificadas pela ocorrência de' e alternativas transcritos; imagens 1-5 saíram",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nAs mudanças observadas na paisagem são justificadas pela ocorrência de"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2025/recortes_mut/P3517-Q053_fig.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "disseminação global de infecção viral."
+   ],
+   [
+    "B",
+    "liberação massiva de material radioativo."
+   ],
+   [
+    "C",
+    "migração forçada por instabilidade política."
+   ],
+   [
+    "D",
+    "escassez prolongada de recursos naturais."
+   ],
+   [
+    "E",
+    "transformação provocada por urbanização intensa."
+   ]
+  ]
+ }
+}

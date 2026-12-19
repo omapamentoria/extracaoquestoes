@@ -1,0 +1,428 @@
+{
+ "P3817-Q142": {
+  "motivo": "conferido no recorte: texto, gráfico (imagem) e alternativas A–E corretos"
+ },
+ "P3817-Q157": {
+  "motivo": "recorte conferido: símbolo desenhado era π; a imagem 2 é só a faixa decorativa do fim da questão e saiu",
+  "statement_sub": [
+   [
+    "Utilize 3,14 como aproximação para �\\.",
+    "Utilize 3,14 como aproximação para \\(\\pi\\)."
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\n\\n\\{\\{img:2\\}\\}",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   2
+  ]
+ },
+ "P3817-Q162": {
+  "motivo": "recorte conferido: símbolo desenhado era ℓ (largura); alternativas transcritas em KaTeX (A e B estavam sem o ℓ, D e E com ℓ duplicado)",
+  "statement_sub": [
+   [
+    "largura  da tela",
+    "largura \\(\\ell\\) da tela"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(d = 0{,}1\\sqrt{3}\\,\\ell\\)"
+   ],
+   [
+    "B",
+    "\\(d = 0{,}2\\sqrt{3}\\,\\ell\\)"
+   ],
+   [
+    "C",
+    "\\(d = 0{,}4\\sqrt{3}\\,\\ell\\)"
+   ],
+   [
+    "D",
+    "\\(d = 0{,}6\\sqrt{3}\\,\\ell\\)"
+   ],
+   [
+    "E",
+    "\\(d = 1{,}2\\sqrt{3}\\,\\ell\\)"
+   ]
+  ]
+ },
+ "P3817-Q177": {
+  "motivo": "recorte conferido: alternativas com caracteres de controle; transcritas em KaTeX (notação científica); tabela e enunciado conferem",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(4{,}0\\cdot 10^{-1}\\)"
+   ],
+   [
+    "B",
+    "\\(3{,}3\\cdot 10^{-1}\\)"
+   ],
+   [
+    "C",
+    "\\(2{,}9\\cdot 10^{-1}\\)"
+   ],
+   [
+    "D",
+    "\\(4{,}68\\cdot 10^{-4}\\)"
+   ],
+   [
+    "E",
+    "\\(3{,}24\\cdot 10^{-4}\\)"
+   ]
+  ]
+ },
+ "P3819-Q004": {
+  "motivo": "recorte conferido: o extrator misturou a Q04 com a Q05 (mapa de Peters, fontes 1-2 e alternativas repetidas); mantidos só o gráfico, o enunciado e as alternativas da Q04",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{img:1}}\n\nFonte: Ministério da Fazenda.\n\nO gráfico anterior descreve os picos de inflação no Brasil desde 1985, passando pela vigência do Plano Cruzado, em 1986, até 1997, após a adoção do Plano Real.\n\nA análise dos dados apresentados permite concluir que a adoção do Plano"
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   2
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Real, entre os anos de 1994 e 1995, viabilizou a contenção da inflação no Brasil, com índices inferiores a 10%."
+   ],
+   [
+    "B",
+    "Collor 2 possibilitou ao país experimentar a menor inflação do período, com índices inferiores a 20%."
+   ],
+   [
+    "C",
+    "Cruzado marcou o período de maior elevação dos índices de inflação na segunda metade dos anos 1980."
+   ],
+   [
+    "D",
+    "Bresser, no período de 1987 a 1988, estagnou a inflação em índices superiores a 20%, que só reduziu em 1989."
+   ],
+   [
+    "E",
+    "Verão propiciou redução gradativa da inflação mensal, com índices inferiores a 20% ao mês, entre 1987 e 1989."
+   ]
+  ]
+ },
+ "_fora": {
+  "P3819-Q005": "questão não extraída, sem registro, sem recorte próprio e sem gabarito na prova (gabarito None); o texto aparece só na metade de baixo do recorte da Q04 (mapa de Peters) — não dá para publicar sem gabarito oficial conferido"
+ },
+ "P3819-Q050": {
+  "motivo": "recorte conferido: equação desenhada (seta) transcrita em KaTeX; enunciado e alternativas conferem",
+  "statement_sub": [
+   [
+    "2 H<sup>.*Ca<sup>2\\+</sup> \\+ H<sub>2</sub>CO<sub>3</sub>",
+    "\\(2\\,\\mathrm{H^{+}} + \\mathrm{CaCO_{3}} \\longrightarrow \\mathrm{Ca^{2+}} + \\mathrm{H_{2}CO_{3}}\\)"
+   ]
+  ]
+ },
+ "P3819-Q051": {
+  "motivo": "recorte conferido: símbolo do alumínio (Al, desenhado) restaurado; resto confere",
+  "statement_sub": [
+   [
+    "alumínio \\(A\\)",
+    "alumínio (Al)"
+   ]
+  ]
+ },
+ "P3819-Q062": {
+  "motivo": "recorte conferido: equação (seta, Cℓ, H2O(ℓ)) transcrita em KaTeX; alternativas conferem",
+  "statement_sub": [
+   [
+    "Au<sub>.*",
+    "\\(\\mathrm{Au_{(s)} + 4\\,HCl_{(aq)} + HNO_{3(aq)} \\longrightarrow H[AuCl_{4}]_{(aq)} + NO_{(g)} + 2\\,H_{2}O_{(\\ell)}}\\)"
+   ]
+  ]
+ },
+ "P3819-Q065": {
+  "motivo": "recorte conferido: fórmulas das alternativas (traços de ligação e Cℓ desenhados) transcritas em KaTeX; esquema mantido como imagem",
+  "alternativas_lista": [
+   [
+    "A",
+    "Polietileno: \\(\\left(\\text{—}\\mathrm{CH_2}\\text{—}\\right)_n\\)"
+   ],
+   [
+    "B",
+    "Poliamida: \\(\\left(\\text{—}\\mathrm{CH_2}\\text{—}\\mathrm{NH}\\text{—}\\mathrm{CH_2}\\text{—}\\right)_n\\)"
+   ],
+   [
+    "C",
+    "Poliestireno: \\(\\left(\\text{—}\\mathrm{CH(C_6H_5)}\\text{—}\\mathrm{CH_2}\\text{—}\\right)_n\\)"
+   ],
+   [
+    "D",
+    "Polipropileno: \\(\\left(\\text{—}\\mathrm{CH_2}\\text{—}\\mathrm{CH_2}\\text{—}\\mathrm{CH_2}\\text{—}\\right)_n\\)"
+   ],
+   [
+    "E",
+    "Policloreto de vinila: \\(\\left(\\text{—}\\mathrm{CHCl}\\text{—}\\mathrm{CHCl}\\text{—}\\right)_n\\)"
+   ]
+  ]
+ },
+ "P3819-Q072": {
+  "motivo": "conferido no recorte: tabela, enunciado e alternativas A–E corretos"
+ },
+ "P3819-Q076": {
+  "motivo": "recorte conferido: marcadores da lista (símbolo desenhado) refeitos como lista; alternativas A–D são estruturas em imagem (ok); a imagem da E trazia a bolinha 'E' e a faixa decorativa: refeita sem elas (recorte novo)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os umectantes são substâncias higroscópicas que têm a propriedade de reter água na pele e nos produtos cosméticos. Algumas das características de um umectante ideal para uso em emulsões cosméticas são:\n\n- pouca interferência na acidez ou em outras características físicas da formulação;\n- elevada capacidade de retenção de água;\n- baixa viscosidade;\n- baixa volatilidade;\n- baixa toxicidade.\n\n{{fonte:1}}\n\nDos compostos relacionados a seguir, aquele que apresenta melhor ação umectante é:"
+   ]
+  ],
+  "remove_imagens": [
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2017/recortes_mut/P3819-Q076_E.png"
+  ],
+  "alternativas": {
+   "E": "{{imgx:1}}"
+  }
+ },
+ "P3822-Q096": {
+  "motivo": "recorte conferido: tabela e enunciado conferem; alternativas A–E transcritas em KaTeX (as frações D e E vinham com parênteses grandes quebrados)",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(V(n) = 200\\cdot 1{,}005^{n}\\)"
+   ],
+   [
+    "B",
+    "\\(V(n) = 200\\cdot 1{,}005n\\)"
+   ],
+   [
+    "C",
+    "\\(V(n) = (200\\cdot 1{,}005)^{n}\\)"
+   ],
+   [
+    "D",
+    "\\(V(n) = 200\\cdot\\left(\\dfrac{1}{1-0{,}005}\\right)\\)"
+   ],
+   [
+    "E",
+    "\\(V(n) = 200\\cdot\\left(\\dfrac{1{,}005^{n}-1}{0{,}005}\\right)\\)"
+   ]
+  ]
+ },
+ "P3822-Q103": {
+  "motivo": "recorte conferido: 'Fonte: Secex' já faz parte da imagem do gráfico (duplicada no texto): linha removida; crédito Folha de S.Paulo mantido",
+  "statement_sub": [
+   [
+    "\\n\\n\\*\\*Fonte: Secex\\*\\*",
+    ""
+   ]
+  ]
+ },
+ "P3822-Q129": {
+  "motivo": "recorte conferido: fórmula do decaimento (fração e expoente desenhados) transcrita em KaTeX; CsCl com Cℓ; a imagem 1 era só a faixa decorativa do fim e saiu",
+  "statement_sub": [
+   [
+    "CsC",
+    "CsCl"
+   ],
+   [
+    "(?s)O decaimento radioativo dessa amostra de césio pode.*Q\\(t\\) é a quantidade, em gramas, de césio-137 no ano \\*t\\*\\.",
+    "O decaimento radioativo dessa amostra de césio pode ser expresso pela relação \\(Q(t) = 19\\cdot\\left(\\dfrac{1}{2}\\right)^{\\frac{t-1987}{30}}\\), em que \\(Q(t)\\) é a quantidade, em gramas, de césio-137 no ano \\(t\\)."
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P3822-Q154": {
+  "motivo": "recorte conferido: unidades da tabela eram µm, µm² e µm³ (o extrator pôs mm); a linha 'Células' é desenho de cubos: recortada da página (recorte novo) e colocada logo abaixo da tabela; a imagem 1 antiga era só a faixa decorativa e saiu",
+  "statement_sub": [
+   [
+    "(?s)\\| \\*\\*Número de células\\*\\*.*\\| \\*\\*Células\\*\\* \\|  \\|  \\|  \\|",
+    "| **Número de células** | **1** | **8** | **64** |\n|---|---|---|---|\n| **Tamanho (µm)** | 20 | 10 | 5 |\n| **Área de superfície total (µm²)** | 2 400 | 4 800 | 9 600 |\n| **Volume (µm³)** | 8 000 | 8 000 | 8 000 |\n| **Relação entre a área/volume** | 0,3 | 0,6 | 1,2 |\n\n{{imgx:1}}"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2017/recortes_mut/P3822-Q154_celulas.png"
+  ]
+ },
+ "P3822-Q156": {
+  "motivo": "recorte conferido: equação da incineração (seta com 'Calor', ligação tripla) transcrita em KaTeX; espaço faltando após 'cotidiano.' corrigido",
+  "statement_sub": [
+   [
+    "cotidiano\\.Assim",
+    "cotidiano. Assim"
+   ],
+   [
+    "\\[CH<sub>2</sub>CHCl\\].*",
+    "\\(\\left[\\mathrm{CH_2CHCl}\\right]_{n} \\xrightarrow{\\text{Calor}} \\left[\\mathrm{CH{\\equiv}CH}\\right]_{n(s)} + \\mathrm{HCl_{(g)}}\\)"
+   ]
+  ]
+ },
+ "P3822-Q170": {
+  "motivo": "recorte conferido: marcadores das etapas (símbolo desenhado) refeitos como lista; equações em KaTeX; a imagem 1 era só a faixa decorativa e saiu",
+  "statement_sub": [
+   [
+    "(?s)O processo de produção do gás nitrogênio ocorre em duas etapas:.*?\\n\\nAs massas molares",
+    "O processo de produção do gás nitrogênio ocorre em duas etapas:\n\n- 1ª etapa: decomposição da azida de sódio:\n\n\\(2\\,\\mathrm{NaN_{3(s)}} \\rightarrow 2\\,\\mathrm{Na_{(s)}} + 3\\,\\mathrm{N_{2(g)}}\\)\n\n- 2ª etapa: inativação do sódio metálico:\n\n\\(10\\,\\mathrm{Na_{(s)}} + 2\\,\\mathrm{KNO_{3(s)}} \\rightarrow \\mathrm{K_2O_{(s)}} + 5\\,\\mathrm{Na_2O_{(s)}} + \\mathrm{N_{2(g)}}\\)\n\nAs massas molares"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\n\\n\\{\\{img:1\\}\\}",
+    ""
+   ]
+  },
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P3823-Q020": {
+  "motivo": "recorte conferido: poema reorganizado em um bloco só (versos), como no recorte; fonte e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{fonte:1\\}\\}",
+    "**Ideal**\n\nPoema  \nideal  \né o  \nque  \nde cima para baixo e  \nde baixo para cima  \nquer dizer o mesmo  \ncomo este que  \nquer dizer o mesmo  \nde baixo para cima  \nde cima para baixo e  \nque  \né o  \nideal  \npoema.\n\n{{fonte:1}}"
+   ]
+  ]
+ },
+ "P3823-Q023": {
+  "motivo": "recorte conferido: versos do poema reorganizados (estavam quebrados/colados); fonte 'Adormecida' e alternativas conferem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\n\\n“Adormecida”",
+    "Uma noite, eu me lembro... Ela dormia  \nNuma rede encostada molemente... [...]  \nDe um jasmineiro os galhos encurvados,  \nIndiscretos entravam pela sala,  \nE de leve oscilando ao tom das auras,  \nIam na face trêmulos – beijá-la.  \nEra um quadro celeste!... A cada afago  \nMesmo em sonhos a moça estremecia...  \nQuando ela serenava... a flor beijava-a...  \nQuando ela ia beijar-lhe... a flor fugia...  \nDir-se-ia que naquele doce instante  \nBrincavam duas cândidas crianças...  \nA brisa, que agitava as folhas verdes.  \nFazia-lhe ondear as negras tranças! [...]  \nEu, fitando esta cena, repetia  \nNaquela noite lânguida e sentida:  \n“Ó flor! – tu és a virgem das campinas!  \n“Virgem! – tu és a flor da minha vida!...”\n\n“Adormecida”"
+   ]
+  ]
+ },
+ "P3823-Q024": {
+  "motivo": "recorte conferido: estrofes do soneto reorganizadas (quartetos e tercetos estavam com quebras erradas)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?\\{\\{fonte:1\\}\\}",
+    "Longe de ti, se escuto, porventura,  \nTeu nome, que uma boca indiferente  \nEntre outros nomes de mulher murmura,  \nSobe-me o pranto aos olhos, de repente...\n\nTal aquele, que, mísero, a tortura  \nSofre de amargo exílio, e tristemente  \nA linguagem natal, maviosa e pura,  \nOuve falada por estranha gente...\n\nPorque teu nome é para mim o nome  \nDe uma pátria distante e idolatrada,  \nCuja saudade ardente me consome:\n\nE ouvi-lo é ver a eterna primavera  \nE a eterna luz da terra abençoada,  \nOnde, entre flores, teu amor me espera.\n\n{{fonte:1}}"
+   ]
+  ]
+ },
+ "P3823-Q025": {
+  "motivo": "recorte conferido: poema em um bloco só; assinatura 'Mário de Andrade' separada do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\A.*?Mário de Andrade O poema anterior",
+    "**Espasmo**\n\nEle morre. E tam só! Move-se e chama.  \nQuer chamar: sai-lhe a voz quase sumida;  \ne pelo esforço, sobre o chão de grama  \njorra mais sangue da ferida...  \nVai morrer... Angustiado, a noite inteira,  \n– noite encantada dum estio morno –  \nviu o tempo seguir entre as horas caladas;  \nnem percebeu a Lua cálida e trigueira,  \ncom mil clarões afuzilando em torno;  \ne o broche colossal das estrelas douradas! [...]\n\nMário de Andrade\n\nO poema anterior"
+   ]
+  ]
+ },
+ "_casa": {
+  "P3823-Q020": [
+   101935,
+   "mesma questão (mesmo gabarito A); no banco o começo do poema está em imagem e o texto está incompleto; aqui o texto completo conferido no recorte"
+  ],
+  "P3823-Q023": [
+   101938,
+   "mesma questão (mesmo gabarito C); no banco o começo do poema está em imagem; aqui o texto completo conferido no recorte"
+  ],
+  "P3823-Q024": [
+   101939,
+   "mesma questão (mesmo gabarito A); no banco o começo do soneto está em imagem; aqui o texto completo conferido no recorte"
+  ],
+  "P3823-Q025": [
+   101940,
+   "mesma questão (mesmo gabarito E); no banco o começo do poema está em imagem; aqui o texto completo conferido no recorte"
+  ]
+ },
+ "P3823-Q050": {
+  "motivo": "recorte conferido: o extrator embaralhou o texto dos dois mapas e as alternativas (10 no lugar de 5, misturando a Q51); os dois mapas foram recortados da página (recortes novos) e a questão remontada; alternativas A–E da Q50 lidas no recorte",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{imgx:2}}\n\nOs mapas apresentam a situação das principais rotas comerciais europeias durante o final da Idade Média e início da Idade Moderna, quando ocorre a chamada Revolução Comercial, que acarretou várias mudanças para a Europa, como o(a)"
+   ]
+  ],
+  "fontes": [],
+  "alternativas_lista": [
+   [
+    "A",
+    "enfraquecimento das rotas de tráfico negreiro."
+   ],
+   [
+    "B",
+    "esvaziamento efetivo do poder político dos monarcas."
+   ],
+   [
+    "C",
+    "hegemonia dos povos islamizados na navegação atlântica."
+   ],
+   [
+    "D",
+    "fortalecimento das práticas econômicas ligadas ao feudalismo."
+   ],
+   [
+    "E",
+    "diminuição da importância comercial do Mar Mediterrâneo."
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2017/recortes_mut/P3823-Q050_mapa1.png",
+   "_banco/pendentes/sas2017/recortes_mut/P3823-Q050_mapa2.png"
+  ]
+ },
+ "P3823-Q051": {
+  "motivo": "recorte conferido: texto-base e fonte na ordem certa (fonte depois do texto); as alternativas A–E estavam no recorte da Q50 (topo da coluna da direita, 'O texto anterior apresenta...') e foram transcritas de lá; enunciado final também",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O reino recém-unido da Grã-Bretanha estava emergindo como uma potência europeia, intelectual, militar e comercial. Newton era reconhecido como o gênio supremo da época, enquanto a Royal Society de Londres era vista como seu árbitro científico supremo. Locke estava fundando a filosofia empírica e promulgando as ideias políticas liberais que, na altura do fim do século, seriam corporificadas na constituição americana. Enquanto isso, *Robinson Crusoé*, de Defoe, e *As viagens de Gulliver*, de Swift, satisfaziam, cada um à sua maneira, a fome de aventuras estrangeiras do público. Essa era uma nação autoconfiante [...].\n\n{{fonte:1}}\n\nO texto anterior apresenta uma descrição do contexto cultural da Inglaterra às vésperas do(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "partilha da África."
+   ],
+   [
+    "B",
+    "Revolução Puritana."
+   ],
+   [
+    "C",
+    "Revolução Industrial."
+   ],
+   [
+    "D",
+    "Guerra dos Cem Anos."
+   ],
+   [
+    "E",
+    "conquista das Treze Colônias."
+   ]
+  ]
+ },
+ "P3823-Q089": {
+  "motivo": "recorte conferido: marcadores da lista (símbolo desenhado) refeitos como lista; 'precisão).' voltou para a linha do item",
+  "statement_sub": [
+   [
+    "(?s)\\uf0a1 O agronegócio é atividade.*?precisão\\)\\.",
+    "- O agronegócio é atividade de capital intensivo;\n- Exige máquinas e equipamentos;\n- Insumos caros e sofisticados;\n- Crescente emprego de tecnologia (agricultura de precisão)."
+   ]
+  ]
+ }
+}
