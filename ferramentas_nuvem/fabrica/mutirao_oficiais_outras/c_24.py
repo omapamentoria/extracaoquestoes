@@ -1,0 +1,10 @@
+from cu import *
+inf=crop('P0811-Q031',12,(92,168,622,845),'infografico')
+base='**Leia o infográfico para responder às questões de números 30 a 32.**\n\n{{imgx:1}}\n\n<http://tinyurl.com/olpzuro> Acesso em: 28.07.2015. Original colorido. Adaptado.\n\n'
+quest('P0811-Q031',base+'Admita que, em 2013, Águas de São Pedro (SP) possuía 4 000 habitantes e Vinhedo (SP), 70 000 habitantes. Assim, o número de carros que a cidade de Vinhedo possuía a mais que a cidade de Águas de São Pedro era igual a',
+ ['30 870.','32 760.','33 290.','35 140.','38 160.'],fontes=[],extra=[inf],motivo='questão estava vazia no extrator: enunciado e alternativas lidos na página 12; infográfico "Frota de carros no Brasil em 2013" recortado inteiro e posto no começo; gabarito D confere (70 000×0,530 − 4 000×0,490 = 35 140)')
+inf=crop('P0811-Q032',12,(92,168,622,845),'infografico')
+quest('P0811-Q032',base+'Com base nas informações do infográfico, podemos afirmar corretamente que, no Brasil, em 2013, havia',
+ ['180 231 424 habitantes.','181 777 548 habitantes.','184 387 456 habitantes.','185 980 562 habitantes.','186 762 198 habitantes.'],fontes=[],extra=[inf],motivo='questão estava vazia no extrator: enunciado e alternativas lidos na página 12; infográfico recortado e posto no começo; gabarito B confere (45 444 387 carros × 4 = 181 777 548)')
+quest('P0811-Q033','Um atossegundo é uma unidade de tempo que representa um bilionésimo de um bilionésimo de segundo. Um femtossegundo é também uma unidade de tempo que representa um milionésimo de um bilionésimo de segundo. Sabe-se que o processo que permite a visão depende da interação da luz com pigmentos da retina e leva cerca de 200 femtossegundos para ocorrer.\n\n(Fonte dos dados: <http://tinyurl.com/ov3ur4z> Acesso em: 17.09.2015. Adaptado.)\n\nDessa forma, o tempo em que a luz interage com os pigmentos da retina, em atossegundos, é igual a',
+ ['2 000','20 000','200 000','2 000 000','20 000 000'],fontes=[],motivo='questão estava incompleta no extrator: caixa de texto (atossegundo/femtossegundo) e alternativas lidas na página 12; gabarito C confere (200 fs = 2·10⁻¹³ s = 200 000 as)')

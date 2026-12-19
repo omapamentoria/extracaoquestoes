@@ -189,3 +189,4 @@ Lista só do banco de questões. O Matheus acrescenta itens quando quiser (diret
 
 ## ENEM PPL 2019 e 2022 (sessão ENEM oficiais, 18/12/2026) — PR #132 aguardando o Matheus
 - 4 provas completas (2019 PPL dias 1–2, 2022 PPL dias 1–2), 370 questões, 54 novas (ids 1990000+, parte 132) sem comentário (falta lote do Gemini). Fora: 2021 PPL (fonte do PDF quebrada, precisa OCR), 2010 regular (sem gabarito em texto), ENEM 1998/1999 (leitor de gabarito antigo), espanhol 2020 digital. Duplicata antiga 107992 (= 5814). Detalhes em docs/fabrica/PENDENCIAS_PARA_MATHEUS.md.
+- **Oficiais do drive antigo, outras (18–19/12):** FATEC 29 provas (PR #148), USS 6 provas com 17 gabaritos corrigidos (PR #150), UNICAMP 1ª fase 2011/12/14 (PR #152), ENCCEJA 2018–2020 17 provas (PR #153). Fora: FATEC 2020.2/2021 (escaneado), UNICAMP 2013 (sem gabarito), ENCCEJA 2017 e gabaritos escaneados de 2018 (OCR depois). Ver PENDENCIAS_PARA_MATHEUS.md.

@@ -4,7 +4,8 @@
 # Uso: gab_unicamp.py <gabarito.pdf> <par, ex.: RZ>   -> imprime numero:letra
 import re,subprocess,sys
 VERSAO={"P9573":"RZ","P9575":"SX","P9577":"QY","P9581":"QX","P9582":"QX","P9585":"EG","P9587":"QX","P9589":"QZ","P9591":"QY",
-        "P9592":"QZ","P9599":"QX","P9600":"QY","P9578":"RZ"}   # par de cadernos da prova (capa do PDF ou nome do arquivo)
+        "P9592":"QZ","P9599":"QX","P9600":"QY","P9578":"RZ",
+        "P2102":"QZ","P2116":"QZ","P2140":"QX"}   # par de cadernos da prova (capa do PDF ou nome do arquivo)
 def _v(x): return "anulada" if x.strip()=="*" else x[0]   # "*" sozinho = anulada; "D*" (2016, sem nota no PDF) = a letra D
 def le(pdf,par):
     par="".join(sorted(par.upper())) if par else ""

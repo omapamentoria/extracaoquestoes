@@ -1,0 +1,5 @@
+from cu import *
+o='P0803-Q019'
+p=crop(o,9,(78,82,610,448),'foto')
+quest(o,'Observe a fotografia, que retrata uma manifestação popular no Rio de Janeiro em 1945.\n\n{{imgx:1}}\n\n(http://tinyurl.com/referenciainfoescola Acesso em: 12.08.2013.)\n\nConsiderando o conteúdo dos cartazes e o período em que a manifestação ocorreu, é correto afirmar que se tratava de',
+ ['uma greve de trabalhadores rurais, exigindo o fim da República do Café-com-Leite.','uma manifestação do Queremismo, que defendia a continuidade de Vargas no poder.','um comício do Partido Comunista, exigindo que Vargas revogasse as leis trabalhistas.','um protesto integralista, que criticava Getúlio Vargas pela convocação da Constituinte.','um comício do candidato Vargas, que concorria pela UDN às eleições para presidente.'],remove=[1],fontes=[],extra=[p],motivo='fotografia recortada sozinha da página 9 (a imagem do extrator era uma faixa com o texto da questão e o texto-base das Q20–21 junto); enunciado, fonte e alternativas lidos na página; texto-base das Q20–21 retirado desta questão')

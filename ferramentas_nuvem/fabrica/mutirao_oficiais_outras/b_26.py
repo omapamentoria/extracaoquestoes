@@ -1,0 +1,5 @@
+from bu import *
+marca(L,'P0827-Q024','conferido no recorte: enunciado "Na equação 3, as ligações químicas I, II, III e IV…" e alternativas corretos; as equações/estruturas do slime (imagens do texto-base) ficam como imagem')
+ed(L,'P0827-Q029',[('findings as shocking. They demonstrated that “it’s\n\n','')],remove=[2],motivo='conferido no recorte: enunciado e alternativas corretos; pedaço solto do texto em inglês ("findings as shocking…") retirado do enunciado; título "MATEMÁTICA" e a figura da Q30 depois da E retirados')
+descarta_apos(L,'P0827-Q029','título "MATEMÁTICA" e figura da Q30 removidos')
+full(L,'P0827-Q037','Em 2019 comemora-se, em todo o mundo, o centenário das observações astronômicas realizadas na cidade de Sobral (CE), durante o eclipse solar de 29 de maio de 1919. As medidas da deflexão da luz decorrentes das estrelas na borda do Sol constituíram uma prova fundamental para a confirmação da Teoria da Relatividade Geral do físico Albert Einstein.\n\n{{fonte:1}}\n\nSobre o eclipse referido, é correto afirmar que',None,[1],'caixa do texto: imagem era só o fundo e o texto vinha cortado; transcrito do recorte')

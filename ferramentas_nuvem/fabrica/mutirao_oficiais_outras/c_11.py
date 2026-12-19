@@ -1,0 +1,8 @@
+from cu import *
+o='P0799-Q024'
+tb=crop(o,11,(75,295,970,1010),'tabela')
+def f(*p): return '\\(\\mathrm{'+'}\\)\\; ; \\(\\mathrm{'.join(p)+'}\\)'
+M='H_3C-CH_3'; Et='H_2C=CH_2'; Pr='H_3C-CH_2-CH_3'; Bu='H_3C-CH_2-CH_2-CH_3'; Ac='HC\\equiv CH'; Pe='H_3C-CH_2-CH_2-CH_2-CH_3'; Hx='H_3C-CH_2-CH_2-CH_2-CH_2-CH_3'; Me='CH_4'
+alts=[f(M,Et,Pr,Bu,Ac,Pe),f(Me,Et,Pr,Bu,Ac,Pe),f(M,Ac,Bu,Pr,Et,Hx),f(Me,Et,Bu,Pr,Ac,Pe),f(M,Ac,Pr,Bu,Et,Hx)]
+quest(o,'**Leia o texto para responder às questões de números 22 a 24.**\n\nEm 2012, o inverno foi uma estação muito seca, em que a umidade relativa do ar esteve várias vezes abaixo do índice recomendado pela OMS, Organização Mundial de Saúde. Por isso, recomendou-se que as práticas esportivas fossem realizadas pela manhã e suspensas no período da tarde, quando a situação era mais grave. Entre outros problemas, houve também o acúmulo de poluentes atmosféricos, como observado na tabela a seguir.\n\n{{imgx:1}}\n\n(educar.sc.usp.br/licenciatura/2003/ee/PoluentesAtmosfericos.htm  Acesso em: 11.10.2012. Adaptado.)\n\nOs compostos orgânicos mencionados apresentam, respectivamente, as fórmulas estruturais:',
+ alts,remove=[1,2],extra=[tb],fontes=[],motivo='quadro de fórmulas estruturais das alternativas transcrito em KaTeX linha a linha (6 fórmulas por alternativa, lidas na página 12); a tabela de poluentes (página 11, onde estão os "compostos orgânicos mencionados") foi recortada e posta no começo junto do texto-base das Q22–24; o texto em inglês das Q25–29 que veio misturado saiu; gabarito A bate com a ordem etano, etileno, propano, butano, acetileno, pentano')

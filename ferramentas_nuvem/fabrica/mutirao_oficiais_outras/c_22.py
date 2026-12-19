@@ -1,0 +1,3 @@
+from cu import *
+quest('P0809-Q033','Uma indústria de alimentos produz um salgadinho à base de milho em formato de um triângulo equilátero com 15 cm de perímetro. Desejando ampliar suas vendas, ela lançou um novo salgadinho com o mesmo formato, mas com área 20% maior do que a original.\n\nNessas condições, a área do triângulo referente ao formato do novo salgadinho será de',
+ ['\\(15{,}0\\sqrt{3}\\) cm².','\\(12{,}5\\sqrt{3}\\) cm².','\\(10{,}0\\sqrt{3}\\) cm².','\\(7{,}5\\sqrt{3}\\) cm².','\\(5{,}0\\sqrt{3}\\) cm².'],motivo='refeita lendo a página 12 do PDF: enunciado completo conferido; raízes quadradas das alternativas transcritas em KaTeX; gabarito D confere pela conta (lado 5 cm, área 25√3/4 × 1,2 = 7,5√3 cm²)')

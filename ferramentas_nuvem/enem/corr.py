@@ -58,6 +58,7 @@ def _aplica_q(r,corr):
     if "alternativas_lista" in c:   # lista inteira (quando o extrator criou alternativas a mais, ex.: itens a), b), c) do texto)
         r["alternativas"]=[{"letra":L,"texto":t} for L,t in c["alternativas_lista"]]
     for L,t in c.get("alternativas",{}).items():
+        if t is None: continue   # None = nao mexe nesta alternativa
         for x in r["alternativas"]:
             if x["letra"]==L: x["texto"]=t
         if L not in [x["letra"] for x in r["alternativas"]]:   # alternativa que o extrator nao criou (ex.: alternativas desenhadas): entra na ordem

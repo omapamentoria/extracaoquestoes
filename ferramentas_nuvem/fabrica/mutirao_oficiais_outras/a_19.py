@@ -1,0 +1,5 @@
+exec(open('/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_oficiais_outras/hdr.py').read())
+P='P0801-Q%03d'
+full(L,P%54,'Leia o poema do escritor Alberto de Oliveira (1857-1937).\n\n**Num trem de subúrbio**\n\nNo trem de ferro vimo-nos, um dia,  \nE amarmo-nos foi obra de um momento,  \nTudo rápido, como a ventania,  \nComo a locomotiva ou o pensamento.  \n– “Amo-te!”  \n– “Adoro-te!”  \nA estação primeira  \nSurge. Saltamos nela ao som de um berro.  \nNosso amor, numa nuvem de poeira,  \nTinha passado, como o trem de ferro.\n\n(CAMPOS, Geir. Alberto de Oliveira – *Poesia*, Rio de Janeiro: Agir Editora, 1969.)\n\nInterpretando o poema, é correto afirmar que nessa obra está presente a',alts=[None,None,None,None,'exaltação da tecnologia, marca do Simbolismo, pois o trem e sua alta velocidade surpreendem o eu lírico e sua amada.'],remove=[1],motivo='poema (que estava só na imagem e incompleto no texto) transcrito completo do recorte; fontes soltas e Redação depois da E não são desta questão')
+setf(P%54,fontes=[])
+descarta_apos(L,P%54,'textos da proposta de Redação depois da alternativa E não são desta questão')

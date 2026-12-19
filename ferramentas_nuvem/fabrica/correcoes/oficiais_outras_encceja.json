@@ -1,0 +1,518 @@
+{
+ "P2330-Q003": {
+  "motivo": "conferido no recorte: quadro de 7 fontes (70,6/7,6/1,1/11,3/4,4/2,4/2,6) conferido linha a linha"
+ },
+ "P2330-Q025": {
+  "motivo": "conferido no recorte: quadro altura/tempo (5-1, 20-2, 45-3) conferido"
+ },
+ "P2341-Q045": {
+  "motivo": "conferido no recorte: quadro de comidas por região conferido, 5 colunas e pratos iguais ao recorte"
+ },
+ "P2343-Q007": {
+  "motivo": "conferido no recorte: propaganda do hotel é a própria figura, fica como imagem; texto do enunciado conferido"
+ },
+ "P2345-Q034": {
+  "motivo": "conferido no recorte: quadro de planos (imagem) e tabela de idades conferidos"
+ },
+ "P2345-Q035": {
+  "motivo": "conferido no recorte: tabela de preços (imagem) conferida"
+ },
+ "P2345-Q040": {
+  "motivo": "conferido no recorte: imagens do tambor e das alternativas A–D (decágono, estrela, zigue-zague, círculo) na ordem certa"
+ },
+ "P2352-Q010": {
+  "motivo": "conferido no recorte: infográfico é a própria figura (imagem); texto e alternativas conferidos, hífen de sub-representadas correto"
+ },
+ "P2354-Q052": {
+  "motivo": "conferido no recorte: tabela dos hotéis (imagem) conferida; alternativas A–D conferidas"
+ },
+ "P2354-Q053": {
+  "motivo": "conferido no recorte: quadro de refugiados/mortos dos 8 países conferido linha a linha"
+ },
+ "P2354-Q055": {
+  "motivo": "conferido no recorte: quadro de lanches (preço e quantidade) conferido"
+ },
+ "P2360-Q032": {
+  "motivo": "conferido no recorte: tabela escola/salas conferida"
+ },
+ "P2360-Q046": {
+  "motivo": "conferido no recorte: tabela massa/dosagem conferida"
+ },
+ "P2362-Q017": {
+  "motivo": "conferido no recorte: pirâmide é a própria figura (imagem completa)"
+ },
+ "P2362-Q020": {
+  "motivo": "conferido no recorte: tabela nutricional (imagem) completa e conferida"
+ },
+ "P2366-Q027": {
+  "motivo": "conferido no recorte: quadro de técnicas de atração é a figura (imagem completa)"
+ },
+ "P2368-Q041": {
+  "motivo": "conferido no recorte: figura do toldo completa (imagem); quadro de comprimentos conferido"
+ },
+ "P2368-Q042": {
+  "motivo": "conferido no recorte: quadro das 4 promoções (imagem) completo"
+ },
+ "P2368-Q043": {
+  "motivo": "conferido no recorte: tabela de IMC por escola conferida linha a linha"
+ },
+ "P2368-Q044": {
+  "motivo": "conferido no recorte: gráfico de linha do tomate é a figura (imagem com título e valores)"
+ },
+ "P2358-Q029": {
+  "motivo": "conferido no recorte: anúncio é a figura; \"TExTO\"/\"vIvO\" do extrator corrigidos para TEXTO/VIVO",
+  "statement_sub": [
+   [
+    "\\*\\*TExTO\\ I\\*\\*",
+    "**TEXTO I**"
+   ],
+   [
+    "\\*\\*TExTO\\ II\\*\\*",
+    "**TEXTO II**"
+   ],
+   [
+    "DOADOR\\ vIvO",
+    "DOADOR VIVO"
+   ]
+  ]
+ },
+ "P2366-Q003": {
+  "motivo": "conferido no recorte: charge é a figura; \"TExTO\" do extrator corrigido para TEXTO",
+  "statement_sub": [
+   [
+    "\\*\\*TExTO\\ I\\*\\*",
+    "**TEXTO I**"
+   ],
+   [
+    "\\*\\*TExTO\\ II\\*\\*",
+    "**TEXTO II**"
+   ]
+  ]
+ },
+ "P2360-Q057": {
+  "motivo": "conferido no recorte: quadro x/y conferido; espaços de \"A e B\" corrigidos",
+  "statement_sub": [
+   [
+    "Dois\\ amigos,Ae\\ B,",
+    "Dois amigos, A e B,"
+   ]
+  ]
+ },
+ "P2368-Q047": {
+  "alternativas": {
+   "C": "Acomodar João no micro-ônibus II e remanejar um aluno do micro-ônibus III para o I.",
+   "D": "Acomodar João no micro-ônibus III e remanejar um aluno do micro-ônibus II para o I."
+  },
+  "motivo": "conferido no recorte: quadro conferido; espaços que faltavam nas alternativas C e D recolocados"
+ },
+ "P2360-Q044": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa pretende comprar um hambúrguer pagando-o por meio de um aplicativo de celular que lhe mostra quatro lojas diferentes que vendem o hambúrguer pretendido. Ela comprará na loja que oferecer o menor preço possível para esse hambúrguer. Sabe-se que, se o pagamento for efetuado em parcela única, os estabelecimentos oferecem um desconto no valor do pedido. O quadro mostra os estabelecimentos encontrados, os preços dos hambúrgueres e os respectivos percentuais de desconto.\n\n| **Estabelecimento** | **Preço do hambúrguer (R$)** | **Desconto para pagamento em parcela única** |\n|---|---|---|\n| I | 16 | 13% |\n| II | 18 | 20% |\n| III | 17 | 16% |\n| IV | 15 | 7% |\n\nEm que estabelecimento a pessoa comprará o hambúrguer?"
+   ]
+  ],
+  "motivo": "conferido no recorte: cabeçalho do quadro estava partido (\"hamb | úrguer\"); quadro refeito com 3 colunas, valores iguais ao recorte"
+ },
+ "P2360-Q051": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O dono de um automóvel bicombustível queria verificar qual combustível lhe proporcionaria menor gasto mensal, considerando que seus deslocamentos diários eram feitos sempre pelos mesmos trajetos. Em cada abastecimento, colocou a mesma quantidade de combustível e anotou o valor pago pelo abastecimento. Posteriormente, calculou a distância percorrida com aquela quantidade de combustível e construiu o seguinte quadro:\n\n| **Tipo de combustível** | **Valor pago (R$)** | **Distância percorrida (km)** |\n|---|---|---|\n| Gasolina comum | 210 | 350 |\n| Gasolina aditivada | 270 | 360 |\n| Etanol | 175 | 250 |\n\nO critério de rendimento utilizado por essa pessoa foi observar quanto ela gastava para percorrer cada quilômetro com seu carro, quando abastecido pelos diferentes tipos de combustíveis.\n\nOrdenando os combustíveis pelo seu critério de rendimento, do mais econômico para o menos econômico, o dono do automóvel obteve corretamente a sequência"
+   ]
+  ],
+  "motivo": "conferido no recorte: cabeçalho do quadro estava partido; quadro refeito com 3 colunas, valores iguais ao recorte"
+ },
+ "P2360-Q052": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa tomou um determinado empréstimo e realizará o pagamento deste em 11 parcelas mensais, iguais e consecutivas, de R$ 1 000,00.\n\nMas, após pagar 5 dessas parcelas, percebeu que essa despesa mensal correspondia a 40% de seu salário. Para reorganizar suas contas, só poderia arcar com uma parcela que correspondesse a 20%. O seu salário permanecerá igual até o término do empréstimo.\n\nAo buscar renegociar o montante que ainda iria vencer, recebeu as seguintes propostas calculadas sob juros simples, incidindo sobre o valor que falta pagar e dividindo o pagamento a ser feito em parcelas iguais e consecutivas.\n\n| **Proposta** | **Taxa de juros** | **Prazo (mês)** |\n|---|---|---|\n| I | 1,2% ao mês | 8 meses |\n| II | 1,5% ao trimestre | 12 meses |\n| III | 2,0% ao mês | 12 meses |\n| IV | 2,2% ao bimestre | 14 meses |\n\nA proposta que se enquadra na condição possível de pagamento dessa pessoa é a"
+   ]
+  ],
+  "motivo": "conferido no recorte: células do quadro estavam partidas (\"ju | ros\", \"m | ês\"); quadro refeito com 3 colunas, valores iguais ao recorte"
+ },
+ "P2360-Q055": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O corpo de bombeiros de uma cidade possui três hidrantes para combate a incêndios. A vazão de cada hidrante é apresentada na tabela.\n\n| **Hidrante** | **Vazão (litro/minuto)** |\n|---|---|\n| A | 50 |\n| B | 60 |\n| C | 90 |\n| Vazão total | 200 |\n\nEm função do aumento do número de habitantes e considerando o histórico do número de atendimentos, o comandante do corpo de bombeiros julgou prudente dobrar a vazão total de água nos hidrantes para assegurar o sucesso das operações de combate aos incêndios. Para esse propósito, as vazões dos hidrantes A e B foram aumentadas ao máximo, para 80 L/min e 100 L/min, respectivamente.\n\nPara que a vazão de água dos três hidrantes juntos seja duplicada, a vazão, em litro por minuto, do hidrante C deve ser aumentada para"
+   ]
+  ],
+  "motivo": "conferido no recorte: coluna vazia do quadro retirada; quadro com 2 colunas, valores iguais ao recorte"
+ },
+ "P2368-Q045": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em 2019, a Copa América foi realizada no Brasil. A tabela apresenta o número de gols por jogos.\n\n| **Número de gols** | **Jogos** |\n|---|---|\n| 0 | 5 |\n| 1 | 3 |\n| 2 | 6 |\n| 3 | 4 |\n| 4 | 7 |\n| 5 | 1 |\n\nO número mais próximo da média de gols por jogo na Copa América de 2019 é"
+   ]
+  ],
+  "motivo": "conferido no recorte: cabeçalho \"gol | s\" partido; tabela refeita com 2 colunas, valores iguais ao recorte"
+ },
+ "P2368-Q058": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para um treinamento específico, um maratonista comprará um par de tênis e 100 litros de bebida isotônica. Ele fez orçamentos em quatro lojas, e os dados estão apresentados no quadro.\n\n| **Orçamentos** | **Loja I** | **Loja II** | **Loja III** | **Loja IV** |\n|---|---|---|---|---|\n| Tênis de corrida (par) | R$ 340,00 | R$ 350,00 | R$ 370,00 | R$ 360,00 |\n| Bebida isotônica (litro) | R$ 2,90 | R$ 2,60 | R$ 2,40 | R$ 2,70 |\n| Desconto para pagamento à vista | 1/10 do valor total gasto | 80 reais | 20 L de isotônico grátis | 1/3 do valor gasto com isotônico |\n\nO maratonista pretende comprar todos os produtos na mesma loja e fará o pagamento à vista.\n\nPara gastar o menor valor possível, o maratonista deve efetuar suas compras na loja"
+   ]
+  ],
+  "motivo": "conferido no recorte: coluna vazia do quadro retirada; quadro refeito com 5 colunas, valores iguais ao recorte"
+ },
+ "P2345-Q060": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Para comprar uma televisão, um micro-ondas e uma máquina de lavar roupas, Felipe fez uma pesquisa no comércio e observou que o preço do micro-ondas era um quarto do preço da televisão. A máquina de lavar custava R$ 100,00 a menos que a televisão. Com R$ 2 600,00, Felipe comprou os três produtos, sem lhe restar troco.\n\nA equação algébrica que oferece como resultado o valor pago pela TV é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(x + \\dfrac{1}{2} = 2\\,600\\)",
+   "B": "\\(x + (x - 100) = 2\\,600\\)",
+   "C": "\\(x + \\dfrac{x}{4} - 100 = 2\\,600\\)",
+   "D": "\\(x + \\dfrac{x}{4} + (x - 100) = 2\\,600\\)"
+  },
+  "motivo": "conferido no recorte: frações e sinais das alternativas lidos no recorte e escritos em KaTeX (a alternativa A é \"x + 1/2 = 2 600\", como impresso)",
+  "apos_alternativas": ""
+ },
+ "P2360-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A cor dos pelos nas cobaias é condicionada por uma série de fatores genéticos. Uma cobaia marrom teve três ninhadas, cada uma com um macho diferente. O quadro seguinte mostra a constituição de cada ninhada.\n\n**Números de descendentes**\n\n| **Ninhada** | **Preto** | **Marrom** | **Creme** | **Albino** | **Total** |\n|---|---|---|---|---|---|\n| 1ª | 5 | 3 | 0 | 2 | 10 |\n| 2ª | 0 | 4 | 2 | 2 | 8 |\n| 3ª | 0 | 5 | 0 | 4 | 9 |\n| Total | 5 | 12 | 2 | 8 | 27 |\n\nEscolhendo um descendente marrom ao acaso, a probabilidade de ele ser da 2ª ninhada é"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\dfrac{8}{27}\\)",
+   "B": "\\(\\dfrac{1}{3}\\)",
+   "C": "\\(\\dfrac{4}{9}\\)",
+   "D": "\\(\\dfrac{1}{2}\\)"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "conferido no recorte: quadro de descendentes transcrito em tabela (valores iguais ao recorte) no lugar da imagem; frações das alternativas em KaTeX",
+  "apos_alternativas": ""
+ },
+ "P2354-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Vários carros chegam a um cruzamento entre duas vias. A seta à frente de cada carro está informando se ele fará uma curva à direita, à esquerda ou se seguirá em frente após o cruzamento, conforme indicado na figura.\n\n{{imgx:1}}\n\nDepois que todos os carros passarem pelo cruzamento, uma configuração que fornece uma possível disposição na qual todos os carros apareçam nesse campo de visualização é"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q036_fig.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q036_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q036_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q036_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q036_D.png"
+  ],
+  "motivo": "conferido no recorte: figura do cruzamento e as 4 alternativas A–D (uma figura cada) recortadas da página 5 na ordem A–D; as 5 imagens do extrator estavam fora de ordem e a alternativa A vazia",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2354-Q059": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O técnico de um maratonista está monitorando os tempos obtidos pelo atleta em seu treinamento. Ele registrou o tempo gasto e a distância percorrida durante uma sessão de treinos, conforme indicado. Em seguida, observou que o tempo gasto era diretamente proporcional à distância percorrida.\n\n| **Distância percorrida *d* (km)** | **Tempo gasto *t* (min)** |\n|---|---|\n| 6 | 18 |\n| 10 | 30 |\n| 14 | 42 |\n| 18 | 54 |\n\nPara divulgação impressa desses resultados, optaram pela apresentação dos dados observados em um gráfico cartesiano, mostrando a distância percorrida *d* e o tempo gasto *t*.\n\nQual gráfico representa a relação entre a distância percorrida *d* e o tempo gasto *t*?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q059_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q059_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q059_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q059_D.png"
+  ],
+  "motivo": "conferido no recorte: tabela d/t conferida; os 4 gráficos das alternativas recortados da página 14 na ordem A–D (o extrator pôs o gráfico A como imagem do enunciado e deixou a alternativa A vazia)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2354-Q057": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A embalagem de um alimento produzido, destinado ao público juvenil, possui o seguinte quadro nutricional:\n\n{{imgx:1}}\n\nUma recomendação indica que alimentos destinados a esse público devem ter uma distribuição nutricional mais rica em carboidratos, contendo 60% dos valores diários recomendados, e mais pobre em sódio, contendo 30% dos valores diários recomendados. Um nutricionista deverá adequar a nova quantidade desses nutrientes para a mesma porção de produto e elaborar um novo quadro nutricional que atenda à recomendação.\n\nDessa forma, no novo quadro nutricional deverão constar como novas quantidades de carboidrato e de sódio, respectivamente,"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q057_quadro.png"
+  ],
+  "motivo": "conferido no recorte: quadro nutricional completo recortado da página 13 (a imagem do extrator estava cortada) e as linhas soltas duplicadas saíram",
+  "alternativas_lista": [
+   [
+    "A",
+    "120 g e 300 mg."
+   ],
+   [
+    "B",
+    "64 g e 350 mg."
+   ],
+   [
+    "C",
+    "90 g e 45 mg."
+   ],
+   [
+    "D",
+    "24 g e 150 mg."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2354-Q060": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico descreve o volume de água, em milhão de metros cúbicos, presente em um reservatório, no dia 31 de dezembro nos anos de 2015 a 2017.\n\n{{imgx:1}}\n\nSuponha que em 31 de dezembro de 2018 o volume de água presente nesse reservatório registrou a mesma queda percentual que as observadas nos anos anteriores.\n\nO volume de água, em milhão de metros cúbicos, registrado em 31 de dezembro de 2018 foi"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2354-Q060_graf.png"
+  ],
+  "motivo": "conferido no recorte: gráfico com título e anos 2015/2016/2017 recortado da página 15 (a imagem do extrator estava sem título e sem os anos)",
+  "alternativas_lista": [
+   [
+    "A",
+    "36,45."
+   ],
+   [
+    "B",
+    "36,00."
+   ],
+   [
+    "C",
+    "35,50."
+   ],
+   [
+    "D",
+    "35,00."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2356-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nA análise do mapa indica que esta prova que você está fazendo começou com os relógios"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2356-Q038_mapa.png"
+  ],
+  "motivo": "conferido no recorte: mapa dos fusos com a legenda (-5 a -2 horas) recortado da página 7; a imagem do extrator estava sem a legenda",
+  "alternativas_lista": [
+   [
+    "A",
+    "marcando a mesma hora em todo o Brasil."
+   ],
+   [
+    "B",
+    "marcando horas iguais em toda a Região Norte."
+   ],
+   [
+    "C",
+    "no Acre indicando horário mais cedo do que em Goiás."
+   ],
+   [
+    "D",
+    "em Minas Gerais indicando horário diferente do que no Ceará."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2356-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nO avanço da fronteira agropecuária representado no gráfico é maior em qual região?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2356-Q039_graf.png"
+  ],
+  "motivo": "conferido no recorte: gráfico com título e legenda das regiões recortado da página 8 (a imagem do extrator estava sem título e sem legenda); as linhas soltas da legenda saíram do texto",
+  "alternativas_lista": [
+   [
+    "A",
+    "Sul."
+   ],
+   [
+    "B",
+    "Nordeste."
+   ],
+   [
+    "C",
+    "Sudeste."
+   ],
+   [
+    "D",
+    "Norte."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2356-Q056": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nNo gráfico, a proporção da população que vive em favelas apresentou"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2356-Q056_graf.png"
+  ],
+  "motivo": "conferido no recorte: gráfico com título, legenda 2000/2014 e eixo (%) recortado da página 20; a imagem do extrator estava sem título e sem o \"(%)\"",
+  "alternativas_lista": [
+   [
+    "A",
+    "redução na África."
+   ],
+   [
+    "B",
+    "acréscimo na Ásia."
+   ],
+   [
+    "C",
+    "aumento na América Latina."
+   ],
+   [
+    "D",
+    "diminuição na América do Norte."
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2345-Q045": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma indústria, necessitando contratar mão de obra, elaborou um gráfico no qual apresenta a distribuição das 80 vagas que precisa preencher. Porém, ficou faltando especificar o percentual de vagas para operador de máquinas.\n\n{{imgx:1}}\n\nQuantas vagas foram oferecidas para operador de máquinas?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2345-Q045_pizza.png"
+  ],
+  "motivo": "conferido no recorte: gráfico de pizza com título e legenda recortado da página 9 (a imagem do extrator estava sem título e sem legenda)",
+  "alternativas_lista": [
+   [
+    "A",
+    "20"
+   ],
+   [
+    "B",
+    "32"
+   ],
+   [
+    "C",
+    "40"
+   ],
+   [
+    "D",
+    "48"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P2368-Q060": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa realizou consultas em um aplicativo para verificar a distância do ponto *P*, onde se localizava, a quatro diferentes locais: *X*, *Y*, *Z* e *W*. O aplicativo que utilizou informou a distância, em centímetro, do ponto *P* a cada um desses locais e, além disso, especificou as escalas em que essas imagens foram exibidas.\n\n{{imgx:1}}\n\nQual dos quatro locais está mais próximo do ponto onde essa pessoa se localizava?"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/oficiais_outras_encceja_img/P2368-Q060_quadro.png"
+  ],
+  "motivo": "conferido no recorte: os 4 painéis (distâncias 1, 2, 2 e 7 cm e escalas) recortados da página 15 em uma só figura; as imagens e as escalas soltas do extrator saíram",
+  "alternativas_lista": [
+   [
+    "A",
+    "*X*"
+   ],
+   [
+    "B",
+    "*Y*"
+   ],
+   [
+    "C",
+    "*Z*"
+   ],
+   [
+    "D",
+    "*W*"
+   ]
+  ],
+  "apos_alternativas": ""
+ }
+}

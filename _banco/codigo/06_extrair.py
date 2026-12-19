@@ -1877,6 +1877,7 @@ ESTILO_Q = max(ESTILOS, key=lambda e: (_cad[e][0], -ESTILOS.index(e)))
 if _cad[ESTILO_Q][0] < 3: ESTILO_Q = None
 # numero solto em negrito so e cabecalho se faz parte da sequencia (numero "1", "2" sob fotos nao e questao)
 CAB_OK = _cad[ESTILO_Q][2] if ESTILO_Q in ("solto", "grande", "lead") else None
+if P.get("vestibular") == "USS": CAB_OK = None   # USS: o bloco Ingles repete 16-20 (fora da cadeia 1..60); o filtro "esperado/recomeco" do fluxo cuida do resto
 PRIMEIRA_Q, PAG_Q1 = _cad[ESTILO_Q][1] if ESTILO_Q else (1, 1)
 if P.get("vestibular") == "UECE":      # a pagina de instrucoes tem itens "1.", "2."...: a 1a questao de verdade e a 1a "01." depois delas
     for _pg in paginas:
@@ -2150,6 +2151,10 @@ if P.get("vestibular") == "UFG":       # UFG 2026+: matutino com 3 linguas em se
     _cv0 = subprocess.run(["pdftotext", PDF, "-"], capture_output=True).stdout.decode("utf-8", "replace")
     _m0 = re.search(r"(?i)OP[ÇC][ÃA]O\s+INGL[ÊE]S\s+Quest\S*\s+de\s+0?1\s+a\s+0?(\d+)", _cv0)
     if _m0 and re.search(r"(?i)OP[ÇC][ÃA]O\s+FRANC[ÊE]S", _cv0): faixa_idioma = (1, int(_m0.group(1))); ordem_idioma[:] = ["inglês", "espanhol", "francês"]
+if P.get("vestibular") == "USS":       # USS: Espanhol e Ingles em sequencia na mesma faixa (ex. 16-20), pela tabela do gabarito (gab_uss.py: faixa repetida)
+    sys.path.insert(0, "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica"); import gab_uss
+    _g0 = [k[0] for k in gab_uss.le(os.path.join(RAIZ, CAT[(P.get("gabarito_ids") or "").split()[0]]["caminho"])) if k[1]]
+    if _g0: faixa_idioma = (min(_g0), max(_g0)); ordem_idioma[:] = ["espanhol", "inglês"]
 def idioma_de(n):
     if not (faixa_idioma and faixa_idioma[0] <= n <= faixa_idioma[1] and ordem_idioma): return None
     return ordem_idioma[min(passagem, len(ordem_idioma) - 1)]
