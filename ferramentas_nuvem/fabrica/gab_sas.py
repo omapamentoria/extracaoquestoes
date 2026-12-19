@@ -148,7 +148,7 @@ def _texto_c(pdf): return subprocess.run(["pdftotext","-layout",pdf,"-"],capture
 def le_c(pdf): return _cons(_varre(_texto_c(pdf)))[0]
 def le_tres(pdf):
     """3 leituras independentes (pdftotext, pdfplumber, pdftotext -layout): chave vale com >=2 leituras de acordo e nenhuma discordando; letra tem de ser confirmada tambem pelo bloco quando so 2 leem"""
-    L=[le(pdf),le_b(pdf),le_c(pdf)]; u={}; falta=[]
+    L=[le(pdf),le_b(pdf),le_c(pdf),{k:v for k,v in _cons(_varre(_texto_a(pdf)))[0].items() if 1<=k[0]<=180}]; u={}; falta=[]
     for k in set().union(*L):
         v=[x[k] for x in L if k in x]
         if len(set(v))>1: return None,f"leituras com letras diferentes em {k}"

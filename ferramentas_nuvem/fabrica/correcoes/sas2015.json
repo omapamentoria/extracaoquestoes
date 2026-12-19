@@ -1,0 +1,193 @@
+{
+ "P3795-Q061": {
+  "motivo": "tabela conferida: todas as 30 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3796-Q122": {
+  "motivo": "imagem mantida como imagem, cópia fiel da figura da página (conferência automática por regra; amostra conferida no recorte)"
+ },
+ "P3796-Q164": {
+  "motivo": "tabela conferida: todas as 10 células da tabela montada existem no texto da página do PDF (conferência automática, sem trocar nada)"
+ },
+ "P3795-Q062": {
+  "motivo": "conferido no recorte: tabela dos 5 cruzamentos (fenótipo, F1, F2) idêntica ao texto; enunciado e alternativas A–E certos"
+ },
+ "P3795-Q064": {
+  "motivo": "recorte conferido: os rótulos REGIÃO I, II e III e as chaves de medida fazem parte da figura (ficavam soltos no texto); figura refeita a partir da página com os rótulos e as chaves; fonte da figura mantida; alternativas A–E certas",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\n\\n\\*\\*REGIÃO I\\*\\*.*?\\*\\*REGIÃO III\\*\\*",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3795-Q064_foto_regioes.png"
+  ]
+ },
+ "P3795-Q068": {
+  "motivo": "recorte conferido: equilíbrios refeitos em fórmula (símbolo ⇌ do PDF não traduzido): Cl2(g) + 2 H2O(ℓ) ⇌ HClO(aq) + H3O+(aq) + Cl−(aq) e HClO(aq) + H2O(ℓ) ⇌ H3O+(aq) + ClO−(aq); gráfico refeito a partir da página, com os números do eixo do pH (0 a 12) e o rótulo pH, que estavam soltos no texto; alternativas A–E certas",
+  "statement_sub": [
+   [
+    "(?s)Cl<sub>2</sub>.*?\\{\\{img:1\\}\\}\\n\\n0 2 4 6 8 10 12 pH",
+    "\\(\\mathrm{Cl_2(g) + 2\\,H_2O(\\ell) \\rightleftharpoons HClO(aq) + H_3O^+(aq) + Cl^-(aq)}\\)\n\n\\(\\mathrm{HClO(aq) + H_2O(\\ell) \\rightleftharpoons H_3O^+(aq) + ClO^-(aq)}\\)\n\nA figura seguinte mostra a distribuição aproximada das concentrações das espécies químicas envolvidas nos equilíbrios anteriores em função do pH.\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3795-Q068_grafico.png"
+  ]
+ },
+ "P3795-Q081": {
+  "motivo": "recorte conferido: figura completa (telégrafo, gráfico de pulsos e tabela do código Morse A–Z e 0–9); título 'Telégrafo, a 1ª internet' limpo; fonte e alternativas A–E certas",
+  "statement_sub": [
+   [
+    "\\*\\*Telégrafo, a 1\\*\\*<u>\\*\\*<sup>a</sup>\\*\\*</u> \\*\\*internet\\*\\*",
+    "**Telégrafo, a 1ª internet**"
+   ]
+  ]
+ },
+ "P3795-Q083": {
+  "motivo": "recorte conferido: alternativas A–E são estruturas desenhadas; as imagens A e C estavam cortadas (A sem o esqueleto do glicerol à esquerda e sem o O do último éster; C sem o O do C=O) e foram refeitas a partir da página; B, D e E mantidas",
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "C": "{{imgx:2}}"
+  },
+  "remove_imagens": [
+   1,
+   3
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3795-Q083_A.png",
+   "_banco/pendentes/sas2015/recortes_mut/P3795-Q083_C.png"
+  ]
+ },
+ "P3796-Q109": {
+  "motivo": "conferido no recorte: figura inteira (títulos 'ENTENDEU A DIFERENÇA?' e 'OU QUER QUE EU DESENHE MAIS?', os 7 esqueletos com legendas e 'Reprodução') está na imagem; enunciado e alternativas A–E certos"
+ },
+ "P3796-Q123": {
+  "motivo": "conferido no recorte: o infográfico (figura, setas, 'Efeito nas mulheres' e 'Sinais que evidenciam o uso') está inteiro na imagem; título 'ANABOLIZANTES: EFEITOS COLATERAIS' fica acima como no recorte; alternativas A–E certas"
+ },
+ "P3796-Q136": {
+  "motivo": "recorte conferido: o texto 'Nesse sentido, a seguinte imagem' estava dentro da imagem única; refeito como duas figuras (tabela de numeração egípcia com a legenda 'Sistema de numeração dos povos egípcios.' e a imagem do número) com o texto 'Nesse sentido, a seguinte imagem' entre elas; alternativas A–E certas",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\ncorresponde ao número",
+    "{{imgx:1}}\n\nNesse sentido, a seguinte imagem\n\n{{imgx:2}}\n\ncorresponde ao número"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q136_tabela_numeros.png",
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q136_imagem_numero.png"
+  ]
+ },
+ "P3796-Q137": {
+  "motivo": "recorte conferido: a 2ª figura (ábaco com DM, UM, C, D, U) estava cortada no alto das hastes; refeita a partir da página; 1ª figura (ábaco do 4528 com legenda) ok; enunciado (continua na coluna seguinte) e alternativas A–E certos",
+  "statement_sub": [
+   [
+    "\\{\\{img:2\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q137_abaco2.png"
+  ]
+ },
+ "P3796-Q147": {
+  "motivo": "recorte conferido: a imagem do mapa estava cortada (só um pedaço com P e R) e os rótulos Norte, Oeste, Leste, Sul, A, P, Q, R, S, T estavam soltos no texto; figura refeita a partir da página com todos os rótulos; marcadores trocados por lista; alternativas P, Q, R, S, T certas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Imagine que o quadriculado 1 × 1 mostrado represente um mapa de uma região na qual você está localizado no ponto A.\n\n{{imgx:1}}\n\nAgora, você fará os seguintes movimentos a partir de A sobre as linhas do quadriculado:\n\n- Andará 7 quadrinhos para o leste;\n- Em seguida, andará 12 quadrinhos para o norte;\n- Andará, agora, 2 quadrinhos para o oeste;\n- Finalmente, andará, para o sul, 5 quadrinhos.\n\nEm qual ponto parará?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q147_mapa.png"
+  ]
+ },
+ "P3796-Q150": {
+  "motivo": "recorte conferido: as duas imagens extraídas eram pedaços cortados do cubo e as letras F e B estavam soltas; figura do cubo ABCDEFGH refeita a partir da página com todos os vértices; texto e alternativas A–E conferidos",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}\\n\\n\\*\\*F\\*\\*\\n\\n\\*\\*B\\*\\*\\n\\n\\{\\{img:2\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q150_cubo.png"
+  ]
+ },
+ "P3796-Q152": {
+  "motivo": "recorte conferido: alternativa A perdeu o símbolo √3 (ficou '3'); corrigida para (3√7 − √3) dam; '(arrumados) em longo' é como está na prova; figura do hexágono ok; demais alternativas certas",
+  "alternativas": {
+   "A": "(3\\(\\sqrt{7}\\) − \\(\\sqrt{3}\\)) dam."
+  }
+ },
+ "P3796-Q153": {
+  "motivo": "recorte conferido: a imagem estava cortada (sem os eixos y e x) e o texto vinha antes da figura; figura refeita a partir da página com os eixos e o texto na ordem da prova; alternativas A–E certas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O trapézio retângulo mostrado tem vértices nos pontos A(0, 0), B(5, 0), C(2, 4) e D(0, 4).\n\n{{imgx:1}}\n\nAo girar essa figura 360º em torno do eixo **y**, obtém-se um tronco de cone sólido. Qual a área lateral desse tronco?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q153_trapezio.png"
+  ]
+ },
+ "P3796-Q159": {
+  "motivo": "recorte conferido: a fórmula da Lei de Ohm tinha símbolo sem tradução; refeita como U1/i1 = U2/i2 = U3/i3 = ⋯ = Un/in = constante; gráficos dos condutores 1 e 2 mantidos como imagem; alternativas A–E certas",
+  "statement_sub": [
+   [
+    "(?s)\\\\\\(\\\\frac\\{U_\\{1\\}\\}\\{i_\\{1\\}\\}\\\\\\).*?constante",
+    "\\(\\frac{U_1}{i_1} = \\frac{U_2}{i_2} = \\frac{U_3}{i_3} = \\cdots = \\frac{U_n}{i_n} = \\text{constante}\\)"
+   ]
+  ]
+ },
+ "P3796-Q165": {
+  "motivo": "conferido no recorte: infográfico inteiro (título, curva e valores 2,360; 2,190; 2,487; 2,735; 2,646; 3,305; 3,093) está na imagem; 'Folha de S.Paulo.' passou a fonte da figura; alternativas A–E certas",
+  "statement_sub": [
+   [
+    "\\*Folha de S\\.Paulo\\.\\*",
+    "{{fonte:1}}"
+   ]
+  ],
+  "fontes": [
+   "*Folha de S.Paulo.*"
+  ]
+ },
+ "P3796-Q171": {
+  "motivo": "recorte conferido: a imagem estava cortada (só o canto C–G) e os rótulos A, B, E, F, D, H estavam soltos no texto; cubo refeito a partir da página com todos os vértices A–H; alternativas A–E (frações) certas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Observe o cubo desenhado na figura.\n\n{{imgx:1}}\n\nConsidere todos os segmentos de retas determinados pelos oito vértices. Escolhendo-se um desses segmentos, ao acaso, a probabilidade de ele conter o ponto G é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2015/recortes_mut/P3796-Q171_cubo.png"
+  ]
+ }
+}
