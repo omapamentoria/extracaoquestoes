@@ -29,6 +29,10 @@ PROPRIO_DESDE=121560   # ids criados por esta frente (provas completas): numa no
 def candidato(q):
     if q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return False
     if os.environ.get("NAO_CASA_ENTRE_PROVAS") and q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "") and not (q.get("origem_texto") or "").startswith(pid+"-"): return False   # provas gemeas (UEL Espanhol x Inglês): cada prova fica com as suas 60 questões
+    if c.get("instituicao") in ("SAS","Somos"):   # simulados SAS/Somos: questoes antigas do mesmo PDF (origem_texto Pxxxx) ou da mesma casa, ano e dia; o casamento guloso por texto (>=0.80) separa
+        if (q.get("origem_texto") or "").startswith(pid+"-") and q["id"]<PROPRIO_DESDE: return True
+        if c["instituicao"]=="Somos": return False   # Somos: so as questoes antigas extraidas deste mesmo PDF (questoes iguais em simulados diferentes nao podem disputar o mesmo registro)
+        return q.get("tipo_prova")=="simulado" and q.get("instituicao")==c["instituicao"] and str(q.get("ano"))==str(c["ano"]) and str(q.get("dia") or "")==str(c["dia"] or "") and q["id"]<PROPRIO_DESDE
     if c["vestibular"]!="ENEM":   # outras instituicoes (fabrica v2): mesma instituicao e mesmo ano, qualquer edicao/dia
         if q["id"]<PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return True   # banco antigo extraido deste mesmo PDF (o "ano" do rotulo antigo pode estar trocado)
         return str(q.get("vestibular") or q.get("exam") or "").upper()==c["vestibular"].upper() and str(q.get("ano")) in (str(c["ano"]),str(c.get("ano_banco_antigo") or c["ano"]))   # ano_banco_antigo: FPS 2025.1 (prova de 30/11/2024) esta como 2024 no banco antigo
