@@ -2225,5 +2225,214 @@
    "E": "144 × 10<sup>3</sup> m"
   },
   "motivo": "o expoente 3 das alternativas (× 10³ m) ficou sem sobrescrito: corrigido conforme a página"
+ },
+ "P13643-Q027": {
+  "motivo": "figura do sistema endócrino conferida; 'Adaptado de' é o crédito"
+ },
+ "P13643-Q029": {
+  "motivo": "órgãos do corpo conferidos; 'Adaptado de' é o crédito"
+ },
+ "P13643-Q031": {
+  "motivo": "estrela-do-mar conferida; 'Adaptado de' é o crédito"
+ },
+ "P13643-Q034": {
+  "motivo": "figura da respiração celular conferida; 'Adaptado de' é o crédito"
+ },
+ "P13643-Q036": {
+  "motivo": "figura da membrana plasmática conferida; 'Adaptado de' é o crédito"
+ },
+ "P13643-Q048": {
+  "motivo": "fotografia do relevo conferida; 'Fonte' é o crédito"
+ },
+ "P13643-Q049": {
+  "motivo": "figura da bacia hidrográfica conferida; 'Fonte' é o crédito"
+ },
+ "P13643-Q051": {
+  "motivo": "ilustração da zona de subdução conferida; 'Adaptado de' é o crédito"
+ },
+ "P13645-Q017": {
+  "motivo": "tabela nutricional (imagem) conferida no recorte: 360 g ÷ 15 g por biscoito = 24"
+ },
+ "P13645-Q025": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Sr. João sai de casa caminhando com velocidade escalar constante de 3,6 km/h, para ir à padaria que está a uma distância de 1,8 km. Depois de transcorridos 10 minutos, seu filho Joãozinho sai de casa correndo para levar o cartão de crédito que seu pai havia esquecido. Joãozinho encontra o seu pai no instante em que este chega à padaria. Determine a velocidade escalar média de Joãozinho."
+   ]
+  ],
+  "alternativas": {
+   "A": "5,0 km/h",
+   "B": "5,4 km/h",
+   "C": "5,8 km/h",
+   "D": "6,0 km/h",
+   "E": "6,5 km/h"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "as 5 alternativas (valores com km/h) eram imagens soltas: lidas no recorte e transcritas como texto (1,8 km em 20 min = 5,4 km/h)"
+ },
+ "P13645-Q027": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No sistema mostrado abaixo, o corpo de massa **M** desliza sobre a superfície horizontal de uma mesa sem atrito, puxado pelo corpo de massa **m** que se desloca verticalmente. Os corpos **M** e **m** estão conectados entre si por uma corda inextensível de massa desprezível, que passa por uma polia de massa também desprezível. Sabe-se que **M** = 4**m** e que a aceleração da gravidade no local é \\(g = 10\\ m/s^2\\). Determine a aceleração do conjunto dos dois blocos.\n\n{{img:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "a aceleração da gravidade (g = 10 m/s²) era uma imagem pequena solta e a frase ficou cortada: lida no recorte e transcrita em KaTeX; figura da mesa mantida"
+ },
+ "P13645-Q028": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um mol de um gás monoatômico ideal sofre a transformação \\(A \\to B \\to C\\) mostrada no diagrama P-V abaixo. Determine a relação entre as temperaturas nos estados A e C.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(T_A = 0{,}5 \\times T_C\\)",
+   "B": "\\(T_A = 1{,}0 \\times T_C\\)",
+   "C": "\\(T_A = 1{,}5 \\times T_C\\)",
+   "D": "\\(T_A = 2{,}0 \\times T_C\\)",
+   "E": "\\(T_A = 2{,}5 \\times T_C\\)"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13645_Q028_diagrama.png"
+  ],
+  "motivo": "as alternativas e a transformação A→B→C eram imagens soltas, e o diagrama P×V estava fora do enunciado: alternativas lidas no recorte (KaTeX), diagrama recortado da página 12 (A: 3×2 = 6; C: 1×3 = 3 → T_A = 2 T_C)"
+ },
+ "P13645-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A quinta corda de um violão afinado emite vibrações sonoras no modo fundamental com frequência de 220 Hz (a nota musical lá). Determine a frequência emitida no modo fundamental quando o violonista prende a quinta corda na metade do seu comprimento. Suponha que a velocidade do som permanece constante em ambas as situações."
+   ]
+  ],
+  "alternativas": {
+   "A": "110 Hz",
+   "B": "220 Hz",
+   "C": "330 Hz",
+   "D": "440 Hz",
+   "E": "550 Hz"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "as 5 alternativas (110 Hz … 550 Hz) eram imagens soltas: lidas no recorte e transcritas como texto"
+ },
+ "P13645-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura abaixo mostra uma barra horizontal metálica de comprimento \\(L = 10\\ cm\\) e massa \\(m\\), através da qual flui uma corrente elétrica DC \\(I = 1{,}0\\ A\\). A barra está submetida a um campo magnético \\(B = 10\\ T\\) que aponta para fora da página.\n\n{{img:2}}\n\nDetermine a massa da barra metálica para que a força resultante sobre ela seja nula. Considere que os fios verticais que injetam a corrente na barra horizontal possuem massa desprezível e que a aceleração da gravidade é \\(g = 10\\ m/s^2\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "L, m, I, B e g (letras e valores com itálico/unidade) estavam fora do texto, em imagens pequenas: lidos no recorte e transcritos em KaTeX; figura da barra mantida (B·I·L = 1 N = m·g → m = 0,1 kg)"
+ },
+ "P13645-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um capacitor de \\(20\\ mF\\) e tensão de 30 V está totalmente carregado. A energia deste capacitor é utilizada para acionar um motor sem atrito que levanta um tijolo de 0,5 kg de massa. Determine a altura \\(h\\) alcançada pelo tijolo, após o capacitor descarregar totalmente. Dê a resposta em metros. A energia armazenada em um capacitor ideal é dada por \\(U = \\frac{1}{2} C V^2\\). Considere \\(g = 10\\ m/s^2\\).\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,8 m",
+   "B": "1,6 m",
+   "C": "1,4 m",
+   "D": "1,2 m",
+   "E": "1,0 m"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13645_Q033_motor.png"
+  ],
+  "motivo": "a capacitância, a fórmula da energia e as alternativas eram imagens soltas (e a figura do motor estava colada na alternativa E): tudo relido no recorte; figura do motor recortada da página 13 (U = 9 J; h = 9/(0,5·10) = 1,8 m)"
+ },
+ "P13645-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura (A) abaixo mostra que o olho míope de uma determinada pessoa enxerga perfeitamente um objeto localizado à distância \\(O\\). Porém se o objeto estiver no infinito, objeto \\(O'\\), a imagem se forma antes da retina, como mostra a figura (B). Determine a distância focal que a lente divergente deve ter para corrigir este defeito de visão, como mostra a figura (C). O objeto \\(O'\\) passa a ter a sua imagem localizada a uma distância de 40 cm à esquerda da lente.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "+ 40 cm",
+   "B": "+ (1/40) cm",
+   "C": "− 40 cm",
+   "D": "− (1/40) cm",
+   "E": "− 80 cm"
+  },
+  "motivo": "as alternativas não tinham sido extraídas e a figura estava antes do enunciado: alternativas lidas no recorte (A + 40 cm; B + 1/40 cm; C − 40 cm; D − 1/40 cm; E − 80 cm), figura (olho míope A, B, C) colocada depois do texto"
+ },
+ "P13645-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma xícara de café, a uma temperatura de 90 °C, é colocada em um freezer, a 0 °C. A temperatura do café decresce exponencialmente, de tal modo que, depois de 5 minutos, a temperatura é de 30 °C. Qual a temperatura do café, depois de 10 minutos?"
+   ]
+  ],
+  "alternativas": {
+   "A": "10 °C",
+   "B": "18 °C",
+   "C": "16 °C",
+   "D": "14 °C",
+   "E": "12 °C"
+  },
+  "motivo": "o símbolo de grau (°C) saiu embaralhado (um 'o' solto na linha de baixo e 'a₀ 0'): corrigido conforme a página"
+ },
+ "P13645-Q020": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O índice de forma corporal baseado em superfície (IFCBS) é usado para medir obesidade, sendo uma medida mais precisa que o índice de massa corporal. O IFCBS é definido usando a medida da área da superfície do corpo (ASC), a circunferência vertical do tronco (CVT), a circunferência da cintura (CC) e a altura (H), sendo dado por\n\n\\(IFCBS = \\dfrac{(H)^2 \\times (CC)}{(ASC) \\times (CVT)}\\),\n\ncom CVT, CC e H medidos em metros, e ASC em metros quadrados.\n\nSe a altura de João é 10% maior que a de Pedro, a circunferência da sua cintura é 5% menor que a de Pedro, e eles têm mesma circunferência vertical do tronco e mesma área da superfície corporal, podemos afirmar que o valor do IFCBS de João é:"
+   ]
+  ],
+  "motivo": "a fórmula do IFCBS não saiu do PDF (só uma vírgula): lida no recorte e transcrita em KaTeX (1,1²·0,95 = 1,1495 → 14,95% maior)"
+ },
+ "P13645-Q026": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bola de tênis colide com o chão e sobe verticalmente de uma distância de 1,25 m. Determine o intervalo de tempo que a bola permanece no ar antes de colidir novamente com o chão, ou seja, o tempo entre duas colisões subsequentes. Desconsidere o atrito da bola com o ar e considere que a aceleração da gravidade no local é de \\(10\\ m/s^2\\). Dê sua resposta em *segundos*.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "o valor da gravidade (10 m/s²) e o começo de 'Dê sua resposta' tinham sumido do texto e a figura estava antes do enunciado: relidos no recorte; figura colocada depois do texto"
+ },
+ "P13645-Q029": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determine, <u>aproximadamente,</u> a altura da atmosfera da Terra, medida a partir do nível do mar. Para isto suponha que a densidade do ar é constante e igual a \\(1{,}3\\ kg/m^3\\), a pressão no nível do mar é \\(P = 10^5\\ N/m^2\\) e \\(g = 10\\ m/s^2\\)."
+   ]
+  ],
+  "motivo": "os valores (densidade 1,3 kg/m³, pressão 10⁵ N/m² e g = 10 m/s²) tinham sumido do texto: lidos no recorte e transcritos em KaTeX (h = P/ρg ≈ 7,7 km → 8,0 km)"
  }
 }

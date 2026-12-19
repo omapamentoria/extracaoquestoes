@@ -50,3 +50,8 @@
 - Questões já mescladas em provas de duas colunas (2024.1 d1/d2, 2023.1, 2022.2 d2, 2020.1, 2019.1 d2, 2019.2 d1/d2, 2018.x, 2017.x, 2016.x) **ainda não foram auditadas** com `audita_perdidas.py`.
 - `casa` duplicada: se `repetidas` apontar uma questão, fixe com `_casa` (ex.: P13665-Q029 → 8167). Matches com registro antigo de OUTRA questão: `_nao_casa`.
 - **Faltam:** Odontologia 2020.1 (P13643/45), Grupo I / Outros Cursos (P13601/07/13/21/25/31/37/47/49), 2019.1 Outros (P13625); depois caracteres quebrados e auditoria de palavras perdidas nas provas antigas. Próxima parte livre: 1415.
+
+## Atualização (19/12, sessão 3 — parte 3)
+- **PR #200 mesclado** (2025.1 d1/d2, partes 1413–1414). **PR #201 aberto** (Odontologia 2020.1 d1/d2, parte 1415; todas as páginas dessas duas provas são de UMA coluna: NAO_DIVIDE no `divide_colunas_fps.py`).
+- Listas 32–33 (P13643/P13645). Próxima parte livre: **1416**.
+- **Faltam:** Grupo I / Outros Cursos (P13601/07/13/21/25/31/37/47/49) e 2019.1 Outros (P13625); depois caracteres quebrados e auditoria de palavras perdidas (`audita_perdidas.py`) nas provas antigas de duas colunas.
