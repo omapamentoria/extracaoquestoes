@@ -83,3 +83,19 @@ Ver o PR de cada ano. Um simulado só vale como completo com os dois dias. Fecha
 - Dados: `_banco/fabrica/bernoulli/` (`audita_banco.json`, `corrigidos.json` com a evidência da resolução de cada correção) e `_banco/fabrica/bernoulli_<ano>/relatorio.{md,json}`.
 - PRs no Banco: #139–#146. Faixa de ids: 2110000–2149999; partes 138 (2019–2022) e 139 (2023–2026). Como os PRs dividem as partes 138/139, o merge de mais de um exige `junta_json.py` por id.
 - **Lote do Gemini** (`comentarios-gemini`, `refazer_2026-12`) ainda não foi gerado: só depois da aprovação dos PRs, para não escrever em outro ramo antes da hora.
+
+## 8. Mutirão das pendentes (atualização de 19/12)
+
+Só por recorte da página, sem OCR de página inteira; PRs pequenos sobre a base atual, cada um com parte própria.
+
+| PR | o que fecha | questões novas | pendentes conferidas |
+|---|---|---|---|
+| #142 / #147 (consolidado) | Bernoulli 2022 nº 2 (dias 1 e 2) | — | 8 |
+| #190 (mesclado) | 2022 nº 3, 2024 nº 2, 2025 nº 2 | 49 (parte 1391, ids 2146000–2146048) | 49 |
+| #192 | 2024 nº 4, 2026 nº 3 (+ dias 1 de 2021 nº 4 e 2022 nº 4) | 36 (parte 1392, ids 2146100–2146135) | 36 |
+
+- **Simulados inteiros (2 dias) já entregues: 6** (2022 nº 2 e nº 3, 2024 nº 2 e nº 4, 2025 nº 2, 2026 nº 3). Provas-dia completas: 24.
+- **Pendentes que sobram: cerca de 1.660**, em ~50 simulados (média de 17–25 por dia 2). Os mais baratos já foram feitos; os que restam têm mais gráficos como alternativa, fórmulas e figuras com legenda.
+- Custo medido: tabela simples ~0,7 mil tokens; gráfico/figura com legenda, fórmula ou alternativa em diagrama 3–6 mil tokens por questão.
+- Método de conferência: toda pendente passou pelo recorte; tabelas simples só de texto e números foram conferidas por amostragem (as ~45 conferidas bateram 100% com a página); figuras que perdiam título/eixo/legenda foram trocadas por recorte da página; alternativas em gráfico ganharam um recorte por letra.
+- Como retomar: `roda_lote.py --lote bernoulli_pendN --banco <clone> <PIDs>` (ID_FAIXA=1, ID_BASE=2146200, PARTE=1393…), ver `_banco/pendentes/<lote>/`, escrever `ferramentas_nuvem/fabrica/correcoes/<lote>.json` (modelos em `bernoulli_pend1.json` e `bernoulli_pend2.json`; recortes com `mutirao_bernoulli/recorta.py`).
