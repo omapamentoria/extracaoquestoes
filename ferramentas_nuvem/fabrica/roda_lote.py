@@ -116,6 +116,12 @@ def gabarito():
             _dia=int(CAT[pid].get("dia") or 1); _n0=len(qs)
             qs=[x for x in qs if (91<=int(x["numero"])<=180 if _dia==2 else 1<=int(x["numero"])<=90)]
             if len(qs)<_n0: P[pid]["fora_de_dia"]=_n0-len(qs)
+            _vistas=collections.Counter()   # o extrator rotula as duas versoes (ingles e espanhol) das questoes 1-5 como "ingles": a 2a vez que o numero aparece (pagina depois) e o espanhol
+            for x in qs:
+                if x["numero"]<=5 and x.get("idioma")=="inglês":
+                    _vistas[x["numero"]]+=1
+                    if _vistas[x["numero"]]==2: x["idioma"]="espanhol"; x["id"]=x["id"].replace("-ING","-ESP")
+            if any(v>2 for v in _vistas.values()): P[pid].update(estado="vermelha",motivo="gab_hexag: questão 1-5 com mais de duas versões de idioma"); continue
             _pg=R+"/"+CAT[g]["caminho"]; ghx,_err=gab_hexag.le_dia(_pg,_dia)
             if ghx is None: P[pid].update(estado="vermelha",motivo="gab_hexag: "+_err); continue
             _dis={f"{k[0]}{k[1] or ''}":v for k,v in gab_hexag.DISSENSO.get((_pg,_dia),{}).items()}; _okd=set(CORR.get("_gab_hexag_dissenso_ok",{}))

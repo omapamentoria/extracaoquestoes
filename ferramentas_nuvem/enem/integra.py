@@ -59,7 +59,7 @@ for i,r in enumerate(reg):
     # pedacos do novo em todas as posicoes (um titulo a mais no inicio desalinha os pedacos de 3 em 3 e a questao sumia do filtro)
     pre=sorted(banco,key=lambda q:-len(gr&BG[q["id"]])/max(1,len(BG[q["id"]])))[:4]   # 4 mais parecidas pelos pedacos de texto
     for q in pre:
-        if r["idioma"] and q.get("idioma") and r["idioma"]!=q["idioma"]: continue
+        if r["idioma"] and q.get("idioma") and r["idioma"]!=q["idioma"] and c.get("instituicao")!="Hexag": continue   # Hexag: o banco antigo rotulou como "inglês" as questões 1-5 de espanhol (casa pelo texto; publica.py corrige idioma e número)
         cand.append((difflib.SequenceMatcher(None,kr,BK[q["id"]],autojunk=False).ratio(),i,q["id"]))
 # casamento manual (correcoes: "_casa": {"<id da extracao>": [id_banco, "motivo"]}), para quando o texto antigo e
 # incompleto (ex.: site sem a tabela) e a semelhanca fica abaixo do corte

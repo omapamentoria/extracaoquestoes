@@ -78,6 +78,7 @@ for ij in INTS:
     # prova_completa* quando nao ha nenhuma pendente ("prova_completa": false no int_*.json)
     PEND=set(d.get("pendentes",[])); COMPLETA=d.get("prova_completa",True)
     if PEND: rel["pendentes (não publicadas)"]+=len(PEND)
+    PEND_CAS=[x for x in d["casadas"] if x["origem_texto"] in set(FORA)|PEND] if c.get("instituicao")=="Hexag" else []   # Hexag: a questao antiga que ficou pendente (texto) tem o gabarito conferido do mesmo jeito
     d["novas"]=[r for r in d["novas"] if r["origem_texto"] not in set(FORA)|PEND]; d["casadas"]=[x for x in d["casadas"] if x["origem_texto"] not in set(FORA)|PEND]
     # ENEM 2009+: areas de 45 questoes (ou 50 no dia com idioma); ENEM 1998-2008: prova unica de 63, sem area no caderno
     if c["vestibular"]=="ENEM" and int(c["ano"])>=2009: assert all((v<=50) if SAS else (v in (45,50)) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)   # SAS: questao nao extraida deixa a prova sem selo (nao_extraidas), nao barra a publicacao das outras
@@ -167,6 +168,14 @@ for ij in INTS:
             refazer.append({"id":q["id"],"gabarito":r["gabarito"],"gabarito_antigo":q["gabarito"],"motivo":"gabarito_corrigido","fonte":f"gabarito oficial do {nome}",
                             "tinha_comentario":bool(q.get("analise_correta_texto"))})
             q["gabarito"]=r["gabarito"]; q.update(json.loads(json.dumps(VAZIO))); rel["gabarito corrigido"]+=1
+    for x in PEND_CAS:   # gabarito oficial diferente do antigo: corrige e apaga o comentario, mesmo sem trocar o texto
+        f,q=idx[x["id_banco"]]
+        _r=x["registro"]
+        if _r.get("idioma") and q.get("idioma")!=_r["idioma"]:   # banco antigo rotulou espanhol como inglês nas questões 1-5: idioma, número e origem passam a valer os do PDF
+            q.update({"idioma":_r["idioma"],"number":num(_r),"origem_texto":_r["origem_texto"]}); rel["idioma corrigido (questão antiga pendente)"]+=1; mexidos.add(f)
+        if x.get("gab_oficial") and x["gab_oficial"] not in ("anulada",) and q["gabarito"]!=x["gab_oficial"]:
+            refazer.append({"id":q["id"],"gabarito":x["gab_oficial"],"gabarito_antigo":q["gabarito"],"motivo":"gabarito_corrigido","fonte":f"gabarito oficial do {nome}","tinha_comentario":bool(q.get("analise_correta_texto"))})
+            q["gabarito"]=x["gab_oficial"]; q.update(json.loads(json.dumps(VAZIO))); rel["gabarito corrigido (questão antiga pendente de texto)"]+=1; mexidos.add(f)
     for r in d["novas"]:
         limpa(r)
         velho=proprios.get(r["origem_texto"])
