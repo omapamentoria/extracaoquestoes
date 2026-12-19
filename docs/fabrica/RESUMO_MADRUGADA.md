@@ -116,3 +116,4 @@
 - 19/12 Merge Bernoulli #190 (3 simulados completos: 2022 nº3, 2024 nº2, 2025 nº2; 49 q novas). Avisos de alunos: #17 mesclado (24 questões, 0 gabaritos alterados; comentário apagado em 117164 e 108931 → refazer); #15 e #16 fechados (contidos no #17). Lote do Gemini dezembro: comentarios-gemini/comentarios/refazer_2026-12 (389 q, 13 lotes). Rotina Avisos desligada. Banco: 83.963 q.
 - 19/12 Merges FPS #191 (2 provas completas, total 7) e Bernoulli #192 (2024 nº4 e 2026 nº3 completos). Bernoulli: 6 simulados inteiros; sobram ~1.660 pendentes (parou por custo).
 - 19/12 Merges FPS #193 (2018.1 d1 completa + textos-base em inglês corrigidos em 5 provas), #194 (2024.1 d1 e 2019.1 d2 completas). FPS: 10 provas completas. Banco: ver contagem final.
+- 19/12 Merges FPS #195 (2023.1 d2, 2020.1 d1/d2) e #196 (2017.1 d2, 2018.1 d2). FPS: 15 provas completas.
