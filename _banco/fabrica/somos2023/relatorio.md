@@ -1,6 +1,6 @@
 # Fábrica v2 — lote somos2023
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 09:13 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 10:01 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -9,13 +9,13 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 09:13 (sem IA)
 | P2933 | DIA 1 SOMOS 02-2023.pdf | verde | 95 | 89 | 6 | 62 | 33 (0) | 0 | não |
 | P2934 | DIA 2 SOMOS 02-2023.pdf | verde | 90 | 75 | 15 | 54 | 36 (0) | 0 | não |
 | P2937 | 3º SOMOS - D2.pdf | verde | 90 | 75 | 15 | 24 | 66 (0) | 0 | não |
-| P2938 | 3º SOMOS D1.pdf | verde | 95 | 88 | 7 | 19 | 76 (0) | 3 | não |
+| P2938 | 3º SOMOS D1.pdf | verde | 95 | 88 | 7 | 19 | 76 (0) | 0 | não |
 | P2943 | [PROVA DIA 1] QUARTO SOMOS 2023.pdf | verde | 95 | 87 | 8 | 18 | 77 (0) | 0 | não |
 | P2944 | [PROVA DIA 2] QUARTO SOMOS 2023.pdf | verde | 90 | 79 | 11 | 52 | 38 (0) | 0 | não |
 | P2947 | 5º Somos - prova dia 1.pdf | verde | 95 | 85 | 10 | 66 | 29 (0) | 0 | não |
 | P2948 | 5º Somos - prova dia 2.pdf | verde | 90 | 78 | 12 | 58 | 32 (0) | 0 | não |
 
-**Total:** 815 prontas sem IA, 110 pendentes, 477 novas, 448 já no banco, 3 gabaritos corrigidos pelo oficial.
+**Total:** 815 prontas sem IA, 110 pendentes, 477 novas, 448 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
@@ -35,14 +35,14 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/somos2023
 
 ## Tempo de cada etapa
 
-- baixa: 0.1 s
+- baixa: 0.2 s
 - extrai: 0.0 s
-- gabarito: 78.0 s
-- casa: 21.4 s
-- separa: 8.9 s
-- classifica: 81.1 s
-- publica: 20.7 s
-- verifica: 80.1 s
+- gabarito: 72.5 s
+- casa: 19.9 s
+- separa: 9.7 s
+- classifica: 70.4 s
+- publica: 18.6 s
+- verifica: 79.2 s
 
 ## Verificação
 

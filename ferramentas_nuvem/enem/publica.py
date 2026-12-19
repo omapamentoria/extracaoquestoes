@@ -78,6 +78,7 @@ for ij in INTS:
     # prova_completa* quando nao ha nenhuma pendente ("prova_completa": false no int_*.json)
     PEND=set(d.get("pendentes",[])); COMPLETA=d.get("prova_completa",True)
     if PEND: rel["pendentes (não publicadas)"]+=len(PEND)
+    PEND_CAS=[x for x in d["casadas"] if x["origem_texto"] in PEND and x["origem_texto"] not in FORA]   # antiga no banco, extracao nova pendente: o texto antigo fica, mas o gabarito oficial vale (so a letra e o comentario)
     d["novas"]=[r for r in d["novas"] if r["origem_texto"] not in set(FORA)|PEND]; d["casadas"]=[x for x in d["casadas"] if x["origem_texto"] not in set(FORA)|PEND]
     # ENEM 2009+: areas de 45 questoes (ou 50 no dia com idioma); ENEM 1998-2008: prova unica de 63, sem area no caderno
     if c["vestibular"]=="ENEM" and int(c["ano"])>=2009: assert all((v<=50) if SAS else (v in (45,50)) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)   # SAS: questao nao extraida deixa a prova sem selo (nao_extraidas), nao barra a publicacao das outras
@@ -167,6 +168,11 @@ for ij in INTS:
             refazer.append({"id":q["id"],"gabarito":r["gabarito"],"gabarito_antigo":q["gabarito"],"motivo":"gabarito_corrigido","fonte":f"gabarito oficial do {nome}",
                             "tinha_comentario":bool(q.get("analise_correta_texto"))})
             q["gabarito"]=r["gabarito"]; q.update(json.loads(json.dumps(VAZIO))); rel["gabarito corrigido"]+=1
+    for x in PEND_CAS:
+        f,q=idx[x["id_banco"]]; r=x["registro"]
+        if r.get("gabarito") and q["gabarito"]!=r["gabarito"]:
+            refazer.append({"id":q["id"],"gabarito":r["gabarito"],"gabarito_antigo":q["gabarito"],"motivo":"gabarito_corrigido","fonte":f"gabarito oficial do {nome}","tinha_comentario":bool(q.get("analise_correta_texto"))})
+            q["gabarito"]=r["gabarito"]; q.update(json.loads(json.dumps(VAZIO))); mexidos.add(f); rel["gabarito corrigido (questão antiga com extração nova pendente)"]+=1
     for r in d["novas"]:
         limpa(r)
         velho=proprios.get(r["origem_texto"])

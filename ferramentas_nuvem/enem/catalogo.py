@@ -20,3 +20,5 @@ CAT["P3447"].update(dia="2",gabarito_ids="P3450"); CAT["P3448"].update(dia="1",g
 CAT["P3874"].update(dia="2",gabarito_ids="P3873"); CAT["P3875"].update(dia="1",gabarito_ids="P3872")
 # Simulado Somos 2024 nº 1: arquivos com o dia trocado (P2952 "1º dia" traz as questoes 91+; P2953 "2º dia" traz as 1-90 com ingles/espanhol); a resolucao P2954 e do dia 1 e a P2955 do dia 2
 CAT["P2952"].update(dia="2",gabarito_ids="P2955",resolucao_ids=""); CAT["P2953"].update(dia="1",gabarito_ids="P2954",resolucao_ids="")
+# Simulado Somos 2021 nº 5: os gabaritos estao trocados no Drive (P2891 "dia 1" traz as respostas 91-180; P2892 "dia 2" traz as 1-90 com ingles/espanhol)
+CAT["P2893"].update(gabarito_ids="P2892"); CAT["P2894"].update(gabarito_ids="P2891")

@@ -1,6 +1,6 @@
 # Fábrica v2 — lote somos2024
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 08:59 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 10:30 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -36,14 +36,14 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/somos2024
 
 ## Tempo de cada etapa
 
-- baixa: 0.1 s
+- baixa: 0.2 s
 - extrai: 0.0 s
-- gabarito: 75.8 s
-- casa: 14.2 s
-- separa: 5.2 s
-- classifica: 101.2 s
-- publica: 21.5 s
-- verifica: 70.3 s
+- gabarito: 74.7 s
+- casa: 11.0 s
+- separa: 4.9 s
+- classifica: 96.7 s
+- publica: 24.2 s
+- verifica: 74.7 s
 
 ## Verificação
 

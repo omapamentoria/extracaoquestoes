@@ -1,10 +1,10 @@
 # Fábrica v2 — lote somos2025
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 08:31 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 10:24 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
-| P2975 | 1º SOMOS 2025 - D1.pdf | verde | 95 | 75 | 20 | 40 | 55 (0) | 2 | não |
+| P2975 | 1º SOMOS 2025 - D1.pdf | verde | 95 | 75 | 20 | 40 | 55 (0) | 0 | não |
 | P2979 | 2º SOMOS 2025 - PROVA D1.pdf | verde | 95 | 88 | 7 | 95 | 0 (0) | 0 | não |
 | P2980 | 2º SOMOS 2025 - PROVA D2.pdf | verde | 90 | 83 | 7 | 90 | 0 (0) | 0 | não |
 | P2983 | 3º SOMOS 2025 - PROVA D1.pdf | verde | 95 | 77 | 18 | 95 | 0 (0) | 0 | não |
@@ -15,7 +15,7 @@ Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 08:31 (sem IA)
 | P2995 | 6º Simulado SOMOS 2025 -  PROVA DIA 01.pdf | verde | 95 | 73 | 22 | 95 | 0 (0) | 0 | não |
 | P2996 | 6º Simulado SOMOS 2025 -  PROVA DIA 02.pdf | verde | 90 | 82 | 8 | 90 | 0 (0) | 0 | não |
 
-**Total:** 795 prontas sem IA, 135 pendentes, 875 novas, 55 já no banco, 2 gabaritos corrigidos pelo oficial.
+**Total:** 795 prontas sem IA, 135 pendentes, 875 novas, 55 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
@@ -31,18 +31,18 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/somos2025
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 740; confiança baixa (para confirmar): 623
+- classificadas: 740; confiança baixa (para confirmar): 622
 
 ## Tempo de cada etapa
 
-- baixa: 0.1 s
+- baixa: 0.2 s
 - extrai: 0.0 s
-- gabarito: 145.9 s
-- casa: 9.7 s
-- separa: 14.3 s
-- classifica: 109.3 s
-- publica: 32.0 s
-- verifica: 147.4 s
+- gabarito: 139.8 s
+- casa: 9.3 s
+- separa: 14.2 s
+- classifica: 110.3 s
+- publica: 32.6 s
+- verifica: 143.3 s
 
 ## Verificação
 
