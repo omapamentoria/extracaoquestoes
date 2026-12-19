@@ -145,8 +145,8 @@ def gabarito():
                 try: _co.update(gab_poliedro.corretas(_pdf))
                 except Exception: pass
             _co=gab_poliedro.desloca(_co,_dia)
-            _ex=[f"{k[0]}{k[1] or ''}" for k,v in gpo.items() if k in _co and v!="anulada" and _co[k]!={v}]
-            P[pid]["gab_conteudo"]={"chaves":len(gpo),"fontes":_info["fontes"],"conflitos_entre_fontes":[str(c_) for c_ in _info["conflitos"]],"explicacao_contradiz":_ex}
+            _ex=[f"{k[0]}{k[1] or ''}" for k,v in gpo.items() if k in _co and v!="anulada" and v not in _co[k]]
+            P[pid]["gab_conteudo"]={"chaves":len(gpo),"fontes":_info["fontes"],"conflitos_entre_fontes":[str(c_) for c_ in _info["conflitos"]],"explicacao_contradiz":_ex,"explicacao_confirma":sum(1 for k,v in gpo.items() if k in _co and _co[k]=={v})}
             for x in qs:
                 o=gpo.get((x["numero"],x.get("idioma"))) or gpo.get((x["numero"],None))
                 if o is not None:

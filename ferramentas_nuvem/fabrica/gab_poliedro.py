@@ -50,8 +50,10 @@ def divergencias(pdf):
     a,ca=le(pdf,"a"); b,cb=le(pdf,"b")
     return sorted((k for k in set(a)|set(b) if a.get(k)!=b.get(k)),key=str),{**ca,**cb}
 # ---- grade de 1 pagina
-def grade(pdf):
-    t=subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
+def grade(pdf,motor="a"):
+    if motor=="a": t=subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
+    else:
+        import pymupdf; t="\n".join(p.get_text("text",sort=True) for p in pymupdf.open(pdf))
     toks=re.findall(r"\d{1,3}|[A-E](?![A-Za-zÀ-ú])|ING:\s*[A-E]|ESP:\s*[A-E]|ANULAD[AO]|NULA",t)
     out={}; i=0
     while i<len(toks):
@@ -79,10 +81,18 @@ def corretas(pdf):
         if m.group(2): idi="inglês" if m.group(2).lower().startswith("ing") else "espanhol"; continue
         n=int(m.group(1)); fim=marc[k+1][0] if k+1<len(marc) else len(t)
         seg=t[pos:fim]; inc=set()
-        for mm in RINC.finditer(seg): inc|=set(re.findall(r"[a-eA-E]",mm.group(1).upper()))
+        for mm in RINC.finditer(seg): inc|={x.strip().upper() for x in re.split(r"\s*(?:,|\be\b|\bou\b)\s*",mm.group(1)) if x.strip()}
         if len(inc)>=3: res[(n,idi if n<=5 else None)]=set("ABCDE")-inc
     return res
 # ---- por prova (pid do catalogo)
+def dia_pdf(pdf):
+    """dia que o proprio PDF diz ser (cabecalho; senao pela area): '1' / '2' / None"""
+    t=subprocess.run(["pdftotext","-l","3",pdf,"-"],capture_output=True,text=True).stdout
+    m=re.search(r"(?i)\bdia\s*[:|]?\s*([12])\b|\b([12])\s*[ºo°]\s*dia\b",t)
+    if m: return m.group(1) or m.group(2)
+    if re.search(r"(?i)Linguagens,?\s+C[óo]digos",t): return "1"
+    if re.search(r"(?i)Ci[êe]ncias da Natureza|Matem[áa]tica e suas",t): return "2"
+    return None
 def pdfs_gab(pid):
     sys.path.insert(0,R+"/ferramentas_nuvem/enem"); from catalogo import CAT
     c=CAT[pid]; ids=(c.get("gabarito_ids") or "").split()+(c.get("resolucao_ids") or "").split()
@@ -93,10 +103,13 @@ def le_final(pid,detalhe=False):
     dia=CAT[pid].get("dia"); fontes={}; info={"fontes":[],"conflitos":[]}
     for pdf in pdfs_gab(pid):
         n=os.path.basename(pdf)
+        _d=dia_pdf(pdf)
+        if _d and dia and str(_d)!=str(dia): info["fontes"].append((n,f"IGNORADA: o PDF e do dia {_d}, a prova e do dia {dia}",0)); continue
         r,_=le_melhor(pdf)
         if r: fontes[n]=desloca(r,dia); info["fontes"].append((n,"resolucao",len(r)))
         else:
-            g=grade(pdf)
+            g=grade(pdf); gb=grade(pdf,"b")
+            g={k:v for k,v in g.items() if gb.get(k)==v}   # grade: duas leituras (pdftotext -layout e pymupdf) iguais
             if len(g)>=40: fontes[n]=desloca(g,dia); info["fontes"].append((n,"grade",len(g)))
     out={}
     for n,d in fontes.items():
