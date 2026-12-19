@@ -1,0 +1,41 @@
+{
+ "origem": "P2905-Q167",
+ "prova": "P2905",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Simulados (+ 100 simulados)/Simu S0M0Z/S0mus 2022/Simu 01-2022/SOMOS 1 - SEGUNDO DIA.pdf",
+ "paginas": [
+  26
+ ],
+ "motivos": [
+  {
+   "tipo": "tabela",
+   "texto": "tabela transcrita automaticamente — conferir"
+  }
+ ],
+ "recorte": "P2905-Q167.png",
+ "statement": "As inscrições para receber *e-mails* com as ofertas de uma loja popular devem ser realizadas por meio do *site* da loja, o qual deve possuir um gerador automático de códigos de 6 dígitos. Esses códigos servirão para identificar os inscritos no sistema de disparo de *e-mails* e poderão conter elementos dos seguintes conjuntos:\n\nA 5 {0, 1, 2, 3, 4, 5, 6, 7, 8, 9} (10 algarismos)\n\nV 5 {A, E, I, O, U} (5 vogais maiúsculas)\n\nC 5 {B, C, D, F, G} (5 primeiras consoantes maiúsculas) S 5 {@, #, $, %, &, *} (6 sinais)\n\nÉ obrigatório que todos os códigos produzidos pelo gerador automático contenham pelo menos um elemento de cada um dos quatro conjuntos. Logo, um exemplo de código possível é AVVCSS (um algarismo, duas vogais maiúsculas, uma entre as 5 consoantes maiúsculas e dois sinais) e um exemplo de código impossível é AACCSS (sem vogal maiúscula).\n\nTendo em vista o critério anterior, o projetista do *site* pensa nos seguintes formatos de código para o gerador:\n\n| **Formato de código** | **Código** |\n|---|---|\n| I | AAVVCS |\n| II | AAAVCS |\n| III | AVCCCS |\n| IV | AAVCSS |\n| V | AAVCCS |\n\nA expectativa quanto ao número de inscritos pelo *site* é de, no mínimo, 30 000 pessoas.\n\nContudo, devido a limitações técnicas de memória do gerador dos códigos, o aparelho é capaz de gerar até no máximo 40 000 códigos diferentes, sendo necessário assim que o formato de código disponibilize até no máximo 40 000 códigos diferentes para até 40 000 inscritos.\n\nQual formato de código é compatível com o número esperado de inscritos?",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "I"
+  },
+  {
+   "letra": "B",
+   "texto": "II"
+  },
+  {
+   "letra": "C",
+   "texto": "III"
+  },
+  {
+   "letra": "D",
+   "texto": "IV"
+  },
+  {
+   "letra": "E",
+   "texto": "V"
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [],
+ "gabarito": "C"
+}

@@ -1,0 +1,79 @@
+{
+ "origem": "P2858-Q165",
+ "prova": "P2858",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Simulados (+ 100 simulados)/Simu S0M0Z/S0Mus 2026/02 - 2026/PROVA 02 - 2026 - DIA 02 - SOMOS.pdf",
+ "paginas": [
+  26
+ ],
+ "motivos": [
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “11000” e “B” na linha “A 11000 B 10011 C 01110 D” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “00101” e “I” na linha “H 00101 I 01100 J 11010 K” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “00011” e “P” na linha “O 00011 P 01101 Q 11101 R” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “01111” e “W” na linha “V 01111 W 11001 X 10111 Y” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “10000” e “F” na linha “10010 E 10000 F 10110 G 01011” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “01001” e “M” na linha “11110 L 01001 M 00111 N 00110” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "fórmula",
+   "texto": "imagem 1 é pequena (pode ser fórmula ou símbolo no meio do texto) — conferir a posição"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “10100” e “T” na linha “01010 S 10100 T 00001 11100” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (sem texto no PDF) entre “10101” e “Z” na linha “10101 Z 10001” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "transcrição",
+   "texto": "PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página"
+  }
+ ],
+ "recorte": "P2858-Q165.png",
+ "statement": "O filósofo inglês Francis Bacon inventou um código criptográfico bastante interessante: usam-se dois tipos de caracteres diferentes para a produção de um texto suporte. Cada grupo de 5 letras desse texto representa uma letra do alfabeto, e, para a decodificação, o tipo de caractere utilizado é substituído por 0 ou 1, gerando um código binário. Em sequência, utiliza-se uma tabela de correlação entre o código binário gerado e a letra representada. A seguir, temos um exemplo dessa decodificação, em que letras maiúsculas valem 1, e letras minúsculas valem 0:\n\n**A** 11000 **B** 10011 **C** 01110 **D**\n\n**H** 00101 **I** 01100 **J** 11010 **K**\n\n**O** 00011 **P** 01101 **Q** 11101 **R**\n\n**V** 01111 **W** 11001 **X** 10111 **Y**  \n10010 **E** 10000 **F** 10110 **G** 01011\n\n11110 **L** 01001 **M** 00111 **N** 00110\n\n{{img:1}}\n\n01010 **S** 10100 **T** 00001 11100\n\n10101 **Z** 10001\n\nUsando a tabela, a palavra “gato” pode ser decodificado pelo texto suporte “uM paSSarinho na GaioLA”:\n\nuMpAS SArin 01011 11000\n\n**G**  \n**A**  \nhonaG aioLA  \n00001 00011  \n**T**  \n**O**\n\n{{fonte:1}}\n\nUma frase suporte que, após a aplicação adequada de dois tipos de caracteres, pode ser utilizada para a decodificação da palavra “mar” é",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "“amor mareado”."
+  },
+  {
+   "letra": "B",
+   "texto": "“viajei pelo mar”."
+  },
+  {
+   "letra": "C",
+   "texto": "“morri de amores”."
+  },
+  {
+   "letra": "D",
+   "texto": "“acho flores belas”."
+  },
+  {
+   "letra": "E",
+   "texto": "“o oceano é imenso”."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [
+  "_banco/questoes/ENEM/2026/P2858/img/Q165_img1.png"
+ ],
+ "gabarito": "D"
+}
