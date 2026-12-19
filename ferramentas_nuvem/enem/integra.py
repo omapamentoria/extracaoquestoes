@@ -29,6 +29,9 @@ PROPRIO_DESDE=121560   # ids criados por esta frente (provas completas): numa no
 def candidato(q):
     if q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "").startswith(pid+"-"): return False
     if os.environ.get("NAO_CASA_ENTRE_PROVAS") and q["id"]>=PROPRIO_DESDE and (q.get("origem_texto") or "") and not (q.get("origem_texto") or "").startswith(pid+"-"): return False   # provas gemeas (UEL Espanhol x Inglês): cada prova fica com as suas 60 questões
+    if c.get("instituicao")=="Poliedro":   # simulados Poliedro: questoes antigas extraidas deste mesmo PDF (origem Pxxxx-Qnnn) ou "Simulado Poliedro" do mesmo ano e dia; o casamento guloso por texto (>=0.80) separa
+        if (q.get("origem_texto") or "").startswith(pid+"-") and q["id"]<PROPRIO_DESDE: return True
+        return q["id"]<PROPRIO_DESDE and str(q.get("edicao") or "").startswith("Simulado Poliedro") and str(q.get("ano"))==str(c["ano"]) and str(q.get("dia") or "")==str(c["dia"] or "")
     if c.get("instituicao")=="SAS":   # simulados SAS: questoes antigas do mesmo PDF (origem_texto Pxxxx) ou SAS do mesmo ano e dia; o casamento guloso por texto (>=0.80) separa
         if (q.get("origem_texto") or "").startswith(pid+"-") and q["id"]<PROPRIO_DESDE: return True
         return q.get("tipo_prova")=="simulado" and q.get("instituicao")=="SAS" and str(q.get("ano"))==str(c["ano"]) and str(q.get("dia") or "")==str(c["dia"] or "") and q["id"]<PROPRIO_DESDE
