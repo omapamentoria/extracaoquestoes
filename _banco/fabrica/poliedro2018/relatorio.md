@@ -1,6 +1,6 @@
 # Fábrica v2 — lote poliedro2018
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 08:08 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 19/12/2026 08:43 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
@@ -34,12 +34,12 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/poliedro2
 
 - baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 31.5 s
-- casa: 20.4 s
-- separa: 8.2 s
-- classifica: 74.9 s
-- publica: 19.2 s
-- verifica: 11.2 s
+- gabarito: 29.4 s
+- casa: 16.6 s
+- separa: 7.7 s
+- classifica: 63.2 s
+- publica: 15.2 s
+- verifica: 9.5 s
 
 ## Verificação
 
