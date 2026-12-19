@@ -1,0 +1,163 @@
+{
+ "P3834-Q094": {
+  "motivo": "recorte conferido: fluxograma (texto solto e símbolo de dupla ligação perdido) mantido como imagem recortada; texto solto do esquema saiu do enunciado",
+  "statement_sub": [
+   [
+    "(?s)Cana-de-açúcar  \\n.*?Polietileno",
+    "{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2018/recortes_mut/P3834-Q094_fluxo.png"
+  ]
+ },
+ "P3834-Q105": {
+  "motivo": "conferido no recorte: enunciado, fontes e as 5 fórmulas estruturais (imagens A–E, na ordem) estão corretos; fórmulas mantidas como imagem"
+ },
+ "P3834-Q117": {
+  "motivo": "conferido no recorte: texto, tabela e alternativas corretos; só o cabeçalho 'Constante de ionização (K ) a' estava com o 'a' fora do lugar (K subscrito a)",
+  "statement_sub": [
+   [
+    "\\| Constante de ionização \\(K \\) a \\|",
+    "| **Constante de ionização (K<sub>a</sub>)** |"
+   ]
+  ]
+ },
+ "P3834-Q126": {
+  "motivo": "recorte conferido: símbolo ℓ (líquido) e seta da equação estavam como caracteres ilegíveis; linha da fonte BROCCI passada para as fontes; resto correto",
+  "statement_sub": [
+   [
+    "<sub>\\(</sub><sub></sub><sub>\\)</sub>",
+    "<sub>(ℓ)</sub>"
+   ],
+   [
+    "CO<sub>\\(g\\)</sub> ® Sn",
+    "CO<sub>(g)</sub> → Sn"
+   ],
+   [
+    "BROCCI, Eduardo de Albuquerque\\. Os metais: origem e principais processos de obtenção\\.\\n\\n\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}",
+    "{{fonte:1}}\n\n{{fonte:2}}\n\n{{fonte:3}}"
+   ]
+  ],
+  "fontes": [
+   "BROCCI, Eduardo de Albuquerque. Os metais: origem e principais processos de obtenção.",
+   "*Produções Midiáticas da PUC-Rio*. Seção Sala de Leitura.",
+   "Disponível em: <http://web.ccead.puc-rio.br/>. Acesso em: 15 out 2017. (adaptado)"
+  ]
+ },
+ "P3834-Q128": {
+  "motivo": "recorte conferido: símbolo ℓ (alumínio, estado líquido) estava como caractere ilegível no enunciado e nas alternativas; íons com carga e estado transcritos em KaTeX",
+  "statement_sub": [
+   [
+    "A<sub>2</sub>O<sub>3</sub>",
+    "Aℓ<sub>2</sub>O<sub>3</sub>"
+   ]
+  ],
+  "alternativas": {
+   "A": "redução do \\(\\mathrm{A}\\ell_{(\\ell)}^{3+}\\) no cátodo.",
+   "B": "reação do \\(\\mathrm{O}_{2(g)}\\) com o grafite.",
+   "C": "redução do \\(\\mathrm{O}_{(\\ell)}^{2-}\\) com o grafite.",
+   "D": "oxidação do \\(\\mathrm{A}\\ell_{(\\ell)}^{3+}\\) com o grafite.",
+   "E": "reação do \\(\\mathrm{A}\\ell_{(s)}\\) com o grafite."
+  }
+ },
+ "P3834-Q141": {
+  "motivo": "recorte conferido: o gráfico estava cortado (sem eixo, anos, legenda e 'Fonte: INPE'); trocado pelo recorte completo; legenda solta do gráfico saiu das fontes; alternativas conferem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "\\{\\{fonte:1\\}\\}\\n\\n\\{\\{fonte:2\\}\\}\\n\\n\\{\\{fonte:3\\}\\}",
+    "{{fonte:1}}\n\n{{fonte:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2018/recortes_mut/P3834-Q141_graf.png"
+  ],
+  "fontes": [
+   "PEGORIM, Josélia. Brasília está pegando fogo. *Climatempo*, 19 jul. 2016.",
+   "Disponível em: <http://www.climatempo.com.br>. Acesso em: 13 nov. 2017. (adaptado)"
+  ]
+ },
+ "P3834-Q147": {
+  "motivo": "recorte conferido: figura estava sem o primeiro quadrado (1 ponto, rótulo 1); trocada pelo recorte completo; '1' solto saiu do texto; parágrafo da fórmula (linha partida) juntado",
+  "statement_sub": [
+   [
+    "\\n\\n1\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{imgx:1}}"
+   ],
+   [
+    "quadrados\\n\\nperfeitos é",
+    "quadrados perfeitos é"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2018/recortes_mut/P3834-Q147_fig.png"
+  ]
+ },
+ "P3834-Q158": {
+  "motivo": "recorte conferido: a imagem era só a seta; figuras 1 e 2 (com x e rótulos) recortadas inteiras como imagem; 'x' e 'Figura 1/Figura 2' soltos saíram do texto; alternativas conferem",
+  "statement_sub": [
+   [
+    "\\n\\nx\\n\\n\\{\\{img:1\\}\\}\\n\\nFigura 1  \\nFigura 2\\n\\n",
+    "\n\n{{imgx:1}}\n\n"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2018/recortes_mut/P3834-Q158_fig.png"
+  ]
+ },
+ "P3834-Q168": {
+  "motivo": "recorte conferido: parênteses/expoentes das alternativas eram símbolos desenhados (lixo no texto); alternativas transcritas em KaTeX; restos soltos saíram do fim do enunciado",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n <u>90</u>.*\\Z",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\left(\\dfrac{90}{17}\\right)^{\\frac{100}{37}}\\le m<\\left(\\dfrac{100}{17}\\right)^{\\frac{100}{37}}\\)",
+   "B": "\\(0<m\\le \\left(\\dfrac{90}{17}\\right)^{\\frac{100}{37}}\\)",
+   "C": "\\(0<m<\\left(\\dfrac{100}{17}\\right)^{\\frac{100}{37}}\\)",
+   "D": "\\(m\\ge \\left(\\dfrac{90}{17}\\right)^{\\frac{100}{37}}\\)",
+   "E": "\\(m>\\left(\\dfrac{100}{17}\\right)^{\\frac{100}{37}}\\)"
+  }
+ },
+ "P3834-Q171": {
+  "motivo": "recorte conferido: fórmula P(t) com colchetes grandes desenhados (lixo no texto) transcrita em KaTeX; alternativas corretas",
+  "statement_sub": [
+   [
+    "(?s).*?",
+    "\\(P(t)=38-2\\cos\\left[\\dfrac{\\pi(t-1)}{6}\\right]\\)"
+   ]
+  ]
+ },
+ "P3834-Q180": {
+  "motivo": "recorte conferido: figura (tabela de classificação e tabela dos jogos) e as 5 tabelas de alternativas conferem; marcadores (símbolo ilegível) viraram lista e a linha partida foi juntada",
+  "statement_sub": [
+   [
+    "\\x83 Em caso",
+    "- Em caso"
+   ],
+   [
+    "\\x83 São classificados",
+    "- São classificados"
+   ],
+   [
+    "Se persistir o\\n\\nempate",
+    "Se persistir o empate"
+   ]
+  ]
+ }
+}
