@@ -1,0 +1,1 @@
+_c=_carrega(L); _c.setdefault("_casa",{}).update({"P13651-Q001":[8030,"mesma questão do banco antigo (alternativas na mesma ordem; o antigo tinha o cabeçalho da página no enunciado); conferido"]}); _grava(L,_c)

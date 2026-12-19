@@ -145,6 +145,10 @@
   "P13653-Q006": [
    8067,
    "mesma questão do banco antigo (tabela achatada lá); conferido"
+  ],
+  "P13651-Q001": [
+   8030,
+   "mesma questão do banco antigo (alternativas na mesma ordem; o antigo tinha o cabeçalho da página no enunciado); conferido"
   ]
  },
  "P13635-Q008": {
@@ -1157,5 +1161,131 @@
    ]
   ],
   "motivo": "o expoente do m/s² estava solto ('2 Dê sua resposta em m/s'): corrigido lendo o recorte"
+ },
+ "P13651-Q001": {
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\nQuestões de 01 a 40\\n\\n",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "cabeçalho da página ('Questões de 01 a 40' e a faixa) tirado do enunciado; alternativas conferidas (o registro antigo parecido tem as alternativas na mesma ordem: pode casar)"
+ },
+ "P13651-Q006": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O crescimento da economia e da produção industrial mundial aumenta a cada ano, sendo necessário o crescimento da produção de energia elétrica sem danos ao meio ambiente. Para que isso seja possível, novas tecnologias de geração de energia elétrica vêm ganhando espaço, como energia eólica, fotoelétrica e as células a combustível hidrogênio/oxigênio. Na célula combustível alcalina H<sub>2</sub>/O<sub>2</sub> a energia é produzida a partir das reações:\n\nO<sub>2(g)</sub> + 2 H<sub>2</sub>O<sub>(l)</sub> + 4 e<sup>–</sup> ⇌ 4 OH<sup>–</sup><sub>(aq)</sub> (redução)  E° = 0,40 V *vs.* NHE\n\n2 H<sub>2(g)</sub> + 4 OH<sup>–</sup><sub>(aq)</sub> ⇌ 4 H<sub>2</sub>O<sub>(l)</sub> + 4 e<sup>–</sup> (oxidação)  E° = -0.83 V *vs.* NHE\n\n2 H<sub>2(g)</sub> + O<sub>2(g)</sub> → 2 H<sub>2</sub>O<sub>(l)</sub>  ΔE° = ? V *vs.* NHE\n\nQual é a variação de potencial (ΔE°) desenvolvido na célula combustível alcalina H<sub>2</sub>/O<sub>2</sub>?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "as setas de equilíbrio (⇌) e → das reações não saíram do PDF e havia uma imagem solta: reações lidas no recorte e transcritas"
+ },
+ "P13651-Q007": {
+  "motivo": "figura dos barbeiros e mapas conferida no recorte; o endereço da fonte estava partido em dois parágrafos",
+  "statement_sub": [
+   [
+    "vigilancia\\-\\\n\\\nem\\-saude",
+    "vigilancia-em-saude"
+   ]
+  ]
+ },
+ "P13651-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao longo da história, as vacinas representaram uma tecnologia que já salvou milhões de vidas no planeta. Na atualidade, as vacinas demonstraram mais uma vez sua importância na prevenção ou diminuição dos sintomas em pessoas expostas ao novo coronavírus, causador da COVID-19. As doses de reforço, por sua vez, devem ser realizadas para aumentar a proteção, ao longo do tempo e seus efeitos, no sistema imune são melhor ilustrados na figura:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q014_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q014_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q014_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q014_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q014_E.png"
+  ],
+  "motivo": "as 5 alternativas são gráficos (concentração de anticorpos × doses): recortados nítidos da página 4 (a extração só pegou 3 e uma ficou no começo do enunciado)"
+ },
+ "P13651-Q017": {
+  "motivo": "esquema do ciclo do retrovírus conferido no recorte; 'Fonte' é o crédito"
+ },
+ "P13651-Q018": {
+  "motivo": "foto do autódromo conferida no recorte; 'Fonte' é o crédito"
+ },
+ "P13651-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tratamento da água mais utilizado para uso doméstico é feito através da dissolução do gás cloro (Cl<sub>2</sub>) na água a ser tratada, de acordo com as equações abaixo:\n\nCl<sub>2(g)</sub> + 2 H<sub>2</sub>O<sub>(l)</sub> ⇌ HClO<sub>(aq)</sub> + H<sub>3</sub>O<sup>+</sup><sub>(aq)</sub> + Cl<sup>−</sup><sub>(aq)</sub>  (1)\n\nHClO<sub>(aq)</sub> + H<sub>2</sub>O<sub>(l)</sub> ⇌ H<sub>3</sub>O<sup>+</sup><sub>(aq)</sub> + ClO<sup>−</sup><sub>(aq)</sub>  (2)\n\n(pKa = 7,53)\n\nA ação desinfetante do ácido hipocloroso (HClO) é 80 vezes superior à do ânion hipoclorito (ClO<sup>−</sup>). De acordo com o pKa do HClO ((7,53), o pH do meio aquoso apresenta influência direta na dissociação do HClO. Para que ocorra uma melhor eficácia, o pH da água tratada para o consumo humano deve estar próximo de:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "as setas de equilíbrio (⇌) das equações não saíram do PDF e havia uma imagem solta: equações lidas no recorte e transcritas"
+ },
+ "P13651-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os métodos de análise de compostos orgânicos, como ressonância magnética nuclear, espectroscopia na região do infravermelho e polarimetria, permitem aos analistas definirem a estrutura das substâncias orgânicas. Um laboratório de pesquisa investiga moléculas quirais, cuja cadeia carbônica seja insaturada, heterogênea, ramificada e ligada a um anel aromático. A fórmula que se enquadra nas características da molécula investigada é:\n\nDados: Nas estruturas, os carbonos estão posicionados nos vértices das figuras geométricas que representam as ligações C-C. Não representadas, as ligações C-H complementam o número de 4 ligações de cada carbono."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q036_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q036_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q036_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q036_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13651_Q036_E.png"
+  ],
+  "motivo": "as 5 alternativas são estruturas desenhadas: recortadas nítidas da página 9 (a extração só pegou 4 e uma ficou no meio do enunciado)"
+ },
+ "P13623-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma esfera metálica de 1,0 m de raio possui uma carga total de 1,0 nC. Determine o potencial eletrostático na esfera. Considere que o potencial no infinito é nulo e que a constante eletrostática é \\(k_0 = 9{,}0 \\times 10^{9}\\ N \\cdot m^2/C^2\\). Dê sua resposta em volts."
+   ]
+  ],
+  "alternativas": {
+   "A": "9,0 × 10<sup>−2</sup> V",
+   "B": "9,0 × 10<sup>−1</sup> V",
+   "C": "9,0 × 10<sup>1</sup> V",
+   "D": "9,0 × 10<sup>0</sup> V",
+   "E": "9,0 × 10<sup>2</sup> V"
+  },
+  "motivo": "a constante k₀ = 9,0×10⁹ N·m²/C² saiu partida (expoentes soltos no meio da frase): lida no recorte e transcrita em KaTeX"
  }
 }
