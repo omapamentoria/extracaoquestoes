@@ -1,0 +1,18 @@
+def raw(o,motivo,**kw):
+    c=_carrega(L); e=c.get(o,{}); e.update(kw); e["motivo"]=motivo; c[o]=e; _grava(L,c)
+# ---- P13663 (Medicina 2024.2 dia 2) -- páginas 3,4,12,14 são de UMA coluna (divide_colunas_fps.py)
+full(L,"P13663-Q001","O Brasil apresenta quatro sorotipos do vírus da dengue em circulação (DENV-1, DENV-2, DENV-3 e DENV-4), com prevalência dos sorotipos DENV-1 e DENV-2. O gráfico, abaixo, mostra o percentual de casos graves da doença no país, por sexo e faixa etária, entre as semanas epidemiológicas 01 a 12 do ano de 2024.\n\n**Masculino** **Feminino**\n\n{{img:1}}\n\nFonte:https://www.gov.br/saude/pt-br/assuntos/saude-de-z/a/arboviroses/informe-semanal/informe-semanal-no-07-coe\n\nA vacinação contra a dengue tem por principal finalidade",
+     alts=["evitar a circulação dos sorotipos DENV-1 e DENV-2 no Brasil.","prevenir a doença em indivíduos do sexo masculino, de 10 a 14 anos.","imunizar indivíduos com comorbidades com 80 anos ou mais.","proteger indivíduos não anteriormente expostos a qualquer dos sorotipos.","erradicar, das Américas, mosquitos e pernilongos transmissores da doença."],
+     motivo="o título 'Tecnologias' (cabeçalho da seção) estava no começo do enunciado e a alternativa A saiu com 'DENV- 2' (espaço no hífen): corrigidos; gráfico e legenda conferidos")
+ok("P13663-Q006",motivo="figura dos escorpiões conferida; os hífens dos nomes são de palavras compostas")
+full(L,"P13663-Q011","Leia a notícia a seguir:\n\n“Cada vez mais, bactérias Klebsiella desenvolvem alta resistência antimicrobiana. Mais recentemente, elas se tornaram capazes de resistir a uma classe de antibióticos conhecidos como carbapenêmicos. Quando bactérias como *Klebsiella pneumoniae* produzem uma enzima conhecida como carbapenemase (conhecida como organismos produtores de KPC), a classe de antibióticos chamados carbapenêmicos não funciona para matar as bactérias e tratar a infecção, colocando em risco a vida dos pacientes.”\n\nFonte: https://www.cnnbrasil.com.br/saude/superbacteria-klebsiella-pneumoniae-o-que-e-quais-sao-os-riscos-e-o-tratamento/\n\nO mecanismo de resistência aos antibióticos descrito acima pode estar relacionado com",
+     motivo="a frase 'Quando bactérias como Klebsiella pneumoniae...' saiu embaralhada (palavras fora de ordem): relida no recorte e reescrita na ordem certa; o endereço da fonte tem os hífens da própria URL")
+full(L,"P13663-Q013","As vitaminas são nutrientes orgânicos essenciais ao funcionamento do organismo, necessárias em quantidades reduzidas. A ingestão de vitamina C, por exemplo, é geralmente recomendada quando as pessoas estão resfriadas, pois ela possui, dentre outras funções, ações antioxidantes e imunomoduladoras.\n\nEstabeleça a correlação correta entre vitamina e função no organismo humano.",
+     alts=["Vitamina D ⇔ fixação de cálcio nos ossos","Vitamina A ⇔ coagulação sanguínea","Vitamina E ⇔ absorção de ferro","Vitamina K ⇔ prevenção de aborto","Vitamina C ⇔ assimilação de gorduras."],
+     motivo="o símbolo ⇔ entre a vitamina e a função não saiu do PDF: lido no recorte e colocado nas 5 alternativas")
+ok("P13663-Q019",motivo="três reações (imagem) conferidas no recorte; contas conferidas")
+full(L,"P13663-Q026","Identifique, entre os compostos apresentados, o único que, após hidrogenação, formará um hidrocarboneto com atividade óptica.",
+     alts=["{{img:1}}","{{img:3}}","{{img:5}}","{{img:2}}","{{img:4}}"],
+     motivo="as 5 alternativas são fórmulas de estrutura (imagens) e vinham todas antes do enunciado, sem letra: reordenadas pela posição na página (A e D na 1ª linha, B e E na 2ª, C na 3ª)")
+ok("P13663-Q034",motivo="foto conferida; 'Fonte' é o crédito")
+ok("P13663-Q038",motivo="foto da gaiola de Faraday conferida; 'Fonte' é o crédito")

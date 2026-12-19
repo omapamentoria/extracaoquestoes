@@ -21,7 +21,7 @@ def corta(pg,x0,x1,y0,y1):
     box=RectangleObject([0,0,x1-x0,y1-y0])
     for k in ("/MediaBox","/CropBox","/BleedBox","/TrimBox","/ArtBox"): pg[NameObject(k)]=box
     return pg
-NAO_DIVIDE={"P13661":{5,7,10,11,12,18,19,20}}   # paginas de UMA coluna que a regra automatica dividiu por engano (conferido a olho)
+NAO_DIVIDE={"P13663":{3,4,12,14},"P13661":{5,7,10,11,12,18,19,20}}   # paginas de UMA coluna que a regra automatica dividiu por engano (conferido a olho)
 FORCA_DIVIDE={"P13661":{14}}
 def main(pid):
     f=R+"/"+CAT[pid]["caminho"]; pl=pdfplumber.open(f); dv=[i+1 for i,p in enumerate(pl.pages) if i>0 and (duas_colunas(p) or (i+1) in FORCA_DIVIDE.get(pid,())) and (i+1) not in NAO_DIVIDE.get(pid,())]

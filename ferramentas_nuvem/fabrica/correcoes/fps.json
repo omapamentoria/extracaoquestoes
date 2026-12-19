@@ -1918,5 +1918,92 @@
    "E": "por não possuírem a prerrogativa legal de um bloco econômico, as transações comerciais entre esses países não alteram as relações de força geopolítica no cenário mundial e, portanto, não incomodam os países que lideram as transações econômicas no mundo."
   },
   "motivo": "faltava o 'e' em 'cooperação comercial e tecnológica' (palavra perdida na extração; conferido na página 16)"
+ },
+ "P13663-Q001": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Brasil apresenta quatro sorotipos do vírus da dengue em circulação (DENV-1, DENV-2, DENV-3 e DENV-4), com prevalência dos sorotipos DENV-1 e DENV-2. O gráfico, abaixo, mostra o percentual de casos graves da doença no país, por sexo e faixa etária, entre as semanas epidemiológicas 01 a 12 do ano de 2024.\n\n**Masculino** **Feminino**\n\n{{img:1}}\n\nFonte:https://www.gov.br/saude/pt-br/assuntos/saude-de-z/a/arboviroses/informe-semanal/informe-semanal-no-07-coe\n\nA vacinação contra a dengue tem por principal finalidade"
+   ]
+  ],
+  "alternativas": {
+   "A": "evitar a circulação dos sorotipos DENV-1 e DENV-2 no Brasil.",
+   "B": "prevenir a doença em indivíduos do sexo masculino, de 10 a 14 anos.",
+   "C": "imunizar indivíduos com comorbidades com 80 anos ou mais.",
+   "D": "proteger indivíduos não anteriormente expostos a qualquer dos sorotipos.",
+   "E": "erradicar, das Américas, mosquitos e pernilongos transmissores da doença."
+  },
+  "motivo": "o título 'Tecnologias' (cabeçalho da seção) estava no começo do enunciado e a alternativa A saiu com 'DENV- 2' (espaço no hífen): corrigidos; gráfico e legenda conferidos"
+ },
+ "P13663-Q006": {
+  "motivo": "figura dos escorpiões conferida; os hífens dos nomes são de palavras compostas"
+ },
+ "P13663-Q011": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Leia a notícia a seguir:\n\n“Cada vez mais, bactérias Klebsiella desenvolvem alta resistência antimicrobiana. Mais recentemente, elas se tornaram capazes de resistir a uma classe de antibióticos conhecidos como carbapenêmicos. Quando bactérias como *Klebsiella pneumoniae* produzem uma enzima conhecida como carbapenemase (conhecida como organismos produtores de KPC), a classe de antibióticos chamados carbapenêmicos não funciona para matar as bactérias e tratar a infecção, colocando em risco a vida dos pacientes.”\n\nFonte: https://www.cnnbrasil.com.br/saude/superbacteria-klebsiella-pneumoniae-o-que-e-quais-sao-os-riscos-e-o-tratamento/\n\nO mecanismo de resistência aos antibióticos descrito acima pode estar relacionado com"
+   ]
+  ],
+  "motivo": "a frase 'Quando bactérias como Klebsiella pneumoniae...' saiu embaralhada (palavras fora de ordem): relida no recorte e reescrita na ordem certa; o endereço da fonte tem os hífens da própria URL"
+ },
+ "P13663-Q013": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As vitaminas são nutrientes orgânicos essenciais ao funcionamento do organismo, necessárias em quantidades reduzidas. A ingestão de vitamina C, por exemplo, é geralmente recomendada quando as pessoas estão resfriadas, pois ela possui, dentre outras funções, ações antioxidantes e imunomoduladoras.\n\nEstabeleça a correlação correta entre vitamina e função no organismo humano."
+   ]
+  ],
+  "alternativas": {
+   "A": "Vitamina D ⇔ fixação de cálcio nos ossos",
+   "B": "Vitamina A ⇔ coagulação sanguínea",
+   "C": "Vitamina E ⇔ absorção de ferro",
+   "D": "Vitamina K ⇔ prevenção de aborto",
+   "E": "Vitamina C ⇔ assimilação de gorduras."
+  },
+  "motivo": "o símbolo ⇔ entre a vitamina e a função não saiu do PDF: lido no recorte e colocado nas 5 alternativas"
+ },
+ "P13663-Q019": {
+  "motivo": "três reações (imagem) conferidas no recorte; contas conferidas"
+ },
+ "P13663-Q026": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Identifique, entre os compostos apresentados, o único que, após hidrogenação, formará um hidrocarboneto com atividade óptica."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}",
+   "B": "{{img:3}}",
+   "C": "{{img:5}}",
+   "D": "{{img:2}}",
+   "E": "{{img:4}}"
+  },
+  "motivo": "as 5 alternativas são fórmulas de estrutura (imagens) e vinham todas antes do enunciado, sem letra: reordenadas pela posição na página (A e D na 1ª linha, B e E na 2ª, C na 3ª)"
+ },
+ "P13663-Q034": {
+  "motivo": "foto conferida; 'Fonte' é o crédito"
+ },
+ "P13663-Q038": {
+  "motivo": "foto da gaiola de Faraday conferida; 'Fonte' é o crédito"
+ },
+ "P13663-Q032": {
+  "statement_sub": [
+   [
+    "1 kN = 103 N",
+    "1 kN = 10<sup>3</sup> N"
+   ]
+  ],
+  "motivo": "o expoente de '1 kN = 10³ N' ficou sem sobrescrito (103): corrigido conforme a página"
+ },
+ "P13663-Q036": {
+  "statement_sub": [
+   [
+    "temperatura de fusão do ouro TF =",
+    "temperatura de fusão do ouro T<sub>F</sub> ="
+   ]
+  ],
+  "motivo": "a temperatura de fusão é T com índice F (T_F) na página: índice reposto"
  }
 }
