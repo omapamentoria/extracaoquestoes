@@ -105,3 +105,4 @@
 - 19/12 Merge #160 SAS 2020 (3 provas completas, 304 q na faixa; 3 gabaritos antigos corrigidos: 105582, 105586, 105588). SAS 2021/2022 ficam fora (resoluções com cadernos misturados).
 - 19/12 Merges #161 SAS 2019 (7 provas, 744 q), #162 SAS 2015 (simulado 3, 185 q). SAS encerrado nesta rodada: 28 simulados com 2 dias completos, 18 gabaritos antigos corrigidos; fora: 2014, 2021, 2022, SSA da SAS.
 - 19/12 Merges Poliedro #163 (2026, 633 q), #164 (2025, 674 novas, 8 gabaritos antigos corrigidos), #165 (2024, 694 novas + 159 atualizadas). Poliedro 2018 tem muitos gabaritos errados no banco antigo (40–50% em P3001/P3009/P3010): a sessão vai corrigir.
+- 19/12 Merges #166 Poliedro 2023, #167 Poliedro 2022, #168 Somos 2026 (621 q, 2 provas completas). Banco: 79.233 questões, 0 ids repetidos.
