@@ -117,3 +117,4 @@
 - 19/12 Merges FPS #191 (2 provas completas, total 7) e Bernoulli #192 (2024 nº4 e 2026 nº3 completos). Bernoulli: 6 simulados inteiros; sobram ~1.660 pendentes (parou por custo).
 - 19/12 Merges FPS #193 (2018.1 d1 completa + textos-base em inglês corrigidos em 5 provas), #194 (2024.1 d1 e 2019.1 d2 completas). FPS: 10 provas completas. Banco: ver contagem final.
 - 19/12 Merges FPS #195 (2023.1 d2, 2020.1 d1/d2) e #196 (2017.1 d2, 2018.1 d2). FPS: 15 provas completas.
+- 19/12 Merges FPS #197 (2022.2 d2) e #198 (2019.2 d1, 2024.1 d2, 2022.2 d1). FPS: 19 provas completas.
