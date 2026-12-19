@@ -107,3 +107,4 @@
 - 19/12 Merges Poliedro #163 (2026, 633 q), #164 (2025, 674 novas, 8 gabaritos antigos corrigidos), #165 (2024, 694 novas + 159 atualizadas). Poliedro 2018 tem muitos gabaritos errados no banco antigo (40–50% em P3001/P3009/P3010): a sessão vai corrigir.
 - 19/12 Merges #166 Poliedro 2023, #167 Poliedro 2022, #168 Somos 2026 (621 q, 2 provas completas). Banco: 79.233 questões, 0 ids repetidos.
 - 19/12 Merges Poliedro #169 (2021, 23 gabaritos corrigidos), #171 (2020), #172 (2019), #173 (2018, 37 gabaritos corrigidos). Poliedro: 70 gabaritos antigos corrigidos no total.
+- 19/12 Merges Poliedro #172 (2019) + correção de 2 ids duplicados (#174); Hexag #170 (2022: 496 q publicadas, 16 gabaritos antigos corrigidos). Banco: 80.144 q, 0 ids repetidos. Pendente: Poliedro #173 (2018) refazer sobre a base.
