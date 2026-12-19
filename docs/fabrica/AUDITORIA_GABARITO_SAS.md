@@ -17,7 +17,10 @@ deixa a prova **vermelha** (nada dela é publicado).
 | 2018 | #156 | 10 | 924 | 784 | 0 | 1, 2, 3, 5 (+ dia 2 do 4) |
 | 2017 | #157 | 6 | 464 | 331 | 0 | 2 (+ dia 2 do 1) |
 | 2016 | #158 | 6 | 549 | 361 | 0 | nenhum (dia 1 do 3 e do 4 com selo) |
-| **total** | | **59** | **5.362** | **1.997** | **15** | **22 simulados** |
+| 2020 | #160 | 6 | 858 | 233 | **3** (105582 C→B, 105586 C→E, 105588 C→D; opção espanhol) | 1 (+ dia 1 do 2) |
+| 2019 | #161 | 8 | 744 | 0 (ausentes) | 0 | 1, 2, 5 (+ dia 1 do 6) |
+| 2015 | #162 | 2 | 185 | 55 | 0 | 3 |
+| **total** | | **75** | **7.149** | **2.285** | **18** | **28 simulados** |
 
 ### Gabaritos do banco antigo que estavam errados (15) — todos com comentário apagado e listados em `final/comentarios_a_refazer_2026-12_sas.json`
 - 2026 (simulado 1, dia 1, opção espanhol): 113813 (C→E), 113815 (C→E), 113817 (C→B), 113821 (C→A)
@@ -26,7 +29,7 @@ deixa a prova **vermelha** (nada dela é publicado).
 
 **Padrão importante:** os 15 erros são questões 1–5 da **opção espanhol** do dia 1 (a extração antiga copiou a letra da opção inglês, "C").
 2018, 2017 e 2016 (que têm uma só versão de idioma) vieram limpos (0 erros em 1.476 questões do banco conferidas).
-**Pista forte:** os anos ainda não auditados (2014, 2015, 2019–2022) provavelmente têm o mesmo defeito nas questões 1–5 da opção espanhol.
+O padrão se repetiu em 2020 (3 erros). 2019 e 2015 não tinham questões antigas no banco para comparar (2015 simulado 3: 0 erros).
 
 ## O que ficou fora (e por quê)
 - **Camada de texto corrompida / escaneada (vai para "fora - OCR depois"):** 2025 simulado 1 (dia 1 e 2) e simulado 2 dia 2; 2024 simulados 4 dia 1 e 5 (dia 1 e 2).
@@ -35,7 +38,8 @@ deixa a prova **vermelha** (nada dela é publicado).
 - **Questões 91–95 (inglês/espanhol) em duas versões sem rótulo de idioma:** 2016 dias 2 dos simulados 2, 3 (P3807) e 4.
 - **Pendentes de figura/fórmula não revisadas por custo:** 2024 dia 2 dos simulados 2 e 4; 2017 simulado 3 dia 1; 2016 simulados 1 e 2 e dia 2 do 4 (publicadas sem selo de prova completa, só as questões prontas).
 - **Questão sem gabarito/extração:** 2018 simulado 4 dia 1 (questão 61 não achada pelo extrator); 2017 simulado 1 dia 1 (questão 5); 2016 simulado 4 dia 2 questão 164 (alternativas B e C idênticas no próprio PDF).
-- **Anos ainda não rodados:** 2014, 2015, 2019, 2020, 2021, 2022 (resoluções 2020–2022 são PDFs misturados com vários cadernos; só ~40% se leem sem chute) e os 7 simulados SSA da SAS (B).
+- **2021:** as 12 resoluções têm cadernos misturados (letras conflitantes): fora. **2022:** só 3 provas legíveis e nenhuma fecha simulado: nenhum PR. **2020:** simulados 2 dia 2, 3 dia 1, 5 dia 1 e 6 fora (letras conflitantes/ilegíveis). **2019:** simulados 3 dia 2 e 6 dia 2 fora. **2015:** simulados 1 e 2 fora. **2014:** 6 provas, nenhuma passa na conferência de gabarito (resoluções em formato antigo e extração zerada): fora.
+- **Simulados SSA da SAS (7 provas B, 2022–2024):** formato próprio (disciplinas por prova, exame SSA); ficam para uma rodada específica com o leitor de SSA/UPE.
 
 ## Achados de metadados corrigidos
 - O banco antigo gravava `Simulado SAS 4` / `simulado_n 4` para todos de 2025/2026 ("S4S" é a sigla da casa); agora vale o número da pasta.
