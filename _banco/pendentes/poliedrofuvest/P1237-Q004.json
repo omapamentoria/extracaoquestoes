@@ -1,0 +1,98 @@
+{
+ "origem": "P1237-Q004",
+ "prova": "P1237",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Materiais FUVEST^/Simulados FUVEST/simulados fuvest 2025/fuvest poli/3ª prova FUVEST 2025/CICLO 3 FUVEST 1º FASE - 2025.pdf",
+ "paginas": [
+  2,
+  3
+ ],
+ "motivos": [
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:30) t x 0 0 (cid:27)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:28)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:25)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "símbolos lidos de glifos-imagem do PDF (fonte Type3: ×, ≈, sinais) — conferir com a página"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:28)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:25)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:28) (cid:29) 0 0 t z (cid:25) (cid:26)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:30) 1 0 0 (cid:27)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:28)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:25)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:28)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:25)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "PENDENTE: há um trecho desenhado (símbolo que o PDF não traduz) na linha “(cid:28) (cid:29) 0 0 0,5 (cid:25) (cid:26)” — transcrever lendo a imagem"
+  },
+  {
+   "tipo": "transcrição",
+   "texto": "PENDENTE: o texto deste trecho precisa ser transcrito lendo a imagem da página"
+  },
+  {
+   "tipo": "símbolo",
+   "texto": "símbolo sem tradução no texto ((cid:) ou U+E000–U+F8FF)"
+  }
+ ],
+ "recorte": "P1237-Q004.png",
+ "statement": "No desenvolvimento de jogos para computadores, celulares e consoles, a renderização é o processo utilizado para dar forma aos objetos, cenários e personagens que integram a narrativa do jogo. A renderização utiliza um conjunto de instruções próprias da computação gráfica para transformar dados em imagens animadas exibidas nas telas dos dispositivos eletrônicos.\n\nEm determinada fase de um jogo rodado em três dimensões (3D), uma personagem sofre uma modificação específica em suas formas para cada tipo de recompensa que ela encontra. Essa modificação é interpretada pelo algoritmo do jogo como um escalonamento realizado em três eixos distintos (x, y e z) da figura renderizada e representada por meio da matriz 3 × 3 a seguir, em que t<sub>x</sub>, t<sub>y</sub> e t<sub>z</sub> correspondem aos fatores de redimensionamento utilizados em cada eixo.\n\n(cid:30)t<sub>x</sub> 0 0 (cid:27)\n\n(cid:28)  \n(cid:25)\n\nT = 0 t<sub>y</sub> 0\n\n(cid:28)  \n(cid:25)\n\n(cid:28)(cid:29) 0 0 t<sub>z</sub> (cid:25)(cid:26)\n\nQuando essa personagem encontra duas recompensas do mesmo tipo em sequência, a transformação sofrida por ela é representada pela matriz produto T ⋅ T = T<sup>2</sup>. Considere que, durante esse jogo, tal situação ocorreu com um tipo de recompensa cuja modificação imposta à personagem é representada pela matriz a seguir.\n\n(cid:30)1 0 0 (cid:27)\n\n(cid:28)  \n(cid:25)\n\nT = 0 3 0\n\n(cid:28)  \n(cid:25)\n\n(cid:28)(cid:29)0 0 0,5(cid:25)(cid:26) Após obter as duas recompensas, as medidas originais da personagem",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "diminuíram 50% no eixo z."
+  },
+  {
+   "letra": "B",
+   "texto": "diminuíram 75% no eixo z."
+  },
+  {
+   "letra": "C",
+   "texto": "aumentaram 100% no eixo x."
+  },
+  {
+   "letra": "D",
+   "texto": "aumentaram 500% no eixo y."
+  },
+  {
+   "letra": "E",
+   "texto": "permaneceram iguais no eixo y."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [],
+ "gabarito": "B"
+}

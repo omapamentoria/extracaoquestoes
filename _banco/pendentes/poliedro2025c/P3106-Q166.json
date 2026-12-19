@@ -1,0 +1,41 @@
+{
+ "origem": "P3106-Q166",
+ "prova": "P3106",
+ "arquivo": "DRIVE ENEM + VEST - SIGAM @WAGNERNAMED/Simulados (+ 100 simulados)/Simu censured P0L/2025/P0LY - 03 - 2025/3º POLIEDRO 2025 - prova D2.pdf",
+ "paginas": [
+  27
+ ],
+ "motivos": [
+  {
+   "tipo": "tabela",
+   "texto": "tabela transcrita automaticamente — conferir"
+  },
+  {
+   "tipo": "alternativas",
+   "texto": "4 alternativas encontradas (esperado 5)"
+  }
+ ],
+ "recorte": "P3106-Q166.png",
+ "statement": "**Tratamento de imagens**\n\nNo tratamento de imagens, uma das ferramentas utilizadas é a transformação logarítmica dos níveis de cinza. O objetivo é levar um *pixel* de valor r a um valor transformado s utilizando a expressão s = c ⋅ log(1 + r), em que c é uma constante positiva que vale 42,5 para uma imagem de 8 *bits*.\n\n{{fonte:1}}\n\nUm editor de vídeo utilizou uma classificação composta de cinco faixas com base no valor do *pixel* após a transformação da imagem, como mostra o quadro a seguir.\n\n| **Classificação** | **Valor do** ***pixel*** **transformado** |\n|---|---|\n| Sombra profunda | Até 73 |\n| Sombra intermediária | 73,1 a 86 |\n| Meio-tom | 86,1 a 93 |\n| Realce suave | 93,1 a 98,5 |\n| Branco-claro | Acima de 98,5 |\n\nConsidere 0,3 e 0,48 como aproximações para log<sub>10</sub>2 e log<sub>10</sub>3, respectivamente.\n\nNo ajuste dos níveis de cinza de uma imagem de 8 *bits* por meio de transformação logarítmica, um trecho originalmente formado por *pixels* de valor 149 seria classificado, após a transformação, como",
+ "alternativas": [
+  {
+   "letra": "A",
+   "texto": "sombra profunda."
+  },
+  {
+   "letra": "B",
+   "texto": "sombra intermediária. E branco-claro."
+  },
+  {
+   "letra": "C",
+   "texto": "meio-tom.\n\n• MATEMÁTICA E SUAS TECNOLOGIAS • 2<sup>o</sup> DIA •"
+  },
+  {
+   "letra": "D",
+   "texto": "realce suave."
+  }
+ ],
+ "apos_alternativas": "",
+ "imagens": [],
+ "gabarito": "C"
+}
