@@ -1,0 +1,17 @@
+# FPS — estado do mutirão (19/12/2026) e como continuar numa sessão nova
+
+**Feito:** PR #138 (parte 140: 1.340 questões, 5 provas completas) e #191 (parte 1401: Medicina 2023.1 d1 e 2019.2 d2 completas). Completas hoje: Medicina 2016.1 d1/d2, 2017.1 d1, 2018.2 d2, 2019.2 d2, 2023.1 d1; Outros Cursos 2018.2.
+**Faltam:** 27 provas (lista e motivos em `_banco/pendentes/fps/`, relatório `_banco/fabrica/fps/relatorio.md`).
+
+## Kit (`ferramentas_nuvem/fabrica/mutirao_fps/`)
+- PDFs: clone do ramo `fps-pdfs` (repo privado) em `/home/user/fps_pdfs_clone/repo`; `ln -s .../fps_pdfs "DRIVE NOVO/FPS"` na raiz do extracaoquestoes; `ln -sfn /home/user/extracaoquestoes /root/mnt/BM`; `pip install opencv-python-headless scikit-learn pdfplumber`.
+- `roda_tudo.sh [PIDs]`: prepara (01_prepara.py), zera o clone do banco (final/ e imagens) e roda `roda_lote.py --lote fps`. Edite PARTE/ID_BASE (ID_FAIXA=1 faz pular ids usados). Rode SÓ os PIDs da prova em trabalho (rodar todas recria duplicatas). Antes: `git fetch` da base e `git checkout -B <ramo> origin/claude/busy-tesla-cibdm3` no clone do banco.
+- `ver.py saida.png 13615-Q010 ...`: monta imagem com os recortes + imprime texto extraído. `figs.py`: `corta()` e `uniao()` recortam figura da página do PDF original. `03_imagens.py`: corta sobra de imagens extraídas.
+- Correções: `conferidas_lista.py` (lote 1, refaz do zero com `02_conferidas.py`) e `conferidas_lista2.py` (acrescenta: `LISTA=conferidas_lista2.py python3 02_conferidas.py`; cuidado: não repetir entradas já gravadas em `correcoes/fps.json`). Funções: `ok()`, `subs()`, `ed()`, `full()` (com `extra=[png]` e `{{imgx:1}}`), `_casa`, `_nao_casa`.
+
+## Lições
+1. Tipos A/B/C: registro antigo parecido (sim 0.88–0.97) costuma ser de OUTRO tipo (alternativas em outra ordem): usar `_nao_casa`, nunca casar (corrompe gabarito).
+2. Charges/tirinhas e figuras no PDF muitas vezes ficam sem `{{img}}` (imagem existe na página): recortar com `figs.corta`.
+3. 2018.1 d1 (P13615): os TEXTOS em inglês (Text 1–3, Q1–10) estão na capa/pág. 2 e NÃO entraram como texto-base (Q1–6, Q8–10 sem texto!); Q19/Q20 (estruturas químicas) e Q31 (quadro) precisam de recorte por alternativa. Resolver o texto-base antes de publicar. Outras provas com capa "grudada" podem ter o mesmo defeito (conferir Q1 de cada uma).
+4. 2024.1 d1 (P13657): Q11/Q15 com enunciado e alternativas misturados (colunas), tirinha Q26 sem imagem; texto de Q11 pede reescrita completa.
+5. Dia 1/2 numerado pela ordem das datas (2018.1, 2018.2, 2019.2, 2020.1): aguarda confirmação do Matheus.
