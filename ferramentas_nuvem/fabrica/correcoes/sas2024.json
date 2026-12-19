@@ -370,5 +370,3814 @@
  },
  "P3492-Q179": {
   "motivo": "imagem mantida como imagem, cópia fiel da figura da página (conferência automática por regra; amostra conferida no recorte)"
+ },
+ "P3492-Q146": {
+  "motivo": "recorte conferido: gráfico com título, eixo 'Energia (kWh)' e legenda (cores) refeito como um recorte único; as imagens 2-5 eram a página inteira (letras A-E) e saíram",
+  "statement_sub": [
+   [
+    "\\*\\*Curvas de carga e geração\\*\\*\\n\\n\\{\\{img:1\\}\\}\\n\\nEnergia gerada  \\nConsumo",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q146_fig.png"
+  ],
+  "alt_sub": {
+   "A": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "B": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "C": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "D": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ]
+  }
+ },
+ "P3479-Q175": {
+  "motivo": "recorte conferido: alternativas com fração desenhada: A 20, B 10√3/3, C 5, D 10, E 20√3/3; rodapé 'MT 2º DIA CADERNO 2 AMARELO' fora",
+  "alternativas_lista": [
+   [
+    "A",
+    "20"
+   ],
+   [
+    "B",
+    "\\(\\frac{10\\sqrt{3}}{3}\\)"
+   ],
+   [
+    "C",
+    "5"
+   ],
+   [
+    "D",
+    "10"
+   ],
+   [
+    "E",
+    "\\(\\frac{20\\sqrt{3}}{3}\\)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P3492-Q131": {
+  "motivo": "recorte conferido: texto e alternativas corretos; imagens 1-5 eram a página inteira (letras/rodapé) e saíram; rodapé 'CN 2º DIA' fora",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alt_sub": {
+   "A": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "B": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "C": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "D": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "E": [
+    "\\n\\nCN 2<sup>o</sup> DIA\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ]
+  }
+ },
+ "P3492-Q180": {
+  "motivo": "recorte conferido: expoentes das potências viravam texto solto (82 -> 8²); alternativas corretas; imagens 1-5 eram página inteira e saíram; rodapé/copyright fora das fontes",
+  "statement_sub": [
+   [
+    "337 = 3 × 82 \\+ 3 × 81 \\+ 7 × 80",
+    "\\(337 = 3 \\times 8^2 + 3 \\times 8^1 + 7 \\times 8^0\\)"
+   ],
+   [
+    "11001 = 1 × 24 \\+ 1 × 23 \\+ 0 × 22 \\+ 0 × 21 \\+ 1 × 20",
+    "\\(11001 = 1 \\times 2^4 + 1 \\times 2^3 + 0 \\times 2^2 + 0 \\times 2^1 + 1 \\times 2^0\\)"
+   ],
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alt_sub": {
+   "A": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "B": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "C": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "D": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "E": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ]
+  }
+ },
+ "P3472-Q008": {
+  "motivo": "recorte conferido: enunciado e alternativas A-E estavam desenhados (sem texto) e foram transcritos; o cartaz (imagem 1 do extrator) tinha faixa 'QUESTÃO 08' e estava cortado: refeito como recorte do cartaz inteiro",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nPara convencer o público da importância de sua temática, a peça publicitária apela para o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "relevância de doar órgãos nos primeiros meses de vida."
+   ],
+   [
+    "B",
+    "destaque do impacto positivo causado pelo ato de doar órgãos."
+   ],
+   [
+    "C",
+    "sugestão de que a doação de órgãos é um dever das pessoas."
+   ],
+   [
+    "D",
+    "agradecimento decorrente do ato de doar órgãos para crianças."
+   ],
+   [
+    "E",
+    "necessidade de pedir permissão à família para a doação de órgãos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3472-Q008_cartaz.png"
+  ]
+ },
+ "P3473-Q125": {
+  "motivo": "recorte conferido: texto-base estava só com 6 linhas soltas; reescrito inteiro do recorte; alternativas A-D desenhadas transcritas (E já estava certa); imagens 1-4 saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A descoloração consiste na abertura da camada protetora do fio de cabelo, chamada de cutícula, para dissolver os pigmentos internos existentes e, em seguida, transportá-los pela água de lavagem. Dessa forma, um dos grandes segredos ao manipular cabelos é controlar a cutícula, fazendo-a abrir ou fechar, dependendo de cada caso. A cutícula dos cabelos é sensível ao pH: quando em meio básico, ela se abre com mais facilidade e, quando em meio ácido, tende a se manter selada. Assim, devemos escolher um produto com o pH adequado para cada coisa que se queira fazer. Mas atenção! Se utilizarmos produtos concentrados, extremamente básicos ou ácidos, podemos destruir as proteínas que compõem o cabelo, deixando-o quebradiço e com pontas duplas, ou até causar a queda dos fios.\n\n{{fonte:1}}\n\nPara facilitar a retirada de pigmento dos fios, uma indústria pode utilizar na composição de produtos descolorantes o composto"
+   ]
+  ],
+  "alternativas": {
+   "A": "KCl.",
+   "B": "AlCl<sub>3</sub>.",
+   "C": "ZnSO<sub>4</sub>.",
+   "D": "BF<sub>3</sub>."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "P3473-Q169": {
+  "motivo": "recorte conferido: enunciado e tabela (5 consultores) transcritos; alternativas A-D desenhadas transcritas; rodapé 'MT 2º DIA CADERNO 2 AMARELO' fora; imagens 1-5 saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma organização contratará um consultor financeiro autônomo para atender seus clientes durante cinco dias. O consultor contratado deve dedicar no mínimo 6 e no máximo 10 horas diárias aos atendimentos. Para prestar esse serviço, o setor de recursos humanos prospectou cinco consultores, que forneceram suas respectivas propostas de pagamento, compostas de uma taxa fixa por dia trabalhado, um auxílio alimentação e combustível e um valor por hora trabalhada, as quais estão indicadas na tabela a seguir.\n\n| Consultor | Taxa fixa (diária) | Auxílio alimentação e combustível (diário) | Horas trabalhadas | Valor por hora |\n|---|---|---|---|---|\n| I | R$ 300,00 | R$ 200,00 | 10 | R$ 200,00 |\n| II | R$ 600,00 | - | 7 | R$ 150,00 |\n| III | R$ 500,00 | R$ 350,00 | 6 | R$ 100,00 |\n| IV | R$ 700,00 | R$ 400,00 | 8 | R$ 40,00 |\n| V | R$ 800,00 | R$ 250,00 | 7 | R$ 50,00 |\n\nQual desses consultores apresenta o menor custo diário total?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "IV"
+   ],
+   [
+    "B",
+    "III"
+   ],
+   [
+    "C",
+    "I"
+   ],
+   [
+    "D",
+    "II"
+   ],
+   [
+    "E",
+    "V"
+   ]
+  ],
+  "apos_alternativas": "",
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q056": {
+  "motivo": "recorte conferido: a imagem 1 do extrator trazia a faixa 'QUESTÃO 56' e a alternativa A grudadas: refeito o recorte só do painel (Maestà); alternativas A-E desenhadas transcritas",
+  "statement_sub": [
+   [
+    "\\A\\{\\{fonte:1\\}\\}",
+    "{{imgx:1}}\n\n{{fonte:1}}"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "enaltece a dinâmica do feudalismo."
+   ],
+   [
+    "B",
+    "propõe a materialização das divindades."
+   ],
+   [
+    "C",
+    "ilustra o cotidiano dos clérigos."
+   ],
+   [
+    "D",
+    "mantém a estética do classicismo."
+   ],
+   [
+    "E",
+    "representa a influência do teocentrismo."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3478-Q056_quadro.png"
+  ]
+ },
+ "P3492-Q165": {
+  "motivo": "recorte conferido: enunciado estava cortado (faltava o começo); reescrito inteiro; alternativas A-E desenhadas transcritas com potências em KaTeX; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um engenheiro está projetando uma maquete de um prédio residencial utilizando uma escala de 1 : 800. No terraço desse prédio, há um reservatório de água com formato de paralelepípedo reto-retângulo, cujas dimensões reais são 12 m × 8 m × 4 m.\n\nQual deve ser o volume, em metro cúbico, do reservatório na maquete?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(7{,}5 \\cdot 10^{-7}\\)"
+   ],
+   [
+    "B",
+    "\\(1{,}3 \\cdot 10^{-6}\\)"
+   ],
+   [
+    "C",
+    "\\(3{,}0 \\cdot 10^{-2}\\)"
+   ],
+   [
+    "D",
+    "\\(3{,}8 \\cdot 10^{-2}\\)"
+   ],
+   [
+    "E",
+    "\\(4{,}8 \\cdot 10^{-1}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q169": {
+  "motivo": "recorte conferido: faltava o final da frase ('15 litros por minuto.'); alternativas A-E desenhadas transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "irrigação libera água a uma taxa constante de\\n\\n",
+    "irrigação libera água a uma taxa constante de 15 litros por minuto.\n\n"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "1 h"
+   ],
+   [
+    "B",
+    "1 h e 40 min"
+   ],
+   [
+    "C",
+    "6 h e 40 min"
+   ],
+   [
+    "D",
+    "10 h"
+   ],
+   [
+    "E",
+    "16 h e 40 min"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3473-Q137": {
+  "motivo": "recorte conferido: quadro de letras gregas (Unidades/Dezenas/Centenas) estava embaralhado: refeito como tabela; fonte sem o rodapé 'MT 2º DIA CADERNO'; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\*\\*Unidades\\*\\*.*?san 900",
+    "| Unidades | | | Dezenas | | | Centenas | | |\n|---|---|---|---|---|---|---|---|---|\n| α | alfa | 1 | ι | iota | 10 | ρ | rô | 100 |\n| β | beta | 2 | κ | kapa | 20 | σ | sigma | 200 |\n| γ | gama | 3 | λ | lambda | 30 | τ | tau | 300 |\n| δ | delta | 4 | μ | mu | 40 | υ | upsilon | 400 |\n| ε | épsilon | 5 | ν | nu | 50 | φ | phi | 500 |\n| ς | digama | 6 | ξ | ksi | 60 | χ | khi | 600 |\n| ζ | zeta | 7 | ο | ômicron | 70 | Ψ | psi | 700 |\n| η | eta | 8 | π | pi | 80 | ω | ômega | 800 |\n| θ | teta | 9 | ϙ | kopa | 90 | ϡ | san | 900 |"
+   ]
+  ],
+  "fontes": [
+   "BOYER, Carl Benjamin. *História da matemática*. São Paulo: Edgard Blucher Ltda., 1974."
+  ]
+ },
+ "P3473-Q144": {
+  "motivo": "recorte conferido: matriz A (5x5) estava com símbolos (cid:) e foi transcrita; alternativas conferidas",
+  "statement_sub": [
+   [
+    "\\[a<sub>ij</sub>\\],\\n\\nem que",
+    "[a<sub>ij</sub>], em que"
+   ],
+   [
+    "(?s)\\(cid:30\\).*?(?=\\n\\nCom base)",
+    "\\(A = \\begin{pmatrix} 0 & 300 & 150 & 200 & 100 \\\\ 250 & 0 & 180 & 100 & 120 \\\\ 120 & 220 & 0 & 80 & 180 \\\\ 180 & 310 & 60 & 0 & 70 \\\\ 120 & 100 & 70 & 110 & 0 \\end{pmatrix}\\)"
+   ]
+  ]
+ },
+ "P3473-Q147": {
+  "motivo": "recorte conferido: alternativas com φ e frações (símbolo desenhado) transcritas em KaTeX; enunciado conferido",
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\phi = k \\cdot \\frac{e \\cdot \\Delta T}{A}\\)"
+   ],
+   [
+    "B",
+    "\\(\\phi = k \\cdot \\frac{\\Delta T}{A \\cdot e}\\)"
+   ],
+   [
+    "C",
+    "\\(\\phi = k \\cdot \\frac{A \\cdot \\Delta T}{e}\\)"
+   ],
+   [
+    "D",
+    "\\(\\phi = k \\cdot \\frac{A}{e \\cdot \\Delta T}\\)"
+   ],
+   [
+    "E",
+    "\\(\\phi = k \\cdot \\frac{e}{A \\cdot \\Delta T}\\)"
+   ]
+  ]
+ },
+ "P3473-Q156": {
+  "motivo": "recorte conferido: alternativas A-E são funções por partes (chave desenhada) e foram transcritas com cases; trecho solto '(cid:..)' do enunciado e rodapé 'MT 2º DIA' fora",
+  "statement_sub": [
+   [
+    "\\n\\n\\(cid:27\\)0,5 • C, se C \\(cid:29\\) 1,1• T\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(F = \\begin{cases} 0{,}5 \\cdot C, & \\text{se } C < 1{,}1 \\cdot T \\\\ 0, & \\text{se } C \\ge 1{,}1 \\cdot T \\end{cases}\\)"
+   ],
+   [
+    "B",
+    "\\(F = \\begin{cases} 0{,}5 \\cdot C, & \\text{se } C < 0{,}1 \\cdot T \\\\ 0, & \\text{se } C \\ge 0{,}5 \\cdot T \\end{cases}\\)"
+   ],
+   [
+    "C",
+    "\\(F = \\begin{cases} 0{,}1 \\cdot C, & \\text{se } C < 0{,}5 \\cdot T \\\\ 0, & \\text{se } C \\ge 0{,}5 \\cdot T \\end{cases}\\)"
+   ],
+   [
+    "D",
+    "\\(F = \\begin{cases} 0{,}1 \\cdot C, & \\text{se } C < 1{,}5 \\cdot T \\\\ 0, & \\text{se } C \\ge 1{,}5 \\cdot T \\end{cases}\\)"
+   ],
+   [
+    "E",
+    "\\(F = \\begin{cases} 0{,}5 \\cdot C, & \\text{se } C < 0{,}1 \\cdot T \\\\ 0, & \\text{se } C \\ge 0{,}1 \\cdot T \\end{cases}\\)"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P3473-Q163": {
+  "motivo": "recorte conferido: função C(t) = t²/10 − 2t + 15 (o extrator trocou sinais por '=' e (cid:)); corrigida; frase 'pode ser modelada...' reunida",
+  "statement_sub": [
+   [
+    "pode ser\\n\\nmodelada pela função quadrática C\\(t\\) = \\\\\\(\\\\frac\\{1\\}\\{10\\}\\\\\\) t<sup>2</sup> = 2t \\(cid:29\\) 15,",
+    "pode ser modelada pela função quadrática \\(C(t) = \\frac{1}{10}t^2 - 2t + 15\\),"
+   ]
+  ]
+ },
+ "P3479-Q147": {
+  "motivo": "recorte conferido: fórmula do grau de urbanização (fração) estava embaralhada; refeita em KaTeX",
+  "statement_sub": [
+   [
+    "População urbana residente Grau de urbanização =\\n\\n×100 População total residente",
+    "\\(\\text{Grau de urbanização} = \\frac{\\text{População urbana residente}}{\\text{População total residente}} \\times 100\\)"
+   ]
+  ]
+ },
+ "P3479-Q159": {
+  "motivo": "recorte conferido: figura 1/figura 2 estava cortada (sem o H e a linha tracejada): refeita como recorte; 'H' solto saiu do texto; √3 transcrito",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nH\\n\\nUse 1,7 como aproximação para 3\\.",
+    "{{imgx:1}}\n\nUse 1,7 como aproximação para \\(\\sqrt{3}\\)."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3479-Q159_fig.png"
+  ]
+ },
+ "P3479-Q164": {
+  "motivo": "recorte conferido: matriz 5x5 de audiências estava com símbolos (cid:) e foi transcrita; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\(cid:31\\).*?(?=\\n\\nCada elemento)",
+    "\\(\\begin{pmatrix} 0 & 1000 & 900 & 2100 & 800 \\\\ 1000 & 0 & 1200 & 1000 & 1100 \\\\ 900 & 1200 & 0 & 1200 & 1800 \\\\ 2100 & 1000 & 1200 & 0 & 500 \\\\ 800 & 1100 & 1800 & 500 & 0 \\end{pmatrix}\\)"
+   ]
+  ]
+ },
+ "P3479-Q165": {
+  "motivo": "recorte conferido: função E(v) = v²/2 − 40v + 1000 (sinal '=' virou (cid:)) corrigida e frases partidas reunidas; sobra '(E) V. MT 2º DIA' limpa",
+  "statement_sub": [
+   [
+    "por meio\\n\\nda função E\\(v\\) \\(cid:31\\) \\\\\\(\\\\frac\\{v\\^\\{2\\}\\}\\{2\\}\\\\\\) − 40v \\+ 1 000, em que E\\(v\\) equivale\\n\\nà emissão",
+    "por meio da função \\(E(v) = \\frac{v^{2}}{2} - 40v + 1000\\), em que \\(E(v)\\) equivale à emissão"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "V\\. MT 2<sup>o</sup> DIA",
+    "V."
+   ]
+  }
+ },
+ "P3479-Q172": {
+  "motivo": "recorte conferido: as 5 funções h_i (seno com fração desenhada) estavam com símbolos (cid:) e foram transcritas em KaTeX; sobra 'MT 2º DIA' da alternativa E limpa",
+  "statement_sub": [
+   [
+    "(?s)\\(cid:26\\) \\(cid:23\\)\\s+h<sub>1</sub>.*?(?=\\n\\nUm surfista)",
+    "● **Região 1:** \\(h_1(x) = 1 + 3 \\cdot \\operatorname{sen}\\left(\\frac{x}{2}\\right)\\)\n\n● **Região 2:** \\(h_2(x) = 1 + 2 \\cdot \\operatorname{sen}\\left(\\frac{x}{4}\\right)\\)\n\n● **Região 3:** \\(h_3(x) = 1 + \\operatorname{sen}\\left(\\frac{x}{2}\\right)\\)\n\n● **Região 4:** \\(h_4(x) = 2 + 3 \\cdot \\operatorname{sen}\\left(\\frac{x}{3}\\right)\\)\n\n● **Região 5:** \\(h_5(x) = 2 + 4 \\cdot \\operatorname{sen}\\left(\\frac{x}{4}\\right)\\)"
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "5\\. MT 2<sup>o</sup> DIA",
+    "5."
+   ]
+  }
+ },
+ "P3492-Q097": {
+  "motivo": "recorte conferido: primeira linha estava sem espaços ('Umaimportanteteoria...'): corrigida; rodapé 'CADERNO 1 AZUL' fora",
+  "statement_sub": [
+   [
+    "Umaimportanteteoriacientífica,comsuportenasrelações",
+    "Uma importante teoria científica, com suporte nas relações"
+   ]
+  ],
+  "apos_alternativas": ""
+ },
+ "P3492-Q110": {
+  "motivo": "recorte conferido: faltava a equação NH4+ + OH- ⇌ NH3 + H2O (símbolo desenhado): inserida; fonte sem o rodapé 'CN 2º DIA'",
+  "statement_sub": [
+   [
+    "transformação do amônio em amônia\\.",
+    "transformação do amônio em amônia.\n\n\\(\\text{NH}_4^+ + \\text{OH}^- \\rightleftharpoons \\text{NH}_3 + \\text{H}_2\\text{O}\\)"
+   ]
+  ],
+  "fontes": [
+   "Disponível em: https://ainfo.cnptia.embrapa.br. Acesso em: 19 jun. 2024. (adaptado)"
+  ]
+ },
+ "P3492-Q119": {
+  "motivo": "recorte conferido: texto e alternativas corretos; só sobrava o rodapé 'CADERNO 1 AZUL' na alternativa E (retirado)",
+  "alt_sub": {
+   "E": [
+    "\\s*CADERNO 1 AZUL\\Z",
+    ""
+   ]
+  }
+ },
+ "P3492-Q127": {
+  "motivo": "recorte conferido: texto e alternativas corretos; só sobrava o rodapé 'CADERNO 1 AZUL' na alternativa E (retirado)",
+  "alt_sub": {
+   "E": [
+    "\\s*CADERNO 1 AZUL\\Z",
+    ""
+   ]
+  }
+ },
+ "P3492-Q133": {
+  "motivo": "recorte conferido: texto e alternativas corretos; rodapé 'CADERNO 1 AZUL' fora",
+  "apos_alternativas": ""
+ },
+ "P3492-Q153": {
+  "motivo": "recorte conferido: fórmula I = 1/(4π)·φ (símbolos (cid:)) corrigida; tabela de fluxo luminoso conferida célula a célula",
+  "statement_sub": [
+   [
+    "I = \\\\\\(\\\\frac\\{1\\}\\{4\\(cid:29\\)\\}\\\\\\) • \\(cid:28\\), em que φ",
+    "\\(I = \\frac{1}{4\\pi} \\cdot \\phi\\), em que φ"
+   ]
+  ]
+ },
+ "P3492-Q162": {
+  "motivo": "recorte conferido: função h(x) = k·x^(log b / log 2) reescrita em KaTeX (expoente em fração desenhada); resto conferido",
+  "statement_sub": [
+   [
+    "h\\(x\\) = k • x<sup>\\\\\\(\\\\frac\\{logb\\}\\{log\\\\,2\\}\\\\\\)</sup>",
+    "\\(h(x) = k \\cdot x^{\\frac{\\log b}{\\log 2}}\\)"
+   ]
+  ]
+ },
+ "P3473-Q140": {
+  "motivo": "recorte conferido: alternativas A, B, D, E eram desenhos (tabelas vazias): recortadas como imagem; C já era imagem; rodapé 'MT 2º DIA' fora do enunciado",
+  "statement_sub": [
+   [
+    "MT 2<sup>o</sup> DIA  \\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "D": "{{imgx:3}}",
+   "E": "{{imgx:4}}"
+  },
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q140_A.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q140_B.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q140_D.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q140_E.png"
+  ]
+ },
+ "P3473-Q159": {
+  "motivo": "recorte conferido: enunciado, as duas tabelas (A-D e X-Y-Z com nova média) e alternativas conferidos; rodapé 'MT 2º DIA CADERNO' fora",
+  "apos_alternativas": ""
+ },
+ "P3473-Q178": {
+  "motivo": "recorte conferido: tabela do lucro conferida; as imagens dos 5 gráficos vinham cortadas (o rótulo 'Lucro' de cada gráfico ficava na imagem anterior): refeitas coladas na ordem certa; rodapé 'MT 2º DIA' fora",
+  "statement_sub": [
+   [
+    "MT 2<sup>o</sup> DIA  \\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q178_A.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q178_B.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q178_C.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q178_D.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q178_E.png"
+  ]
+ },
+ "P3479-Q094": {
+  "motivo": "tabela e texto conferidos no recorte (rendimentos 9 680 e 10 520; alternativas A-E): sem mudança"
+ },
+ "P3479-Q116": {
+  "motivo": "tabela conferida no recorte (materiais I-V, resistência e temperatura): sem mudança"
+ },
+ "P3479-Q111": {
+  "motivo": "recorte conferido: fórmulas da tabela estavam quebradas ('Na S 2', 'NaS 2'): corrigidas para Na₂S",
+  "statement_sub": [
+   [
+    "Normal tratada com Na S 2",
+    "Normal tratada com Na<sub>2</sub>S"
+   ],
+   [
+    "Concentrada tratada com NaS 2",
+    "Concentrada tratada com Na<sub>2</sub>S"
+   ]
+  ]
+ },
+ "P3479-Q122": {
+  "motivo": "recorte conferido: equações do quadro estavam embaralhadas (índices soltos): refeitas; texto conferido",
+  "statement_sub": [
+   [
+    "(?s)\\| Decomposição do carbonato de magnésio \\|.*?\\|\\n(?=\\nConsidere)",
+    "| Decomposição do carbonato de magnésio | MgCO<sub>3</sub>(s) → MgO(s) + CO<sub>2</sub>(g) |\n| Descarbonatação | CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g) |\n| Formação do silicato dicálcico | 2 CaO(s) + SiO<sub>2</sub>(s) → 2 CaO · SiO<sub>2</sub>(s) |\n| Formação do silicato tricálcico | 3 CaO(s) + SiO<sub>2</sub>(s) → 3 CaO · SiO<sub>2</sub>(s) |\n"
+   ]
+  ]
+ },
+ "P3479-Q142": {
+  "motivo": "recorte conferido: cabeçalho da tabela estava quebrado ('pre | t | o e branco') e com colunas vazias: tabela refeita (3 colunas); 5 gráficos conferidos (A=degraus 11-9-7-5 está na imagem 2 etc.); rodapé 'MT 2º DIA CADERNO 2 AMARELO' fora da alternativa C",
+  "statement_sub": [
+   [
+    "(?s)\\| \\*\\*Tiragem de 1 000 cópias\\*\\* \\|.*?\\| 4<sup>a</sup> \\| 4 \\|[^\\n]*\\|",
+    "| **Tiragem de 1 000 cópias** | **Preço por exemplar preto e branco (R$)** | **Preço por exemplar colorido (R$)** |\n|---|---|---|\n| 1<sup>a</sup> | 8 | 11 |\n| 2<sup>a</sup> | 7 | 9 |\n| 3<sup>a</sup> | 5 | 7 |\n| 4<sup>a</sup> | 4 | 5 |"
+   ]
+  ],
+  "alt_sub": {
+   "C": [
+    "MT 2<sup>o</sup> DIA CADERNO 2 AMARELO\\n\\n",
+    ""
+   ]
+  }
+ },
+ "P3479-Q151": {
+  "motivo": "recorte conferido: a imagem do gráfico vinha cortada (sem o eixo dos dias 1-12 e o 0): refeito como recorte do gráfico inteiro; números do eixo soltos ('0 1 2 ... 12 Dia') saem do texto; tabela de classificação conferida",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n0 1 2 3 4 5 6 7 8 9 10 11 12\\n\\nDia",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3479-Q151_graf.png"
+  ]
+ },
+ "P3479-Q169": {
+  "motivo": "recorte conferido: tabela de massas conferida; frase quebrada ('√2 / e √5') reunida; rodapé 'MT 2º DIA CADERNO' retirado da alternativa E",
+  "statement_sub": [
+   [
+    "aproximado de \\\\\\(\\\\sqrt\\{2\\}\\\\\\)\\n\\ne \\\\\\(\\\\sqrt\\{5\\}\\\\\\), respectivamente\\.",
+    "aproximado de \\(\\sqrt{2}\\) e \\(\\sqrt{5}\\), respectivamente."
+   ]
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*MT 2<sup>o</sup> DIA CADERNO\\Z",
+    ""
+   ]
+  }
+ },
+ "P3479-Q177": {
+  "motivo": "tabela e texto conferidos no recorte (propostas I-V): sem mudança"
+ },
+ "P3492-Q123": {
+  "motivo": "recorte conferido: unidades do calor específico perderam o sobrescrito (g–1, °C–1) e 'Pedra- -sabão' estava com hífen duplicado: corrigidos",
+  "statement_sub": [
+   [
+    "g–1 · °C–1\\)",
+    "g<sup>–1</sup> · °C<sup>–1</sup>)"
+   ],
+   [
+    "Pedra- -sabão",
+    "Pedra-sabão"
+   ]
+  ]
+ },
+ "P3492-Q136": {
+  "motivo": "recorte conferido: letra 'ĩ' (til) estava maiúscula 'Ĩ' nas palavras guarani (peteĩ, mokoĩ, niruĩ): corrigida; imagens 1-5 eram a página inteira (letras A-E) e saíram",
+  "texto_sub": [
+   [
+    "Ĩ",
+    "ĩ"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "alt_sub": {
+   "A": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "B": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "C": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "D": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ],
+   "E": [
+    "\\n\\n\\{\\{img:\\d\\}\\}",
+    ""
+   ]
+  }
+ },
+ "P3473-Q143": {
+  "motivo": "recorte conferido: enunciado e alternativas conferidos; o texto depois das alternativas era só o rodapé da página ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3473-Q175": {
+  "motivo": "recorte conferido: enunciado e alternativas conferidos; o texto depois das alternativas era só o rodapé da página ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3479-Q153": {
+  "motivo": "recorte conferido: enunciado e alternativas conferidos; o texto depois das alternativas era só o rodapé da página ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3479-Q156": {
+  "motivo": "recorte conferido: enunciado e alternativas conferidos; o texto depois das alternativas era só o rodapé da página ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3479-Q161": {
+  "motivo": "recorte conferido: enunciado e alternativas conferidos; o texto depois das alternativas era só o rodapé da página ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3479-Q176": {
+  "motivo": "recorte conferido: enunciado e alternativas conferidos; o texto depois das alternativas era só o rodapé da página ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3479-Q143": {
+  "motivo": "recorte conferido: enunciado, figuras e alternativas conferidos (a legenda 'Cuboctaedro' é rótulo da figura e fica no texto); o texto depois das alternativas era só o rodapé ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3479-Q146": {
+  "motivo": "recorte conferido: enunciado, figuras e alternativas conferidos (a legenda 'Cuboctaedro' é rótulo da figura e fica no texto); o texto depois das alternativas era só o rodapé ('MT 2º DIA ...'): retirado",
+  "apos_alternativas": ""
+ },
+ "P3473-Q165": {
+  "motivo": "recorte conferido: enunciado, pacotes I-III e alternativas conferidos; rodapé 'MT 2º DIA' (texto depois das alternativas) retirado",
+  "apos_alternativas": ""
+ },
+ "P3472-Q001-ING": {
+  "motivo": "recorte conferido: o poema de Emily Dickinson estava quase todo faltando (só 4 versos soltos) e a pergunta ('No poema de Emily Dickinson...') também: reescritos do recorte; alternativas A-E desenhadas transcritas; imagens 1-5 (página inteira) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "“Hope” is the thing with feathers –  \nThat perches in the soul –  \nAnd sings the tune without the words –  \nAnd never stops – at all –\n\nAnd sweetest – in the Gale – is heard –  \nAnd sore must be the storm –  \nThat could abash the little Bird  \nThat kept so many warm –\n\nI’ve heard it in the chillest land –  \nAnd on the strangest Sea –  \nYet – never – in Extremity,  \nIt asked a crumb – of me.\n\n{{fonte:1}}\n\nNo poema de Emily Dickinson, as palavras “sore”, “storm” e “abash” revelam, por parte do eu lírico, uma"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "impressão de que a esperança é inabalável, mesmo diante de uma perturbação."
+   ],
+   [
+    "B",
+    "simpatia pela ideia de que a esperança soluciona as situações ruins vivenciadas."
+   ],
+   [
+    "C",
+    "definição de esperança como algo que está presente nos bons e nos maus momentos."
+   ],
+   [
+    "D",
+    "percepção da esperança a partir do seu constante ressurgimento em meio a turbulências."
+   ],
+   [
+    "E",
+    "expectativa de que a esperança seja capaz de manter as pessoas confiantes em si mesmas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3473-Q095": {
+  "motivo": "recorte conferido: a reação (óleo + n H2 -> margarina, com 'Catalisador') estava em 2 imagens + texto solto: refeita como um recorte só; alternativas conferidas",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}.*?Catalisador",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q095_reacao.png"
+  ]
+ },
+ "P3473-Q098": {
+  "motivo": "recorte conferido: a imagem trazia só parte do espectro (faltavam os números de onda 15 237, 20 570, 23 039...) e os rótulos cm–1/nm ficavam soltos: refeita como recorte da figura inteira",
+  "statement_sub": [
+   [
+    "\\n\\ncm<sup>–1</sup>\\n\\nnm\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q098_espectro.png"
+  ]
+ },
+ "P3473-Q109": {
+  "motivo": "recorte conferido: o esquema da estação de tratamento (A-F com legendas) vinha cortado em imagem errada e as alternativas A-E estavam desenhadas: figura refeita como recorte, enunciado completado e alternativas transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A coleta e o tratamento de esgoto fazem parte dos serviços de saneamento. A finalidade da coleta é levar o esgoto para longe das residências, enquanto o tratamento é diminuir a carga poluidora para ela retornar à natureza sem causar prejuízos ao meio ambiente. […]\n\nConfira, a seguir, as principais etapas do processo de tratamento de esgoto.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nCaso a etapa D não ocorra de forma eficiente, espera-se que os corpos-d'água que recebem esse esgoto tenham um aumento na"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "solubilização dos sais minerais."
+   ],
+   [
+    "B",
+    "concentração hidrogeniônica."
+   ],
+   [
+    "C",
+    "população do fitoplâncton."
+   ],
+   [
+    "D",
+    "disponibilidade de cloro ativo."
+   ],
+   [
+    "E",
+    "quantidade de oxigênio dissolvido."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q109_fig.png"
+  ]
+ },
+ "P3473-Q110": {
+  "motivo": "recorte conferido: faltavam os textos I e II e a pergunta; a figura da teia alimentar vinha em imagem cortada: refeita como recorte; alternativas A-D desenhadas transcritas (E já estava certa)",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**TEXTO I**\n\nAs espécies que vivem em um mesmo ambiente estão ligadas entre si, como elos de uma grande corrente. O motivo que as une é o alimento: uns servem de alimento aos outros, transferindo-lhes a matéria que forma seus corpos e a energia que acumulam para realizar as suas funções vitais.\n\n{{fonte:1}}\n\n**TEXTO II**\n\nVeja o esquema a seguir, que representa uma teia alimentar.\n\n{{imgx:1}}\n\nUma situação que pode prejudicar diretamente a transferência de energia entre os níveis tróficos na teia alimentar apresentada é a"
+   ]
+  ],
+  "alternativas": {
+   "A": "diminuição da competição por recursos entre os organismos.",
+   "B": "aumento da quantidade de bactérias nitrificantes no solo.",
+   "C": "redução da população de lebres e ratos locais.",
+   "D": "ocorrência de fluxo gênico entre populações de corujas."
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q110_teia.png"
+  ]
+ },
+ "P3473-Q114": {
+  "motivo": "recorte conferido: os dois mapas (texto I e II, com escala de cores e legenda) vinham em imagens cortadas: refeitos como recortes; legendas dos mapas e pergunta transcritas; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**TEXTO I**\n\n{{imgx:1}}\n\nIncidência solar na América do Sul (à esquerda) e na África (à direita)\n\n{{fonte:1}}\n\n**TEXTO II**\n\n{{imgx:2}}\n\nPotencial hidrelétrico na América do Sul (à esquerda) e na África (à direita)\n\n{{fonte:2}}\n\nCom base nos textos, as regiões mais propícias à geração de energia elétrica por meio de energia cinética ficam localizadas no"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "nordeste da América do Sul."
+   ],
+   [
+    "B",
+    "norte da África."
+   ],
+   [
+    "C",
+    "sul da América do Sul."
+   ],
+   [
+    "D",
+    "leste da África."
+   ],
+   [
+    "E",
+    "noroeste da América do Sul."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q114_mapa1.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q114_mapa2.png"
+  ]
+ },
+ "P3473-Q124": {
+  "motivo": "recorte conferido: faltava o começo do enunciado, a tabela de coeficientes e o parágrafo final; reescritos do recorte; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A restauração dental é um procedimento odontológico essencial que visa restaurar a forma, a função e a estética de dentes danificados por cáries, fraturas, desgaste ou outras circunstâncias. Um estudo avaliou as propriedades mecânicas e físicas de cinco materiais restauradores dentais: Amálgama, Addent 12, Addent 35, Dakor e Adaptic. Um dilatômetro com câmara de quartzo foi utilizado para avaliar a expansão térmica linear desses materiais. Os resultados obtidos em relação aos coeficientes de dilatação linear são mostrados na tabela a seguir.\n\n| **Material** | **Coeficiente de dilatação linear (°C<sup>–1</sup>)** |\n|---|---|\n| Amálgama | \\(28 \\cdot 10^{-6}\\) |\n| Addent 12 | \\(43 \\cdot 10^{-6}\\) |\n| Dakor | \\(50 \\cdot 10^{-6}\\) |\n| Adaptic | \\(22 \\cdot 10^{-6}\\) |\n| Addent 35 | \\(45 \\cdot 10^{-6}\\) |\n\nConsidere que o coeficiente de expansão térmica linear da estrutura dental corresponde a \\(11{,}4 \\cdot 10^{-6}\\) °C<sup>–1</sup>.\n\nPara realizar uma restauração que garanta a máxima integridade física dos dentes quando expostos a grandes variações de temperatura, um dentista deve utilizar o material"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Adaptic."
+   ],
+   [
+    "B",
+    "Dakor."
+   ],
+   [
+    "C",
+    "Amálgama."
+   ],
+   [
+    "D",
+    "Addent 12."
+   ],
+   [
+    "E",
+    "Addent 35."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3473-Q134": {
+  "motivo": "recorte conferido: enunciado estava vazio e as estruturas (MES, LAS, CPC, NALS, DDAC) vinham em imagens cortadas: texto transcrito, figura refeita como recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os produtos de limpeza utilizados cotidianamente, como o sabão em pó e o detergente, podem causar danos ao meio ambiente, pois contêm compostos tensoativos – substâncias que ajudam a dissolver a sujeira – que poluem os mananciais à medida que se acumulam nos ecossistemas. Contudo, alguns tensoativos podem apresentar em suas moléculas um grupamento que sofra o processo de hidrólise, gerando, assim, um menor impacto ambiental. Nesse processo, as substâncias se decompõem e produzem álcool metílico e uma substância com um grupamento carboxila.\n\nA seguir está representada a estrutura de alguns tensoativos.\n\n{{imgx:1}}\n\nQual substância tensoativa deve ser utilizada para produzir um sabão que promova menores problemas ambientais?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "NALS."
+   ],
+   [
+    "B",
+    "CPC."
+   ],
+   [
+    "C",
+    "MES."
+   ],
+   [
+    "D",
+    "LAS."
+   ],
+   [
+    "E",
+    "DDAC."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3473-Q134_estruturas.png"
+  ]
+ },
+ "P3473-Q135": {
+  "motivo": "recorte conferido: o texto-base estava quase todo faltando (só 2 pedaços de linhas) e a pergunta também: reescritos do recorte; alternativas A-E desenhadas transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A partir de repetidos cruzamentos entre plantas da mesma espécie, novas culturas são originadas até se chegar a uma com quantidade de micronutrientes suficientes para integrar o seleto grupo de cultivares que irão servir de forma eficiente no combate à deficiência alimentar [...]. Maria Cristina Paes, pesquisadora da Embrapa Milho e Sorgo e membro da equipe que desenvolveu a primeira variedade de milho biofortificado (BRS 4104), explica: “Como encontramos variabilidade no nosso banco de germoplasma, conseguimos trabalhar com o melhoramento tradicional. Foram sete anos de pesquisa para selecionar em cada ciclo as espigas de milho com maior concentração de carotenoides e pró-vitamina A até chegarmos no BRS 4104”.\n\n{{fonte:1}}\n\nConsiderando apenas as especificações dadas no texto, a variedade BRS 4104 possui os nutrientes mais indicados para evitar problemas de saúde como o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "cegueira noturna."
+   ],
+   [
+    "B",
+    "hipotireoidismo."
+   ],
+   [
+    "C",
+    "escorbuto."
+   ],
+   [
+    "D",
+    "osteoporose."
+   ],
+   [
+    "E",
+    "anemia ferropriva."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3473-Q168": {
+  "motivo": "recorte conferido: a tabela da pirâmide alimentar (8 grupos) e o pedido final estavam faltando: transcritos; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A pirâmide alimentar foi criada nos Estados Unidos no início da década de 1990. Como os hábitos de consumo alimentar entre as pessoas são diferentes, nutricionistas brasileiros montaram uma pirâmide alimentar adaptada à realidade local. A pirâmide brasileira é dividida em 8 grupos de alimentos. A tabela a seguir reúne esses grupos, a quantidade de calorias por porção e o número de porções diárias.\n\n**Pirâmide alimentar**\n\n| Grupo | Tipos de alimentos | Calorias por porção (kcal) | Número de porções diárias |\n|---|---|---|---|\n| 1 | Cereais, pães, raízes e tubérculos | 150 | 8 |\n| 2 | Hortaliças | 15 | 3 |\n| 3 | Frutas e sucos de frutas | 70 | 3 |\n| 4 | Leites, queijos e iogurtes | 120 | 3 |\n| 5 | Carnes e ovos | 130 | 2 |\n| 6 | Leguminosas | 55 | 1 |\n| 7 | Óleos e gorduras | 120 | 2 |\n| 8 | Açúcares, balas, chocolates e salgadinhos | 80 | 2 |\n\n{{fonte:1}}\n\nAo analisar os hábitos de um de seus pacientes, um nutricionista recomendou, com base na pirâmide alimentar, que metade das porções dos grupos 7 e 8 fossem trocadas por uma porção do grupo 2 e outra do 3.\n\nCom base nas modificações sugeridas, o consumo diário de calorias desse paciente foi reduzido em"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "285 kcal."
+   ],
+   [
+    "B",
+    "200 kcal."
+   ],
+   [
+    "C",
+    "115 kcal."
+   ],
+   [
+    "D",
+    "145 kcal."
+   ],
+   [
+    "E",
+    "400 kcal."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3473-Q180": {
+  "motivo": "recorte conferido: gráfico de vantagens (Abertura/Meio do jogo/Finais, eixo de equilíbrio) correto; o 'copyright' no lugar da fonte e o rodapé 'MT 2º DIA CADERNO 2 AMARELO' não fazem parte da questão: retirados",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": [],
+  "apos_alternativas": ""
+ },
+ "P3478-Q002-ESP": {
+  "motivo": "recorte conferido: o poema 'El hijo de la extranjera' estava quase todo faltando (só 5 linhas soltas) e o fim da pergunta também: reescritos do recorte; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**El hijo de la extranjera**\n\nEtiquetan a vuestros hijos como inmigrantes  \nde segunda generación, los ponen en duda  \ncritican su ceceo frente a vuestro seseo,  \nenjuician su morena piel latina:  \nEnserio, ¿tú español? JA, JA ¿De dónde?  \nSi me da igual que hayas nacido aquí  \nque hayas sido educado en un colegio  \nbilingüe y público de alguna zona  \nobrera de Madrid. No representas  \nnuestra bandera, pitas nuestro himno  \ny no escribes españa con mayúscula.\n\nTú no eres español,  \naunque hayas celebrado el gol de Iniesta  \ncomo uno de los nuestros.\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nAo abordar a vivência de imigrantes hispano-americanos na Espanha, o eu lírico utiliza a ironia para apontar a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "apatia espanhola diante dos descendentes de imigrantes."
+   ],
+   [
+    "B",
+    "resistência à incorporação de novas culturas e idiomas."
+   ],
+   [
+    "C",
+    "dificuldade de integração entre as diferentes tradições da cultura latina."
+   ],
+   [
+    "D",
+    "discriminação linguística e cultural enfrentada socialmente."
+   ],
+   [
+    "E",
+    "segregação educacional experienciada por crianças latino-americanas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q005-ESP": {
+  "motivo": "recorte conferido: a letra da canção 'Hijos del Cañaveral' e a pergunta estavam quase todas faltando: reescritas do recorte; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Hijos del Cañaveral**\n\n[…]  \nSomos hermanos del mismo horizonte  \nTodos nos criamos en la falda del monte\n\nCrecimos, pero pa' que otro se aproveche  \nSomos un pueblo con dientes de leche  \nLos hijos del trabajo sin merienda  \nLa limonada para el capataz de la hacienda\n\nTodo lo que sobrevive  \nSomos la caña fermentada del Caribe  \nPero aunque la historia nos azota  \nSomos como una botella de vidrio que flota\n\n[…]  \nAprendimos a caminar hace rato  \nCon un pie descalzo y el otro con zapato  \n[…]\n\nHijos del Cañaveral  \nNunca se nos cae la pava  \nEsta raza siempre es brava  \nAunque sople el temporal  \n[…]\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nResidente é um *rapper* porto-riquenho cujas composições abordam temáticas sociais. Na canção “Hijos del Cañaveral”, o título e o conteúdo da letra têm a finalidade de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "refletir sobre a indiferença da sociedade diante da pobreza dos imigrantes."
+   ],
+   [
+    "B",
+    "focalizar a classe dominante como favorecida pela manutenção dos ciclos."
+   ],
+   [
+    "C",
+    "ressignificar a trajetória sócio-histórica que forma a identidade nacional."
+   ],
+   [
+    "D",
+    "denunciar a situação precária das crianças que trabalham em canaviais."
+   ],
+   [
+    "E",
+    "retratar as lutas trabalhistas protagonizadas pela classe operária."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q007": {
+  "motivo": "recorte conferido: o cartaz 'Floresta faz a diferença' e a pergunta ('Nesse cartaz de divulgação...') estavam em imagens cortadas/faltando: cartaz refeito como recorte, pergunta completa; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nNesse cartaz de divulgação, a articulação entre o *slogan* da campanha e os elementos não verbais tem o propósito de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "indicar as formas de controle da interferência humana na natureza."
+   ],
+   [
+    "B",
+    "orientar o interlocutor sobre como denunciar os crimes ambientais."
+   ],
+   [
+    "C",
+    "conscientizar o público sobre o futuro do meio ambiente."
+   ],
+   [
+    "D",
+    "evidenciar o impacto da devastação na paisagem natural."
+   ],
+   [
+    "E",
+    "destacar os efeitos da presença de biodiversidade para o ser humano."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3478-Q007_cartaz.png"
+  ]
+ },
+ "P3478-Q010": {
+  "motivo": "recorte conferido: a letra do samba-enredo (4 estrofes) e a pergunta estavam quase todas faltando: reescritas do recorte; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Brasil, meu nego  \nDeixa eu te contar  \nA história que a História não conta  \nO avesso do mesmo lugar  \nNa luta é que a gente se encontra\n\nBrasil, meu dengo  \nA Mangueira chegou  \nCom versos que o livro apagou  \nDesde 1500 tem mais invasão do que descobrimento  \nTem sangue retinto pisado  \nAtrás do herói emoldurado  \nMulheres, tamoios, mulatos  \nEu quero um país que não está no retrato\n\nBrasil, o teu nome é Dandara  \nE a tua cara é de Cariri  \nNão veio do céu  \nNem das mãos de Isabel  \nA liberdade é um dragão no mar de Aracati\n\nSalve os caboclos de julho  \nQuem foi de aço nos anos de chumbo  \nBrasil, chegou a vez  \nDe ouvir as Marias, Mahins, Marielles, malês\n\n{{fonte:1}}\n\nA letra desse samba-enredo busca conscientizar o público com relação a uma perspectiva sobre a história do Brasil. Para alcançar esse objetivo, a estratégia empregada na letra é o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "exploração da dualidade entre descobrimento e invasão, mostrando uma perspectiva idealizada em relação aos eventos omitidos."
+   ],
+   [
+    "B",
+    "personificação da heterogeneidade identitária presente na história oficial, exemplificando com nomes de diferentes personalidades."
+   ],
+   [
+    "C",
+    "convite à renúncia a um estado de submissão aos colonizadores, ressaltando os impactos negativos dessa submissão para o progresso nacional."
+   ],
+   [
+    "D",
+    "destaque à importância do patrimônio histórico imaterial, indicando a relevância dele para a compreensão da formação do Brasil colonial."
+   ],
+   [
+    "E",
+    "ênfase à necessidade de reconhecimento da diversidade étnico-cultural, evidenciando que ela é negligenciada em alguns registros históricos convencionais."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q012": {
+  "motivo": "recorte conferido: faltavam o título 'Esportes de invasão', o começo do texto e a pergunta: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Esportes de invasão**\n\nPara a disputa desses esportes, existem duas equipes que possuem uma meta a ser defendida e a meta do adversário para ser invadida e atacada, a fim de computar pontos. A transição de ataque para defesa acontece a todo momento. A manutenção da posse de bola é de suma importância para a eficiência do ataque, e, nesse momento, a defesa deve se posicionar da maneira mais adequada para retomar a posse da bola e passar a atacar. As metas a serem defendidas e/ou atacadas estão sempre posicionadas nas linhas de fundo dos campos ou quadras retangulares, características desses esportes. Exemplos: basquetebol, corfebol, *floorball*, [...], futebol, futsal, futebol americano, handebol, hóquei na grama, *lacrosse*, polo aquático, rúgbi etc.\n\n{{fonte:1}}\n\nCom base na leitura do texto, pode-se concluir que esse tipo de esporte prioriza a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "velocidade de alcance das metas pelos participantes."
+   ],
+   [
+    "B",
+    "alternância de movimentos entre ataque e defesa."
+   ],
+   [
+    "C",
+    "atuação da defesa na obstrução dos ataques."
+   ],
+   [
+    "D",
+    "manutenção da posse de bola por mais tempo."
+   ],
+   [
+    "E",
+    "eficiência dos lances de retomada de bola ou outros objetos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q017": {
+  "motivo": "recorte conferido: a peça publicitária (assédio em transporte público) vinha em imagem cortada e a pergunta estava incompleta: peça refeita como recorte, pergunta completada; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nEssa peça de uma campanha educativa faz um alerta para um problema social recorrente no transporte público ao"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "expor o sofrimento das vítimas de assédio nos transportes públicos."
+   ],
+   [
+    "B",
+    "apresentar as consequências sociais negativas de se praticar assédio."
+   ],
+   [
+    "C",
+    "denunciar que o assédio é naturalizado entre o público masculino."
+   ],
+   [
+    "D",
+    "incentivar a denúncia de assédio por quem testemunha a situação."
+   ],
+   [
+    "E",
+    "sugerir que quem ignora o assédio também é considerado agressor."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3478-Q017_peca.png"
+  ]
+ },
+ "P3478-Q020": {
+  "motivo": "recorte conferido: a foto de Liu Bolin vinha em imagem cortada (refeita como recorte) e faltavam o texto II e a pergunta: reescritos do recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**TEXTO I**\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n{{fonte:2}}\n\n**TEXTO II**\n\nQuando as casas de centenas de pessoas foram demolidas pelo governo chinês para as obras dos Jogos Olímpicos – incluindo o vilarejo de artistas de Suo Jiacun –, Liu Bolin realizou um protesto que consistia em pintar suas roupas e seu corpo de tal modo que elas se fundissem às ruínas das demolições. Com um minucioso e demorado trabalho de pintura – alguns durando até 10 horas – e um adequado estudo do registro fotográfico, surgiu desse acontecimento a primeira foto da série *Hiding in the City*. [...] É necessária uma atenção maior para encontrar o artista (reduzido a um volume e a uma silhueta), escondido não só pelas ruínas, mas também pelo poder simbólico de uma imagem e pelo excesso de informações que competem entre si para colonizar nossos olhos, impedindo-nos de enxergar algum sujeito silenciado ali presente.\n\n{{fonte:3}}\n\nNa série *Hiding in the City*, de Liu Bolin, o diálogo entre a arte e a provocação social manifesta-se na"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "invisibilidade expressa pela conjugação do artista com o cenário."
+   ],
+   [
+    "B",
+    "ressignificação do corpo humano devido à harmonia cenográfica."
+   ],
+   [
+    "C",
+    "redução do elemento urbano frente ao destaque à pintura corporal."
+   ],
+   [
+    "D",
+    "identidade pessoal ressaltada pela expressividade física do artista."
+   ],
+   [
+    "E",
+    "crítica cultural ressaltada pelo contraste entre tradição e urbanização."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3478-Q020_foto.png"
+  ]
+ },
+ "P3478-Q022": {
+  "motivo": "recorte conferido: o texto-base (7 parágrafos sobre IA generativa) e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se você já incorpora ferramentas generativas de IA como o ChatGPT no seu fluxo de trabalho, provavelmente notou algo bastante interessante: embora a IA possa ajudar a escrever ou codificar ou ilustrar com mais eficiência, dá muito mais trabalho moldar o resultado final em algo que se pareça com o que você teria criado por si só.\n\nAssim, a IA generativa faz com que os usuários se deparem com um grande dilema: para maximizar as vantagens em termos de eficiência, será necessário sacrificar parte da “fidelidade” do resultado final, ou seja, o quão fiel ou exato ela se adere ao seu estilo ou perspectiva.\n\n“Se o objetivo for trabalhar mais rápido e aumentar a produtividade, então, de alguma forma, você deixa algo de fora por questão de velocidade”, revela Sébastien Martin, professor-assistente de economia gerencial e ciências da decisão.\n\nEm uma nova pesquisa com seus colegas Francisco Castro e Jian Gao, da UCLA, Martin descobriu que o uso da IA para a criação de conteúdo aumenta a homogeneidade do que produzimos coletivamente, mesmo se tentarmos personalizar a produção. Além disso, o conteúdo gerado também herdará os preconceitos que a IA possa ter adquirido durante o processo de treinamento. Em outras palavras, os gostos e preconceitos de alguns funcionários de empresas de IA podem, em última análise, permear toda a sociedade. A pesquisa também descobriu que tais efeitos serão cada vez maiores à medida que a produção gerada por IA for usada para treinar a próxima geração de IA.\n\nEm compensação, o estudo sugere que a criação de ferramentas interativas de IA que incentivam a contribuição do usuário e facilitam as edições manuais pode evitar o pior desses resultados finais.\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nAo apresentar as limitações advindas dos padrões de linguagem da tecnologia de inteligência artificial generativa, o texto enfatiza o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "importância do aperfeiçoamento contínuo por parte dos desenvolvedores."
+   ],
+   [
+    "B",
+    "possibilidade de reproduzir conteúdos incertos por meio da IA."
+   ],
+   [
+    "C",
+    "dilema em torno da falta de singularidade dos conteúdos produzidos."
+   ],
+   [
+    "D",
+    "aspecto inofensivo de preconceitos gerados por meio da tecnologia."
+   ],
+   [
+    "E",
+    "discussão sobre a homogeneização de fluxos de trabalho no ambiente virtual."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q026": {
+  "motivo": "recorte conferido: o soneto de Raimundo Correia estava faltando quase inteiro (só 1 verso) e a fonte também: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Esbraseia o Ocidente na agonia  \nO sol... Aves em bandos destacados,  \nPor céus de ouro e púrpura raiados,  \nFogem... Fecha-se a pálpebra do dia...\n\nDelineiam-se além da serranja  \nOs vértices de chamas aureolados,  \nE em tudo, em torno, esbatem derramados  \nUns tons suaves de melancolia.\n\nUm mundo de vapores no ar flutua...  \nComo uma informe nódoa avulta e cresce  \nA sombra à proporção que a luz recua.\n\nA natureza apática esmaece...  \nPouco a pouco, entre as árvores, a lua  \nSurge trêmula, trêmula.... Anoitece.\n\n{{fonte:1}}\n\nO poema faz uso de recursos de linguagem que geram uma expressividade central baseada na ideia de"
+   ]
+  ],
+  "fontes": [
+   "CORREIA, Raimundo. *Poesia*. Rio de Janeiro: Agir, 1958."
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "rapidez na passagem do tempo, promovendo uma reflexão sobre a efemeridade da vida."
+   ],
+   [
+    "B",
+    "prevalência de tons luminosos, sugerindo um estado psicológico de alegria e vivacidade."
+   ],
+   [
+    "C",
+    "personificação da natureza, atribuindo a esta emoções e características fantásticas."
+   ],
+   [
+    "D",
+    "transição temporal, evocando uma atitude contemplativa e uma alusão à melancolia."
+   ],
+   [
+    "E",
+    "configuração da paisagem em tons suaves, remetendo à calmaria presente no amanhecer."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q037": {
+  "motivo": "recorte conferido: o texto-base sobre o Funk Orquestra estava faltando quase todo e a pergunta também: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O *funk* é clássico, literalmente. A prova disso vem de dois grupos musicais: o Batida Clássica e o Funk Orquestra. Através deles, as barreiras sociais viram música e mostram pra gente que há muita beleza em unir dois ritmos que parecem extremos e que não deixam ninguém parado! O repertório do Funk Orquestra vai dos *hits* “Rap da felicidade” e “Nosso sonho” até “Vai malandra” e os “150BPM” do Baile da Gaiola, tudo isso regido pelo maestro Eder Paolozzi (violinista e regente titular da Orquestra Sinfônica Cesgranrio), junto com os *DJs* Fabio Tabach e Phabyo DJ (lenda do *funk*, do baile do Castelo das Pedras) e mais 15 jovens músicos, grande parte deles oriundos de projetos sociais de música sinfônica, das comunidades do Rio de Janeiro. “Nesse trabalho, podemos mostrar que a orquestra nem sempre precisa ser séria ou sisuda. No palco, nós nos libertamos do formalismo e tocamos sem roupas de gala, em pé e dançando”, disse em entrevista o maestro Eder Paolozzi.\n\n{{fonte:1}}\n\nO texto destaca uma produção contemporânea do cenário musical brasileiro que marca a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "correlação entre a arte e a especulação comercial contemporânea."
+   ],
+   [
+    "B",
+    "correspondência sonora entre instrumentos modernos e clássicos."
+   ],
+   [
+    "C",
+    "integração entre manifestações artísticas de origens distintas."
+   ],
+   [
+    "D",
+    "prevalência de elementos clássicos na música contemporânea."
+   ],
+   [
+    "E",
+    "sobreposição de manifestações artísticas populares às eruditas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q040": {
+  "motivo": "recorte conferido: o texto-base sobre exercício físico estava faltando e a pergunta também: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Não é uma mera casualidade o fato de tanta gente – 46% da população brasileira, por exemplo – não praticar nenhum exercício físico, mesmo ciente dos tantos benefícios que a prática traz para a saúde e o ânimo em geral. [...] Para Sherry Pagoto, professora de Medicina da Universidade de Massachusetts, em artigo publicado no portal *Psychology Today*, o mais difícil é conseguir superar a “rejeição psicológica” resultante de situações desconfortáveis vividas na própria experiência do exercício físico. Pagoto considera, porém, que o desconforto com essas situações seja algo temporário, e que o corpo humano se adapta às novas experiências, abrindo um leque de novas possibilidades e recompensas. Para ela, também é importante entender a realidade que cada pessoa vive. “A cultura e a educação têm um aspecto relevante na vida das pessoas na medida em que elas vão crescendo, amadurecendo”, diz Francos Marco. “Se você nunca viu ninguém da sua família ou de seu entorno praticar esporte e fazer exercício físico, vai ser difícil você se sentir propenso a praticar. Se for o contrário, é comum a criança incorporar isso como algo implícito para o resto de sua vida”.\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nCom base no texto, a prática de exercícios físicos"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "sofre influência tanto de fatores psicológicos quanto de aspectos culturais."
+   ],
+   [
+    "B",
+    "depende das aptidões físicas para que se torne um hábito."
+   ],
+   [
+    "C",
+    "provoca impactos psicológicos que superam os benefícios físicos."
+   ],
+   [
+    "D",
+    "tem como principal estímulo a busca por superar a rejeição psicológica."
+   ],
+   [
+    "E",
+    "determina as consequências da influência familiar no desenvolvimento infantil."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q043": {
+  "motivo": "recorte conferido: o cartaz 'Não fique em silêncio' vinha em imagem cortada e o enunciado estava vazio: cartaz refeito como recorte, enunciado e fonte (legenda) transcritos; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nNessa campanha de conscientização, os recursos verbais e não verbais reforçam a ideia de que"
+   ]
+  ],
+  "fontes": [
+   "Ministério da Saúde. Não fique em silêncio."
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "a exposição de preconceitos em hospitais é punível legalmente."
+   ],
+   [
+    "B",
+    "o apagamento das denúncias interfere no tratamento médico."
+   ],
+   [
+    "C",
+    "o aumento da discriminação causa danos à saúde mental."
+   ],
+   [
+    "D",
+    "a invisibilidade dos casos de discriminação causa prejuízos à sociedade."
+   ],
+   [
+    "E",
+    "o acompanhamento de queixas demanda suporte da população."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3478-Q043_cartaz.png"
+  ]
+ },
+ "P3478-Q057": {
+  "motivo": "recorte conferido: o texto-base (Hobsbawm) estava quase todo faltando e a pergunta também: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Nem os britânicos, que ainda se viam como uma potência mundial, nem os franceses, que sonhavam com uma França forte e uma Alemanha fraca e dividida, gostavam disso. Contudo, para os americanos, uma Europa efetivamente restaurada, parte da aliança militar antissoviética que era o complemento lógico do Plano Marshall – a Organização do Tratado do Atlântico Norte (Otan) de 1949 –, tinha de basear-se realisticamente na força econômica alemã, reforçada pelo rearmamento do país. O melhor que os franceses podiam fazer era entrelaçar os negócios alemães ocidentais e franceses de tal modo que o conflito entre os dois velhos adversários fosse impossível.\n\n{{fonte:1}}\n\nDe acordo com o texto, as negociações diplomáticas para a criação da aliança militar mencionada enfrentaram a resistência de países europeus devido à preocupação com a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "reconstituição de confrontos bélicos históricos."
+   ],
+   [
+    "B",
+    "fortificação de grupos de tendência socialista."
+   ],
+   [
+    "C",
+    "influência da política estadunidense no continente."
+   ],
+   [
+    "D",
+    "instauração de pactos entre países orientais."
+   ],
+   [
+    "E",
+    "tendência de homogeneização de nacionalidades."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q079": {
+  "motivo": "recorte conferido: o trecho da Constituição de 1891 (arts. 15, 16, 18) e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Constituição da República dos Estados Unidos do Brasil**\n\nArt. 15 – São órgãos da soberania nacional o Poder Legislativo, o Executivo e o Judiciário, harmônicos e independentes entre si.\n\nArt. 16 – O Poder Legislativo é exercido pelo Congresso Nacional, com a sanção do Presidente da República.\n\n§ 1º – O Congresso Nacional compõe-se de dois ramos: a Câmara dos Deputados e o Senado Federal.\n\n[...]\n\n§ 3º – Ninguém pode ser, ao mesmo tempo, Deputado e Senador.\n\n[...]\n\nArt. 18 – A Câmara dos Deputados e o Senado Federal trabalharão separadamente e, quando não se resolver o contrário, por maioria de votos, em sessões públicas. As deliberações serão tomadas por maioria de votos, achando-se presente, em cada uma, maioria absoluta de seus membros.\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nNo contexto de mudança política vivenciado no Brasil em fins do século XIX, o trecho do documento constitucional evidenciou a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "oficialização da laicidade nacional."
+   ],
+   [
+    "B",
+    "descentralização da gestão estatal."
+   ],
+   [
+    "C",
+    "valorização das camadas populares."
+   ],
+   [
+    "D",
+    "cessação de hierarquias administrativas."
+   ],
+   [
+    "E",
+    "consolidação das elites oligárquicas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3478-Q080": {
+  "motivo": "recorte conferido: o texto-base sobre a Revolta de Carrancas estava quase todo faltando e a pergunta também: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Revolta de Carrancas deu ao Haitianismo presente no Brasil maior realidade, aumentando o medo de o Brasil se tornar um novo Haiti, sendo exatamente nesse ponto que a lei de 10 de junho de 1835 se insere. Efetivamente, essa lei teve objetivo principal afastar da forma mais brutal possível quaisquer indícios de revolta escrava no Brasil, utilizando como meio para tanto a pena capital.\n\n{{fonte:1}}\n\nConforme o texto, a revolta apresentada motivou a elaboração de uma lei que previa o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "contenção de levantes separatistas."
+   ],
+   [
+    "B",
+    "dispersão das comunidades quilombolas."
+   ],
+   [
+    "C",
+    "aumento da repressão aos escravizados."
+   ],
+   [
+    "D",
+    "estabelecimento de uma abolição gradual."
+   ],
+   [
+    "E",
+    "burocratização dos processos de alforria."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3479-Q091": {
+  "motivo": "recorte conferido: o texto-base (alto-falantes ultrassônicos de Berkeley) e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Físicos da Universidade de Berkeley, nos Estados Unidos, construíram alto-falantes e microfones ultrassônicos leves. A novidade? Esses objetos permitem que seres humanos imitem a habilidade dos morcegos e dos golfinhos de se comunicar e medir distância e velocidade de objetos ao seu redor.\n\n{{fonte:1}}\n\nOs dispositivos citados no texto emitem e captam ondas"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "transversais, cuja velocidade varia quando refletidas em um obstáculo."
+   ],
+   [
+    "B",
+    "mecânicas, cuja velocidade depende do meio de propagação."
+   ],
+   [
+    "C",
+    "longitudinais, cuja frequência varia com a mudança do meio de propagação."
+   ],
+   [
+    "D",
+    "bidimensionais, cuja frequência depende da fonte que as produziu."
+   ],
+   [
+    "E",
+    "eletromagnéticas, cuja velocidade depende do comprimento de onda."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3479-Q092": {
+  "motivo": "recorte conferido: o enunciado e o quadro de massas (experimentos 1 e 2) estavam faltando: transcritos do recorte; alternativas A-E transcritas; imagens (recortes da página) saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sulfeto de ferro (II) é um sólido amarelo opaco de fórmula molecular FeS. Ele pode ser utilizado como suplemento para tratar doenças relacionadas à deficiência de ferro no organismo, como anemia ferropriva. Uma maneira de obter o sulfeto de ferro (II) com reagentes comuns é aquecer uma mistura de limalha de ferro e enxofre para ocorrer uma reação química com formação do composto desejado. O quadro a seguir mostra as massas dos compostos envolvidos em dois experimentos realizados com os reagentes mencionados anteriormente para obtenção de sulfeto de ferro (II).\n\n| Experimento | Massa de Fe | Massa de S | Massa de FeS | Excesso de Fe | Excesso de S |\n|---|---|---|---|---|---|\n| 1 | 30 g | 16 g | 44 g | 2 g | 0 |\n| 2 | 42 g | x g | y g | 0 | 1 g |\n\nA massa de sulfeto de ferro (II) no segundo experimento é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "66 g."
+   ],
+   [
+    "B",
+    "65 g."
+   ],
+   [
+    "C",
+    "63 g."
+   ],
+   [
+    "D",
+    "62 g."
+   ],
+   [
+    "E",
+    "70 g."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3479-Q105": {
+  "motivo": "recorte conferido: o gráfico (altura x tempo, curvas I e II) vinha sem o eixo y: refeito como recorte; a razão a_I/a_II e as alternativas A-E transcritas; imagens 2-6 (tiras da página) saem",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "no modo I\\Z",
+    "no modo I e no modo II, \\(\\frac{a_\\text{I}}{a_\\text{II}}\\), é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "4,00."
+   ],
+   [
+    "B",
+    "0,50."
+   ],
+   [
+    "C",
+    "1,00."
+   ],
+   [
+    "D",
+    "0,25."
+   ],
+   [
+    "E",
+    "2,00."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3479-Q105_graf.png"
+  ]
+ },
+ "P3479-Q123": {
+  "motivo": "recorte conferido: o texto-base sobre ventos solares e a pergunta estavam faltando quase todos: reescritos do recorte; alternativas A-E (potências de 10) transcritas em KaTeX; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Sol é uma estrela ativa que emite ventos solares em direção à Terra compostos de partículas eletricamente carregadas, que podem viajar a 700 000 m/s e interagir com o campo magnético terrestre. Quando essas partículas são emitidas em grande quantidade, formam-se as chamadas tempestades solares, fenômeno que causa perturbações no campo geomagnético e que podem, por exemplo, danificar redes de fornecimento de eletricidade. Apesar disso, o campo magnético terrestre continua sendo uma barreira que protege a superfície do planeta dos ventos solares, pois desvia as partículas carregadas pela ação de uma força magnética. Considere que um elétron de carga igual a \\(1{,}6 \\cdot 10^{-19}\\) C se move perpendicularmente a linhas uniformes do campo magnético terrestre, de intensidade igual a \\(25 \\cdot 10^{-6}\\) T.\n\nO módulo da força magnética exercida no elétron, em newton, é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(2{,}8 \\cdot 10^{-18}\\)"
+   ],
+   [
+    "B",
+    "\\(4{,}0 \\cdot 10^{-5}\\)"
+   ],
+   [
+    "C",
+    "\\(2{,}5 \\cdot 10^{-5}\\)"
+   ],
+   [
+    "D",
+    "\\(4{,}0 \\cdot 10^{-24}\\)"
+   ],
+   [
+    "E",
+    "\\(2{,}8 \\cdot 10^{-28}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3479-Q127": {
+  "motivo": "recorte conferido: o rótulo do frasco (aparência, pH 2,9, peso molecular 60,05 g/mol, solubilidade, usos, símbolo CORROSIVO) vinha em imagem cortada: refeito como recorte; texto-base e pergunta completados; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um laboratório de Química, o rótulo de um frasco foi danificado, impedindo a visualização do nome do composto. As informações que ainda podiam ser lidas são apresentadas a seguir.\n\n{{imgx:1}}\n\nAs massas molares dos elementos H, C e O são, respectivamente, iguais a 1, 12 e 16 g/mol.\n\nConsiderando as informações do rótulo, a substância contida no frasco é o"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "ácido etanoico."
+   ],
+   [
+    "B",
+    "ácido octanoico."
+   ],
+   [
+    "C",
+    "octano."
+   ],
+   [
+    "D",
+    "benzeno."
+   ],
+   [
+    "E",
+    "etanol."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3479-Q127_rotulo.png"
+  ]
+ },
+ "P3479-Q128": {
+  "motivo": "recorte conferido: o enunciado estava só com o final e faltava a equação NH3(g) + H+(aq) → NH4+(aq): reescrito do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em aterros sanitários, gera-se um efluente líquido com elevada concentração de amônia, a qual pode ser retirada na forma gasosa com a aplicação de torres de *air stripping* (arraste por ar). Como a amônia é considerada uma substância tóxica, para evitar seu lançamento na atmosfera e gerar produtos que possam ser utilizados como fertilizante, o gás obtido nas torres é borbulhado em uma solução ácida. A remoção da amônia em meio ácido pode ser representada, simplificadamente, pela seguinte equação química.\n\n\\(\\text{NH}_3(g) + \\text{H}^+(aq) \\rightarrow \\text{NH}_4^+(aq)\\)\n\nA estrutura do produto gerado pode ser explicada pela"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "interação do tipo ligação de hidrogênio entre os reagentes."
+   ],
+   [
+    "B",
+    "criação de uma ligação iônica entre a amônia e o íon H<sup>+</sup>."
+   ],
+   [
+    "C",
+    "doação de um elétron do nitrogênio para o íon H<sup>+</sup>."
+   ],
+   [
+    "D",
+    "atração eletrostática entre as duas espécies reagentes."
+   ],
+   [
+    "E",
+    "formação de uma ligação coordenada entre nitrogênio e H<sup>+</sup>."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3479-Q136": {
+  "motivo": "recorte conferido: o texto-base (Argolândia) e a pergunta 'Em notação científica...' estavam faltando em parte; reescritos do recorte; alternativas A-E (notação científica) transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma das maiores incógnitas da Geologia agora foi resolvida: geólogos da Universidade de Utrecht, na Holanda, anunciaram que conseguiram encontrar o “continente perdido” da Argolândia, que se formou há 155 milhões de anos e depois desapareceu.\n\nEra um enorme pedaço de terra, de cerca de 5 mil km de extensão, que se separou do oeste da Austrália quando o país fazia parte – juntamente com América do Sul, África, Índia e Antártica – do antigo supercontinente de Gondwana.\n\n{{fonte:1}}\n\nEm notação científica, há quantos anos a Argolândia se formou?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(1{,}55 \\times 10^{8}\\)"
+   ],
+   [
+    "B",
+    "\\(1{,}55 \\times 10^{7}\\)"
+   ],
+   [
+    "C",
+    "\\(1{,}55 \\times 10^{5}\\)"
+   ],
+   [
+    "D",
+    "\\(1{,}55 \\times 10^{6}\\)"
+   ],
+   [
+    "E",
+    "\\(1{,}55 \\times 10^{9}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3479-Q178": {
+  "motivo": "recorte conferido: o enunciado estava vazio e a figura dos canteiros (22 m, 24 m, 36 m, 60 m) vinha em imagem cortada: texto transcrito e figura refeita como recorte; alternativas A-E transcritas; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A prefeitura de uma pequena cidade está projetando uma praça central que incluirá, além de espaços destinados a lazer, dois canteiros arborizados com formatos triangulares. Algumas das medidas previstas para essa construção estão indicadas na figura a seguir.\n\n{{imgx:1}}\n\nApós analisar o projeto, o comitê municipal deliberou que, considerando fins estéticos e logísticos, os canteiros deveriam ser construídos de modo a formarem triângulos semelhantes. Para atender à nova condição, o arquiteto responsável decidiu alterar a medida da frente do canteiro 1, a qual coincide com a avenida principal da região, de modo que a frente desse canteiro representa o lado homólogo ao que representa a frente do canteiro 2.\n\nA fim de as novas diretrizes serem cumpridas, a referida medida da frente do canteiro 1 deve ser"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "aumentada em 5 m."
+   ],
+   [
+    "B",
+    "aumentada em 4 m."
+   ],
+   [
+    "C",
+    "diminuída em 4 m."
+   ],
+   [
+    "D",
+    "diminuída em 8 m."
+   ],
+   [
+    "E",
+    "aumentada em 8 m."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3479-Q178_canteiros.png"
+  ],
+  "apos_alternativas": ""
+ },
+ "P3479-Q180": {
+  "motivo": "recorte conferido: enunciado, nova ponderação e alternativas conferidos; o 'copyright' no lugar da fonte não faz parte da questão: retirado",
+  "statement_sub": [
+   [
+    "\\n\\n\\{\\{fonte:1\\}\\}",
+    ""
+   ]
+  ],
+  "fontes": []
+ },
+ "P3491-Q001-ING": {
+  "motivo": "recorte conferido: o pôster (Talking to your mental health provider) vinha em imagem cortada e a pergunta estava incompleta: pôster refeito como recorte, pergunta completada; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\n{{fonte:1}}\n\nOs recursos usados nesse pôster de divulgação orientam o leitor sobre a relevância de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "evitar o uso indiscriminado de medicamentos na rotina."
+   ],
+   [
+    "B",
+    "enviar informações ao serviço de saúde de uma região."
+   ],
+   [
+    "C",
+    "discutir problemas solucionáveis em momentos de terapia."
+   ],
+   [
+    "D",
+    "obter um histórico das principais doenças mentais na família."
+   ],
+   [
+    "E",
+    "anotar tópicos importantes antes de uma consulta psicológica."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3491-Q001-ING_poster.png"
+  ]
+ },
+ "P3491-Q002-ESP": {
+  "motivo": "recorte conferido: o diálogo e o texto sobre as variedades do espanhol (BBC Mundo) estavam quase todos faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "— ¿Cómo le dicen ustedes a los porotos?\n\n— ¿Cómo lo decimos a los poro... qué?\n\n— Ahhhhh... sí, judías.\n\n— ¿Judías? ¡Nooooo! ¡Caraotas!\n\nConversaciones como éstas son el pan de cada día en *BBC Mundo*. Y es que aunque compartamos la misma lengua, cada uno de nosotros tiene una forma particular de expresarse según de qué país venga. Por eso todo el tiempo revisamos nuestra manera de hablar, para asegurarnos de que lo que escribimos sea entendido por todos los hispanoparlantes. Pero además de la sorpresa, la diversión y hasta la indignación (en algunos casos) que generan estos diálogos, muchas veces llevan a reflexionar sobre lo rico y curioso que es el idioma español.\n\n{{fonte:1}}\n\n{{fonte:2}}\n\nAo mencionar os diferentes vocábulos em espanhol associados à palavra “feijão”, o texto traça uma reflexão sobre a língua evidenciando a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "pluralidade das variedades linguísticas utilizadas pelos hispanofalantes."
+   ],
+   [
+    "B",
+    "necessidade de definir um dialeto-padrão nas comunicações jornalísticas."
+   ],
+   [
+    "C",
+    "trajetória de evolução linguística do espanhol falado em diferentes países."
+   ],
+   [
+    "D",
+    "quantidade de expressões gastronômicas existentes na língua espanhola."
+   ],
+   [
+    "E",
+    "problemática da falta de comunicação entre os países de língua espanhola."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q005-ESP": {
+  "motivo": "recorte conferido: a letra de 'Manifiesto' estava com estrofes quebradas (linhas soltas) e a pergunta/alternativas incompletas: reescritas do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Yo no canto por cantar  \nNi por tener buena voz  \nCanto porque la guitarra  \nTiene sentido y razón\n\nTiene corazón de tierra  \nY alas de palomita  \nEs como el agua bendita  \nSantigua glorias y penas […]\n\nQue no es guitarra de ricos  \nNi cosa que se parezca  \nMi canto es de los andamios  \nPara alcanzar las estrellas  \nQue el canto tiene sentido  \nCuando palpita en las venas\n\n{{fonte:1}}\n\nLançada postumamente, a canção “Manifiesto”, de Vitor Jara, foi escrita durante o regime militar chileno e descreve a relação do eu lírico com a música. Nesse contexto, na canção, a expressão “*alas de palomita*” permite associar a expressão artística ao(à)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "busca pelo ideal poético."
+   ],
+   [
+    "B",
+    "contentamento individual."
+   ],
+   [
+    "C",
+    "possibilidade de libertação."
+   ],
+   [
+    "D",
+    "desejo por reparação social."
+   ],
+   [
+    "E",
+    "sentimento emergente de revolta."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q009": {
+  "motivo": "recorte conferido: o texto-base sobre o brega funk (Alagoas) estava quase todo faltando e a pergunta também: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gênero musical brega *funk* acaba de conquistar um importante *status* no estado de Alagoas. O ritmo ganhou título de Patrimônio Cultural Imaterial. A medida foi tomada na lei nº 8.757, de 24 de novembro de 2022. [...] No documento de justificativa apresentado por deputados para declarar o brega *funk* Patrimônio Cultural Imaterial, os parlamentares pontuam que o gênero foi importante durante o enfrentamento do isolamento social causado pela pandemia da covid-19. [...] O gênero musical brega *funk* nasceu no Nordeste, mais especificamente em Pernambuco. A história do ritmo começou nos bailes, festas realizadas nas comunidades de Recife e de outras cidades do Nordeste, que contavam com concursos e *shows* de MCs locais. Como pode ser percebido, o brega *funk* une as letras de *funk* com as batidas e sonoridade do eletrobrega. [...] A união desses gêneros criou um ritmo animado e dançante. O sucesso do brega *funk* também se deve às coreografias, com passos misturados, derivados do *funk*, axé e até frevo.\n\n{{fonte:1}}\n\nAs influências que deram origem ao brega funk, considerado Patrimônio Cultural Imaterial do estado de Alagoas, demonstram que essa expressão cultural"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "renunciou às raízes regionais em busca de uma identidade moderna."
+   ],
+   [
+    "B",
+    "representou uma tentativa de resgate de tradições musicais esquecidas."
+   ],
+   [
+    "C",
+    "adaptou coreografias de outros ritmos para se distanciar do funk carioca."
+   ],
+   [
+    "D",
+    "possibilitou a criação de festivais culturais ao reunir elementos performáticos."
+   ],
+   [
+    "E",
+    "mesclou diferentes linguagens artísticas na construção de um ritmo musical."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q012": {
+  "motivo": "recorte conferido: a resenha de 'A Chegada' estava com só trechos de linhas e a pergunta incompleta: reescritas do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em um dia como outro qualquer, doze naves ovaladas escuras surgem sem aviso em pontos aleatórios do globo. Imediatamente, pânico, violência e confusão começam, enquanto governos tentam estruturar uma maneira de se comunicar com essa força invasora, que simplesmente paira ali, sem ação.\n\nA premissa de *A Chegada* pode até se parecer com tantos outros longas de ficção científica, mas a sensibilidade do canadense Denis Villeneuve (*Os Suspeitos*, *Sicario – Terra de Ninguém*) dá ao filme uma qualidade clássica, do tipo que honra luminares do gênero, como Isaac Asimov e Arthur C. Clarke. [...]\n\n*A Chegada* se parece, em alguns momentos, com *Contato*, mas tem uma urgência de suspense *blockbuster* pouco comum em longas de ficção científica profunda. Enquanto corre com o mistério extraterrestre, Villeneuve está na verdade discutindo a natureza da linguagem, das relações, da troca e do próprio cinema, brincando com a não linearidade na montagem, da mesma forma como os aliens talvez percebam o tempo. Dessa forma, o filme ingressa desde já no seleto grupo dos poucos filmes de ficção científica que conseguem efetivamente debater o que significa ser humano ao cercar-nos de desconhecido.\n\n{{fonte:1}}\n\nAo indicar que a ficção científica de Villeneuve ecoa outras obras, o resenhista busca"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "refutar a excelência do filme por ser semelhante a outros exemplares do gênero."
+   ],
+   [
+    "B",
+    "reforçar a conciliação entre o valor artístico do filme e o apelo ao grande público."
+   ],
+   [
+    "C",
+    "demonstrar que a obra falha ao recorrer a uma temática estereotipada."
+   ],
+   [
+    "D",
+    "criticar a metalinguagem cinematográfica presente no longa-metragem."
+   ],
+   [
+    "E",
+    "atribuir o sucesso do filme às obras literárias nas quais ele foi baseado."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q018": {
+  "motivo": "recorte conferido: o editorial sobre jargões estava com só pedaços de linhas e a pergunta incompleta: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um dos pré-requisitos da democracia é que as comunicações entre os órgãos de Estado e os cidadãos sejam transparentes e eficazes. Mas, embora sempre seja possível transformar o chamado juridiquês em um texto mais acessível para os leigos, não é viável eliminar inteiramente o jargão dos autos.\n\nJargões profissionais são comuns em todas as áreas do conhecimento. Eles apresentam, de fato, um aspecto corporativista, contudo suas funções não acabam aí.\n\nJargões existem também porque tornam as comunicações entre os profissionais mais econômicas e precisas. Quando um médico menciona um “infarto com supra” ou um advogado diz que vai “interpor um agravo de instrumento”, eles se referem a eventos bastante específicos cuja descrição, em termos leigos, poderia demandar várias linhas de texto, correndo ainda o risco de sacrificar a exatidão.\n\nPortanto, profissionais, quando falam entre si, podem e devem utilizar o jargão. Quando a comunicação tem como destinatário o público leigo, entretanto, precisa ser mais cuidadosa.\n\n{{fonte:1}}\n\nNesse editorial, ao se discutir o uso de jargões na comunicação, evidencia-se a importância de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "adequar a linguagem à necessidade do contexto comunicativo."
+   ],
+   [
+    "B",
+    "estudar as preferências linguísticas de grupos profissionais."
+   ],
+   [
+    "C",
+    "destituir as palavras de baixa aceitação dos diálogos cotidianos."
+   ],
+   [
+    "D",
+    "utilizar o vocabulário de sentido mais comum encontrado socialmente."
+   ],
+   [
+    "E",
+    "conhecer os termos mais usados em ambientes profissionais específicos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q024": {
+  "motivo": "recorte conferido: o texto-base sobre sedentarismo (OMS) estava quase todo faltando e a pergunta incompleta: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "De acordo com a Organização Mundial da Saúde (OMS), é extremamente alto o percentual de pessoas sedentárias, e esse número só cresce. Isso significa que elas estão sujeitas a desenvolver doenças cardíacas, diabetes e obesidade. O cardiologista do Hospital de Urgência de Sergipe Governador João Alves Filho (HUSE), Esdras Corrêa explica que “a melhor forma de evitar doenças hipertensas, diabéticas e cardiovasculares é a prática de atividades físicas, já que, uma vez que realizamos exercícios, nosso corpo trabalha de forma correta”.\n\nAs estatísticas apontam ainda que a falta de atividade física é responsável por 54% do risco de morte por infarto, 50% por derrame cerebral e 37% por câncer. A alimentação e o sedentarismo são os dois principais fatores que influenciam para a população ficar acima do peso. “O sedentarismo aumenta o risco de hipertensão ou de manter os níveis pressóricos elevados em pacientes hipertensos. Também são altas as chances de desenvolver diabetes e síndromes metabólicas, que são fatores independentes para a mortalidade cardiovascular”, ressaltou o médico.\n\n{{fonte:1}}\n\nO texto afirma que a prática de atividades físicas está relacionada ao (à)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "funcionamento saudável do corpo."
+   ],
+   [
+    "B",
+    "cura de doenças cardiovasculares."
+   ],
+   [
+    "C",
+    "reversão dos efeitos do sedentarismo."
+   ],
+   [
+    "D",
+    "desaparecimento dos sintomas do diabetes."
+   ],
+   [
+    "E",
+    "ausência de riscos de desenvolver doenças."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q030": {
+  "motivo": "recorte conferido: a notícia sobre o título de eleitor gigante estava com só pedaços de linhas: reescrita do recorte (3 parágrafos); alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Incentivar os jovens a votar como forma de fortalecer a democracia é o objetivo da campanha idealizada por sete organizações da sociedade civil. Para chamar a atenção para o tema, foi levado para a Avenida Paulista, região central de São Paulo (SP), um título de eleitor em tamanho gigante. A réplica do documento é um lembrete do prazo para pedir o título e ficar apto para votar nas eleições de 2024.\n\nDe acordo com os organizadores, a partir dos dados do Instituto Brasileiro de Geografia e Estatística (IBGE), estão aptos a votar 5,7 milhões de jovens, de 16 a 18 anos.\n\nPara tirar o título pela primeira vez, é necessário buscar um Cartório Eleitoral no mesmo estado em que mora, com documento oficial com foto e comprovante de residência. Pessoas do gênero masculino que completam 19 anos de idade neste ano não devem apresentar ainda o comprovante de quitação militar.\n\n{{fonte:1}}\n\nAlém de informar sobre um fato, essa notícia cumpre uma função social ao"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "convidar os jovens a divulgarem campanhas sobre regularização de título."
+   ],
+   [
+    "B",
+    "responsabilizar as organizações da sociedade civil por questões eleitorais."
+   ],
+   [
+    "C",
+    "conscientizar pessoas de uma faixa etária quanto à corrupção eleitoral."
+   ],
+   [
+    "D",
+    "divulgar orientações relacionadas a uma campanha de relevância pública."
+   ],
+   [
+    "E",
+    "indicar as mudanças implantadas em locais de serviços oficiais."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q033": {
+  "motivo": "recorte conferido: o texto-base sobre etarismo (Michelle Yeoh) e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Assim como o machismo e o racismo, embora em proporções diferentes, o etarismo, como hoje é batizado o preconceito contra pessoas baseado na idade, é também estrutural. Modelo de um comportamento enraizado que traz distorções sociais, morais, éticas, estéticas, financeiras.\n\nEpisódios recentes deixaram clara a prevalência do etarismo aqui e lá fora. A atriz Michelle Yeoh, vencedora da estatueta de Melhor Atriz do Oscar, aos 60 anos, pelo seu papel no filme *Tudo em Todo Lugar ao Mesmo Tempo*, direcionou seu discurso às mulheres na sua faixa de idade: “Senhoras, não deixem ninguém dizer que vocês já passaram do seu auge”. Ou seja, ela sentiu necessidade de encorajar outras mulheres na sua faixa etária é porque, certamente, sentiu e sente os efeitos do etarismo.\n\nEm muito pouco tempo, jovens serão minoria entre nós. Há um mundo inteiro inexplorado de potencialidades da população que passou dos 60 anos e segue com força para atuar de forma produtiva na sociedade. A flagrante falta de oportunidade para essa população é também uma falta de visão estratégica imensa do chamado setor produtivo.\n\n{{fonte:1}}\n\nNesse texto, a citação ao discurso da atriz Michelle Yeoh é uma estratégia argumentativa que objetiva"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "indicar os malefícios adicionais do etarismo a partir de uma certa idade."
+   ],
+   [
+    "B",
+    "evidenciar os perigos futuros da manutenção do etarismo na sociedade."
+   ],
+   [
+    "C",
+    "instituir o conceito de etarismo com base em alguém que o viveu."
+   ],
+   [
+    "D",
+    "descrever as situações de etarismo em uma profissão específica."
+   ],
+   [
+    "E",
+    "confirmar a existência do etarismo em diferentes contextos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q036": {
+  "motivo": "recorte conferido: o cartaz 'Sim, eu existo!' (texto I) vinha em imagem cortada e o texto II (Adriana) estava com só pedaços: cartaz refeito como recorte, texto II e pergunta reescritos; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**TEXTO I**\n\n{{imgx:1}}\n\n{{fonte:1}}\n\n**TEXTO II**\n\nAdriana tem 22 anos, mas ainda não nasceu. Não oficialmente. A jovem carioca, negra, magra, com postura de bailarina e sobrancelhas bem marcadas nunca teve uma certidão de nascimento. Tampouco um RG, carteira de trabalho, CPF ou qualquer outro documento. “Eu nem no mundo existo”, diz ela, com voz baixa, quase inaudível. Sem jamais ter conhecido sua progenitora, Adriana foi criada por Mônica, com quem seu pai passou a viver quando ela tinha cinco anos. Depois que o homem abandonou a família, foi a madrasta quem descobriu que a menina nunca teve um registro e iniciou uma odisseia que já dura anos para conseguir os papéis que atestem que Adriana, viva e de carne e osso, é uma cidadã brasileira. “A vida dela é parada, não pode fazer um curso, não pode ter um trabalho formal, não pode fazer nada”, diz Mônica, de 46 anos, com tom de revolta.\n\n{{fonte:2}}\n\nConsiderando a temática do registro civil, os textos I e II aproximam-se por destacar o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "impacto psicológico de não ter um registro."
+   ],
+   [
+    "B",
+    "direito dos pais de poderem registrar seus filhos."
+   ],
+   [
+    "C",
+    "importância do registro para a garantia de direitos."
+   ],
+   [
+    "D",
+    "favoritismo ilegal concedido a pessoas registradas."
+   ],
+   [
+    "E",
+    "consequência negativa de ser registrado tardiamente."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3491-Q036_cartaz.png"
+  ]
+ },
+ "P3491-Q039": {
+  "motivo": "recorte conferido: o trecho de 'O mulato' (Aluísio Azevedo) estava quase todo faltando, sem fonte: reescrito do recorte com a fonte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "— Já vê o amigo que não é por mim que lhe recusei Ana Rosa, mas é por tudo! A família de minha mulher sempre foi escrupulosa a esse respeito, e como ela é toda a sociedade do Maranhão! Concordo que seja uma asneira; concordo que seja um prejuízo tolo! O senhor porém não imagina o que é por cá a prevenção contra os mulatos!... Nunca me perdoariam um tal casamento; além do que, para realizá-lo, teria que quebrar a promessa que fiz a minha sogra, de não dar a neta senão a um branco de lei, português ou descendente direto de portugueses!... O senhor é um moço muito digno, muito merecedor de consideração, mas... foi forro à pia, e aqui ninguém o ignora.\n\n— Eu nasci escravo?!...\n\n— Sim, pesa-me dizê-lo e não o faria se a isso não fosse constrangido, mas o senhor é filho de uma escrava e nasceu também cativo.\n\nRaimundo abaixou a cabeça. Continuaram a viagem. E ali no campo, à sombra daquelas árvores colossais, por onde a espaços a lua se filtrava tristemente, ia Manoel narrando a vida do irmão com a preta Domingas. Quando, em algum ponto hesitava por delicadeza em dizer toda a verdade, o outro pedia-lhe que prosseguisse francamente, guardando na aparência uma tranquilidade fingida. O negociante contou tudo o que sabia.\n\n{{fonte:1}}\n\nEsse trecho de um romance inscrito na estética naturalista da Literatura Brasileira reflete aspectos da realidade nacional do século XIX ao"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "revelar uma dinâmica social marcada pela prática da discriminação racial."
+   ],
+   [
+    "B",
+    "expressar a resistência da sociedade em relação a influências estrangeiras."
+   ],
+   [
+    "C",
+    "demonstrar a valorização da miscigenação como traço da identidade brasileira."
+   ],
+   [
+    "D",
+    "indicar uma busca das personagens pela dissolução do estigma racial no pós-abolição."
+   ],
+   [
+    "E",
+    "focalizar a temática do casamento e dos interesses comerciais nele envolvidos."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "fontes": [
+   "AZEVEDO, Aluísio. *O mulato*. São Paulo: Ática, 1977."
+  ]
+ },
+ "P3491-Q044": {
+  "motivo": "recorte conferido: o trecho de 'Viagem a Petrópolis' (Clarice Lispector) e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Quando lhe perguntavam o nome, dizia com a voz purificada pela fraqueza e por longuíssimos anos de boa educação:\n\n— Mocinha.\n\nAs pessoas sorriam. Contente pelo interesse despertado, explicava:\n\n— Nome, nome mesmo, é Margarida.\n\nO corpo era pequeno, escuro, embora ela tivesse sido alta e clara. Tivera pai, mãe, marido, dois filhos. Todos aos poucos tinham morrido. Só ela restara com os olhos sujos e expectantes quase cobertos por um tênue veludo branco. Quando lhe davam alguma esmola davam-lhe pouca, pois ela era pequena e realmente não precisava comer muito. Quando lhe davam cama para dormir davam-na estreita e dura porque Margarida fora aos poucos perdendo volume. Ela também não agradecia muito: sorria e balançava a cabeça. Dormia agora, não se sabia mais por que motivo, no quarto dos fundos de uma casa grande, numa rua larga cheia de árvores, em Botafogo. A família achava graça em Mocinha, mas esquecia-se dela a maior parte do tempo. É que também se tratava de uma velha misteriosa. Levantava-se de madrugada, arrumava sua cama de anão e disparava lépida como se a casa estivesse pegando fogo. Ninguém sabia por onde andava. Um dia uma das moças da casa perguntou-lhe o que andava fazendo. Respondeu com um sorriso gentil:\n\n— Passeando.\n\n{{fonte:1}}\n\nNo trecho, o narrador mobiliza recursos de linguagem que geram um sentido estético centrado no(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "ênfase à solidariedade social em relação à pessoa idosa."
+   ],
+   [
+    "B",
+    "retrato da condição de invisibilidade social da personagem."
+   ],
+   [
+    "C",
+    "análise do perfil psicológico exaltado da protagonista."
+   ],
+   [
+    "D",
+    "delineamento da relação afetuosa entre uma idosa e seu entorno."
+   ],
+   [
+    "E",
+    "representação da incapacidade da personagem de viver de modo autônomo."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3491-Q062": {
+  "motivo": "recorte conferido: a foto da Igreja São Francisco de Assis vinha em imagem cortada e o texto estava incompleto: foto refeita como recorte (legenda em texto), texto e pergunta reescritos; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "{{imgx:1}}\n\nIgreja São Francisco de Assis\n\nO conjunto arquitetônico e urbanístico de São João del-Rei foi tombado pelo Iphan em 1938. O núcleo histórico constituía, na época, a área mais íntegra, onde estão igrejas, capelas, pontes e os Passos da Paixão. O conjunto de bens imóveis tombados totalizam cerca de 700 imóveis. A cidade – com suas ladeiras, igrejas, museus e casarios – guarda a riqueza do ciclo do ouro e revela aos seus visitantes o estilo de vida dos mineiros, além de apresentar magníficas edificações do barroco brasileiro.\n\n{{fonte:1}}\n\nPelo descrito no texto, o reconhecimento dos patrimônios que compõem a cidade apresentada contribui para a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "cessação do processo de especulação imobiliária."
+   ],
+   [
+    "B",
+    "garantia de conservação de paisagens naturais."
+   ],
+   [
+    "C",
+    "preservação de elementos do passado colonial."
+   ],
+   [
+    "D",
+    "possibilidade de venda de monumentos sacros."
+   ],
+   [
+    "E",
+    "visibilização da cultura de povos tradicionais."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3491-Q062_foto.png"
+  ]
+ },
+ "P3491-Q063": {
+  "motivo": "recorte conferido: o texto-base de Sandel (justiça e felicidade) estava incompleto e a pergunta faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Se você acha que a justiça é a maximização da felicidade, provavelmente apoiará a redistribuição da riqueza, pelos seguintes motivos: suponhamos que tiremos 1 milhão de dólares de Bill Gates para dividi-lo entre cem pessoas necessitadas, dando 10 mil dólares a cada uma. Isso resultaria em um aumento da felicidade geral. Gates mal sentiria falta do dinheiro, enquanto cada um dos destinatários sentiria uma grande felicidade com os 10 mil dólares inesperados. A utilidade coletiva para essas pessoas seria maior do que a redução da utilidade para Gates.\n\n{{fonte:1}}\n\nNa linha de pensamento expressa no texto, o ideal de justiça se baseia na"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "exigência de atos de generosidade."
+   ],
+   [
+    "B",
+    "promoção do bem-estar da maioria."
+   ],
+   [
+    "C",
+    "imoderação da autoridade de juízes."
+   ],
+   [
+    "D",
+    "garantia da liberdade dos indivíduos."
+   ],
+   [
+    "E",
+    "mudança do conceito de desigualdade."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q091": {
+  "motivo": "recorte conferido: o texto-base 'Como se pilota um balão?' estava faltando (só o fim da pergunta): reescrito do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Como se pilota um balão?**\n\nNão é uma tarefa fácil, pois os únicos movimentos que podem ser feitos são o de subida e o de descida. Com essa mudança de altitude, o piloto pode pegar diferentes correntes de ar, que, aí sim, empurram o balão para um lado ou para o outro. O controle desse sobe-e-desce atrás do vento certo é feito com o uso de um maçarico, que joga mais ou menos ar quente dentro do balão.\n\n{{fonte:1}}\n\nO movimento de subida em questão ocorre porque o ar aquecido possui, em relação ao ar circundante,"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "maior massa."
+   ],
+   [
+    "B",
+    "menor volume."
+   ],
+   [
+    "C",
+    "menor densidade."
+   ],
+   [
+    "D",
+    "maior miscibilidade."
+   ],
+   [
+    "E",
+    "maior compressibilidade."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q092": {
+  "motivo": "recorte conferido: o texto-base sobre o defeso da pesca no Pará e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No estado do Pará, a pesca de 18 espécies de peixe esteve proibida em parte do primeiro semestre de 2024. O defeso é o período em que as atividades de pesca comercial ou esportiva são proibidas ou controladas. Cada defeso é estabelecido conforme a época de reprodução de cada espécie. O período de defeso está previsto em lei, sendo garantido ao pescador profissional artesanal o pagamento de seguro-defeso, no valor de um salário mínimo mensal, que se trata de um seguro-desemprego especial pago ao pescador.\n\n{{fonte:1}}\n\nEssa regulamentação da atividade pesqueira é necessária para"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "garantir a manutenção da população de peixes alvos de pesca."
+   ],
+   [
+    "B",
+    "proteger as pessoas de casos de contaminação por consumo dos peixes."
+   ],
+   [
+    "C",
+    "estimular o consumo dos peixes de menor tamanho das espécies permitidas."
+   ],
+   [
+    "D",
+    "diversificar as atividades econômicas das comunidades locais para além da pesca."
+   ],
+   [
+    "E",
+    "estimular a piscicultura em tanques de modo a evitar a exploração das populações selvagens."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q094": {
+  "motivo": "recorte conferido: o enunciado estava só com o fim e o quadro de decaimento (7 tempos) vinha como imagem: reescrito do recorte com a tabela transcrita; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No ano de 2012, uma cápsula contendo selênio-75 (<sup>75</sup>Se) – radioisótopo utilizado para radiografia em soldas industriais – estava em um carro que foi roubado na Via Dutra no Rio de Janeiro, deixando as autoridades em alerta. Considere que a massa de selênio-75 transportada era de aproximadamente 470 mg. O decaimento da massa do isótopo <sup>75</sup>Se presente na cápsula segue o exposto no quadro a seguir.\n\n| Tempo (meses) | Massa de <sup>75</sup>Se (mg) |\n|---|---|\n| 0 | 470 |\n| 1 | 398 |\n| 2 | 331 |\n| 3 | 278 |\n| 4 | 235 |\n| 5 | 197 |\n| 6 | 166 |\n\nSupondo que a cápsula tenha sido recuperada após 1 ano, a massa desse radioisótopo que ainda estaria presente no interior dela seria de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "130,50 mg."
+   ],
+   [
+    "B",
+    "117,50 mg."
+   ],
+   [
+    "C",
+    "58,75 mg."
+   ],
+   [
+    "D",
+    "49,75 mg."
+   ],
+   [
+    "E",
+    "29,37 mg."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q095": {
+  "motivo": "recorte conferido: o texto-base sobre desertificação e a pergunta estavam faltando em parte: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No Brasil, as áreas suscetíveis à desertificação (ASDs) compreendem, atualmente, cerca de 1 340 863 km<sup>2</sup>, abrangendo 1 488 municípios do Nordeste, além de territórios de Minas Gerais e Espírito Santo. Segundo a Convenção das Nações Unidas para o Combate à Desertificação, esse processo é caracterizado como a degradação da terra nas zonas áridas, semiáridas e subúmidas secas e é causado fundamentalmente pela atividade humana e pelas variações climáticas.\n\n{{fonte:1}}\n\nUma medida que contribui, de forma sustentável, para a mitigação desse processo é o(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "transformação das regiões degradadas em pastagens."
+   ],
+   [
+    "B",
+    "ocupação das zonas mais sensíveis por infraestrutura urbana."
+   ],
+   [
+    "C",
+    "reflorestamento das áreas afetadas com espécies nativas."
+   ],
+   [
+    "D",
+    "desvio de rios próximos para irrigação das áreas degradadas."
+   ],
+   [
+    "E",
+    "aproveitamento de solos com pouca fertilidade para monocultura."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q096": {
+  "motivo": "recorte conferido: o rótulo 'U' da bateria vinha solto no texto e fora da imagem do circuito: circuito refeito como recorte (com o U) e o 'U' solto saiu do texto; enunciado e alternativas conferidos",
+  "statement_sub": [
+   [
+    "\\n\\nU\\n\\n\\{\\{img:1\\}\\}",
+    "\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q096_circuito.png"
+  ]
+ },
+ "P3492-Q100": {
+  "motivo": "recorte conferido: figura das 3 etapas (proteína spike, RNAm, nanopartículas lipídicas), fonte, pergunta e alternativas A-E conferidos: sem mudança"
+ },
+ "P3492-Q098": {
+  "motivo": "recorte conferido: o texto-base sobre pilhas de zinco-carvão estava quase todo faltando: reescrito do recorte; alternativas A-E (fórmulas químicas) transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No Brasil, são produzidas ao ano cerca de 3 bilhões de unidades de pilhas e baterias para uso doméstico. Tal quantidade gera preocupação devido aos metais tóxicos em suas composições, uma vez que é de conhecimento público que a maior parte do lixo doméstico é destinado a lugares inadequados.\n\nEntre as pilhas e baterias de uso doméstico, destacam-se as pilhas de zinco-carvão, ou Leclanché. Esse tipo de pilha é classificado como bateria primária, ou seja, não é recarregável e tem como principais constituintes zinco e manganês. Nas pilhas de zinco-carvão, o material anódico é encontrado na forma de um cilindro de zinco metálico em contato com o dióxido de manganês prensado, e o eletrólito utilizado é cloreto de amônio.\n\n{{fonte:1}}\n\nUma forma de minimizar os efeitos descritos no texto é fundir o metal anódico e precipitá-lo na forma de outros compostos, a fim de destiná-lo a usos diversos.\n\nUm possível composto gerado pelo processo de precipitação do material anódico é o"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Zn, formado pela redução do zinco metálico."
+   ],
+   [
+    "B",
+    "ZnO, formado pela redução do zinco metálico."
+   ],
+   [
+    "C",
+    "Zn(OH)<sub>2</sub>, formado pela oxidação do zinco metálico."
+   ],
+   [
+    "D",
+    "MnO<sub>2</sub>, formado pela oxidação do manganês metálico."
+   ],
+   [
+    "E",
+    "Mn(OH)<sub>2</sub>, formado pela redução do manganês metálico."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q102": {
+  "motivo": "recorte conferido: o texto-base sobre soja BT e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma variedade de soja transgênica, a soja BT, possui em seu DNA um gene do *Bacillus thuringiensis*, um inimigo natural da lagarta da soja. Segundo o agrônomo Adeney de Freitas, o cultivo apenas dessa variedade nas plantações de soja pode estimular o aumento do número de insetos resistentes, pois é como se houvesse a aplicação de um inseticida o tempo todo: 24 horas por dia, 7 dias por semana. Como prevenção, o agricultor que planta soja BT recebe a recomendação de plantar 20% de soja convencional, numa área chamada de refúgio.\n\n{{fonte:1}}\n\nDe acordo com as informações dadas, o descumprimento dessa recomendação pode levar ao(à)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "transferência de genes de plantas transgênicas para insetos."
+   ],
+   [
+    "B",
+    "redução do tempo de metamorfose das lagartas em insetos adultos."
+   ],
+   [
+    "C",
+    "ocorrência de mutações que provocam o aparecimento de insetos mais resistentes."
+   ],
+   [
+    "D",
+    "aumento de casos de cruzamento entre insetos resistentes e vulneráveis nas plantações."
+   ],
+   [
+    "E",
+    "seleção de linhagens de insetos menos vulneráveis ao mecanismo de controle de pragas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q103": {
+  "motivo": "recorte conferido: o enunciado estava vazio e os 5 perfis de onda (com comprimentos 0,0385; 0,385; 3,85; 38,5; 385 m) vinham em imagens cortadas: texto transcrito, figura refeita como recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O ultrassom é uma das tecnologias médicas mais utilizadas para obter diagnósticos por imagem. A técnica consiste na emissão de ondas sonoras cujas frequências estão acima do limite máximo de audibilidade do ouvido humano – uma faixa de frequências que varia de 20 Hz a 20 kHz. Uma empresa utilizou um *software* especializado para analisar cinco perfis diferentes de ondas, mostrados nas figuras. Considere que as ondas ultrassônicas se propagam a 1 540 m/s nos tecidos dos órgãos humanos.\n\n{{imgx:1}}\n\nQual é o perfil de onda que pode ser utilizado para representar uma das ondas emitidas pela tecnologia médica citada no texto?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Perfil I."
+   ],
+   [
+    "B",
+    "Perfil II."
+   ],
+   [
+    "C",
+    "Perfil III."
+   ],
+   [
+    "D",
+    "Perfil IV."
+   ],
+   [
+    "E",
+    "Perfil V."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q103_perfis.png"
+  ]
+ },
+ "P3492-Q105": {
+  "motivo": "recorte conferido: o texto-base sobre a cintilação das estrelas e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao observar-se o céu noturno, é muito comum ter a impressão de que alguns astros cintilam (“piscam”), especialmente as estrelas distantes. Essa sensação não corresponde à realidade, já que as estrelas emitem radiação continuamente, e não de forma intermitente. Na verdade, a causa desse efeito visual está relacionada a uma diferença entre as densidades dos meios percorridos pela luz.\n\nO efeito percebido pelo observador deve-se a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "interações da luz com o campo magnético da Terra."
+   ],
+   [
+    "B",
+    "refrações sofridas pela luz ao transitar pelas camadas da atmosfera."
+   ],
+   [
+    "C",
+    "atenuações do brilho estelar decorrentes das grandes distâncias percorridas pela luz."
+   ],
+   [
+    "D",
+    "polarizações sofridas pela luz ao interagir com as moléculas gasosas da atmosfera."
+   ],
+   [
+    "E",
+    "variações de frequência decorrentes das interações entre as luzes emitidas por estrelas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q109": {
+  "motivo": "recorte conferido: enunciado e pergunta conferidos (16 V, 6,5 A, 50 W); alternativas A-E transcritas (estavam como imagens); imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As pastilhas Peltier são componentes termoelétricos geralmente utilizados em processos de resfriamento. Em algumas aplicações específicas, esses dispositivos são mais eficientes que os fluidos refrigerantes, por exemplo. Considere um modelo de pastilha Peltier que, quando submetido a uma tensão de 16 V, é percorrido por uma corrente elétrica de intensidade 6,5 A e funciona com uma potência de 50 W.\n\nO rendimento desse dispositivo corresponde a aproximadamente"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "27%."
+   ],
+   [
+    "B",
+    "48%."
+   ],
+   [
+    "C",
+    "52%."
+   ],
+   [
+    "D",
+    "68%."
+   ],
+   [
+    "E",
+    "77%."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q112": {
+  "motivo": "recorte conferido: o circuito da lanterna (60 Ω, potenciômetro L, cursor, U) estava partido em 2 imagens + 'U' solto: refeito como um recorte; resto do enunciado e alternativas conferidos; rodapé fora",
+  "statement_sub": [
+   [
+    "(?s)\\{\\{img:1\\}\\}.*?\\{\\{img:2\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q112_circuito.png"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "0,4."
+   ],
+   [
+    "B",
+    "2,0."
+   ],
+   [
+    "C",
+    "3,2."
+   ],
+   [
+    "D",
+    "6,8."
+   ],
+   [
+    "E",
+    "8,0."
+   ]
+  ]
+ },
+ "P3492-Q113": {
+  "motivo": "recorte conferido: o início do enunciado sobre enóis estava faltando e o equilíbrio ceto-enólico vinha em imagem cortada: texto reescrito, figura refeita como recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Enóis encontram diversas aplicações na química e na indústria. Devido à deslocalização dos elétrons, são usados como intermediários em sínteses orgânicas, especialmente na formação de compostos aromáticos e polímeros. Por causa da sua instabilidade, eles coexistem com uma cetona ou um aldeído em um sistema em equilíbrio, conforme mostra o exemplo a seguir.\n\n{{imgx:1}}\n\nO tipo de isomeria observado no exemplo representado anteriormente é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "de cadeia."
+   ],
+   [
+    "B",
+    "metameria."
+   ],
+   [
+    "C",
+    "tautomeria."
+   ],
+   [
+    "D",
+    "de posição."
+   ],
+   [
+    "E",
+    "geométrica."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q113_equilibrio.png"
+  ]
+ },
+ "P3492-Q114": {
+  "motivo": "recorte conferido: o texto-base sobre Belo Monte estava quase todo faltando: reescrito do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A construção da hidrelétrica de Belo Monte em Altamira (PA) triplicou as emissões de gases de efeito estufa no local em que hoje se encontra o reservatório da usina. Essa é a conclusão de um estudo publicado na revista *Science Advances* por um grupo internacional de pesquisadores. Foram medidas as emissões em diferentes pontos da usina antes, durante e depois de sua construção. O estudo levou cerca de dez anos para ser concluído.\n\n{{fonte:1}}\n\nEsse aumento das emissões de gases do efeito estufa é promovido pela ação de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "cianobactérias, que liberam gases como resultado da fotossíntese."
+   ],
+   [
+    "B",
+    "bactérias heterotróficas que atuam na desnitrificação do solo alagado."
+   ],
+   [
+    "C",
+    "organismos que convertem gases atmosféricos em compostos orgânicos."
+   ],
+   [
+    "D",
+    "animais ruminantes, que emitem gases a partir do seu processo de digestão."
+   ],
+   [
+    "E",
+    "microrganismos decompositores, que degradam a matéria orgânica em áreas inundadas."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q117": {
+  "motivo": "recorte conferido: o texto-base (ácidos húmicos) e a pergunta estavam faltando; as alternativas A-E são estruturas químicas desenhadas (ácido cítrico, linalol, benzoato de etila, norefedrina, cafeína) e viraram recortes individuais; rodapé 'CN 2º DIA' fora",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A promoção do crescimento vegetal pelos ácidos húmicos (AH) tem sido atribuída a ações similares às dos hormônios, devido ao estímulo do desenvolvimento e proliferação das raízes, resultando em uma absorção mais eficiente de água e nutrientes. Observou-se que a adição de um determinado ácido orgânico aos AH estimulou o crescimento das raízes laterais, da área radicular e do número de raízes laterais.\n\n{{fonte:1}}\n\nO composto que foi utilizado em conjunto aos AH é"
+   ]
+  ],
+  "fontes": [
+   "RIMA, J. A. H. *et al*. Adição de ácido [...] potencializa a ação de ácidos húmicos e altera o perfil proteico da membrana plasmática em raízes de milho. *Ciência Rural*, v. 41, p. 614-620, 2011. (adaptado)"
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:1}}"
+   ],
+   [
+    "B",
+    "{{imgx:2}}"
+   ],
+   [
+    "C",
+    "{{imgx:3}}"
+   ],
+   [
+    "D",
+    "{{imgx:4}}"
+   ],
+   [
+    "E",
+    "{{imgx:5}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q117_A.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q117_B.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q117_C.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q117_D.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q117_E.png"
+  ]
+ },
+ "P3492-Q120": {
+  "motivo": "recorte conferido: o começo do enunciado e a conclusão ('A justificativa da criança está incorreta...') estavam faltando e a figura do personagem/bola vinha em imagem cortada: texto reescrito, figura refeita como recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em determinado desenho animado, é apresentada uma situação em que um personagem lança uma bola que está presa a ele por meio de um fio. Uma criança que assistia à cena sugeriu que a tensão no fio totalmente esticado aceleraria o personagem, que passaria a deslizar indefinidamente para frente ao longo da superfície polida de um piso plano, conforme ilustrado na figura a seguir.\n\n{{imgx:1}}\n\nA justificativa da criança está incorreta porque o movimento descrito é fisicamente impossível, visto que o personagem"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "tem massa maior que a da bola."
+   ],
+   [
+    "B",
+    "acelera sob a ação de uma força interna."
+   ],
+   [
+    "C",
+    "acelera sob a ação de uma força de atrito."
+   ],
+   [
+    "D",
+    "tem energia mecânica maior que a da bola."
+   ],
+   [
+    "E",
+    "acelera sob a ação da força gravitacional exercida pelo piso."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q120_fig.png"
+  ]
+ },
+ "P3492-Q121": {
+  "motivo": "recorte conferido: o texto-base sobre salinização do solo e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A aplicação de fertilizantes via água de irrigação é uma prática comum para cultivos em condições de estufa, podendo resultar na salinização do solo se o manejo da irrigação não for adequado. Dessa forma, é de grande importância que se estabeleça a tolerância da cultura à salinidade e o controle eficiente da irrigação para cada cultura a fim de se promover a retirada do excesso de sais da zona radicular até um nível tolerado pelas plantas.\n\n{{fonte:1}}\n\nA prática mencionada exige condições adequadas, pois o aumento da salinidade do solo resulta no(a)"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "difusão de íons para fora da planta por meio de canais proteicos."
+   ],
+   [
+    "B",
+    "difusão do solvente contra o gradiente de concentração."
+   ],
+   [
+    "C",
+    "difusão dos sais para o meio de maior salinidade."
+   ],
+   [
+    "D",
+    "transporte de nutrientes do solo para as raízes."
+   ],
+   [
+    "E",
+    "transporte da água da planta para o solo."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q124": {
+  "motivo": "recorte conferido: o enunciado estava só com pedaços e a figura do CRISPR/Cas9 (com rótulos RNA guia, Enzima Cas9, DNA...) vinha em imagem cortada: texto reescrito, figura refeita como recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Algumas bactérias possuem um sistema de defesa de proteção contra vírus chamado CRISPR/Cas9. Nos últimos anos, os cientistas têm adaptado esse sistema de defesa bacteriano de modo que ele possa ser usado em laboratório para alterar o DNA de outros organismos. A imagem mostra, de forma simplificada, o mecanismo de funcionamento da técnica de edição gênica CRISPR/Cas9.\n\n{{imgx:1}}\n\nEssa técnica pode ser aplicada para"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "mudar fenótipos associados aos íntrons."
+   ],
+   [
+    "B",
+    "tratar doenças que afetam um único gene."
+   ],
+   [
+    "C",
+    "curar síndromes causadas por aneuploidias."
+   ],
+   [
+    "D",
+    "eliminar sequências de RNA com mutações."
+   ],
+   [
+    "E",
+    "alterar o padrão de correspondência do código genético."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q124_fig.png"
+  ]
+ },
+ "P3492-Q125": {
+  "motivo": "recorte conferido: o enunciado estava vazio: transcrito (república estudantil, som e luz sob a porta); alternativas A-E transcritas; imagens e rodapé saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em uma república estudantil, um dos moradores fechou a porta de seu quarto para bloquear o som e a luz que vinham da sala, onde outras pessoas conversavam. O quarto ficou totalmente escuro, mas ainda era possível ouvir os ruídos, que pareciam entrar por uma pequena abertura entre o chão e a porta.\n\nQual fenômeno físico explica o que ocorreu ao som e à luz após a porta ter sido fechada?"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "Difração."
+   ],
+   [
+    "B",
+    "Reflexão."
+   ],
+   [
+    "C",
+    "Refração."
+   ],
+   [
+    "D",
+    "Absorção."
+   ],
+   [
+    "E",
+    "Polarização."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "apos_alternativas": ""
+ },
+ "P3492-Q126": {
+  "motivo": "recorte conferido: a imagem do gráfico (remoção de cádmio por pH, 4 tratamentos) vinha sem a legenda (Tratamento 1-4, CONAMA 357) e sem o rótulo: refeita como recorte completo; enunciado e alternativas conferidos; legenda solta ('Tratamento 1-4', 'CONAMA 357') saiu do texto (agora está dentro da figura)",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ],
+   [
+    "\\n\\nTratamento 1\\n\\nTratamento 2\\n\\nTratamento 3\\n\\nTratamento 4\\n\\nCONAMA 357 Cd = 0,2 mg·L<sup>−1</sup>",
+    ""
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q126_graf.png"
+  ]
+ },
+ "P3492-Q128": {
+  "motivo": "recorte conferido: o texto-base sobre o vazamento de petróleo no Golfo do México e a pergunta estavam faltando: reescritos do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em 2021, um incêndio no Golfo do México foi provocado pelo vazamento em oleodutos submarinos da companhia estatal mexicana de petróleo. As chamas podiam ser vistas na superfície do mar. Por causa do vazamento, houve uma imagem estranha de chamas de fogo que emergiram da água no Golfo do México, criando enormes nuvens de fumaça tóxica e deixando resíduos no mar e no ar.\n\n{{fonte:1}}\n\nUma das principais consequências ambientais associadas a esse desastre ocorre porque o petróleo pode"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "cobrir o assoalho marinho devido à sua alta densidade."
+   ],
+   [
+    "B",
+    "formar substâncias tóxicas por meio de sua solubilização na água."
+   ],
+   [
+    "C",
+    "liberar gases do efeito estufa quando se decompõe no contato com o ar."
+   ],
+   [
+    "D",
+    "provocar poluição atmosférica por meio da fuligem gerada pela combustão incompleta."
+   ],
+   [
+    "E",
+    "promover a redução da população de recifes de corais por meio da acidificação da água."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q140": {
+  "motivo": "recorte conferido: o enunciado estava quase todo faltando e o quadro de custos das 5 empresas vinha em imagem cortada: texto e tabela transcritos; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma instituição pública divulgou um edital para a contratação de um serviço. Segundo os critérios de seleção, a empresa contratada será aquela cuja proposta apresentar o menor custo total.\n\nCinco empresas apresentaram propostas, detalhando os custos fixos e variáveis, ou seja, que dependem da duração do serviço. O quadro a seguir traz o compilado desses custos para cada uma das cincos empresas, além do tempo estipulado para a conclusão do serviço.\n\n| Empresa | Custos fixos (R$) | Custos variáveis (R$/dia) | Tempo para a conclusão do serviço (em dia) |\n|---|---|---|---|\n| I | 1 500,00 | 330,00 | 8 |\n| II | 1 200,00 | 390,00 | 6 |\n| III | 2 000,00 | 300,00 | 6 |\n| IV | 800,00 | 425,00 | 9 |\n| V | 700,00 | 320,00 | 10 |\n\nTodas as propostas apresentadas atendem ao prazo estipulado em edital para a conclusão do serviço.\n\nCom base nessas informações, a empresa contratada foi a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I."
+   ],
+   [
+    "B",
+    "II."
+   ],
+   [
+    "C",
+    "III."
+   ],
+   [
+    "D",
+    "IV."
+   ],
+   [
+    "E",
+    "V."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q141": {
+  "motivo": "recorte conferido: o enunciado estava vazio (siderúrgica, 4,1 GJ em 2017 e 8,26 GJ em 2030): transcrito; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em 2017, uma siderúrgica apresentava uma intensidade energética de 4,1 GJ por tonelada de aço bruto, apresentando um alto consumo de energia em relação à produção. Diante desse cenário, um grupo de especialistas realizou um estudo aprofundado, analisando dados históricos e projetando cenários futuros. A projeção feita indicou que a intensidade energética dessa siderúrgica apresentará um crescimento constante ao longo dos anos, com estimativa de que alcance 8,26 GJ por tonelada de aço bruto em 2030.\n\nCom base nessas informações, é esperado que, em 2025, a intensidade energética dessa siderúrgica seja, em GJ por tonelada de aço bruto, de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "6,34."
+   ],
+   [
+    "B",
+    "6,55."
+   ],
+   [
+    "C",
+    "6,66."
+   ],
+   [
+    "D",
+    "6,90."
+   ],
+   [
+    "E",
+    "6,98."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q144": {
+  "motivo": "recorte conferido: o mapa do evento (estandes numerados, estacionamentos, acesso) vinha misturado com o resto da página em uma imagem enorme: refeito como recorte só do mapa; enunciado completo com o passo a passo (1º, 2º e 3º passo) transcrito; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A seguir, está representado o mapa de um evento organizado por uma cooperativa de produtores agrícolas.\n\n{{imgx:1}}\n\n{{fonte:1}}\n\nConsidere que a numeração dos estandes não foi colocada no espaço físico e que, por esse motivo, cada expositor recebeu uma cópia desse mapa na região de acesso e um passo a passo para localizar onde deveria expor seus produtos.\n\nCerto expositor recebeu o seguinte passo a passo:\n\n**1º passo** – virar à esquerda na primeira rua;  \n**2º passo** – virar à direita na próxima rua;  \n**3º passo** – seguir em frente até chegar ao penúltimo estande à direita, onde deverá se posicionar.\n\nApós seguir corretamente as instruções recebidas, o expositor deve concluir que a numeração do seu estande é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "10."
+   ],
+   [
+    "B",
+    "15."
+   ],
+   [
+    "C",
+    "50."
+   ],
+   [
+    "D",
+    "51."
+   ],
+   [
+    "E",
+    "80."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q144_mapa.png"
+  ]
+ },
+ "P3492-Q151": {
+  "motivo": "recorte conferido: faltavam o fim da frase ('...1,4 como aproximação para √2') e a cota '20 cm' da figura (a imagem vinha cortada): figura refeita como recorte e texto completado; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "cilindro oblíquo,\\n\\n\\{\\{img:1\\}\\}",
+    "cilindro oblíquo, conforme indicado a seguir.\n\n{{imgx:1}}"
+   ],
+   [
+    "1,4 como\\n\\nPara manter",
+    "1,4 como aproximação para \\(\\sqrt{2}\\).\n\nPara manter"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "2,24."
+   ],
+   [
+    "B",
+    "5,56."
+   ],
+   [
+    "C",
+    "7,78."
+   ],
+   [
+    "D",
+    "8,96."
+   ],
+   [
+    "E",
+    "9,44."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q151_cil.png"
+  ]
+ },
+ "P3492-Q152": {
+  "motivo": "recorte conferido: o gráfico (produção total x tempo, filiais A tracejada e B contínua) vinha sem os rótulos/legenda; legenda 'Filial A / Filial B' estava solta no texto: gráfico refeito como recorte completo e legenda saiu do texto; alternativas conferidas",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nFilial A\\n\\nFilial B(  \\n)?",
+    "{{imgx:1}}\n\n"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q152_graf.png"
+  ]
+ },
+ "P3492-Q154": {
+  "motivo": "recorte conferido: os rótulos do eixo (h (cm), 8 ... –8) estavam soltos no texto e fora da imagem do gráfico: gráfico refeito como recorte completo (eixos h e t, π/4...π) e rótulos soltos saíram do texto; alternativas conferidas (cos/sen com 4t e 8t)",
+  "statement_sub": [
+   [
+    "h \\(cm\\)\\n\\n8\\n\\n6\\n\\n4\\n\\n2\\n\\n0\\n\\n–2\\n\\n–4\\n\\n–6\\n\\n–8\\n\\n\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q154_graf.png"
+  ]
+ },
+ "P3492-Q157": {
+  "motivo": "recorte conferido: o enunciado estava cortado (faltava '2√3 m da base' no modelo B), e os rótulos 'Modelo A'/'Modelo B' ficavam fora das figuras: figuras refeitas como recortes com os rótulos; alternativas A-E (n√3) transcritas em KaTeX; imagens 3-7 saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um fabricante de piscinas especiais está produzindo dois novos modelos, ambos com 2 metros de profundidade. O modelo A tem formato de um prisma hexagonal regular, de modo que sua aresta da base mede \\(\\sqrt{3}\\) m. Já o modelo B tem formato de um prisma triangular regular, cuja aresta da base mede \\(2\\sqrt{3}\\) m.\n\n{{imgx:1}}\n\n{{imgx:2}}\n\nA diferença, em metro cúbico, entre os volumes das piscinas dos modelos A e B é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(\\sqrt{3}\\)"
+   ],
+   [
+    "B",
+    "\\(3\\sqrt{3}\\)"
+   ],
+   [
+    "C",
+    "\\(6\\sqrt{3}\\)"
+   ],
+   [
+    "D",
+    "\\(15\\sqrt{3}\\)"
+   ],
+   [
+    "E",
+    "\\(21\\sqrt{3}\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q157_A.png",
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q157_B.png"
+  ]
+ },
+ "P3492-Q158": {
+  "motivo": "recorte conferido: faltavam o fim do enunciado ('...cliente aceitou pagar a gorjeta opcional. O valor total (T)...') e a alternativa A-E em fórmula (desenhadas); transcritas em KaTeX (T = V + C + V·P etc. conforme o recorte); imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um restaurante cobra, além do valor (V) de consumo, uma taxa fixa (C) de *couvert* artístico e uma gorjeta opcional na forma de um percentual (P) aplicado sobre o valor de consumo. O valor dessa gorjeta é destinado ao garçom pelo atendimento realizado. No entanto, por se tratar de uma gratificação, o cliente pode optar por não pagá-la.\n\nConsidere que, por ter recebido um ótimo atendimento, um cliente aceitou pagar a gorjeta opcional.\n\nO valor total (T) pago por esse cliente pode ser obtido pela expressão"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "\\(T = V + C \\cdot V + P \\cdot V\\)"
+   ],
+   [
+    "B",
+    "\\(T = V + P \\cdot C + P \\cdot V\\)"
+   ],
+   [
+    "C",
+    "\\(T = V + C + P \\cdot V\\)"
+   ],
+   [
+    "D",
+    "\\(T = V + C + P\\)"
+   ],
+   [
+    "E",
+    "\\(T = C + P \\cdot V\\)"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q160": {
+  "motivo": "recorte conferido: o enunciado estava só com pedaços e a pergunta ('A redução percentual...') faltava: reescrito do recorte; alternativas A-E transcritas; imagens saem",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma fábrica comercializa uma bebida composta de suco concentrado natural de laranja, água e ingredientes artificiais. Sabe-se que, para fabricar 2 litros dessa bebida, são utilizadas 20 unidades de laranja e que de cada laranja são extraídos, em média, 40 mL de suco concentrado. Por questões de lucro, a empresa reduzirá o volume desse produto em 10% removendo apenas o suco concentrado, de modo a serem mantidas as quantidades de água e de ingredientes artificiais.\n\nA redução percentual na quantidade de laranjas utilizadas na fabricação desse produto, causada pela alteração do volume dele, será de"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "10%."
+   ],
+   [
+    "B",
+    "25%."
+   ],
+   [
+    "C",
+    "33%."
+   ],
+   [
+    "D",
+    "40%."
+   ],
+   [
+    "E",
+    "44%."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q161": {
+  "motivo": "recorte conferido: o enunciado estava vazio e a figura (torre, observador, quadrante de 60°, fio de prumo) e a tabela de seno/cosseno/tangente vinham em imagem cortada: texto e tabela transcritos, figura refeita como recorte; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O quadrante é um instrumento de medição que desempenhou importante papel ao longo da história. Ele consiste em um quarto de círculo graduado com ângulos entre 0º e 90º, um par de pínulas contendo orifícios por onde se aponta o objeto-alvo e um fio de prumo centralizado que fornece um ângulo. A figura a seguir, fora de escala, ilustra um observador de 1,70 m de altura que está localizado a 10 m de distância do eixo vertical da torre, apontando um quadrante para o ponto mais alto dela.\n\n{{imgx:1}}\n\nConsidere a tabela a seguir para valores de seno, cosseno e tangente dos ângulos informados e despreze a distância entre os olhos e o topo da cabeça do observador.\n\n| Ângulo | Seno | Cosseno | Tangente |\n|---|---|---|---|\n| 30° | 0,50 | 0,87 | 0,58 |\n| 45° | 0,70 | 0,70 | 1,00 |\n| 60° | 0,87 | 0,50 | 1,73 |\n\nA altura da torre, em metro, é"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "5,0."
+   ],
+   [
+    "B",
+    "5,8."
+   ],
+   [
+    "C",
+    "7,5."
+   ],
+   [
+    "D",
+    "17,3."
+   ],
+   [
+    "E",
+    "19,0."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "_banco/pendentes/sas2024/recortes_mut/P3492-Q161_torre.png"
+  ]
+ },
+ "P3492-Q164": {
+  "motivo": "recorte conferido: o enunciado estava vazio e o quadro das 5 lojas (preço, desconto, parcelas) vinha em imagem cortada: texto e tabela transcritos; alternativas A-E transcritas",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa deseja comprar uma lava-louças e, para isso, analisou o preço de um modelo específico em cinco lojas *on-line*. O quadro a seguir apresenta o preço, o desconto oferecido e a quantidade máxima de parcelas que cada loja oferece para a compra desse eletrodoméstico.\n\n| Loja | Preço (R$) | Desconto | Quantidade máxima de parcelas |\n|---|---|---|---|\n| I | 2 700 | 10% | 3 |\n| II | 3 200 | 25% | 5 |\n| III | 3 600 | 5% | 8 |\n| IV | 2 800 | 15% | 4 |\n| V | 3 500 | 20% | 7 |\n\nConsiderando o seu orçamento mensal e a quantidade máxima de parcelas permitida em cada loja, essa pessoa optará por aquela que oferece parcelas de menor valor. Sabe-se que o parcelamento oferecido pelas cinco lojas não gera incidência de juros e que o desconto é aplicado independentemente da forma de pagamento.\n\nCom isso, a pessoa optará por comprar a lava-louças na loja"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "I."
+   ],
+   [
+    "B",
+    "II."
+   ],
+   [
+    "C",
+    "III."
+   ],
+   [
+    "D",
+    "IV."
+   ],
+   [
+    "E",
+    "V."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q168": {
+  "motivo": "recorte conferido: faltavam o fim da frase ('...voltasse à ideal') e as alternativas A-E (desenhadas, 3/4/6/20/24 giros): transcritos; imagens saem",
+  "statement_sub": [
+   [
+    "a força total voltasse\\n\\nEm cada",
+    "a força total voltasse à ideal.\n\nEm cada"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "3 giros."
+   ],
+   [
+    "B",
+    "4 giros."
+   ],
+   [
+    "C",
+    "6 giros."
+   ],
+   [
+    "D",
+    "20 giros."
+   ],
+   [
+    "E",
+    "24 giros."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "P3492-Q171": {
+  "motivo": "recorte conferido: o enunciado estava vazio e o quadro de marcas (14 a 20 m) e atletas vinha em imagem: texto e tabela transcritos; alternativas A-E transcritas; o início da Q172 que aparece embaixo do recorte não faz parte desta questão",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante um treino de arremesso de pesos, foram registrados os dados dos lançamentos de cada um dos atletas. Para classificar os participantes, foi anotado quantos deles superaram cada marca de distância nos arremessos. Na classificação, cada atleta foi contabilizado uma única vez, considerando a maior marca que ele superou.\n\nO quadro a seguir mostra a quantidade de atletas que superou cada marca.\n\n| **Marca (metro)** | 14 | 15 | 16 | 17 | 18 | 19 | 20 |\n|---|---|---|---|---|---|---|---|\n| **Quantidade de atletas** | 25 | 19 | 12 | 11 | 11 | 3 | 3 |\n\nA mediana da marca superada por esses atletas é igual a"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "14."
+   ],
+   [
+    "B",
+    "15."
+   ],
+   [
+    "C",
+    "16."
+   ],
+   [
+    "D",
+    "17."
+   ],
+   [
+    "E",
+    "18."
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
  }
 }

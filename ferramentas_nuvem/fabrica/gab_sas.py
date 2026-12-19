@@ -3,7 +3,7 @@
 # idioma: numeros 1-5 do dia 1 repetem em "(opcao ingles)" e "(opcao espanhol)"; o marcador mais recente antes do bloco vale ate o numero 6.
 # Duplicatas com letras diferentes (PDF com varios cadernos misturados) -> conflito (a prova fica vermelha, sem chute).
 import re,subprocess,collections
-RX=re.compile(r"(?<![\d.])(\d{1,3})\s*\.\s*(?:Resposta\s+correta|Gabarito)\s*:\s*([A-E])\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)|(?i:quest[õo]es\s+de\s+0?6\s+a)",re.I)
+RX=re.compile(r"(?<![\d.])(\d{1,3})\s*\.\s*(?:[A-Z]\s+)?(?:Resposta\s+correta|Gabarito)\s*:\s*([A-E])\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)|(?i:quest[õo]es\s+de\s+0?6\s+a)",re.I)
 COR=re.compile(r"(?i)caderno\s*[:\-]?\s*(azul|amarelo|branco|rosa|verde|cinza|laranja)")
 def _texto_a(pdf): return subprocess.run(["pdftotext",pdf,"-"],capture_output=True,text=True).stdout
 def _texto_b(pdf):
@@ -98,7 +98,7 @@ if __name__=="__main__":
 
 # Conferencia pelo conteudo da propria resolucao: o bloco de cada questao marca a(s) alternativa(s) "c) CORRETA" / "c) (V)";
 # tem que bater com a letra do gabarito. Devolve {(n,idioma): letras marcadas como corretas no bloco}
-RB=re.compile(r"(?<![\d.])(\d{1,3})\s*\.\s*(?:Resposta\s+correta|Gabarito)\s*:\s*([A-E])\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)",re.I)
+RB=re.compile(r"(?<![\d.])(\d{1,3})\s*\.\s*(?:[A-Z]\s+)?(?:Resposta\s+correta|Gabarito)\s*:\s*([A-E])\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)",re.I)
 def corretas_cols(pdf):
     t=_texto_cols(pdf,"a"); com_ch=len(re.findall(r"(?m)^\s*\d{1,3}\s*\.\s*C\s?\d+\s*H\s?\d+",t))>=10
     ms=[m for m in RA2.finditer(t) if m.group(1) or (m.group(2) and not com_ch) or m.group(3) or m.group(4)]
@@ -127,3 +127,12 @@ def cor_prova(pdf):
     t=subprocess.run(["pdftotext","-l","6",pdf,"-"],capture_output=True,text=True).stdout
     c=collections.Counter(w.lower() for w in re.findall(r"\b(AZUL|AMARELO|BRANCO|ROSA|VERDE|CINZA|LARANJA)\b",t))
     return c.most_common(1)[0][0] if c else None
+
+def le_uniao(pdf):
+    """A e B nao podem discordar de letra; chave que so uma das leituras achou vale se o bloco da propria resolucao ('x) CORRETA'/'(V)') marca a mesma letra. Devolve (gabarito, motivo_de_erro)"""
+    a=le(pdf); b=le_b(pdf)
+    if any(a[k]!=b[k] for k in a if k in b): return None,"duas leituras com letras diferentes"
+    u={**a,**b}; c=corretas(pdf)
+    ruim=[k for k in u if (k not in a or k not in b) and (not c.get(k) or any(s!={u[k]} for s in c[k]))]
+    if ruim: return None,f"chave lida por uma leitura só e sem confirmação pelo bloco: {ruim[:5]}"
+    return u,""

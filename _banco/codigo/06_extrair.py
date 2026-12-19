@@ -323,6 +323,9 @@ def palavras(page):
         # fonte Symbol com os codigos na area privada do Unicode (U+F02B = "+", U+F0DE = "⇒"): converte pela tabela da Symbol
         if "symbol" in w["fontname"].lower() and re.search("[\uf020-\uf0ff]", w["text"]):
             w["text"] = "".join(SYMBOL_PUA.get(ord(ch) - 0xF000, ch) if 0xF020 <= ord(ch) <= 0xF0FF else ch for ch in w["text"])
+    for w in ws:   # letras das alternativas na area privada (BundesbahnPi: U+F041 = A ...): viram a letra
+        if re.fullmatch("[\uf041-\uf045\uf061-\uf065]{1,2}", w["text"]) and eh_bolinha(w["fontname"]):
+            w["text"] = "".join(chr(ord(ch) - 0xF000) for ch in w["text"])
     # versalete ("TEXTO" escrito com o T maior e "EXTO" menor): o PDF separa em duas palavras por mudar o tamanho.
     # Letras maiusculas coladas, na mesma linha de base e na mesma fonte sao uma palavra so (fica o tamanho maior).
     ws.sort(key=lambda w: w["x0"])

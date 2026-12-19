@@ -116,8 +116,8 @@ def gabarito():
             _dia=str(CAT[pid].get("dia") or ""); _n0=len(qs)   # arquivo com area de OUTRO dia colada (ex.: dia 2 com as Humanas 46-90 no fim): fora, o dia certo tem as suas
             qs=[x for x in qs if not ((_dia=="2" and int(x["numero"])<91) or (_dia=="1" and int(x["numero"])>90))]
             if len(qs)<_n0: P[pid]["fora_de_dia"]=_n0-len(qs)
-            _pg=R+"/"+CAT[g]["caminho"]; gsa=gab_sas.le(_pg)
-            if gsa!=gab_sas.le_b(_pg): P[pid].update(estado="vermelha",motivo="gab_sas: duas leituras diferentes"); continue
+            _pg=R+"/"+CAT[g]["caminho"]; gsa,_err=gab_sas.le_uniao(_pg)
+            if gsa is None: P[pid].update(estado="vermelha",motivo="gab_sas: "+_err); continue
             _cf=gab_sas.conflitos(_pg)
             if _cf: P[pid].update(estado="vermelha",motivo=f"gab_sas: letras conflitantes na resolução ({len(_cf)} questões)"); continue
             _cg=gab_sas.cadernos(_pg); _cp=gab_sas.cor_prova(pdf_usado(pid))

@@ -14,3 +14,5 @@ import re as _re
 def sas_n(pid):
     c=CAT[pid]; m=_re.search(r"(?:Simu|S4S)\s*0?(\d{1,2})\s*-\s*(\d{4})",c.get("caminho",""))
     return str(int(m.group(1))) if m else str(int(c["simulado_n"])) if str(c.get("simulado_n","")).strip().isdigit() else ""
+# Simulado SAS 2023 nº 2: os arquivos do Drive estao com o dia trocado (o proprio PDF traz "2o DIA" em P3447 e "1o DIA" em P3448; a resolucao de cada dia confirma)
+CAT["P3447"].update(dia="2",gabarito_ids="P3450"); CAT["P3448"].update(dia="1",gabarito_ids="P3449")
