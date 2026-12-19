@@ -924,5 +924,238 @@
    1
   ],
   "motivo": "cabeçalho da página ('Questões de 01 a 40' e a faixa) tirado do enunciado"
+ },
+ "P13611-Q001": {
+  "motivo": "o hífen incerto é de 'recém-médicos' (palavra composta do original): conferido no recorte"
+ },
+ "P13611-Q017": {
+  "motivo": "a raiz quadrada e o ≈ não saíram do PDF: lidos no recorte e transcritos em KaTeX",
+  "statement_sub": [
+   [
+    "2\\ »\\ 1,4",
+    "\\(\\sqrt{2} \\approx 1{,}4\\)"
+   ]
+  ]
+ },
+ "P13611-Q022": {
+  "motivo": "tabela e gráfico da taxa de fecundidade conferidos no recorte (o 'perído' é erro do original)"
+ },
+ "P13611-Q024": {
+  "motivo": "o ≈ não saiu do PDF: lido no recorte",
+  "statement_sub": [
+   [
+    "π\\ »\\ 3,14",
+    "π ≈ 3,14"
+   ]
+  ]
+ },
+ "P13611-Q029": {
+  "motivo": "valores (f = 2,5 GHz, c = 3·10⁸ m/s) conferidos no recorte"
+ },
+ "P13611-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um paciente recebe um tratamento terapêutico térmico em um braço. O tratamento é realizado utilizando uma pequena manta térmica elétrica com potência P = 20 W. Considere que o calor específico médio do braço é c = 2,0 J/(g·°C), que a massa da parte do braço tratada é m = 0,90 kg e que o aumento máximo de temperatura permitido deve ser ΔT = 4,0 °C. Calcule o intervalo de tempo máximo durante o qual a manta pode permanecer ligada em contato com o braço. Suponha que toda a energia térmica produzida pela manta é absorvida pelo braço."
+   ]
+  ],
+  "motivo": "o símbolo de grau (°C) saiu como '(cid:176)': lido no recorte e corrigido"
+ },
+ "P13611-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O índice de refração do humor aquoso do olho humano é igual a 1,34. A figura a seguir mostra um raio de luz passando do ar (meio 1 com índice de refração igual a 1) para um meio 2, com índice de refração igual ao do humor aquoso do olho humano. Se sen(θ<sub>1</sub>) = 0,67, pode-se afirmar que sen(θ<sub>2</sub>) vale:\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0",
+   "B": "1/2",
+   "C": "\\(\\sqrt{2}/2\\)",
+   "D": "\\(\\sqrt{3}/2\\)",
+   "E": "1"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "motivo": "índices (θ₁, θ₂) e as raízes das alternativas C e D (imagens pequenas) lidos no recorte e transcritos; figura mantida"
+ },
+ "P13611-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Sabe-se que algumas regiões do cérebro humano podem gerar campos magnéticos com módulo da ordem de picotesla (pT), onde 1 pT = \\(10^{-12}\\) T. Se um próton de carga \\(1{,}6 \\times 10^{-19}\\) C e massa \\(1{,}6 \\times 10^{-27}\\) kg ingressar numa região de campo magnético uniforme, com este módulo e direção perpendicular à da sua velocidade de módulo *v*, ele descreverá uma circunferência de raio *R*. Nesta situação, a razão *v*/*R* será igual a"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(1{,}0 \\times 10^{4}\\ s^{-1}\\)",
+   "B": "\\(2{,}6 \\times 10^{4}\\ s^{-1}\\)",
+   "C": "\\(0{,}4 \\times 10^{0}\\ s^{-1}\\)",
+   "D": "\\(2{,}6 \\times 10^{-4}\\ s^{-1}\\)",
+   "E": "\\(1{,}0 \\times 10^{-4}\\ s^{-1}\\)"
+  },
+  "motivo": "expoentes (cargas, massa, alternativas) estavam partidos/soltos: lidos no recorte e transcritos em KaTeX"
+ },
+ "P13611-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Do ponto de vista elétrico, uma pessoa pode ser considerada, de maneira aproximada, como tendo uma resistência elétrica de 500 Ω em cada membro do corpo, e uma resistência de 250 Ω no tronco, como indicado na figura a seguir. Caso uma pessoa desavisada toque diretamente, <u>com uma mão,</u> no condutor fase da rede elétrica (220 V), ela poderá sofrer um choque. Nesta situação, calcule a corrente elétrica eficaz, em mA (onde 1 mA = \\(10^{-3}\\) A), que circula pelo <u>tronco</u> da pessoa. Considere que a pessoa está de pé sobre as duas pernas separadas e que seja desprezível a resistência elétrica entre os pés e o piso.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "o expoente do 10⁻³ A estava solto no meio da frase: lido no recorte; figura do corpo movida para depois do enunciado"
+ },
+ "P13611-Q026": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa sobe um lance de escada e chega cansada no ponto mais alto. Denotando por \\(W_P\\) o trabalho realizado pela força peso da pessoa e por \\(\\Delta E_p\\) a variação da energia potencial gravitacional associada a esta força peso, no percurso do ponto mais baixo ao ponto mais alto da escada, é possível afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(W_P = \\Delta E_p > 0\\)",
+   "B": "\\(W_P = \\Delta E_p < 0\\)",
+   "C": "\\(W_P = -\\Delta E_p > 0\\)",
+   "D": "\\(W_P = -\\Delta E_p < 0\\)",
+   "E": "\\(W_P = \\Delta E_p = 0\\)"
+  },
+  "motivo": "símbolos (W_P, ΔE_p) e as alternativas estavam sem o Δ e partidos: lidos no recorte e transcritos em KaTeX"
+ },
+ "P13611-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma partícula de massa M e carga Q é liberada do repouso numa região de vácuo entre duas placas carregadas, onde existe um campo elétrico uniforme de módulo E e direção horizontal (ver figura a seguir). A ação das forças peso e elétrica sobre a partícula faz com que a sua trajetória seja diagonal, formando um ângulo de 45º com a vertical. O módulo da aceleração da gravidade é denotado por g. Pode-se afirmar que a razão carga massa (Q/M) da partícula é igual a\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "os sinais + e − das placas (desenhados na figura) tinham virado texto solto depois da figura: tirados; figura mantida"
+ },
+ "P13617-Q016": {
+  "motivo": "o quadro 'MATEMÁTICA' depois da alternativa E (pág. 8) é o cabeçalho da próxima matéria; texto e alternativas conferidos"
+ },
+ "P13617-Q017": {
+  "motivo": "tabela conferida no recorte; o cabeçalho da coluna saiu com letras dobradas",
+  "statement_sub": [
+   [
+    "NNúúmmeerroo\\ ddee\\ ppaacciieenntteess",
+    "Número de pacientes"
+   ]
+  ]
+ },
+ "P13617-Q018": {
+  "motivo": "tabela conferida no recorte; cabeçalho e números saíram com caracteres dobrados (2200 = 20 etc.)",
+  "statement_sub": [
+   [
+    "NNúúmmeerroo\\ ddee\\ ddooaaddoorreess",
+    "Número de doadores"
+   ],
+   [
+    "\\|\\ A\\ \\|\\ 2200\\ \\|",
+    "| A | 20 |"
+   ],
+   [
+    "\\|\\ B\\ \\|\\ 3300\\ \\|",
+    "| B | 30 |"
+   ],
+   [
+    "\\|\\ AB\\ \\|\\ 4400\\ \\|",
+    "| AB | 40 |"
+   ],
+   [
+    "\\|\\ O\\ \\|\\ 1100\\ \\|",
+    "| O | 10 |"
+   ]
+  ]
+ },
+ "P13617-Q020": {
+  "motivo": "tabela de cálcio/ferro/magnésio conferida no recorte"
+ },
+ "P13617-Q024": {
+  "motivo": "gráfico de pizza e legenda conferidos no recorte; o quadro 'FÍSICA' depois da alternativa E é o cabeçalho da próxima matéria"
+ },
+ "P13617-Q025": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um automóvel passa por um posto da polícia rodoviária com uma velocidade constante de 108 km/h. Neste instante, um policial inicia a perseguição ao automóvel com uma motocicleta, partindo do repouso, com aceleração constante. Determine a aceleração mínima constante que a moto do policial deve ter para alcançar o carro em 1,0 minuto, após iniciada a perseguição. Durante toda a perseguição, o automóvel permanece com a mesma velocidade de 108 km/h. Dê sua resposta em \\(m/s^2\\)."
+   ]
+  ],
+  "alternativas": {
+   "A": "0,2 m/s<sup>2</sup>",
+   "B": "0,4 m/s<sup>2</sup>",
+   "C": "0,6 m/s<sup>2</sup>",
+   "D": "0,8 m/s<sup>2</sup>",
+   "E": "1,0 m/s<sup>2</sup>"
+  },
+  "motivo": "a unidade m/s² (enunciado e alternativas) não saiu do PDF: lida no recorte"
+ },
+ "P13617-Q026": {
+  "motivo": "o π não saiu do PDF: lido no recorte",
+  "statement_sub": [
+   [
+    "valor\\ de\\ \u0000\\ =\\ 3",
+    "valor de π = 3"
+   ]
+  ]
+ },
+ "P13617-Q027": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa resolve instalar painéis solares no teto de sua casa a fim de gerar a energia elétrica necessária para o seu consumo médio diário. Em sua localidade, cada painel de 1,0 m<sup>2</sup> de área gera, em média, 0,5 kWh. Ao fazer uma estimativa, essa pessoa descobre que o seu consumo doméstico médio de energia está resumido na tabela abaixo.\n\n| Aparelho doméstico | Potência consumida (kW) | Tempo médio de uso diário |\n|---|---|---|\n| Geladeira | 0,25 | 24 h |\n| Computador | 0,50 | 2 h |\n| Televisão | 0,10 | 5 h |\n| Ar-condicionado | 3,00 | 5 h |\n| Chuveiro elétrico | 4,00 | 30 min |\n| Forno de micro-ondas | 1,50 | 20 min |\n\nA partir dos dados acima, determine o número mínimo de painéis, de 1,0 m<sup>2</sup> de área cada, necessários para satisfazer seu consumo médio diário de energia elétrica."
+   ]
+  ],
+  "motivo": "tabela de consumo lida no recorte (os textos e números da tabela saíram com caracteres dobrados)"
+ },
+ "P13617-Q029": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um mol de um gás monoatômico ideal sofre a transformação termodinâmica \\(A \\rightarrow B \\rightarrow C\\), indicada no diagrama P-V da figura F2. Calcule o trabalho realizado pelo gás nesta transformação. Dê sua resposta em Joule.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "os símbolos A → B → C não saíram do PDF: lidos no recorte e transcritos em KaTeX; figura F2 mantida"
+ },
+ "P13617-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Suponha que uma onda se propaga em um meio linear homogêneo, com velocidade constante de 400 m/s. Determine o período desta onda sabendo que o comprimento de onda associado a ela é de 10 cm. Dê sua resposta em segundos."
+   ]
+  ],
+  "alternativas": {
+   "A": "3,0 × 10<sup>−4</sup> s",
+   "B": "2,5 × 10<sup>−4</sup> s",
+   "C": "2,0 × 10<sup>−4</sup> s",
+   "D": "1,5 × 10<sup>−4</sup> s",
+   "E": "1,0 × 10<sup>−4</sup> s"
+  },
+  "motivo": "o sinal de menos dos expoentes das alternativas não saiu do PDF: lido no recorte"
+ },
+ "P13617-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um feixe de luz monocromática se propaga de um meio 1 para um meio 2, ambos homogêneos e transparentes, como mostrado na figura F4. Determine a razão n<sub>1</sub>/n<sub>2</sub>, onde n<sub>1</sub> é o índice de refração do meio 1 e n<sub>2</sub> é o índice de refração do meio 2. Dados: sen 60° = \\(\\sqrt{3}/2\\) e cos 60° = 1/2.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(1/\\sqrt{3}\\)",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(\\sqrt{3}/2\\)",
+   "D": "\\(2/\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{2}\\)"
+  },
+  "motivo": "raízes e frações das alternativas e dos dados não saíram do PDF: lidas no recorte e transcritas em KaTeX; figura F4 mantida"
+ },
+ "P13617-Q031": {
+  "statement_sub": [
+   [
+    "\\n\\n2 Dê sua resposta em m/s \\.$",
+    "\n\nDê sua resposta em m/s<sup>2</sup>."
+   ]
+  ],
+  "motivo": "o expoente do m/s² estava solto ('2 Dê sua resposta em m/s'): corrigido lendo o recorte"
  }
 }
