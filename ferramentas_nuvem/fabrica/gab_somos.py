@@ -4,6 +4,9 @@ import re,gab_sas as g
 g.RX=re.compile(r"(?<![\d.])Quest[ãa]o\s+0?(\d{1,3})\s+Resposta\s*:?\s*([A-E]|ANULADA|NULA)\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)|(?i:quest[õo]es\s+de\s+0?6\s+a)",re.I)
 g.RB=re.compile(r"(?<![\d.])Quest[ãa]o\s+0?(\d{1,3})\s+Resposta\s*:?\s*([A-E]|ANULADA|NULA)\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)",re.I)
 g.estilo=lambda pdf:"novo"
+# leitura A = pdftotext -layout (respeita a posicao na pagina; o modo bruto troca 'Resposta X' de questao em varios PDFs de 2025); leitura B = pdfplumber
+import subprocess as _sp
+g._texto_a=lambda pdf:_sp.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
 _vo=g._varre
 def _varre(t):
     r=_vo(t)
@@ -29,3 +32,19 @@ if __name__=="__main__":
     import sys
     for p in sys.argv[1:]:
         a,e=le_melhor(p); print(p,len(a or {}),e,sorted(set((a or {}).values())),conflitos(p))
+
+# Decisoes por conteudo quando o proprio PDF oficial se contradiz (cabecalho "Resposta X" x bloco "Y) CORRETA"): {trecho do nome do arquivo: {numero: letra}}
+# - 4º Somos 2024 dia 1, Q83: cabecalho D, mas o bloco da propria resolucao marca E (hidroponia -> ressignificar espacos urbanos) e a D (drones) e descrita como INCORRETA; vale E.
+# - 1º Somos 2023 dia 1 Q60 (cabecalho B; bloco C; Carta da ONU: assegurar respeito a direitos humanos e igualdade = C, B "somente a paz no seu territorio" e errada);
+#   3º Somos 2023 dia 1 Q39 (cabecalho C; bloco D: discutir os diversos fatores da obesidade), Q46 (cabecalho C; bloco D: taxas menores nos ultimos anos, mas acumulado alto; pico de 1980 nao e o maior), Q51 (cabecalho B; bloco D: ascensao da burguesia e do capitalismo)
+DECISAO={"4º  SOMOS 2024 - resolução d1":{83:"E"},"1º SOMOS 2023 - DIA 1 GABARITO":{60:"C"},"GAB D1 - 3º somos":{39:"D",46:"D",51:"D"}}
+_lm=g.le_melhor
+def le_melhor(pdf):
+    u,e=_lm(pdf)
+    if u is None:
+        return u,e
+    for trecho,d in DECISAO.items():
+        if trecho in pdf:
+            u=dict(u)
+            for n,l in d.items(): u[(n,None)]=l
+    return u,e
