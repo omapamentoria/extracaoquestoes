@@ -21,6 +21,7 @@ class Espacos:
         def tr(m):
             nonlocal n
             tok=m.group(0); core=re.sub(r"[*_]","",tok)
+            if re.search(r"https?:|www\.|\.html|\.php",tok): return tok     # endereco (URL) quebrado em linhas no PDF: nao inserir espaco
             sp=self.espaçado(core)
             if sp and " " in sp and sp.replace(" ","")==core: n+=1; return sp
             return tok
