@@ -106,5 +106,86 @@
  },
  "P13609-Q034": {
   "motivo": "o hífen incerto está no endereço (URL) da fonte, que tem hífens próprios: conferido no recorte"
+ },
+ "P13653-Q001": {
+  "motivo": "faixa de questões do cabeçalho da página tirada do enunciado",
+  "statement_sub": [
+   [
+    "Questões\\ de\\ 01\\ a\\ 10\\\n\\\n",
+    ""
+   ]
+  ]
+ },
+ "P13653-Q005": {
+  "motivo": "tabela e gráfico conferidos no recorte"
+ },
+ "P13653-Q006": {
+  "motivo": "tabela conferida no recorte"
+ },
+ "P13653-Q021": {
+  "motivo": "sem hífen duvidoso no texto (conferido no recorte)"
+ },
+ "P13653-Q024": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "TEXTO 10\n\n{{imgx:1}}\n\nDisponível em: https://br.pinterest.com/aluciaabarreto/charges.\n\nAcesso em 04/09/22\n\nUma análise linguística do diálogo entre o médico e o cliente, no Texto 10, revela que:"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13653_Q024_charge.png"
+  ],
+  "motivo": "a charge (Texto 10) não tinha sido extraída: recortada da página 9"
+ },
+ "_casa": {
+  "P13653-Q001": [
+   8053,
+   "mesma questão do banco antigo (texto achatado lá); conferido"
+  ],
+  "P13653-Q006": [
+   8067,
+   "mesma questão do banco antigo (tabela achatada lá); conferido"
+  ]
+ },
+ "P13635-Q008": {
+  "motivo": "as alternativas C e E são idênticas no PDF original (conferido no recorte)"
+ },
+ "P13635-Q016": {
+  "motivo": "o que foi descartado depois da alternativa E é a faixa 'MATEMÁTICA/FPS'"
+ },
+ "P13635-Q018": {
+  "motivo": "as duas tabelas estão numa imagem inteira, conferida no recorte"
+ },
+ "P13635-Q024": {
+  "motivo": "o que foi descartado depois da alternativa E é a faixa 'FÍSICA/FPS'"
+ },
+ "P13635-Q034": {
+  "motivo": "figura F6 inteira; o que foi descartado depois da E é a faixa 'CÁLCULOS/FPS'"
+ },
+ "_nao_casa": {
+  "P13635-Q020": [
+   7996
+  ],
+  "P13635-Q026": [
+   8008
+  ],
+  "P13635-Q027": [
+   8009
+  ],
+  "P13635-Q021": [
+   7980
+  ]
+ },
+ "P13635-Q020": {
+  "motivo": "o registro parecido do banco antigo é de outro tipo de caderno (alternativas em outra ordem): não casar, entra como questão nova do Tipo A"
+ },
+ "P13635-Q026": {
+  "motivo": "o registro parecido do banco antigo é de outro tipo de caderno (alternativas em outra ordem): não casar, entra como questão nova do Tipo A"
+ },
+ "P13635-Q027": {
+  "motivo": "o registro parecido do banco antigo é de outro tipo de caderno (alternativas em outra ordem): não casar, entra como questão nova do Tipo A"
+ },
+ "P13635-Q021": {
+  "motivo": "registro antigo parecido é de outro tipo de caderno (alternativas em outra ordem): não casar"
  }
 }
