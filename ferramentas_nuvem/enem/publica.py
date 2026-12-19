@@ -80,7 +80,7 @@ for ij in INTS:
     if PEND: rel["pendentes (não publicadas)"]+=len(PEND)
     d["novas"]=[r for r in d["novas"] if r["origem_texto"] not in set(FORA)|PEND]; d["casadas"]=[x for x in d["casadas"] if x["origem_texto"] not in set(FORA)|PEND]
     # ENEM 2009+: areas de 45 questoes (ou 50 no dia com idioma); ENEM 1998-2008: prova unica de 63, sem area no caderno
-    if c["vestibular"]=="ENEM" and int(c["ano"])>=2009: assert all(v in (45,50) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)
+    if c["vestibular"]=="ENEM" and int(c["ano"])>=2009: assert all((v<=50) if SAS else (v in (45,50)) for v in cont.values()), ("áreas com contagem estranha",d["pid"],cont)   # SAS: questao nao extraida deixa a prova sem selo (nao_extraidas), nao barra a publicacao das outras
     def esp(q):
         k=0
         for campo in ("statement","apos_alternativas"):

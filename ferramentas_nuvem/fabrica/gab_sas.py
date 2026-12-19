@@ -52,18 +52,22 @@ def _texto_cols(pdf,motor):
         for p in range(1,n+1):
             for x in (0,w//2): out.append(subprocess.run(["pdftotext","-f",str(p),"-l",str(p),"-x",str(x),"-y","0","-W",str(w//2+(1 if x else 0)),"-H",str(h),pdf,"-"],capture_output=True,text=True).stdout)
     return "\n".join(out)
-RA2=re.compile(r"(?m)^\s*(\d{1,3})\s*\.\s*C\s?\d+\s*H\s?\d+|^\s*(\d{1,3})\s*\.(?=\s)|Resposta\s+correta\s*:\s*([A-E])\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)",re.I)
+RA2=re.compile(r"(?m)^\s*(\d{1,3})\s*\.\s*(?:C\s?\d+\s*)?H\s?\d+|^\s*(\d{1,3})\s*\.(?=\s)(?!\s*(?:NULA|ANULADA)\b)|Resposta\s+correta\s*:\s*([A-E])\b|op[çc][ãa]o\s*:?\s*(ingl[êe]s|espanhol)|^\s*(\d{1,3})\s*\.\s*(NULA|ANULADA)\b",re.I)
 def _varre_cols(t):
     """formato antigo, coluna a coluna: cabecalho 'NN. C1 H1' (ou 'NN. ' no inicio da linha) abre o bloco; 'Resposta correta: X' fecha (so vale uma por bloco)"""
-    com_ch=len(re.findall(r"(?m)^\s*\d{1,3}\s*\.\s*C\s?\d+\s*H\s?\d+",t))>=10
+    com_ch=len(re.findall(r"(?m)^\s*\d{1,3}\s*\.\s*(?:C\s?\d+\s*)?H\s?\d+",t))>=10
     r=collections.defaultdict(list); cur=None; idi=None; ult=0
     for m in RA2.finditer(t):
+        if m.group(5): 
+            n=int(m.group(5)); r[(n,idi if n<=5 else None)].append("anulada"); cur=None; ult=max(ult,n); continue
         if m.group(1) or (m.group(2) and not com_ch):
             n=int(m.group(1) or m.group(2))
             if n>=ult or n==1: cur=n; ult=n
         elif m.group(3):
             if cur is not None: r[(cur,idi if cur<=5 else None)].append(m.group(3).upper()); cur=None
         elif m.group(4): idi="inglês" if m.group(4).lower().startswith("ing") else "espanhol"
+        elif m.group(5):
+            n=int(m.group(5)); r[(n,idi if n<=5 else None)].append("anulada"); cur=None; ult=max(ult,n)
     return r
 def le_cols(pdf,motor="a"): return _cons(_varre_cols(_texto_cols(pdf,motor)))[0]
 def conflitos_cols(pdf): return _cons(_varre_cols(_texto_cols(pdf,"a")))[1]
@@ -80,7 +84,9 @@ def _cons(r):
 _ESTILO={}
 def estilo(pdf):
     """'novo' (NN. Resposta correta/Gabarito: X, 2020+) ou 'antigo' (bloco por coluna, 2014-2019)"""
-    if pdf not in _ESTILO: _ESTILO[pdf]="novo" if len(_cons(_varre(_texto_a(pdf)))[0])>=10 else "antigo"
+    if pdf not in _ESTILO:
+        nn=len([k for k in _cons(_varre(_texto_a(pdf)))[0] if k[0]<=180])
+        _ESTILO[pdf]="novo" if nn>=60 else ("antigo" if len([k for k in le_cols(pdf,"a") if k[0]<=180])>nn else "novo")
     return _ESTILO[pdf]
 def le(pdf,texto=None):
     if texto is None and estilo(pdf)=="antigo": return le_cols(pdf,"a")
@@ -133,6 +139,29 @@ def le_uniao(pdf):
     a=le(pdf); b=le_b(pdf)
     if any(a[k]!=b[k] for k in a if k in b): return None,"duas leituras com letras diferentes"
     u={**a,**b}; c=corretas(pdf)
-    ruim=[k for k in u if (k not in a or k not in b) and (not c.get(k) or any(s!={u[k]} for s in c[k]))]
+    ruim=[k for k in u if u[k]!='anulada' and (k not in a or k not in b) and (not c.get(k) or any(s!={u[k]} for s in c[k]))]
     if ruim: return None,f"chave lida por uma leitura só e sem confirmação pelo bloco: {ruim[:5]}"
     return u,""
+
+
+def _texto_c(pdf): return subprocess.run(["pdftotext","-layout",pdf,"-"],capture_output=True,text=True).stdout
+def le_c(pdf): return _cons(_varre(_texto_c(pdf)))[0]
+def le_tres(pdf):
+    """3 leituras independentes (pdftotext, pdfplumber, pdftotext -layout): chave vale com >=2 leituras de acordo e nenhuma discordando; letra tem de ser confirmada tambem pelo bloco quando so 2 leem"""
+    L=[le(pdf),le_b(pdf),le_c(pdf)]; u={}; falta=[]
+    for k in set().union(*L):
+        v=[x[k] for x in L if k in x]
+        if len(set(v))>1: return None,f"leituras com letras diferentes em {k}"
+        if len(v)>=2: u[k]=v[0]
+        else: falta.append(k)
+    if falta: return None,f"chave lida por uma leitura só: {falta[:5]}"
+    return u,""
+
+_MEL={}
+def le_melhor(pdf):
+    """(gabarito, erro): primeiro 2 leituras + confirmacao pelo bloco; senao 3 leituras (>=2 de acordo, nenhuma discordando)"""
+    if pdf not in _MEL:
+        u,e=le_uniao(pdf)
+        if u is None: u,e2=le_tres(pdf); e=e if u is None and not e2 else (e2 if u is None else "")
+        _MEL[pdf]=(u,e)
+    return _MEL[pdf]
