@@ -29,6 +29,8 @@ C7="A085-01 A085-01 A085-02 A085-01 A088-02 A085-01 A085-01 A088-04 A085-01 A085
 for i,c in enumerate(C7,1): TAB[(P7,i)]=c
 P8="FPS MEDICINA 2019 2º semestre - dia 1"
 for n,c in {16:"A032-04",26:"A038-02",31:"A041-04",44:"A080-02"}.items(): TAB[(P8,n)]=c
+P9="FPS MEDICINA 2024 1º semestre - dia 2"
+for n,c in {15:"A045-04",17:"A015-01",19:"A015-03",23:"A021-02",29:"A029-01",33:"A032-03",38:"A033-05"}.items(): TAB[(P9,n)]=c
 for f in glob.glob(sys.argv[1]+"/final/partes/banco_parte_*.json"):
     L=json.load(open(f)); n=0
     for q in L:
