@@ -1,0 +1,410 @@
+{
+ "P3227-Q093": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q140": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q143": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q148": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q152": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q157": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q160": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3227-Q100": {
+  "motivo": "figura/tabela em imagem, texto do enunciado conferido"
+ },
+ "P3227-Q114": {
+  "motivo": "figura/tabela em imagem, texto do enunciado conferido"
+ },
+ "P3227-Q179": {
+  "motivo": "figura/tabela em imagem, texto do enunciado conferido"
+ },
+ "P3227-Q136": {
+  "motivo": "o crivo (grade com 2 circulado e os riscos) é figura; a tabela automática perdia os riscos e o círculo: troquei por recorte da página",
+  "statement_sub": [
+   [
+    "(?s)\\|  \\| 2 \\| 3 \\|.*?\\| 51 \\| 52 \\| 53 \\| 54 \\| 55 \\| 56 \\| 57 \\| 58 \\| 59 \\| 60 \\|",
+    "{{imgx:1}}"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3227-Q136.png"
+  ]
+ },
+ "P3227-Q137": {
+  "motivo": "X com barra (média) estava sem barra no enunciado, na fórmula e no cabeçalho da tabela",
+  "texto_sub": [
+   [
+    "\\\\\\(\\\\frac\\{S\\}\\{X\\}\\\\\\)",
+    "\\\\(\\\\frac{S}{\\\\overline{X}}\\\\)"
+   ],
+   [
+    "e X é a média",
+    "e \\\\(\\\\overline{X}\\\\) é a média"
+   ],
+   [
+    "\\*\\*X\\*\\*",
+    "**\\\\(\\\\overline{X}\\\\)**"
+   ]
+  ]
+ },
+ "P3227-Q095": {
+  "motivo": "letra f (frequência) lida como (cid:31) nas alternativas; no recorte: f1=f2, f1=7/2 f2, 2/7, 3/5, 5/3",
+  "texto_sub": [
+   [
+    "ƒ<sub>1</sub>",
+    "\\(f_1\\)"
+   ],
+   [
+    "ƒ<sub>2</sub>",
+    "\\(f_2\\)"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(f_1 = f_2\\).",
+   "B": "\\(f_1 = \\frac{7}{2} f_2\\).",
+   "C": "\\(f_1 = \\frac{2}{7} f_2\\).",
+   "D": "\\(f_1 = \\frac{3}{5} f_2\\).",
+   "E": "\\(f_1 = \\frac{5}{3} f_2\\)."
+  }
+ },
+ "P3227-Q120": {
+  "motivo": "no recorte a reação é No → Fm + α (o sinal + foi lido como =)",
+  "statement_sub": [
+   [
+    "Fm = <sup>4</sup>",
+    "Fm + <sup>4</sup>"
+   ]
+  ]
+ },
+ "P3227-Q172": {
+  "motivo": "no recorte o sinal é ≅ (aproximadamente igual), lido como =",
+  "statement_sub": [
+   [
+    "= 1\\+ nx",
+    "≅ 1+ nx"
+   ]
+  ]
+ },
+ "P3227-Q180": {
+  "motivo": "rodapé da página (endereço da Bernoulli) entrou na alternativa E e depois das alternativas",
+  "alternativas": {
+   "E": "complementares."
+  },
+  "apos_alternativas": ""
+ },
+ "P3226-Q052": {
+  "motivo": "a imagem pequena não existe na página (só o texto e a fonte); sai",
+  "remove_imagens": [
+   1
+  ]
+ },
+ "P3297-Q151": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3297-Q157": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3297-Q165": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3297-Q166": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3297-Q177": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3297-Q120": {
+  "motivo": "figura/tabela em imagem; enunciado conferido no recorte"
+ },
+ "P3297-Q126": {
+  "motivo": "figura/tabela em imagem; enunciado conferido no recorte"
+ },
+ "P3296-Q024": {
+  "motivo": "conferido no recorte: imagem do vídeo e texto da obra idênticos"
+ },
+ "P3297-Q092": {
+  "motivo": "estruturas do carbono e espectros são figura; o extrator espalhou H/13C como texto solto. Troquei por recorte da página",
+  "statement_sub": [
+   [
+    "(?s)conforme representado a seguir:\\s+H .*?\\{\\{img:1\\}\\}",
+    "conforme representado a seguir:\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q092.png"
+  ]
+ },
+ "P3297-Q101": {
+  "motivo": "enunciado embaralhado com rótulos de gráfico; alternativas A–E são gráficos (recortes). Aparelho com legendas recortado inteiro",
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura a seguir representa o fracionamento de um sistema homogêneo, por vaporização completa do solvente.\n\n{{imgx:1}}\n\nDurante a ebulição, a temperatura do sistema pode ser acompanhada pelo termômetro, conforme indicado na figura. No final do processo, o sistema apresenta apenas o sal que estava dissolvido em água.\n\nNa vaporização, o comportamento da temperatura em função do tempo é representado pelo gráfico:"
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{imgx:2}}"
+   ],
+   [
+    "B",
+    "{{imgx:3}}"
+   ],
+   [
+    "C",
+    "{{imgx:4}}"
+   ],
+   [
+    "D",
+    "{{imgx:5}}"
+   ],
+   [
+    "E",
+    "{{imgx:6}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q101_fig.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q101_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q101_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q101_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q101_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3297-Q101_E.png"
+  ]
+ },
+ "P3297-Q156": {
+  "motivo": "faltava 'em unidade astronômica (UA):' antes da tabela (imagem)",
+  "statement_sub": [
+   [
+    "distâncias médias do Sol,\\n\\n\\{\\{img:1\\}\\}",
+    "distâncias médias do Sol, em unidade astronômica (UA):\n\n{{img:1}}"
+   ]
+  ]
+ },
+ "P3297-Q163": {
+  "motivo": "no recorte as alternativas usam = e parênteses: M = 0,08 . C . t | M = 1,08 . C . t | M = C + 0,08t | M = C . (1 + 0,08t) | M = C . (1 + 1,08t)",
+  "alternativas": {
+   "A": "M = 0,08 . C . t",
+   "B": "M = 1,08 . C . t",
+   "C": "M = C + 0,08t",
+   "D": "M = C . (1 + 0,08t)",
+   "E": "M = C . (1 + 1,08t)"
+  }
+ },
+ "P3297-Q170": {
+  "motivo": "alternativas são gráficos: cada letra recebe a imagem da sua posição (A,B,C à esquerda; D,E à direita)",
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:1}}"
+   ],
+   [
+    "B",
+    "{{img:4}}"
+   ],
+   [
+    "C",
+    "{{img:5}}"
+   ],
+   [
+    "D",
+    "{{img:2}}"
+   ],
+   [
+    "E",
+    "{{img:3}}"
+   ]
+  ]
+ },
+ "P3297-Q180": {
+  "motivo": "rodapé (ano 2024, endereço, site) entrou na alternativa E e depois das alternativas",
+  "alternativas": {
+   "E": "429."
+  },
+  "apos_alternativas": ""
+ },
+ "P3296-Q052": {
+  "motivo": "o gráfico perdia a legenda colorida (Exportação/Importação/Saldo): troquei por recorte da página com título e legenda",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\nExportação\\s+Importação\\s+Saldo",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3296-Q052.png"
+  ]
+ },
+ "P3325-Q016": {
+  "motivo": "os dois emojis (polegar e coração) são imagens pequenas que estavam no começo; voltam para dentro do texto, onde há ( ) no recorte",
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n\\{\\{img:2\\}\\}\\n\\n",
+    ""
+   ],
+   [
+    "polegar para cima \\( \\)",
+    "polegar para cima ({{img:1}})"
+   ],
+   [
+    "de coração \\( \\)",
+    "de coração ({{img:2}})"
+   ]
+  ]
+ },
+ "P3326-Q139": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q144": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q150": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q155": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q159": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q161": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q174": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q177": {
+  "motivo": "conferido no recorte: tabela idêntica"
+ },
+ "P3326-Q172": {
+  "motivo": "quadro de colocações em imagem; enunciado conferido"
+ },
+ "P3326-Q104": {
+  "motivo": "heredograma em 4 pedaços de imagem; troquei por recorte único da página com a legenda",
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\s+\\{\\{img:2\\}\\}\\s+\\{\\{img:3\\}\\}\\s+\\{\\{img:4\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3326-Q104.png"
+  ]
+ },
+ "P3326-Q107": {
+  "motivo": "o radar (figura) virou uma tabela de células vazias; troquei por recorte da página",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\|.*\\|\\n\\n(?=No referencial)",
+    "\n\n{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3326-Q107.png"
+  ]
+ },
+ "P3326-Q112": {
+  "motivo": "figura com legendas (Equilíbrio térmico, Resfriamento, Aquecimento...) recortada inteira",
+  "statement_sub": [
+   [
+    "\\*\\*Equilíbrio térmico\\*\\*\\s+\\{\\{img:1\\}\\}",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3326-Q112.png"
+  ]
+ },
+ "P3326-Q122": {
+  "motivo": "alternativas são diagramas; mapeadas pela posição: A esquerda/cima, B esquerda/meio, C esquerda/baixo, D direita/cima, E direita/meio",
+  "statement_sub": [
+   [
+    "\\s*\\{\\{img:1\\}\\}\\s*D\\.\\s*\\Z",
+    ""
+   ]
+  ],
+  "alternativas_lista": [
+   [
+    "A",
+    "{{img:2}}"
+   ],
+   [
+    "B",
+    "{{img:4}}"
+   ],
+   [
+    "C",
+    "{{img:5}}"
+   ],
+   [
+    "D",
+    "{{img:1}}"
+   ],
+   [
+    "E",
+    "{{img:3}}"
+   ]
+  ]
+ },
+ "P3326-Q143": {
+  "motivo": "fórmula de conversão de base lida em pedaços; no recorte: (a_n a_{n-1} ... a_1 a_0)_b = (a_n.b^n + a_{n-1}.b^{n-1} + ... + a_1.b^1 + a_0.b^0)_10",
+  "statement_sub": [
+   [
+    "(?s)conforme a expressão:\\n\\n.*?\\n\\nSe uma das senhas",
+    "conforme a expressão:\n\n\\\\((a_n a_{n-1} \\\\ldots a_1 a_0)_b = (a_n \\\\cdot b^n + a_{n-1} \\\\cdot b^{n-1} + \\\\ldots + a_1 \\\\cdot b^1 + a_0 \\\\cdot b^0)_{10}\\\\)\n\nSe uma das senhas"
+   ]
+  ]
+ },
+ "P3326-Q166": {
+  "motivo": "a tabela tem a coluna de símbolos musicais (imagens): troquei a tabela por recorte da página",
+  "statement_sub": [
+   [
+    "(?s)\\n\\n\\|.*\\|\\n\\n",
+    "\n\n{{imgx:1}}\n\n"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/correcoes/bernoulli_img/P3326-Q166.png"
+  ]
+ },
+ "P3326-Q180": {
+  "motivo": "rodapé da página entrou na alternativa E",
+  "alternativas": {
+   "E": "729."
+  }
+ }
+}
