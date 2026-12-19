@@ -23,3 +23,5 @@
 - Rode `roda_tudo.sh` com poucas provas por vez (com 5 provas misturadas, a Outros 2018.2 deu falso erro); sempre `git checkout`/`clean` de `final` já está no script.
 - `espacos.py` não insere mais espaço dentro de URL.
 - Falta o mesmo conserto (texto-base só na 1ª questão da faixa) nas demais provas publicadas: conferir 2016.1 d2, 2019.2 d2, 2023.1 d1.
+- PR #194 (parte 1403): Medicina 2024.1 d1 (54/54) e 2019.1 d2 (34/34) completas; classificação à mão em `06_classif.py` (tabela por prova). Listas de conferência novas: `conferidas_lista4.py` (2024.1 d1), `5` e `6` (2019.1 d2) — rodar com `LISTA=...` só uma vez cada (os `subs` não são idempotentes); precisam dos pendentes da prova em `_banco/pendentes/fps/` (git checkout deles se sumirem).
+- Antes de cada PR: `git checkout -B ramo origin/claude/busy-tesla-cibdm3` no clone do banco, rodar o `roda_tudo.sh` (ids novos pulam os já usados, mas **só vê o que está na base atual** — se outro PR FPS foi mesclado, refaça o run no ramo novo).

@@ -6,8 +6,8 @@ R="/home/user/extracaoquestoes"; D=os.path.dirname(os.path.abspath(__file__))
 sys.path[:0]=[R+"/ferramentas_nuvem/fabrica",R+"/ferramentas_nuvem/enem"]
 from catalogo import CAT
 # pid: lista de (arquivo do texto, faixa de questoes, pagina)  ;  LIGA: pid: {texto-base existente: faixa}
-NOVOS={"P13615":[("P13615_T0.md",range(1,7),2)],"P13609":[("P13609_T0.md",range(1,4),2)],"P13603":[("P13603_T0.md",range(1,4),2)]}
-LIGA={"P13615":{"P13615-T1":range(7,11)},"P13609":{"P13609-T1":range(4,7),"P13609-T2":range(7,10)},"P13603":{"P13603-T1":range(4,7),"P13603-T2":range(7,10)},
+NOVOS={"P13657":[("P13657_T12.md",range(12,14),4),("P13657_T16.md",range(16,18),5)],"P13615":[("P13615_T0.md",range(1,7),2)],"P13609":[("P13609_T0.md",range(1,4),2)],"P13603":[("P13603_T0.md",range(1,4),2)]}
+LIGA={"P13629":{"P13629-T2":range(6,11)},"P13657":{"P13657-T5":range(19,21)},"P13615":{"P13615-T1":range(7,11)},"P13609":{"P13609-T1":range(4,7),"P13609-T2":range(7,10)},"P13603":{"P13603-T1":range(4,7),"P13603-T2":range(7,10)},
       "P13619":{"P13619-T1":range(1,5),"P13619-T2":range(5,10),"P13619-T3":range(10,12)},
       "P13623":{"P13623-T1":range(1,5),"P13623-T2":range(5,10),"P13623-T3":range(10,12)}}
 for pid in sorted(set(NOVOS)|set(LIGA)):
