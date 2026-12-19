@@ -42,3 +42,11 @@
 - Recortes de alternativas em figura: achar caixas com `pdfplumber` (`page.rects`) ou vãos em branco; cortar com `figs.corta` e usar `alts=["{{imgx:N}}"...]`, `extra=[png...]`.
 - Repositório do banco clonado em `/home/user/banco-de-questoes` (add_repo + clone raso); PDFs: ramo `fps-pdfs` está no **Banco-de-questoes** (não no extracaoquestoes), clone em `/home/user/fps_pdfs_clone/repo`.
 - **Faltam:** 2019.1 d1 (P13627), 2024.2 d1/d2 (P13661/63), 2025.1 d1/d2 (P13665/67), Odontologia 2020.1 (P13643/45), Grupo I (P13601/07/13/21/25/31/37/47/49) e 2019.1 Outros (P13625); depois os caracteres quebrados. Próxima parte livre: 1410.
+
+## Atualização (19/12, sessão 3 — parte 2)
+- **PR #199** (mesclado): 2019.1 d1, 2024.2 d1/d2 (partes 1410–1412). **PR aberto "2025.1 d1/d2"** (partes 1413–1414).
+- **Divisão de colunas** (`divide_colunas_fps.py`): a regra automática erra. `NAO_DIVIDE`/`FORCA_DIVIDE` por prova: P13661 (não dividir 5,7,10,11,12,18,19,20; dividir 14), P13663 (não dividir 3,4,12,14), P13665/P13667 (nunca dividir). Depois de mudar: `00_prepara_pdfs.sh`, apagar `_banco/questoes/FPS/<ano>/<PID>`, rodar `roda_lote.py --lote fps --reextrai <PID>` (com ID_BASE/PARTE/NAO_CASA_ENTRE_PROVAS/ID_FAIXA exportados), refazer `git checkout -- final; git clean -fd final` no clone do banco e só então `roda_tudo.sh`. **Conferir as próximas provas olhando as páginas** (miniaturas) antes de aceitar a divisão.
+- **Palavras perdidas** (a, o, e, é…) em páginas divididas: `audita_perdidas.py <banco> <PID> <pdf>` mostra; `conserta_perdidas.py` reinsere (candidato único). Depois do roda_tudo. Falsos positivos: números e quebras de URL.
+- Questões já mescladas em provas de duas colunas (2024.1 d1/d2, 2023.1, 2022.2 d2, 2020.1, 2019.1 d2, 2019.2 d1/d2, 2018.x, 2017.x, 2016.x) **ainda não foram auditadas** com `audita_perdidas.py`.
+- `casa` duplicada: se `repetidas` apontar uma questão, fixe com `_casa` (ex.: P13665-Q029 → 8167). Matches com registro antigo de OUTRA questão: `_nao_casa`.
+- **Faltam:** Odontologia 2020.1 (P13643/45), Grupo I / Outros Cursos (P13601/07/13/21/25/31/37/47/49), 2019.1 Outros (P13625); depois caracteres quebrados e auditoria de palavras perdidas nas provas antigas. Próxima parte livre: 1415.

@@ -37,6 +37,10 @@ P11="FPS MEDICINA 2019 1º semestre - dia 1"
 TAB[(P11,44)]="A058-05"
 P12="FPS MEDICINA 2024 2º semestre - dia 2"
 TAB[(P12,11)]="A041-03"
+P13="FPS MEDICINA 2025 1º semestre - dia 1"
+TAB[(P13,10)]="A004-06"
+P14="FPS MEDICINA 2025 1º semestre - dia 2"
+TAB.update({(P14,9):"A041-05",(P14,34):"A015-03",(P14,35):"A019-02"})
 for f in glob.glob(sys.argv[1]+"/final/partes/banco_parte_*.json"):
     L=json.load(open(f)); n=0
     for q in L:

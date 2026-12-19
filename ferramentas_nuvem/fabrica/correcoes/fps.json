@@ -153,6 +153,22 @@
   "P13633-Q015": [
    7955,
    "mesma questão do banco antigo (alternativas na mesma ordem, gabarito E); enunciado refeito no recorte"
+  ],
+  "P13665-Q016": [
+   8135,
+   "mesma questão do banco antigo (alternativas na mesma ordem, gabarito A); conferido"
+  ],
+  "P13665-Q043": [
+   8207,
+   "mesma questão do banco antigo (alternativas na mesma ordem, gabarito A); conferido"
+  ],
+  "P13665-Q005": [
+   8101,
+   "mesma questão do banco antigo (alternativas na mesma ordem, gabarito B); fórmula refeita no recorte"
+  ],
+  "P13665-Q029": [
+   8167,
+   "mesma questão do banco antigo (alternativas na mesma ordem, gabarito A); texto-base (Text 2) ligado"
   ]
  },
  "P13635-Q008": {
@@ -200,6 +216,15 @@
   ],
   "P13655-Q022": [
    8058
+  ],
+  "P13665-Q021": [
+   8144
+  ],
+  "P13665-Q022": [
+   8144
+  ],
+  "P13667-Q001": [
+   8084
   ]
  },
  "P13635-Q020": {
@@ -2005,5 +2030,200 @@
    ]
   ],
   "motivo": "a temperatura de fusão é T com índice F (T_F) na página: índice reposto"
+ },
+ "P13665-Q001": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No ano passado, o salário de um médico era 80% do valor do salário do diretor do hospital. No começo deste ano, o salário do médico aumentou 15% enquanto o salário do diretor aumentou 38%. Qual percentual do novo salário do diretor representa o novo salário do médico?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(66\\,\\tfrac{2}{3}\\,\\%\\)",
+   "B": "\\(65\\,\\tfrac{1}{3}\\,\\%\\)",
+   "C": "65 %",
+   "D": "\\(64\\,\\tfrac{1}{3}\\,\\%\\)",
+   "E": "\\(64\\,\\tfrac{2}{3}\\,\\%\\)"
+  },
+  "motivo": "as frações mistas das alternativas (66 2/3 %, 65 1/3 %, 64 1/3 %, 64 2/3 %) saíram erradas na extração: lidas no recorte e transcritas em KaTeX (80%·1,15/1,38 = 66 2/3 %)"
+ },
+ "P13665-Q002": {
+  "motivo": "gráfico, texto-base e tabela das 5 colunas conferidos contra a página"
+ },
+ "P13665-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A temperatura, \\(T(t)\\), em graus Celsius, de um paciente com uma doença de 6 dias, é dada, aproximadamente, por\n\n\\(T(t) = 38{,}7^\\circ + 1{,}6^\\circ \\cdot \\cos\\left(\\dfrac{\\pi t}{3}\\right)\\),\n\nonde \\(t\\) é o número de dias passados desde o início da doença. Qual a temperatura do paciente ao final do segundo dia?"
+   ]
+  ],
+  "motivo": "o π e a fração da fórmula (cos(πt/3)) estavam fora do lugar: lidos no recorte e transcritos em KaTeX"
+ },
+ "P13665-Q008": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O tálio-201 é frequentemente usado em testes de estresse cardíaco. O tálio-201 deixa o organismo do paciente a uma taxa exponencial, que obedece à fórmula \\(P(t) = P(0) \\cdot 2^{-t/72}\\), onde o tempo \\(t\\) está em horas e \\(P(t)\\) é a quantidade de unidades de tálio-201 presente no organismo do paciente, após \\(t\\) horas. Se, a um paciente com doença arterial coronariana, são administradas 100 unidades de tálio-201, quanto ainda permanece no sistema desse paciente, após 24 horas? Indique o valor inteiro mais próximo do valor obtido. Dado: use a aproximação \\(\\sqrt[3]{2} \\approx 1{,}26\\)."
+   ]
+  ],
+  "motivo": "a raiz cúbica (∛2 ≈ 1,26) saiu com código de fonte quebrado ((cid:3119)) e a frase partida: relida no recorte e transcrita em KaTeX"
+ },
+ "P13665-Q010": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A entropia da informação \\(H\\), em bits, de uma senha gerada aleatoriamente, que contém \\(L\\) caracteres, é dada por \\(H = L \\cdot \\log_2 N\\), onde \\(N\\) é o número de símbolos que podem ser utilizados na senha. Quantos símbolos precisamos para produzir uma senha de 8 caracteres com entropia de 48 bits?"
+   ]
+  ],
+  "motivo": "a fórmula saiu com letras matemáticas especiais: relida no recorte e transcrita em KaTeX (48 = 8·log₂N → N = 64)"
+ },
+ "P13665-Q016": {
+  "motivo": "conferido no recorte; é a mesma questão do banco antigo (8135), alternativas na mesma ordem e gabarito A"
+ },
+ "P13665-Q021": {
+  "motivo": "conferido; o registro antigo parecido (8144) é de OUTRA questão: não casar"
+ },
+ "P13665-Q030": {
+  "motivo": "conferido; a figura 'Text 3' abaixo das alternativas é das Q31/Q32 (descartada daqui); o Text 2 (ômega-3) é ligado à questão"
+ },
+ "P13665-Q043": {
+  "motivo": "quadro das metrópoles conferido; mesma questão do banco antigo (8207), alternativas na mesma ordem, gabarito A"
+ },
+ "P13665-Q047": {
+  "motivo": "conferido; os hífens do endereço são da própria URL"
+ },
+ "P13665-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Text 3**\n\n{{imgx:1}}\n\nThe balance. Disponível em: https://www.thebalancemoney.com/universal-health-care-4156211. Acesso em: 22 set. 2024.\n\nThe main purpose of Text 3 is to"
+   ]
+  ],
+  "alternativas": {
+   "A": "present different universal health care systems.",
+   "B": "show the best national health care service.",
+   "C": "defend the British system is the best model.",
+   "D": "show that private services are of better quality.",
+   "E": "detail the health care systems of three countries."
+  },
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13665_Q031_infografico.png"
+  ],
+  "motivo": "a Q31 estava com a figura errada (a do 'Texto 3' em português, da Q15) e o título em português: colocado o infográfico 'How Universal Health Care Works' recortado da página 10"
+ },
+ "P13665-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**Text 3**\n\n{{imgx:1}}\n\nThe balance. Disponível em: https://www.thebalancemoney.com/universal-health-care-4156211. Acesso em: 22 set. 2024.\n\nBased on the infographic, which of the following statements about the different types of universal health care systems is true?"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13665_Q031_infografico.png"
+  ],
+  "motivo": "a Q32 usa o infográfico (Text 3), que não estava no enunciado: figura recortada da página 10 colocada aqui também"
+ },
+ "P13665-Q022": {
+  "motivo": "conferido; o registro antigo parecido (8144) é de OUTRA questão (Texto 5): não casar"
+ },
+ "P13667-Q001": {
+  "statement_sub": [
+   [
+    "\\A\\*\\*\\*Tecnologias\\*\\*\\*\\n\\n",
+    ""
+   ]
+  ],
+  "motivo": "título 'Tecnologias' (cabeçalho de seção) tirado do começo do enunciado; filogenia conferida no recorte. O registro antigo parecido (8084) tem as alternativas em OUTRA ordem: não casar"
+ },
+ "P13667-Q009": {
+  "motivo": "conferido; 'pano-branco' é palavra composta"
+ },
+ "P13667-Q012": {
+  "motivo": "ciclo da Ascaris conferido no recorte; 'Fonte' é o crédito"
+ },
+ "P13667-Q018": {
+  "motivo": "equação do equilíbrio (imagem) e dados conferidos no recorte"
+ },
+ "P13667-Q020": {
+  "motivo": "equilíbrio do PbI2 (imagem) e alternativas conferidos no recorte"
+ },
+ "P13667-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Elásticos extensores têm sido cada vez mais utilizados em atividades físicas que envolvem grupos musculares específicos do corpo humano (ver figura a seguir). Certo elástico extensor possui constante elástica de 50,0 N/m e comprimento relaxado (não esticado) de 30,0 cm. Uma pessoa estica esse elástico desde a situação relaxada até o comprimento de 50,0 cm. Considerando que a força elástica obedeça à lei de Hooke, qual foi o trabalho realizado pela força elástica nesse processo?\n\n{{img:1}}\n\nFonte: www.useepulari.com.br/blog/exercicios-com-elastico-confira-os-melhores-movimentos-para-fazer-com-o-acessorio"
+   ]
+  ],
+  "alternativas": {
+   "A": "−2,00 J",
+   "B": "−1,00 J",
+   "C": "0 J",
+   "D": "1,00 J",
+   "E": "2,00 J"
+  },
+  "motivo": "as alternativas estão em duas colunas (A–C à esquerda, D–E à direita) e saíram misturadas (só 3 alternativas, com 'E)' dentro da A e 'D)' solto no enunciado): relidas no recorte e separadas"
+ },
+ "P13667-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura mostra uma corda tensionada na horizontal onde há uma onda senoidal estacionária. Os nós da onda estacionária estão bem definidos. Sabendo-se que a frequência de oscilação da corda vale f = 3,0 Hz, calcule a velocidade de propagação de ondas nesta corda e nesta condição de tensionamento.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,0 m/s",
+   "B": "3,0 m/s",
+   "C": "4,0 m/s",
+   "D": "5,0 m/s",
+   "E": "6,0 m/s"
+  },
+  "motivo": "as alternativas (duas colunas: A–C e D–E) não tinham sido extraídas e a figura estava antes do enunciado: alternativas lidas no recorte, figura colocada depois do texto"
+ },
+ "P13667-Q040": {
+  "motivo": "solenoide conferido no recorte; 'Fonte' é o crédito; μ0 = 4π×10⁻⁷ N/A² e π = 3,000 conferidos"
+ },
+ "P13667-Q019": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O processo industrial de produção de ácido sulfúrico envolve três etapas reacionais que estão esquematizadas abaixo.\n\n{{img:1}}\n\nEsse processo é amplamente utilizado devido à sua eficiência na produção em larga escala desse ácido essencial em diversas aplicações químicas. Considerando que esse processo tenha um rendimento de 100%, calcule o volume aproximado de ar atmosférico nas CNTP, necessário para a produção de 4,9 toneladas de ácido sulfúrico. Considere que o ar atmosférico contém 20% em volume de gás oxigênio. Massas molares em g/mol: H = 1; S = 32; O = 16."
+   ]
+  ],
+  "alternativas": {
+   "A": "1,68 x 10<sup>3</sup> m<sup>3</sup>",
+   "B": "3,45 x 10<sup>3</sup> m<sup>3</sup>",
+   "C": "5,50 x 10<sup>3</sup> m<sup>3</sup>",
+   "D": "7,15 x 10<sup>3</sup> m<sup>3</sup>",
+   "E": "8,40 x 10<sup>3</sup> m<sup>3</sup>"
+  },
+  "motivo": "o expoente 3 das alternativas (10³ m³) ficou sem sobrescrito e uma frase estava partida: corrigidos conforme a página"
+ },
+ "P13667-Q028": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A cinética de desintegração de um radioisótopo recém-descoberto é estudada por um físico nuclear. A curva que relaciona a atividade radioativa com o tempo é mostrada abaixo.\n\n{{img:1}}\n\nDe acordo com as informações do gráfico, qual é o tempo de meia-vida do radioisótopo?\n\nDados: \\(2^{1{,}6} = 3\\) e \\(2^{2{,}3} = 5\\)"
+   ]
+  ],
+  "motivo": "os expoentes dos dados (2^1,6 = 3 e 2^2,3 = 5) tinham ficado soltos em outra linha: relidos na página e transcritos em KaTeX"
+ },
+ "P13667-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em hospitais e laboratórios de análise clínica, são utilizados equipamentos chamados centrífugas clínicas. Esses equipamentos podem ser usados para separar partículas sólidas, presentes em amostras no estado líquido. Basicamente, a centrífuga gira a amostra a uma velocidade angular elevada e constante, por um período de tempo definido. Considere uma centrífuga cujo raio e velocidade de rotação das amostras são, respectivamente, 10,0 cm e 4000 rpm. Supondo que ela é acionada por 30,0 min, calcule o deslocamento escalar total das amostras, em metros, neste intervalo de tempo. Despreze o período em que a rotação vai de zero a 4000 rpm.\n\nDados: 1 rpm = 1 rotação por minuto e para os cálculos considere π = 3,00."
+   ]
+  ],
+  "alternativas": {
+   "A": "9,00 × 10<sup>3</sup> m",
+   "B": "18,0 × 10<sup>3</sup> m",
+   "C": "36,0 × 10<sup>3</sup> m",
+   "D": "72,0 × 10<sup>3</sup> m",
+   "E": "144 × 10<sup>3</sup> m"
+  },
+  "motivo": "o expoente 3 das alternativas (× 10³ m) ficou sem sobrescrito: corrigido conforme a página"
  }
 }
