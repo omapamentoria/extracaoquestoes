@@ -120,3 +120,4 @@
 - 19/12 Merges FPS #197 (2022.2 d2) e #198 (2019.2 d1, 2024.1 d2, 2022.2 d1). FPS: 19 provas completas.
 - 19/12 Merges FPS #199 (2019.1 d1, 2024.2 d1/d2) e #200 (2025.1 d1/d2). FPS Medicina: 24 provas completas.
 - 20/12 Merges FPS #201 (Odontologia 2020.1), #202 (Grupo I 2016.1/2017.1), #203 (Grupo I 2018.1/2019.1). FPS: 30 provas completas.
+- 20/12 Merges FPS #204 (Grupo I completo, 9 provas), #205 (texto: 128 caracteres Symbol→Unicode) e #206 (Medicina 2018.2 d1). FPS: 34 provas completas. Relatório docs/fabrica/FPS_RELATORIO_FINAL.md. Pendente p/ Matheus: fotos sem legenda Q44/Q37 de P13621; U+F0F3 nos ids 8054/8055/8064.
