@@ -2757,5 +2757,426 @@
  },
  "P13601-Q038": {
   "motivo": "o registro parecido do banco antigo é de outro tipo de caderno (alternativas em outra ordem): não casar, entra como questão nova do Tipo A/1"
+ },
+ "P13613-Q022": {
+  "statement_sub": [
+   [
+    "NNúúmmeerroo\\ ddee\\ ppaacciieenntteess",
+    "Número de pacientes"
+   ]
+  ],
+  "motivo": "tabela com letras duplicadas na extração ('NNúúmmeerroo'): lida na página"
+ },
+ "P13613-Q023": {
+  "statement_sub": [
+   [
+    "NNúúmmeerroo\\ ddee\\ ddooaaddoorreess",
+    "Número de doadores"
+   ],
+   [
+    "\\| A \\| 2200 \\|",
+    "| A | 20 |"
+   ],
+   [
+    "\\| B \\| 3300 \\|",
+    "| B | 30 |"
+   ],
+   [
+    "\\| AB \\| 4400 \\|",
+    "| AB | 40 |"
+   ],
+   [
+    "\\| O \\| 1100 \\|",
+    "| O | 10 |"
+   ]
+  ],
+  "motivo": "tabela: letras e números duplicados na extração (2200 = 20, 3300 = 30...): lida na página"
+ },
+ "P13613-Q025": {
+  "motivo": "tabela X, Y, Z (cálcio, ferro, magnésio) conferida na página"
+ },
+ "P13613-Q029": {
+  "statement_sub": [],
+  "motivo": "gráfico de pizza: o recorte tem só a pizza (título e legenda são texto, mantidos); conferido na página"
+ },
+ "P13613-Q032": {
+  "statement_sub": [
+   [
+    "TTeemmppoo\\ mmééddiioo\\ ddee\\ uussoo\\ ddiiáárriioo",
+    "Tempo médio de uso diário"
+   ],
+   [
+    "\\| 2244 hh \\|",
+    "| 24 h |"
+   ],
+   [
+    "\\| 22 hh \\|",
+    "| 2 h |"
+   ],
+   [
+    "\\| 55 hh \\|\\n\\| Ar-condicionado",
+    "| 5 h |\n| Ar-condicionado"
+   ],
+   [
+    "\\| 55 hh \\|\\n\\| Chuveiro",
+    "| 5 h |\n| Chuveiro"
+   ],
+   [
+    "\\| 3300 mmiinn \\|",
+    "| 30 min |"
+   ],
+   [
+    "\\| 2200 mmiinn \\|",
+    "| 20 min |"
+   ]
+  ],
+  "motivo": "tabela de consumo: letras duplicadas na extração (2244 hh = 24 h; 22 hh = 2 h...): lida na página"
+ },
+ "P13613-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um automóvel passa por um posto da polícia rodoviária com uma velocidade constante de 108 km/h. Neste instante, um policial inicia a perseguição ao automóvel com uma motocicleta, partindo do repouso, com aceleração constante. Determine a aceleração mínima constante que a moto do policial deve ter para alcançar o carro em 1,0 minuto, após iniciada a perseguição. Durante toda a perseguição, o automóvel permanece com a mesma velocidade de 108 km/h. Dê sua resposta em m/s<sup>2</sup>."
+   ]
+  ],
+  "alternativas": {
+   "A": "0,2 m/s<sup>2</sup>",
+   "B": "0,4 m/s<sup>2</sup>",
+   "C": "0,6 m/s<sup>2</sup>",
+   "D": "0,8 m/s<sup>2</sup>",
+   "E": "1,0 m/s<sup>2</sup>"
+  },
+  "motivo": "a unidade m/s² (e o π da Q31) eram símbolos soltos: lida na página e transcrita (30 m/s ÷ 60 s... 1,0 m/s²: ½·a·60² = 30·60)"
+ },
+ "P13613-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dois ciclistas percorrem uma pista circular, no mesmo sentido e com movimento uniforme. A velocidade angular do ciclista A é ω<sub>A</sub> = 2,5 rad/s; e a velocidade angular do ciclista B é ω<sub>B</sub> = 2,4 rad/s. Ambos os ciclistas passam por um determinado ponto da pista no mesmo instante de tempo. Determine em quanto tempo, depois desse instante, o ciclista A estará com uma volta de vantagem sobre o ciclista B. Neste problema considere o valor de \\(\\pi = 3\\). Dê sua resposta em segundos."
+   ]
+  ],
+  "motivo": "o símbolo π de 'π = 3' era figurinha e sumiu: lido na página (2π ÷ 0,1 = 60 s com π = 3)"
+ },
+ "P13613-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um mol de um gás monoatômico ideal sofre a transformação termodinâmica \\(A \\to B \\to C\\), indicada no diagrama P-V da figura F2. Calcule o trabalho realizado pelo gás nesta transformação. Dê sua resposta em Joule.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "as letras A → B → C da transformação eram símbolos soltos: lidas na página; figura F2 movida para depois do enunciado"
+ },
+ "P13613-Q035": {
+  "alternativas": {
+   "A": "3,0 × 10<sup>−4</sup> s",
+   "B": "2,5 × 10<sup>−4</sup> s",
+   "C": "2,0 × 10<sup>−4</sup> s",
+   "D": "1,5 × 10<sup>−4</sup> s",
+   "E": "1,0 × 10<sup>−4</sup> s"
+  },
+  "motivo": "o expoente −4 das alternativas estava solto ('10 4'): relido na página (λ = 0,1 m; T = 0,1 ÷ 400 = 2,5 × 10⁻⁴ s)"
+ },
+ "P13613-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bola homogênea de massa específica igual a 0,5 g/cm<sup>3</sup> e volume V é mergulhada totalmente dentro de um recipiente com água, como mostrado na figura F3, e em seguida, liberada. Calcule a aceleração da bola. Despreze o atrito com a água, considere que a massa específica da água é igual a 1,0 g/cm<sup>3</sup> e considere a aceleração da gravidade g = 10 m/s<sup>2</sup>. Dê sua resposta em m/s<sup>2</sup>.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "o 'Dê sua resposta em m/s²' tinha ficado depois da figura com o expoente solto: frase refeita"
+ },
+ "P13613-Q037": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um feixe de luz monocromática se propaga de um meio 1 para um meio 2, ambos homogêneos e transparentes, como mostrado na figura F4. Determine a razão n<sub>1</sub>/n<sub>2</sub>, onde n<sub>1</sub> é o índice de refração do meio 1 e n<sub>2</sub> é o índice de refração do meio 2. Dados: \\(\\sin 60^\\circ = \\sqrt{3}/2\\) e \\(\\cos 60^\\circ = 1/2\\).\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(1/\\sqrt{3}\\)",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(\\sqrt{3}/2\\)",
+   "D": "\\(2/\\sqrt{3}\\)",
+   "E": "\\(\\sqrt{2}\\)"
+  },
+  "motivo": "raízes, graus e frações (sen 60° = √3/2, cos 60° = 1/2 e as 5 alternativas) estavam embaralhados: lidos na página e transcritos em KaTeX"
+ },
+ "P13613-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O circuito da figura F5 mostra um gerador caracterizado pela ddp (*E*) e resistência interna (*r*). Sabe-se que *E* = 12 V, *r* = 1,0 Ω e *R* = 5,0 Ω. Determine a potência dissipada pelo resistor *R* nestas condições. Dê sua resposta em Watt.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "símbolos E, r, R e Ω conferidos na página; figura F5 depois do enunciado (I = 12 ÷ 6 = 2 A; P = 4·5 = 20 W)"
+ },
+ "P13613-Q040": {
+  "motivo": "gráfico do raio atômico conferido na página"
+ },
+ "P13613-Q041": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Ao mergulharmos um pedaço de prata metálica numa solução aquosa de ácido nítrico, ocorre a seguinte reação:\n\n3 Ag<sub>(s)</sub> + 4 HNO<sub>3 (aq)</sub> → 3 AgNO<sub>3 (aq)</sub> + NO<sub>(g)</sub> + 2 H<sub>2</sub>O<sub>(l)</sub>\n\nCalcule o volume de NO obtido a 27 °C e 1 atm, a partir do consumo de 54 mg de prata. Dado: Ag = 108 g/mol."
+   ]
+  ],
+  "motivo": "a equação química estava em pedaços soltos: relida na página e remontada (n = 0,5 mmol Ag → 0,167 mmol NO → 4,1 mL)"
+ },
+ "P13613-Q042": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere uma mistura de PCl<sub>5</sub>, PCl<sub>3</sub> e Cl<sub>2</sub>, em equilíbrio a 227 °C, de acordo com a equação:\n\nPCl<sub>5 (g)</sub> ⇌ PCl<sub>3 (g)</sub> + Cl<sub>2 (g)</sub>\n\nAs concentrações de PCl<sub>3</sub> e Cl<sub>2</sub> são 0,01 mol/L e 0,30 mol/L, respectivamente. Sabendo que Kc = 0,006 na mesma temperatura, calcule a concentração de PCl<sub>5</sub> nesse equilíbrio."
+   ]
+  ],
+  "motivo": "a equação de equilíbrio estava em linhas soltas: relida na página e remontada"
+ },
+ "P13613-Q045": {
+  "motivo": "esquema da célula conferido (1 a 6 legíveis na imagem); 'Disponível em' é o crédito"
+ },
+ "P13613-Q048": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No sistema digestório humano, o processo de digestão envolve fenômenos físicos e químicos. Os fenômenos químicos compreendem a transformação dos alimentos em seus constituintes básicos através da ação das enzimas digestivas. Sobre as fontes e funções de algumas enzimas digestivas humanas, observe o quadro abaixo e assinale a alternativa correta.\n\n| | Enzima | Fonte | Funções | Órgão onde atua |\n|---|---|---|---|---|\n| A) | Amilase salivar | Glândulas salivares | Amido → maltose | Esôfago |\n| B) | Pepsina | Pâncreas | Proteínas → peptídeos | Estômago |\n| C) | Tripsina | Pâncreas | Proteínas → peptídeos | Intestino delgado |\n| D) | Enteroquinase | Pâncreas | Tripsinogênio → tripsina | Estômago |\n| E) | Lipase | Estômago | Peptídeos → aminoácidos | Intestino delgado |"
+   ]
+  ],
+  "alternativas": {
+   "A": "Amilase salivar; Glândulas salivares; Amido → maltose; Esôfago",
+   "B": "Pepsina; Pâncreas; Proteínas → peptídeos; Estômago",
+   "C": "Tripsina; Pâncreas; Proteínas → peptídeos; Intestino delgado",
+   "D": "Enteroquinase; Pâncreas; Tripsinogênio → tripsina; Estômago",
+   "E": "Lipase; Estômago; Peptídeos → aminoácidos; Intestino delgado"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "motivo": "o quadro das 5 alternativas (A–E) tinha virado 3 imagens soltas e só A, B, C existiam: quadro lido na página e transcrito (tabela + 5 alternativas com enzima; fonte; função; órgão)"
+ },
+ "P13613-Q049": {
+  "alternativas": {
+   "A": "*Anas acuta*",
+   "B": "*Aspergillus Niger*",
+   "C": "*Canis* familiares",
+   "D": "*Phyllobates Terribilis*",
+   "E": "Cebus apella"
+  },
+  "motivo": "nomes científicos conferidos na página (itálico em A, B, C (só Canis) e D; E sem itálico, como impresso)"
+ },
+ "P13613-Q050": {
+  "statement_sub": [
+   [
+    "50% Vv\\. 3\\)",
+    "50% Vv.\n3)"
+   ]
+  ],
+  "motivo": "itens 2) e 3) estavam na mesma linha: separados como na página"
+ },
+ "P13625-Q015": {
+  "motivo": "texto-base conferido na página; a seta '→' do item 2 saía como código (U+F0E0): lida na página",
+  "statement_sub": [
+   [
+    "",
+    "→"
+   ]
+  ]
+ },
+ "P13625-Q019-ING": {
+  "motivo": "conferido na página; o hífen é de palavra composta"
+ },
+ "P13625-Q025": {
+  "statement_sub": [
+   [
+    "HHbbAA11cc",
+    "HbA1c"
+   ],
+   [
+    "9977\\ mmgg//ddll",
+    "97 mg/dl"
+   ],
+   [
+    "112266\\ mmgg//ddll",
+    "126 mg/dl"
+   ]
+  ],
+  "motivo": "tabela HbA1c × GME: letras duplicadas na extração (HHbbAA11cc, 9977 mmgg//ddll): lida na página"
+ },
+ "P13625-Q027": {
+  "motivo": "tabela dos três médicos conferida na página (horas, valor investido, anos)"
+ },
+ "P13625-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As funções horárias que descrevem as posições de dois corpos, *A* e *B*, que se movem em linhas paralelas, são: \\(s_A(t) = c_A + 40t\\) e \\(s_B(t) = c_B + 50t\\). O espaço *s* está expresso em metros, o tempo *t* está expresso em segundos, e \\(c_A\\) e \\(c_B\\) são constantes expressas em metros. Sabe-se que em \\(t = 0\\), \\(s_A - s_B = 50\\ m\\). Determine o instante de tempo em que as posições dos dois corpos coincidem, isto é, \\(s_A - s_B = 0\\). Dê sua resposta em **segundos**."
+   ]
+  ],
+  "motivo": "as funções s_A(t) e s_B(t), as constantes c_A, c_B e t = 0 estavam quase todas sumidas: lidas na página e transcritas em KaTeX (50 − 10t = 0 → 5 s)"
+ },
+ "P13625-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um bloco de massa 1,0 kg está pendurado na extremidade de uma mola de constante elástica *k*, presa ao teto de um elevador. Quando o elevador está em repouso (figura (A)), um estudante mede que a deformação da mola é de 5,0 cm. Calcule a deformação **adicional** da mola quando o elevador está subindo (figura (B)) com uma aceleração \\(a = g/5\\), onde \\(g = 10\\ m/s^2\\) é a aceleração da gravidade no local.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,0 cm",
+   "B": "1,0 cm",
+   "C": "2,0 cm",
+   "D": "3,0 cm",
+   "E": "4,0 cm"
+  },
+  "motivo": "a = g/5, g = 10 m/s² e a unidade cm das alternativas estavam sumidas: lidas na página (deformação adicional = 5,0 cm × 1/5 = 1,0 cm)"
+ },
+ "P13625-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bola de tênis é abandonada de uma altura de 4 metros e, ao atingir o solo, retorna verticalmente para cima, chegando a uma altura de 1 m. Considere que a energia dissipada no processo de retorno da bola é totalmente utilizada para aumentar a temperatura da bola. Calcule a variação aproximada da temperatura da bola, em kelvins. Suponha que o calor específico da borracha de que é feita a bola é \\(2 \\times 10^{3}\\ J/kg \\cdot K\\).\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "o calor específico (2 × 10³ J/kg·K) estava sumido e a figura no meio da frase: lido na página (m·g·3 = m·c·ΔT → 0,015 K)"
+ },
+ "P13625-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O submarino nuclear que a marinha brasileira está produzindo deve ter uma massa \\(m = 6 \\times 10^{3}\\) toneladas e um volume aproximado de \\(V = 9 \\times 10^{3}\\ m^{3}\\). Suponha que quando o submarino está sendo testado na plataforma de testes, encontra-se parcialmente submerso. Determine a fração do volume do submarino que está submersa. Considere que a densidade da água no local é igual a 10<sup>3</sup> kg/m<sup>3</sup>."
+   ]
+  ],
+  "motivo": "m = 6 × 10³ toneladas e V = 9 × 10³ m³ estavam com os símbolos e expoentes sumidos: lidos na página (6 × 10⁶ kg ÷ 9 × 10⁶ kg = 2/3)"
+ },
+ "P13625-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Duas partículas A e B, eletrizadas com cargas elétricas \\(q_A = +e\\) e \\(q_B = +3e\\), possuem massas \\(m_A = m\\) e \\(m_B = 4m\\). As partículas penetram numa região onde existe um campo magnético uniforme **B**, que aponta para dentro do papel, com velocidades uniformes iguais, \\(\\mathbf{v}_A = \\mathbf{v}_B = \\mathbf{v}\\), perpendiculares ao campo, como mostrado na figura. Devido à interação com o campo **B**, as partículas descrevem movimentos circulares uniformes de raios \\(r_A\\) e \\(r_B\\). Calcule a razão \\(r_A/r_B\\).\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "cargas, massas, velocidades e a pergunta final ('Calcule a razão r_A/r_B') estavam sumidas: lidas na página e transcritas (r = mv/(qB) → (m/e) ÷ (4m/3e) = 0,75)"
+ },
+ "P13625-Q037": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Três lâmpadas incandescentes \\(L_1\\), \\(L_2\\) e \\(L_3\\) são ligadas como indicado no circuito abaixo. Cada lâmpada é especificada pelo fabricante como: \\(L_1\\) (6 W − 6 V), \\(L_2\\) (2 W − 6 V) e \\(L_3\\) (4 W − 6 V). Entre os pontos A e B, liga-se uma bateria ideal cuja d.d.p. é V = 3,0 volts. Calcule o valor da corrente que flui através da lâmpada \\(L_1\\).\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,10 A",
+   "B": "0,15 A",
+   "C": "0,20 A",
+   "D": "0,25 A",
+   "E": "0,30 A"
+  },
+  "motivo": "nomes das lâmpadas, potências, tensões e a unidade A das alternativas estavam sumidos: lidos na página; sobra de texto-base vazio ('7') tirada"
+ },
+ "P13625-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determine qual deve ser o menor tamanho *h* que um espelho plano deve ter, para que um homem de 1,80 m de altura, em frente a esse espelho, possa ver sua imagem completa. Dê sua resposta em cm, supondo que o espelho foi posicionado corretamente para que essa situação fosse possível.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "figura que estava no meio da frase movida para depois do enunciado; h conferido na página"
+ },
+ "P13625-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um feixe de luz monocromática verde, de comprimento de onda igual a 550 nm, se propaga no vácuo, com velocidade igual a *c*. O feixe incide sobre uma superfície de vidro onde sua velocidade passa a ser 0,8 *c*. Calcule o comprimento de onda deste feixe de luz dentro do vidro. Dê sua reposta em nm. Dado: \\(1\\ nm = 10^{-9}\\ m\\)."
+   ]
+  ],
+  "motivo": "'c', '0,8 c' e '1 nm = 10⁻⁹ m' estavam sumidos: lidos na página (a palavra 'reposta' é como está impressa) (λ = 550 × 0,8 = 440 nm)"
+ },
+ "P13625-Q042": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "500 mL de uma solução alcoólica 0,02 mol/L foi preparada utilizando-se 0,74 g de soluto. Este soluto (dados: H=1 g/mol; C = 12 g/mol; O = 16 g/mol) pode ser:"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q042_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q042_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q042_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q042_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q042_E.png"
+  ],
+  "motivo": "as 5 estruturas das alternativas (A propan-1-ol, B butano-2,3-diol, C fenol, D 2-metilpropan-1-ol, E ciclo-hexanol) eram 9 imagens soltas misturadas com letras: recortadas uma a uma da página 16 (M = 0,74 ÷ (0,5 × 0,02) = 74 g/mol → D)"
+ },
+ "P13625-Q043": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As soluções são corriqueiramente preparadas num laboratório de química. Para utilizações que exigem maior precisão é necessário utilizar a vidraria adequada. Indique a alternativa que mostra a representação de um balão volumétrico, utilizado para o preparo de soluções."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q043_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q043_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q043_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q043_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13625_Q043_E.png"
+  ],
+  "motivo": "as 5 vidrarias (A erlenmeyer, B condensador, C balão volumétrico, D funil de separação, E balão de fundo redondo de duas bocas) eram 10 imagens soltas com letras no texto: recortadas uma a uma da página 16"
+ },
+ "P13625-Q044": {
+  "motivo": "folha de grafeno e nanotubo conferidos"
+ },
+ "P13625-Q045": {
+  "motivo": "esquema do ciclo da água conferido (I e II legíveis); 'Adaptado de' é o crédito"
+ },
+ "P13625-Q046": {
+  "motivo": "esquema da blástula conferido"
+ },
+ "P13625-Q050": {
+  "motivo": "cartaz de vacinação conferido; o endereço é o crédito"
+ },
+ "P13625-Q052": {
+  "motivo": "esquema da célula vegetal (1 a 5) conferido"
+ },
+ "P13625-Q054": {
+  "motivo": "ilustração do anu e do boi conferida"
  }
 }

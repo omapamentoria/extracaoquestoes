@@ -7,9 +7,11 @@ sys.path[:0]=[R+"/ferramentas_nuvem/fabrica",R+"/ferramentas_nuvem/enem"]
 from catalogo import CAT
 # pid: lista de (arquivo do texto, faixa de questoes, pagina)  ;  LIGA: pid: {texto-base existente: faixa}
 NOVOS={"P13627":[("P13627_T0.md",range(1,5),2)],"P13633":[("P13633_T0.md",range(1,8),2)],"P13639":[("P13639_T0.md",range(1,9),2)],"P13657":[("P13657_T12.md",range(12,14),4),("P13657_T16.md",range(16,18),5)],"P13615":[("P13615_T0.md",range(1,7),2)],"P13609":[("P13609_T0.md",range(1,4),2)],"P13603":[("P13603_T0.md",range(1,4),2)]}
-LIGA={"P13601":{"P13601-T1":range(1,7),"P13601-T2":range(7,11)},"P13607":{"P13607-T1":range(1,8),"P13607-T2":range(8,13),"P13607-T7":range(28,30)},"P13665":{"P13665-T1":range(2,4),"P13665-T9":range(25,28),"P13665-T10":range(28,31)},"P13627":{"P13627-T1":range(5,10)},"P13633":{"P13633-T1":range(8,11)},"P13617":{"P13617-T1":range(1,6)},"P13611":{"P13611-T2":range(8,11),"P13611-T4":range(19,21)},"P13639":{"P13639-T1":range(9,11)},"P13641":{"P13641-T2":range(6,10)},"P13629":{"P13629-T2":range(6,11)},"P13657":{"P13657-T5":range(19,21)},"P13615":{"P13615-T1":range(7,11)},"P13609":{"P13609-T1":range(4,7),"P13609-T2":range(7,10)},"P13603":{"P13603-T1":range(4,7),"P13603-T2":range(7,10)},
+LIGA={"P13625":{"P13625-T2":range(6,11)},"P13613":{"P13613-T1":range(1,6),"P13613-T2":range(6,10),"P13613-T3":range(10,12)},"P13601":{"P13601-T1":range(1,7),"P13601-T2":range(7,11)},"P13607":{"P13607-T1":range(1,8),"P13607-T2":range(8,13),"P13607-T7":range(28,30)},"P13665":{"P13665-T1":range(2,4),"P13665-T9":range(25,28),"P13665-T10":range(28,31)},"P13627":{"P13627-T1":range(5,10)},"P13633":{"P13633-T1":range(8,11)},"P13617":{"P13617-T1":range(1,6)},"P13611":{"P13611-T2":range(8,11),"P13611-T4":range(19,21)},"P13639":{"P13639-T1":range(9,11)},"P13641":{"P13641-T2":range(6,10)},"P13629":{"P13629-T2":range(6,11)},"P13657":{"P13657-T5":range(19,21)},"P13615":{"P13615-T1":range(7,11)},"P13609":{"P13609-T1":range(4,7),"P13609-T2":range(7,10)},"P13603":{"P13603-T1":range(4,7),"P13603-T2":range(7,10)},
       "P13619":{"P13619-T1":range(1,5),"P13619-T2":range(5,10),"P13619-T3":range(10,12)},
       "P13623":{"P13623-T1":range(1,5),"P13623-T2":range(5,10),"P13623-T3":range(10,12)}}
+STRIPIMG={"P13613":["P13613-T7"]}   # faixa "INGLÊS / FPS" (imagem de cabeçalho de página) que entrou no começo do texto-base
+DROPTB={"P13625":["P13625-T9"]}   # texto-base de lixo (so simbolos soltos) preso a uma questao
 MOVE={"P13633":{"P13633-T2":33}}   # texto-base preso na questao errada (credito da figura da Q33 estava na Q34)
 REPL={"P13607-T7":[("igual ao\n\nconsumo","igual ao consumo"),("no sangue\n\nvenoso","no sangue venoso"),("ml por\n\nminuto","ml por minuto"),("com\n\na frequência","com a frequência")],"P13627-T1":[("Accessed\n\n14 Sept.","Accessed 14 Sept.")],"P13633-T1":[("lifting-\n\nweights","lifting-weights")],"P13611-T4":[("igual ao\n\nconsumo","igual ao consumo"),("sangue\n\narterial","sangue arterial"),("sangue\n\nvenoso","sangue venoso"),("por\n\nminuto","por minuto"),("com\n\na frequência","com a frequência")]}
 for pid in sorted(set(NOVOS)|set(LIGA)|set(MOVE)):
@@ -28,6 +30,14 @@ for pid in sorted(set(NOVOS)|set(LIGA)|set(MOVE)):
         for n in fx:
             if por[n]["id"] not in t["questoes"]: t["questoes"].append(por[n]["id"])
             por[n]["textos_base_ids"]=list(dict.fromkeys((por[n].get("textos_base_ids") or [])+[tid])); por[n]["texto_base_id"]=por[n]["textos_base_ids"][0]
+    import re as _re
+    for tid in STRIPIMG.get(pid,[]):
+        t=[t for t in T if t["id"]==tid][0]
+        m=_re.match(r"\s*\{\{img:(\d+)\}\}\s*",t["texto"])
+        if m: t["texto"]=t["texto"][m.end():]; t["imagens"]=[i for i in t.get("imagens",[]) if str(i["id"])!=m.group(1)]
+    for tid in DROPTB.get(pid,[]):
+        T=[t for t in T if t["id"]!=tid]
+        for q in Q: q["textos_base_ids"]=[b for b in (q.get("textos_base_ids") or []) if b!=tid]; q["texto_base_id"]=(q["textos_base_ids"] or [None])[0]
     for tid,n in MOVE.get(pid,{}).items():
         t=[t for t in T if t["id"]==tid][0]
         for q in Q:
