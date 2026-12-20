@@ -177,6 +177,10 @@
   "P13601-Q009": [
    7911,
    "mesma questão do banco antigo (sem o Texto 2 anexado); conferido"
+  ],
+  "P13631-Q032": [
+   8009,
+   "mesma questão do banco antigo (texto misturado com a Figura F2 lá); mesmas alternativas, mesmo gabarito; conferido"
   ]
  },
  "P13635-Q008": {
@@ -236,6 +240,18 @@
   ],
   "P13601-Q038": [
    7930
+  ],
+  "P13631-Q029": [
+   7991
+  ],
+  "P13631-Q031": [
+   8008
+  ],
+  "P13631-Q044": [
+   8015
+  ],
+  "P13631-Q050": [
+   8021
   ]
  },
  "P13635-Q020": {
@@ -3178,5 +3194,588 @@
  },
  "P13625-Q054": {
   "motivo": "ilustração do anu e do boi conferida"
+ },
+ "P13647-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "**TEXTO 5**\n\n{{imgx:1}}\n\nDisponível em: http://adusb.org.br/web/page?slug=news&id=9737&pslug=#.YoP4kKjMLIU. Acesso em 17/05/22.\n\nO **Texto 5** informa ao leitor, explicitamente, que:"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q005_grafico.png"
+  ],
+  "motivo": "o gráfico de barras do Texto 5 (salário do professor) não tinha sido extraído e o endereço estava partido: gráfico recortado da página 4 e texto-base refeito"
+ },
+ "P13647-Q015": {
+  "motivo": "capa da Newsweek conferida; 'Disponível em' é o crédito"
+ },
+ "P13647-Q016": {
+  "motivo": "charge conferida; 'Disponível em' é o crédito"
+ },
+ "P13647-Q017": {
+  "motivo": "gráfico 'Employment Outlook' conferido; 'Disponível em' é o crédito"
+ },
+ "P13647-Q021": {
+  "motivo": "foto do Túnel Cascavel conferida; a faixa 'Questões de 21 a 42' que estava grudada como texto-base foi tirada"
+ },
+ "P13647-Q023": {
+  "statement_sub": [
+   [
+    "\\A\\{\\{img:1\\}\\}\\n\\n",
+    ""
+   ]
+  ],
+  "alternativas": {
+   "A": "{{img:1}}"
+  },
+  "motivo": "as 5 figuras (A a E, caixas com legenda) estavam fora de ordem: a figura A tinha ido para o começo do enunciado e a alternativa A ficou vazia; A–E refeitas na ordem da página"
+ },
+ "P13647-Q025": {
+  "alternativas": {
+   "A": "288/300",
+   "B": "27,0/15,0",
+   "C": "1,00",
+   "D": "300/288",
+   "E": "15,0/27,0"
+  },
+  "motivo": "a barra '/' das alternativas saía em negrito ('288**/**300'): arrumada"
+ },
+ "P13647-Q032": {
+  "motivo": "conferido na página; 'espalharem-se' é hífen da própria palavra"
+ },
+ "P13647-Q035": {
+  "alt_sub": {
+   "A": [
+    "sagui-de- Schneider",
+    "sagui-de-Schneider"
+   ],
+   "E": [
+    "sagui-de- Schneider",
+    "sagui-de-Schneider"
+   ]
+  },
+  "motivo": "'sagui-de- Schneider' (espaço depois do hífen de fim de linha) arrumado nas alternativas A e E"
+ },
+ "P13647-Q040": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "As verminoses são doenças associadas à má higiene, que causam dores abdominais, náuseas, diarreia, perda de peso, dentre outros sintomas, e acometem indivíduos de todas as classes sociais.\n\n{{imgx:1}}\n\nConsiderando a lombriga (A), o ancilostoma (B) e a filária (C), são observadas características em comum, tais como:"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q040_fotos.png"
+  ],
+  "motivo": "as três fotos tinham perdido os números 1), 2), 3): recortadas da página 13 junto com os números"
+ },
+ "P13647-Q042": {
+  "remove_imagens": [
+   1
+  ],
+  "alt_sub": {
+   "E": [
+    "\\s*\\{\\{img:1\\}\\}\\s*$",
+    ""
+   ]
+  },
+  "motivo": "a faixa 'MATEMÁTICA E SUAS TECNOLOGIAS / Questões de 43 a 50' (imagem de cabeçalho) tinha entrado depois da alternativa E: tirada"
+ },
+ "P13647-Q043": {
+  "motivo": "tabela das espécies conferida na página; a faixa 'Questões de 43 a 50' que estava como texto-base foi tirada"
+ },
+ "P13647-Q048": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Recentemente, pedi a quatro membros da minha classe para desenharem gráficos de barras de alguns dados que coletamos. Cada aluno produziu um gráfico de barras, mas cada um deles desenhou exatamente duas barras com a altura errada em seu gráfico. Nas alternativas a seguir estão os gráficos produzidos pelos alunos e o gráfico correto. Qual gráfico representa corretamente os dados coletados? (Todos os gráficos estão produzidos na mesma escala.)"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q048_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q048_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q048_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q048_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13647_Q048_E.png"
+  ],
+  "motivo": "só 4 dos 5 gráficos tinham sido extraídos (o D faltava): os 5 recortados um a um da página 14, na ordem A–E"
+ },
+ "P13631-Q005": {
+  "alt_sub": {
+   "D": [
+    "positiva\\*\\.\\*",
+    "positiva."
+   ]
+  },
+  "motivo": "asteriscos soltos no fim da alternativa D ('positiva*.*'): tirados; o resto confere com a página"
+ },
+ "P13631-Q008": {
+  "motivo": "as alternativas C e E são mesmo iguais ('1, 2 e 4, apenas') na prova impressa; gabarito é B, então não atrapalha"
+ },
+ "P13631-Q013": {
+  "statement_sub": [
+   [
+    "autoridade\\. 3\\) O teor",
+    "autoridade.\n\n3) O teor"
+   ]
+  ],
+  "motivo": "o item 3) estava colado no fim do item 2): separado como na página"
+ },
+ "P13631-Q016": {
+  "motivo": "a imagem descartada era só a faixa 'INGLÊS/FPS' do cabeçalho da página seguinte; poema e itens conferidos na página"
+ },
+ "P13631-Q021-ING": {
+  "motivo": "a imagem descartada era só a faixa 'ESPANHOL/FPS' do cabeçalho da página seguinte; o cartum está no texto-base e confere"
+ },
+ "P13631-Q023": {
+  "motivo": "a imagem tem as duas tabelas (calorias por atividade e os cinco amigos); conferidas na página, nada a mudar"
+ },
+ "P13631-Q027": {
+  "statement_sub": [
+   [
+    "quais\\n\\ndoenças",
+    "quais doenças"
+   ]
+  ],
+  "motivo": "uma quebra de linha no meio da frase ('quais / doenças'): frase ligada; gráfico conferido na página"
+ },
+ "P13631-Q029": {
+  "motivo": "a imagem descartada era só a faixa 'FÍSICA/FPS' do cabeçalho da página seguinte; enunciado (três itens de porcentagem) e alternativas conferidos na página"
+ },
+ "P13631-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em 2009, no Campeonato Mundial de Atletismo de Berlim, o atleta jamaicano Usain Bolt estabeleceu o recorde de tempo da corrida de 100 m rasos, em 9 s e 58 centésimos. A velocidade média do homem mais rápido do planeta é de, aproximadamente:"
+   ]
+  ],
+  "alternativas": {
+   "A": "31,6 km/h",
+   "B": "37,6 km/h",
+   "C": "29,6 km/h",
+   "D": "35,6 km/h",
+   "E": "33,6 km/h"
+  },
+  "motivo": "unidade km/h estava em letras matemáticas soltas ('𝑘𝑚⁄ℎ'): reescrita como texto comum, conforme a página (100 ÷ 9,58 = 10,44 m/s = 37,6 km/h)"
+ },
+ "P13631-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A torre de atracação do Zeppelin do Parque do Jiquiá, no Recife, é uma das únicas que ainda restam de pé no mundo. Para estimar sua altura, um aluno de Física sobe na torre e deixa cair, a partir do repouso, uma pedra, exatamente do topo da torre. O tempo que a pedra levou para atingir a base da torre foi estimado em 2,0 s. Determine a altura média da torre, em metros. Considere que a aceleração da gravidade no local é de 10 m/s<sup>2</sup>."
+   ]
+  ],
+  "motivo": "unidade m/s² estava em letras matemáticas soltas ('𝑚⁄𝑠²'): reescrita conforme a página (h = ½·10·2² = 20 m)"
+ },
+ "P13631-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Admita que certa pessoa que precisa de 12 × 10<sup>3</sup> kJ de energia por dia, obtida por meio da alimentação diária, passe a consumir 13 × 10<sup>3</sup> kJ por dia. Para evitar o ganho de peso, esta pessoa passa a praticar natação, que consome, em média, 400 W de potência. Determine o tempo mínimo necessário por dia que esta pessoa terá que nadar para consumir os 10<sup>3</sup> kJ extras de energia. Dê sua resposta em **minutos**."
+   ]
+  ],
+  "motivo": "potências de 10 e unidade kJ estavam em letras matemáticas soltas: reescritas conforme a página (10⁶ J ÷ 400 W = 2500 s ≈ 42 min)"
+ },
+ "P13631-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um objeto de 2,0 kg é amarrado em um cordão fino e colocado para girar numa trajetória circular horizontal de raio R = 1,0 m, com velocidade tangencial constante *v* = 5,0 m/s, como ilustrado na Figura F1. Determine a força exercida pelo atleta. Dê sua resposta em **newtons**.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "figura F1 estava antes do enunciado (na página fica no topo da coluna seguinte): movida para depois; 'v = 5,0 m/s' reescrito como texto comum (F = m·v²/R = 50 N)"
+ },
+ "P13631-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere a onda harmônica mostrada na Figura F2. Determine o período (T) e a frequência (f) desta oscilação. Dê suas respostas em segundos e em hertz, respectivamente.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "figura F2 estava antes do enunciado, mas na página vem depois da pergunta: movida (5 ciclos em 0,2 s → T = 0,04 s; f = 25 Hz)"
+ },
+ "P13631-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A Figura F3 mostra um cubo de madeira de 4,0 cm de aresta colocado dentro de um recipiente com água à temperatura ambiente. Verifica-se que um comprimento *l* = 1,0 cm fica para fora da superfície de água. Determine a densidade média (ou massa específica) da madeira. Dê sua resposta em g/cm<sup>3</sup>. Considere que a densidade da água é 1,0 g/cm<sup>3</sup>.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0,25 g/cm<sup>3</sup>",
+   "B": "0,85 g/cm<sup>3</sup>",
+   "C": "0,45 g/cm<sup>3</sup>",
+   "D": "0,75 g/cm<sup>3</sup>",
+   "E": "0,55 g/cm<sup>3</sup>"
+  },
+  "motivo": "unidades g/cm³ e 'l = 1,0 cm' em letras matemáticas soltas (e '0, 55' com espaço): reescritos conforme a página; figura F3 depois do enunciado (3 ÷ 4 = 0,75)"
+ },
+ "P13631-Q037": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O gráfico da Figura F4 mostra a dependência do campo elétrico ***E*** criado por uma carga pontual q, em função da distância ***r***. Determine o valor desta carga em unidades de 10<sup>−6</sup> C. Suponha a seguinte constante: \\(k = \\dfrac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\mathrm{N \\cdot m^2/C^2}\\)\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,5 × 10<sup>−6</sup> C",
+   "B": "1,0 × 10<sup>−6</sup> C",
+   "C": "3,0 × 10<sup>−6</sup> C",
+   "D": "1,5 × 10<sup>−6</sup> C",
+   "E": "2,0 × 10<sup>−6</sup> C"
+  },
+  "motivo": "a constante pedida (k = 1/4πε₀ = 9 × 10⁹ N·m²/C²) tinha sumido do enunciado: lida na página e transcrita; figura F4 depois do enunciado; unidades C reescritas (E = 2,5×10³ V/m em r = 3,0 m dá q = 2,5 × 10⁻⁶ C)"
+ },
+ "P13631-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No circuito mostrado na Figura F5, a bateria e o amperímetro são ideais. Sabe-se que, quando a chave C está aberta, a corrente medida pelo amperímetro é de 1,0 A. Determine a corrente medida pelo amperímetro quando a chave C estiver fechada, sabendo-se que *R*<sub>2</sub> = 2*R*<sub>1</sub>. Dê sua resposta em ampere.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,0 A",
+   "B": "0,8 A",
+   "C": "1,5 A",
+   "D": "1,0 A",
+   "E": "1,2 A"
+  },
+  "motivo": "R₂ = 2R₁ e unidade A em letras matemáticas soltas: reescritos conforme a página; figura F5 depois do enunciado (1 + 1/2 = 1,5 A)"
+ },
+ "P13631-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "À temperatura ambiente, o índice de refração do óleo de terebintina e da água são, respectivamente, 1,46 e 1,33 (para o comprimento de onda de 580 nm). A Figura F6 mostra um recipiente com uma camada de terebintina boiando na superfície da água. Escolha qual dos cinco caminhos mostrados melhor representa a propagação de um raio de luz através das camadas.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "a imagem descartada era só a faixa 'QUÍMICA/FPS' da página seguinte; figura F6 movida para depois do enunciado; texto conferido"
+ },
+ "P13631-Q044": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um aparato foi montado para verificação experimental da condutividade elétrica de algumas soluções aquosas. Indique a única alternativa em que todas as substâncias formariam soluções aquosas que, colocadas no béquer, acenderiam a lâmpada do aparato.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "a imagem descartada era só a faixa 'BIOLOGIA/FPS' da página seguinte; figura do aparato (que estava antes do enunciado) movida para depois; fórmulas das alternativas conferidas (NaCl, H₂SO₄ e LiOH)"
+ },
+ "P13631-Q047": {
+  "motivo": "figura do joelho conferida; o endereço da internet é o crédito impresso embaixo da figura"
+ },
+ "P13631-Q049": {
+  "motivo": "figura da teia alimentar conferida; 'Adaptado de...' é o crédito impresso embaixo da figura"
+ },
+ "P13631-Q050": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os tecidos musculares estão relacionados com a locomoção e outros movimentos do corpo, como a contração dos órgãos do tubo digestório, do coração e das artérias. Em relação ao tipo de tecido muscular, a sua ocorrência no corpo humano e ao tipo contração, assinale a alternativa correta do quadro abaixo.\n\n| | Tecido muscular | Ocorrência | Contração |\n|---|---|---|---|\n| A) | Liso | músculos esqueléticos | voluntária |\n| B) | Estriado cardíaco | coração | involuntária |\n| C) | Estriado esquelético | músculos esqueléticos | involuntária |\n| D) | Estriado esquelético | artérias | voluntária |\n| E) | Liso | coração | involuntária |"
+   ]
+  ],
+  "alternativas": {
+   "A": "Liso; músculos esqueléticos; voluntária",
+   "B": "Estriado cardíaco; coração; involuntária",
+   "C": "Estriado esquelético; músculos esqueléticos; involuntária",
+   "D": "Estriado esquelético; artérias; voluntária",
+   "E": "Liso; coração; involuntária"
+  },
+  "motivo": "o quadro com as linhas A–E tinha sido partido em 5 mini-tabelas repetindo o cabeçalho: quadro lido na página e montado uma vez no enunciado, com as 5 alternativas em texto (tecido; ocorrência; contração)"
+ },
+ "P13631-Q052": {
+  "motivo": "figuras I e II (óvulos com vitelo) conferidas; o endereço é o crédito impresso embaixo da figura"
+ },
+ "P13631-Q054": {
+  "motivo": "esquema da planta (1, 2, 3) conferido; 'Adaptado de...' é o crédito; 'fotoperioidismo' está assim impresso na prova"
+ },
+ "P13637-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um pacote com 360 g de biscoito contém as seguintes informações:\n\n| Valor típico | Em 100 g | Em um biscoito |\n|---|---|---|\n| Energia | 400 kcal | 60 kcal |\n| Proteína | 17,4 g | 2,6 g |\n| Carboidrato - Total | 51,1 g | 7,67 g |\n| Carboidrato - Açúcar | 2,2 g | 0,33 g |\n| Gordura - Total | 18,7 g | 2,8 g |\n| Gordura - Saturada | 6 g | 0,9 g |\n| Fibra | 12,8 g | 1,93 g |\n\nQuantos biscoitos formam o pacote?"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "a tabela nutricional era uma imagem: lida na página e transcrita em texto (360 g ÷ 15 g por biscoito = 24)"
+ },
+ "P13637-Q024": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma xícara de café, a uma temperatura de 90 °C, é colocada em um freezer, a 0 °C. A temperatura do café decresce exponencialmente, de tal modo que, depois de 5 minutos, a temperatura é de 30 °C. Qual a temperatura do café, depois de 10 minutos?"
+   ]
+  ],
+  "alternativas": {
+   "A": "10 °C",
+   "B": "18 °C",
+   "C": "16 °C",
+   "D": "14 °C",
+   "E": "12 °C"
+  },
+  "motivo": "o enunciado tinha 'a<sub>o</sub> 0' no lugar de 'a 0 °C' e o '30 C' sem o grau: lido na página (90 → 30 em 5 min, razão 1/3 → 10 °C)"
+ },
+ "P13637-Q025": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O índice de forma corporal baseado em superfície (IFCBS) é usado para medir obesidade, sendo uma medida mais precisa que o índice de massa corporal. O IFCBS é definido usando a medida da área da superfície do corpo (ASC), a circunferência vertical do tronco (CVT), a circunferência da cintura (CC) e a altura (H), sendo dado por\n\n\\(IFCBS = \\dfrac{(H)^2 \\times (CC)}{(ASC) \\times (CVT)}\\),\n\ncom CVT, CC e H medidos em metros, e ASC em metros quadrados.\n\nSe a altura de João é 10% maior que a de Pedro, a circunferência da sua cintura é 5% menor que a de Pedro, e eles têm mesma circunferência vertical do tronco e mesma área da superfície corporal, podemos afirmar que o valor do IFCBS de João é:"
+   ]
+  ],
+  "motivo": "a fórmula do IFCBS (fração com H ao quadrado × CC sobre ASC × CVT) tinha sumido: lida na página e transcrita em KaTeX (1,1² × 0,95 = 1,1495 → 14,95% maior)"
+ },
+ "P13637-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O Sr. João sai de casa caminhando com velocidade escalar constante de 3,6 km/h, para ir à padaria que está a uma distância de 1,8 km. Depois de transcorridos 10 minutos, seu filho Joãozinho sai de casa correndo para levar o cartão de crédito que seu pai havia esquecido. Joãozinho encontra o seu pai no instante em que este chega à padaria. Determine a velocidade escalar média de Joãozinho."
+   ]
+  ],
+  "alternativas": {
+   "A": "5,0 km/h",
+   "B": "5,4 km/h",
+   "C": "5,8 km/h",
+   "D": "6,0 km/h",
+   "E": "6,5 km/h"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "as 5 alternativas eram imagens soltas (valor + km/h): lidas na página e transcritas (pai: 30 min; filho: 20 min → 1,8 km ÷ 1/3 h = 5,4 km/h)"
+ },
+ "P13637-Q031": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma bola de tênis colide com o chão e sobe verticalmente de uma distância de 1,25 m. Determine o intervalo de tempo que a bola permanece no ar antes de colidir novamente com o chão, ou seja, o tempo entre duas colisões subsequentes. Desconsidere o atrito da bola com o ar e considere que a aceleração da gravidade no local é de 10 m/s<sup>2</sup>. Dê sua resposta em *segundos*."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "'10 m/s²' era uma figurinha solta no início do enunciado e a frase ficou cortada ('é de resposta em segundos'): frase refeita como está na página (t = 2 × 0,5 = 1,0 s)"
+ },
+ "P13637-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No sistema mostrado abaixo, o corpo de massa ***M*** desliza sobre a superfície horizontal de uma mesa sem atrito, puxado pelo corpo de massa ***m*** que se desloca verticalmente. Os corpos ***M*** e ***m*** estão conectados entre si por uma corda inextensível de massa desprezível, que passa por uma polia de massa também desprezível. Sabe-se que ***M*** = 4***m*** e que a aceleração da gravidade no local é *g* = 10 m/s<sup>2</sup>. Determine a aceleração do conjunto dos dois blocos.\n\n{{img:2}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "uma linha do enunciado ('aceleração da gravidade no local é g = 10 m/s²') era uma imagem solta antes do texto: transcrita e figura movida para depois do enunciado (a = mg/(M+m) = 10/5 = 2 m/s²)"
+ },
+ "P13637-Q033": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um mol de um gás monoatômico ideal sofre a transformação A → B → C mostrada no diagrama P-V abaixo. Determine a relação entre as temperaturas nos estados A e C.\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "*T*<sub>A</sub> = 0,5 × *T*<sub>C</sub>",
+   "B": "*T*<sub>A</sub> = 1,0 × *T*<sub>C</sub>",
+   "C": "*T*<sub>A</sub> = 1,5 × *T*<sub>C</sub>",
+   "D": "*T*<sub>A</sub> = 2,0 × *T*<sub>C</sub>",
+   "E": "*T*<sub>A</sub> = 2,5 × *T*<sub>C</sub>"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13637_Q033_A.png"
+  ],
+  "motivo": "as alternativas eram imagens soltas (a E ainda vinha grudada no gráfico) e 'A → B → C' sumiu do texto: transcritas da página e gráfico P-V recortado sozinho (T_A = 3·2/R = 6/R; T_C = 1·3/R = 3/R → T_A = 2,0 T_C)"
+ },
+ "P13637-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Determine, <u>aproximadamente,</u> a altura da atmosfera da Terra, medida a partir do nível do mar. Para isto suponha que a densidade do ar é constante e igual a 1,3 kg/m<sup>3</sup>, a pressão no nível do mar é *P* = 10<sup>5</sup> N/m<sup>2</sup> e *g* = 10 m/s<sup>2</sup>."
+   ]
+  ],
+  "motivo": "densidade (1,3 kg/m³), pressão (10⁵ N/m²) e g (10 m/s²) estavam sem os valores e a frase embaralhada: lidos na página (h = P ÷ ρg ≈ 7,7 km → 8,0 km)"
+ },
+ "P13637-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A quinta corda de um violão afinado emite vibrações sonoras no modo fundamental com frequência de 220 Hz (a nota musical lá). Determine a frequência emitida no modo fundamental quando o violonista prende a quinta corda na metade do seu comprimento. Suponha que a velocidade do som permanece constante em ambas as situações."
+   ]
+  ],
+  "alternativas": {
+   "A": "110 Hz",
+   "B": "220 Hz",
+   "C": "330 Hz",
+   "D": "440 Hz",
+   "E": "550 Hz"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "as 5 alternativas eram imagens soltas (valor + Hz): lidas na página e transcritas (corda pela metade → frequência dobra: 440 Hz)"
+ },
+ "P13637-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Na figura abaixo os pontos assinalados de 1 a 10 estão igualmente espaçados. As cargas +4q e -q estão localizadas nos pontos 4 e 6, respectivamente. Determine em que ponto o campo elétrico resultante é nulo.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "figura que estava antes do enunciado movida para depois dele; texto e figura conferidos na página"
+ },
+ "P13637-Q037": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura abaixo mostra uma barra horizontal metálica de comprimento *L* = 10 cm e massa *m*, através da qual flui uma corrente elétrica DC *I* = 1,0 A. A barra está submetida a um campo magnético *B* = 10 T que aponta para fora da página. Determine a massa da barra metálica para que a força resultante sobre ela seja nula. Considere que os fios verticais que injetam a corrente na barra horizontal possuem massa desprezível e que a aceleração da gravidade é *g* = 10 m/s<sup>2</sup>.\n\n{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1,
+   2
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13637_Q037_A.png"
+  ],
+  "motivo": "comprimento, massa, corrente, campo e g estavam sumidos do texto: lidos na página; a figura extraída trazia 'g = 10 m/s²' solto em cima, então foi recortada de novo só com o desenho (BIL = mg → 10·1·0,1 = m·10 → 0,1 kg)"
+ },
+ "P13637-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Um capacitor de 20 mF e tensão de 30 V está totalmente carregado. A energia deste capacitor é utilizada para acionar um motor sem atrito que levanta um tijolo de 0,5 kg de massa. Determine a altura *h* alcançada pelo tijolo, após o capacitor descarregar totalmente. Dê a resposta em metros. A energia armazenada em um capacitor ideal é dada por \\(U = \\frac{1}{2}CV^2\\). Considere \\(g = 10\\ m/s^2\\).\n\n{{imgx:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "1,8 m",
+   "B": "1,6 m",
+   "C": "1,4 m",
+   "D": "1,2 m",
+   "E": "1,0 m"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13637_Q038_A.png"
+  ],
+  "motivo": "capacitância (20 mF), a fórmula U = ½CV² e g sumidos; alternativas eram imagens soltas (a E grudada na figura do motor): lidos na página e figura recortada sozinha (U = ½·0,02·900 = 9 J = 0,5·10·h → h = 1,8 m)"
+ },
+ "P13637-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A figura (A) abaixo mostra que o olho míope de uma determinada pessoa enxerga perfeitamente um objeto localizado à distância *O*. Porém se o objeto estiver no infinito, objeto *O*’, a imagem se forma antes da retina, como mostra a figura (B). Determine a distância focal que a lente divergente deve ter para corrigir este defeito de visão, como mostra a figura (C). O objeto *O*’ passa a ter a sua imagem localizada a uma distância de 40 cm à esquerda da lente.\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "+ 40 cm",
+   "B": "+ (1/40) cm",
+   "C": "– 40 cm",
+   "D": "– (1/40) cm",
+   "E": "– 80 cm"
+  },
+  "motivo": "as alternativas não tinham sido reconhecidas e sobrava lixo no fim ('CÁLCULOS' e 'QUÍMICA' da página seguinte): alternativas lidas na página e lixo tirado (lente divergente: f = −40 cm)"
+ },
+ "P13637-Q040": {
+  "motivo": "esquema do béquer e do balão volumétrico conferido na página (0,02 NaCl, 0,03 Na2CO3, 0,01 Na3PO4; 500 mL)"
+ },
+ "P13637-Q041": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considerando o Princípio de Le Chatelier, uma compressão favorece a formação dos produtos em qual dos equilíbrios abaixo?"
+   ]
+  ],
+  "alternativas": {
+   "A": "H<sub>2 (g)</sub> + I<sub>2 (g)</sub> ⇌ 2 HI<sub>(g)</sub>",
+   "B": "H<sub>2</sub>CO<sub>3 (aq)</sub> ⇌ CO<sub>2 (g)</sub> + H<sub>2</sub>O<sub>(l)</sub>",
+   "C": "N<sub>2 (g)</sub> + 3 H<sub>2 (g)</sub> ⇌ 2 NH<sub>3 (g)</sub>",
+   "D": "2 HCl<sub>(g)</sub> + F<sub>2 (g)</sub> ⇌ 2 HF<sub>(g)</sub> + Cl<sub>2 (g)</sub>",
+   "E": "2 H<sub>2</sub>O<sub>(l)</sub> ⇌ 2 H<sub>2 (g)</sub> + O<sub>2 (g)</sub>"
+  },
+  "remove_imagens": [
+   1
+  ],
+  "motivo": "as 5 equações de equilíbrio eram uma imagem só, sem alternativas no banco: lidas na página e transcritas como texto A–E (compressão favorece o lado com menos mols de gás: N2 + 3 H2 → 2 NH3)"
+ },
+ "P13637-Q042": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Considere o composto cuja fórmula estrutural plana é mostrada abaixo:\n\n{{imgx:1}}\n\nSobre esse composto, é <u>incorreto</u> afirmar que:"
+   ]
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13637_Q042_A.png"
+  ],
+  "motivo": "a fórmula estrutural (CH2=CH–C(CH3)=CH–CH2–CH2–CH3) não tinha sido extraída: recortada da página 20 (é hidrocarboneto, insaturado, ramificado, dienos conjugados)"
+ },
+ "P13637-Q045": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Os diferentes tecidos dos animais vertebrados formam os órgãos e os sistemas corporais. Existem quatro grandes grupos de tecidos: o muscular, o nervoso, o conjuntivo (abrangendo também os tecidos ósseo, cartilaginoso e sanguíneo) e o epitelial, constituindo subtipos específicos. Correlacione os tecidos listados na primeira coluna com suas respectivas características.\n\n| Tecido | Característica |\n|---|---|\n| 1) Epitélio | ( ) É constituído por células com propriedades contráteis. |\n| 2) Conjuntivo | ( ) Forma o cérebro, a medula espinhal e os nervos. |\n| 3) Muscular | ( ) É constituído por células e abundante matriz extracelulares, com função de preenchimento, sustentação e transporte de substâncias. |\n| 4) Nervoso | ( ) Reveste a superfície externa do corpo (pele), os órgãos (fígado, pulmão e rins) e as cavidades corporais internas. |\n\nA sequência <u>correta,</u> de cima para baixo, é:"
+   ]
+  ],
+  "motivo": "as duas colunas (tecidos × características) estavam embaralhadas em linhas soltas: montadas em tabela como na página (1 Epitélio, 2 Conjuntivo, 3 Muscular, 4 Nervoso, cada um com seu '( )')"
+ },
+ "P13637-Q047": {
+  "alternativas": {
+   "D": "I - Interespecífica; II - Mutualismo (tubarão e rêmora); III - Interespecíficas; IV - Desarmônica; V - Protocooperação (epífitas e árvores)."
+  },
+  "motivo": "quadro I a V conferido na página (a imagem fica); só o parêntese em negrito da alternativa D foi limpo"
+ },
+ "P13637-Q053": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A reprodução é uma característica comum a todos os seres vivos. Exemplificando a reprodução de alguns seres vivos, observe as imagens abaixo.\n\n{{imgx:1}}\n\nAssinale a alternativa que correlaciona corretamente as **figuras 1, 2** e **3**, quanto aos modos de reprodução."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13637_Q053_A.png"
+  ],
+  "motivo": "a imagem extraída trazia um pedaço da frase do enunciado ('observe as imagens abaixo') e os créditos 'Adaptado de' ficaram soltos no texto: figuras (1), (2) e (3) recortadas de novo já com os créditos, e a frase posta no texto"
  }
 }

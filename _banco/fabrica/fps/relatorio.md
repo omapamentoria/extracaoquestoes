@@ -1,13 +1,14 @@
 # Fábrica v2 — lote fps
 
-Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 20/12/2026 02:07 (sem IA).
+Gerado por `ferramentas_nuvem/fabrica/roda_lote.py` em 20/12/2026 02:23 (sem IA).
 
 | Prova | Arquivo | Estado | Questões | Prontas | Pendentes | Novas | Já no banco (antigo) | Gabaritos corrigidos | Prova completa |
 |---|---|---|---|---|---|---|---|---|---|
-| P13613 | grupo_i_area_saude.pdf | verde | 59 | 59 | 0 | 59 | 0 (0) | 0 | sim |
-| P13625 | prova_demais_cursos.pdf | verde | 59 | 59 | 0 | 59 | 0 (0) | 0 | sim |
+| P13631 | prova_area_saude_dia_16_jun_2019.pdf | verde | 59 | 59 | 0 | 42 | 17 (17) | 0 | sim |
+| P13637 | provas_grupo_01_area_saude.pdf | verde | 59 | 59 | 0 | 59 | 0 (0) | 0 | sim |
+| P13647 | prova_grupo_i.pdf | verde | 50 | 50 | 0 | 50 | 0 (0) | 0 | sim |
 
-**Total:** 118 prontas sem IA, 0 pendentes, 118 novas, 0 já no banco, 0 gabaritos corrigidos pelo oficial.
+**Total:** 168 prontas sem IA, 0 pendentes, 151 novas, 17 já no banco, 0 gabaritos corrigidos pelo oficial.
 
 ## Pendentes por tipo (o primeiro motivo de cada questão)
 
@@ -16,22 +17,23 @@ Recortes, texto extraído e motivo de cada pendente: `_banco/pendentes/fps/`. Mu
 
 ## Classificação automática (vizinho mais parecido)
 
-- classificadas: 118; confiança baixa (para confirmar): 49
+- classificadas: 151; confiança baixa (para confirmar): 80
 
 ## Tempo de cada etapa
 
-- baixa: 0.0 s
+- baixa: 0.1 s
 - extrai: 0.0 s
-- gabarito: 0.5 s
-- casa: 6.9 s
+- gabarito: 0.4 s
+- casa: 6.2 s
 - separa: 0.0 s
-- classifica: 62.3 s
-- publica: 9.2 s
-- verifica: 5.0 s
+- classifica: 62.9 s
+- publica: 8.9 s
+- verifica: 5.2 s
 
 ## Verificação
 
 ```
-OK P13613 publicadas 59/59 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
-OK P13625 publicadas 59/59 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P13631 publicadas 59/59 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P13637 publicadas 59/59 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
+OK P13647 publicadas 50/50 (pendentes fora 0) | prova completa sim ok | faltam [] | sobram [] | repetidas [] | gabarito ≠ oficial [] | alternativas [] | vazio [] | sem classificação [] | símbolo []
 ```
