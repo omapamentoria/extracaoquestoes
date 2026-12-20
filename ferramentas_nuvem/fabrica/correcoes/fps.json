@@ -169,6 +169,14 @@
   "P13665-Q029": [
    8167,
    "mesma questão do banco antigo (alternativas na mesma ordem, gabarito A); texto-base (Text 2) ligado"
+  ],
+  "P13601-Q005": [
+   7901,
+   "mesma questão do banco antigo (sem o Texto 1 anexado); conferido"
+  ],
+  "P13601-Q009": [
+   7911,
+   "mesma questão do banco antigo (sem o Texto 2 anexado); conferido"
   ]
  },
  "P13635-Q008": {
@@ -225,6 +233,9 @@
   ],
   "P13667-Q001": [
    8084
+  ],
+  "P13601-Q038": [
+   7930
   ]
  },
  "P13635-Q020": {
@@ -2434,5 +2445,317 @@
    ]
   ],
   "motivo": "os valores (densidade 1,3 kg/m³, pressão 10⁵ N/m² e g = 10 m/s²) tinham sumido do texto: lidos no recorte e transcritos em KaTeX (h = P/ρg ≈ 7,7 km → 8,0 km)"
+ },
+ "P13601-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "A fórmula de Leffer para estimar o peso m, em quilogramas, de uma criança de zero a dez anos, em termos de sua idade i, é dada por:\n\n1) m = (i + 8)/2, se a criança tem menos de um ano e sua idade é de i meses;\n\n2) m = 2·i+10, se a criança tem um ano ou mais e sua idade é de i anos.\n\nConsiderando estas informações, assinale a afirmação **incorreta.**"
+   ]
+  ],
+  "motivo": "o sinal de multiplicação (2·i+10) tinha sumido e sobrava um ponto solto no meio das fórmulas: relido na página"
+ },
+ "P13601-Q025": {
+  "statement_sub": [
+   [
+    "0,57 m\\.",
+    "0,57 · m."
+   ]
+  ],
+  "motivo": "gráfico conferido; o ponto de multiplicação entre 0,57 e m (h = 73,96 + 0,57·m) tinha sumido: relido na página"
+ },
+ "P13601-Q029": {
+  "statement_sub": [
+   [
+    "ln\\(43/3\\)\\s*(?:\\S\\s*)?2,70",
+    "ln(43/3) ≈ 2,70"
+   ],
+   [
+    "ln\\(1,2\\)\\s*(?:\\S\\s*)?0,18",
+    "ln(1,2) ≈ 0,18"
+   ],
+   [
+    "do\\s+obtido\\.",
+    "do obtido."
+   ],
+   [
+    "2,70\\s*\\n\\n\\s*e ln",
+    "2,70 e ln"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "alternativas": {
+   "E": "19 anos"
+  },
+  "motivo": "o sinal ≈ de 'ln(43/3) ≈ 2,70' e 'ln(1,2) ≈ 0,18' eram figurinhas pequenas e sumiram; a faixa 'FÍSICA' grudada depois da alternativa E (imagem solta) foi tirada: relido na página"
+ },
+ "P13601-Q031": {
+  "motivo": "figura da maçaneta conferida (F no ponto A, B a L/4)"
+ },
+ "P13601-Q032": {
+  "motivo": "θ e sen(θ) conferidos na página; expoentes 10^3 e m/s² corretos"
+ },
+ "P13601-Q034": {
+  "motivo": "gráfico da onda (0,05 s) conferido"
+ },
+ "P13601-Q035": {
+  "motivo": "gráfico temperatura × tempo conferido"
+ },
+ "P13601-Q039": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma estudante deseja medir a variação no tempo do módulo de um campo magnético espacialmente uniforme. Para tanto, ela decide usar a lei de Faraday. Ela constrói uma espira plana circular de raio 1,0 cm e, com o plano da espira perpendicular à direção do campo magnético, mede uma ddp constante de 12,4 mV, onde 1 mV = 10<sup>−3</sup> V, entre os terminais da espira, durante um intervalo de tempo de 2,0 ms. Considerando π = 3,1, pode-se afirmar que a estudante obtém uma variação no módulo do campo magnético igual a:"
+   ]
+  ],
+  "motivo": "'12,4 mV, onde 1 mV = 10⁻³ V' estava embaralhado (o expoente −3 ficou solto): relido na página"
+ },
+ "P13601-Q040": {
+  "statement_sub": [
+   [
+    "Propranolol\\s+Nadolol",
+    "Nadolol          Propranolol"
+   ]
+  ],
+  "motivo": "estruturas conferidas; legenda na ordem da página (Nadolol à esquerda, Propranolol à direita), como está impressa na prova"
+ },
+ "P13601-Q044": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O isótopo radioativo \\(^{131}_{53}\\mathrm{I}\\), que possui meia-vida de oito dias, é utilizado no diagnóstico e no tratamento de problemas da tireoide. Se 10 mg de iodo-131 recém-produzido foi administrado a um paciente, quantos miligramas estarão ainda presentes no seu organismo após 32 dias?"
+   ]
+  ],
+  "motivo": "o símbolo do isótopo (massa 131, número atômico 53) estava quebrado em linhas soltas: relido na página e escrito em KaTeX"
+ },
+ "P13601-Q049": {
+  "motivo": "tabela conferida: a imagem está completa, com a numeração 1) a 5) e as duas colunas"
+ },
+ "P13601-Q050": {
+  "alternativas": {
+   "D": "ela não deve se preocupar, pois possui um alelo recessivo ***“r”.***",
+   "E": "ela deve se preocupar, pois possui um alelo dominante ***“R”.***"
+  },
+  "motivo": "alternativas D e E: a marcação em negrito/itálico dos alelos “r” e “R” estava truncada; arrumada como na página"
+ },
+ "P13601-Q052": {
+  "alt_sub": {
+   "B": [
+    "carbo-emoglobina",
+    "carboemoglobina"
+   ]
+  },
+  "motivo": "palavra partida no fim da linha ('carbo-' / 'emoglobina') ligada: carboemoglobina"
+ },
+ "P13601-Q017-ESP": {
+  "statement_sub": [
+   [
+    "organismo\\. 2\\) controlar",
+    "organismo.\n\n2) controlar"
+   ],
+   [
+    "proteínas\\.\\s*\\n5\\)",
+    "proteínas.\n\n5)"
+   ]
+  ],
+  "motivo": "lista 1) a 5) com 1) e 2) na mesma linha: separada como na página"
+ },
+ "P13607-Q001": {
+  "motivo": "'recém-médicos' é hífen da própria palavra; conferido na página"
+ },
+ "P13607-Q016": {
+  "statement_sub": [
+   [
+    "do tempo\\. 2\\) um",
+    "do tempo.\n\n2) um"
+   ],
+   [
+    "juventude\\. 5\\) o",
+    "juventude.\n\n5) o"
+   ]
+  ],
+  "motivo": "lista 1) a 5) com itens na mesma linha: separados como na página; figura solta depois da alternativa E descartada (é de outra seção)"
+ },
+ "P13607-Q019-ING": {
+  "motivo": "'vaccine-preventable' é hífen da própria palavra; conferido na página"
+ },
+ "P13607-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Foram injetadas 20 gramas de medicamento em uma pessoa. É sabido que, a cada período de 6 horas, metade da quantidade do medicamento é eliminada naturalmente pelo organismo. Qual a quantidade de medicamento presente no organismo, 3 horas depois da aplicação? Dado: use a aproximação \\(\\sqrt{2} \\approx 1{,}4\\)."
+   ]
+  ],
+  "motivo": "a raiz quadrada e o sinal de aproximação (√2 ≈ 1,4) eram figurinhas e viraram '2 »': lidos na página e escritos em KaTeX (20 ÷ √2 ≈ 14 g)"
+ },
+ "P13607-Q025": {
+  "motivo": "tabela (2008 a 2013) e gráfico de barras conferidos na página"
+ },
+ "P13607-Q027": {
+  "statement_sub": [
+   [
+    "π » 3,14",
+    "π ≈ 3,14"
+   ]
+  ],
+  "motivo": "o sinal ≈ (π ≈ 3,14) saiu como '»': lido na página"
+ },
+ "P13607-Q032": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma pessoa sobe um lance de escada e chega cansada no ponto mais alto. Denotando por W<sub>P</sub> o trabalho realizado pela força peso da pessoa e por ΔE<sub>p</sub> a variação da energia potencial gravitacional associada a esta força peso, no percurso do ponto mais baixo ao ponto mais alto da escada, é possível afirmar que:"
+   ]
+  ],
+  "alternativas": {
+   "A": "W<sub>P</sub> = ΔE<sub>p</sub> > 0",
+   "B": "W<sub>P</sub> = ΔE<sub>p</sub> < 0",
+   "C": "W<sub>P</sub> = −ΔE<sub>p</sub> > 0",
+   "D": "W<sub>P</sub> = −ΔE<sub>p</sub> < 0",
+   "E": "W<sub>P</sub> = ΔE<sub>p</sub> = 0"
+  },
+  "motivo": "o símbolo Δ (variação) não aparece desenhado no PDF, só um espaço em branco antes de E_p; como o enunciado diz 'a variação da energia potencial', foi escrito ΔE_p no enunciado e nas 5 alternativas (a alternativa C/D traz o sinal −): relido na página"
+ },
+ "P13607-Q034": {
+  "motivo": "conferido na página (L = 36 cm, f = 2,5 GHz, c = 3·10⁸ m/s)"
+ },
+ "P13607-Q035": {
+  "statement_sub": [
+   [
+    "é\\n\\n\\(cid:176\\)\\n\\nc = 2,0 J/\\(g· C\\)",
+    "é c = 2,0 J/(g·°C)"
+   ],
+   [
+    "4,0 \\(cid:176\\) C",
+    "4,0 °C"
+   ]
+  ],
+  "motivo": "o símbolo ° de 'J/(g·°C)' e de 'ΔT = 4,0 °C' saiu como código (cid:176): lido na página"
+ },
+ "P13607-Q036": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O índice de refração do humor aquoso do olho humano é igual a 1,34. A figura a seguir mostra um raio de luz passando do ar (meio 1 com índice de refração igual a 1) para um meio 2, com índice de refração igual ao do humor aquoso do olho humano. Se sen(θ<sub>1</sub>) = 0,67, pode-se afirmar que sen(θ<sub>2</sub>) vale:\n\n{{img:1}}"
+   ]
+  ],
+  "alternativas": {
+   "A": "0",
+   "B": "1/2",
+   "C": "\\(\\sqrt{2}/2\\)",
+   "D": "\\(\\sqrt{3}/2\\)",
+   "E": "1"
+  },
+  "remove_imagens": [
+   2,
+   3
+  ],
+  "motivo": "os índices 1 e 2 de θ e as alternativas C e D (√2/2 e √3/2, imagens soltas) foram relidos na página e transcritos (sen θ₂ = 0,67 ÷ 1,34 = 1/2)"
+ },
+ "P13607-Q037": {
+  "statement_sub": [
+   [
+    "\\{\\{img:1\\}\\}\\n\\n(?:[_+]\\s*)+\\Z",
+    "{{imgx:1}}"
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13607_Q037_figura.png"
+  ],
+  "motivo": "figura refeita: as placas (+ e −) são desenho vetorial que o extrator não pegou; recortada da página 11 com a partícula, E, g e o ângulo de 45°; sinais '+ − + −' soltos tirados do enunciado"
+ },
+ "P13607-Q038": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Do ponto de vista elétrico, uma pessoa pode ser considerada, de maneira aproximada, como tendo uma resistência elétrica de 500 Ω em cada membro do corpo, e uma resistência de 250 Ω no tronco, como indicado na figura a seguir. Caso uma pessoa desavisada toque diretamente, <u>com uma mão,</u> no condutor fase da rede elétrica (220 V), ela poderá sofrer um choque. Nesta situação, calcule a corrente elétrica eficaz, em mA (onde 1 mA = 10<sup>−3</sup> A), que circula pelo <u>tronco</u> da pessoa. Considere que a pessoa está de pé sobre as duas pernas separadas e que seja desprezível a resistência elétrica entre os pés e o piso.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "a figura estava no meio da frase e o expoente de '1 mA = 10⁻³ A' (o 3) ficou solto: frase refeita com a figura depois do texto; Ω conferidos"
+ },
+ "P13607-Q039": {
+  "statement_sub": [
+   [
+    "10<sup>-</sup> T\\. Se um\\n\\n19\\n\\n27 próton de carga 1,6 · 10<sup>-</sup> C e massa 1,6 · 10<sup>-</sup> kg",
+    "10<sup>−12</sup> T. Se um próton de carga 1,6 · 10<sup>−19</sup> C e massa 1,6 · 10<sup>−27</sup> kg"
+   ]
+  ],
+  "alternativas": {
+   "D": "2,6 · 10<sup>−4</sup> s<sup>–1</sup>",
+   "E": "1,0 · 10<sup>−4</sup> s<sup>–1</sup>"
+  },
+  "motivo": "expoentes soltos (10⁻¹² T, 10⁻¹⁹ C, 10⁻²⁷ kg, e 10⁻⁴ das alternativas D e E) relidos na página"
+ },
+ "P13607-Q041": {
+  "statement_sub": [
+   [
+    "\\(cid:190\\) →",
+    "→"
+   ],
+   [
+    "27\\(cid:176\\) C",
+    "27 °C"
+   ],
+   [
+    "mol<sup>-</sup> <sup>1</sup>: Hg",
+    "mol<sup>−1</sup>: Hg"
+   ],
+   [
+    "1  \\nR = 0,082 atm\\.L\\.mol<sup>-</sup> <sup>1</sup>\\.K<sup>-</sup>",
+    "R = 0,082 atm.L.mol<sup>−1</sup>.K<sup>−1</sup>"
+   ]
+  ],
+  "motivo": "seta da reação, ° de 27 °C e os expoentes −1 de mol⁻¹ e K⁻¹ saíam como código ou números soltos: lidos na página"
+ },
+ "P13607-Q042": {
+  "statement_sub": [
+   [
+    "presente em\\n\\n1  \\n5,0 L de uma solução 12 mol\\.L<sup>-</sup> de formol\\. Dados: Massas molares em g \\. mol<sup>-</sup> <sup>1</sup>:",
+    "presente em 5,0 L de uma solução 12 mol.L<sup>−1</sup> de formol. Dados: Massas molares em g . mol<sup>−1</sup>:"
+   ]
+  ],
+  "motivo": "expoentes −1 de 'mol.L⁻¹' e 'g . mol⁻¹' soltos: relidos na página"
+ },
+ "P13607-Q043": {
+  "statement_sub": [
+   [
+    "concentração de\\n\\n\\(cid:215\\)\\n\\n\\(cid:215\\)  \\n1  \\nH<sub>3</sub>O<sup>\\+</sup> = 1,0 10<sup>−6</sup> mol L<sup>-</sup>",
+    "concentração de H<sub>3</sub>O<sup>+</sup> = 1,0 · 10<sup>−6</sup> mol · L<sup>−1</sup>"
+   ]
+  ],
+  "motivo": "item 3: '[H₃O⁺] = 1,0 · 10⁻⁶ mol · L⁻¹' com símbolos soltos (cid:215): lido na página"
+ },
+ "P13607-Q044": {
+  "statement_sub": [
+   [
+    "hibridização \\*sp<sup>2</sup>\\* 2\\)",
+    "hibridização *sp<sup>2</sup>*\n\n2)"
+   ],
+   [
+    "4 ligações π \\.",
+    "4 ligações π."
+   ]
+  ],
+  "motivo": "fórmula da mimosina conferida; itens 1) e 2) estavam na mesma linha; 'π .' arrumado"
+ },
+ "P13607-Q045": {
+  "motivo": "aparelho de Miller e Urey conferido (1 a 5); a incorreta é a B"
+ },
+ "P13607-Q051": {
+  "statement_sub": [
+   [
+    "causam a doença\\. 2\\)",
+    "causam a doença.\n\n2)"
+   ]
+  ],
+  "motivo": "itens 1) e 2) estavam na mesma linha: separados como na página"
+ },
+ "P13601-Q038": {
+  "motivo": "o registro parecido do banco antigo é de outro tipo de caderno (alternativas em outra ordem): não casar, entra como questão nova do Tipo A/1"
  }
 }
