@@ -1,7 +1,7 @@
 # FPS — relatório final do mutirão (20/12/2026)
 
 ## Onde estamos
-- **33 provas FPS completas** no banco (ordem inteira 1..N, gabarito só do quadro oficial do próprio PDF, textos-base ligados, classificação até subassunto), mais a **Medicina 2018.2 dia 1 (P13621)** em andamento (parte 1419, ver "Pendente").
+- **33 provas FPS completas** no banco (ordem inteira 1..N, gabarito só do quadro oficial do próprio PDF, textos-base ligados, classificação até subassunto), incluindo a **Medicina 2018.2 dia 1 (P13621, PR #206, parte 1419)** — total 34 com ela mesclada.
 - Provas completas por grupo:
   - **Medicina:** 2016.1 d1/d2, 2017.1 d1/d2, 2018.1 d1/d2, 2018.2 d2, 2019.1 d1/d2, 2019.2 d1/d2, 2020.1 d1/d2, 2022.2 d1/d2, 2023.1 d1/d2, 2024.1 d1/d2, 2024.2 d1/d2, 2025.1 d1/d2.
   - **Odontologia:** 2020.1 d1/d2.
@@ -13,6 +13,7 @@
 | #202 | Outros Cursos 2016.1 e 2017.1 | 1416 |
 | #203 | Outros Cursos 2018.1 e 2019.1 | 1417 |
 | #204 | Outros Cursos 2019.2, 2020.1 e 2022.2 | 1418 |
+| #206 | Medicina 2018.2 dia 1 (52 questões; texto-base inglês, Q18 recortada) | 1419 |
 | #205 | Só texto: 128 caracteres quebrados (fonte Symbol/Wingdings) trocados por Unicode em 11 registros antigos | — |
 
 Nenhum PR tirou questão da publicação nem mudou gabarito.
@@ -39,7 +40,7 @@ Varredura em todos os registros FPS do banco por `(cid:`, U+0000, U+E000–U+F8F
 - **2020.1 Q39 (Física):** o pipeline listou "sem gabarito" nos pendentes, mas o gabarito C está registrado e confere com o quadro oficial.
 
 ## Pendente
-- **P13621 — Medicina 2018.2 dia 1** (52 questões): o texto-base em inglês (Q1–9) foi lido do PDF (`textos/P13621_T0.md`); conferência das 10 pendentes e das demais em andamento; PR parte 1419.
+- Conferir com o Matheus as fotos sem legenda da P13621: Q44 (cinema) e Q37 (cidade em ruínas, retirada).
 - U+F0F3 dos ids 8054/8055/8064.
 - Edições FPS que não estão no catálogo atual (ex.: 2017.2, 2021, 2023.2, 2025.2) — não há PDF no pacote.
 

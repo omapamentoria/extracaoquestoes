@@ -59,7 +59,7 @@
 ## Atualização (20/12, sessão 4)
 - **Mesclados:** #202 (Outros 2016.1, 2017.1; parte 1416), #203 (2018.1, 2019.1; 1417), #204 (2019.2, 2020.1, 2022.2; 1418). **Aberto:** #205 (só texto: 128 caracteres Symbol/Wingdings → Unicode em 11 registros antigos; sobram U+F0F3 nos ids 8054/8055/8064).
 - Grupo I / Outros Cursos: 9 provas completas (2022.2 tem 50 questões, sem Espanhol). Listas 34–40; `classif_outros.py` (classificação à mão por prova); `05_textos_ingles.py` ganhou STRIPIMG, DROPTB e LIGA para Outros.
-- **Falta P13621 (Medicina 2018.2 dia 1, 52 questões):** o pipeline não liga o TEXT 1 (inglês, Q1–9) — texto lido do PDF em `textos/P13621_T0.md` (NOVOS no 05). Pendentes: Q10,18,20,21,25,29,36,44,46,49. Parte 1419 (branch `claude/fps-med2018-2-1419` no clone).
+- **P13621 feita (PR #206, parte 1419).** Notas antigas: o pipeline não liga o TEXT 1 (inglês, Q1–9) — texto lido do PDF em `textos/P13621_T0.md` (NOVOS no 05). Pendentes: Q10,18,20,21,25,29,36,44,46,49. Parte 1419 (branch `claude/fps-med2018-2-1419` no clone).
 - Auditoria de palavras perdidas nas 22 provas antigas: `conserta_perdidas.py` propôs 8 inserções, todas erradas (não aplicadas); avisos restantes = falsos positivos. Não use a ferramenta sem revisar cada troca.
 - Lições: `roda_tudo.sh` na 1ª vez de uma prova só extrai (01_prepara não tem _orig): rode DUAS vezes. Registros antigos casados precisam de `_casa` (id) quando o texto-base muda a semelhança. Faixas de cabeçalho ("Questões de 21 a 42", "INGLÊS") viram imagem/texto-base: use STRIPIMG/DROPTB. Subagentes funcionam bem para ler páginas e escrever `conferidas_listaN.py` (eu rodo o pipeline).
 - Relatório final: `docs/fabrica/FPS_RELATORIO_FINAL.md`.
