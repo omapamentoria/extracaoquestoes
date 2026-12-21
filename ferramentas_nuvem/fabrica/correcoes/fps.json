@@ -181,6 +181,22 @@
   "P13631-Q032": [
    8009,
    "mesma questão do banco antigo (texto misturado com a Figura F2 lá); mesmas alternativas, mesmo gabarito; conferido"
+  ],
+  "P13701-Q033": [
+   7719,
+   "mesma questão do banco antigo (Tipo 01, alternativas na mesma ordem, gabarito A); o antigo tinha a alternativa C cortada"
+  ],
+  "P13703-Q024": [
+   7675,
+   "mesma questão do banco antigo (Tipo 01, alternativas na mesma ordem, gabarito B)"
+  ],
+  "P13705-Q033": [
+   7721,
+   "mesma questão do banco antigo (Tipo 01, alternativas na mesma ordem, gabarito B)"
+  ],
+  "P13705-Q047": [
+   7782,
+   "mesma questão do banco antigo (Tipo 01, alternativas na mesma ordem, gabarito E)"
   ]
  },
  "P13635-Q008": {
@@ -4002,5 +4018,618 @@
    ]
   ],
   "motivo": "crédito da citação cortado em dois parágrafos ('Panorama Geográfico do Brasil. / São Paulo: Moderna'): emendado"
+ },
+ "P13701-Q006": {
+  "motivo": "tabela das empresas A e B conferida na página (médias, medianas e desvios-padrão iguais)"
+ },
+ "P13701-Q007": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Durante um treinamento com carro no pátio de uma autoescola, uma aluna-condutora deve passar por dois semáforos em seu percurso. Um deles fica vermelho por 10 segundos e volta a ficar vermelho após 15 segundos; o outro semáforo, de modo independente do primeiro, também fica vermelho por 10 segundos e volta a ficar vermelho depois de 15 segundos. Qual a probabilidade de a aluna ter encontrado ao menos um semáforo vermelho durante o percurso?"
+   ]
+  ],
+  "alternativas": {
+   "A": "\\(\\frac{9}{25}\\)",
+   "B": "\\(\\frac{4}{25}\\)",
+   "C": "\\(\\frac{16}{25}\\)",
+   "D": "\\(\\frac{12}{25}\\)",
+   "E": "\\(\\frac{20}{25}\\)"
+  },
+  "motivo": "a fração da alternativa A tinha ido parar no enunciado: refeito como na página 2"
+ },
+ "P13701-Q042": {
+  "motivo": "figura da usina geotérmica conferida; 'Disponível em' é o crédito"
+ },
+ "P13701-Q045": {
+  "motivo": "três pirâmides etárias (México, Estados Unidos, Canadá) conferidas; 'populationpyramid' é o crédito"
+ },
+ "P13703-Q024": {
+  "statement_sub": [
+   [
+    "2,0 x 1028",
+    "2,0 x 10<sup>28</sup>"
+   ]
+  ],
+  "motivo": "expoente da constante (10²⁸) tinha virado '1028': corrigido conforme a página"
+ },
+ "P13705-Q033": {
+  "motivo": "equação nuclear (figura) e símbolos das alternativas conferidos na página"
+ },
+ "P13705-Q034": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma determinada amostra de gás oxigênio, utilizado em terapia respiratória, passa por um aquecimento à pressão constante, acarretando variação de seu volume. Assinale o gráfico que representa essa transformação."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q034_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q034_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q034_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q034_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q034_E.png"
+  ],
+  "motivo": "os 5 gráficos estavam desordenados e o B faltava: cada gráfico recortado da página 13 (sem a letra) e posto na sua alternativa"
+ },
+ "P13705-Q035": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O consumo excessivo de gorduras trans, presentes em produtos industrializados, como margarinas, biscoitos e frituras, está associado ao aumento do risco de doenças cardiovasculares, como aterosclerose e infarto do miocárdio. Indique, entre as estruturas abaixo, aquela que constitui um exemplo de gordura trans."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q035_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q035_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q035_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q035_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13705_Q035_E.png"
+  ],
+  "motivo": "as estruturas A e B estavam numa imagem junto do enunciado: as 5 estruturas recortadas da página 13 (sem a letra), cada uma na sua alternativa"
+ },
+ "P13705-Q047": {
+  "motivo": "tabela de razões trigonométricas de 14° conferida (seno 0,24; cosseno 0,97; tangente 0,25)"
+ },
+ "P13703-Q001": {
+  "statement_sub": [
+   [
+    "carbono\\. 4\\)",
+    "carbono.\n\n4)"
+   ]
+  ],
+  "motivo": "item 4 estava colado ao item 3 na mesma linha: separado como na página 5 (a proposta de redação com os Textos 1–4 foi tirada: não faz parte da questão)"
+ },
+ "P13703-Q012": {
+  "statement_sub": [
+   [
+    "9 e\\n\\n22\\.",
+    "9 e 22."
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos ('9 e / 22'): emendada"
+ },
+ "P13703-Q029": {
+  "statement_sub": [
+   [
+    "C6H <sup>,</sup>",
+    "C<sub>6</sub>H<sub>12</sub>"
+   ]
+  ],
+  "motivo": "fórmula C₆H₁₂ saiu como 'C6H <sup>,</sup>': corrigida conforme a página 12"
+ },
+ "P13703-Q030": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Dentre as teorias ácido-base, a teoria de Lewis é a mais abrangente. Nesse sentido, todo ácido de Arrhenius ou de Bronsted-Lowry é também um ácido de Lewis. Considere as moléculas abaixo que podem atuar como ácidos.\n\n{{img:1}}\n\nAssinale a alternativa cujo diagrama categoriza as moléculas dadas dentro das três teorias."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13703_Q030_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13703_Q030_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13703_Q030_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13703_Q030_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13703_Q030_E.png"
+  ],
+  "motivo": "os diagramas das alternativas vinham cortados na borda esquerda: cada um recortado inteiro da página 13 (sem a letra) e posto na sua alternativa"
+ },
+ "P13703-Q034": {
+  "statement_sub": [
+   [
+    "\\(Dado: coeficiente\\s+−5 −1 de dilatação linear do aço: α = 1,1 × 10 K \\)",
+    "(Dado: coeficiente de dilatação linear do aço: α = 1,1 × 10<sup>−5</sup> K<sup>−1</sup>)"
+   ]
+  ],
+  "motivo": "unidade do coeficiente de dilatação saiu desmontada ('−5 −1 ... α = 1,1 × 10 K'): refeita como na página 14"
+ },
+ "P13703-Q036": {
+  "statement_sub": [
+   [
+    "1\\s+-3 3 litro = 10 m \\.",
+    "1 litro = 10<sup>-3</sup> m<sup>3</sup>."
+   ]
+  ],
+  "motivo": "'1 litro = 10⁻³ m³' tinha ficado quebrado em duas linhas: refeito como na página 14"
+ },
+ "P13703-Q037": {
+  "alt_sub": {
+   "B": [
+    "10 ?2\\b",
+    "10<sup>2</sup>"
+   ],
+   "C": [
+    "10 ?0\\b",
+    "10<sup>0</sup>"
+   ],
+   "D": [
+    "10 ?1\\b",
+    "10<sup>1</sup>"
+   ]
+  },
+  "motivo": "expoentes das alternativas B, C e D (10², 10⁰, 10¹) tinham saído como '102', '100', '101': corrigidos como na página 14"
+ },
+ "P13705-Q026": {
+  "alternativas": {
+   "A": "2n = 46, 2n = 47 e 2n = 45.",
+   "B": "2n = 45, 2n = 48 e 2n = 45.",
+   "C": "2n = 92, 2n = 93 e 2n = 91.",
+   "D": "2n = 4, 2n = 3 e 2n = 1",
+   "E": "2n = 92, 2n = 47 e 2n = 45."
+  },
+  "motivo": "'2n' (número diploide) saiu com espaço ('2 n') nas alternativas: corrigido"
+ },
+ "P13707-Q009": {
+  "motivo": "tabela de pontuações (média, mediana, moda, desvio-padrão, amplitude) conferida na página"
+ },
+ "P13707-Q040": {
+  "statement_sub": [
+   [
+    "2026-\\n\\n1776163401",
+    "2026-1776163401"
+   ]
+  ],
+  "motivo": "endereço (URL) do crédito quebrado em dois parágrafos no hífen: emendado"
+ },
+ "P13707-Q044": {
+  "motivo": "capa da revista O Immigrante conferida; 'Disponível em' é o crédito"
+ },
+ "P13711-Q026": {
+  "motivo": "conferida na página; o hífen é do endereço (URL) quebrado no fim da linha"
+ },
+ "P13709-Q003": {
+  "motivo": "quadro das doenças e esquema do cromossomo 1 (PCSK9, MYOC, USH2A) conferidos na página"
+ },
+ "P13709-Q004": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Em algumas regiões do Oriente Médio, onde as fontes de água doce potável são escassas, vários países desenvolveram tecnologias para produzir a dessalinização da água do mar. Dentre tais tecnologias, está a osmose reversa, na qual é aplicada uma pressão para forçar a passagem de água salgada através de uma membrana semipermeável, a qual remove 99% dos solutos, sais e outras impurezas. Considere a imersão de células humanas, como esta ilustrada abaixo, em água que foi submetida ao processo de osmose reversa, no qual houve 100% de eficiência.\n\n{{img:1}}\n\nNessa situação, em qual das opções abaixo o transporte de moléculas através da membrana citoplasmática está corretamente representado?"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q004_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q004_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q004_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q004_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q004_E.png"
+  ],
+  "motivo": "as 5 figuras das alternativas estavam soltas e desordenadas (3 alternativas só): cada figura recortada da página 9 (sem a letra) e posta na sua alternativa"
+ },
+ "P13709-Q014": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "No ano de 2025, o atleta acreano de fisiculturismo Ramon Dino se tornou o primeiro brasileiro a vencer o Mr. Olympia, na categoria Classic Physique. Considerando o intenso trabalho para ganho de massa muscular realizado pelo atleta, analise a ilustração da fibra muscular abaixo.\n\n{{imgx:1}}\n\nCom base na ilustração acima, assinale a afirmativa correta."
+   ]
+  ],
+  "remove_imagens": [
+   1
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q014_fig.png"
+  ],
+  "motivo": "os números 1 e 2 das duas figuras (citados nas alternativas) estavam soltos no texto: figura recortada da página 11 com os números ao lado"
+ },
+ "P13709-Q021": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Próteses ortopédicas podem ser utilizadas para substituir articulações (do quadril ou do joelho, por exemplo). É comum o uso de materiais poliméricos devido à sua resistência ao desgaste, biocompatibilidade e capacidade de absorver impactos. Um dos materiais amplamente utilizados é o polietileno de alta densidade (PEAD). O PEAD é obtido a partir da polimerização de adição do eteno, o que resulta em longas cadeias carbônicas sem ramificações. Considerando essas informações, assinale a alternativa que traz a representação correta da estrutura do PEAD."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q021_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q021_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q021_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q021_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13709_Q021_E.png"
+  ],
+  "motivo": "as estruturas das alternativas estavam soltas antes do enunciado: cada estrutura recortada da página 14 (sem a letra) e posta na sua alternativa"
+ },
+ "P13709-Q017": {
+  "junta_paragrafos": true,
+  "motivo": "frases cortadas em parágrafos no meio ('tipo / de ligação', 'estão / associadas'): emendadas"
+ },
+ "P13709-Q019": {
+  "statement_sub": [
+   [
+    "1,40 x 104 mol",
+    "1,40 x 10<sup>4</sup> mol"
+   ],
+   [
+    "quantidades de SnO2\\.",
+    "quantidades de SnO<sub>2</sub>."
+   ]
+  ],
+  "motivo": "expoente de 10⁴ e índice do SnO₂ perdidos ('1,40 x 104 mol', 'SnO2'): corrigidos conforme a página 13"
+ },
+ "P13709-Q024": {
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*A formação de cálculos.*\\Z",
+    ""
+   ]
+  },
+  "motivo": "a alternativa E vinha com o começo da Q25 colado ('A formação de cálculos renais…'): tirado; gama (γ) do item 3 conferido"
+ },
+ "P13709-Q025": {
+  "statement_sub": [
+   [
+    "\\Acálcio \\(CaC₂O₄\\)",
+    "A formação de cálculos renais está frequentemente associada à precipitação de sais pouco solúveis, como o oxalato de cálcio (CaC₂O₄)"
+   ]
+  ],
+  "motivo": "o começo do enunciado ('A formação de cálculos renais… oxalato de') estava na alternativa E da Q24: devolvido à Q25 (página 15)"
+ },
+ "P13709-Q026": {
+  "statement_sub": [
+   [
+    "\\Aindicador de pH\\.",
+    "A 7-hidroxifenoxazona é o principal componente responsável pela mudança de cor do papel de tornassol, utilizado como indicador de pH."
+   ]
+  ],
+  "motivo": "o começo do enunciado ('A 7-hidroxifenoxazona é o principal componente… tornassol, utilizado como') tinha ficado de fora: devolvido (página 15)"
+ },
+ "P13709-Q027": {
+  "junta_paragrafos": true,
+  "alt_sub": {
+   "B": [
+    "hidrogeniônica 105 vezes",
+    "hidrogeniônica 10<sup>5</sup> vezes"
+   ]
+  },
+  "motivo": "frases cortadas em parágrafos no meio ('no / pH sanguíneo', 'relacionadas, / por exemplo'): emendadas; expoente 10⁵ da alternativa B corrigido"
+ },
+ "P13709-Q029": {
+  "statement_sub": [
+   [
+    "aproximadamente 𝟏𝟎 𝑾",
+    "aproximadamente 10 W"
+   ],
+   [
+    "fornece 𝟐𝟓𝟎𝟎 𝒌𝒄𝒂𝒍",
+    "fornece 2500 kcal"
+   ],
+   [
+    "que 𝟏 𝒄𝒂𝒍 ≈ 𝟒 𝑱",
+    "que 1 cal ≈ 4 J"
+   ]
+  ],
+  "motivo": "números e unidades em letras matemáticas em negrito (𝟏𝟎 𝑾, 𝟐𝟓𝟎𝟎 𝒌𝒄𝒂𝒍, 𝟏 𝒄𝒂𝒍 ≈ 𝟒 𝑱) trocados por texto comum, igual ao da página 16"
+ },
+ "P13709-Q033": {
+  "alternativas": {
+   "A": "1,2 × 10<sup>3</sup> Hz",
+   "B": "6,8 × 10<sup>3</sup> Hz",
+   "C": "1,0 × 10<sup>3</sup> Hz",
+   "D": "3,4 × 10<sup>3</sup> Hz",
+   "E": "2,0 × 10<sup>3</sup> Hz"
+  },
+  "motivo": "expoentes das alternativas (×10³) tinham saído como '×103': corrigidos (questão anulada pelo gabarito final)"
+ },
+ "P13711-Q034": {
+  "statement_sub": [
+   [
+    "\\(CaCO3\\)",
+    "(CaCO<sub>3</sub>)"
+   ]
+  ],
+  "motivo": "fórmula do mármore CaCO₃ com índice solto: corrigida"
+ },
+ "P13711-Q038": {
+  "statement_sub": [
+   [
+    "\\n\\n2 Dados: Aceleração da gravidade g = 10 m/s \\.",
+    "\n\nDados: Aceleração da gravidade g = 10 m/s<sup>2</sup>."
+   ]
+  ],
+  "motivo": "unidade da gravidade (m/s²) tinha o expoente solto numa linha acima: refeita como na página"
+ },
+ "P13711-Q039": {
+  "alternativas": {
+   "A": "1,0 x 10<sup>2</sup> J",
+   "B": "2,0 x 10<sup>3</sup> J",
+   "C": "3,0 x 10<sup>4</sup> J",
+   "D": "4,0 x 10<sup>5</sup> J",
+   "E": "5,0 x 10<sup>6</sup> J"
+  },
+  "motivo": "expoentes das alternativas (×10², 10³…10⁶) tinham saído como '102', '103'…: corrigidos"
+ },
+ "P13711-Q040": {
+  "statement_sub": [
+   [
+    "𝑬 = 𝒉𝝂",
+    "E = hν"
+   ],
+   [
+    "onde 𝜈 é",
+    "onde ν é"
+   ],
+   [
+    "e 𝒉 é a constante",
+    "e h é a constante"
+   ]
+  ],
+  "motivo": "E = hν escrito em letras matemáticas em negrito: trocado por texto comum"
+ },
+ "P13707-Q031": {
+  "apos_alternativas": "",
+  "motivo": "a chamada 'Answer question 32 according to TEXT 10' e a charge (Texto 10) vinham coladas depois das alternativas desta questão: pertencem à Q32 (página 12)",
+  "alt_sub": {
+   "E": [
+    "(?s)\\s*\\*\\*Answer question 32.*\\Z",
+    ""
+   ]
+  }
+ },
+ "P13713-Q005": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma empresa de purificação de água cobra uma fatura mensal P, em reais, baseada no volume V, em metros cúbicos, de acordo com o seguinte regime aditivo progressivo:\n\n**Faixa I:** volume de até 8 m³, valor fixo de R$ 160,00;  \n**Faixa II:** volume superior a 8 m³ e até 16 m³, acrescenta-se uma tarifa de R$ 20,00 por metro cúbico excedente a 8 m³; **Faixa III:** volume superior a 16 m³ e até 24 m³, acrescenta-se uma tarifa de R$ 40,00 por metro cúbico excedente a 16 m³.\n\nConsiderando esse regime de cobrança, qual dentre os gráficos abaixo representa o valor P, em reais, a ser pago por mês em função do volume V, em metros cúbicos, de água ultrapurificada, consumido por uma unidade hospitalar cuja capacidade máxima de consumo é de 24 m³ por mês?"
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13713_Q005_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13713_Q005_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13713_Q005_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13713_Q005_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13713_Q005_E.png"
+  ],
+  "motivo": "os 5 gráficos estavam soltos e desordenados (3 alternativas só): cada gráfico recortado da página 3 (sem a letra) e posto na sua alternativa"
+ },
+ "P13713-Q007": {
+  "motivo": "tabela dos tempos de espera (Quinta-feira = x) conferida na página"
+ },
+ "P13713-Q040": {
+  "motivo": "foto da morfoescultura conferida; 'Fonte' é o crédito"
+ },
+ "P13715-Q001": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O sistema sanguíneo ABO e o fator Rh foram descobertos pelo médico austríaco Karl Landsteiner, respectivamente, nos anos de 1901 e 1940. O conhecimento desses tipos sanguíneos é fundamental para garantir a segurança em transfusões de sangue e evitar reações imunológicas graves que podem levar à morte.\n\nDurante o acompanhamento gestacional, o conhecimento do fator Rh da mãe e do filho também é essencial para prevenir a Doença Hemolítica do Recém-Nascido (eritroblastose fetal).\n\nSobre esse tema, analise o heredograma a seguir, no qual estão destacados os grupos sanguíneos ABO e Rh de alguns membros de uma família.\n\n{{img:1}}\n\nConsidere as possibilidades de tipos sanguíneos para o grupo ABO de PEDRO, bem como a sua chance de apresentar ou não apresentar eritroblastose fetal (EF), e assinale a alternativa correta."
+   ]
+  ],
+  "alternativas": {
+   "A": "Possíveis tipos sanguíneos de Pedro: grupo AB ou O; chance de EF: sim",
+   "B": "Possíveis tipos sanguíneos de Pedro: grupo A ou B; chance de EF: não",
+   "C": "Possíveis tipos sanguíneos de Pedro: grupos A, B ou AB; chance de EF: sim",
+   "D": "Possíveis tipos sanguíneos de Pedro: grupo AB, O; chance de EF: não",
+   "E": "Possíveis tipos sanguíneos de Pedro: grupo A ou B; chance de EF: sim"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "motivo": "as alternativas são as linhas de um quadro (colunas 'Possíveis tipos sanguíneos de Pedro' e 'Chance de EF'); só a A tinha sido lida e B a E eram imagens soltas: as 5 linhas transcritas da página 9"
+ },
+ "P13717-Q024": {
+  "motivo": "conferida na página; o hífen de 'teia-de-fada' é do texto"
+ },
+ "P13717-Q049": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "Uma escola realizou uma campanha de arrecadação de materiais recicláveis. Ao final do projeto, a quantidade de material arrecadada foi resumida na tabela a seguir:\n\n{{img:1}}\n\nAssinale a única alternativa cujo gráfico representa corretamente a distribuição percentual das quantidades de materiais recicláveis arrecadados pela escola."
+   ]
+  ],
+  "alternativas": {
+   "A": "{{imgx:1}}",
+   "B": "{{imgx:2}}",
+   "C": "{{imgx:3}}",
+   "D": "{{imgx:4}}",
+   "E": "{{imgx:5}}"
+  },
+  "remove_imagens": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "imagens_extra": [
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13717_Q049_A.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13717_Q049_B.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13717_Q049_C.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13717_Q049_D.png",
+   "/home/user/extracaoquestoes/ferramentas_nuvem/fabrica/mutirao_fps/figuras/P13717_Q049_E.png"
+  ],
+  "motivo": "os 5 gráficos estavam soltos e desordenados (3 alternativas só): cada gráfico recortado da página 20 (sem a letra) e posto na sua alternativa; a tabela de materiais foi mantida"
+ },
+ "P13717-Q050": {
+  "motivo": "tabela dos passos diários conferida na página"
+ },
+ "P13715-Q005": {
+  "statement_sub": [
+   [
+    "clima tropical,\\s*\\n\\nvias",
+    "clima tropical, vias"
+   ]
+  ],
+  "motivo": "frase cortada em dois parágrafos ('tropical, / vias'): emendada"
+ },
+ "P13715-Q022": {
+  "statement_sub": [
+   [
+    "(?s)\\A.*\\Z",
+    "O equilíbrio de eletrólitos no organismo é essencial para processos como transmissão de impulsos nervosos, contração muscular e manutenção do volume dos líquidos corporais. Entre os íons biologicamente relevantes, estão Na⁺, K⁺, Mg²⁺ e Ca²⁺. Alterações significativas em suas concentrações sanguíneas podem comprometer o funcionamento de diferentes órgãos. Considere a representação ao lado de um recorte da tabela periódica mostrando a posição desses elementos. Sobre as propriedades periódicas de seus átomos e íons, assinale a afirmativa correta.\n\n{{img:1}}"
+   ]
+  ],
+  "motivo": "o texto estava cortado ao meio pela figura (que na página fica ao lado do enunciado): frase emendada e figura posta depois do enunciado"
+ },
+ "P13715-Q031": {
+  "statement_sub": [
+   [
+    "2,4 × 103 J/g",
+    "2,4 × 10<sup>3</sup> J/g"
+   ]
+  ],
+  "alternativas": {
+   "A": "2,4 × 10<sup>2</sup> W",
+   "B": "1,2 × 10<sup>2</sup> W",
+   "C": "1,4 × 10<sup>4</sup> W",
+   "D": "4,8 × 10<sup>2</sup> W",
+   "E": "2,4 × 10<sup>3</sup> W"
+  },
+  "motivo": "expoentes (10³, 10², 10⁴) tinham saído como '103', '102', '104': corrigidos como na página 18"
+ },
+ "P13715-Q032": {
+  "statement_sub": [
+   [
+    "1,0 × 105 Pa",
+    "1,0 × 10<sup>5</sup> Pa"
+   ]
+  ],
+  "motivo": "expoente de 1,0 × 10⁵ Pa tinha saído como '105': corrigido"
+ },
+ "P13715-Q033": {
+  "statement_sub": [
+   [
+    "1 MHz = 106 Hz",
+    "1 MHz = 10<sup>6</sup> Hz"
+   ]
+  ],
+  "motivo": "expoente de 1 MHz = 10⁶ Hz tinha saído como '106': corrigido"
+ },
+ "P13715-Q034": {
+  "alternativas": {
+   "A": "1,0 × 10<sup>7</sup> V/m, com sentido ↑",
+   "B": "1,0 × 10<sup>10</sup> V/m, com sentido ↓",
+   "C": null,
+   "D": "1,0 × 10<sup>7</sup> V/m, com sentido ↓",
+   "E": "1,0 × 10<sup>10</sup> V/m, com sentido ↑"
+  },
+  "motivo": "expoentes das alternativas A, B, D e E (10⁷ e 10¹⁰ V/m) tinham saído como '107', '1010': corrigidos"
+ },
+ "P13717-Q043": {
+  "statement_sub": [
+   [
+    "No\\s*\\n\\n\\\\\\(\\\\frac\\{14\\}\\{15\\}\\\\\\)\\s*\\n\\nGrupo 1, composto por 60 pacientes, constatou-se que deles apresentaram",
+    "No Grupo 1, composto por 60 pacientes, constatou-se que \\(\\frac{14}{15}\\) deles apresentaram"
+   ],
+   [
+    "No Grupo 2,\\s*\\n\\ncomposto",
+    "No Grupo 2, composto"
+   ]
+  ],
+  "motivo": "a fração 14/15 tinha ido parar no meio da frase ('No / 14/15 / Grupo 1'): frase refeita como na página 19"
+ },
+ "P13717-Q045": {
+  "statement_sub": [
+   [
+    "representa 106 metros",
+    "representa 10<sup>6</sup> metros"
+   ],
+   [
+    "para cada 105 metros",
+    "para cada 10<sup>5</sup> metros"
+   ]
+  ],
+  "motivo": "potências de 10 ('10⁶ m²' e '10⁵ m²') tinham saído como '106' e '105': corrigidas"
  }
 }
