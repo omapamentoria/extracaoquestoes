@@ -1,0 +1,89 @@
+# PDFs oficiais da FPS achados no site (fps.edu.br), 21/12/2026
+
+Formato: edição  URL. Fonte: páginas 'vestibular-presencial-AAAA-S-gabaritos-recursos-e-resultados' e 'vestibular-presencial-fps-AAAA-S'. Baixar com curl -L. Provas/cadernos e gabaritos oficiais (inclui 'GabaritoFinalAlterado' após recursos).
+
+```
+2024.2 https://fps.edu.br/wp-content/uploads/2024/05/EDITAL-No-031.2024-Vestibular-ok-1.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/Edital-no-044_2024-Matricula-Vestibular-2024.2.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/Formulario-recurso-24-2.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/gabaritos-definitivo-grupo1.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/gabaritos-definitivo-grupo2.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/gabaritos-grupo1-vest-presencial.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/gabaritos-grupo2-vest-presencial.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/provas-grupo1-vest-presencial.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/06/provas-grupo2-vest-presencial.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/07/Edital-no-047_2024-Matricula-1o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/07/Edital-no-049_2024-Matricula-2o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/07/Edital-no-050_2024-Matricula-3o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/08/Edital-no-053_2024-Matricula-4o-Remanejamento-Medicina-1.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/08/Edital-no-059_2024-Matricula-5o-Remanejamento-Medicina-1.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/08/Edital-no-061_2024-Matricula-6o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/08/Edital-no-063_2024-Matricula-7o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/09/Edital-no-066_2024-Matricula-8o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/09/Edital-no-067_2024-Matricula-9o-Remanejamento-Medicina.pdf
+2024.2 https://fps.edu.br/wp-content/uploads/2024/09/Edital-no-070_2024-Matricula-10o-Remanejamento-Medicina.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/1o-REMANEJAMENTO-LISTA-FINAL-1.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/Edital-no-107_2025-Matricula-1o-Remanejamento-Todos-os-Cursos-2-1.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo-2_Medicina_1dia_Gab_01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo-2_Medicina_1dia_Gab_02.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo-2_Medicina_1dia_Gab_03.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo-2_Medicina_2dia_Gab_01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo-2_Medicina_2dia_Gab_02.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo-2_Medicina_2dia_Gab_03.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS20261_Grupo_1_2dia-_Gab.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-1_2_DIA_Tipo01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-2_Medicina_1_DIA_Tipo_01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-2_Medicina_1_DIA_Tipo_02.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-2_Medicina_1_DIA_Tipo_03.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-2_Medicina_2_DIA_Tipo01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-2_Medicina_2_DIA_Tipo02.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Caderno_Grupo-2_Medicina_2_DIA_Tipo03.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo-2_Medicina_1dia_Gab_01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo-2_Medicina_1dia_Gab_02.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo-2_Medicina_1dia_Gab_03.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo-2_Medicina_2dia_Gab_01.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo-2_Medicina_2dia_Gab_02.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo-2_Medicina_2dia_Gab_03.pdf
+2026.1 https://fps.edu.br/wp-content/uploads/2025/12/FPS_26-1_Grupo_1_2dia-_Gab.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Grupo1_2o-DIA_VestFPS_2026-2_Tipo1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Medicina-1o-DIA_VestFPS_2026-2_Tipo1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Medicina-1o-DIA_VestFPS_2026-2_Tipo2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Medicina-1o-DIA_VestFPS_2026-2_Tipo3.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Medicina-2o-DIA_VestFPS_2026-2_Tipo1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Medicina-2o-DIA_VestFPS_2026-2_Tipo2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/Caderno-Medicina-2o-DIA_VestFPS_2026-2_Tipo3.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoFinalAlterado_Medicina_2dia_VestFPS2026_2_Tipo1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoFinalAlterado_Medicina_2dia_VestFPS2026_2_Tipo2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoFinalAlterado_Medicina_2dia_VestFPS2026_2_Tipo3.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoGrupo1_2dia-_VestFPS_Tipo1_2026_2-1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoGrupo1_2dia-_VestFPS_Tipo1_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_1dia_VestFPS_Tipo1_2026_2-1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_1dia_VestFPS_Tipo1_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_1dia_VestFPS_Tipo2_2026_2-1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_1dia_VestFPS_Tipo2_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_1dia_VestFPS_Tipo3_2026_2-1.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_1dia_VestFPS_Tipo3_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_2dia_VestFPS_Tipo1_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_2dia_VestFPS_Tipo2_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/GabaritoMedicina_2dia_VestFPS_Tipo3_2026_2.pdf
+2026.2 https://fps.edu.br/wp-content/uploads/2026/06/VestFPS_2026_2_RespostasaosRecursos-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo1VestFPS2027.1G1_2dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo1VestFPS2027.1G2Medicina_1dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo1VestFPS2027.1G2Medicina_2dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo2VestFPS2027.1G2Medicina_1dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo2VestFPS2027.1G2Medicina_2dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo3VestFPS2027.1G2Medicina_1dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/CadernoProvaTipo3VestFPS2027.1G2Medicina_2dia-1.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo1VestFPS2027.1G1_2dia.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo1VestFPS2027.1G2Medicina_1dia.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo1VestFPS2027.1G2Medicina_2dia.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo2VestFPS2027.1G2Medicina_1dia.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo2VestFPS2027.1G2Medicina_2dia.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo3VestFPS2027.1G2Medicina_1dia.pdf
+2027.1 https://fps.edu.br/wp-content/uploads/2026/12/GabaritoTipo3VestFPS2027.1G2Medicina_2dia.pdf
+vestibular-presencial-fps-2025-1 https://fps.edu.br/wp-content/uploads/2024/09/EDITAL-No-071_2025-VESTIBULAR_Revisado_Final.pdf
+vestibular-presencial-fps-2024-1 https://fps.edu.br/wp-content/uploads/2023/10/Edital-No-103.2023-VESTIBULAR-2024.1.pdf
+vestibular-presencial-fps-2024-1 https://fps.edu.br/wp-content/uploads/2023/12/Errata-No-031-Vestibular-2024.1-1.pdf
+```
+
+Páginas sem resultado (404): 2022.1, 2022.2, 2023.1, 2023.2, 2024.1 (gabaritos), 2025.1/2025.2 (gabaritos). Página de editais antigos (2021.2): https://fps.edu.br/processosseletivos/ (só editais/listas, sem provas).
