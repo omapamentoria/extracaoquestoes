@@ -123,3 +123,4 @@
 - 20/12 Merges FPS #204 (Grupo I completo, 9 provas), #205 (texto: 128 caracteres Symbol→Unicode) e #206 (Medicina 2018.2 d1). FPS: 34 provas completas. Relatório docs/fabrica/FPS_RELATORIO_FINAL.md. Pendente p/ Matheus: fotos sem legenda Q44/Q37 de P13621; U+F0F3 nos ids 8054/8055/8064.
 - 21/12 Merges FPS #207 (2026.1: Medicina d1/d2 + Grupo1 d2; 1 gabarito antigo corrigido: 7661) e #209 (2026.2: Medicina d1/d2 + Grupo1 d2; Q33 anulada). FPS 2024.2 conferida contra o definitivo: 0 divergências. Provas e gabaritos oficiais no site fps.edu.br (docs/fabrica/FPS_SITE_PDFS.md).
 - 21/12 Merge FPS #210 (2027.1: Medicina d1/d2 + Grupo1 d2). FPS: 43 provas completas.
+- 24/12 PR #211: partes de 4 dígitos (1351–1481, 12.454 q) renomeadas para 301–355 (a sincronização do site só lê 2–3 dígitos). Banco: 84.620 q.
